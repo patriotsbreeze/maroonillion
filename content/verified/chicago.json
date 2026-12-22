@@ -1,0 +1,5624 @@
+[
+  {
+    "id": "chicago-red-line",
+    "category": "chicago",
+    "prompt": "Name a Red Line stop",
+    "rule": "Any of the 33 stations open on the CTA Red Line, per the CTA's route diagram. Red Line Extension stations not yet built do not count.",
+    "sources": [
+      {
+        "url": "https://www.transitchicago.com/redline/",
+        "title": "Red Line (CTA)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Chicago_%22L%22_stations",
+        "title": "List of Chicago \"L\" stations (Wikipedia)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "95th/Dan Ryan",
+        "tier": 10,
+        "aliases": [
+          "95th",
+          "95",
+          "dan ryan",
+          "95th dan ryan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Howard",
+        "tier": 10,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Garfield",
+        "tier": 10,
+        "aliases": [
+          "55th",
+          "55th garfield",
+          "55",
+          "garfield 55th",
+          "55th st"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Addison",
+        "tier": 30,
+        "aliases": [
+          "wrigley",
+          "wrigley field",
+          "wrigleyville"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Belmont",
+        "tier": 30,
+        "aliases": [
+          "boystown"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Fullerton",
+        "tier": 30,
+        "aliases": [
+          "depaul"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Roosevelt",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cermak-Chinatown",
+        "tier": 30,
+        "aliases": [
+          "chinatown",
+          "cermak",
+          "cermak chinatown"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sox-35th",
+        "tier": 30,
+        "aliases": [
+          "sox",
+          "35th",
+          "sox 35th",
+          "rate field",
+          "35",
+          "35th sox",
+          "white sox",
+          "comiskey",
+          "guaranteed rate field",
+          "sox park"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lake",
+        "tier": 60,
+        "aliases": [
+          "lake street",
+          "state lake",
+          "state/lake",
+          "state and lake",
+          "lake and state"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jackson",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Monroe",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago",
+        "tier": 30,
+        "aliases": [
+          "chicago ave",
+          "chicago avenue",
+          "chicago and state",
+          "chicago/state"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Grand",
+        "tier": 30,
+        "aliases": [
+          "grand ave",
+          "grand/state"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Loyola",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Wilson",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Clark/Division",
+        "tier": 60,
+        "aliases": [
+          "clark and division",
+          "clark division",
+          "clark & division"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "North/Clybourn",
+        "tier": 60,
+        "aliases": [
+          "north clybourn",
+          "north and clybourn",
+          "clybourn"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Harrison",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Argyle",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "69th",
+        "tier": 60,
+        "aliases": [
+          "69",
+          "69th street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "63rd",
+        "tier": 60,
+        "aliases": [
+          "63",
+          "63rd street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "47th",
+        "tier": 60,
+        "aliases": [
+          "47",
+          "47th street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "79th",
+        "tier": 60,
+        "aliases": [
+          "79",
+          "79th street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "87th",
+        "tier": 85,
+        "aliases": [
+          "87",
+          "87th street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sheridan",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lawrence",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Granville",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Morse",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bryn Mawr",
+        "tier": 85,
+        "aliases": [
+          "bryn mar"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Berwyn",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Thorndale",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jarvis",
+        "tier": 100,
+        "aliases": [
+          "jarvis ave"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-green-line",
+    "category": "chicago",
+    "prompt": "Name a Green Line stop",
+    "rule": "Any of the CTA Green Line's stations on either branch, including State/Lake, which has been closed for rebuilding since January 2026. Racine does not count (closed, not yet rebuilt).",
+    "sources": [
+      {
+        "url": "https://www.transitchicago.com/greenline/",
+        "title": "Green Line (CTA)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Chicago_%22L%22_stations",
+        "title": "List of Chicago \"L\" stations (Wikipedia)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Garfield",
+        "tier": 10,
+        "aliases": [
+          "55th",
+          "garfield green line",
+          "55",
+          "garfield 55th",
+          "55th garfield"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Its original station dates from October 1892."
+      },
+      {
+        "a": "Cottage Grove",
+        "tier": 10,
+        "aliases": [
+          "east 63rd",
+          "cottage grove/63rd",
+          "cottage",
+          "63rd and cottage grove",
+          "63rd cottage grove"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Roosevelt",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "35th-Bronzeville-IIT",
+        "tier": 30,
+        "aliases": [
+          "35th",
+          "iit",
+          "bronzeville",
+          "35th bronzeville",
+          "35th bronzeville iit",
+          "35",
+          "illinois tech",
+          "35th iit",
+          "bronzeville iit"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cermak-McCormick Place",
+        "tier": 30,
+        "aliases": [
+          "cermak",
+          "mccormick place",
+          "mccormick",
+          "cermak mccormick place"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Adams/Wabash",
+        "tier": 30,
+        "aliases": [
+          "adams",
+          "adams wabash",
+          "adams and wabash"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Clark/Lake",
+        "tier": 30,
+        "aliases": [
+          "clark",
+          "clark lake",
+          "clark and lake"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Washington/Wabash",
+        "tier": 30,
+        "aliases": [
+          "washington",
+          "washington wabash",
+          "washington and wabash"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "State/Lake",
+        "tier": 60,
+        "aliases": [
+          "state",
+          "state lake",
+          "state and lake"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed in January 2026 for a full rebuild."
+      },
+      {
+        "a": "Morgan",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Clinton",
+        "tier": 60,
+        "aliases": [
+          "ogilvie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "King Drive",
+        "tier": 60,
+        "aliases": [
+          "king",
+          "mlk",
+          "martin luther king",
+          "63rd king drive",
+          "king drive 63rd"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "51st",
+        "tier": 60,
+        "aliases": [
+          "51",
+          "51st street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "47th",
+        "tier": 60,
+        "aliases": [
+          "47",
+          "47th street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "43rd",
+        "tier": 60,
+        "aliases": [
+          "43",
+          "43rd street"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Harlem/Lake",
+        "tier": 60,
+        "aliases": [
+          "harlem",
+          "harlem lake"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Oak Park",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ashland",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Halsted",
+        "tier": 60,
+        "aliases": [
+          "halsted/63rd",
+          "halsted 63rd"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ashland/63rd",
+        "tier": 85,
+        "aliases": [
+          "ashland 63rd",
+          "ashland and 63rd"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Indiana",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Damen",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Opened in August 2024."
+      },
+      {
+        "a": "California",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kedzie",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pulaski",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cicero",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Austin",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Conservatory-Central Park Drive",
+        "tier": 85,
+        "aliases": [
+          "conservatory",
+          "garfield park conservatory",
+          "garfield park",
+          "conservatory central park drive"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ridgeland",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Central",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Laramie",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-community-areas",
+    "category": "chicago",
+    "prompt": "Name one of Chicago's 77 community areas",
+    "hint": "Official names only. Pilsen and Wicker Park won't work.",
+    "rule": "One of the City of Chicago's 77 official community areas. Informal neighborhood names (Pilsen, Wicker Park, Bronzeville, River North) do not count. Little Village is accepted as a second name for South Lawndale.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Community_areas_of_Chicago",
+        "title": "Community areas in Chicago (Wikipedia)"
+      },
+      {
+        "url": "https://data.cityofchicago.org/resource/igwz-8jzy.json?$select=area_numbe,community&$limit=100",
+        "title": "Community area boundaries (City of Chicago data portal)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Rogers Park",
+        "tier": 30,
+        "aliases": [
+          "rogers"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "West Ridge",
+        "tier": 85,
+        "aliases": [
+          "west rogers park"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Uptown",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lincoln Square",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "North Center",
+        "tier": 60,
+        "aliases": [
+          "northcenter"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lake View",
+        "tier": 30,
+        "aliases": [
+          "lakeview"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lincoln Park",
+        "tier": 10,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Near North Side",
+        "tier": 60,
+        "aliases": [
+          "near north"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The most populous of the 77, at about 107,000."
+      },
+      {
+        "a": "Edison Park",
+        "tier": 85,
+        "aliases": [
+          "edison"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Norwood Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jefferson Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Forest Glen",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "North Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Albany Park",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Portage Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Irving Park",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dunning",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Montclare",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Belmont Cragin",
+        "tier": 100,
+        "aliases": [
+          "belmont-cragin"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hermosa",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Avondale",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Logan Square",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Humboldt Park",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "West Town",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Austin",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "West Garfield Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "East Garfield Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Near West Side",
+        "tier": 60,
+        "aliases": [
+          "near west"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "North Lawndale",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "South Lawndale",
+        "tier": 85,
+        "aliases": [
+          "little village",
+          "la villita"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lower West Side",
+        "tier": 85,
+        "aliases": [
+          "lower west"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Loop",
+        "tier": 10,
+        "aliases": [
+          "the loop",
+          "downtown"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Number 32 of 77, officially just \"Loop.\""
+      },
+      {
+        "a": "Near South Side",
+        "tier": 60,
+        "aliases": [
+          "near south"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Armour Square",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Douglas",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Oakland",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Barely over half a square mile, the smallest of the 77."
+      },
+      {
+        "a": "Fuller Park",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ],
+        "note": "About 2,300 residents, close to the smallest count of any area."
+      },
+      {
+        "a": "Grand Boulevard",
+        "tier": 85,
+        "aliases": [
+          "grand blvd"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kenwood",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Washington Park",
+        "tier": 30,
+        "aliases": [
+          "wash park"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hyde Park",
+        "tier": 10,
+        "aliases": [
+          "hp"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Number 41 of 77."
+      },
+      {
+        "a": "Woodlawn",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "South Shore",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chatham",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Avalon Park",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "South Chicago",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Burnside",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The smallest population of the 77, about 2,300 people."
+      },
+      {
+        "a": "Calumet Heights",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Roseland",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pullman",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "South Deering",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Nearly 11 square miles, with only about 13,000 people."
+      },
+      {
+        "a": "East Side",
+        "tier": 85,
+        "aliases": [
+          "eastside"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "West Pullman",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Riverdale",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hegewisch",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Garfield Ridge",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Archer Heights",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brighton Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "McKinley Park",
+        "tier": 85,
+        "aliases": [
+          "mckinley"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bridgeport",
+        "tier": 60,
+        "aliases": [
+          "bridge port"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "New City",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "West Elsdon",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gage Park",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Clearing",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "West Lawn",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Lawn",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "West Englewood",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Englewood",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Greater Grand Crossing",
+        "tier": 85,
+        "aliases": [
+          "grand crossing"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ashburn",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Auburn Gresham",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Beverly",
+        "tier": 60,
+        "aliases": [
+          "beverly hills"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Washington Heights",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Mount Greenwood",
+        "tier": 100,
+        "aliases": [
+          "mt greenwood"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Morgan Park",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "O'Hare",
+        "tier": 60,
+        "aliases": [
+          "ohare",
+          "o hare",
+          "ohare airport"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The largest by area, at over 13 square miles."
+      },
+      {
+        "a": "Edgewater",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-tallest-buildings",
+    "category": "chicago",
+    "prompt": "Name one of Chicago's 100 tallest buildings",
+    "hint": "Old names count.",
+    "rule": "A building ranked 1 to 100 by height on Wikipedia's list of tallest buildings in Chicago (529 feet and up), topped-out towers included. Twin or numbered towers with one name share one answer. Former and popular names count.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Chicago",
+        "title": "List of tallest buildings in Chicago (Wikipedia)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Willis Tower",
+        "tier": 10,
+        "aliases": [
+          "sears tower",
+          "sears",
+          "willis",
+          "sears building",
+          "willis building"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The tallest building in the world from 1974 to 1998."
+      },
+      {
+        "a": "Trump International Hotel and Tower",
+        "tier": 10,
+        "aliases": [
+          "trump tower",
+          "trump"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "St. Regis Chicago",
+        "tier": 30,
+        "aliases": [
+          "st regis",
+          "saint regis",
+          "vista tower",
+          "wanda vista",
+          "vista"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Tallest building in the world designed by a woman."
+      },
+      {
+        "a": "Aon Center",
+        "tier": 30,
+        "aliases": [
+          "aon",
+          "standard oil building",
+          "amoco building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "875 North Michigan Avenue",
+        "tier": 10,
+        "aliases": [
+          "john hancock center",
+          "hancock",
+          "john hancock",
+          "hancock tower",
+          "the hancock",
+          "hancock building",
+          "875 n michigan",
+          "360 chicago",
+          "john hancock building",
+          "john hancock tower",
+          "875 north michigan",
+          "875"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Officially no longer the John Hancock Center."
+      },
+      {
+        "a": "Franklin Center",
+        "tier": 60,
+        "aliases": [
+          "att building",
+          "at&t corporate center",
+          "at&t",
+          "att",
+          "at&t building",
+          "att corporate center",
+          "att tower"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Used to be the AT&T Corporate Center."
+      },
+      {
+        "a": "Prudential Plaza",
+        "tier": 30,
+        "aliases": [
+          "prudential",
+          "two prudential plaza",
+          "one prudential plaza",
+          "2 prudential",
+          "1 prudential",
+          "prudential building",
+          "two prudential",
+          "one prudential",
+          "two pru",
+          "one pru",
+          "2 pru",
+          "2 prudential plaza",
+          "1 prudential plaza"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Both the 995-foot and the 601-foot tower make the list."
+      },
+      {
+        "a": "One Chicago",
+        "tier": 85,
+        "aliases": [
+          "1 chicago",
+          "one chicago east tower",
+          "one chicago west tower",
+          "one chicago square"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "311 South Wacker Drive",
+        "tier": 60,
+        "aliases": [
+          "311 s wacker",
+          "311 south wacker",
+          "311 wacker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "NEMA Chicago",
+        "tier": 60,
+        "aliases": [
+          "nema"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "900 North Michigan",
+        "tier": 85,
+        "aliases": [
+          "900 n michigan",
+          "900 north michigan shops",
+          "bloomingdales building",
+          "four seasons"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chase Tower",
+        "tier": 60,
+        "aliases": [
+          "chase",
+          "first national plaza",
+          "first national bank",
+          "first national bank building",
+          "chase bank",
+          "chase bank building"
+        ],
+        "src": [
+          0
+        ],
+        "note": "It replaced the Morrison Hotel."
+      },
+      {
+        "a": "Water Tower Place",
+        "tier": 60,
+        "aliases": [
+          "water tower"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Aqua",
+        "tier": 30,
+        "aliases": [
+          "aqua tower"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "400 Lake Shore Drive North Tower",
+        "tier": 85,
+        "aliases": [
+          "400 lake shore drive",
+          "400 lake shore",
+          "400 lsd",
+          "spire site"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Topped off in April 2026."
+      },
+      {
+        "a": "Park Tower",
+        "tier": 85,
+        "aliases": [
+          "park hyatt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "One Bennett Park",
+        "tier": 85,
+        "aliases": [
+          "bennett park",
+          "1 bennett park"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Salesforce Tower Chicago",
+        "tier": 60,
+        "aliases": [
+          "salesforce",
+          "salesforce tower",
+          "wolf point south"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Legacy at Millennium Park",
+        "tier": 85,
+        "aliases": [
+          "legacy",
+          "the legacy",
+          "legacy tower",
+          "60 e monroe",
+          "60 east monroe"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "110 North Wacker",
+        "tier": 85,
+        "aliases": [
+          "110 n wacker",
+          "bank of america tower",
+          "110 wacker",
+          "bofa",
+          "bofa tower",
+          "bank of america tower chicago"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "1000M",
+        "tier": 85,
+        "aliases": [
+          "1000 m",
+          "1000 south michigan",
+          "1000 s michigan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "300 North LaSalle",
+        "tier": 100,
+        "aliases": [
+          "300 n lasalle"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Three First National Plaza",
+        "tier": 85,
+        "aliases": [
+          "3 first national plaza",
+          "70 west madison"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Grant Thornton Tower",
+        "tier": 85,
+        "aliases": [
+          "grant thornton",
+          "161 north clark",
+          "chicago title and trust"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Blue Cross Blue Shield Tower",
+        "tier": 60,
+        "aliases": [
+          "blue cross",
+          "blue cross blue shield",
+          "bcbs"
+        ],
+        "src": [
+          0
+        ],
+        "note": "In 2010 they simply added 21 more floors on top."
+      },
+      {
+        "a": "River Point",
+        "tier": 85,
+        "aliases": [
+          "riverpoint",
+          "444 west lake"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Olympia Centre",
+        "tier": 100,
+        "aliases": [
+          "olympia center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "BMO Tower",
+        "tier": 60,
+        "aliases": [
+          "bmo",
+          "320 s canal",
+          "320 south canal"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "One Museum Park",
+        "tier": 85,
+        "aliases": [
+          "1 museum park",
+          "museum park"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "150 North Riverside",
+        "tier": 85,
+        "aliases": [
+          "150 n riverside"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "330 North Wabash",
+        "tier": 60,
+        "aliases": [
+          "ibm building",
+          "ama plaza",
+          "330 n wabash",
+          "ibm",
+          "ibm tower",
+          "langham",
+          "langham hotel"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Also known as the IBM Building."
+      },
+      {
+        "a": "Waldorf Astoria Chicago",
+        "tier": 60,
+        "aliases": [
+          "waldorf",
+          "waldorf astoria",
+          "elysian"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "111 South Wacker Drive",
+        "tier": 100,
+        "aliases": [
+          "111 s wacker",
+          "111 south wacker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "181 West Madison Street",
+        "tier": 100,
+        "aliases": [
+          "181 w madison",
+          "181 west madison"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "71 South Wacker",
+        "tier": 100,
+        "aliases": [
+          "71 s wacker",
+          "hyatt center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "One Magnificent Mile",
+        "tier": 85,
+        "aliases": [
+          "1 magnificent mile",
+          "one mag mile"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "340 on the Park",
+        "tier": 85,
+        "aliases": [
+          "340"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "77 West Wacker Drive",
+        "tier": 85,
+        "aliases": [
+          "77 w wacker",
+          "united building",
+          "77 wacker",
+          "77 west wacker",
+          "rr donnelley building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wolf Point East Tower",
+        "tier": 85,
+        "aliases": [
+          "wolf point east",
+          "wolf point"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "One North Wacker",
+        "tier": 100,
+        "aliases": [
+          "ubs tower",
+          "1 north wacker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Richard J. Daley Center",
+        "tier": 60,
+        "aliases": [
+          "daley center",
+          "daley plaza",
+          "daley",
+          "civic center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "55 East Erie Street",
+        "tier": 100,
+        "aliases": [
+          "55 e erie",
+          "55 east erie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lake Point Tower",
+        "tier": 60,
+        "aliases": [
+          "lake point"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The only tower on the lake side of Lake Shore Drive."
+      },
+      {
+        "a": "River East Center",
+        "tier": 85,
+        "aliases": [
+          "river east"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Grand Plaza I",
+        "tier": 100,
+        "aliases": [
+          "grand plaza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "155 North Wacker",
+        "tier": 100,
+        "aliases": [
+          "155 n wacker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Leo Burnett Building",
+        "tier": 85,
+        "aliases": [
+          "leo burnett"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Heritage at Millennium Park",
+        "tier": 100,
+        "aliases": [
+          "heritage",
+          "the heritage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "OneEleven",
+        "tier": 100,
+        "aliases": [
+          "one eleven",
+          "111 west wacker",
+          "waterview tower"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "NBC Tower",
+        "tier": 60,
+        "aliases": [
+          "nbc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "353 North Clark",
+        "tier": 100,
+        "aliases": [
+          "353 n clark"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Essex on the Park",
+        "tier": 100,
+        "aliases": [
+          "essex"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Millennium Centre",
+        "tier": 100,
+        "aliases": [
+          "millennium center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Place",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Board of Trade Building",
+        "tier": 60,
+        "aliases": [
+          "board of trade",
+          "cbot",
+          "chicago board of trade"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The tallest in town from 1930 until the Daley Center."
+      },
+      {
+        "a": "333 South Wabash",
+        "tier": 85,
+        "aliases": [
+          "big red",
+          "cna center",
+          "cna",
+          "333 s wabash",
+          "cna building",
+          "cna tower",
+          "big red building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Heller International Building",
+        "tier": 100,
+        "aliases": [
+          "500 west monroe",
+          "heller"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "200 West Madison",
+        "tier": 100,
+        "aliases": [
+          "200 w madison"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Grant",
+        "tier": 100,
+        "aliases": [
+          "grant"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "1000 Lake Shore Plaza",
+        "tier": 100,
+        "aliases": [
+          "1000 lake shore drive"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Clare",
+        "tier": 100,
+        "aliases": [
+          "clare"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Accenture Tower",
+        "tier": 85,
+        "aliases": [
+          "accenture",
+          "citigroup center",
+          "citicorp center",
+          "ogilvie",
+          "500 w madison",
+          "500 west madison"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marina City",
+        "tier": 30,
+        "aliases": [
+          "marina towers",
+          "corn cobs",
+          "corncob towers",
+          "corn cob buildings",
+          "corncobs",
+          "marina city towers"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Tied with itself: both towers stand 588 feet."
+      },
+      {
+        "a": "Optima Signature",
+        "tier": 100,
+        "aliases": [
+          "optima"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mid-Continental Plaza",
+        "tier": 100,
+        "aliases": [
+          "55 east monroe",
+          "mid continental"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Crain Communications Building",
+        "tier": 85,
+        "aliases": [
+          "crain",
+          "diamond building",
+          "150 north michigan",
+          "150 n michigan",
+          "smurfit stone building",
+          "crain building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "North Pier Apartments",
+        "tier": 100,
+        "aliases": [
+          "north pier"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Citadel Center",
+        "tier": 85,
+        "aliases": [
+          "citadel"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Fordham",
+        "tier": 100,
+        "aliases": [
+          "fordham"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "190 South LaSalle Street",
+        "tier": 100,
+        "aliases": [
+          "190 s lasalle",
+          "190 south lasalle"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "One South Dearborn",
+        "tier": 100,
+        "aliases": [
+          "1 south dearborn"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Axis Apartments",
+        "tier": 100,
+        "aliases": [
+          "onterie center",
+          "axis"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Loews Hotel Tower",
+        "tier": 85,
+        "aliases": [
+          "loews",
+          "loews chicago",
+          "loews hotel"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Temple Building",
+        "tier": 85,
+        "aliases": [
+          "chicago temple",
+          "the temple"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The tallest thing built here in the 1920s."
+      },
+      {
+        "a": "Palmolive Building",
+        "tier": 85,
+        "aliases": [
+          "palmolive",
+          "playboy building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kluczynski Federal Building",
+        "tier": 85,
+        "aliases": [
+          "kluczynski",
+          "federal building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cirrus",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Huron Plaza",
+        "tier": 100,
+        "aliases": [
+          "huron"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Boeing International Headquarters",
+        "tier": 85,
+        "aliases": [
+          "boeing",
+          "boeing building",
+          "100 north riverside",
+          "100 n riverside"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Boeing moved out in 2022."
+      },
+      {
+        "a": "Pittsfield Building",
+        "tier": 100,
+        "aliases": [
+          "pittsfield"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Parkshore",
+        "tier": 100,
+        "aliases": [
+          "parkshore"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "North Harbor Tower",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Civic Opera House",
+        "tier": 60,
+        "aliases": [
+          "lyric opera",
+          "opera house",
+          "civic opera building",
+          "civic opera",
+          "lyric"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mostly office space, wrapped around an opera house."
+      },
+      {
+        "a": "Harbor Point",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Atwater Apartments",
+        "tier": 100,
+        "aliases": [
+          "streeter place",
+          "atwater"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "30 North LaSalle",
+        "tier": 100,
+        "aliases": [
+          "30 n lasalle"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michigan Plaza South",
+        "tier": 100,
+        "aliases": [
+          "michigan plaza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Newberry Plaza",
+        "tier": 100,
+        "aliases": [
+          "newberry"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "One South Wacker",
+        "tier": 100,
+        "aliases": [
+          "1 south wacker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Park Millennium",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "AMLI River North",
+        "tier": 100,
+        "aliases": [
+          "amli"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Franklin - South Tower",
+        "tier": 100,
+        "aliases": [
+          "the franklin south tower"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Field Building",
+        "tier": 85,
+        "aliases": [
+          "lasalle bank building",
+          "135 south lasalle",
+          "bank of america building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Pinnacle",
+        "tier": 100,
+        "aliases": [
+          "pinnacle"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Park Place Tower",
+        "tier": 100,
+        "aliases": [
+          "park place"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "One North LaSalle",
+        "tier": 100,
+        "aliases": [
+          "1 north lasalle"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Elysées Condominiums",
+        "tier": 100,
+        "aliases": [
+          "elysees"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-mayors",
+    "category": "chicago",
+    "prompt": "Name a mayor of Chicago",
+    "hint": "Any era, acting mayors too. Last name is enough.",
+    "rule": "Anyone on Wikipedia's list of mayors of Chicago since 1837, including acting and pro tempore mayors and the disputed 1876 claim. The two Daleys, the two Carter Harrisons and the two Shermans share one answer each, because players type the last name.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mayor_of_Chicago",
+        "title": "Mayor of Chicago, list of mayors (Wikipedia)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Daley (Richard J. or Richard M.)",
+        "tier": 10,
+        "aliases": [
+          "daley",
+          "richard daley",
+          "richard j daley",
+          "richard m daley",
+          "mayor daley",
+          "richie daley"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Father did 21 years. Son did 22."
+      },
+      {
+        "a": "Brandon Johnson",
+        "tier": 10,
+        "aliases": [
+          "johnson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lori Lightfoot",
+        "tier": 10,
+        "aliases": [
+          "lightfoot",
+          "lori"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rahm Emanuel",
+        "tier": 30,
+        "aliases": [
+          "rahm",
+          "emanuel",
+          "emmanuel",
+          "rahm emmanuel"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harold Washington",
+        "tier": 30,
+        "aliases": [
+          "washington",
+          "harold"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The city's first Black mayor, 1983 to 1987."
+      },
+      {
+        "a": "Jane Byrne",
+        "tier": 30,
+        "aliases": [
+          "byrne"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The first woman to hold the job."
+      },
+      {
+        "a": "Carter Harrison (III or IV)",
+        "tier": 60,
+        "aliases": [
+          "harrison",
+          "carter harrison",
+          "carter harrison sr",
+          "carter harrison jr",
+          "carter harrison iii",
+          "carter harrison iv"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Father and son. Both came back for a second stint."
+      },
+      {
+        "a": "William Ogden",
+        "tier": 60,
+        "aliases": [
+          "ogden",
+          "william b ogden"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The first mayor, 1837."
+      },
+      {
+        "a": "Anton Cermak",
+        "tier": 60,
+        "aliases": [
+          "cermak",
+          "tony cermak"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Big Bill Thompson",
+        "tier": 60,
+        "aliases": [
+          "thompson",
+          "big bill",
+          "william hale thompson",
+          "william thompson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eugene Sawyer",
+        "tier": 60,
+        "aliases": [
+          "sawyer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michael Bilandic",
+        "tier": 60,
+        "aliases": [
+          "bilandic",
+          "michael a bilandic"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Wentworth",
+        "tier": 85,
+        "aliases": [
+          "wentworth",
+          "long john wentworth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Joseph Medill",
+        "tier": 85,
+        "aliases": [
+          "medill"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Edward Kelly",
+        "tier": 85,
+        "aliases": [
+          "kelly",
+          "ed kelly",
+          "edward j kelly"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "David Orr",
+        "tier": 85,
+        "aliases": [
+          "orr"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Acting mayor for one week in 1987."
+      },
+      {
+        "a": "William Dever",
+        "tier": 85,
+        "aliases": [
+          "dever"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Martin Kennelly",
+        "tier": 85,
+        "aliases": [
+          "kennelly"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Levi Boone",
+        "tier": 85,
+        "aliases": [
+          "boone"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Edward Dunne",
+        "tier": 100,
+        "aliases": [
+          "dunne",
+          "edward f dunne"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fred Busse",
+        "tier": 100,
+        "aliases": [
+          "busse",
+          "fred a busse"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Frank Corr",
+        "tier": 100,
+        "aliases": [
+          "corr",
+          "frank j corr"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Acting mayor for 24 days in 1933."
+      },
+      {
+        "a": "George Swift",
+        "tier": 100,
+        "aliases": [
+          "swift",
+          "george bell swift"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Hopkins",
+        "tier": 100,
+        "aliases": [
+          "hopkins",
+          "john patrick hopkins"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hempstead Washburne",
+        "tier": 100,
+        "aliases": [
+          "washburne",
+          "washburn"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "DeWitt Cregier",
+        "tier": 100,
+        "aliases": [
+          "cregier",
+          "dewitt clinton cregier"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Roche",
+        "tier": 100,
+        "aliases": [
+          "roche",
+          "john a roche"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Monroe Heath",
+        "tier": 100,
+        "aliases": [
+          "heath"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harvey Colvin",
+        "tier": 100,
+        "aliases": [
+          "colvin",
+          "harvey doolittle colvin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Thomas Hoyne",
+        "tier": 100,
+        "aliases": [
+          "hoyne"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A court threw out his 1876 election."
+      },
+      {
+        "a": "Lester Bond",
+        "tier": 100,
+        "aliases": [
+          "bond",
+          "lester l bond"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Roswell Mason",
+        "tier": 100,
+        "aliases": [
+          "mason",
+          "roswell b mason"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Rice",
+        "tier": 100,
+        "aliases": [
+          "rice",
+          "john blake rice"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Julian Rumsey",
+        "tier": 100,
+        "aliases": [
+          "rumsey",
+          "julian sidney rumsey"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Haines",
+        "tier": 100,
+        "aliases": [
+          "haines",
+          "john charles haines"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Thomas Dyer",
+        "tier": 100,
+        "aliases": [
+          "dyer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Isaac Milliken",
+        "tier": 100,
+        "aliases": [
+          "milliken",
+          "isaac lawrence milliken"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charles Gray",
+        "tier": 100,
+        "aliases": [
+          "gray",
+          "charles mcneill gray"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Walter Gurnee",
+        "tier": 100,
+        "aliases": [
+          "gurnee",
+          "walter s gurnee"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Woodworth",
+        "tier": 100,
+        "aliases": [
+          "woodworth",
+          "james hutchinson woodworth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Curtiss",
+        "tier": 100,
+        "aliases": [
+          "curtiss"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Chapin",
+        "tier": 100,
+        "aliases": [
+          "chapin",
+          "john putnam chapin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Augustus Garrett",
+        "tier": 100,
+        "aliases": [
+          "garrett"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Alexander Loyd",
+        "tier": 100,
+        "aliases": [
+          "loyd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Benjamin Raymond",
+        "tier": 100,
+        "aliases": [
+          "raymond",
+          "benjamin wright raymond"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Buckner Morris",
+        "tier": 100,
+        "aliases": [
+          "morris",
+          "buckner stith morris"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sherman (Francis or Alson)",
+        "tier": 100,
+        "aliases": [
+          "sherman",
+          "francis sherman",
+          "francis cornwall sherman",
+          "francis c sherman",
+          "alson sherman",
+          "alson smith sherman"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-beaches",
+    "category": "chicago",
+    "prompt": "Name a Chicago beach",
+    "hint": "City beaches only. Evanston has its own.",
+    "rule": "A beach on the Chicago Park District's beaches page (inland Humboldt Beach included) or on Wikipedia's list of beaches in Chicago. Suburban beaches do not count.",
+    "sources": [
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/beaches",
+        "title": "Beaches (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/burnham-daniel-park",
+        "title": "Burnham Park (Chicago Park District)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_beaches_in_Chicago",
+        "title": "List of beaches in Chicago (Wikipedia)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "North Avenue Beach",
+        "tier": 10,
+        "aliases": [
+          "north ave",
+          "north ave beach",
+          "north avenue"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Oak Street Beach",
+        "tier": 10,
+        "aliases": [
+          "oak street",
+          "oak st",
+          "oak st beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "57th Street Beach",
+        "tier": 10,
+        "aliases": [
+          "57th",
+          "57th st beach",
+          "57th beach",
+          "57"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "63rd Street Beach",
+        "tier": 30,
+        "aliases": [
+          "63rd",
+          "63rd st beach",
+          "63rd beach",
+          "63",
+          "jackson park beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Montrose Beach",
+        "tier": 30,
+        "aliases": [
+          "montrose",
+          "montrose dog beach",
+          "dog beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "31st Street Beach (Margaret T. Burroughs)",
+        "tier": 30,
+        "aliases": [
+          "31st",
+          "31st street",
+          "31st st beach",
+          "31st street beach",
+          "margaret t burroughs beach",
+          "burroughs beach",
+          "margaret burroughs"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Foster Beach",
+        "tier": 30,
+        "aliases": [
+          "foster",
+          "foster ave beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "12th Street Beach",
+        "tier": 60,
+        "aliases": [
+          "12th",
+          "12th st beach",
+          "northerly island",
+          "12",
+          "14th street beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ohio Street Beach",
+        "tier": 60,
+        "aliases": [
+          "ohio",
+          "ohio street",
+          "ohio st beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Loyola Beach",
+        "tier": 60,
+        "aliases": [
+          "loyola"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Osterman Beach",
+        "tier": 60,
+        "aliases": [
+          "hollywood beach",
+          "kathy osterman beach",
+          "osterman",
+          "hollywood"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rainbow Beach",
+        "tier": 60,
+        "aliases": [
+          "rainbow"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "South Shore Beach",
+        "tier": 60,
+        "aliases": [
+          "south shore",
+          "south shore cultural center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Oakwood Beach",
+        "tier": 85,
+        "aliases": [
+          "oakwood",
+          "41st street beach",
+          "41st"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Calumet Beach",
+        "tier": 85,
+        "aliases": [
+          "calumet"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Way down at 98th and Avenue G."
+      },
+      {
+        "a": "Humboldt Beach",
+        "tier": 85,
+        "aliases": [
+          "humboldt park beach",
+          "humboldt",
+          "humboldt park"
+        ],
+        "src": [
+          0
+        ],
+        "note": "It sits inland, in Humboldt Park."
+      },
+      {
+        "a": "Leone Beach",
+        "tier": 85,
+        "aliases": [
+          "leone",
+          "touhy beach",
+          "touhy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rogers Beach",
+        "tier": 85,
+        "aliases": [
+          "rogers",
+          "rogers park beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tobey Prinz Beach",
+        "tier": 85,
+        "aliases": [
+          "tobey prinz",
+          "pratt beach",
+          "pratt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lane Beach",
+        "tier": 100,
+        "aliases": [
+          "lane",
+          "thorndale beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hartigan Beach",
+        "tier": 100,
+        "aliases": [
+          "hartigan",
+          "albion beach",
+          "albion"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "North Shore Beach",
+        "tier": 100,
+        "aliases": [
+          "north shore"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Helen Doria Beach",
+        "tier": 100,
+        "aliases": [
+          "helen doria",
+          "columbia beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marion Mahony Griffin Beach",
+        "tier": 100,
+        "aliases": [
+          "jarvis beach",
+          "marion mahony griffin",
+          "mahony griffin",
+          "griffin beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fargo Beach",
+        "tier": 100,
+        "aliases": [
+          "fargo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Howard Beach",
+        "tier": 100,
+        "aliases": [
+          "howard"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Juneway Beach",
+        "tier": 100,
+        "aliases": [
+          "juneway",
+          "juneway terrace",
+          "juneway terrace beach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Arthur Ashe Beach",
+        "tier": 100,
+        "aliases": [
+          "ashe beach",
+          "arthur ashe",
+          "ashe"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "49th Street Beach",
+        "tier": 100,
+        "aliases": [
+          "49th",
+          "49th st beach",
+          "49"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Berger Park Beach",
+        "tier": 100,
+        "aliases": [
+          "berger park",
+          "berger beach",
+          "berger"
+        ],
+        "src": [
+          2
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-bulls-champions",
+    "category": "chicago",
+    "prompt": "Name a player from one of the Bulls' title teams",
+    "hint": "1991, 92, 93, 96, 97 and 98.",
+    "rule": "Anyone who played at least one game for the Bulls in one of the six championship seasons (1990-91, 1991-92, 1992-93, 1995-96, 1996-97, 1997-98), per Basketball-Reference, even if traded or waived before the title. Coaches do not count.",
+    "sources": [
+      {
+        "url": "https://www.basketball-reference.com/teams/CHI/1991.html",
+        "title": "1990-91 Chicago Bulls roster (Basketball-Reference)"
+      },
+      {
+        "url": "https://www.basketball-reference.com/teams/CHI/1992.html",
+        "title": "1991-92 Chicago Bulls roster (Basketball-Reference)"
+      },
+      {
+        "url": "https://www.basketball-reference.com/teams/CHI/1993.html",
+        "title": "1992-93 Chicago Bulls roster (Basketball-Reference)"
+      },
+      {
+        "url": "https://www.basketball-reference.com/teams/CHI/1996.html",
+        "title": "1995-96 Chicago Bulls roster (Basketball-Reference)"
+      },
+      {
+        "url": "https://www.basketball-reference.com/teams/CHI/1997.html",
+        "title": "1996-97 Chicago Bulls roster (Basketball-Reference)"
+      },
+      {
+        "url": "https://www.basketball-reference.com/teams/CHI/1998.html",
+        "title": "1997-98 Chicago Bulls roster (Basketball-Reference)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Chicago_Bulls_season",
+        "title": "1990-91 Chicago Bulls season (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Chicago_Bulls_season",
+        "title": "1995-96 Chicago Bulls season (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Chicago_Bulls_season",
+        "title": "1996-97 Chicago Bulls season (Wikipedia)"
+      },
+      {
+        "url": "https://www.nba.com/news/history-finals-moments-john-paxson-3-pointer-1993",
+        "title": "John Paxson's 3-pointer (NBA.com)"
+      },
+      {
+        "url": "https://www.nba.com/news/history-finals-moments-steve-kerr-jumper-1997",
+        "title": "Steve Kerr's jumper (NBA.com)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Michael Jordan",
+        "tier": 10,
+        "aliases": [
+          "jordan",
+          "mj",
+          "air jordan"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "He and Pippen are the only two on all six rosters."
+      },
+      {
+        "a": "Scottie Pippen",
+        "tier": 10,
+        "aliases": [
+          "pippen",
+          "scotty pippen",
+          "scottie"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Dennis Rodman",
+        "tier": 10,
+        "aliases": [
+          "rodman",
+          "the worm",
+          "worm"
+        ],
+        "src": [
+          3,
+          4,
+          5,
+          7
+        ],
+        "note": "Came over from the San Antonio Spurs before the 72-win season."
+      },
+      {
+        "a": "Steve Kerr",
+        "tier": 30,
+        "aliases": [
+          "kerr"
+        ],
+        "src": [
+          3,
+          4,
+          5,
+          10
+        ],
+        "note": "Hit the shot that won the 1997 title in Game 6."
+      },
+      {
+        "a": "Toni Kukoc",
+        "tier": 30,
+        "aliases": [
+          "kukoc",
+          "kukoč",
+          "tony kukoc",
+          "toni kukoč"
+        ],
+        "src": [
+          3,
+          4,
+          5,
+          7
+        ],
+        "note": "Sixth Man of the Year in 1996."
+      },
+      {
+        "a": "Horace Grant",
+        "tier": 30,
+        "aliases": [
+          "grant",
+          "horace"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Ron Harper",
+        "tier": 60,
+        "aliases": [
+          "harper"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Luc Longley",
+        "tier": 60,
+        "aliases": [
+          "longley",
+          "luke longley",
+          "luc"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "John Paxson",
+        "tier": 60,
+        "aliases": [
+          "paxson",
+          "pax",
+          "paxon"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          9
+        ],
+        "note": "His 3-pointer with 3.9 seconds left won the 1993 title."
+      },
+      {
+        "a": "B.J. Armstrong",
+        "tier": 60,
+        "aliases": [
+          "bj armstrong",
+          "armstrong",
+          "bj"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Bill Cartwright",
+        "tier": 60,
+        "aliases": [
+          "cartwright"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Bill Wennington",
+        "tier": 85,
+        "aliases": [
+          "wennington",
+          "winnington"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Will Perdue",
+        "tier": 85,
+        "aliases": [
+          "perdue",
+          "purdue",
+          "will purdue"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Stacey King",
+        "tier": 85,
+        "aliases": [
+          "stacy king",
+          "king"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Craig Hodges",
+        "tier": 85,
+        "aliases": [
+          "hodges"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jud Buechler",
+        "tier": 85,
+        "aliases": [
+          "buechler",
+          "judd buechler",
+          "beuchler"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Randy Brown",
+        "tier": 85,
+        "aliases": [
+          "brown"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Robert Parish",
+        "tier": 85,
+        "aliases": [
+          "parish",
+          "the chief",
+          "parrish"
+        ],
+        "src": [
+          4,
+          8
+        ],
+        "note": "Signed at 43, with three Celtics titles already."
+      },
+      {
+        "a": "John Salley",
+        "tier": 85,
+        "aliases": [
+          "salley",
+          "sally"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Scott Burrell",
+        "tier": 85,
+        "aliases": [
+          "burrell"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Bison Dele (Brian Williams)",
+        "tier": 100,
+        "aliases": [
+          "brian williams",
+          "bison dele",
+          "dele"
+        ],
+        "src": [
+          4,
+          8
+        ],
+        "note": "Played here as Brian Williams, for nine regular season games."
+      },
+      {
+        "a": "Scott Williams",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Cliff Levingston",
+        "tier": 100,
+        "aliases": [
+          "levingston",
+          "livingston"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dickey Simpkins",
+        "tier": 100,
+        "aliases": [
+          "simpkins",
+          "dickie simpkins"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Jason Caffey",
+        "tier": 100,
+        "aliases": [
+          "caffey"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "James Edwards",
+        "tier": 100,
+        "aliases": [
+          "edwards",
+          "buddha edwards"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Jack Haley",
+        "tier": 100,
+        "aliases": [
+          "haley"
+        ],
+        "src": [
+          3,
+          7
+        ],
+        "note": "Played one game in the 72-win season."
+      },
+      {
+        "a": "Joe Kleine",
+        "tier": 100,
+        "aliases": [
+          "kleine"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Rusty LaRue",
+        "tier": 100,
+        "aliases": [
+          "larue",
+          "la rue"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Keith Booth",
+        "tier": 100,
+        "aliases": [
+          "booth"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "David Vaughn",
+        "tier": 100,
+        "aliases": [
+          "vaughn"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Matt Steigenga",
+        "tier": 100,
+        "aliases": [
+          "steigenga"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Played two regular season games in 1996-97."
+      },
+      {
+        "a": "Dennis Hopson",
+        "tier": 100,
+        "aliases": [
+          "hopson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bob Hansen",
+        "tier": 100,
+        "aliases": [
+          "hansen",
+          "bobby hansen"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chuck Nevitt",
+        "tier": 100,
+        "aliases": [
+          "nevitt"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Mark Randall",
+        "tier": 100,
+        "aliases": [
+          "randall"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Rory Sparrow",
+        "tier": 100,
+        "aliases": [
+          "sparrow"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Darrell Walker",
+        "tier": 100,
+        "aliases": [
+          "walker"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Trent Tucker",
+        "tier": 100,
+        "aliases": [
+          "tucker"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Rodney McCray",
+        "tier": 100,
+        "aliases": [
+          "mccray"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Corey Williams",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Ed Nealy",
+        "tier": 100,
+        "aliases": [
+          "nealy"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Jo Jo English",
+        "tier": 100,
+        "aliases": [
+          "jojo english",
+          "english"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Joe Courtney",
+        "tier": 100,
+        "aliases": [
+          "courtney"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Ricky Blanton",
+        "tier": 100,
+        "aliases": [
+          "blanton"
+        ],
+        "src": [
+          2
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-retired-numbers",
+    "category": "chicago",
+    "prompt": "Name an athlete whose number a Chicago team has retired",
+    "hint": "Bears, Bulls, Cubs, Sox, Hawks or Sky.",
+    "rule": "A person whose number is retired by the Bears, Bulls, Cubs, White Sox, Blackhawks or Sky, including numbers retired league-wide (Jackie Robinson, Wayne Gretzky, Bill Russell). Fire, Stars and minor league teams do not count.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_NFL_retired_numbers",
+        "title": "NFL retired numbers (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_NBA_retired_numbers",
+        "title": "NBA retired numbers (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Hockey_League_retired_numbers",
+        "title": "NHL retired numbers (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_retired_numbers",
+        "title": "MLB retired numbers (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Sky",
+        "title": "Chicago Sky (Wikipedia)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Michael Jordan",
+        "tier": 10,
+        "aliases": [
+          "jordan",
+          "mj",
+          "23"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Bulls, 23."
+      },
+      {
+        "a": "Walter Payton",
+        "tier": 10,
+        "aliases": [
+          "payton",
+          "sweetness",
+          "34"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 34."
+      },
+      {
+        "a": "Scottie Pippen",
+        "tier": 10,
+        "aliases": [
+          "pippen",
+          "scotty pippen",
+          "33"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Bulls, 33."
+      },
+      {
+        "a": "Derrick Rose",
+        "tier": 30,
+        "aliases": [
+          "rose",
+          "d rose",
+          "drose"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Retired January 2026. Benny the Bull gave up the number 1 for him."
+      },
+      {
+        "a": "Ernie Banks",
+        "tier": 30,
+        "aliases": [
+          "banks",
+          "mr cub"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Cubs, 14."
+      },
+      {
+        "a": "Mike Ditka",
+        "tier": 30,
+        "aliases": [
+          "ditka",
+          "da coach",
+          "89"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 89."
+      },
+      {
+        "a": "Dick Butkus",
+        "tier": 30,
+        "aliases": [
+          "butkus",
+          "51"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 51."
+      },
+      {
+        "a": "Jackie Robinson",
+        "tier": 60,
+        "aliases": [
+          "robinson",
+          "42"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Every team in baseball retired 42."
+      },
+      {
+        "a": "Frank Thomas",
+        "tier": 60,
+        "aliases": [
+          "thomas",
+          "big hurt",
+          "the big hurt"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 35."
+      },
+      {
+        "a": "Ryne Sandberg",
+        "tier": 60,
+        "aliases": [
+          "sandberg",
+          "ryno"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Cubs, 23."
+      },
+      {
+        "a": "Gale Sayers",
+        "tier": 60,
+        "aliases": [
+          "sayers",
+          "40"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 40."
+      },
+      {
+        "a": "Candace Parker",
+        "tier": 60,
+        "aliases": [
+          "parker"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Sky, 3."
+      },
+      {
+        "a": "Stan Mikita",
+        "tier": 60,
+        "aliases": [
+          "mikita",
+          "21"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Blackhawks, 21."
+      },
+      {
+        "a": "Bobby Hull",
+        "tier": 60,
+        "aliases": [
+          "hull"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Blackhawks, 9."
+      },
+      {
+        "a": "Paul Konerko",
+        "tier": 60,
+        "aliases": [
+          "konerko",
+          "paulie"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 14."
+      },
+      {
+        "a": "Mark Buehrle",
+        "tier": 60,
+        "aliases": [
+          "buehrle"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 56."
+      },
+      {
+        "a": "George Halas",
+        "tier": 60,
+        "aliases": [
+          "halas",
+          "papa bear",
+          "papa bear halas"
+        ],
+        "src": [
+          0
+        ],
+        "note": "He owned the team too."
+      },
+      {
+        "a": "Greg Maddux",
+        "tier": 60,
+        "aliases": [
+          "maddux"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Shares 31 with Ferguson Jenkins."
+      },
+      {
+        "a": "Ozzie Guillen",
+        "tier": 60,
+        "aliases": [
+          "guillen",
+          "ozzie"
+        ],
+        "src": [
+          3
+        ],
+        "note": "His 13 went up in August 2026."
+      },
+      {
+        "a": "Ron Santo",
+        "tier": 60,
+        "aliases": [
+          "santo"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Cubs, 10."
+      },
+      {
+        "a": "Marian Hossa",
+        "tier": 60,
+        "aliases": [
+          "hossa",
+          "81"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Blackhawks, 81."
+      },
+      {
+        "a": "Wayne Gretzky",
+        "tier": 85,
+        "aliases": [
+          "gretzky",
+          "99"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Never a Blackhawk. The whole league retired 99."
+      },
+      {
+        "a": "Bill Russell",
+        "tier": 85,
+        "aliases": [
+          "russell",
+          "6"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Never a Bull. The whole league retired 6."
+      },
+      {
+        "a": "Billy Williams",
+        "tier": 85,
+        "aliases": [
+          "williams",
+          "26"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Cubs, 26."
+      },
+      {
+        "a": "Ferguson Jenkins",
+        "tier": 85,
+        "aliases": [
+          "jenkins",
+          "fergie",
+          "fergie jenkins"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Shares 31 with Greg Maddux."
+      },
+      {
+        "a": "Chris Chelios",
+        "tier": 85,
+        "aliases": [
+          "chelios"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Blackhawks, 7."
+      },
+      {
+        "a": "Denis Savard",
+        "tier": 85,
+        "aliases": [
+          "savard"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Blackhawks, 18."
+      },
+      {
+        "a": "Tony Esposito",
+        "tier": 85,
+        "aliases": [
+          "esposito",
+          "tony o"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Blackhawks, 35."
+      },
+      {
+        "a": "Carlton Fisk",
+        "tier": 85,
+        "aliases": [
+          "fisk",
+          "pudge"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 72."
+      },
+      {
+        "a": "Harold Baines",
+        "tier": 85,
+        "aliases": [
+          "baines"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 3."
+      },
+      {
+        "a": "Luis Aparicio",
+        "tier": 85,
+        "aliases": [
+          "aparicio"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 11."
+      },
+      {
+        "a": "Minnie Minoso",
+        "tier": 85,
+        "aliases": [
+          "minoso",
+          "minnie miñoso"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 9."
+      },
+      {
+        "a": "Jerry Sloan",
+        "tier": 85,
+        "aliases": [
+          "sloan"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Bulls, 4."
+      },
+      {
+        "a": "Red Grange",
+        "tier": 85,
+        "aliases": [
+          "grange",
+          "galloping ghost",
+          "77"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 77."
+      },
+      {
+        "a": "Brian Piccolo",
+        "tier": 85,
+        "aliases": [
+          "piccolo",
+          "41"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 41."
+      },
+      {
+        "a": "Allie Quigley",
+        "tier": 85,
+        "aliases": [
+          "quigley"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Sky, 14."
+      },
+      {
+        "a": "Sid Luckman",
+        "tier": 85,
+        "aliases": [
+          "luckman"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 42."
+      },
+      {
+        "a": "Nellie Fox",
+        "tier": 100,
+        "aliases": [
+          "fox"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 2."
+      },
+      {
+        "a": "Luke Appling",
+        "tier": 100,
+        "aliases": [
+          "appling"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 4."
+      },
+      {
+        "a": "Ted Lyons",
+        "tier": 100,
+        "aliases": [
+          "lyons"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 16."
+      },
+      {
+        "a": "Billy Pierce",
+        "tier": 100,
+        "aliases": [
+          "pierce"
+        ],
+        "src": [
+          3
+        ],
+        "note": "White Sox, 19."
+      },
+      {
+        "a": "Bob Love",
+        "tier": 100,
+        "aliases": [
+          "love"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Bulls, 10."
+      },
+      {
+        "a": "Glenn Hall",
+        "tier": 100,
+        "aliases": [
+          "hall"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Blackhawks, 1."
+      },
+      {
+        "a": "Pierre Pilote",
+        "tier": 100,
+        "aliases": [
+          "pilote"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Shares number 3 with Keith Magnuson."
+      },
+      {
+        "a": "Keith Magnuson",
+        "tier": 100,
+        "aliases": [
+          "magnuson"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Shares number 3 with Pierre Pilote."
+      },
+      {
+        "a": "Bronko Nagurski",
+        "tier": 100,
+        "aliases": [
+          "nagurski"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 3."
+      },
+      {
+        "a": "George McAfee",
+        "tier": 100,
+        "aliases": [
+          "mcafee"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 5."
+      },
+      {
+        "a": "Willie Galimore",
+        "tier": 100,
+        "aliases": [
+          "galimore",
+          "28"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 28."
+      },
+      {
+        "a": "Bill Hewitt",
+        "tier": 100,
+        "aliases": [
+          "hewitt"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 56."
+      },
+      {
+        "a": "Bill George",
+        "tier": 100,
+        "aliases": [
+          "george",
+          "61"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 61."
+      },
+      {
+        "a": "Bulldog Turner",
+        "tier": 100,
+        "aliases": [
+          "turner",
+          "clyde turner",
+          "clyde bulldog turner",
+          "66"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bears, 66."
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-colleges",
+    "category": "chicago",
+    "prompt": "Name another college or university in Chicago",
+    "hint": "In the city itself, not the suburbs. Open in 2026.",
+    "rule": "A degree-granting college, university or seminary, other than UChicago, that federal IPEDS data (2024) lists as active in the city of Chicago or that Wikipedia or the college's own site lists as having a campus there, and that still had students in 2026. Hair, massage and trade schools without degrees do not count. City Colleges of Chicago also counts as the system.",
+    "sources": [
+      {
+        "url": "https://educationdata.urban.org/api/v1/college-university/ipeds/directory/2024/?fips=17",
+        "title": "IPEDS college directory 2024, Illinois (Urban Institute)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Chicago",
+        "title": "Colleges and universities in Chicago (Wikipedia)"
+      },
+      {
+        "url": "https://usa.sae.edu/campuses/chicago",
+        "title": "SAE Chicago campus"
+      },
+      {
+        "url": "https://our.dom.edu/university-news/excited-and-full-hope-dominican-university-opens-new-chicago-campus-pilsen",
+        "title": "Pilsen campus (Dominican University)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "DePaul University",
+        "tier": 10,
+        "aliases": [
+          "depaul",
+          "de paul",
+          "depaul law"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Loyola University Chicago",
+        "tier": 10,
+        "aliases": [
+          "loyola",
+          "luc",
+          "loyola chicago",
+          "loyola law",
+          "arrupe",
+          "arrupe college"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "University of Illinois Chicago",
+        "tier": 10,
+        "aliases": [
+          "uic",
+          "u of i chicago",
+          "illinois chicago",
+          "university of illinois at chicago",
+          "john marshall",
+          "john marshall law school",
+          "uic law",
+          "uic law school"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Northwestern University",
+        "tier": 30,
+        "aliases": [
+          "northwestern",
+          "nu",
+          "northwestern chicago",
+          "kellogg",
+          "feinberg",
+          "pritzker",
+          "northwestern law school",
+          "northwestern medical school",
+          "pritzker law"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Mostly Evanston, but its Chicago campus gets it on the list."
+      },
+      {
+        "a": "Illinois Institute of Technology",
+        "tier": 30,
+        "aliases": [
+          "iit",
+          "illinois tech",
+          "chicago kent",
+          "kent",
+          "chicago kent college of law"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Columbia College Chicago",
+        "tier": 30,
+        "aliases": [
+          "columbia",
+          "columbia college"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "School of the Art Institute of Chicago",
+        "tier": 30,
+        "aliases": [
+          "saic",
+          "art institute",
+          "school of the art institute"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Roosevelt University",
+        "tier": 60,
+        "aliases": [
+          "roosevelt",
+          "chicago college of performing arts",
+          "ccpa"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago State University",
+        "tier": 60,
+        "aliases": [
+          "chicago state",
+          "csu"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Northeastern Illinois University",
+        "tier": 60,
+        "aliases": [
+          "neiu",
+          "northeastern",
+          "northeastern illinois"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rush University",
+        "tier": 60,
+        "aliases": [
+          "rush",
+          "rush medical college"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harold Washington College",
+        "tier": 60,
+        "aliases": [
+          "harold washington",
+          "hwc"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Malcolm X College",
+        "tier": 60,
+        "aliases": [
+          "malcolm x"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Moody Bible Institute",
+        "tier": 60,
+        "aliases": [
+          "moody",
+          "moody bible"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kennedy-King College",
+        "tier": 60,
+        "aliases": [
+          "kennedy king"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "North Park University",
+        "tier": 60,
+        "aliases": [
+          "north park"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Truman College",
+        "tier": 85,
+        "aliases": [
+          "truman",
+          "harry s truman college",
+          "harry truman",
+          "harry truman college",
+          "harry s truman"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Wilbur Wright College",
+        "tier": 85,
+        "aliases": [
+          "wright",
+          "wright college",
+          "wilbur wright"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Olive-Harvey College",
+        "tier": 85,
+        "aliases": [
+          "olive harvey"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Richard J. Daley College",
+        "tier": 85,
+        "aliases": [
+          "daley college",
+          "daley"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Saint Xavier University",
+        "tier": 85,
+        "aliases": [
+          "st xavier",
+          "saint xavier",
+          "sxu",
+          "st xavier university"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "National Louis University",
+        "tier": 85,
+        "aliases": [
+          "national louis",
+          "nlu",
+          "kendall",
+          "kendall college"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lutheran School of Theology at Chicago",
+        "tier": 85,
+        "aliases": [
+          "lstc",
+          "lutheran school of theology",
+          "lutheran seminary"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Theological Seminary",
+        "tier": 85,
+        "aliases": [
+          "cts"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Toyota Technological Institute at Chicago",
+        "tier": 85,
+        "aliases": [
+          "ttic",
+          "toyota tech",
+          "toyota technological institute"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Chicago School",
+        "tier": 85,
+        "aliases": [
+          "chicago school of professional psychology",
+          "tcsp"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Catholic Theological Union",
+        "tier": 85,
+        "aliases": [
+          "ctu"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "McCormick Theological Seminary",
+        "tier": 85,
+        "aliases": [
+          "mccormick"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Adler University",
+        "tier": 85,
+        "aliases": [
+          "adler"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Erikson Institute",
+        "tier": 85,
+        "aliases": [
+          "erikson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "East-West University",
+        "tier": 100,
+        "aliases": [
+          "east west"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "St. Augustine College",
+        "tier": 100,
+        "aliases": [
+          "st augustine",
+          "saint augustine",
+          "st augustine college at lewis university",
+          "lewis university",
+          "lewis"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "American Islamic College",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bexley Seabury",
+        "tier": 100,
+        "aliases": [
+          "bexley hall seabury western",
+          "seabury western",
+          "bexley hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Meadville Lombard Theological School",
+        "tier": 100,
+        "aliases": [
+          "meadville",
+          "meadville lombard"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Illinois College of Optometry",
+        "tier": 100,
+        "aliases": [
+          "ico",
+          "optometry school"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "VanderCook College of Music",
+        "tier": 100,
+        "aliases": [
+          "vandercook"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Spertus",
+        "tier": 100,
+        "aliases": [
+          "spertus college",
+          "spertus institute"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Institute for Clinical Social Work",
+        "tier": 100,
+        "aliases": [
+          "icsw"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Telshe Yeshiva",
+        "tier": 100,
+        "aliases": [
+          "telshe"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pacific College of Health and Science",
+        "tier": 100,
+        "aliases": [
+          "pacific college"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chamberlain University",
+        "tier": 100,
+        "aliases": [
+          "chamberlain"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Generations College",
+        "tier": 100,
+        "aliases": [
+          "macormac",
+          "generations",
+          "maccormac",
+          "maccormac college",
+          "macormac college"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Midwestern Career College",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Taylor Business Institute",
+        "tier": 100,
+        "aliases": [
+          "taylor"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "City Colleges of Chicago",
+        "tier": 60,
+        "aliases": [
+          "city colleges",
+          "ccc",
+          "city college"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "SAE Institute Chicago",
+        "tier": 100,
+        "aliases": [
+          "sae",
+          "sae institute"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "DeVry University",
+        "tier": 85,
+        "aliases": [
+          "devry",
+          "de vry"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Dominican University",
+        "tier": 100,
+        "aliases": [
+          "dominican"
+        ],
+        "note": "Mostly River Forest, but it opened a Pilsen campus in 2024.",
+        "src": [
+          3
+        ]
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-hot-dog",
+    "category": "chicago",
+    "prompt": "Name something on a Chicago-style hot dog",
+    "hint": "There are nine things. Ketchup isn't one.",
+    "rule": "One of the nine parts of the standard Chicago-style hot dog: the all-beef frankfurter, the poppy seed bun and the seven toppings. Optional extras such as cucumber, lettuce, cheese or ketchup do not count.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago-style_hot_dog",
+        "title": "Chicago-style hot dog (Wikipedia)"
+      },
+      {
+        "url": "https://www.americastestkitchen.com/recipes/15791-chicago-style-hot-dogs",
+        "title": "Chicago-style hot dogs (America's Test Kitchen)"
+      },
+      {
+        "url": "https://www.fox32chicago.com/news/inside-vienna-beef-chicago-icon-windy-city-hot-dog-tradition",
+        "title": "Inside Vienna Beef (FOX 32 Chicago)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Yellow mustard",
+        "tier": 10,
+        "aliases": [
+          "mustard"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Pickle spear",
+        "tier": 10,
+        "aliases": [
+          "pickle",
+          "dill pickle",
+          "pickles",
+          "dill pickle spear",
+          "kosher dill"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Relish",
+        "tier": 30,
+        "aliases": [
+          "neon relish",
+          "green relish",
+          "neon green relish",
+          "sweet relish",
+          "sweet pickle relish"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "America's Test Kitchen fakes the neon green with a drop of blue food coloring."
+      },
+      {
+        "a": "Tomato",
+        "tier": 30,
+        "aliases": [
+          "tomatoes",
+          "tomato slices",
+          "tomato wedges"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Onion",
+        "tier": 30,
+        "aliases": [
+          "onions",
+          "white onion",
+          "chopped onion",
+          "diced onion",
+          "chopped onions"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Sport peppers",
+        "tier": 60,
+        "aliases": [
+          "peppers",
+          "sport pepper",
+          "pepper",
+          "pickled peppers",
+          "hot peppers"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Celery salt",
+        "tier": 60,
+        "aliases": [
+          "celery",
+          "salt"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Poppy seed bun",
+        "tier": 85,
+        "aliases": [
+          "bun",
+          "poppy seeds",
+          "poppyseed bun",
+          "poppy seed",
+          "poppyseeds",
+          "bread",
+          "hot dog bun",
+          "hotdog bun",
+          "buns",
+          "steamed bun",
+          "seeded bun",
+          "poppy seed buns"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "The hot dog itself",
+        "tier": 100,
+        "aliases": [
+          "hot dog",
+          "frankfurter",
+          "all beef frank",
+          "beef frank",
+          "all beef hot dog",
+          "vienna beef",
+          "sausage",
+          "frank",
+          "wiener",
+          "beef",
+          "the hot dog",
+          "all beef",
+          "vienna",
+          "vienna sausage",
+          "vienna beef hot dog",
+          "meat",
+          "dog",
+          "all beef sausage"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Most often a natural casing, all-beef Vienna Beef frank."
+      }
+    ],
+    "checked": "2026-12-21"
+  }
+]

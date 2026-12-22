@@ -1,0 +1,5551 @@
+[
+ {
+  "id": "hydepark-53rd-street-food",
+  "category": "hydepark",
+  "prompt": "Name a place to eat or drink on 53rd Street",
+  "hint": "Harper Court and side streets count. Open in 2026.",
+  "rule": "A restaurant, bar, cafe, bakery or treat shop on East 53rd Street in Hyde Park, or on a cross street between 5200 and 5399 (this covers Harper Court), that was open at any time in 2026. Grocery, convenience, drug and big-box stores do not count.",
+  "sources": [
+   {
+    "url": "https://data.cityofchicago.org/resource/r5kz-chrr.json?$limit=5000&$select=doing_business_as_name,address,business_activity,date_issued,expiration_date&$where=zip_code%3D%2760615%27%20AND%20expiration_date%3E%272026-01-01%27",
+    "title": "City of Chicago business licenses, 60615"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$limit=5000&$select=dba_name,address,inspection_date,results&$where=zip%3D%2760615%27%20AND%20inspection_date%3E%272025-12-31%27",
+    "title": "City of Chicago food inspections 2026, 60615"
+   },
+   {
+    "url": "https://stephanieturnerchicago.com/blog/53rd-street-traded-its-music-venue-for-a-steakhouse-the-bigger-story-is-what-filled-in-around-it",
+    "title": "What Hyde Park actually changed in 2026 (Stephanie Turner)"
+   },
+   {
+    "url": "https://whatnow.com/chicago/restaurants/a-beloved-jamaican-restaurant-in-hyde-park-bids-farewell-after-19-years/",
+    "title": "Ja' Grill Hyde Park closes (What Now Chicago)"
+   },
+   {
+    "url": "https://www.hpherald.com/evening_digest/sit-down-caf-and-sushi-bar-closes-after-18-years/article_e3495f7d-2404-4cbb-951a-6e0920bb835f.html",
+    "title": "Sit Down Cafe and Sushi Bar closes after 18 years (Hyde Park Herald)"
+   },
+   {
+    "url": "https://vergiseiland.com/blog/hyde-parks-restaurant-scene-isnt-riding-the-obama-centers-coattails-its-the-reason-the-center-sends-visitors-here",
+    "title": "Hyde Park restaurant scene, summer 2026"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Valois",
+    "tier": 10,
+    "aliases": [
+     "valois restaurant",
+     "valoi",
+     "valwa",
+     "see your food",
+     "valois cafeteria"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chipotle",
+    "tier": 10,
+    "aliases": [
+     "chipotle mexican grill",
+     "chipolte"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chick-fil-A",
+    "tier": 10,
+    "aliases": [
+     "chick fil a",
+     "chickfila",
+     "chik fil a",
+     "cfa",
+     "chick fila"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Opened at 1512 E. 53rd in December 2025."
+   },
+   {
+    "a": "Harold's Chicken Shack",
+    "tier": 30,
+    "aliases": [
+     "harolds",
+     "harolds chicken",
+     "harolds #14",
+     "harolds 14"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "This one is Harold's #14."
+   },
+   {
+    "a": "Nando's",
+    "tier": 30,
+    "aliases": [
+     "nandos",
+     "nandos peri peri",
+     "peri peri"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Roti",
+    "tier": 30,
+    "aliases": [
+     "roti modern mediterranean",
+     "roti mediterranean"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Strings Ramen",
+    "tier": 30,
+    "aliases": [
+     "strings",
+     "string ramen",
+     "ramen"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Five Guys",
+    "tier": 30,
+    "aliases": [
+     "5 guys",
+     "five guys burgers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sweetgreen",
+    "tier": 30,
+    "aliases": [
+     "sweet green",
+     "sweetgreens"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Virtue",
+    "tier": 60,
+    "aliases": [
+     "virtue restaurant"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "Its chef, Erick Williams, won the 2022 James Beard Award for the Great Lakes."
+   },
+   {
+    "a": "Small Cheval",
+    "tier": 60,
+    "aliases": [
+     "cheval",
+     "small cheval burger"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Philz Coffee",
+    "tier": 60,
+    "aliases": [
+     "philz",
+     "phils coffee",
+     "philz coffee hyde park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Starbucks",
+    "tier": 60,
+    "aliases": [
+     "starbucks 53rd",
+     "sbux"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rajun Cajun",
+    "tier": 60,
+    "aliases": [
+     "rajun",
+     "ragin cajun",
+     "raj"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Taco Bell",
+    "tier": 60,
+    "aliases": [
+     "tbell",
+     "t bell",
+     "taco bell cantina"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dunkin'",
+    "tier": 60,
+    "aliases": [
+     "dunkin",
+     "dunkin donuts",
+     "dunks"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Subway",
+    "tier": 60,
+    "aliases": [
+     "subway 53rd"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "McDonald's",
+    "tier": 60,
+    "aliases": [
+     "mcdonalds",
+     "mcds",
+     "mickey ds",
+     "maccas"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Promontory",
+    "tier": 60,
+    "aliases": [
+     "promontory"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Played its last song just after midnight on New Year's Eve."
+   },
+   {
+    "a": "Ja' Grill",
+    "tier": 60,
+    "aliases": [
+     "ja grill",
+     "jagrill",
+     "ja grill hyde park"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Closed November 2, 2026."
+   },
+   {
+    "a": "Sit Down Cafe and Sushi Bar",
+    "tier": 60,
+    "aliases": [
+     "sit down",
+     "the sit down",
+     "sit down cafe",
+     "sitdown",
+     "sit down sushi"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "Closed in November 2026 after 18 years."
+   },
+   {
+    "a": "Kilwins",
+    "tier": 60,
+    "aliases": [
+     "killwins",
+     "kilwins fudge",
+     "kilwins ice cream"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stan's Donuts",
+    "tier": 60,
+    "aliases": [
+     "stans",
+     "stans donuts and coffee",
+     "stans donuts & coffee"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Daisy's Po-Boy and Tavern",
+    "tier": 60,
+    "aliases": [
+     "daisys",
+     "daisys po boy",
+     "daisys poboy",
+     "daisy"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "Opened in 2022 by the chef behind Virtue."
+   },
+   {
+    "a": "Pizza Capri",
+    "tier": 60,
+    "aliases": [
+     "capri",
+     "capri pizza"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Garrett Popcorn",
+    "tier": 85,
+    "aliases": [
+     "garretts",
+     "garrett",
+     "garretts popcorn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "14 Parish",
+    "tier": 85,
+    "aliases": [
+     "fourteen parish",
+     "14th parish"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cantina Rosa",
+    "tier": 85,
+    "aliases": [
+     "cantina",
+     "rosa"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "a": "Cedars Mediterranean Kitchen",
+    "tier": 85,
+    "aliases": [
+     "cedars",
+     "cedars of lebanon",
+     "cedar",
+     "cedars mediterranean"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "5 Rabanitos",
+    "tier": 85,
+    "aliases": [
+     "cinco rabanitos",
+     "rabanitos",
+     "five rabanitos"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chant",
+    "tier": 85,
+    "aliases": [
+     "chant asian"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Wingstop",
+    "tier": 85,
+    "aliases": [
+     "wing stop"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Papa John's",
+    "tier": 85,
+    "aliases": [
+     "papa johns",
+     "papa johns pizza"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Baskin-Robbins",
+    "tier": 85,
+    "aliases": [
+     "baskin robbins",
+     "31 flavors",
+     "baskin"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Capital One Cafe",
+    "tier": 85,
+    "aliases": [
+     "capital one",
+     "cap one cafe",
+     "capital one café"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shinju Sushi",
+    "tier": 85,
+    "aliases": [
+     "shinju"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Litehouse Whole Food Grill",
+    "tier": 85,
+    "aliases": [
+     "litehouse",
+     "lighthouse",
+     "the lite",
+     "lite house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Giordano's",
+    "tier": 85,
+    "aliases": [
+     "giordanos",
+     "giordanos pizza"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jordyn's Soul Cafe",
+    "tier": 85,
+    "aliases": [
+     "jordyns",
+     "jordyn soul cafe",
+     "jordans soul cafe"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jerk Yard",
+    "tier": 85,
+    "aliases": [
+     "the jerk yard"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Eto'o",
+    "tier": 85,
+    "aliases": [
+     "etoo",
+     "etoo modern asian cuisine",
+     "etoo asian"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tacos El Pastor 53",
+    "tier": 85,
+    "aliases": [
+     "tacos el pastor",
+     "el pastor"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sip & Savor",
+    "tier": 85,
+    "aliases": [
+     "sip and savor",
+     "sip n savor"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mesler",
+    "tier": 85,
+    "aliases": [
+     "mesler kitchen",
+     "sophy",
+     "sophy hotel",
+     "mesler kitchen bar lounge"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bob's Pizza",
+    "tier": 85,
+    "aliases": [
+     "bobs",
+     "bobs pizza"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The pickle pie people left Harper Court in 2026."
+   },
+   {
+    "a": "Red Snapper",
+    "tier": 85,
+    "aliases": [
+     "red snapper fish"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nathan's Chicago Style",
+    "tier": 100,
+    "aliases": [
+     "nathans",
+     "taste of jamaica",
+     "nathans taste of jamaica"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mi Mi Dao",
+    "tier": 100,
+    "aliases": [
+     "mimi dao",
+     "mimidao"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nicky's Chinese Food",
+    "tier": 100,
+    "aliases": [
+     "nickys",
+     "nickys chinese"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cholie's Pizza",
+    "tier": 100,
+    "aliases": [
+     "cholies",
+     "cholies pizzeria",
+     "cholie"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Deep Purpl",
+    "tier": 100,
+    "aliases": [
+     "deep purple",
+     "deep purpl acai"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Strugglebeard Bakery",
+    "tier": 100,
+    "aliases": [
+     "strugglebeard",
+     "struggle beard"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fat Peach Bakeshop",
+    "tier": 100,
+    "aliases": [
+     "fat peach",
+     "fat peach bakery"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cafe 53",
+    "tier": 100,
+    "aliases": [
+     "cafe fifty three"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sweet Drip",
+    "tier": 100,
+    "aliases": [
+     "sweet drip dessert cafe"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fruve Xpress Juicery",
+    "tier": 100,
+    "aliases": [
+     "fruve",
+     "fruve express",
+     "fruve juice"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Can't Believe It's Not Meat",
+    "tier": 100,
+    "aliases": [
+     "cant believe its not meat",
+     "not meat",
+     "cbinm"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Its address is 1368 1/2 E. 53rd, half number included."
+   },
+   {
+    "a": "Hyatt Place bar",
+    "tier": 100,
+    "aliases": [
+     "hyatt place",
+     "hyatt",
+     "hyatt bar"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-55th-57th-food",
+  "category": "hydepark",
+  "prompt": "Name a restaurant, cafe or bar on 55th or 57th Street",
+  "hint": "Corner spots count. Open in 2026.",
+  "rule": "A place serving prepared food or drink with an address on East 55th or East 57th Street in Hyde Park, or in a building or shopping center at a corner of either street (Reynolds Club, Bartlett, Baker Dining Commons, Hyde Park Shopping Center), open at any time in 2026. Grocery and convenience stores and museum food courts do not count.",
+  "sources": [
+   {
+    "url": "https://data.cityofchicago.org/resource/r5kz-chrr.json?$limit=5000&$select=doing_business_as_name,address,business_activity,date_issued,expiration_date&$where=zip_code%3D%2760615%27%20AND%20expiration_date%3E%272026-01-01%27",
+    "title": "City of Chicago business licenses, 60615"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/r5kz-chrr.json?$limit=5000&$select=doing_business_as_name,address,business_activity,date_issued,expiration_date&$where=zip_code%3D%2760637%27%20AND%20expiration_date%3E%272026-01-01%27",
+    "title": "City of Chicago business licenses, 60637"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$limit=5000&$select=dba_name,address,inspection_date,results&$where=zip%3D%2760615%27%20AND%20inspection_date%3E%272025-12-31%27",
+    "title": "City of Chicago food inspections 2026, 60615"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$limit=5000&$select=dba_name,address,inspection_date,results&$where=zip%3D%2760637%27%20AND%20inspection_date%3E%272025-12-31%27",
+    "title": "City of Chicago food inspections 2026, 60637"
+   },
+   {
+    "url": "https://dining.uchicago.edu/locations-and-hours/hutchinson-commons",
+    "title": "Hutchinson Commons (UChicago Dining)"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/cafes/",
+    "title": "Student-run coffee shops (UChicago Student Centers)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Medici on 57th",
+    "tier": 10,
+    "aliases": [
+     "medici",
+     "the med",
+     "med",
+     "the medici",
+     "medicis"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Woodlawn Tap",
+    "tier": 10,
+    "aliases": [
+     "jimmys",
+     "jimmy's",
+     "the woodlawn tap",
+     "jimmys woodlawn tap"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Licensed at 1168-1172 E. 55th."
+   },
+   {
+    "a": "The Nile",
+    "tier": 30,
+    "aliases": [
+     "nile",
+     "nile restaurant",
+     "the nile restaurant"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Nella Pizza e Pasta",
+    "tier": 30,
+    "aliases": [
+     "nella",
+     "nellas",
+     "nella pizzeria",
+     "nella pizza"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Jimmy John's",
+    "tier": 30,
+    "aliases": [
+     "jimmy johns",
+     "jj",
+     "jjs",
+     "jimmy john"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Insomnia Cookies",
+    "tier": 30,
+    "aliases": [
+     "insomnia",
+     "insomnia cookie"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Starbucks",
+    "tier": 30,
+    "aliases": [
+     "starbucks 55th"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The 1174 E. 55th store was gone by the city's November 2026 inspection."
+   },
+   {
+    "a": "Seoul Taco",
+    "tier": 60,
+    "aliases": [
+     "seoul tacos",
+     "soul taco"
+    ],
+    "src": [
+     3,
+     1
+    ],
+    "note": "The city marked it out of business in October 2026."
+   },
+   {
+    "a": "Noodles Etc",
+    "tier": 60,
+    "aliases": [
+     "noodles",
+     "noodles etcetera",
+     "noodles etc."
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "The Snail",
+    "tier": 60,
+    "aliases": [
+     "snail",
+     "snail thai",
+     "the snail thai cuisine"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Thai 55",
+    "tier": 60,
+    "aliases": [
+     "visanu thai 55",
+     "55 thai",
+     "visanu"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Salonica",
+    "tier": 60,
+    "aliases": [
+     "salonicas",
+     "salonika",
+     "salonica restaurant"
+    ],
+    "src": [
+     3,
+     1
+    ]
+   },
+   {
+    "a": "Saucy Porka",
+    "tier": 60,
+    "aliases": [
+     "saucy pork",
+     "saucy porca",
+     "porka"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Ascione Bistro",
+    "tier": 60,
+    "aliases": [
+     "ascione",
+     "bistro ascione"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Te'amo Boba Bar",
+    "tier": 60,
+    "aliases": [
+     "te amo",
+     "teamo",
+     "teamo boba",
+     "te amo boba"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Medici Bakery",
+    "tier": 60,
+    "aliases": [
+     "med bakery",
+     "the med bakery"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Kikuya",
+    "tier": 60,
+    "aliases": [
+     "kikuya sushi",
+     "kikuya japanese"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Potbelly",
+    "tier": 60,
+    "aliases": [
+     "potbellys",
+     "pot belly",
+     "potbelly sandwich"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Ex Libris Cafe",
+    "tier": 60,
+    "aliases": [
+     "ex lib",
+     "exlib",
+     "ex libris",
+     "exlibris"
+    ],
+    "src": [
+     1,
+     5
+    ]
+   },
+   {
+    "a": "Bartlett Dining Commons",
+    "tier": 60,
+    "aliases": [
+     "bartlett",
+     "bart mart",
+     "bartmart"
+    ],
+    "src": [
+     3,
+     1
+    ]
+   },
+   {
+    "a": "Hutchinson Commons",
+    "tier": 60,
+    "aliases": [
+     "hutch",
+     "hutch commons",
+     "hutchinson"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Pret A Manger",
+    "tier": 60,
+    "aliases": [
+     "pret"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Subway",
+    "tier": 60,
+    "aliases": [
+     "subway 57th"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Seven Ten Social",
+    "tier": 85,
+    "aliases": [
+     "seven ten",
+     "710",
+     "7 10",
+     "seven ten bowling",
+     "seventen",
+     "seven ten lanes"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Roux",
+    "tier": 85,
+    "aliases": [
+     "roux diner",
+     "the roux"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "The Cove Lounge",
+    "tier": 85,
+    "aliases": [
+     "cove",
+     "the cove"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Jet's Pizza",
+    "tier": 85,
+    "aliases": [
+     "jets",
+     "jets pizza"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "TrueNorth Cafe",
+    "tier": 85,
+    "aliases": [
+     "true north",
+     "truenorth",
+     "true north cafe"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Huaraches",
+    "tier": 85,
+    "aliases": [
+     "huaraches hyde park",
+     "huarache"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Siam Thai",
+    "tier": 85,
+    "aliases": [
+     "siam",
+     "siam thai cuisine"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "La Boulangerie",
+    "tier": 85,
+    "aliases": [
+     "boulangerie",
+     "la boulangerie & co",
+     "la boulangerie and co"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Maravillas",
+    "tier": 85,
+    "aliases": [
+     "maravilla",
+     "maravillas mexican"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "B'Gabs Goodies",
+    "tier": 85,
+    "aliases": [
+     "bgabs",
+     "b gabs",
+     "bgabs goodies"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Hallowed Grounds",
+    "tier": 85,
+    "aliases": [
+     "hallowed"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Baker Dining Commons",
+    "tier": 85,
+    "aliases": [
+     "baker",
+     "campus north",
+     "campus north dining"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Mahari",
+    "tier": 85,
+    "aliases": [
+     "mahari restaurant"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Poke Poke",
+    "tier": 85,
+    "aliases": [
+     "poke",
+     "pokepoke"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Passed its opening city inspection on December 17, 2026."
+   },
+   {
+    "a": "Morry's Deli",
+    "tier": 85,
+    "aliases": [
+     "morrys",
+     "morrys",
+     "morries deli"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Night Heron",
+    "tier": 100,
+    "aliases": [
+     "the night heron"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Sundrip",
+    "tier": 100,
+    "aliases": [
+     "sun drip"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Unbeatable Eatables",
+    "tier": 100,
+    "aliases": [
+     "unbeatable",
+     "unbeatables"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "The Quadrangle Club",
+    "tier": 100,
+    "aliases": [
+     "quad club",
+     "quadrangle"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Barnes & Noble Cafe",
+    "tier": 100,
+    "aliases": [
+     "barnes and noble",
+     "barnes & noble",
+     "b&n cafe"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Gordon Cafe",
+    "tier": 100,
+    "aliases": [
+     "gcis cafe",
+     "cis cafe",
+     "gcis",
+     "gordon"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-coffee-shops",
+  "category": "hydepark",
+  "prompt": "Name a coffee shop in or around Hyde Park",
+  "hint": "On campus or off. Open in 2026.",
+  "rule": "A coffee shop, or a cafe or bakery-cafe where coffee is a main product, in Hyde Park or on the blocks south of the Midway as far as 63rd Street, open at any time in 2026. One answer per chain.",
+  "sources": [
+   {
+    "url": "https://data.cityofchicago.org/resource/r5kz-chrr.json?$limit=5000&$select=doing_business_as_name,address,business_activity,date_issued,expiration_date&$where=zip_code%3D%2760615%27%20AND%20expiration_date%3E%272026-01-01%27",
+    "title": "City of Chicago business licenses, 60615"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/r5kz-chrr.json?$limit=5000&$select=doing_business_as_name,address,business_activity,date_issued,expiration_date&$where=zip_code%3D%2760637%27%20AND%20expiration_date%3E%272026-01-01%27",
+    "title": "City of Chicago business licenses, 60637"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$limit=5000&$select=dba_name,address,inspection_date,results&$where=zip%3D%2760615%27%20AND%20inspection_date%3E%272025-12-31%27",
+    "title": "City of Chicago food inspections 2026, 60615"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$limit=5000&$select=dba_name,address,inspection_date,results&$where=zip%3D%2760637%27%20AND%20inspection_date%3E%272025-12-31%27",
+    "title": "City of Chicago food inspections 2026, 60637"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/cafes/",
+    "title": "Student-run coffee shops (UChicago Student Centers)"
+   },
+   {
+    "url": "https://dining.uchicago.edu/locations-and-hours/academic-cafes",
+    "title": "Academic cafes (UChicago Dining)"
+   },
+   {
+    "url": "https://dining.uchicago.edu/locations-and-hours/specialty-coffee-shops",
+    "title": "Specialty coffee shops (UChicago Dining)"
+   },
+   {
+    "url": "https://college.uchicago.edu/news/campus-stories/convenient-caffeine-uchicagos-student-run-coffeehouses",
+    "title": "Convenient caffeine (UChicago College)"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/build-coffee-books-woodlawn-obama-presidential-center/",
+    "title": "BUILD Coffee and Books in Woodlawn (CBS Chicago)"
+   },
+   {
+    "url": "https://www.sipofhope.com/locations",
+    "title": "Sip of Hope locations"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/patients-visitors/visitor-information/dining-options",
+    "title": "Dining options (UChicago Medicine)"
+   },
+   {
+    "url": "https://www.obama.org/visit/dining/",
+    "title": "Food and dining (Obama Foundation)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Cobb Coffee Shop",
+    "tier": 10,
+    "aliases": [
+     "cobb",
+     "cobb cafe",
+     "cobb coffee"
+    ],
+    "src": [
+     4,
+     7
+    ],
+    "note": "The Student Centers page bills it as the cheapest coffee on campus."
+   },
+   {
+    "a": "Ex Libris",
+    "tier": 10,
+    "aliases": [
+     "ex lib",
+     "exlib",
+     "ex libris cafe",
+     "exlibris"
+    ],
+    "src": [
+     4,
+     7
+    ]
+   },
+   {
+    "a": "Starbucks",
+    "tier": 10,
+    "aliases": [
+     "sbux",
+     "starbs",
+     "saieh starbucks"
+    ],
+    "src": [
+     6,
+     0
+    ]
+   },
+   {
+    "a": "Hallowed Grounds",
+    "tier": 30,
+    "aliases": [
+     "hallowed",
+     "hg"
+    ],
+    "src": [
+     4,
+     7
+    ]
+   },
+   {
+    "a": "Harper Cafe",
+    "tier": 30,
+    "aliases": [
+     "harper",
+     "harper coffee"
+    ],
+    "src": [
+     4,
+     7
+    ]
+   },
+   {
+    "a": "Plein Air Cafe",
+    "tier": 30,
+    "aliases": [
+     "plein air",
+     "pleinair",
+     "plain air",
+     "plane air",
+     "plein aire"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Philz Coffee",
+    "tier": 30,
+    "aliases": [
+     "philz",
+     "phils",
+     "phils coffee"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dunkin'",
+    "tier": 30,
+    "aliases": [
+     "dunkin",
+     "dunkin donuts",
+     "dunks"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Grounds of Being",
+    "tier": 60,
+    "aliases": [
+     "div school coffee",
+     "divinity school coffee shop",
+     "gob",
+     "div school",
+     "divinity school",
+     "swift"
+    ],
+    "src": [
+     7,
+     3
+    ],
+    "note": "Nicknamed the place \"where god drinks coffee.\""
+   },
+   {
+    "a": "Pret A Manger",
+    "tier": 60,
+    "aliases": [
+     "pret"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Chicago French Press",
+    "tier": 60,
+    "aliases": [
+     "french press",
+     "bookstore cafe",
+     "bookstore",
+     "the french press"
+    ],
+    "src": [
+     6,
+     3
+    ]
+   },
+   {
+    "a": "Stan's Donuts & Coffee",
+    "tier": 60,
+    "aliases": [
+     "stans",
+     "stans donuts"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Sip & Savor",
+    "tier": 60,
+    "aliases": [
+     "sip and savor",
+     "sip n savor"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Build Coffee",
+    "tier": 60,
+    "aliases": [
+     "build",
+     "build coffee and books",
+     "build coffee & books"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Cafe Logan (The Hunt)",
+    "tier": 60,
+    "aliases": [
+     "logan",
+     "cafe logan",
+     "logan cafe",
+     "the hunt",
+     "hunt",
+     "logan center"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Capital One Cafe",
+    "tier": 60,
+    "aliases": [
+     "capital one",
+     "cap one",
+     "cap one cafe"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Peach's at Crerar",
+    "tier": 60,
+    "aliases": [
+     "peachs",
+     "peaches",
+     "crerar cafe",
+     "crerar",
+     "peachs cafe"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Medici Bakery",
+    "tier": 60,
+    "aliases": [
+     "medici",
+     "med bakery",
+     "the med"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Quantum Cafe",
+    "tier": 85,
+    "aliases": [
+     "quantum"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "TrueNorth Cafe",
+    "tier": 85,
+    "aliases": [
+     "true north",
+     "truenorth"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "La Boulangerie",
+    "tier": 85,
+    "aliases": [
+     "boulangerie"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Law School Cafe",
+    "tier": 85,
+    "aliases": [
+     "law cafe",
+     "law school"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Harris Cafe",
+    "tier": 85,
+    "aliases": [
+     "harris",
+     "harris keller cafe",
+     "keller cafe"
+    ],
+    "src": [
+     5,
+     3
+    ]
+   },
+   {
+    "a": "Tiffin Cafe",
+    "tier": 85,
+    "aliases": [
+     "tiffin",
+     "cheesies",
+     "ihouse cafe",
+     "i house cafe",
+     "cheesies at tiffin"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Panera Bread",
+    "tier": 85,
+    "aliases": [
+     "panera"
+    ],
+    "src": [
+     10,
+     3
+    ]
+   },
+   {
+    "a": "Barnes & Noble Cafe",
+    "tier": 85,
+    "aliases": [
+     "barnes and noble",
+     "b&n"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Booth cafe at Harper Center",
+    "tier": 85,
+    "aliases": [
+     "booth",
+     "gsb cafe",
+     "booth cafe",
+     "harper center",
+     "harper center cafe"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Robust Coffee Lounge",
+    "tier": 100,
+    "aliases": [
+     "robust",
+     "robust coffee"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Midway Cafe",
+    "tier": 100,
+    "aliases": [
+     "midway market",
+     "kabob it"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Press Cafe",
+    "tier": 100,
+    "aliases": [
+     "press building cafe"
+    ],
+    "src": [
+     5,
+     3
+    ]
+   },
+   {
+    "a": "Gordon Cafe",
+    "tier": 100,
+    "aliases": [
+     "gcis cafe",
+     "cis cafe",
+     "gcis",
+     "gordon"
+    ],
+    "src": [
+     5,
+     3
+    ]
+   },
+   {
+    "a": "Cafe 53",
+    "tier": 100,
+    "aliases": [
+     "cafe fifty three"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Fat Peach Bakeshop",
+    "tier": 100,
+    "aliases": [
+     "fat peach"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Love & Light Cafe",
+    "tier": 100,
+    "aliases": [
+     "love and light",
+     "love and light cafe"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Sip of Hope",
+    "tier": 100,
+    "aliases": [
+     "sip of hope coffee"
+    ],
+    "src": [
+     9,
+     10,
+     3
+    ]
+   },
+   {
+    "a": "Sky Cafe",
+    "tier": 100,
+    "aliases": [
+     "hospital cafe"
+    ],
+    "src": [
+     10,
+     3
+    ]
+   },
+   {
+    "a": "Obama Center Cafe",
+    "tier": 100,
+    "aliases": [
+     "obama cafe",
+     "obama center",
+     "mahalias",
+     "mahalia jackson cafe"
+    ],
+    "src": [
+     11
+    ],
+    "note": "Named after Mahalia Jackson."
+   }
+  ]
+ },
+ {
+  "id": "hydepark-streets",
+  "category": "hydepark",
+  "prompt": "Name a street in Hyde Park",
+  "hint": "51st to 60th, Cottage Grove to the lake.",
+  "rule": "Any named public street, avenue, court, place or drive that runs through or along the edge of the Hyde Park community area (number 41). Alleys, footpaths and trails do not count.",
+  "sources": [
+   {
+    "url": "https://overpass-api.de/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a90%5d%3bway%5b%22highway%22%5d%5b%22name%22%5d%2841.7858%2c-87.6065%2c41.8027%2c-87.5751%29%3bout+tags%3b",
+    "title": "Named ways in the Hyde Park bounding box (OpenStreetMap)"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/i6bp-fvbx.json?$limit=5000",
+    "title": "Chicago Street Names (City of Chicago)"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/igwz-8jzy.json?area_numbe=41",
+    "title": "Hyde Park community area boundary (City of Chicago)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "57th Street",
+    "tier": 10,
+    "aliases": [
+     "57th",
+     "57",
+     "fifty seventh",
+     "e 57th"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "55th Street",
+    "tier": 10,
+    "aliases": [
+     "55th",
+     "55",
+     "fifty fifth",
+     "garfield"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "53rd Street",
+    "tier": 10,
+    "aliases": [
+     "53rd",
+     "53",
+     "fifty third"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "University Avenue",
+    "tier": 30,
+    "aliases": [
+     "university",
+     "s university"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ellis Avenue",
+    "tier": 30,
+    "aliases": [
+     "ellis"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Woodlawn Avenue",
+    "tier": 30,
+    "aliases": [
+     "woodlawn"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "58th Street",
+    "tier": 30,
+    "aliases": [
+     "58th",
+     "58",
+     "fifty eighth"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "59th Street",
+    "tier": 30,
+    "aliases": [
+     "59th",
+     "59",
+     "fifty ninth"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cottage Grove Avenue",
+    "tier": 30,
+    "aliases": [
+     "cottage grove",
+     "cottage"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The western edge of Hyde Park."
+   },
+   {
+    "a": "56th Street",
+    "tier": 60,
+    "aliases": [
+     "56th",
+     "56",
+     "fifty sixth"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "60th Street",
+    "tier": 60,
+    "aliases": [
+     "60th",
+     "60",
+     "sixtieth"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The southern edge of Hyde Park."
+   },
+   {
+    "a": "54th Street",
+    "tier": 60,
+    "aliases": [
+     "54th",
+     "54",
+     "fifty fourth"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hyde Park Boulevard",
+    "tier": 60,
+    "aliases": [
+     "hyde park blvd",
+     "hp blvd",
+     "51st",
+     "51st street",
+     "51",
+     "fifty first"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It runs along 51st Street, then turns south near the lake."
+   },
+   {
+    "a": "Kimbark Avenue",
+    "tier": 60,
+    "aliases": [
+     "kimbark"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kenwood Avenue",
+    "tier": 60,
+    "aliases": [
+     "kenwood"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dorchester Avenue",
+    "tier": 60,
+    "aliases": [
+     "dorchester",
+     "dorchestor"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Blackstone Avenue",
+    "tier": 60,
+    "aliases": [
+     "blackstone"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harper Avenue",
+    "tier": 60,
+    "aliases": [
+     "harper"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lake Park Avenue",
+    "tier": 60,
+    "aliases": [
+     "lake park"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stony Island Avenue",
+    "tier": 60,
+    "aliases": [
+     "stony island",
+     "stoney island",
+     "stony"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Greenwood Avenue",
+    "tier": 60,
+    "aliases": [
+     "greenwood"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ingleside Avenue",
+    "tier": 60,
+    "aliases": [
+     "ingleside"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Drexel Avenue",
+    "tier": 60,
+    "aliases": [
+     "drexel"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maryland Avenue",
+    "tier": 60,
+    "aliases": [
+     "maryland"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Midway Plaisance",
+    "tier": 60,
+    "aliases": [
+     "midway",
+     "the midway"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "DuSable Lake Shore Drive",
+    "tier": 60,
+    "aliases": [
+     "lake shore drive",
+     "lsd",
+     "dlsd",
+     "lake shore",
+     "dusable",
+     "jean baptiste pointe dusable lake shore drive"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "52nd Street",
+    "tier": 85,
+    "aliases": [
+     "52nd",
+     "52",
+     "fifty second"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cornell Avenue",
+    "tier": 85,
+    "aliases": [
+     "cornell"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Everett Avenue",
+    "tier": 85,
+    "aliases": [
+     "everett"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "South Shore Drive",
+    "tier": 85,
+    "aliases": [
+     "shore drive",
+     "s shore drive"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harper Court",
+    "tier": 85,
+    "aliases": [
+     "harper ct"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cornell Drive",
+    "tier": 85,
+    "aliases": [
+     "cornell dr"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "54th Place",
+    "tier": 100,
+    "aliases": [
+     "54th pl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "55th Place",
+    "tier": 100,
+    "aliases": [
+     "55th pl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "52nd Place",
+    "tier": 100,
+    "aliases": [
+     "52nd pl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "57th Drive",
+    "tier": 100,
+    "aliases": [
+     "57th dr"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ridgewood Court",
+    "tier": 100,
+    "aliases": [
+     "ridgewood"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Every address on it falls between 5400 and 5499."
+   },
+   {
+    "a": "Rochdale Place",
+    "tier": 100,
+    "aliases": [
+     "rochdale"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Every address on it falls between 1400 and 1499."
+   },
+   {
+    "a": "East View Park",
+    "tier": 100,
+    "aliases": [
+     "eastview park",
+     "east view"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Park Place",
+    "tier": 100,
+    "aliases": [
+     "park pl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Berkeley Avenue",
+    "tier": 100,
+    "aliases": [
+     "berkeley",
+     "berkley"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Drexel Square Drive",
+    "tier": 100,
+    "aliases": [
+     "drexel square"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Payne Drive",
+    "tier": 100,
+    "aliases": [
+     "payne"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Museum Drive",
+    "tier": 100,
+    "aliases": [
+     "museum dr"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Science Drive",
+    "tier": 100,
+    "aliases": [
+     "science dr"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Columbia Drive",
+    "tier": 100,
+    "aliases": [
+     "columbia"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hyde Park Drive",
+    "tier": 100,
+    "aliases": [
+     "hyde park dr"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Everett Drive",
+    "tier": 100,
+    "aliases": [
+     "everett dr"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-parks-beaches",
+  "category": "hydepark",
+  "prompt": "Name a park, beach or garden in or next to Hyde Park",
+  "hint": "Named spots inside the big parks count.",
+  "rule": "A named park, beach, garden or natural area inside or touching the Hyde Park community area that appears in Chicago Park District data or pages, or that OpenStreetMap maps inside Jackson Park or as Drexel Square. All of Jackson Park down to 67th Street counts. Community gardens and Obama Center spaces do not, except the older Women's Garden.",
+  "sources": [
+   {
+    "url": "https://data.cityofchicago.org/resource/ejsh-fztr.json?$limit=2000",
+    "title": "CPD_Parks (City of Chicago data portal)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/jackson-andrew-park",
+    "title": "Jackson Park (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/promontory-point",
+    "title": "Promontory Point (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/midway-plaisance-park",
+    "title": "Midway Plaisance Park (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/beaches",
+    "title": "Beaches (Chicago Park District)"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A60%5D%3Bnwr%5B%22leisure%22~%22park%7Cgarden%22%5D%5B%22name%22%5D%2841.783%2C-87.607%2C41.803%2C-87.573%29%3Bout%20tags%3B",
+    "title": "Named parks and gardens near Hyde Park (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/outdoor-spaces-activities/",
+    "title": "Outdoor spaces (Obama Foundation)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Promontory Point",
+    "tier": 10,
+    "aliases": [
+     "the point",
+     "point",
+     "promontory"
+    ],
+    "src": [
+     2
+    ],
+    "note": "The Park District files it as part of Burnham Park."
+   },
+   {
+    "a": "Jackson Park",
+    "tier": 10,
+    "aliases": [
+     "jackson"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Midway Plaisance",
+    "tier": 10,
+    "aliases": [
+     "the midway",
+     "midway",
+     "midway plaisance park"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "The ice rink sits where the 1893 Ferris wheel stood."
+   },
+   {
+    "a": "57th Street Beach",
+    "tier": 30,
+    "aliases": [
+     "57th beach",
+     "57th",
+     "57th st beach",
+     "57 beach"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Washington Park",
+    "tier": 30,
+    "aliases": [
+     "washington",
+     "george washington park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nichols Park",
+    "tier": 30,
+    "aliases": [
+     "nichols",
+     "john fountain nichols park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Garden of the Phoenix",
+    "tier": 60,
+    "aliases": [
+     "japanese garden",
+     "osaka garden",
+     "phoenix garden",
+     "garden of phoenix"
+    ],
+    "src": [
+     1,
+     5
+    ]
+   },
+   {
+    "a": "Wooded Island",
+    "tier": 60,
+    "aliases": [
+     "the wooded island",
+     "wooded isle"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Harold Washington Park",
+    "tier": 60,
+    "aliases": [
+     "harold washington",
+     "harold",
+     "dinosaur park",
+     "dino park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "63rd Street Beach",
+    "tier": 60,
+    "aliases": [
+     "63rd beach",
+     "63rd",
+     "63rd st beach"
+    ],
+    "src": [
+     4,
+     1
+    ]
+   },
+   {
+    "a": "Burnham Park",
+    "tier": 60,
+    "aliases": [
+     "burnham",
+     "daniel burnham park"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Bixler Park",
+    "tier": 85,
+    "aliases": [
+     "bixler",
+     "bixler playlot",
+     "ray bixler",
+     "ray park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Spruce Park",
+    "tier": 85,
+    "aliases": [
+     "spruce",
+     "spruce playlot"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stout Park",
+    "tier": 85,
+    "aliases": [
+     "stout",
+     "florence stout park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bobolink Meadow",
+    "tier": 85,
+    "aliases": [
+     "bobolink",
+     "bobolink meadows"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Midway Winter Garden",
+    "tier": 85,
+    "aliases": [
+     "winter garden",
+     "winter gardens"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Elm Park",
+    "tier": 100,
+    "aliases": [
+     "elm"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cornell Park",
+    "tier": 100,
+    "aliases": [
+     "cornell",
+     "paul cornell park"
+    ],
+    "src": [
+     0
+    ],
+    "note": "All of 0.24 acres."
+   },
+   {
+    "a": "Bessie Coleman Park",
+    "tier": 100,
+    "aliases": [
+     "bessie coleman",
+     "coleman",
+     "coleman park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Butternut Park",
+    "tier": 100,
+    "aliases": [
+     "butternut",
+     "butternut playlot"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sycamore Park",
+    "tier": 100,
+    "aliases": [
+     "sycamore"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Drexel Square",
+    "tier": 100,
+    "aliases": [
+     "drexel",
+     "drexel square park",
+     "drexel park"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Jackson Bark",
+    "tier": 85,
+    "aliases": [
+     "dog park",
+     "jackson bark dog park"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Music Court",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Columbian Basin",
+    "tier": 100,
+    "aliases": [
+     "the basin",
+     "cherry blossoms",
+     "cherry blossom trees"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Jackson Park's cherry blossom trees grow around it."
+   },
+   {
+    "a": "Readers' Garden",
+    "tier": 100,
+    "aliases": [
+     "readers garden",
+     "reader garden"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Women's Garden",
+    "tier": 100,
+    "aliases": [
+     "womens garden",
+     "womans garden",
+     "woman garden"
+    ],
+    "src": [
+     6,
+     5
+    ],
+    "note": "Inspired by the Women's Pavilion at the 1893 World's Fair."
+   }
+  ]
+ },
+ {
+  "id": "hydepark-cta-buses",
+  "category": "hydepark",
+  "prompt": "Name a CTA bus route that stops in Hyde Park",
+  "hint": "The number is enough.",
+  "rule": "A CTA bus route with at least one stop inside or on the boundary of the Hyde Park community area, per the City's 2026 CTA stop file, and still running on that street per its CTA route page. UGo shuttles do not count.",
+  "sources": [
+   {
+    "url": "https://data.cityofchicago.org/resource/qs84-j7wh.json?$limit=20000",
+    "title": "CTA_BusStops, updated March 2026 (City of Chicago data portal)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/2/",
+    "title": "2 Hyde Park Express (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/4/",
+    "title": "4 Cottage Grove (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/6/",
+    "title": "6 Jackson Park Express (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/10/",
+    "title": "10 Obama Presidential Center/MSI Express (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/15/",
+    "title": "15 Jeffery Local (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/28/",
+    "title": "28 Stony Island (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/55/",
+    "title": "55 Garfield (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/59/",
+    "title": "59 59th/61st (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/171/",
+    "title": "171 U. of Chicago/Hyde Park (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/172/",
+    "title": "172 U. of Chicago/Kenwood (CTA)"
+   },
+   {
+    "url": "https://www.transitchicago.com/bus/192/",
+    "title": "192 U. of Chicago Hospitals Express (CTA)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "6 Jackson Park Express",
+    "tier": 10,
+    "aliases": [
+     "6",
+     "the 6",
+     "6 bus",
+     "jackson park express",
+     "number 6",
+     "#6"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "55 Garfield",
+    "tier": 10,
+    "aliases": [
+     "55",
+     "the 55",
+     "55 bus",
+     "garfield",
+     "number 55",
+     "#55"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "171 U. of Chicago/Hyde Park",
+    "tier": 10,
+    "aliases": [
+     "171",
+     "the 171",
+     "171 bus",
+     "#171"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "172 U. of Chicago/Kenwood",
+    "tier": 30,
+    "aliases": [
+     "172",
+     "the 172",
+     "172 bus",
+     "#172"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "2 Hyde Park Express",
+    "tier": 30,
+    "aliases": [
+     "2",
+     "the 2",
+     "2 bus",
+     "hyde park express",
+     "number 2",
+     "#2"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "192 U. of Chicago Hospitals Express",
+    "tier": 60,
+    "aliases": [
+     "192",
+     "the 192",
+     "192 bus",
+     "hospitals express",
+     "hospital express",
+     "#192"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "28 Stony Island",
+    "tier": 60,
+    "aliases": [
+     "28",
+     "the 28",
+     "28 bus",
+     "stony island",
+     "#28"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "15 Jeffery Local",
+    "tier": 60,
+    "aliases": [
+     "15",
+     "the 15",
+     "15 bus",
+     "jeffery local",
+     "jeffery",
+     "jeffrey local",
+     "#15"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "4 Cottage Grove",
+    "tier": 85,
+    "aliases": [
+     "4",
+     "the 4",
+     "4 bus",
+     "cottage grove",
+     "number 4",
+     "#4"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "10 Obama Presidential Center/MSI Express",
+    "tier": 85,
+    "aliases": [
+     "10",
+     "the 10",
+     "10 bus",
+     "museum of science and industry",
+     "msi express",
+     "obama bus",
+     "#10"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Runs from North Michigan Avenue to the museum and the Obama Center."
+   },
+   {
+    "a": "59 59th/61st",
+    "tier": 100,
+    "aliases": [
+     "59",
+     "the 59",
+     "59 bus",
+     "59th 61st",
+     "59th/61st",
+     "#59"
+    ],
+    "src": [
+     0,
+     8
+    ],
+    "note": "Runs from Midway to 60th and Stony Island."
+   }
+  ]
+ },
+ {
+  "id": "hydepark-metra-electric",
+  "category": "hydepark",
+  "prompt": "Name a Metra Electric station",
+  "hint": "Any stop, any branch, downtown to University Park.",
+  "rule": "Any station on Metra's Metra Electric (ME) line page, main line, Blue Island branch or South Chicago branch, including temporarily closed ones. Where two stations share a street number (79th, 83rd, 87th), the number alone counts.",
+  "sources": [
+   {
+    "url": "https://metra.com/train-lines/me",
+    "title": "Metra Electric (Metra)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Metra_Electric_District",
+    "title": "Metra Electric District (Wikipedia)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "55th-56th-57th Street",
+    "tier": 10,
+    "aliases": [
+     "57th",
+     "55th",
+     "56th",
+     "57th street",
+     "55th street",
+     "56th street",
+     "55th/56th/57th",
+     "55 56 57",
+     "57"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "59th Street (University of Chicago)",
+    "tier": 10,
+    "aliases": [
+     "59th",
+     "59th street",
+     "59",
+     "university of chicago",
+     "uchicago"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Millennium Station",
+    "tier": 10,
+    "aliases": [
+     "millennium",
+     "millenium",
+     "millenium station",
+     "millennium park",
+     "randolph"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "51st/53rd Street (Hyde Park)",
+    "tier": 30,
+    "aliases": [
+     "53rd",
+     "51st",
+     "53rd street",
+     "51st street",
+     "51st/53rd",
+     "hyde park",
+     "53",
+     "51"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Van Buren Street",
+    "tier": 30,
+    "aliases": [
+     "van buren"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "63rd Street",
+    "tier": 30,
+    "aliases": [
+     "63rd",
+     "63"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Museum Campus/11th Street",
+    "tier": 60,
+    "aliases": [
+     "museum campus",
+     "11th",
+     "11th street",
+     "roosevelt"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "47th Street (Kenwood)",
+    "tier": 60,
+    "aliases": [
+     "47th",
+     "47th street",
+     "kenwood",
+     "47"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "McCormick Place",
+    "tier": 60,
+    "aliases": [
+     "mccormick",
+     "mc cormick place"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "18th Street",
+    "tier": 60,
+    "aliases": [
+     "18th",
+     "18"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "University Park",
+    "tier": 60,
+    "aliases": [
+     "u park",
+     "university park station"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The southern end of the line."
+   },
+   {
+    "a": "South Shore",
+    "tier": 60,
+    "aliases": [
+     "southshore"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Homewood",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "27th Street",
+    "tier": 85,
+    "aliases": [
+     "27th",
+     "27"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "75th Street (Grand Crossing)",
+    "tier": 85,
+    "aliases": [
+     "75th",
+     "75th street",
+     "grand crossing",
+     "75"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "79th Street (Chatham or Cheltenham)",
+    "tier": 85,
+    "aliases": [
+     "79th",
+     "79th street",
+     "chatham",
+     "cheltenham",
+     "79"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Two stations share this number, on two branches."
+   },
+   {
+    "a": "83rd Street (Avalon Park or South Chicago)",
+    "tier": 85,
+    "aliases": [
+     "83rd",
+     "83rd street",
+     "avalon park",
+     "83"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Two stations share this number, on two branches."
+   },
+   {
+    "a": "87th Street (Woodruff or South Chicago)",
+    "tier": 85,
+    "aliases": [
+     "87th",
+     "87th street",
+     "woodruff",
+     "87"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Two stations share this number, on two branches."
+   },
+   {
+    "a": "93rd Street (South Chicago)",
+    "tier": 85,
+    "aliases": [
+     "93rd",
+     "93rd street",
+     "south chicago",
+     "93"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "95th Street (Chicago State University)",
+    "tier": 85,
+    "aliases": [
+     "95th",
+     "95th street",
+     "chicago state",
+     "chicago state university",
+     "csu",
+     "95"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Metra lists it as temporarily closed."
+   },
+   {
+    "a": "111th Street (Pullman)",
+    "tier": 85,
+    "aliases": [
+     "111th",
+     "111th street",
+     "pullman",
+     "111"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kensington/115th Street",
+    "tier": 85,
+    "aliases": [
+     "kensington",
+     "115th",
+     "115th street",
+     "115"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Flossmoor",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Blue Island",
+    "tier": 85,
+    "aliases": [
+     "vermont street"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Harvey",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Matteson",
+    "tier": 85,
+    "aliases": [
+     "matteson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Olympia Fields",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stony Island",
+    "tier": 85,
+    "aliases": [
+     "stoney island"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bryn Mawr",
+    "tier": 85,
+    "aliases": [
+     "bryn mar"
+    ],
+    "src": [
+     0
+    ],
+    "note": "This one is at 71st and Jeffery, not on the Red Line."
+   },
+   {
+    "a": "Hazel Crest",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Richton Park",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Calumet",
+    "tier": 100,
+    "aliases": [
+     "calumet station",
+     "east hazel crest"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "211th Street (Lincoln Highway)",
+    "tier": 100,
+    "aliases": [
+     "211th",
+     "211th street",
+     "lincoln highway",
+     "211"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Riverdale",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ivanhoe",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "147th Street (Sibley)",
+    "tier": 100,
+    "aliases": [
+     "147th",
+     "147th street",
+     "sibley",
+     "147"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "107th Street",
+    "tier": 100,
+    "aliases": [
+     "107th",
+     "107"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "103rd Street (Rosemoor)",
+    "tier": 100,
+    "aliases": [
+     "103rd",
+     "103rd street",
+     "rosemoor",
+     "103"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "91st Street (Chesterfield)",
+    "tier": 100,
+    "aliases": [
+     "91st",
+     "91st street",
+     "chesterfield",
+     "91"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Windsor Park",
+    "tier": 100,
+    "aliases": [
+     "windsor"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "State Street",
+    "tier": 100,
+    "aliases": [
+     "state"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stewart Ridge",
+    "tier": 100,
+    "aliases": [
+     "stewart"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "West Pullman",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Racine",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ashland",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Burr Oak",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-msi-exhibits",
+  "category": "hydepark",
+  "prompt": "Name an exhibit at the Museum of Science and Industry",
+  "hint": "Past or present. Star artifacts count too.",
+  "rule": "An exhibit, gallery, tour, show space or named star artifact at the Griffin Museum of Science and Industry that appears on the museum's own site in December 2026 (coming ones included), or a past exhibit named in the museum's Wikipedia article.",
+  "sources": [
+   {
+    "url": "https://www.griffinmsi.org/exhibits",
+    "title": "Exhibits (Griffin MSI)"
+   },
+   {
+    "url": "https://www.griffinmsi.org/tours",
+    "title": "Tours (Griffin MSI)"
+   },
+   {
+    "url": "https://www.griffinmsi.org/exhibits/farm-tech",
+    "title": "Farm Tech (Griffin MSI)"
+   },
+   {
+    "url": "https://www.griffinmsi.org/exhibits/henry-crown-space-center",
+    "title": "Henry Crown Space Center (Griffin MSI)"
+   },
+   {
+    "url": "https://www.griffinmsi.org/exhibits/science-storms",
+    "title": "Science Storms (Griffin MSI)"
+   },
+   {
+    "url": "https://www.griffinmsi.org/exhibits/transportation-gallery",
+    "title": "Transportation Gallery (Griffin MSI)"
+   },
+   {
+    "url": "https://www.griffinmsi.org/shows",
+    "title": "Shows (Griffin MSI)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Museum_of_Science_and_Industry_(Chicago)",
+    "title": "Museum of Science and Industry (Wikipedia)"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/griffin-museum-of-science-and-industry-powering-the-future",
+    "title": "Powering the Future (CBS Chicago)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "U-505 Submarine",
+    "tier": 10,
+    "aliases": [
+     "submarine",
+     "sub",
+     "u505",
+     "u 505",
+     "u-boat",
+     "uboat",
+     "german submarine",
+     "the submarine"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "One of only six German submarines the Allies captured in World War II."
+   },
+   {
+    "a": "Coal Mine",
+    "tier": 10,
+    "aliases": [
+     "coal",
+     "the coal mine",
+     "mine",
+     "coal mine tour"
+    ],
+    "src": [
+     1,
+     7
+    ],
+    "note": "You ride a cage elevator down to it."
+   },
+   {
+    "a": "Baby Chick Hatchery",
+    "tier": 30,
+    "aliases": [
+     "baby chicks",
+     "chicks",
+     "chick hatchery",
+     "hatchery",
+     "chicken hatchery",
+     "chickens",
+     "eggs"
+    ],
+    "src": [
+     2,
+     7
+    ],
+    "note": "The chicks moved into Farm Tech when the genetics exhibit closed in 2025."
+   },
+   {
+    "a": "Science Storms",
+    "tier": 30,
+    "aliases": [
+     "tornado",
+     "storms",
+     "the tornado",
+     "tesla coil",
+     "lightning",
+     "science storm"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "The tornado is a 40-foot vortex of swirling air and vapor."
+   },
+   {
+    "a": "Pioneer Zephyr",
+    "tier": 30,
+    "aliases": [
+     "zephyr",
+     "the train",
+     "silver train",
+     "pioneer zepher"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Numbers in Nature: A Mirror Maze",
+    "tier": 30,
+    "aliases": [
+     "mirror maze",
+     "maze",
+     "numbers in nature",
+     "the mirror maze"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Henry Crown Space Center",
+    "tier": 30,
+    "aliases": [
+     "space center",
+     "space",
+     "space exhibit",
+     "henry crown"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Colleen Moore's Fairy Castle",
+    "tier": 60,
+    "aliases": [
+     "fairy castle",
+     "castle",
+     "dollhouse",
+     "colleen moore"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Great Train Story",
+    "tier": 30,
+    "aliases": [
+     "model trains",
+     "train set",
+     "model railroad",
+     "great train story",
+     "toy trains"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Christmas Around the World",
+    "tier": 60,
+    "aliases": [
+     "christmas trees",
+     "holidays of light",
+     "christmas",
+     "christmas around the world and holidays of light"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Started in 1942 with a single tree."
+   },
+   {
+    "a": "YOU! The Experience",
+    "tier": 60,
+    "aliases": [
+     "you",
+     "you the experience",
+     "human body",
+     "giant heart"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Take Flight",
+    "tier": 60,
+    "aliases": [
+     "727",
+     "boeing 727",
+     "the plane",
+     "airplane",
+     "plane"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Yesterday's Main Street",
+    "tier": 60,
+    "aliases": [
+     "yesterdays main street",
+     "main street",
+     "old main street"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Apollo 8 Command Module",
+    "tier": 60,
+    "aliases": [
+     "apollo 8",
+     "apollo",
+     "space capsule",
+     "apollo capsule"
+    ],
+    "src": [
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Farm Tech",
+    "tier": 60,
+    "aliases": [
+     "farm",
+     "farmtech",
+     "tractor",
+     "john deere"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Transportation Gallery",
+    "tier": 60,
+    "aliases": [
+     "transportation",
+     "cars",
+     "planes"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Swiss Jollyball",
+    "tier": 85,
+    "aliases": [
+     "jolly ball",
+     "jollyball",
+     "swiss jolly ball",
+     "pinball",
+     "pinball machine"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "The 1988 Guinness record holder for world's largest flipper machine."
+   },
+   {
+    "a": "Whispering Gallery",
+    "tier": 85,
+    "aliases": [
+     "whisper gallery",
+     "whispering room"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "The Idea Factory",
+    "tier": 85,
+    "aliases": [
+     "idea factory",
+     "kids area",
+     "water table"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Blue Paradox",
+    "tier": 85,
+    "aliases": [
+     "blue paradox",
+     "plastic",
+     "ocean plastic"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Art of the Bicycle",
+    "tier": 85,
+    "aliases": [
+     "bicycles",
+     "bikes",
+     "art of the bicycle",
+     "bicycle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Flight Simulators",
+    "tier": 85,
+    "aliases": [
+     "simulators",
+     "flight simulator",
+     "flight and motion simulators",
+     "motion simulator"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Giant Dome Theater",
+    "tier": 85,
+    "aliases": [
+     "omnimax",
+     "dome theater",
+     "imax",
+     "omnimax theater",
+     "movie theater"
+    ],
+    "src": [
+     6,
+     7
+    ],
+    "note": "It opened in 1986 as the Omnimax."
+   },
+   {
+    "a": "Body Worlds",
+    "tier": 60,
+    "aliases": [
+     "bodyworlds",
+     "bodies",
+     "the bodies"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Walk-through Human Heart",
+    "tier": 85,
+    "aliases": [
+     "walk through heart",
+     "the heart",
+     "human heart",
+     "heart"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Removed in 2009 to make room for YOU! The Experience."
+   },
+   {
+    "a": "ToyMaker 3000",
+    "tier": 85,
+    "aliases": [
+     "toymaker",
+     "toy maker",
+     "toy factory"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Harry Potter: The Exhibition",
+    "tier": 85,
+    "aliases": [
+     "harry potter"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Marvel: Universe of Super Heroes",
+    "tier": 85,
+    "aliases": [
+     "marvel",
+     "superheroes",
+     "super heroes"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Titanic: The Exhibition",
+    "tier": 85,
+    "aliases": [
+     "titanic"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Pompeii: The Exhibition",
+    "tier": 85,
+    "aliases": [
+     "pompeii",
+     "pompei"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Genetics: Decoding Life",
+    "tier": 85,
+    "aliases": [
+     "genetics",
+     "dna",
+     "decoding life"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Star Wars: Where Science Meets Imagination",
+    "tier": 85,
+    "aliases": [
+     "star wars"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "The Art of the Brick",
+    "tier": 85,
+    "aliases": [
+     "lego",
+     "legos",
+     "art of the brick"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "The Science Behind Pixar",
+    "tier": 85,
+    "aliases": [
+     "pixar"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Spitfire",
+    "tier": 85,
+    "aliases": [
+     "supermarine spitfire"
+    ],
+    "src": [
+     5,
+     7
+    ]
+   },
+   {
+    "a": "Stuka dive bomber",
+    "tier": 100,
+    "aliases": [
+     "stuka",
+     "ju 87"
+    ],
+    "src": [
+     5,
+     7
+    ],
+    "note": "One of only two intact Stukas left."
+   },
+   {
+    "a": "999 Empire State Express",
+    "tier": 85,
+    "aliases": [
+     "999",
+     "empire state express",
+     "steam locomotive",
+     "locomotive 999",
+     "steam engine"
+    ],
+    "src": [
+     5,
+     7
+    ]
+   },
+   {
+    "a": "Wright Flyer",
+    "tier": 85,
+    "aliases": [
+     "wright brothers plane",
+     "wright brothers"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Periodic Table",
+    "tier": 85,
+    "aliases": [
+     "chemistry",
+     "hall of chemistry",
+     "elements"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Extreme Ice",
+    "tier": 100,
+    "aliases": [
+     "ice wall",
+     "ice",
+     "glaciers"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Earth Revealed",
+    "tier": 100,
+    "aliases": [
+     "earth",
+     "globe"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Ships Gallery",
+    "tier": 100,
+    "aliases": [
+     "ships",
+     "model ships",
+     "ships through the ages"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Steelmakers",
+    "tier": 100,
+    "aliases": [
+     "steel"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Powering the Future",
+    "tier": 100,
+    "aliases": [
+     "energy"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "VR Transporter",
+    "tier": 100,
+    "aliases": [
+     "vr",
+     "virtual reality"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Goodnight Moon",
+    "tier": 100,
+    "aliases": [
+     "good night moon"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Anne Frank The Exhibition",
+    "tier": 85,
+    "aliases": [
+     "anne frank"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Black Creativity",
+    "tier": 100,
+    "aliases": [
+     "black creativity juried art exhibition",
+     "black creativity art exhibition"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Cars That Moved America",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ],
+    "note": "Opens in March 2027."
+   },
+   {
+    "a": "Fab Lab",
+    "tier": 100,
+    "aliases": [
+     "wanger family fab lab",
+     "maker lab"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Notes to Neurons",
+    "tier": 100,
+    "aliases": [
+     "griffin studio"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Mold-A-Rama",
+    "tier": 85,
+    "aliases": [
+     "moldarama",
+     "mold a rama",
+     "molded for the future"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "007 Science",
+    "tier": 100,
+    "aliases": [
+     "007",
+     "james bond"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Robot Revolution",
+    "tier": 100,
+    "aliases": [
+     "robots"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Smart Home: Green + Wired",
+    "tier": 85,
+    "aliases": [
+     "smart home"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "CSI: The Experience",
+    "tier": 100,
+    "aliases": [
+     "csi"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Game On",
+    "tier": 100,
+    "aliases": [
+     "video games"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Leonardo da Vinci: Man, Inventor, Genius",
+    "tier": 100,
+    "aliases": [
+     "da vinci",
+     "leonardo",
+     "leonardo da vinci"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "The Glass Experience",
+    "tier": 100,
+    "aliases": [
+     "glass"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Wired to Wear",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Robots Like Us",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "City of the Future",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Fast Forward",
+    "tier": 100,
+    "aliases": [
+     "fast forward inventing the future"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Future Energy Chicago",
+    "tier": 100,
+    "aliases": [
+     "future energy"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Telefun Town",
+    "tier": 100,
+    "aliases": [
+     "telefun",
+     "telephones"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A whole hall about telephones, sponsored by Bell Telephone."
+   },
+   {
+    "a": "The Spaceport",
+    "tier": 100,
+    "aliases": [
+     "spaceport",
+     "star trek"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Out of the Vault",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Circus",
+    "tier": 100,
+    "aliases": [
+     "zweifel circus collection",
+     "circus collection",
+     "the circus"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Eye Spy",
+    "tier": 100,
+    "aliases": [
+     "i spy"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "90 and Beyond",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Everyday Chemistry",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "SpaceX Dragon capsule",
+    "tier": 85,
+    "aliases": [
+     "dragon",
+     "spacex",
+     "spacex dragon",
+     "dragon capsule"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A retired cargo ship that has been to orbit twice."
+   },
+   {
+    "a": "Mercury-Atlas 7 capsule",
+    "tier": 100,
+    "aliases": [
+     "mercury capsule",
+     "aurora 7",
+     "mercury",
+     "mercury atlas 7"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Lunar module trainer",
+    "tier": 100,
+    "aliases": [
+     "lunar module",
+     "moon lander",
+     "lunar lander"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Mystery Ship (Texaco 13)",
+    "tier": 100,
+    "aliases": [
+     "mystery ship",
+     "texaco 13"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "NASCAR Mustang",
+    "tier": 100,
+    "aliases": [
+     "nascar",
+     "mustang",
+     "race car"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "F-104 Starfighter",
+    "tier": 100,
+    "aliases": [
+     "starfighter",
+     "f104"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Stephenson's Rocket replica",
+    "tier": 100,
+    "aliases": [
+     "stephensons rocket",
+     "the rocket",
+     "rocket"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Foucault Pendulum",
+    "tier": 85,
+    "aliases": [
+     "pendulum",
+     "foucaults pendulum"
+    ],
+    "src": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-obama-center",
+  "category": "hydepark",
+  "prompt": "Name a spot on the Obama Presidential Center campus",
+  "hint": "Buildings, rooms, exhibits and outdoor spaces.",
+  "rule": "A building, named room, museum floor or exhibit, eating place or outdoor space that the Obama Foundation names on its pages for visiting the Obama Presidential Center. Single artworks do not count.",
+  "sources": [
+   {
+    "url": "https://www.obama.org/visit/campus/",
+    "title": "The Campus (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/outdoor-spaces-activities/",
+    "title": "Outdoor spaces (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/forum/",
+    "title": "Forum (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/museum/",
+    "title": "The Museum (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/museum/sky-room/",
+    "title": "Sky Room (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/chicago-public-library/",
+    "title": "Chicago Public Library branch (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/home-court/",
+    "title": "Home Court (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/dining/",
+    "title": "Food and dining (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/art-collection/",
+    "title": "Art at the Center (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/what-to-do/all-day/",
+    "title": "The all-day experience (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/shop/",
+    "title": "Shop with purpose (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/directions-and-parking/",
+    "title": "Directions and parking (Obama Foundation)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Museum",
+    "tier": 10,
+    "aliases": [
+     "the museum",
+     "obama museum",
+     "tower",
+     "museum tower",
+     "obamalisk"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Library",
+    "tier": 10,
+    "aliases": [
+     "public library",
+     "chicago public library",
+     "cpl",
+     "the library"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "It issues its own limited edition library card."
+   },
+   {
+    "a": "Home Court",
+    "tier": 30,
+    "aliases": [
+     "basketball court",
+     "gym",
+     "main court",
+     "court",
+     "basketball"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Main Court is NBA regulation size."
+   },
+   {
+    "a": "Playground",
+    "tier": 30,
+    "aliases": [
+     "the playground",
+     "kids playground"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Comes with a duck slide and a mud kitchen."
+   },
+   {
+    "a": "Sky Room",
+    "tier": 30,
+    "aliases": [
+     "skyroom",
+     "nelson mandela sky room",
+     "observation deck",
+     "top floor",
+     "the sky room"
+    ],
+    "src": [
+     4,
+     3
+    ],
+    "note": "Named for Nelson Mandela."
+   },
+   {
+    "a": "Oval Office replica",
+    "tier": 30,
+    "aliases": [
+     "oval office",
+     "the oval office"
+    ],
+    "src": [
+     3
+    ],
+    "note": "You can sit behind the desk."
+   },
+   {
+    "a": "Cafe",
+    "tier": 30,
+    "aliases": [
+     "the cafe",
+     "coffee shop",
+     "mahalia jackson cafe"
+    ],
+    "src": [
+     7,
+     2
+    ]
+   },
+   {
+    "a": "Forum",
+    "tier": 60,
+    "aliases": [
+     "the forum",
+     "forum building"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Great Lawn",
+    "tier": 60,
+    "aliases": [
+     "lawn",
+     "the lawn",
+     "sledding hill",
+     "the great lawn",
+     "hill"
+    ],
+    "src": [
+     1
+    ],
+    "note": "58,000 square feet, and sledding is officially encouraged."
+   },
+   {
+    "a": "John Lewis Plaza",
+    "tier": 60,
+    "aliases": [
+     "plaza",
+     "the plaza",
+     "john lewis"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Shop",
+    "tier": 60,
+    "aliases": [
+     "gift shop",
+     "store",
+     "the shop",
+     "campus store",
+     "museum store"
+    ],
+    "src": [
+     10,
+     2
+    ]
+   },
+   {
+    "a": "Fruit and Vegetable Garden",
+    "tier": 60,
+    "aliases": [
+     "eleanor roosevelt fruit and vegetable garden",
+     "garden",
+     "vegetable garden",
+     "eleanor roosevelt garden",
+     "rooftop garden"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "Elie Wiesel Auditorium",
+    "tier": 60,
+    "aliases": [
+     "auditorium",
+     "theater",
+     "elie wiesel"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Tafari's Kitchen",
+    "tier": 60,
+    "aliases": [
+     "restaurant",
+     "tafaris",
+     "tafaris kitchen",
+     "tafari"
+    ],
+    "src": [
+     7,
+     2
+    ],
+    "note": "Named for former White House chef Tafari Campbell."
+   },
+   {
+    "a": "Parking garage",
+    "tier": 60,
+    "aliases": [
+     "garage",
+     "parking",
+     "parking lot"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Women's Garden",
+    "tier": 85,
+    "aliases": [
+     "womens garden",
+     "womans garden"
+    ],
+    "src": [
+     1,
+     9
+    ],
+    "note": "Inspired by the 1893 World's Fair Women's Pavilion."
+   },
+   {
+    "a": "Teaching Kitchen",
+    "tier": 85,
+    "aliases": [
+     "kitchen"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Wetland Walk",
+    "tier": 85,
+    "aliases": [
+     "wetland",
+     "wetlands"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "Ann Dunham Water Terrace",
+    "tier": 85,
+    "aliases": [
+     "water terrace",
+     "ann dunham",
+     "water garden",
+     "fountain"
+    ],
+    "src": [
+     1,
+     9
+    ],
+    "note": "Named for Obama's mother, with a sculpture by Maya Lin."
+   },
+   {
+    "a": "President's Reading Room",
+    "tier": 85,
+    "aliases": [
+     "presidents reading room",
+     "obama reading room"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Promenade",
+    "tier": 85,
+    "aliases": [
+     "the promenade"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "Recording studio (Media Suite)",
+    "tier": 85,
+    "aliases": [
+     "recording studio",
+     "media suite",
+     "studio",
+     "podcast studio"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Courtyards",
+    "tier": 85,
+    "aliases": [
+     "courtyard",
+     "campus courtyards",
+     "crown courtyard"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "Main Reading Room",
+    "tier": 100,
+    "aliases": [
+     "reading room"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "YOUmedia",
+    "tier": 100,
+    "aliases": [
+     "you media",
+     "teen space"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "City Maker Space",
+    "tier": 100,
+    "aliases": [
+     "maker space",
+     "makerspace",
+     "maker lab"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Children's Area",
+    "tier": 100,
+    "aliases": [
+     "childrens area",
+     "childrens library",
+     "kids area"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Rachel Carson Courtyard",
+    "tier": 100,
+    "aliases": [
+     "rachel carson reading garden",
+     "reading garden",
+     "rachel carson"
+    ],
+    "src": [
+     5,
+     9
+    ]
+   },
+   {
+    "a": "Hadiya Pendleton Atrium",
+    "tier": 100,
+    "aliases": [
+     "atrium",
+     "hadiya pendleton"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Democracy in Action Lab",
+    "tier": 100,
+    "aliases": [
+     "democracy lab"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Sky Room Vista",
+    "tier": 100,
+    "aliases": [
+     "vista",
+     "the vista"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Hope and Change Lobby",
+    "tier": 100,
+    "aliases": [
+     "lobby",
+     "museum lobby",
+     "hope and change"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Our Story Atrium",
+    "tier": 100,
+    "aliases": [
+     "our story"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Harold Washington Overlook",
+    "tier": 100,
+    "aliases": [
+     "overlook",
+     "harold washington"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Toward a More Perfect Union",
+    "tier": 100,
+    "aliases": [
+     "a more perfect union",
+     "more perfect union"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Working for the Common Good",
+    "tier": 100,
+    "aliases": [
+     "the common good"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "The People's House",
+    "tier": 100,
+    "aliases": [
+     "peoples house",
+     "the peoples house",
+     "white house floor"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "We the People",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Yes We Can",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-worlds-fair-states",
+  "category": "hydepark",
+  "prompt": "Name a state with its own building at the 1893 World's Fair",
+  "hint": "The one in Jackson Park. Shared buildings count.",
+  "rule": "A present-day US state that had a state building at the World's Columbian Exposition in Jackson Park. Arizona, New Mexico and Oklahoma count through their joint territories building. Alabama, Georgia, Mississippi, Nevada, North Carolina, Oregon, South Carolina, Tennessee and Wyoming did not build; Alaska and Hawaii also do not count.",
+  "sources": [
+   {
+    "url": "https://worldsfairchicago1893.com/home/fair/fairgrounds/state-buildings/",
+    "title": "The State Buildings (Chicago's 1893 Worlds Fair)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Illinois",
+    "tier": 10,
+    "aliases": [
+     "il",
+     "ill"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The biggest of them all, with a 235-foot dome."
+   },
+   {
+    "a": "New York",
+    "tier": 10,
+    "aliases": [
+     "ny"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Designed by Stanford White."
+   },
+   {
+    "a": "California",
+    "tier": 10,
+    "aliases": [
+     "ca",
+     "cali"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Built to look like an old Spanish mission."
+   },
+   {
+    "a": "Pennsylvania",
+    "tier": 30,
+    "aliases": [
+     "pa",
+     "penn"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A copy of Independence Hall, and it displayed the Liberty Bell."
+   },
+   {
+    "a": "Massachusetts",
+    "tier": 30,
+    "aliases": [
+     "ma",
+     "mass"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Modeled on John Hancock's house on Beacon Hill."
+   },
+   {
+    "a": "Texas",
+    "tier": 30,
+    "aliases": [
+     "tx"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wisconsin",
+    "tier": 30,
+    "aliases": [
+     "wi"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Michigan",
+    "tier": 30,
+    "aliases": [
+     "mi",
+     "mich"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Open to Michiganders 24 hours a day."
+   },
+   {
+    "a": "Indiana",
+    "tier": 30,
+    "aliases": [
+     "in"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ohio",
+    "tier": 60,
+    "aliases": [
+     "oh"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Virginia",
+    "tier": 60,
+    "aliases": [
+     "va"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A copy of Mount Vernon."
+   },
+   {
+    "a": "Florida",
+    "tier": 60,
+    "aliases": [
+     "fl"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A one-fifth-scale copy of the old fort in St. Augustine."
+   },
+   {
+    "a": "New Jersey",
+    "tier": 60,
+    "aliases": [
+     "nj",
+     "jersey"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Iowa",
+    "tier": 60,
+    "aliases": [
+     "ia"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Washington",
+    "tier": 60,
+    "aliases": [
+     "wa",
+     "washington state"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Displayed a 23-ton block of coal."
+   },
+   {
+    "a": "Colorado",
+    "tier": 60,
+    "aliases": [
+     "co"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Missouri",
+    "tier": 60,
+    "aliases": [
+     "mo"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Maryland",
+    "tier": 60,
+    "aliases": [
+     "md"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Minnesota",
+    "tier": 60,
+    "aliases": [
+     "mn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Connecticut",
+    "tier": 85,
+    "aliases": [
+     "ct",
+     "conn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Maine",
+    "tier": 85,
+    "aliases": [
+     "me"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Still standing, in Poland Spring, Maine."
+   },
+   {
+    "a": "Vermont",
+    "tier": 85,
+    "aliases": [
+     "vt"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Built to look like a house in Pompeii."
+   },
+   {
+    "a": "New Hampshire",
+    "tier": 85,
+    "aliases": [
+     "nh"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rhode Island",
+    "tier": 85,
+    "aliases": [
+     "ri"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Delaware",
+    "tier": 85,
+    "aliases": [
+     "de"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kentucky",
+    "tier": 85,
+    "aliases": [
+     "ky"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Louisiana",
+    "tier": 85,
+    "aliases": [
+     "la"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kansas",
+    "tier": 85,
+    "aliases": [
+     "ks"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Showed a Liberty Bell made of grains and grasses."
+   },
+   {
+    "a": "Nebraska",
+    "tier": 85,
+    "aliases": [
+     "ne"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Had a display about the beet-sugar industry."
+   },
+   {
+    "a": "Montana",
+    "tier": 100,
+    "aliases": [
+     "mt"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A gigantic elk stood over the front arch."
+   },
+   {
+    "a": "Idaho",
+    "tier": 100,
+    "aliases": [
+     "id"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A Swiss chalet made of more than twenty kinds of Idaho timber."
+   },
+   {
+    "a": "Utah",
+    "tier": 100,
+    "aliases": [
+     "ut"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The entrance copied the Eagle Gate in Salt Lake City."
+   },
+   {
+    "a": "North Dakota",
+    "tier": 100,
+    "aliases": [
+     "nd",
+     "n dakota"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "South Dakota",
+    "tier": 100,
+    "aliases": [
+     "sd",
+     "s dakota"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "West Virginia",
+    "tier": 100,
+    "aliases": [
+     "wv"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Showed off a sofa from Grant and Lee's surrender negotiations."
+   },
+   {
+    "a": "Arkansas",
+    "tier": 100,
+    "aliases": [
+     "ar"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Its fountain was made of Hot Springs crystals."
+   },
+   {
+    "a": "Arizona",
+    "tier": 100,
+    "aliases": [
+     "az"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Split a building with New Mexico and Oklahoma."
+   },
+   {
+    "a": "New Mexico",
+    "tier": 100,
+    "aliases": [
+     "nm"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Split a building with Arizona and Oklahoma."
+   },
+   {
+    "a": "Oklahoma",
+    "tier": 100,
+    "aliases": [
+     "ok"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Split a building with Arizona and New Mexico."
+   }
+  ]
+ }
+]

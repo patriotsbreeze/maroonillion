@@ -1,0 +1,5994 @@
+[
+ {
+  "id": "lore-presidents",
+  "category": "lore",
+  "prompt": "Name a person who has run the University of Chicago.",
+  "hint": "Presidents, chancellors and acting heads all count",
+  "rule": "Served as president or chancellor (chief executive) of the University of Chicago, including acting heads and the president who served under Chancellor Hutchins.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_University_of_Chicago",
+    "title": "List of presidents of the University of Chicago"
+   }
+  ],
+  "answers": [
+   {
+    "a": "William Rainey Harper",
+    "tier": 10,
+    "aliases": [
+     "harper",
+     "wrh",
+     "william harper",
+     "rainey harper"
+    ],
+    "src": [
+     0
+    ],
+    "note": "First president, elected eight days after the university was incorporated."
+   },
+   {
+    "a": "Paul Alivisatos",
+    "tier": 10,
+    "aliases": [
+     "alivisatos",
+     "prez paul",
+     "president paul",
+     "a paul alivisatos"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Robert Zimmer",
+    "tier": 30,
+    "aliases": [
+     "zimmer",
+     "bob zimmer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Robert Maynard Hutchins",
+    "tier": 30,
+    "aliases": [
+     "hutchins",
+     "hutch",
+     "robert hutchins"
+    ],
+    "src": [
+     0
+    ],
+    "note": "More than 21 years in charge, the longest run of anyone."
+   },
+   {
+    "a": "Hanna Holborn Gray",
+    "tier": 30,
+    "aliases": [
+     "gray",
+     "hanna gray",
+     "hannah gray",
+     "hanna h gray"
+    ],
+    "src": [
+     0
+    ],
+    "note": "First woman to hold the job."
+   },
+   {
+    "a": "Edward Levi",
+    "tier": 60,
+    "aliases": [
+     "levi",
+     "edward h levi",
+     "ed levi"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ernest DeWitt Burton",
+    "tier": 60,
+    "aliases": [
+     "burton",
+     "ernest burton"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Max Mason",
+    "tier": 60,
+    "aliases": [
+     "mason"
+    ],
+    "src": [
+     0
+    ],
+    "note": "First president chosen from outside the original faculty."
+   },
+   {
+    "a": "Harry Pratt Judson",
+    "tier": 60,
+    "aliases": [
+     "judson",
+     "harry judson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hugo Sonnenschein",
+    "tier": 60,
+    "aliases": [
+     "sonnenschein",
+     "hugo f sonnenschein"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Don Michael Randel",
+    "tier": 60,
+    "aliases": [
+     "randel",
+     "don randel"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lawrence Kimpton",
+    "tier": 85,
+    "aliases": [
+     "kimpton",
+     "lawrence a kimpton"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "George Beadle",
+    "tier": 85,
+    "aliases": [
+     "beadle",
+     "george w beadle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "John T. Wilson",
+    "tier": 100,
+    "aliases": [
+     "wilson",
+     "john wilson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ernest Cadman Colwell",
+    "tier": 100,
+    "aliases": [
+     "colwell",
+     "ernest colwell"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Was president while Hutchins, his boss, was chancellor."
+   },
+   {
+    "a": "James Hayden Tufts",
+    "tier": 100,
+    "aliases": [
+     "tufts",
+     "james tufts"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Frederic C. Woodward",
+    "tier": 100,
+    "aliases": [
+     "woodward",
+     "frederic woodward",
+     "frederick woodward"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "R. Wendell Harrison",
+    "tier": 100,
+    "aliases": [
+     "harrison",
+     "wendell harrison"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-scav-teams",
+  "category": "lore",
+  "prompt": "Name a dorm, house or team that has placed top five in Scav.",
+  "hint": "Any year since 1987",
+  "rule": "A dorm, house or alliance listed as the affiliation (or as the team, when it had no dorm) of a 1st to 5th place finisher in any year of the official Scav results, 1987 to 2026. Members of a named joint team count.",
+  "sources": [
+   {
+    "url": "https://scavhunt.uchicago.edu/yore/",
+    "title": "Scav Hunt: Days of Yore (results by year)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Snell-Hitchcock",
+    "tier": 10,
+    "aliases": [
+     "snitchcock",
+     "snell",
+     "hitchcock",
+     "snell hitch",
+     "snell hall",
+     "hitchcock hall"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Placed in the top five every single year from 1993 to 2012."
+   },
+   {
+    "a": "Max Palevsky",
+    "tier": 10,
+    "aliases": [
+     "max p",
+     "max",
+     "palevsky",
+     "maxp",
+     "max palevsky commons"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Won in 2024 and again in 2025."
+   },
+   {
+    "a": "Burton-Judson",
+    "tier": 30,
+    "aliases": [
+     "bj",
+     "b-j",
+     "burton judson courts",
+     "burton",
+     "judson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "International House",
+    "tier": 30,
+    "aliases": [
+     "i-house",
+     "ihouse",
+     "int house"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The 2026 champions."
+   },
+   {
+    "a": "Campus North",
+    "tier": 30,
+    "aliases": [
+     "north",
+     "campus north east",
+     "campus north residential commons",
+     "cn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Renee Granville-Grossman",
+    "tier": 30,
+    "aliases": [
+     "south",
+     "south campus",
+     "rggrc",
+     "ggrc",
+     "granville grossman",
+     "south scav",
+     "renee granville grossman commons",
+     "renee"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Breckinridge",
+    "tier": 60,
+    "aliases": [
+     "breck",
+     "breckinridge house",
+     "breckenridge"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Woodlawn",
+    "tier": 60,
+    "aliases": [
+     "woodlawn east",
+     "woodlawn commons",
+     "woodlawn residential commons",
+     "wrc"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "GASH",
+    "tier": 60,
+    "aliases": [
+     "graduate and alumni scav hunt",
+     "alumni",
+     "grad students",
+     "alums"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shoreland",
+    "tier": 60,
+    "aliases": [
+     "shoreland hall"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Won in 1998 and tied for first in 2000."
+   },
+   {
+    "a": "Pierce",
+    "tier": 60,
+    "aliases": [
+     "pierce tower",
+     "pierce hall"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Valois Bois",
+    "tier": 85,
+    "aliases": [
+     "valois",
+     "valois boys"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mathews",
+    "tier": 85,
+    "aliases": [
+     "mathews house",
+     "matthews"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Woodward Court",
+    "tier": 85,
+    "aliases": [
+     "woodward"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Maclean",
+    "tier": 85,
+    "aliases": [
+     "maclean house",
+     "mac lean"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Blackstone",
+    "tier": 85,
+    "aliases": [
+     "blackstone hall"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Brovo",
+    "tier": 85,
+    "aliases": [
+     "yovovich",
+     "breckinridge and yovovich"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Breckinridge plus Yovovich, and it won in 2021."
+   },
+   {
+    "a": "SUCCs",
+    "tier": 85,
+    "aliases": [
+     "scavvies under challenging conditions",
+     "succ"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "BroStoMP",
+    "tier": 100,
+    "aliases": [
+     "bro stomp",
+     "brostomp fm"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Broover",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "MacPierce",
+    "tier": 100,
+    "aliases": [
+     "mac pierce"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Maclean/Strongin",
+    "tier": 100,
+    "aliases": [
+     "macstrongin",
+     "strongin"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "STTR-BBoY",
+    "tier": 100,
+    "aliases": [
+     "sttr"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "F.I.S.T.",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lush Puppies",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Chicago Twinker",
+    "tier": 100,
+    "aliases": [
+     "twinker"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Max Mason",
+    "tier": 100,
+    "aliases": [
+     "mason",
+     "max mason house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Vincent",
+    "tier": 100,
+    "aliases": [
+     "vincent house"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Won in 1996."
+   },
+   {
+    "a": "Salisbury",
+    "tier": 100,
+    "aliases": [
+     "salisbury house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Coulter",
+    "tier": 100,
+    "aliases": [
+     "coulter house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "MUNUC",
+    "tier": 100,
+    "aliases": [
+     "model un",
+     "model united nations"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The Model UN club placed first in 1991."
+   },
+   {
+    "a": "The Chicago Maroon",
+    "tier": 100,
+    "aliases": [
+     "maroon"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chamberlin",
+    "tier": 100,
+    "aliases": [
+     "chamberlin house",
+     "chamberlain"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Won the first two hunts, 1987 and 1988."
+   },
+   {
+    "a": "Talbot",
+    "tier": 100,
+    "aliases": [
+     "talbot house"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Won in 1989."
+   },
+   {
+    "a": "Palmer",
+    "tier": 100,
+    "aliases": [
+     "palmer house"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Won in 1990."
+   },
+   {
+    "a": "Shorey",
+    "tier": 100,
+    "aliases": [
+     "shorey house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Michelson",
+    "tier": 100,
+    "aliases": [
+     "michelson house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lower Flint",
+    "tier": 100,
+    "aliases": [
+     "flint",
+     "flint house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lower Rickert",
+    "tier": 100,
+    "aliases": [
+     "rickert",
+     "lower rickert house"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Won in 1992, the same year Upper Rickert came fifth."
+   },
+   {
+    "a": "Upper Rickert",
+    "tier": 100,
+    "aliases": [
+     "upper rickert house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wick",
+    "tier": 100,
+    "aliases": [
+     "wick house"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-uncommon-essay",
+  "category": "lore",
+  "prompt": "Name the subject of a UChicago \"Uncommon Essay\" prompt.",
+  "hint": "Past or present, from the official list",
+  "rule": "The main subject, or a named example, of an extended essay prompt on the College Admissions page: the 2026-27 options or the published list of past prompts.",
+  "sources": [
+   {
+    "url": "https://collegeadmissions.uchicago.edu/apply/essay/",
+    "title": "UChicago Supplemental Essay Questions (current and past prompts)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Find x",
+    "tier": 10,
+    "aliases": [
+     "x",
+     "finding x",
+     "findx",
+     "solve for x",
+     "where is x"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The whole prompt is two words long."
+   },
+   {
+    "a": "Where is Waldo",
+    "tier": 10,
+    "aliases": [
+     "waldo",
+     "wheres waldo",
+     "where's waldo really",
+     "where is waldo really"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Is a hot dog a sandwich",
+    "tier": 10,
+    "aliases": [
+     "hot dog",
+     "hotdog",
+     "sandwich",
+     "hot dogs",
+     "hot dog sandwich",
+     "cereal soup",
+     "is cereal a soup",
+     "cereal"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "What's so odd about odd numbers",
+    "tier": 30,
+    "aliases": [
+     "odd numbers",
+     "odd",
+     "odd number",
+     "numbers",
+     "math"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Apples and oranges",
+    "tier": 30,
+    "aliases": [
+     "apples",
+     "oranges",
+     "comparing apples and oranges",
+     "apples to oranges"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mustard",
+    "tier": 30,
+    "aliases": [
+     "big jar of mustard",
+     "jar of mustard",
+     "giant mustard",
+     "costco",
+     "sam's club",
+     "super huge mustard",
+     "bulk mustard",
+     "big mustard"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "How did you get caught",
+    "tier": 30,
+    "aliases": [
+     "getting caught",
+     "caught",
+     "get caught",
+     "not caught"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dividing by zero",
+    "tier": 30,
+    "aliases": [
+     "divide by zero",
+     "zero",
+     "divided by zero",
+     "what can be divided by zero",
+     "division by zero"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Olive Garden breadsticks",
+    "tier": 30,
+    "aliases": [
+     "olive garden",
+     "breadsticks",
+     "unlimited breadsticks",
+     "infinite breadsticks",
+     "never ending breadsticks"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Asked how a finite universe can offer unlimited breadsticks."
+   },
+   {
+    "a": "Mantis shrimp",
+    "tier": 60,
+    "aliases": [
+     "shrimp",
+     "mantis",
+     "eyes",
+     "color vision"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Piano tuners",
+    "tier": 60,
+    "aliases": [
+     "how many piano tuners are there in chicago",
+     "fermi estimation",
+     "fermi problem",
+     "chalk",
+     "fermi question",
+     "estimation",
+     "fermi",
+     "fermi estimate"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mars",
+    "tier": 60,
+    "aliases": [
+     "martians",
+     "aliens",
+     "mars colony",
+     "colony on mars",
+     "martian",
+     "life on mars"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Two types of people",
+    "tier": 60,
+    "aliases": [
+     "types of people",
+     "two kinds of people",
+     "cats and dogs",
+     "dog and cat",
+     "dogs and cats",
+     "coffee and tea",
+     "coffee or tea"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pluto",
+    "tier": 60,
+    "aliases": [
+     "planets",
+     "demoted planet",
+     "things that dont fit",
+     "ophiuchus",
+     "zodiac",
+     "the odd one out",
+     "andy murray"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tongue twisters",
+    "tier": 60,
+    "aliases": [
+     "tongue twister",
+     "sally sells seashells",
+     "woodchuck",
+     "seashells",
+     "woodchucks",
+     "how much wood would a woodchuck chuck"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Portmanteaus",
+    "tier": 60,
+    "aliases": [
+     "portmanteau",
+     "labradoodle",
+     "vlog",
+     "combining words",
+     "fauxmage",
+     "create a portmanteau"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "A typo in a department name",
+    "tier": 60,
+    "aliases": [
+     "typo",
+     "typos",
+     "department typo",
+     "typo in a department",
+     "misspelled department",
+     "misspelled major"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mind that does not stick",
+    "tier": 60,
+    "aliases": [
+     "mind",
+     "does not stick",
+     "mind that doesnt stick"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "String",
+    "tier": 60,
+    "aliases": [
+     "superstring theory",
+     "string theory",
+     "strings",
+     "superstring",
+     "history of string"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Uninventing something",
+    "tier": 60,
+    "aliases": [
+     "uninvent",
+     "uninvent one thing",
+     "uninvention",
+     "un-invent",
+     "if you could uninvent one thing"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Talking to animals",
+    "tier": 60,
+    "aliases": [
+     "animal telepathy",
+     "telepathy",
+     "telepathic animals",
+     "talk to an animal",
+     "interspecies telepathy",
+     "animals",
+     "inter-species telepathy",
+     "telepathic communication"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Falling off the edge of the Earth",
+    "tier": 60,
+    "aliases": [
+     "flat earth",
+     "edge of the earth",
+     "edge of the world",
+     "fell off the edge of the earth",
+     "fall off the earth"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Spells",
+    "tier": 60,
+    "aliases": [
+     "spell",
+     "charm",
+     "jinx",
+     "cast a spell",
+     "magic",
+     "create a spell",
+     "magic spell",
+     "hex",
+     "charms",
+     "create your own spell"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Food for thought",
+    "tier": 60,
+    "aliases": [
+     "how do thoughts eat",
+     "thoughts",
+     "what do thoughts eat",
+     "feeding thoughts"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The penny",
+    "tier": 60,
+    "aliases": [
+     "pennies",
+     "getting rid of the penny",
+     "phased out objects",
+     "phased out object",
+     "obsolete objects"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Spurious correlations",
+    "tier": 60,
+    "aliases": [
+     "correlation",
+     "ice cream and shark attacks",
+     "shark attacks",
+     "sharks",
+     "ice cream",
+     "correlation does not equal causation",
+     "spurious correlation",
+     "correlation vs causation",
+     "margarine",
+     "correlation and causation"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "A question from a song",
+    "tier": 60,
+    "aliases": [
+     "song lyrics",
+     "song",
+     "question from a song title",
+     "where have all the flowers gone",
+     "song title",
+     "songs",
+     "pete seeger",
+     "lyrics",
+     "song question"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Things that undo each other",
+    "tier": 85,
+    "aliases": [
+     "undo",
+     "two things that undo each other",
+     "opposites",
+     "pencils and erasers",
+     "pencil and eraser",
+     "inverses",
+     "square roots",
+     "exponents"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Subway maps",
+    "tier": 85,
+    "aliases": [
+     "maps",
+     "map",
+     "diagram",
+     "diagrams",
+     "schematics",
+     "evolutionary trees",
+     "lewis diagrams",
+     "subway map"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Velcro",
+    "tier": 85,
+    "aliases": [
+     "accidental inventions",
+     "accidental invention",
+     "microwave",
+     "inventions",
+     "microwaves",
+     "invention"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Joan of Arkansas",
+    "tier": 85,
+    "aliases": [
+     "historical mashups",
+     "babe ruth bader ginsburg",
+     "historical mashup",
+     "historical figures",
+     "queen elizabeth cady stanton",
+     "mashups",
+     "mash up",
+     "mashup"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Portals",
+    "tier": 85,
+    "aliases": [
+     "alice in wonderland",
+     "rabbit hole",
+     "alice",
+     "down the rabbit hole",
+     "wizard of oz",
+     "the matrix",
+     "neo",
+     "red pill",
+     "phantom tollbooth",
+     "dorothy",
+     "portal",
+     "milo",
+     "tornado"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Untranslatable words",
+    "tier": 85,
+    "aliases": [
+     "untranslatable",
+     "translation",
+     "words that dont translate",
+     "untranslatable word",
+     "fremdschamen",
+     "foreign words"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Things that come in threes",
+    "tier": 85,
+    "aliases": [
+     "three",
+     "threes",
+     "groups of three",
+     "trios",
+     "three little pigs",
+     "rule of three",
+     "musketeers",
+     "three musketeers",
+     "trio",
+     "french hens",
+     "blind mice"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Idioms",
+    "tier": 85,
+    "aliases": [
+     "idiom",
+     "make up an idiom",
+     "create an idiom",
+     "sayings",
+     "the ball is in your court",
+     "invent an idiom",
+     "proverb"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Arch-nemesis",
+    "tier": 85,
+    "aliases": [
+     "nemesis",
+     "archnemesis",
+     "enemies",
+     "enemy",
+     "rivals",
+     "arch enemy",
+     "archenemy",
+     "your nemesis",
+     "othello and iago"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Heisenberg uncertainty principle",
+    "tier": 85,
+    "aliases": [
+     "heisenberg",
+     "uncertainty principle",
+     "uncertainty"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Silence",
+    "tier": 85,
+    "aliases": [
+     "remaining silent",
+     "silence as speech",
+     "when you were silent",
+     "staying silent"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "A letter to a tree",
+    "tier": 85,
+    "aliases": [
+     "tree mail",
+     "trees",
+     "melbourne trees",
+     "emailing trees",
+     "tree",
+     "melbourne",
+     "email a tree",
+     "letters to trees",
+     "treemail"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Melbourne gave its trees email addresses, and people wrote to them."
+   },
+   {
+    "a": "Coin a word",
+    "tier": 85,
+    "aliases": [
+     "floccinaucinihilipilification",
+     "make up a word",
+     "coin your own word",
+     "invent a word",
+     "new word",
+     "coining a word",
+     "create a word",
+     "made up words"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nine lives",
+    "tier": 85,
+    "aliases": [
+     "cats have nine lives",
+     "lives",
+     "how many lives",
+     "pac-man",
+     "pacman",
+     "half lives",
+     "cat lives",
+     "half life"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The seven liberal arts",
+    "tier": 85,
+    "aliases": [
+     "quadrivium",
+     "trivium",
+     "liberal arts",
+     "quadrivium and trivium"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Vestigial traits",
+    "tier": 85,
+    "aliases": [
+     "vestigial",
+     "vestigiality",
+     "vestigial structures",
+     "vestigial organs",
+     "appendix",
+     "vestigial structure"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The story of a street",
+    "tier": 85,
+    "aliases": [
+     "street",
+     "streets",
+     "nelson algren",
+     "story of one street",
+     "algren",
+     "one street"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Brand pivots",
+    "tier": 85,
+    "aliases": [
+     "michelin",
+     "michelin guide",
+     "michelin tires",
+     "sushi robots",
+     "brands",
+     "audio technica",
+     "company pivots",
+     "brand pivot",
+     "michelin stars"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mixed metaphors",
+    "tier": 85,
+    "aliases": [
+     "mixed metaphor",
+     "metaphors",
+     "metaphor"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mundane Olympics",
+    "tier": 85,
+    "aliases": [
+     "olympics",
+     "olympic sport",
+     "olympic event",
+     "new olympic sport",
+     "everyday olympics",
+     "olympic sports",
+     "olympic events"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mistaken acronyms",
+    "tier": 85,
+    "aliases": [
+     "acronyms",
+     "acronym",
+     "allen iverson",
+     "ai",
+     "misread acronyms"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Offered Allen Iverson as another reading of AI."
+   },
+   {
+    "a": "Choose your own adventure",
+    "tier": 85,
+    "aliases": [
+     "create your own prompt",
+     "choose your own prompt",
+     "pick your own",
+     "make your own prompt",
+     "write your own prompt"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "How your language makes you unique",
+    "tier": 100,
+    "aliases": [
+     "language",
+     "your language",
+     "languages"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Destroying a question",
+    "tier": 100,
+    "aliases": [
+     "susan sontag",
+     "destroy a question",
+     "sontag",
+     "answers that destroy the questions",
+     "destroy the question",
+     "answers that destroy the question"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Play what's not there",
+    "tier": 100,
+    "aliases": [
+     "miles davis",
+     "playing whats not there",
+     "jazz",
+     "dont play whats there play whats not there"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Presents",
+    "tier": 100,
+    "aliases": [
+     "present",
+     "gift",
+     "the rose rabbi",
+     "gifts",
+     "past and present"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fiction reveals truth",
+    "tier": 100,
+    "aliases": [
+     "fiction",
+     "truth",
+     "jessamyn west",
+     "fiction and truth",
+     "fiction reveals truth that reality obscures"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Growing younger",
+    "tier": 100,
+    "aliases": [
+     "bob dylan",
+     "younger than that now",
+     "younger",
+     "dylan",
+     "becoming younger",
+     "my back pages",
+     "getting younger"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "James Webb Space Telescope",
+    "tier": 100,
+    "aliases": [
+     "webb telescope",
+     "origami",
+     "telescope",
+     "telescopes",
+     "jwst",
+     "james webb telescope",
+     "james webb"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-glossary",
+  "category": "lore",
+  "prompt": "Name a term from the College's official campus glossary.",
+  "rule": "A term with its own entry in either version of the College's 'UChicago Guide for You' glossary PDF of common acronyms and campus terms.",
+  "sources": [
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/documents/UChicago%20Glossary_0.pdf",
+    "title": "UChicago Glossary (College, PDF)"
+   },
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/documents/UChicago%20Glossary.pdf",
+    "title": "UChicago Glossary (College, alternate PDF)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Reg",
+    "tier": 10,
+    "aliases": [
+     "regenstein",
+     "regenstein library",
+     "joseph regenstein library"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Scav",
+    "tier": 10,
+    "aliases": [
+     "scav hunt",
+     "scavhunt",
+     "scavenger hunt"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Core",
+    "tier": 10,
+    "aliases": [
+     "core curriculum",
+     "gen ed",
+     "general education"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sosc",
+    "tier": 30,
+    "aliases": [
+     "social sciences core",
+     "sosh",
+     "soc"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The glossary says it is pronounced \"Sosh\" with a long o."
+   },
+   {
+    "a": "Hum",
+    "tier": 30,
+    "aliases": [
+     "humanities core",
+     "hume"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Officially pronounced \"Hume\"."
+   },
+   {
+    "a": "BJ",
+    "tier": 30,
+    "aliases": [
+     "burton-judson",
+     "b-j",
+     "burton-judson courts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "RSO",
+    "tier": 30,
+    "aliases": [
+     "recognized student organization",
+     "rsos"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Max",
+    "tier": 30,
+    "aliases": [
+     "max p",
+     "max palevsky",
+     "maxp"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kuvia",
+    "tier": 30,
+    "aliases": [
+     "kuviasungnerk",
+     "kuviasungnerk/kangeiko",
+     "kuvi"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Snitchcock",
+    "tier": 30,
+    "aliases": [
+     "snell-hitchcock",
+     "snell"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Civ",
+    "tier": 60,
+    "aliases": [
+     "civilizations core",
+     "civilization",
+     "siv",
+     "civ core"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Officially pronounced \"Siv\"."
+   },
+   {
+    "a": "Mansueto",
+    "tier": 60,
+    "aliases": [
+     "mansueto library",
+     "the egg",
+     "reg egg"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The glossary also calls it the Reg Egg."
+   },
+   {
+    "a": "Harper",
+    "tier": 60,
+    "aliases": [
+     "harper library",
+     "harper memorial library",
+     "harper center"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bart Mart",
+    "tier": 60,
+    "aliases": [
+     "maroon market",
+     "bartmart"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bartlett",
+    "tier": 60,
+    "aliases": [
+     "bartlett dining",
+     "bartlett dining commons",
+     "bart"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Baker",
+    "tier": 60,
+    "aliases": [
+     "baker dining",
+     "baker dining commons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cathey",
+    "tier": 60,
+    "aliases": [
+     "cathey dining",
+     "cathey dining commons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Point",
+    "tier": 60,
+    "aliases": [
+     "promontory point"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Midway",
+    "tier": 60,
+    "aliases": [
+     "midway plaisance"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Quad",
+    "tier": 60,
+    "aliases": [
+     "quads",
+     "quadrangles",
+     "main quad",
+     "main quadrangle"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ratner",
+    "tier": 60,
+    "aliases": [
+     "ratner athletics center",
+     "ratner gym",
+     "the gym"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Crerar",
+    "tier": 60,
+    "aliases": [
+     "john crerar library",
+     "crerar library"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hutch",
+    "tier": 60,
+    "aliases": [
+     "hutchinson commons",
+     "hutchinson",
+     "hutch commons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Reynolds",
+    "tier": 60,
+    "aliases": [
+     "reynolds club"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rockefeller",
+    "tier": 60,
+    "aliases": [
+     "rockefeller chapel",
+     "rockefeller memorial chapel",
+     "rocky"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "I-House",
+    "tier": 60,
+    "aliases": [
+     "international house",
+     "ihouse"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Campus North",
+    "tier": 60,
+    "aliases": [
+     "north",
+     "campus north residential commons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Woodlawn",
+    "tier": 60,
+    "aliases": [
+     "woodlawn residential commons",
+     "woodlawn commons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "GGRC",
+    "tier": 60,
+    "aliases": [
+     "renee granville-grossman",
+     "rggrc",
+     "south campus",
+     "south",
+     "granville-grossman",
+     "renee granville-grossman residential commons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maroon",
+    "tier": 60,
+    "aliases": [
+     "chicago maroon"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maroons",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maroon Dollars",
+    "tier": 60,
+    "aliases": [
+     "maroon dollar"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Canvas",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "RA",
+    "tier": 60,
+    "aliases": [
+     "resident assistant",
+     "ras"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "RH",
+    "tier": 60,
+    "aliases": [
+     "resident head",
+     "resident heads",
+     "rhs"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "TA",
+    "tier": 60,
+    "aliases": [
+     "teaching assistant",
+     "tas"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "L",
+    "tier": 60,
+    "aliases": [
+     "el",
+     "l train"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "CTA",
+    "tier": 60,
+    "aliases": [
+     "chicago transit authority"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "U-Pass",
+    "tier": 60,
+    "aliases": [
+     "upass",
+     "ventra u-pass"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Loop",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "IOP",
+    "tier": 60,
+    "aliases": [
+     "institute of politics"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "UCPD",
+    "tier": 60,
+    "aliases": [
+     "university of chicago police department",
+     "campus police",
+     "university police"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Reading Period",
+    "tier": 60,
+    "aliases": [
+     "reading days",
+     "reading day"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "P/F",
+    "tier": 60,
+    "aliases": [
+     "pass/fail",
+     "pf"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Logan",
+    "tier": 85,
+    "aliases": [
+     "logan center",
+     "logan center for the arts",
+     "reva and david logan center for the arts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ida",
+    "tier": 85,
+    "aliases": [
+     "ida noyes",
+     "ida noyes hall"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Co-op",
+    "tier": 85,
+    "aliases": [
+     "seminary co-op",
+     "seminary coop",
+     "sem co-op",
+     "seminary co-op bookstore"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Crown",
+    "tier": 85,
+    "aliases": [
+     "henry crown",
+     "henry crown field house",
+     "henry crown fieldhouse"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stagg",
+    "tier": 85,
+    "aliases": [
+     "stagg field",
+     "amos alonzo stagg"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Smart",
+    "tier": 85,
+    "aliases": [
+     "smart museum",
+     "smart museum of art"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Metra",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "BA",
+    "tier": 85,
+    "aliases": [
+     "bachelor's thesis",
+     "bachelor of arts",
+     "ba thesis",
+     "bachelors"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "BS",
+    "tier": 85,
+    "aliases": [
+     "bachelor of science"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "IM",
+    "tier": 85,
+    "aliases": [
+     "intramurals",
+     "intramural sports",
+     "im sports",
+     "intramural"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pre-Reg",
+    "tier": 85,
+    "aliases": [
+     "pre-registration",
+     "preregistration",
+     "prereg"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Add/Drop",
+    "tier": 85,
+    "aliases": [
+     "add/drop period"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "RD",
+    "tier": 85,
+    "aliases": [
+     "resident dean",
+     "resident deans",
+     "rds"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Adviser",
+    "tier": 85,
+    "aliases": [
+     "advisor",
+     "academic adviser",
+     "academic advisor"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Career Advancement",
+    "tier": 85,
+    "aliases": [
+     "careers office",
+     "career office"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "HRL",
+    "tier": 85,
+    "aliases": [
+     "housing and residence life",
+     "housing"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Study Abroad",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "CLI",
+    "tier": 85,
+    "aliases": [
+     "center for leadership and involvement"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "My.UChicago",
+    "tier": 85,
+    "aliases": [
+     "my uchicago"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "UCID",
+    "tier": 85,
+    "aliases": [
+     "uchicago id",
+     "student id",
+     "uchicago card",
+     "id number"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Course Catalog",
+    "tier": 85,
+    "aliases": [
+     "the catalog",
+     "college catalog"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bursar",
+    "tier": 85,
+    "aliases": [
+     "office of the bursar",
+     "bursar office",
+     "bursar's office"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Registrar",
+    "tier": 85,
+    "aliases": [
+     "office of the university registrar",
+     "university registrar"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "DOS",
+    "tier": 85,
+    "aliases": [
+     "dean of students in the college",
+     "dean of students",
+     "dean of students office"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Maroon Monday",
+    "tier": 100,
+    "aliases": [
+     "maroon mondays"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "MADD",
+    "tier": 100,
+    "aliases": [
+     "madd center",
+     "media arts data and design center"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Arley D. Cathey Learning Center",
+    "tier": 100,
+    "aliases": [
+     "cathey learning center",
+     "arley cathey learning center",
+     "arley cathey"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Collegiate Master",
+    "tier": 100,
+    "aliases": [
+     "collegiate masters",
+     "master"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dean-On-Call",
+    "tier": 100,
+    "aliases": [
+     "deans on call"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harper Fellow",
+    "tier": 100,
+    "aliases": [
+     "harper fellows"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ombudsperson",
+    "tier": 100,
+    "aliases": [
+     "ombuds",
+     "ombudsman",
+     "student ombudsperson"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "CAAO",
+    "tier": 100,
+    "aliases": [
+     "college academic advising office",
+     "academic advising"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "CASSO",
+    "tier": 100,
+    "aliases": [
+     "college academic and student services"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "CCSS",
+    "tier": 100,
+    "aliases": [
+     "center for college student success"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "CPO",
+    "tier": 100,
+    "aliases": [
+     "college programming and orientation"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "OCCS",
+    "tier": 100,
+    "aliases": [
+     "office of college community standards"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "CCRF",
+    "tier": 100,
+    "aliases": [
+     "college center for research and fellowships"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "CI+I",
+    "tier": 100,
+    "aliases": [
+     "center for identity and inclusion",
+     "cii"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "OIA",
+    "tier": 100,
+    "aliases": [
+     "office of international affairs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "SDS",
+    "tier": 100,
+    "aliases": [
+     "student disability services"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "OMAC",
+    "tier": 100,
+    "aliases": [
+     "office of military affiliated communities"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "OMSA",
+    "tier": 100,
+    "aliases": [
+     "office of multicultural student affairs"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "CSRPC",
+    "tier": 100,
+    "aliases": [
+     "center for the study of race politics and culture"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "UCSC",
+    "tier": 100,
+    "aliases": [
+     "university community service center"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "UChicago CARES",
+    "tier": 100,
+    "aliases": [
+     "cares",
+     "center for awareness resolution education and support"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Student Wellness",
+    "tier": 100,
+    "aliases": [
+     "student health"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Spiritual Life",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Writing Program",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Summer Session",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Student Centers",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "UChicago Dining",
+    "tier": 100,
+    "aliases": [
+     "dining",
+     "uchicago dining commons"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "UChicago Arts",
+    "tier": 100,
+    "aliases": [
+     "student arts"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Office of the Provost",
+    "tier": 100,
+    "aliases": [
+     "provost"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Center for Student Integrity",
+    "tier": 100,
+    "aliases": [
+     "student integrity"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Athletics and Recreation",
+    "tier": 100,
+    "aliases": [
+     "athletics"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Transportation and Parking Services",
+    "tier": 100,
+    "aliases": [
+     "transportation",
+     "parking"
+    ],
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-aims-speakers",
+  "category": "lore",
+  "prompt": "Name a professor who has given the Aims of Education address.",
+  "hint": "The O-Week talk. Any year since 1961",
+  "rule": "Listed as a speaker on the College page of past Aims of Education speakers, 1961 to 2026.",
+  "sources": [
+   {
+    "url": "https://college.uchicago.edu/student-life/aims-education",
+    "title": "Aims of Education, past speakers"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Agnes Callard",
+    "tier": 10,
+    "aliases": [
+     "callard"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "John J. Mearsheimer",
+    "tier": 10,
+    "aliases": [
+     "john mearsheimer",
+     "mearsheimer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kenneth Warren",
+    "tier": 30,
+    "aliases": [
+     "ken warren",
+     "kenneth w. warren",
+     "warren"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Asked twice: 2007 and 2026."
+   },
+   {
+    "a": "Geoffrey R. Stone",
+    "tier": 30,
+    "aliases": [
+     "geof stone",
+     "geoff stone",
+     "geoffrey stone",
+     "stone"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Asked twice: 1995 and 2016."
+   },
+   {
+    "a": "Danielle S. Allen",
+    "tier": 30,
+    "aliases": [
+     "allen",
+     "danielle allen"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hanna H. Gray",
+    "tier": 30,
+    "aliases": [
+     "hanna holborn gray",
+     "hannah gray",
+     "gray",
+     "hanna gray"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Gave it in 1987 while also being president of the university."
+   },
+   {
+    "a": "Edward H. Levi",
+    "tier": 30,
+    "aliases": [
+     "edward levi",
+     "levi"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Gave the 1967 address, a year before becoming president."
+   },
+   {
+    "a": "Peggy Mason",
+    "tier": 60,
+    "aliases": [
+     "mason"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Patrick Jagoda",
+    "tier": 60,
+    "aliases": [
+     "jagoda"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Gabriel Richardson Lear",
+    "tier": 60,
+    "aliases": [
+     "gabriel lear"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hugo F. Sonnenschein",
+    "tier": 60,
+    "aliases": [
+     "hugo sonnenschein",
+     "sonnenschein"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jonathan Lear",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Don Michael Randel",
+    "tier": 60,
+    "aliases": [
+     "don randel",
+     "randel"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Robert Pippin",
+    "tier": 60,
+    "aliases": [
+     "pippin"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wendy Doniger",
+    "tier": 60,
+    "aliases": [
+     "doniger"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jonathan Z. Smith",
+    "tier": 60,
+    "aliases": [
+     "jz smith",
+     "j z smith",
+     "jonathan smith",
+     "smith"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wayne C. Booth",
+    "tier": 60,
+    "aliases": [
+     "booth",
+     "wayne booth"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Spoke in 1965, 1966 and again in 1970."
+   },
+   {
+    "a": "Christopher Wild",
+    "tier": 85,
+    "aliases": [
+     "wild"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kimberly Kay Hoang",
+    "tier": 85,
+    "aliases": [
+     "hoang",
+     "kimberly hoang"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Robert Rosner",
+    "tier": 85,
+    "aliases": [
+     "rosner"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "John Levi Martin",
+    "tier": 85,
+    "aliases": [
+     "john martin",
+     "martin"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Thomas F. Rosenbaum",
+    "tier": 85,
+    "aliases": [
+     "rosenbaum",
+     "thomas rosenbaum"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Martha Roth",
+    "tier": 85,
+    "aliases": [
+     "roth"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bernard Harcourt",
+    "tier": 85,
+    "aliases": [
+     "harcourt"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Candace Vogler",
+    "tier": 85,
+    "aliases": [
+     "vogler"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Edward W. Kolb",
+    "tier": 85,
+    "aliases": [
+     "rocky kolb",
+     "edward kolb",
+     "kolb"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tanya Luhrmann",
+    "tier": 85,
+    "aliases": [
+     "luhrmann"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Andrew Abbott",
+    "tier": 85,
+    "aliases": [
+     "abbott"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Gerhard Casper",
+    "tier": 85,
+    "aliases": [
+     "casper"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Called his 1990 address \"A Golden Age of Education\"."
+   },
+   {
+    "a": "Walter E. Massey",
+    "tier": 85,
+    "aliases": [
+     "massey",
+     "walter massey"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Leon R. Kass",
+    "tier": 85,
+    "aliases": [
+     "kass",
+     "leon kass"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "James M. Redfield",
+    "tier": 85,
+    "aliases": [
+     "james redfield",
+     "redfield"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Asked twice: 1968 and 1974."
+   },
+   {
+    "a": "Deborah Gorman-Smith",
+    "tier": 100,
+    "aliases": [
+     "gorman-smith"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Christine Stansell",
+    "tier": 100,
+    "aliases": [
+     "stansell"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Andreas Glaeser",
+    "tier": 100,
+    "aliases": [
+     "glaeser"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dennis J. Hutchinson",
+    "tier": 100,
+    "aliases": [
+     "dennis hutchinson",
+     "hutchinson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Norma Field",
+    "tier": 100,
+    "aliases": [
+     "field"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "David W. Oxtoby",
+    "tier": 100,
+    "aliases": [
+     "david oxtoby",
+     "oxtoby"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Janel Mueller",
+    "tier": 100,
+    "aliases": [
+     "mueller"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rick A. Shweder",
+    "tier": 100,
+    "aliases": [
+     "richard shweder",
+     "rick shweder",
+     "shweder"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Neil Harris",
+    "tier": 100,
+    "aliases": [
+     "harris"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Richard Strier",
+    "tier": 100,
+    "aliases": [
+     "strier"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Samuel Hellman",
+    "tier": 100,
+    "aliases": [
+     "hellman"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Daniel Garber",
+    "tier": 100,
+    "aliases": [
+     "garber"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Philip B. Kurland",
+    "tier": 100,
+    "aliases": [
+     "kurland",
+     "philip kurland"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Edward W. Rosenheim",
+    "tier": 100,
+    "aliases": [
+     "edward rosenheim",
+     "rosenheim"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ralph W. Nicholas",
+    "tier": 100,
+    "aliases": [
+     "nicholas",
+     "ralph nicholas"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Joseph Cropsey",
+    "tier": 100,
+    "aliases": [
+     "cropsey"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Richard P. Taub",
+    "tier": 100,
+    "aliases": [
+     "richard taub",
+     "taub"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Karl J. Weintraub",
+    "tier": 100,
+    "aliases": [
+     "karl weintraub",
+     "weintraub"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Asked twice: 1963 and 1977."
+   },
+   {
+    "a": "Ira A. Kipnis",
+    "tier": 100,
+    "aliases": [
+     "ira kipnis",
+     "kipnis"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kenneth J. Northcott",
+    "tier": 100,
+    "aliases": [
+     "kenneth northcott",
+     "northcott"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nancy P. Helmbold",
+    "tier": 100,
+    "aliases": [
+     "helmbold",
+     "nancy helmbold"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Peter O. Vandervoort",
+    "tier": 100,
+    "aliases": [
+     "peter vandervoort",
+     "vandervoort"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Norman H. Nachtrieb",
+    "tier": 100,
+    "aliases": [
+     "nachtrieb",
+     "norman nachtrieb"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A chemist whose 1973 address was called \"Toward Understanding\"."
+   },
+   {
+    "a": "Arnold W. Ravin",
+    "tier": 100,
+    "aliases": [
+     "arnold ravin",
+     "ravin"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Meyer W. Isenberg",
+    "tier": 100,
+    "aliases": [
+     "isenberg",
+     "meyer isenberg"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Warner A. Wick",
+    "tier": 100,
+    "aliases": [
+     "warner wick",
+     "wick"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sylvain Bromberger",
+    "tier": 100,
+    "aliases": [
+     "bromberger"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Christian Mackauer",
+    "tier": 100,
+    "aliases": [
+     "mackauer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Aaron J. Brumbaugh",
+    "tier": 100,
+    "aliases": [
+     "aaron brumbaugh",
+     "brumbaugh"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Clarence Faust",
+    "tier": 100,
+    "aliases": [
+     "faust"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Joseph Schwab",
+    "tier": 100,
+    "aliases": [
+     "schwab"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-class-day-speakers",
+  "category": "lore",
+  "prompt": "Name a guest speaker picked for UChicago Class Day.",
+  "hint": "The celebration before Convocation, since 2017",
+  "rule": "Named as the invited (non-student) Class Day speaker for any year from the first Class Day in 2017 to 2026, including one who sent a recorded greeting. Student speakers do not count.",
+  "sources": [
+   {
+    "url": "https://news.uchicago.edu/story/columnist-david-brooks-serve-uchicagos-first-class-day-speaker",
+    "title": "David Brooks to serve as first Class Day speaker"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/class-day-kicks-convocation",
+    "title": "Class Day kicks off Convocation"
+   },
+   {
+    "url": "https://college.uchicago.edu/college-programming-and-orientation/class-day",
+    "title": "Class Day, College Programming and Orientation"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/otis-w-brawley-deliver-class-day-address-during-convocation",
+    "title": "Otis W. Brawley to deliver Class Day address"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/three-fourth-year-students-selected-2022-class-day-speakers",
+    "title": "2022 Class Day speakers"
+   },
+   {
+    "url": "https://college.uchicago.edu/news/bret-stephens-ab95-named-uchicagos-2023-class-day-speaker",
+    "title": "Bret Stephens named 2023 Class Day speaker"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/anna-chlumsky-ab02-named-uchicagos-2024-class-day-speaker",
+    "title": "Anna Chlumsky named 2024 Class Day speaker"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/david-axelrod-ab76-named-uchicagos-2025-class-day-speaker",
+    "title": "David Axelrod named 2025 Class Day speaker"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/david-auburn-named-uchicagos-2026-class-day-speaker",
+    "title": "David Auburn named 2026 Class Day speaker"
+   }
+  ],
+  "answers": [
+   {
+    "a": "David Axelrod",
+    "tier": 10,
+    "aliases": [
+     "axe",
+     "axelrod"
+    ],
+    "src": [
+     2,
+     7
+    ],
+    "note": "The 2025 speaker."
+   },
+   {
+    "a": "David Brooks",
+    "tier": 30,
+    "aliases": [
+     "brooks"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The very first one, in 2017."
+   },
+   {
+    "a": "Bret Stephens",
+    "tier": 30,
+    "aliases": [
+     "brett stephens",
+     "stephens"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Valerie Jarrett",
+    "tier": 30,
+    "aliases": [
+     "jarrett"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "David Auburn",
+    "tier": 60,
+    "aliases": [
+     "auburn"
+    ],
+    "src": [
+     8
+    ],
+    "note": "The 2026 speaker."
+   },
+   {
+    "a": "Anna Chlumsky",
+    "tier": 60,
+    "aliases": [
+     "chlumski",
+     "chlumsky"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Andy Kim",
+    "tier": 60,
+    "aliases": [
+     "senator kim",
+     "congressman kim",
+     "kim"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Heidi Heitkamp",
+    "tier": 85,
+    "aliases": [
+     "heitkamp"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Rebecca Jarvis",
+    "tier": 85,
+    "aliases": [
+     "jarvis"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Otis Brawley",
+    "tier": 100,
+    "aliases": [
+     "otis w. brawley",
+     "brawley"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Samira Ahmed",
+    "tier": 100,
+    "aliases": [
+     "ahmed"
+    ],
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-fictional-maroons",
+  "category": "lore",
+  "prompt": "Name a fictional character who studied or worked at UChicago.",
+  "hint": "Movies, TV, books, plays and comics",
+  "rule": "A character from a film, TV show, book, play or comic whom a cited source describes as a student, graduate, professor, researcher or product of the University of Chicago.",
+  "sources": [
+   {
+    "url": "https://chicagomaroon.com/r1sc",
+    "title": "The Imagined Lives of UChicago's Fictional Alumni (Chicago Maroon)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_University_of_Chicago_alumni",
+    "title": "List of University of Chicago alumni, Fictional"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Indiana_Jones_(character)",
+    "title": "Indiana Jones (character)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally...",
+    "title": "When Harry Met Sally..."
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jack_McCoy",
+    "title": "Jack McCoy"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kitty_Pryde",
+    "title": "Kitty Pryde"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/V._I._Warshawski",
+    "title": "V. I. Warshawski"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abner_Ravenwood",
+    "title": "List of Indiana Jones characters"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chain_Reaction_(1996_film)",
+    "title": "Chain Reaction (1996 film)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Proof_(2005_film)",
+    "title": "Proof (2005 film)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Proof_(play)",
+    "title": "Proof (play)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Core",
+    "title": "The Core"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ravelstein",
+    "title": "Ravelstein"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Two_for_the_Road_(1967_film)",
+    "title": "Two for the Road (1967 film)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Indiana Jones",
+    "tier": 10,
+    "aliases": [
+     "indy",
+     "dr jones",
+     "henry jones jr",
+     "jones"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Studied archaeology here under Abner Ravenwood."
+   },
+   {
+    "a": "Harry Burns",
+    "tier": 30,
+    "aliases": [
+     "harry",
+     "when harry met sally harry",
+     "harry from when harry met sally"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Graduates in 1977, then shares a ride with Sally."
+   },
+   {
+    "a": "Sally Albright",
+    "tier": 30,
+    "aliases": [
+     "sally",
+     "sally from when harry met sally"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Mark Watney",
+    "tier": 30,
+    "aliases": [
+     "watney",
+     "the martian",
+     "the martian guy",
+     "matt damon in the martian"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kitty Pryde",
+    "tier": 60,
+    "aliases": [
+     "shadowcat",
+     "pryde",
+     "kitty pride"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "Went to UChicago to try for a normal life, between X-Men."
+   },
+   {
+    "a": "Richard Kimble",
+    "tier": 60,
+    "aliases": [
+     "dr kimble",
+     "kimble",
+     "the fugitive",
+     "dr richard kimble"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Catherine from Proof",
+    "tier": 60,
+    "aliases": [
+     "catherine",
+     "catherine llewellyn",
+     "proof catherine"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "V. I. Warshawski",
+    "tier": 60,
+    "aliases": [
+     "warshawski",
+     "vi warshawski",
+     "vic warshawski",
+     "victoria warshawski"
+    ],
+    "src": [
+     6
+    ],
+    "note": "The detective got in on a sports scholarship."
+   },
+   {
+    "a": "Jack McCoy",
+    "tier": 85,
+    "aliases": [
+     "mccoy",
+     "law and order mccoy"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "College here, then law school at NYU."
+   },
+   {
+    "a": "Daniel Jackson",
+    "tier": 85,
+    "aliases": [
+     "dr daniel jackson",
+     "stargate guy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Drix",
+    "tier": 85,
+    "aliases": [
+     "drixenol",
+     "osmosis jones pill",
+     "drixenol koldreliff",
+     "drixorial"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A cold pill. The Maroon notes he was developed at UChicago."
+   },
+   {
+    "a": "Robert from Proof",
+    "tier": 85,
+    "aliases": [
+     "robert",
+     "robert llewellyn",
+     "proof robert",
+     "catherine's dad"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "Hal from Proof",
+    "tier": 85,
+    "aliases": [
+     "hal",
+     "harold dobbs",
+     "hal dobbs"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Abe Ravelstein",
+    "tier": 85,
+    "aliases": [
+     "ravelstein"
+    ],
+    "src": [
+     12
+    ],
+    "note": "Saul Bellow based him on Allan Bloom, his real colleague."
+   },
+   {
+    "a": "Sarah Harding",
+    "tier": 100,
+    "aliases": [
+     "dr sarah harding",
+     "harding"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Abner Ravenwood",
+    "tier": 100,
+    "aliases": [
+     "ravenwood",
+     "professor ravenwood",
+     "marion's dad"
+    ],
+    "src": [
+     2,
+     7
+    ]
+   },
+   {
+    "a": "Dr. Mark Taylor",
+    "tier": 100,
+    "aliases": [
+     "mark taylor",
+     "taylor",
+     "code black doctor"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Eddie Kasalivich",
+    "tier": 100,
+    "aliases": [
+     "kasalivich",
+     "eddie"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Keanu Reeves as a machinist on a UChicago clean energy project."
+   },
+   {
+    "a": "Paul Shannon",
+    "tier": 100,
+    "aliases": [
+     "shannon",
+     "dr paul shannon"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Josh Keyes",
+    "tier": 100,
+    "aliases": [
+     "keyes",
+     "joshua keyes",
+     "dr josh keyes"
+    ],
+    "src": [
+     11
+    ],
+    "note": "A geophysics professor who helps drill to the center of the Earth."
+   },
+   {
+    "a": "Cathy Seligman",
+    "tier": 100,
+    "aliases": [
+     "cathy",
+     "seligman",
+     "cathy maxwell-manchester"
+    ],
+    "src": [
+     13
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-summer-breeze",
+  "category": "lore",
+  "prompt": "Name an act booked for Summer Breeze since 2010.",
+  "hint": "The MAB spring concert, through 2026",
+  "rule": "On the announced lineup of the Major Activities Board Summer Breeze concert, 2010 to 2026 (there was none in 2020; 2021 was online). Billed acts who were replaced also count. Student openers named in the cited 2010 article count.",
+  "sources": [
+   {
+    "url": "https://chicagomaroon.com/6901/artsandculture/sounds-of-summer-burst-onto-campus/",
+    "title": "Sounds of summer burst onto campus (2010)"
+   },
+   {
+    "url": "https://www.chicagomaroon.com/article/2011/4/29/crystal-castles-to-headline-summer-breeze/",
+    "title": "Crystal Castles to headline Summer Breeze (2011)"
+   },
+   {
+    "url": "https://chicagomaroon.com/15488/news/ludacris-neon-indian-cults-to-bring-variety-to-summer-breeze/",
+    "title": "Ludacris, Neon Indian, Cults (2012)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=17362",
+    "title": "Summer Breeze 2013 (Chicago Maroon)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=17218",
+    "title": "Summer Breeze 2013 lineup (Chicago Maroon)"
+   },
+   {
+    "url": "https://chicagomaroon.com/18847/news/vic-mensa-to-replace-jeremih-at-summer-breeze/",
+    "title": "Vic Mensa to replace Jeremih (2014)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=22032",
+    "title": "Summer Breeze 2015 (Chicago Maroon)"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2016",
+    "title": "MAB archive: Summer Breeze 2016"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2017",
+    "title": "MAB archive: Summer Breeze 2017"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2018",
+    "title": "MAB archive: Summer Breeze 2018"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2019",
+    "title": "MAB archive: Summer Breeze 2019"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2021",
+    "title": "MAB archive: Summer Breeze 2021"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2022",
+    "title": "MAB archive: Summer Breeze 2022"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2023",
+    "title": "MAB archive: Summer Breeze 2023"
+   },
+   {
+    "url": "http://uchicagomab.com/archive/summer-breeze-2024",
+    "title": "MAB archive: Summer Breeze 2024"
+   },
+   {
+    "url": "https://firebirdmagazine.com/concerts/uchicago-summer-breeze-2025",
+    "title": "Summer Breeze 2025 (Firebird)"
+   },
+   {
+    "url": "http://uchicagomab.com/",
+    "title": "Major Activities Board"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Ian",
+    "tier": 10,
+    "aliases": [
+     "ian rapper"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "JPEGMAFIA",
+    "tier": 10,
+    "aliases": [
+     "peggy",
+     "jpeg mafia",
+     "jpeg"
+    ],
+    "src": [
+     15
+    ],
+    "note": "Walked on stage right on time."
+   },
+   {
+    "a": "NLE Choppa",
+    "tier": 10,
+    "aliases": [
+     "choppa",
+     "nle"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Dayglow",
+    "tier": 30,
+    "aliases": [
+     "day glow"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Daya",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "COIN",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Ferg",
+    "tier": 30,
+    "aliases": [
+     "asap ferg",
+     "a$ap ferg"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Phoebe Bridgers",
+    "tier": 30,
+    "aliases": [
+     "pheobe bridgers",
+     "phoebe"
+    ],
+    "src": [
+     11
+    ],
+    "note": "Played the 2021 edition, which was online."
+   },
+   {
+    "a": "Carly Rae Jepsen",
+    "tier": 30,
+    "aliases": [
+     "carly rae",
+     "crj",
+     "jepsen"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "T-Pain",
+    "tier": 30,
+    "aliases": [
+     "tpain"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Magdalena Bay",
+    "tier": 60,
+    "aliases": [
+     "mag bay"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Swae Lee",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Kaytranada",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Flo Milli",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Becky G",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Aminé",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Jae Stephens",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Luna Li",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Indigo De Souza",
+    "tier": 60,
+    "aliases": [
+     "indigo desouza"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Tinashe",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "D.R.A.M.",
+    "tier": 60,
+    "aliases": [
+     "shelley fka dram"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Jeremih",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     5,
+     7
+    ],
+    "note": "Dropped off the 2014 bill, then headlined in 2016."
+   },
+   {
+    "a": "SOPHIE",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Ludacris",
+    "tier": 60,
+    "aliases": [
+     "luda"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Nelly",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Nas",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pusha T",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Flying Lotus",
+    "tier": 60,
+    "aliases": [
+     "flylo"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Azealia Banks",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Princess Nokia",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Empress Of",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Allie X",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Channel Tres",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Dreamer Isioma",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Vic Mensa",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     5
+    ],
+    "note": "A late substitute for Jeremih in 2014."
+   },
+   {
+    "a": "Madeon",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Baauer",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Wale",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Crystal Castles",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "TOKiMONSTA",
+    "tier": 85,
+    "aliases": [
+     "toki monsta"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Damian Marley",
+    "tier": 85,
+    "aliases": [
+     "jr gong"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cults",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Neon Indian",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "The Walkmen",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Dirty Projectors",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Smith Westerns",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Nick Cheo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Sam Gellaitry",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "AraabMUZIK",
+    "tier": 100,
+    "aliases": [
+     "araab muzik"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Lunice",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Milkman",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Green Lantern",
+    "tier": 100,
+    "aliases": [
+     "dj green lantern"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "DJ OCD Automatic",
+    "tier": 100,
+    "aliases": [
+     "ocd automatic"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Gold Horse",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-annual-events",
+  "category": "lore",
+  "prompt": "Name an annual UChicago event or tradition.",
+  "rule": "A recurring, named event, festival, celebration or campus custom that a cited university, student group or Chicago Maroon page describes as a UChicago event or tradition. Past or present.",
+  "sources": [
+   {
+    "url": "https://college.uchicago.edu/about/traditions",
+    "title": "Traditions (the College)"
+   },
+   {
+    "url": "https://housing.uchicago.edu/residence-life/traditions-and-community/",
+    "title": "House Traditions and Community"
+   },
+   {
+    "url": "https://www.uchicago.edu/who-we-are/history-and-traditions",
+    "title": "History and traditions"
+   },
+   {
+    "url": "https://college.uchicago.edu/news/uchicago-colleges-beloved-kuvia-returns-its-40th-anniversary",
+    "title": "Kuvia returns for its 40th anniversary"
+   },
+   {
+    "url": "https://coup.carrd.co/",
+    "title": "Council on University Programming"
+   },
+   {
+    "url": "https://www.uofcfolk.org/",
+    "title": "UChicago Folk Festival"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/engage/events/arts-humanities-day",
+    "title": "Arts & Humanities Day"
+   },
+   {
+    "url": "https://studentstoalumni.uchicago.edu/events/",
+    "title": "Students to Alumni events"
+   },
+   {
+    "url": "https://leadership.uchicago.edu/programs-and-events/",
+    "title": "CLI programs and events"
+   },
+   {
+    "url": "https://college.uchicago.edu/college-programming-and-orientation/class-day",
+    "title": "Class Day"
+   },
+   {
+    "url": "http://uchicagomab.com/",
+    "title": "Major Activities Board"
+   },
+   {
+    "url": "https://munuc.org/",
+    "title": "MUNUC"
+   },
+   {
+    "url": "https://www.chomun.org/",
+    "title": "ChoMUN"
+   },
+   {
+    "url": "https://uncommonhacks.com/",
+    "title": "Uncommon Hacks"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=11470",
+    "title": "FOTA launch party (Chicago Maroon, 2007)"
+   },
+   {
+    "url": "https://mlk.uchicago.edu/",
+    "title": "MLK Commemoration Celebration"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=12372",
+    "title": "U of C Traditions (Chicago Maroon)"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/beloved-holiday-performance-handels-messiah-returns-dec-7-and-8",
+    "title": "Handel's Messiah at Rockefeller Chapel"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lascivious_Costume_Ball",
+    "title": "Lascivious Costume Ball"
+   },
+   {
+    "url": "https://alumniweekend.uchicago.edu/about",
+    "title": "Alumni Weekend"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=3604",
+    "title": "Greek Sing (Chicago Maroon, 2003)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=26678",
+    "title": "MODA show (Chicago Maroon, 2019)"
+   },
+   {
+    "url": "https://civicengagement.uchicago.edu/events/physics-with-a-bang",
+    "title": "Physics with a Bang"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/programs-events/new-venture-challenge/",
+    "title": "New Venture Challenge"
+   },
+   {
+    "url": "https://college.uchicago.edu/student-life/aims-education",
+    "title": "Aims of Education"
+   },
+   {
+    "url": "https://college.uchicago.edu/college-programming-and-orientation/seniors",
+    "title": "Seniors, College Programming and Orientation"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Scav Hunt",
+    "tier": 10,
+    "aliases": [
+     "scav",
+     "scavhunt",
+     "scavenger hunt"
+    ],
+    "src": [
+     0,
+     1,
+     16
+    ]
+   },
+   {
+    "a": "Kuvia",
+    "tier": 10,
+    "aliases": [
+     "kuviasungnerk",
+     "kuviasungnerk/kangeiko",
+     "kangeiko",
+     "kuvi"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     16
+    ],
+    "note": "Go to every predawn session and you win a T-shirt."
+   },
+   {
+    "a": "Summer Breeze",
+    "tier": 10,
+    "aliases": [
+     "sb"
+    ],
+    "src": [
+     0,
+     4,
+     16
+    ]
+   },
+   {
+    "a": "Latke-Hamantash Debate",
+    "tier": 30,
+    "aliases": [
+     "latke",
+     "hamantash",
+     "the latke debate",
+     "latke hamantash",
+     "hamantash debate",
+     "latke hamantashen debate",
+     "great latke hamantash debate"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shake Day",
+    "tier": 30,
+    "aliases": [
+     "dollar shake day",
+     "$1 shakes",
+     "dollar shakes",
+     "dollar shake",
+     "shakes",
+     "milkshake day",
+     "1 dollar shake day"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "O-Week",
+    "tier": 30,
+    "aliases": [
+     "orientation",
+     "orientation week",
+     "college orientation week"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Convocation",
+    "tier": 30,
+    "aliases": [
+     "graduation",
+     "commencement"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Avoiding the seal",
+    "tier": 30,
+    "aliases": [
+     "the seal",
+     "stepping on the seal",
+     "not stepping on the seal",
+     "reynolds club seal",
+     "university seal",
+     "dont step on the seal"
+    ],
+    "src": [
+     0,
+     16
+    ],
+    "note": "A Maroon writer suspects facilities staff started it to save the metal."
+   },
+   {
+    "a": "Aims of Education",
+    "tier": 30,
+    "aliases": [
+     "aims",
+     "aims of education address",
+     "aims lecture"
+    ],
+    "src": [
+     2,
+     24
+    ]
+   },
+   {
+    "a": "Polar Bear Run",
+    "tier": 60,
+    "aliases": [
+     "polar bear",
+     "naked run",
+     "polar run"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Homecoming",
+    "tier": 60,
+    "aliases": [
+     "hoco",
+     "homecoming week"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Family Weekend",
+    "tier": 60,
+    "aliases": [
+     "parents weekend",
+     "family week"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Class Day",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Senior Week",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "RC Party",
+    "tier": 60,
+    "aliases": [
+     "rso fair",
+     "reynolds club party",
+     "student activities fair",
+     "club fair",
+     "involvement fair"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Glow Party",
+    "tier": 60,
+    "aliases": [
+     "glarty"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Better known as Glarty."
+   },
+   {
+    "a": "Primal Scream",
+    "tier": 60,
+    "aliases": [
+     "finals scream"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Late Night Breakfast",
+    "tier": 60,
+    "aliases": [
+     "midnight breakfast",
+     "finals breakfast"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Snow Ball",
+    "tier": 60,
+    "aliases": [
+     "snowball",
+     "winter formal"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Broomball",
+    "tier": 60,
+    "aliases": [
+     "chairman's broomball cup",
+     "broomball cup",
+     "broomball tournament"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Art to Live With",
+    "tier": 60,
+    "aliases": [
+     "artwork loan",
+     "art loan program",
+     "borrowing art",
+     "art to live with program"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Study Breaks",
+    "tier": 60,
+    "aliases": [
+     "study break",
+     "house study break"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "House Olympics",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Folk Festival",
+    "tier": 60,
+    "aliases": [
+     "uchicago folk festival",
+     "folk fest"
+    ],
+    "src": [
+     5
+    ],
+    "note": "The 2027 edition is number 67."
+   },
+   {
+    "a": "MUNUC",
+    "tier": 60,
+    "aliases": [
+     "high school model un"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "ChoMUN",
+    "tier": 60,
+    "aliases": [
+     "college model un"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "FOTA",
+    "tier": 60,
+    "aliases": [
+     "festival of the arts"
+    ],
+    "src": [
+     14
+    ],
+    "note": "Running since 1963."
+   },
+   {
+    "a": "Alumni Weekend",
+    "tier": 60,
+    "aliases": [
+     "alumni reunion",
+     "reunion",
+     "reunions"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "MODA show",
+    "tier": 60,
+    "aliases": [
+     "moda",
+     "moda fashion show",
+     "fashion show",
+     "atelier moda"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Uncommon Hacks",
+    "tier": 60,
+    "aliases": [
+     "hackathon"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Lascivious Costume Ball",
+    "tier": 60,
+    "aliases": [
+     "lascivious ball",
+     "lcb",
+     "costume ball"
+    ],
+    "src": [
+     18
+    ],
+    "note": "Founded in 1970 as a rejection of the Washington Prom."
+   },
+   {
+    "a": "Handel's Messiah",
+    "tier": 60,
+    "aliases": [
+     "messiah",
+     "messiah at rockefeller",
+     "messiah sing"
+    ],
+    "src": [
+     17
+    ],
+    "note": "Sung in Rockefeller Chapel every year since 1930."
+   },
+   {
+    "a": "Fall Show",
+    "tier": 85,
+    "aliases": [
+     "mab fall show"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Winter Freeze",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Battle of the DJs",
+    "tier": 85,
+    "aliases": [
+     "dj battle"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "New Venture Challenge",
+    "tier": 85,
+    "aliases": [
+     "nvc"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "MLK Commemoration",
+    "tier": 85,
+    "aliases": [
+     "mlk day celebration",
+     "mlk commemoration celebration",
+     "mlk day"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Hot Chocolate Night",
+    "tier": 85,
+    "aliases": [
+     "hot cocoa night",
+     "stat hot chocolate night"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Global Pub Trivia Night",
+    "tier": 85,
+    "aliases": [
+     "pub trivia",
+     "trivia night",
+     "global trivia night"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Engagement Expo",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Formal Dinners and Teas",
+    "tier": 85,
+    "aliases": [
+     "formal dinner",
+     "house tea",
+     "tea",
+     "teas",
+     "formal dinners",
+     "house dinner"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Summer Breeze Carnival",
+    "tier": 85,
+    "aliases": [
+     "carnival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Lake jump",
+    "tier": 85,
+    "aliases": [
+     "polar plunge",
+     "jumping in the lake",
+     "jump into lake michigan",
+     "lake plunge"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Kuvia week includes a leap into Lake Michigan."
+   },
+   {
+    "a": "Sunrise at the Point",
+    "tier": 85,
+    "aliases": [
+     "walk to the point",
+     "point sunrise",
+     "sunrise at promontory point"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Arts & Humanities Day",
+    "tier": 85,
+    "aliases": [
+     "humanities day",
+     "humanities open house"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Interfraternity Sing",
+    "tier": 85,
+    "aliases": [
+     "greek sing",
+     "the sing",
+     "inter-fraternity sing",
+     "ifc sing"
+    ],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Washington Prom",
+    "tier": 85,
+    "aliases": [
+     "washington promenade",
+     "wash prom"
+    ],
+    "src": [
+     18
+    ],
+    "note": "A formal dance held from 1903."
+   },
+   {
+    "a": "House mascots",
+    "tier": 85,
+    "aliases": [
+     "house t-shirts",
+     "house mascot"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Physics with a Bang",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Thankful Thursday",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Giving Tuesday",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Senior Class Gift",
+    "tier": 100,
+    "aliases": [
+     "class gift"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Snack & Chat",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Uncommon Nights",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Harper Lectures",
+    "tier": 100,
+    "aliases": [
+     "harper lecture"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Ryerson Lecture",
+    "tier": 100,
+    "aliases": [
+     "nora and edward ryerson lecture",
+     "ryerson lectures"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Hating the Core",
+    "tier": 100,
+    "aliases": [
+     "complaining about the core"
+    ],
+    "src": [
+     16
+    ],
+    "note": "The Maroon called the Core the least demanding it had been in decades."
+   },
+   {
+    "a": "T-shirt slogans",
+    "tier": 100,
+    "aliases": [
+     "where fun comes to die",
+     "where fun comes to die shirts",
+     "where fun goes to die"
+    ],
+    "src": [
+     16
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-latke-debaters",
+  "category": "lore",
+  "prompt": "Name someone in the official Latke-Hamantash Debate book.",
+  "hint": "Think famous professors, including Nobel winners",
+  "rule": "Credited as a contributor (essay, \"Nosh\" or foreword) in the published contents of The Great Latke-Hamantash Debate, University of Chicago Press, or as its editor.",
+  "sources": [
+   {
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/G/bo3637853.html",
+    "title": "The Great Latke-Hamantash Debate (UChicago Press)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Milton Friedman",
+    "tier": 10,
+    "aliases": [
+     "friedman"
+    ],
+    "src": [
+     0
+    ],
+    "note": "His entry puts the latke and the hamantash on the fifty-yard line."
+   },
+   {
+    "a": "Martha Nussbaum",
+    "tier": 10,
+    "aliases": [
+     "martha c. nussbaum",
+     "nussbaum"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Contributed a lost Euripides play called The Cooks of Troy."
+   },
+   {
+    "a": "Allan Bloom",
+    "tier": 30,
+    "aliases": [
+     "bloom"
+    ],
+    "src": [
+     0
+    ],
+    "note": "His piece is titled Restoring the Jewish Canon."
+   },
+   {
+    "a": "Hanna Holborn Gray",
+    "tier": 30,
+    "aliases": [
+     "hanna gray",
+     "hannah gray",
+     "gray"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Wrote on the latke's role in the Renaissance."
+   },
+   {
+    "a": "Leon Lederman",
+    "tier": 30,
+    "aliases": [
+     "leon m. lederman",
+     "lederman"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The physicist wrote on paired matter, edible and inedible."
+   },
+   {
+    "a": "Geoffrey Stone",
+    "tier": 30,
+    "aliases": [
+     "geoffrey r. stone",
+     "geof stone",
+     "stone"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A law professor on the rights and wrongs of latkes."
+   },
+   {
+    "a": "Ted Cohen",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Edward Kolb",
+    "tier": 60,
+    "aliases": [
+     "rocky kolb",
+     "edward w. kolb",
+     "kolb"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Harry Kalven Jr.",
+    "tier": 60,
+    "aliases": [
+     "kalven",
+     "harry kalven"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wendy Doniger",
+    "tier": 60,
+    "aliases": [
+     "doniger"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tom Mitchell",
+    "tier": 60,
+    "aliases": [
+     "w.j.t. mitchell",
+     "mitchell"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sol Tax",
+    "tier": 60,
+    "aliases": [
+     "tax"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stuart Tave",
+    "tier": 85,
+    "aliases": [
+     "tave"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Took on Jane Austen's love and latkes."
+   },
+   {
+    "a": "Alan Gewirth",
+    "tier": 85,
+    "aliases": [
+     "gewirth"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Israel Herstein",
+    "tier": 85,
+    "aliases": [
+     "israel n. herstein",
+     "herstein"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Elihu Katz",
+    "tier": 85,
+    "aliases": [
+     "katz"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Barbara Maria Stafford",
+    "tier": 85,
+    "aliases": [
+     "barbara stafford",
+     "stafford"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Françoise Meltzer",
+    "tier": 85,
+    "aliases": [
+     "meltzer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Michael Silverstein",
+    "tier": 85,
+    "aliases": [
+     "silverstein"
+    ],
+    "src": [
+     0
+    ],
+    "note": "His title: Heartburn as a Cultural System."
+   },
+   {
+    "a": "Judith Shapiro",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Zalman Usiskin",
+    "tier": 85,
+    "aliases": [
+     "usiskin"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bernard Cohn",
+    "tier": 85,
+    "aliases": [
+     "bernard s. cohn",
+     "barney cohn",
+     "cohn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Robert Kirschner",
+    "tier": 85,
+    "aliases": [
+     "kirschner"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jerrold Sadock",
+    "tier": 85,
+    "aliases": [
+     "jerry sadock",
+     "jerrold m. sadock",
+     "sadock"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Josef Stern",
+    "tier": 85,
+    "aliases": [
+     "stern"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Isaac Abella",
+    "tier": 85,
+    "aliases": [
+     "abella"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Philip Gossett",
+    "tier": 85,
+    "aliases": [
+     "gossett"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Judith Zeitlin",
+    "tier": 85,
+    "aliases": [
+     "zeitlin"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Revealed the secret history of the hamantash in China."
+   },
+   {
+    "a": "Harold T. Shapiro",
+    "tier": 85,
+    "aliases": [
+     "harold shapiro"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bernard Weisberger",
+    "tier": 100,
+    "aliases": [
+     "weisberger"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lawrence Sherman",
+    "tier": 100,
+    "aliases": [
+     "sherman"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Argued about the hamantash in Shakespeare."
+   },
+   {
+    "a": "Leon Carnovsky",
+    "tier": 100,
+    "aliases": [
+     "carnovsky"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Went at it through bibliography."
+   },
+   {
+    "a": "Peter Dembowski",
+    "tier": 100,
+    "aliases": [
+     "dembowski"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Traced the latke and hamantash through Old and New French."
+   },
+   {
+    "a": "David Malament",
+    "tier": 100,
+    "aliases": [
+     "malament"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Marvin Mirsky",
+    "tier": 100,
+    "aliases": [
+     "mirsky"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Steven Watter",
+    "tier": 100,
+    "aliases": [
+     "watter"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Harold Wechsler",
+    "tier": 100,
+    "aliases": [
+     "wechsler"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Herbert Kelman",
+    "tier": 100,
+    "aliases": [
+     "kelman"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "William Meadow",
+    "tier": 100,
+    "aliases": [
+     "meadow"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Paul Root Wolpe",
+    "tier": 100,
+    "aliases": [
+     "paul wolpe",
+     "wolpe"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Godfrey Getz",
+    "tier": 100,
+    "aliases": [
+     "getz"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Murray Loew",
+    "tier": 100,
+    "aliases": [
+     "loew"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jacob Feldman",
+    "tier": 100,
+    "aliases": [
+     "feldman"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shalom Schwartz",
+    "tier": 100,
+    "aliases": [
+     "schwartz"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jacob Getzels",
+    "tier": 100,
+    "aliases": [
+     "getzels"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stephen Z. Cohen",
+    "tier": 100,
+    "aliases": [
+     "stephen cohen"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nancy Stein",
+    "tier": 100,
+    "aliases": [
+     "stein"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "John Laster",
+    "tier": 100,
+    "aliases": [
+     "laster"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Edward Stankiewicz",
+    "tier": 100,
+    "aliases": [
+     "stankiewicz"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Wrote an ode to the latke."
+   },
+   {
+    "a": "Simon Hellerstein",
+    "tier": 100,
+    "aliases": [
+     "hellerstein"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Submitted an acrostic in homage to a latke."
+   },
+   {
+    "a": "Ralph Marcus",
+    "tier": 100,
+    "aliases": [
+     "marcus"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roger Weiss",
+    "tier": 100,
+    "aliases": [
+     "weiss"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Emilie Passow",
+    "tier": 100,
+    "aliases": [
+     "passow"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Marianne H. Whatley",
+    "tier": 100,
+    "aliases": [
+     "marianne whatley",
+     "whatley"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hasia Diner",
+    "tier": 100,
+    "aliases": [
+     "diner"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Robin Leidner",
+    "tier": 100,
+    "aliases": [
+     "leidner"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Eugene Goodheart",
+    "tier": 100,
+    "aliases": [
+     "goodheart"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Harry Harootunian",
+    "tier": 100,
+    "aliases": [
+     "harootunian"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Howard Aronson",
+    "tier": 100,
+    "aliases": [
+     "aronson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ralph Nicholas",
+    "tier": 100,
+    "aliases": [
+     "nicholas"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Morrel Cohen",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "John Lantos",
+    "tier": 100,
+    "aliases": [
+     "lantos"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bernard Silberman",
+    "tier": 100,
+    "aliases": [
+     "silberman"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Richard Lashof",
+    "tier": 100,
+    "aliases": [
+     "lashof"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ruth Fredman Cernea",
+    "tier": 100,
+    "aliases": [
+     "ruth cernea",
+     "cernea"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Edited the whole thing."
+   }
+  ]
+ }
+]

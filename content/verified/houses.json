@@ -1,0 +1,197 @@
+{
+  "source": "https://housing.uchicago.edu/residence-life/residential-commons/",
+  "houses": [
+    {
+      "name": "Chamberlin House",
+      "hall": "Burton-Judson Courts"
+    },
+    {
+      "name": "Coulter House",
+      "hall": "Burton-Judson Courts"
+    },
+    {
+      "name": "Dodd-Mead House",
+      "hall": "Burton-Judson Courts"
+    },
+    {
+      "name": "Linn-Mathews House",
+      "hall": "Burton-Judson Courts"
+    },
+    {
+      "name": "Salisbury House",
+      "hall": "Burton-Judson Courts"
+    },
+    {
+      "name": "Vincent House",
+      "hall": "Burton-Judson Courts"
+    },
+    {
+      "name": "Behar House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Boyer House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Dougan-Niklason House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Rogers House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Strongin House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Thangaraj House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Trott House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Yuen House",
+      "hall": "Campus North Residential Commons"
+    },
+    {
+      "name": "Booth House",
+      "hall": "International House"
+    },
+    {
+      "name": "Breckinridge House",
+      "hall": "International House"
+    },
+    {
+      "name": "Phoenix House",
+      "hall": "International House"
+    },
+    {
+      "name": "Shorey House",
+      "hall": "International House"
+    },
+    {
+      "name": "Thompson House",
+      "hall": "International House"
+    },
+    {
+      "name": "Alper House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "Flint House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "Graham House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "Hoover House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "May House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "Rickert House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "Wallace House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "Woodward House",
+      "hall": "Max Palevsky Residential Commons"
+    },
+    {
+      "name": "Cathey House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "Crown House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "DelGiorno House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "Halperin House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "Jannotta House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "Keller House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "Kenwood House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "Wendt House",
+      "hall": "Renee Granville-Grossman Residential Commons"
+    },
+    {
+      "name": "Hitchcock House",
+      "hall": "Snell-Hitchcock Hall"
+    },
+    {
+      "name": "Snell House",
+      "hall": "Snell-Hitchcock Hall"
+    },
+    {
+      "name": "Baker House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Casner House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Chenn House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Eka House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Fama House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Gallo House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Han House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Liew House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Markovitz House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Rustandy House",
+      "hall": "Woodlawn Residential Commons"
+    },
+    {
+      "name": "Yovovich House",
+      "hall": "Woodlawn Residential Commons"
+    }
+  ]
+}

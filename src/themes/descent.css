@@ -1,0 +1,94 @@
+/* A1 Descent. The card is a library catalogue card: ruled margin, punched hole, one rubber stamp. Colours come from descent/art.ts. */
+[data-theme="descent"] {
+  --ink: #2a1826; --line: #2a1826; --paper: #f8eed6; --paper-2: #e6d3af; --maroon: #8f1d2e; --accent: #8f1d2e; --on-accent: #fff4dc; --dim: #6a4c4c;
+  --t0: #6b5a6a; --t10: #48608a; --t30: #8a5410; --t60: #a4430f; --t85: #8f1d2e; --t100: #8f1d2e;
+  --slip: var(--f-vt), var(--f-jersey), monospace; --lift: 3px;
+}
+[data-theme="descent"] .card { position: relative; border-color: var(--ink); box-shadow: inset 0 0 0 3px #fff8e6, 6px 6px 0 #170d18; }
+[data-theme="descent"] .icon, [data-theme="descent"] .chip { box-shadow: inset -2px -2px 0 var(--paper-2), 3px 3px 0 #170d18; }
+[data-theme="descent"] .go { box-shadow: inset 3px 3px 0 #c04440, inset -3px -3px 0 #5c1122, 4px 4px 0 #170d18; }
+[data-theme="descent"] :is(.icon, .chip, .go):active { box-shadow: none; }
+
+/* Margin line and punched hole. */
+[data-theme="descent"] :is(.ask, .start) { padding-left: 40px; }
+[data-theme="descent"] :is(.ask, .start)::before { content: ""; position: absolute; left: 24px; top: 3px; bottom: 3px; width: 2px; background: #d98a7c; }
+[data-theme="descent"] :is(.ask, .start)::after { content: ""; position: absolute; left: 4px; top: 50%; width: 15px; height: 15px; margin-top: -8px; background: #170d18; clip-path: polygon(3px 0, 12px 0, 12px 3px, 15px 3px, 15px 12px, 12px 12px, 12px 15px, 3px 15px, 3px 12px, 0 12px, 0 3px, 3px 3px); }
+[data-theme="descent"] .meta { font: 400 21px/1 var(--slip); color: var(--maroon); border-bottom: 2px solid #d98a7c; padding-bottom: 6px; }
+[data-theme="descent"] .hint, [data-theme="descent"] .src { font: 400 20px/1.1 var(--slip); }
+[data-theme="descent"] .guess, [data-theme="descent"] .who :is(input, select) { background: #fffaf0; }
+[data-theme="descent"] .guess { border-width: 2px; border-bottom-width: 5px; }
+[data-theme="descent"] .guess::placeholder { color: #7a6660; opacity: 1; }
+[data-theme="descent"] .time { height: 22px; }
+[data-theme="descent"] .guess:read-only { left: 40px; bottom: 20px; width: 1px; padding: 0; border: 0; }
+[data-theme="descent"] .verdict + form .go { margin-left: auto; }
+
+/* Seven index tabs on the top edge, one per prompt. */
+[data-theme="descent"] .tabs7 { position: absolute; right: 14px; bottom: 100%; display: flex; align-items: flex-end; gap: 3px; margin-bottom: 3px; }
+[data-theme="descent"] .tabs7 i { width: 24px; height: 10px; background: var(--paper-2); border: 3px solid var(--ink); border-bottom: 0; }
+[data-theme="descent"] .tabs7 i[data-now] { height: 16px; background: var(--paper); }
+[data-theme="descent"] .tabs7 i[data-tier] { background: var(--c); }
+
+/* The line under the title is the label off a book spine. */
+[data-theme="descent"] .logo { text-shadow: 0 4px 0 #2a1826, 4px 0 0 #2a1826, -4px 0 0 #2a1826, 0 -4px 0 #2a1826, 4px 4px 0 #2a1826, -4px 4px 0 #2a1826, 4px -4px 0 #2a1826, -4px -4px 0 #2a1826, 0 10px 0 #8f1d2e, 4px 9px 0 #8f1d2e, -4px 9px 0 #8f1d2e; }
+[data-theme="descent"] .tag { margin-top: 22px; padding: 3px 12px 4px; background: var(--paper); color: var(--maroon); border: 3px solid var(--ink); text-shadow: none; font-size: 22px; line-height: 1.15; }
+[data-theme="descent"] .foot { padding: 2px 10px 3px; background: #2a1826; text-shadow: none; }
+
+/* The stamp. */
+[data-theme="descent"] .verdict .tier { justify-self: start; gap: 14px; margin: 4px 0 6px; padding: 5px 12px 4px; color: var(--c); border: 3px solid var(--c); box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 3px var(--c); font-size: 23px; line-height: 1; text-transform: uppercase; rotate: -2deg; animation: stamp 0.22s steps(4) both; }
+[data-theme="descent"] .verdict .tier .gem { display: none; }
+[data-theme="descent"] .verdict .tier b { font-size: 26px; }
+[data-theme="descent"] .verdict[data-tier="100"] .tier { background: var(--c); color: var(--on-accent); box-shadow: inset 0 0 0 2px var(--c), inset 0 0 0 3px var(--on-accent); }
+@keyframes stamp { from { scale: 1.7; opacity: 0; } }
+
+[data-theme="descent"] .hud { align-items: flex-start; }
+[data-theme="descent"] .hud > span { height: 40px; min-height: 0; padding: 0 12px; background: #2a1826; border: 3px solid #170d18; box-shadow: inset 0 0 0 1px #6b5a6a; }
+[data-theme="descent"] .hud small { opacity: 1; color: #dbc6a3; }
+
+/* Depth gauge: a rope with knots. Numbers all the way down, one name at a time. */
+[data-theme="descent"] .rail { counter-reset: d -100; width: 4px; background: repeating-linear-gradient(#dbc6a3 0 6px, #a4673f 6px 9px); outline: 2px solid #170d18; right: 30px; }
+[data-theme="descent"] .rail li { counter-increment: d 100; width: 16px; height: 6px; right: -6px; border: 2px solid #170d18; background: #bba491; }
+[data-theme="descent"] .rail li[data-past] { background: #c04440; }
+[data-theme="descent"] .rail li:not(.me)::after { content: counter(d); position: absolute; right: 20px; top: 50%; translate: 0 -50%; font: 400 20px/1 var(--slip); color: #f8eed6; text-shadow: 2px 0 #170d18, -2px 0 #170d18, 0 2px #170d18, 0 -2px #170d18, 2px 2px #170d18, -2px -2px #170d18, 2px -2px #170d18, -2px 2px #170d18; }
+[data-theme="descent"] .rail li span { display: none; }
+[data-theme="descent"] .rail li[data-past]:not(:has(~ li[data-past]))::after { color: #ffcf66; }
+[data-theme="descent"] .rail .me { width: 24px; height: 16px; right: -10px; background: #c04440; border: 3px solid #170d18; box-shadow: inset 0 3px 0 #ffcf66; }
+
+/* Results are the date-due slip. */
+[data-theme="descent"] .done { gap: 8px; }
+[data-theme="descent"] .done > .row { position: sticky; bottom: -18px; margin: 0 -18px -18px; padding: 10px 18px 14px; background: var(--paper); border-top: 2px solid #d98a7c; z-index: 1; }
+[data-theme="descent"] .picks li { padding: 5px 0; } [data-theme="descent"] .picks li:last-child { border-bottom: 0; }
+[data-theme="descent"] .total b { color: var(--maroon); }
+[data-theme="descent"] .picks { border-top: 2px solid #d98a7c; }
+[data-theme="descent"] .picks li { border-bottom-color: #d9c39a; }
+[data-theme="descent"] .picks :is(small, em) { font: 400 19px/1 var(--slip); }
+@media (min-width: 721px) { [data-theme="descent"] .tag { max-width: none; } }
+/* Big screens: the card moves right of the middle, so the shaft and the room are open on the left. */
+@media (min-width: 1080px) and (min-aspect-ratio: 4/3) {
+  [data-theme="descent"] .play > .ask { width: 560px; align-self: flex-start; margin-left: min(calc(50% + 32px), calc(100% - 642px)); }
+  [data-theme="descent"] .end { justify-items: start; }
+  [data-theme="descent"] .end > .done { margin-left: min(calc(50% + 32px), calc(100% - 602px)); }
+}
+/* A phone with the keyboard open. Clock, question, answer, nothing else. */
+[data-theme="descent"] .play { container-type: size; }
+@container (max-height: 430px) {
+  [data-theme="descent"] .play > .ask { gap: 6px; padding-top: 10px; padding-bottom: 10px; }
+  [data-theme="descent"] .play .meta { display: none; }
+  [data-theme="descent"] .play .prompt { font-size: 23px; line-height: 1.02; }
+  [data-theme="descent"] .play .ask form { gap: 7px; }
+  [data-theme="descent"] .play .guess:not(:read-only) { height: 44px; }
+  [data-theme="descent"] .play .go { min-height: 42px; font-size: 22px; padding-block: 0; }
+}
+@media (max-width: 720px) {
+  [data-theme="descent"] .tag { margin-top: 20px; padding: 2px 9px 3px; font-size: 18px; max-width: none; }
+  [data-theme="descent"] .start .go { font-size: 23px; padding-inline: 8px; }
+  /* Leave the top third to Ash and the place they reached. */
+  [data-theme="descent"] .end { padding: 32dvh 10px 12px; align-items: end; }
+  [data-theme="descent"] .done > .row { bottom: -14px; margin: 0 -14px -14px; padding: 10px 14px 12px; }
+  [data-theme="descent"] :is(.ask, .start) { padding-left: 32px; }
+  [data-theme="descent"] :is(.ask, .start)::before { left: 20px; }
+}
+@media (max-width: 380px) {
+  [data-theme="descent"] .hud { left: 56px; right: 54px; gap: 6px; }
+  [data-theme="descent"] .hud > span { padding: 0 8px; gap: 5px; font-size: 18px; }
+  [data-theme="descent"] .hud .pts b { font-size: 23px; }
+}

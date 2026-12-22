@@ -1,0 +1,56 @@
+[
+  {"id": "warmup-l-lines", "category": "warmup", "prompt": "Name an L line.", "hint": "Just the color. There are eight.", "rule": "One of the eight CTA rail lines.",
+   "sources": [
+    {"url": "https://www.transitchicago.com/traintracker/", "title": "CTA Train Tracker"}
+   ],
+   "answers": [
+    {"a": "Red Line", "tier": 10, "aliases": ["red"], "src": [0]},
+    {"a": "Green Line", "tier": 30, "aliases": ["green"], "src": [0]},
+    {"a": "Blue Line", "tier": 30, "aliases": ["blue"], "src": [0]},
+    {"a": "Brown Line", "tier": 60, "aliases": ["brown"], "src": [0]},
+    {"a": "Orange Line", "tier": 60, "aliases": ["orange"], "src": [0]},
+    {"a": "Pink Line", "tier": 85, "aliases": ["pink"], "src": [0]},
+    {"a": "Purple Line", "tier": 85, "aliases": ["purple", "purple line express", "purple express"], "src": [0]},
+    {"a": "Yellow Line", "tier": 100, "aliases": ["yellow", "skokie swift"], "src": [0]}
+   ]},
+  {"id": "warmup-great-lake-states", "category": "warmup", "prompt": "Name a state that touches a Great Lake.", "hint": "You can see one of the lakes from the Point.", "rule": "One of the eight US states with Great Lakes shoreline.",
+   "sources": [
+    {"url": "https://coast.noaa.gov/states/fast-facts/great-lakes.html", "title": "Great Lakes fast facts, NOAA Office for Coastal Management"}
+   ],
+   "answers": [
+    {"a": "Illinois", "tier": 10, "aliases": ["il", "ill", "illinoise"], "src": [0]},
+    {"a": "Michigan", "tier": 10, "aliases": ["mi", "mich", "michagan"], "src": [0]},
+    {"a": "Wisconsin", "tier": 30, "aliases": ["wi", "wisc", "wisconson"], "src": [0]},
+    {"a": "Indiana", "tier": 30, "aliases": ["in", "ind"], "src": [0]},
+    {"a": "Ohio", "tier": 60, "aliases": ["oh"], "src": [0]},
+    {"a": "Minnesota", "tier": 60, "aliases": ["mn", "minn", "minnesotta"], "src": [0]},
+    {"a": "New York", "tier": 85, "aliases": ["ny", "nyc", "new york state"], "src": [0]},
+    {"a": "Pennsylvania", "tier": 100, "aliases": ["pa", "penn", "pensylvania"], "src": [0]}
+   ]},
+  {"id": "warmup-elements-people", "category": "warmup", "prompt": "Name an element named after a person.", "hint": "Try the bottom of the periodic table.", "rule": "Listed on Wikipedia as a chemical element named, directly or through a mineral, institute or company, after a person.",
+   "sources": [
+    {"url": "https://en.wikipedia.org/wiki/List_of_chemical_elements_named_after_people", "title": "List of chemical elements named after people (Wikipedia)"},
+    {"url": "https://en.wikipedia.org/wiki/Enrico_Fermi", "title": "Enrico Fermi (Wikipedia)"}
+   ],
+   "answers": [
+    {"a": "Einsteinium", "tier": 10, "aliases": ["es", "einstienium"], "src": [0]},
+    {"a": "Americium", "tier": 60, "aliases": ["am", "americum"], "src": [0]},
+    {"a": "Berkelium", "tier": 60, "aliases": ["bk", "berkeley"], "src": [0]},
+    {"a": "Curium", "tier": 10, "aliases": ["cm", "curie"], "src": [0]},
+    {"a": "Fermium", "tier": 30, "aliases": ["fm", "fermi"], "src": [0, 1], "note": "Fermi built the first reactor under Stagg Field. He also got element 100."},
+    {"a": "Rutherfordium", "tier": 30, "aliases": ["rf", "rutherford"], "src": [0]},
+    {"a": "Nobelium", "tier": 30, "aliases": ["no", "noblium", "nobel"], "src": [0]},
+    {"a": "Mendelevium", "tier": 30, "aliases": ["md", "mendeleevium", "mendeleev"], "src": [0]},
+    {"a": "Bohrium", "tier": 60, "aliases": ["bh", "borium", "bohr"], "src": [0]},
+    {"a": "Seaborgium", "tier": 60, "aliases": ["sg", "seaborg"], "src": [0], "note": "Seaborg was still alive when it was named."},
+    {"a": "Copernicium", "tier": 60, "aliases": ["cn", "copernicum", "copernicus"], "src": [0]},
+    {"a": "Lawrencium", "tier": 60, "aliases": ["lr", "laurencium", "lawrence"], "src": [0]},
+    {"a": "Roentgenium", "tier": 85, "aliases": ["rg", "rontgenium", "roentgen"], "src": [0]},
+    {"a": "Meitnerium", "tier": 85, "aliases": ["mt", "meitner"], "src": [0]},
+    {"a": "Oganesson", "tier": 85, "aliases": ["og", "oganeson", "oganessian"], "src": [0]},
+    {"a": "Flerovium", "tier": 85, "aliases": ["fl", "florovium"], "src": [0]},
+    {"a": "Livermorium", "tier": 85, "aliases": ["lv", "livermore"], "src": [0]},
+    {"a": "Gadolinium", "tier": 100, "aliases": ["gd", "gadolinum"], "src": [0], "note": "One of only two on this list found in nature."},
+    {"a": "Samarium", "tier": 100, "aliases": ["sm", "samarum"], "src": [0]}
+   ]}
+]

@@ -1,0 +1,5527 @@
+[
+  {
+    "id": "campus-library",
+    "category": "campus",
+    "prompt": "Name a campus library.",
+    "hint": "Open now. Reading rooms and special collections count.",
+    "rule": "Accept any current library or research collection of the University of Chicago Library, Harper's reading room, and the other named libraries on the campus map or run by a campus unit (ISAC Research Archives, Center for Research Libraries, the Library room in Ida Noyes). Reject closed departmental libraries (Chemistry, Classics, Billings, Business, Education, Yerkes), House and Lab Schools libraries, cafes, study lounges and city libraries.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://guides.lib.uchicago.edu/internationalstudents/spaces",
+        "title": "Campus Libraries, UChicago Library guide"
+      },
+      {
+        "url": "https://rooms.lib.uchicago.edu/hours",
+        "title": "Library hours and site menu, UChicago Library"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/University_of_Chicago_Library",
+        "title": "University of Chicago Library, Wikipedia"
+      },
+      {
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+        "title": "University of Chicago Directory Map 2024"
+      },
+      {
+        "url": "https://isac.uchicago.edu/about-the-library",
+        "title": "About the Library, Institute for the Study of Ancient Cultures"
+      },
+      {
+        "url": "https://studentcenters.uchicago.edu/facilities-spaces/",
+        "title": "Facilities and Capacities, Student Centers"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/",
+        "title": "Explore Locations, Architecture at the University of Chicago"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Regenstein Library",
+        "tier": 10,
+        "aliases": [
+          "the reg",
+          "reg",
+          "regenstein",
+          "joseph regenstein library",
+          "the regenstein",
+          "regenstien",
+          "b level",
+          "a level",
+          "jrl",
+          "joseph regenstein"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Mansueto Library",
+        "tier": 10,
+        "aliases": [
+          "mansueto",
+          "the egg",
+          "the dome",
+          "joe and rika mansueto library",
+          "manseuto",
+          "mansuetto",
+          "mansueto dome"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ],
+        "note": "The glass dome is by Murphy/Jahn, 2011. The books live in automated storage."
+      },
+      {
+        "a": "Harper Memorial Library",
+        "tier": 10,
+        "aliases": [
+          "harper",
+          "harper reading room",
+          "harper library",
+          "harper main reading room",
+          "arley d cathey learning center",
+          "cathey learning center"
+        ],
+        "src": [
+          2,
+          3
+        ],
+        "note": "Still called a library, but only a reading room now. No collection to borrow."
+      },
+      {
+        "a": "John Crerar Library",
+        "tier": 30,
+        "aliases": [
+          "crerar",
+          "crerar library",
+          "the crerar",
+          "cerar",
+          "creerar",
+          "science library",
+          "jcl",
+          "john crerar"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "D'Angelo Law Library",
+        "tier": 30,
+        "aliases": [
+          "law library",
+          "dangelo",
+          "d angelo",
+          "law school library",
+          "the law library",
+          "d angelo law library",
+          "dangelo law",
+          "law",
+          "law school",
+          "dangelo library"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Eckhart Library",
+        "tier": 60,
+        "aliases": [
+          "eckhart",
+          "math library",
+          "eckart",
+          "mathematics library"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "So small that the Library gives it no noise zones."
+      },
+      {
+        "a": "Social Work Library",
+        "tier": 60,
+        "aliases": [
+          "ssa library",
+          "crown library",
+          "crown family school library",
+          "social service administration library",
+          "social work",
+          "ssa"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Special Collections",
+        "tier": 60,
+        "aliases": [
+          "special collections research center",
+          "scrc",
+          "hanna holborn gray special collections",
+          "hanna holborn gray special collections research center",
+          "rare books",
+          "special collections library",
+          "hanna gray"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Map Collection",
+        "tier": 85,
+        "aliases": [
+          "maps",
+          "map library",
+          "the map room",
+          "map room",
+          "maps collection"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "East Asian Collection",
+        "tier": 85,
+        "aliases": [
+          "east asia library",
+          "east asian library",
+          "east asia collection",
+          "asian library"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Southern Asia Collection",
+        "tier": 100,
+        "aliases": [
+          "south asia collection",
+          "south asia library",
+          "southern asia library",
+          "south asian collection"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Center for Research Libraries",
+        "tier": 100,
+        "aliases": [
+          "crl",
+          "center for research library"
+        ],
+        "src": [
+          3
+        ],
+        "note": "On the campus map, but not part of the University Library."
+      },
+      {
+        "a": "ISAC Research Archives",
+        "tier": 100,
+        "aliases": [
+          "research archives",
+          "oriental institute library",
+          "isac library",
+          "oi library",
+          "oi research archives"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Non-circulating. It covers the ancient Middle East and north Africa."
+      },
+      {
+        "a": "Ida Noyes Library",
+        "tier": 100,
+        "aliases": [
+          "ida noyes",
+          "ida library",
+          "the library in ida noyes",
+          "ida noyes hall library"
+        ],
+        "src": [
+          5
+        ],
+        "note": "A wood-paneled event room called the Library. It seats 100."
+      }
+    ]
+  },
+  {
+    "id": "campus-dorm",
+    "category": "campus",
+    "prompt": "Name a UChicago dorm, past or present.",
+    "hint": "The building, not the House.",
+    "rule": "Accept any building named in the sources as a University residence hall where College or on-campus students lived, current for 2026-27 or closed. Reject College Houses, fraternities, and apartment buildings for graduate or married students.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://housing.uchicago.edu/",
+        "title": "Housing & Residence Life, hall menu"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/campus-north/",
+        "title": "Campus North Residential Commons"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/vue53/",
+        "title": "Vue53, Housing & Residence Life"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/woodlawn-commons/",
+        "title": "Woodlawn Residential Commons"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Housing_at_the_University_of_Chicago",
+        "title": "Housing at the University of Chicago, Wikipedia"
+      },
+      {
+        "url": "https://college.uchicago.edu/sites/default/files/documents/Boyer_Kind_0f_University_WEB.pdf",
+        "title": "John W. Boyer, The Kind of University That We Desire to Become"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/max-palevsky/",
+        "title": "Max Palevsky Residential Commons"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/burton-judson-courts/",
+        "title": "Burton Judson Courts"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/international-house/",
+        "title": "International House"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/snell-hitchcock/",
+        "title": "Snell-Hitchcock Hall"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse21.xml%7C62",
+        "title": "Little Pierce, Residence Hall, University of Chicago Photographic Archive"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Max Palevsky Residential Commons",
+        "tier": 10,
+        "aliases": [
+          "max p",
+          "maxp",
+          "max palevsky",
+          "palevsky",
+          "max pal",
+          "max",
+          "palevsky commons",
+          "max east",
+          "max west",
+          "max central",
+          "max palevsky east",
+          "max palevsky west",
+          "max palevsky central"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Campus North Residential Commons",
+        "tier": 10,
+        "aliases": [
+          "north",
+          "campus north",
+          "cn",
+          "north campus"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Fifteen floors by Jeanne Gang's studio, on the site where Pierce Tower stood."
+      },
+      {
+        "a": "Woodlawn Residential Commons",
+        "tier": 10,
+        "aliases": [
+          "woodlawn",
+          "wrc",
+          "woodlawn commons",
+          "wood lawn"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Renee Granville-Grossman Residential Commons",
+        "tier": 30,
+        "aliases": [
+          "south",
+          "south campus",
+          "renee",
+          "rgg",
+          "rggrc",
+          "granville grossman",
+          "renee granville grossman",
+          "south campus residence hall",
+          "renee g"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Opened in 2009 as plain South Campus Residence Hall. Renamed in 2015."
+      },
+      {
+        "a": "Burton-Judson Courts",
+        "tier": 30,
+        "aliases": [
+          "bj",
+          "burton judson",
+          "burton judson courts",
+          "b j",
+          "burton and judson"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Burton-Judson was the first campus home of Carl Sagan. He had room 141."
+      },
+      {
+        "a": "International House",
+        "tier": 30,
+        "aliases": [
+          "i house",
+          "ihouse",
+          "ihouse chicago",
+          "i-house",
+          "int house"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Snell-Hitchcock Hall",
+        "tier": 30,
+        "aliases": [
+          "snell",
+          "hitchcock",
+          "snitchcock",
+          "snell hitchcock",
+          "hitchcock hall",
+          "snell hall",
+          "hitchcock snell"
+        ],
+        "src": [
+          0,
+          9
+        ]
+      },
+      {
+        "a": "Vue53",
+        "tier": 60,
+        "aliases": [
+          "vue",
+          "vue 53",
+          "view 53",
+          "the vue",
+          "vue53 apartments"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Pierce Tower",
+        "tier": 60,
+        "aliases": [
+          "pierce",
+          "pierce hall",
+          "stanley r pierce hall",
+          "peirce"
+        ],
+        "src": [
+          4,
+          5
+        ],
+        "note": "Its donor left behind a trail of clues, which led to buried gold coins."
+      },
+      {
+        "a": "Shoreland Hall",
+        "tier": 60,
+        "aliases": [
+          "shoreland",
+          "the shoreland",
+          "shoreland hotel",
+          "shorland"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Broadview Hall",
+        "tier": 85,
+        "aliases": [
+          "broadview",
+          "broadview hotel"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Maclean Hall",
+        "tier": 85,
+        "aliases": [
+          "maclean",
+          "mclean",
+          "mclean hall",
+          "maclean house"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Began as a parish retirement home. Named for the author of A River Runs Through It."
+      },
+      {
+        "a": "Blackstone Hall",
+        "tier": 85,
+        "aliases": [
+          "blackstone"
+        ],
+        "src": [
+          4,
+          5
+        ],
+        "note": "The University bought it to house nurses. Very few nurses moved in."
+      },
+      {
+        "a": "New Graduate Residence Hall",
+        "tier": 85,
+        "aliases": [
+          "new grad",
+          "new graduate",
+          "newgrad",
+          "1307 e 60th",
+          "new grad hall"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Now the Keller Center, home of Harris."
+      },
+      {
+        "a": "Stony Island Hall",
+        "tier": 85,
+        "aliases": [
+          "stony",
+          "stony island",
+          "stoney island"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Breckinridge Hall",
+        "tier": 85,
+        "aliases": [
+          "breckinridge",
+          "eleanor club",
+          "breckenridge",
+          "breck"
+        ],
+        "src": [
+          4,
+          5
+        ],
+        "note": "Built by the Eleanor Club, which housed working single women."
+      },
+      {
+        "a": "Woodward Court",
+        "tier": 85,
+        "aliases": [
+          "woodward",
+          "woodward courts"
+        ],
+        "src": [
+          4,
+          5
+        ],
+        "note": "Eero Saarinen designed it. It was demolished in 2001 and Booth stands there now."
+      },
+      {
+        "a": "Harper Surf",
+        "tier": 100,
+        "aliases": [
+          "the harper surf",
+          "harpersurf"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Foster Hall",
+        "tier": 100,
+        "aliases": [
+          "foster",
+          "nancy foster hall"
+        ],
+        "src": [
+          4,
+          5
+        ],
+        "note": "A women's dorm from 1893. It was converted to offices in 1961-62."
+      },
+      {
+        "a": "Kelly Hall",
+        "tier": 100,
+        "aliases": [
+          "kelly"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Elizabeth Kelly gave $50,000 in 1892 for the University's first women's dorm."
+      },
+      {
+        "a": "Beecher Hall",
+        "tier": 100,
+        "aliases": [
+          "beecher"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Green Hall",
+        "tier": 100,
+        "aliases": [
+          "green"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Gates-Blake Hall",
+        "tier": 100,
+        "aliases": [
+          "gates",
+          "blake",
+          "gates blake",
+          "gates hall",
+          "blake hall",
+          "gates blake hall",
+          "north hall",
+          "middle hall"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Goodspeed Hall",
+        "tier": 100,
+        "aliases": [
+          "goodspeed",
+          "south hall"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Max Mason Hall",
+        "tier": 100,
+        "aliases": [
+          "max mason",
+          "mason hall",
+          "mason"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Boucher Hall (George Williams College)",
+        "tier": 100,
+        "aliases": [
+          "george williams",
+          "george williams hall",
+          "george williams college",
+          "boucher",
+          "boucher hall",
+          "george williams building"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Temporary dorm space in the late 1960s and early 1970s."
+      },
+      {
+        "a": "Little Pierce",
+        "tier": 100,
+        "aliases": [
+          "small pierce"
+        ],
+        "src": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-house",
+    "category": "campus",
+    "prompt": "Name a College House.",
+    "hint": "One of the current 48.",
+    "rule": "Accept only the 48 Houses shown on the seven House-system hall pages of Housing & Residence Life for 2026-27. Reject retired Houses (Tufts, Henderson, Maclean, Blackstone, Talbot, Wick, Palmer, Stony Island, Midway, the Shoreland Houses) and hall names.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/burton-judson-courts/",
+        "title": "Burton Judson Courts, House Communities"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/campus-north/",
+        "title": "Campus North Residential Commons, House Communities"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/international-house/",
+        "title": "International House, House Communities"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/max-palevsky/",
+        "title": "Max Palevsky Residential Commons, House Communities"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/reneee-granville-grossman/",
+        "title": "Renee Granville-Grossman Residential Commons, House Communities"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/snell-hitchcock/",
+        "title": "Snell-Hitchcock Hall, House Communities"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/woodlawn-commons/",
+        "title": "Woodlawn Residential Commons, House Communities"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Housing_at_the_University_of_Chicago",
+        "title": "Housing at the University of Chicago, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Snell House",
+        "tier": 10,
+        "aliases": [
+          "snell",
+          "snell hall"
+        ],
+        "src": [
+          5,
+          7
+        ],
+        "note": "Its hall dates to 1892. Snell-Hitchcock is the oldest residence hall still in use."
+      },
+      {
+        "a": "Hitchcock House",
+        "tier": 10,
+        "aliases": [
+          "hitchcock",
+          "hitchcock hall",
+          "hitch"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Chamberlin House",
+        "tier": 30,
+        "aliases": [
+          "chamberlin",
+          "chamberlain"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Boyer House",
+        "tier": 30,
+        "aliases": [
+          "boyer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Breckinridge House",
+        "tier": 30,
+        "aliases": [
+          "breckinridge",
+          "breck",
+          "breckenridge",
+          "breckinridge hall"
+        ],
+        "src": [
+          2,
+          7
+        ],
+        "note": "The one satellite house to keep its name, after a group called Save Our Satellites pushed back."
+      },
+      {
+        "a": "Alper House",
+        "tier": 30,
+        "aliases": [
+          "alper"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Hoover House",
+        "tier": 30,
+        "aliases": [
+          "hoover"
+        ],
+        "src": [
+          3,
+          7
+        ],
+        "note": "The odd one out: it keeps single-sex floors in Max Palevsky East."
+      },
+      {
+        "a": "Woodward House",
+        "tier": 30,
+        "aliases": [
+          "woodward"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Fama House",
+        "tier": 30,
+        "aliases": [
+          "fama",
+          "eugene fama"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Coulter House",
+        "tier": 60,
+        "aliases": [
+          "coulter",
+          "colter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dodd-Mead House",
+        "tier": 60,
+        "aliases": [
+          "dodd-mead",
+          "dodd",
+          "mead",
+          "dodd mead"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Linn-Mathews House",
+        "tier": 60,
+        "aliases": [
+          "linn-mathews",
+          "linn",
+          "mathews",
+          "linn mathews",
+          "lynn matthews",
+          "linn matthews"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Salisbury House",
+        "tier": 60,
+        "aliases": [
+          "salisbury",
+          "salsbury"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vincent House",
+        "tier": 60,
+        "aliases": [
+          "vincent"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Booth House",
+        "tier": 60,
+        "aliases": [
+          "booth"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Phoenix House",
+        "tier": 60,
+        "aliases": [
+          "phoenix",
+          "pheonix",
+          "phx"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Shorey House",
+        "tier": 60,
+        "aliases": [
+          "shorey",
+          "shory"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Thompson House",
+        "tier": 60,
+        "aliases": [
+          "thompson"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "May House",
+        "tier": 60,
+        "aliases": [
+          "may"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Flint House",
+        "tier": 60,
+        "aliases": [
+          "flint"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Graham House",
+        "tier": 60,
+        "aliases": [
+          "graham"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Rickert House",
+        "tier": 60,
+        "aliases": [
+          "rickert",
+          "ricket"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Wallace House",
+        "tier": 60,
+        "aliases": [
+          "wallace"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Cathey House",
+        "tier": 60,
+        "aliases": [
+          "cathey"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Crown House",
+        "tier": 60,
+        "aliases": [
+          "crown"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Kenwood House",
+        "tier": 60,
+        "aliases": [
+          "kenwood"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Baker House",
+        "tier": 60,
+        "aliases": [
+          "baker"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Dougan-Niklason House",
+        "tier": 85,
+        "aliases": [
+          "dougan-niklason",
+          "dougan",
+          "niklason",
+          "dougan niklason",
+          "dn",
+          "dougan nicholson"
+        ],
+        "src": [
+          1
+        ],
+        "note": "In Campus North."
+      },
+      {
+        "a": "Rogers House",
+        "tier": 85,
+        "aliases": [
+          "rogers"
+        ],
+        "src": [
+          1
+        ],
+        "note": "In Campus North."
+      },
+      {
+        "a": "Strongin House",
+        "tier": 85,
+        "aliases": [
+          "strongin"
+        ],
+        "src": [
+          1
+        ],
+        "note": "In Campus North."
+      },
+      {
+        "a": "Trott House",
+        "tier": 85,
+        "aliases": [
+          "trott"
+        ],
+        "src": [
+          1
+        ],
+        "note": "In Campus North."
+      },
+      {
+        "a": "Yuen House",
+        "tier": 85,
+        "aliases": [
+          "yuen",
+          "yuan"
+        ],
+        "src": [
+          1
+        ],
+        "note": "In Campus North."
+      },
+      {
+        "a": "Wendt House",
+        "tier": 85,
+        "aliases": [
+          "wendt"
+        ],
+        "src": [
+          4
+        ],
+        "note": "In Renee Granville-Grossman."
+      },
+      {
+        "a": "DelGiorno House",
+        "tier": 85,
+        "aliases": [
+          "delgiorno",
+          "del giorno",
+          "delgornio"
+        ],
+        "src": [
+          4
+        ],
+        "note": "In Renee Granville-Grossman."
+      },
+      {
+        "a": "Halperin House",
+        "tier": 85,
+        "aliases": [
+          "halperin",
+          "halpern"
+        ],
+        "src": [
+          4
+        ],
+        "note": "In Renee Granville-Grossman."
+      },
+      {
+        "a": "Keller House",
+        "tier": 85,
+        "aliases": [
+          "keller"
+        ],
+        "src": [
+          4
+        ],
+        "note": "In Renee Granville-Grossman."
+      },
+      {
+        "a": "Gallo House",
+        "tier": 85,
+        "aliases": [
+          "gallo"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Han House",
+        "tier": 85,
+        "aliases": [
+          "han"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Behar House",
+        "tier": 100,
+        "aliases": [
+          "behar",
+          "bejar"
+        ],
+        "src": [
+          1
+        ],
+        "note": "In Campus North."
+      },
+      {
+        "a": "Thangaraj House",
+        "tier": 100,
+        "aliases": [
+          "thangaraj",
+          "thanga"
+        ],
+        "src": [
+          1
+        ],
+        "note": "In Campus North."
+      },
+      {
+        "a": "Jannotta House",
+        "tier": 100,
+        "aliases": [
+          "jannotta",
+          "janotta",
+          "janota"
+        ],
+        "src": [
+          4
+        ],
+        "note": "In Renee Granville-Grossman."
+      },
+      {
+        "a": "Casner House",
+        "tier": 100,
+        "aliases": [
+          "casner"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Rustandy House",
+        "tier": 100,
+        "aliases": [
+          "rustandy",
+          "rustandi"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Yovovich House",
+        "tier": 100,
+        "aliases": [
+          "yovovich",
+          "yovo",
+          "yovovitch"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Chenn House",
+        "tier": 100,
+        "aliases": [
+          "chenn",
+          "chen"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Eka House",
+        "tier": 100,
+        "aliases": [
+          "eka"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Liew House",
+        "tier": 100,
+        "aliases": [
+          "liew",
+          "lieu"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      },
+      {
+        "a": "Markovitz House",
+        "tier": 100,
+        "aliases": [
+          "markovitz",
+          "markowitz",
+          "markov"
+        ],
+        "src": [
+          6
+        ],
+        "note": "In Woodlawn."
+      }
+    ]
+  },
+  {
+    "id": "campus-food",
+    "category": "campus",
+    "prompt": "Name a place to eat or get coffee on campus.",
+    "hint": "Dining halls count. Off-campus and hospital cafes don't.",
+    "rule": "Accept any dining commons, cafe, market, food truck or Hutchinson Commons stall on the UChicago Dining site, or an on-campus food or coffee option on the University's UChicago Eats page, as of late 2026. Accept Hutchinson Commons itself and the Ellis Avenue food trucks. Reject restaurants on 53rd, 55th and 57th Streets, hospital cafeterias, and vendors that have left (Dollop, Wazwan, Sundrip).",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours",
+        "title": "Dining Commons, UChicago Dining"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/academic-cafes",
+        "title": "Academic Cafes, UChicago Dining"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/hutchinson-commons",
+        "title": "Hutchinson Commons, UChicago Dining"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/specialty-coffee-shops",
+        "title": "Specialty Coffee Shops, UChicago Dining"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/markets",
+        "title": "Markets, UChicago Dining"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/student-run-coffee-shops",
+        "title": "Student-Run Coffee Shops, UChicago Dining"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/food-truck",
+        "title": "Food Truck, UChicago Dining"
+      },
+      {
+        "url": "https://intranet.uchicago.edu/tools-and-resources/campus-resources/uchicago-eats",
+        "title": "UChicago Eats, UChicago Intranet"
+      },
+      {
+        "url": "https://divinity.uchicago.edu/Swift100",
+        "title": "Swift Hall 100, Divinity School"
+      },
+      {
+        "url": "https://intranet.uchicago.edu/news-and-events/news/2026/09/four-new-dining-options-coming-to-campus-for-autumn-quarter",
+        "title": "Four new dining options coming to campus for Autumn Quarter"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Bartlett Dining Commons",
+        "tier": 10,
+        "aliases": [
+          "bartlett",
+          "bart",
+          "bartlet",
+          "bartlett hall"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Built in 1904 as a gym. The indoor track is still up above the tables."
+      },
+      {
+        "a": "Cathey Dining Commons",
+        "tier": 10,
+        "aliases": [
+          "cathey",
+          "south dining hall",
+          "cathy",
+          "arley d cathey",
+          "cathey dining hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hutchinson Commons",
+        "tier": 10,
+        "aliases": [
+          "hutch",
+          "hutchinson",
+          "hutch commons",
+          "hutchison",
+          "hutchinson hall"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Baker Dining Commons",
+        "tier": 30,
+        "aliases": [
+          "baker",
+          "north dining",
+          "north dining hall",
+          "baker dining hall",
+          "frank and laura baker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Woodlawn Dining Commons",
+        "tier": 30,
+        "aliases": [
+          "woodlawn",
+          "woodlawn dining hall",
+          "woodlawn dining"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ex Libris Cafe",
+        "tier": 30,
+        "aliases": [
+          "ex lib",
+          "exlib",
+          "ex libris",
+          "exlibris",
+          "reg cafe",
+          "the reg cafe",
+          "x libris",
+          "the reg",
+          "regenstein"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Hallowed Grounds",
+        "tier": 30,
+        "aliases": [
+          "hallowed",
+          "hg",
+          "hallowed ground"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Cobb Coffee Shop",
+        "tier": 30,
+        "aliases": [
+          "cobb",
+          "cobb cafe",
+          "cobb coffee"
+        ],
+        "src": [
+          5,
+          7
+        ],
+        "note": "Known for the cheapest coffee on campus, says the University's own list."
+      },
+      {
+        "a": "Harper Cafe",
+        "tier": 30,
+        "aliases": [
+          "harper",
+          "harper coffee",
+          "harper coffee shop"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Pret A Manger",
+        "tier": 30,
+        "aliases": [
+          "pret",
+          "pret a manger reynolds club"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Starbucks",
+        "tier": 30,
+        "aliases": [
+          "starbucks saieh",
+          "saieh starbucks",
+          "sbux",
+          "starbucks at saieh hall",
+          "starbucks at uchicago medicine"
+        ],
+        "src": [
+          3,
+          7
+        ]
+      },
+      {
+        "a": "Maroon Market",
+        "tier": 30,
+        "aliases": [
+          "mmart",
+          "the maroon market",
+          "m mart",
+          "bart mart",
+          "bartmart"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Grounds of Being",
+        "tier": 60,
+        "aliases": [
+          "gob",
+          "swift cafe",
+          "swift coffee shop",
+          "div school cafe",
+          "divinity school coffee shop",
+          "grounds of being coffee",
+          "div school coffee shop",
+          "div coffee shop",
+          "div school",
+          "divinity school",
+          "swift hall",
+          "swift"
+        ],
+        "src": [
+          7,
+          8
+        ],
+        "note": "Its line is that this is where God drinks coffee. It's in the Swift Hall basement."
+      },
+      {
+        "a": "Midway Cafe",
+        "tier": 60,
+        "aliases": [
+          "midway market",
+          "midway",
+          "south market",
+          "cathey market"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Kabob-It",
+        "tier": 60,
+        "aliases": [
+          "kabobit",
+          "kabob it",
+          "kebab it",
+          "kabob",
+          "kabob-it at midway cafe",
+          "kabob it express"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Cheesie's",
+        "tier": 60,
+        "aliases": [
+          "cheesies",
+          "cheesies at tiffin cafe",
+          "cheesys",
+          "grilled cheese place"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Saffron",
+        "tier": 60,
+        "aliases": [
+          "saffron hutch"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Sip Lab",
+        "tier": 60,
+        "aliases": [
+          "siplab",
+          "boba",
+          "boba place",
+          "sip lab boba"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Noodles",
+        "tier": 60,
+        "aliases": [
+          "noodles hutch",
+          "noodle place"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Paks",
+        "tier": 60,
+        "aliases": [
+          "pak",
+          "paks sushi",
+          "sushi place in hutch"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Little Betty's Smokehouse",
+        "tier": 60,
+        "aliases": [
+          "little bettys",
+          "little betty",
+          "bettys",
+          "bbq",
+          "little bettys bbq",
+          "little betty smokehouse",
+          "smokehouse"
+        ],
+        "src": [
+          2,
+          9
+        ],
+        "note": "New for Autumn 2026. The pitmaster is Dominique Leach."
+      },
+      {
+        "a": "The Pub",
+        "tier": 60,
+        "aliases": [
+          "pub",
+          "ida noyes pub",
+          "the pub at ida noyes"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Open since 1974 in the Ida Noyes basement. A day pass costs $3."
+      },
+      {
+        "a": "Quantum Cafe",
+        "tier": 60,
+        "aliases": [
+          "quantum",
+          "bslc cafe",
+          "ca phe da",
+          "ca phe da quantum cafe",
+          "erc cafe"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Peach's at Crerar",
+        "tier": 60,
+        "aliases": [
+          "peachs",
+          "peaches",
+          "crerar cafe",
+          "peach",
+          "peachs crerar",
+          "peaches at crerar",
+          "peachs at university"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Hunt at Cafe Logan",
+        "tier": 60,
+        "aliases": [
+          "logan cafe",
+          "cafe logan",
+          "the hunt",
+          "hunt",
+          "hunt cafe logan"
+        ],
+        "src": [
+          1,
+          9
+        ],
+        "note": "New in Autumn 2026 and named for the sculptor Richard Hunt."
+      },
+      {
+        "a": "Plein Air Cafe",
+        "tier": 60,
+        "aliases": [
+          "plein air",
+          "plain air",
+          "seminary coop cafe",
+          "pleinair",
+          "plein aire"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Chicago French Press",
+        "tier": 60,
+        "aliases": [
+          "french press",
+          "bookstore cafe",
+          "bookstore coffee",
+          "cfp"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Inside the campus bookstore."
+      },
+      {
+        "a": "Fairgrounds Coffee & Tea",
+        "tier": 60,
+        "aliases": [
+          "fairgrounds",
+          "fairgrounds coffee",
+          "fair grounds",
+          "campus north cafe",
+          "campus north coffee shop"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Took over the Campus North corner from Dollop."
+      },
+      {
+        "a": "Everett Kovler Cafe",
+        "tier": 60,
+        "aliases": [
+          "kovler cafe",
+          "kovler",
+          "everett kovler",
+          "booth cafe",
+          "harper center cafe",
+          "booth dining"
+        ],
+        "src": [
+          7
+        ],
+        "note": "In Booth's Harper Center. Open to the public for breakfast and lunch."
+      },
+      {
+        "a": "Ellis Avenue food trucks",
+        "tier": 60,
+        "aliases": [
+          "food trucks",
+          "food truck",
+          "ellis food trucks",
+          "trucks on ellis",
+          "the food trucks"
+        ],
+        "src": [
+          7
+        ],
+        "note": "They line up in front of Levi Hall on weekdays at lunchtime."
+      },
+      {
+        "a": "Law Cafe",
+        "tier": 85,
+        "aliases": [
+          "law school cafe",
+          "the law cafe",
+          "law school"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Harris Cafe",
+        "tier": 85,
+        "aliases": [
+          "harris school cafe",
+          "keller center cafe",
+          "harris"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Tiffin Cafe",
+        "tier": 85,
+        "aliases": [
+          "tiffin",
+          "i house cafe",
+          "ihouse cafe"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Open only to people with I-House access."
+      },
+      {
+        "a": "Opening Bell",
+        "tier": 85,
+        "aliases": [
+          "opening bell cafe",
+          "booth coffee shop"
+        ],
+        "src": [
+          7
+        ],
+        "note": "The coffee counter in Booth's Harper Center. Open to the public."
+      },
+      {
+        "a": "Gordon Cafe",
+        "tier": 85,
+        "aliases": [
+          "gcis cafe",
+          "gordon",
+          "gordon center cafe"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Third floor of GCIS. You need building access to buy a sandwich."
+      },
+      {
+        "a": "Quadrangle Club",
+        "tier": 85,
+        "aliases": [
+          "quad club",
+          "the quad club"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Truth Be Told",
+        "tier": 85,
+        "aliases": [
+          "study hotel restaurant",
+          "the study",
+          "truth be told tavern"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Bar David",
+        "tier": 85,
+        "aliases": [
+          "bardavid",
+          "rubenstein bar",
+          "rubenstein forum cafe",
+          "david rubenstein forum"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Bahama Shack",
+        "tier": 85,
+        "aliases": [
+          "dining food truck",
+          "bahama shack food truck",
+          "uchicago food truck",
+          "bahama",
+          "bahamian food truck"
+        ],
+        "src": [
+          6,
+          9
+        ],
+        "note": "UChicago Dining's own food truck, new in Autumn 2026."
+      },
+      {
+        "a": "Farmer's Fridge",
+        "tier": 85,
+        "aliases": [
+          "farmers fridge",
+          "farmer fridge",
+          "salad vending machine",
+          "vending machines",
+          "vending machine"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Vending machines that sell salads, scattered around campus."
+      },
+      {
+        "a": "Press Cafe",
+        "tier": 100,
+        "aliases": [
+          "press building cafe",
+          "uchicago press cafe",
+          "university press cafe"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Limited to people with Press building access."
+      }
+    ]
+  },
+  {
+    "id": "campus-public-art",
+    "category": "campus",
+    "prompt": "Name a sculpture or public artwork on campus.",
+    "hint": "Title, artist or nickname. Midway monuments count.",
+    "rule": "Accept any work in the University's online public art collection, by title, clear nickname or artist (an artist with several works counts as the best known one), plus the three monuments along the Midway Plaisance (Linne, Masaryk, Fountain of Time). Reject architecture, gargoyles and works inside the Smart Museum galleries.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://publicart.uchicago.edu/art/",
+        "title": "Art, Public Art at UChicago"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/carl-von-linne-monument",
+        "title": "Carl von Linne Monument, Chicago Park District"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Midway_Plaisance",
+        "title": "Midway Plaisance, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fountain_of_Time",
+        "title": "Fountain of Time, Wikipedia"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/concrete-traffic/",
+        "title": "Concrete Traffic, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/instance-the-determination/",
+        "title": "Instance the determination, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/pavement-piece-2/",
+        "title": "Pavement Piece #2, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/diarchy/",
+        "title": "Diarchy, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/beethoven/",
+        "title": "Beethoven, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/crystara/",
+        "title": "Crystara, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/idee-di-pietra-ideas-of-stone/",
+        "title": "Idee di Pietra (Ideas of Stone), Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/trees-of-aspen/",
+        "title": "Trees of Aspen, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/haskell-hall-totem-pole/",
+        "title": "Haskell Hall Totem Pole, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/truncated-pyramid/",
+        "title": "Truncated Pyramid, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/nuclear-energy/",
+        "title": "Nuclear Energy, Public Art at UChicago"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/dialogo/",
+        "title": "Dialogo, Public Art at UChicago"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Nuclear Energy",
+        "tier": 10,
+        "aliases": [
+          "henry moore",
+          "moore",
+          "the skull",
+          "the bomb statue",
+          "henry moore sculpture",
+          "nuclear reactor statue",
+          "chicago pile",
+          "chicago pile 1",
+          "cp1",
+          "the nuclear statue",
+          "mushroom cloud",
+          "atom bomb statue",
+          "atom bomb sculpture",
+          "atomic bomb statue",
+          "nuclear energy statue"
+        ],
+        "src": [
+          0,
+          14
+        ],
+        "note": "Unveiled exactly 25 years after the first controlled chain reaction, on that very spot."
+      },
+      {
+        "a": "Concrete Traffic",
+        "tier": 30,
+        "aliases": [
+          "the cadillac",
+          "concrete car",
+          "concrete cadillac",
+          "cement car",
+          "vostell",
+          "wolf vostell",
+          "the car",
+          "car in concrete",
+          "car in the parking garage"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "A 1957 Cadillac covered with poured concrete."
+      },
+      {
+        "a": "Dialogo",
+        "tier": 30,
+        "aliases": [
+          "hammer and sickle",
+          "communist statue",
+          "hammer and sickle statue",
+          "pick hall sculpture",
+          "pick hall statue",
+          "the hammer and sickle",
+          "dialogue",
+          "virginio ferrari",
+          "ferrari",
+          "communist sculpture",
+          "hammer sickle",
+          "hammer and sickle sculpture"
+        ],
+        "src": [
+          0,
+          15
+        ],
+        "note": "Said to cast a hammer and sickle shadow on May Day. Debunked in 2008."
+      },
+      {
+        "a": "Carl von Linne Monument",
+        "tier": 30,
+        "aliases": [
+          "linnaeus",
+          "linneaus",
+          "linnaeus statue",
+          "carl linnaeus",
+          "linne",
+          "linne monument",
+          "carl von linne",
+          "statue on the midway",
+          "linneus",
+          "linne statue"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A copy of a Stockholm statue. It moved to the Midway from Lincoln Park in the 1970s."
+      },
+      {
+        "a": "Fountain of Time",
+        "tier": 30,
+        "aliases": [
+          "time",
+          "fountain of time statue",
+          "taft fountain",
+          "lorado taft fountain",
+          "lorado taft",
+          "taft"
+        ],
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Construction in Space and in the Third and Fourth Dimensions",
+        "tier": 60,
+        "aliases": [
+          "pevsner",
+          "antoine pevsner",
+          "construction in space",
+          "law school sculpture",
+          "law school statue",
+          "law school fountain",
+          "third and fourth dimensions"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Black Sphere",
+        "tier": 60,
+        "aliases": [
+          "the ball",
+          "black ball",
+          "the sphere",
+          "sphere",
+          "the orb",
+          "black orb",
+          "big black ball",
+          "jene highstein",
+          "highstein"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chinese Stone Lions",
+        "tier": 60,
+        "aliases": [
+          "stone lions",
+          "foo dogs",
+          "chinese lions",
+          "the lions",
+          "lions",
+          "lion statues",
+          "guardian lions",
+          "cochrane woods lions"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Seattle Right Angles Propped",
+        "tier": 60,
+        "aliases": [
+          "serra",
+          "richard serra",
+          "right angles propped",
+          "smart museum serra"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ideas of Stone",
+        "tier": 60,
+        "aliases": [
+          "penone",
+          "idee di pietra",
+          "the tree",
+          "tree with rocks",
+          "booth tree",
+          "giuseppe penone",
+          "bronze tree",
+          "stone tree",
+          "the bronze tree"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "Fondly called the tree. It is bronze, and it weighs over 30 tons."
+      },
+      {
+        "a": "Crystara",
+        "tier": 85,
+        "aliases": [
+          "crerar sculpture",
+          "john david mooney",
+          "mooney",
+          "crerar crystal",
+          "crerar chandelier",
+          "crerar atrium sculpture"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "Hangs in Crerar's atrium on six wires. The crystal was made in Waterford."
+      },
+      {
+        "a": "Masaryk Memorial",
+        "tier": 85,
+        "aliases": [
+          "masaryk",
+          "masaryk monument",
+          "knight statue",
+          "thomas masaryk",
+          "tomas masaryk",
+          "the knight",
+          "tgm memorial",
+          "blanik knight",
+          "midway knight"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Shows the Czechoslovak leader as a knight of legend."
+      },
+      {
+        "a": "Grande Radar",
+        "tier": 85,
+        "aliases": [
+          "pomodoro",
+          "arnaldo pomodoro",
+          "radar"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Forecast",
+        "tier": 85,
+        "aliases": [
+          "john henry"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Diarchy",
+        "tier": 85,
+        "aliases": [
+          "armitage",
+          "kenneth armitage"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "A cast at the Law School. The other one is at Tate Britain."
+      },
+      {
+        "a": "Pulcinella II",
+        "tier": 85,
+        "aliases": [
+          "pulcinella",
+          "pulcinella 2",
+          "sorel etrog",
+          "etrog"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mother and Child",
+        "tier": 85,
+        "aliases": [
+          "etrog mother and child"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bench and Table",
+        "tier": 85,
+        "aliases": [
+          "scott burton",
+          "burton",
+          "bench"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Always Excelling",
+        "tier": 85,
+        "aliases": [
+          "calaboyias",
+          "peter calaboyias"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "International House Fountain",
+        "tier": 85,
+        "aliases": [
+          "i house fountain",
+          "ihouse fountain",
+          "jon magnus jonson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Haskell Hall Totem Pole",
+        "tier": 85,
+        "aliases": [
+          "totem pole",
+          "haskell totem",
+          "the totem pole",
+          "haskell totem pole"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "Came from the 1948 Chicago Railroad Fair. Nobody is sure who carved it."
+      },
+      {
+        "a": "Beethoven",
+        "tier": 85,
+        "aliases": [
+          "beethoven bust",
+          "bust of beethoven",
+          "gilbert riswold",
+          "riswold"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "In 1963 the head of Midway Studios said it was sunk too deep in the grass to budge."
+      },
+      {
+        "a": "Truncated Pyramid",
+        "tier": 85,
+        "aliases": [
+          "pyramid"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "The first work by a former UChicago student in the Smart's sculpture garden."
+      },
+      {
+        "a": "Survival: When you expect fair play",
+        "tier": 85,
+        "aliases": [
+          "jenny holzer survival",
+          "survival",
+          "when you expect fair play",
+          "jenny holzer",
+          "holzer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Living: How concise that you can cry",
+        "tier": 100,
+        "aliases": [
+          "jenny holzer living",
+          "living",
+          "how concise that you can cry"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Continuity",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Interlocking",
+        "tier": 100,
+        "aliases": [
+          "interlock"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Caring",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Love and Hope",
+        "tier": 100,
+        "aliases": [
+          "messaggio di speranza",
+          "love and hope or messaggio di speranza",
+          "message of hope"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pavement Piece #2",
+        "tier": 100,
+        "aliases": [
+          "pavement piece",
+          "pavement piece 2",
+          "darren bader",
+          "bader",
+          "clam chowder"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "At Booth. The listed materials are bananas, clam chowder and concrete."
+      },
+      {
+        "a": "Instance the determination",
+        "tier": 100,
+        "aliases": [
+          "helen mirra",
+          "mirra",
+          "writing on the walls",
+          "index entries"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Index entries from Dewey and Jane Addams, written on walls around the main quad."
+      },
+      {
+        "a": "Processional",
+        "tier": 100,
+        "aliases": [
+          "abbott pattison",
+          "pattison"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Why",
+        "tier": 100,
+        "aliases": [
+          "richard hunt",
+          "richard howard hunt",
+          "hunt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Earth, Water, Sky",
+        "tier": 100,
+        "aliases": [
+          "hinds mural",
+          "duckworth mural",
+          "earth water sky mural",
+          "geosci mural",
+          "ruth duckworth",
+          "duckworth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Untitled (Ruth Duckworth)",
+        "tier": 100,
+        "aliases": [
+          "untitled",
+          "untitled duckworth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "For a Field of Grass",
+        "tier": 100,
+        "aliases": [
+          "sara skolnik",
+          "skolnik",
+          "field of grass"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Trees of Aspen",
+        "tier": 100,
+        "aliases": [
+          "alan sonfist",
+          "sonfist",
+          "aspen trees"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "Real trunks from a forest fire. Thousands of tree seeds are set into the wax seal."
+      },
+      {
+        "a": "Shaler Memorial Angel",
+        "tier": 100,
+        "aliases": [
+          "shaler angel",
+          "angel",
+          "taft angel",
+          "the angel"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-architect",
+    "category": "campus",
+    "prompt": "Name an architect with a building on campus.",
+    "hint": "Firms count. So do buildings that are gone.",
+    "rule": "Accept any architect or firm credited with a University of Chicago building (new or major renovation) on the University's architecture, housing or news sites, or in the Library's Photographic Archive. The building may be demolished, a former dorm, on the medical campus or at the Laboratory Schools. Reject landscape architects, and architects tied only to Chicago buildings that are not the University's (Burnham, Sullivan).",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://architecture.uchicago.edu/locations/",
+        "title": "Explore Locations, Architecture at the University of Chicago"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/browse-buildings-and-grounds-architects.html",
+        "title": "Browse Architects, University of Chicago Photographic Archive"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Housing_at_the_University_of_Chicago",
+        "title": "Housing at the University of Chicago, Wikipedia"
+      },
+      {
+        "url": "https://sah-archipedia.org/buildings/IL-01-031-0093",
+        "title": "University of Chicago Quadrangles, SAH Archipedia"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/woodlawn-commons/",
+        "title": "Woodlawn Residential Commons"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/keller_center/",
+        "title": "Keller Center"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/joseph_regenstein_library/",
+        "title": "Joseph Regenstein Library"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/max-palevsky/",
+        "title": "Max Palevsky Residential Commons"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/university_of_chicago_campus_in_hong_kong/",
+        "title": "University of Chicago in Hong Kong"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/campus-north/",
+        "title": "Campus North Residential Commons"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/joe_and_rika_mansueto_library/",
+        "title": "Joe and Rika Mansueto Library"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/department_of_economics_and_becker_friedman_institute",
+        "title": "Saieh Hall for Economics, Architecture at the University of Chicago"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/renovated-physics-research-center-study-mysteries-universe",
+        "title": "Renovated physics research center to study mysteries of the universe, UChicago News"
+      },
+      {
+        "url": "https://physicalsciences.uchicago.edu/news/article/michelson-center-for-physics-wins-aia-chicago-design-excellence-award/",
+        "title": "Michelson Center for Physics wins AIA Chicago award, Physical Sciences Division"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse21.xml%7C28",
+        "title": "Garden, Hugh Mackie Gordon, University of Chicago Photographic Archive"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse21.xml%7C26",
+        "title": "Fridstein and Company, University of Chicago Photographic Archive"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse21.xml%7C47",
+        "title": "Houghton, A. D., University of Chicago Photographic Archive"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Frank Lloyd Wright",
+        "tier": 10,
+        "aliases": [
+          "wright",
+          "flw",
+          "lloyd wright",
+          "frank loyd wright"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Robie House, 1910."
+      },
+      {
+        "a": "Ludwig Mies van der Rohe",
+        "tier": 30,
+        "aliases": [
+          "mies",
+          "mies van der rohe",
+          "van der rohe",
+          "meis van der rohe"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Crown Family School building, 1965."
+      },
+      {
+        "a": "Eero Saarinen",
+        "tier": 30,
+        "aliases": [
+          "saarinen",
+          "eero saarinen and associates",
+          "sarinen",
+          "saarinen and associates"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The Law School, and also Woodward Court, a dorm that lasted until 2001."
+      },
+      {
+        "a": "Henry Ives Cobb",
+        "tier": 30,
+        "aliases": [
+          "cobb",
+          "ives cobb",
+          "henry cobb"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "He designed 18 buildings on campus, Cobb Hall included."
+      },
+      {
+        "a": "Jeanne Gang",
+        "tier": 30,
+        "aliases": [
+          "studio gang",
+          "gang",
+          "studio gang architects",
+          "jeannie gang",
+          "jean gang"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "Campus North and Baker Dining Commons, 2016."
+      },
+      {
+        "a": "Rafael Vinoly",
+        "tier": 60,
+        "aliases": [
+          "vinoly",
+          "rafael vinoly architects",
+          "viñoly",
+          "vignoli"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Did both Booth's Harper Center and the hospital's Center for Care and Discovery."
+      },
+      {
+        "a": "Helmut Jahn (Murphy/Jahn)",
+        "tier": 60,
+        "aliases": [
+          "jahn",
+          "helmut jahn",
+          "murphy jahn",
+          "helmut yahn"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "Mansueto, but also two campus utility plants."
+      },
+      {
+        "a": "Walter Netsch",
+        "tier": 60,
+        "aliases": [
+          "netsch",
+          "walter netch"
+        ],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Skidmore, Owings & Merrill",
+        "tier": 60,
+        "aliases": [
+          "som",
+          "skidmore",
+          "skidmore owings merrill",
+          "skidmore owings and merrill",
+          "skidmore owings"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The Regenstein, 1970."
+      },
+      {
+        "a": "Cesar Pelli",
+        "tier": 60,
+        "aliases": [
+          "pelli",
+          "pelli clarke pelli",
+          "cesar peli"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Ratner Center, 2003."
+      },
+      {
+        "a": "Ricardo Legorreta",
+        "tier": 60,
+        "aliases": [
+          "legorreta",
+          "legoretta",
+          "ricardo legoretta"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Max Palevsky, 2001."
+      },
+      {
+        "a": "Bertram Grosvenor Goodhue",
+        "tier": 60,
+        "aliases": [
+          "goodhue",
+          "bertram goodhue"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Rockefeller Chapel, 1928."
+      },
+      {
+        "a": "Tod Williams Billie Tsien Architects",
+        "tier": 60,
+        "aliases": [
+          "tod williams",
+          "billie tsien",
+          "williams tsien",
+          "twbt",
+          "tod williams and billie tsien",
+          "williams and tsien"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Logan Center, 2012."
+      },
+      {
+        "a": "Diller Scofidio + Renfro",
+        "tier": 60,
+        "aliases": [
+          "dsr",
+          "diller scofidio",
+          "diller scofidio and renfro",
+          "liz diller",
+          "elizabeth diller",
+          "diller"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Rubenstein Forum, 2020."
+      },
+      {
+        "a": "Edward Durell Stone",
+        "tier": 85,
+        "aliases": [
+          "stone",
+          "edward stone",
+          "ed stone"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "His 1963 conference center is now the Keller Center."
+      },
+      {
+        "a": "Edward Larrabee Barnes",
+        "tier": 85,
+        "aliases": [
+          "barnes",
+          "edward barnes",
+          "larrabee barnes"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The Smart Museum and Cochrane-Woods, 1974."
+      },
+      {
+        "a": "Harry Weese",
+        "tier": 85,
+        "aliases": [
+          "weese",
+          "harry weese and associates",
+          "henry weese"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "Pierce Tower, 1960 to 2013."
+      },
+      {
+        "a": "Holabird & Root (earlier Holabird & Roche)",
+        "tier": 85,
+        "aliases": [
+          "holabird",
+          "holabird and root",
+          "holabird root",
+          "john wellborn root jr",
+          "holabird root and burgee",
+          "holabird and roche",
+          "holabird roche",
+          "holabird & root"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Rosenwald Hall as Holabird & Roche, International House as Holabird & Root."
+      },
+      {
+        "a": "Shepley, Rutan & Coolidge",
+        "tier": 85,
+        "aliases": [
+          "shepley rutan coolidge",
+          "shepley",
+          "shepley rutan and coolidge",
+          "srcc"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Harper Library, Ida Noyes, and the whole Reynolds Club and Mandel Hall group."
+      },
+      {
+        "a": "Coolidge & Hodgdon",
+        "tier": 85,
+        "aliases": [
+          "coolidge and hodgdon",
+          "charles hodgdon",
+          "hodgdon",
+          "charles coolidge",
+          "coolidge"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Bond Chapel, 1926."
+      },
+      {
+        "a": "Dwight Perkins",
+        "tier": 85,
+        "aliases": [
+          "dwight heald perkins",
+          "dwight h perkins",
+          "perkins"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "Hitchcock Hall."
+      },
+      {
+        "a": "Charles Klauder",
+        "tier": 85,
+        "aliases": [
+          "klauder",
+          "charles z klauder",
+          "charles zeller klauder",
+          "cz klauder"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "Eckhart Hall."
+      },
+      {
+        "a": "Zantzinger, Borie & Medary",
+        "tier": 85,
+        "aliases": [
+          "zantzinger",
+          "zantzinger borie medary",
+          "zantzinger borie and medary",
+          "borie"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "A Philadelphia firm. They did Burton-Judson."
+      },
+      {
+        "a": "Bing Thom",
+        "tier": 85,
+        "aliases": [
+          "bing thom architects",
+          "revery",
+          "revery architecture"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "UChicago's Hong Kong campus, conceived as a tree house of knowledge."
+      },
+      {
+        "a": "Elkus Manfredi Architects",
+        "tier": 85,
+        "aliases": [
+          "elkus manfredi",
+          "elkus",
+          "manfredi"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Woodlawn Residential Commons, 2020."
+      },
+      {
+        "a": "Farr Associates",
+        "tier": 85,
+        "aliases": [
+          "farr",
+          "doug farr",
+          "douglas farr"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Raised ceilings and let in daylight to turn the old Stone building into Keller."
+      },
+      {
+        "a": "Ann Beha Architects",
+        "tier": 85,
+        "aliases": [
+          "ann beha",
+          "beha",
+          "annum"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "Turned the old Chicago Theological Seminary into Saieh Hall."
+      },
+      {
+        "a": "HOK",
+        "tier": 85,
+        "aliases": [
+          "hellmuth obata kassabaum",
+          "hellmuth obata and kassabaum"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Eckhardt Research Center, 2015."
+      },
+      {
+        "a": "James Gamble Rogers",
+        "tier": 85,
+        "aliases": [
+          "rogers",
+          "gamble rogers"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The Laboratory Schools."
+      },
+      {
+        "a": "Stubbins Associates",
+        "tier": 85,
+        "aliases": [
+          "stubbins",
+          "hugh stubbins",
+          "the stubbins associates"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Crerar, 1984."
+      },
+      {
+        "a": "I. W. Colburn",
+        "tier": 85,
+        "aliases": [
+          "colburn",
+          "iw colburn",
+          "irving colburn",
+          "irving walker colburn",
+          "i w colburn and associates"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Hinds and Cummings, on the science quad."
+      },
+      {
+        "a": "Howard Van Doren Shaw",
+        "tier": 85,
+        "aliases": [
+          "van doren shaw",
+          "howard shaw"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The Quadrangle Club."
+      },
+      {
+        "a": "Tigerman McCurry Architects",
+        "tier": 85,
+        "aliases": [
+          "tigerman",
+          "stanley tigerman",
+          "tigerman mccurry",
+          "margaret mccurry"
+        ],
+        "src": [
+          0
+        ],
+        "note": "McGiffert House, 2012."
+      },
+      {
+        "a": "James Carpenter",
+        "tier": 100,
+        "aliases": [
+          "james carpenter design associates",
+          "carpenter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ellenzweig",
+        "tier": 100,
+        "aliases": [
+          "ellenzweig associates"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Gordon Center, 2005."
+      },
+      {
+        "a": "Zimmer Gunsul Frasca",
+        "tier": 100,
+        "aliases": [
+          "zgf",
+          "zimmer gunsul",
+          "zgf architects"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Knapp Center, 2009."
+      },
+      {
+        "a": "Kliment Halsband Architects",
+        "tier": 100,
+        "aliases": [
+          "kliment halsband",
+          "kliment",
+          "halsband"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Denison Hull",
+        "tier": 100,
+        "aliases": [
+          "hull",
+          "denison bingham hull"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mayers, Murray & Phillip",
+        "tier": 100,
+        "aliases": [
+          "mayers murray phillip",
+          "mayers murray and phillip",
+          "mayers murray"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The ISAC building, 1931."
+      },
+      {
+        "a": "Riddle & Riddle",
+        "tier": 100,
+        "aliases": [
+          "riddle and riddle",
+          "herbert riddle",
+          "riddle",
+          "herbert hugh riddle"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Beyer Blinder Belle",
+        "tier": 100,
+        "aliases": [
+          "bbb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Schmidt, Garden & Erikson",
+        "tier": 100,
+        "aliases": [
+          "schmidt garden erikson",
+          "schmidt garden and erikson",
+          "schmidt garden and martin",
+          "schmidt garden",
+          "schmidt"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tsoi/Kobus & Associates",
+        "tier": 100,
+        "aliases": [
+          "tsoi kobus",
+          "tsoi kobus associates",
+          "tsoi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nagle Hartray",
+        "tier": 100,
+        "aliases": [
+          "nagle hartray architecture",
+          "nagle"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Valerio Dewalt Train",
+        "tier": 100,
+        "aliases": [
+          "valerio dewalt train associates",
+          "valerio",
+          "vdt",
+          "valerie dewalt train"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "FGM Architects",
+        "tier": 100,
+        "aliases": [
+          "fgm"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hartshorne Plunkard Architecture",
+        "tier": 100,
+        "aliases": [
+          "hartshorne plunkard",
+          "hpa",
+          "hartshorne"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Booth Hansen",
+        "tier": 100,
+        "aliases": [
+          "booth hansen associates",
+          "larry booth",
+          "laurence booth"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The University Press building, 2000."
+      },
+      {
+        "a": "Bauer Latoza",
+        "tier": 100,
+        "aliases": [
+          "bauer latoza studio",
+          "latoza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Built Form",
+        "tier": 100,
+        "aliases": [
+          "builtform"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harold H. Hellman",
+        "tier": 100,
+        "aliases": [
+          "hellman",
+          "harold hellman"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ralph Rapson",
+        "tier": 100,
+        "aliases": [
+          "rapson",
+          "ralph rapson and associates"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Pick Hall."
+      },
+      {
+        "a": "Burnham & Hammond",
+        "tier": 100,
+        "aliases": [
+          "burnham and hammond"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "J. Lee Jones",
+        "tier": 100,
+        "aliases": [
+          "james lee jones",
+          "lee jones"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Emery B. Jackson",
+        "tier": 100,
+        "aliases": [
+          "emery jackson",
+          "jackson"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Philip B. Maher",
+        "tier": 100,
+        "aliases": [
+          "maher",
+          "philip maher",
+          "philip brooks maher"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Armstrong, Furst & Tilton",
+        "tier": 100,
+        "aliases": [
+          "armstrong furst tilton",
+          "armstrong furst and tilton"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Perkins & Will",
+        "tier": 100,
+        "aliases": [
+          "perkins and will",
+          "perkins will"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Hausner & Macsai",
+        "tier": 100,
+        "aliases": [
+          "hausner and macsai",
+          "macsai"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Otis Floyd Johnson",
+        "tier": 100,
+        "aliases": [
+          "otis johnson"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Charles B. Atwood",
+        "tier": 100,
+        "aliases": [
+          "atwood",
+          "charles atwood"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Perkins, Chatten & Hammond",
+        "tier": 100,
+        "aliases": [
+          "perkins chatten hammond",
+          "perkins chatten and hammond"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "George Fred Keck and William Keck",
+        "tier": 100,
+        "aliases": [
+          "keck",
+          "george fred keck",
+          "william keck",
+          "keck and keck",
+          "keck brothers"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Ralph Huszagh",
+        "tier": 100,
+        "aliases": [
+          "huszagh",
+          "ralph d huszagh"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Edward A. Campbell",
+        "tier": 100,
+        "aliases": [
+          "edward campbell"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Smith, Smith, Haines, Lundberg & Waehler",
+        "tier": 100,
+        "aliases": [
+          "haines lundberg waehler",
+          "hlw",
+          "smith smith haines lundberg and waehler"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Perkins Eastman",
+        "tier": 100,
+        "aliases": [
+          "perkins and eastman"
+        ],
+        "src": [
+          12,
+          13
+        ],
+        "note": "The 2017 renovation of the Michelson Center for Physics."
+      },
+      {
+        "a": "Hugh Garden",
+        "tier": 100,
+        "aliases": [
+          "hugh mackie gordon garden",
+          "hugh m g garden"
+        ],
+        "src": [
+          1,
+          14
+        ],
+        "note": "The Statistics-Mathematics Building."
+      },
+      {
+        "a": "Fridstein & Company",
+        "tier": 100,
+        "aliases": [
+          "fridstein",
+          "fridstein and co",
+          "meyer fridstein"
+        ],
+        "src": [
+          1,
+          15
+        ],
+        "note": "The Shoreland, later a UChicago dorm."
+      },
+      {
+        "a": "A. D. Houghton",
+        "tier": 100,
+        "aliases": [
+          "houghton",
+          "ad houghton"
+        ],
+        "src": [
+          1,
+          16
+        ],
+        "note": "The old power plant."
+      }
+    ]
+  },
+  {
+    "id": "campus-main-quad",
+    "category": "campus",
+    "prompt": "Name a building on the Main Quad.",
+    "hint": "Between Ellis, University, 57th and 59th.",
+    "rule": "Accept any building drawn on the campus map inside the block bounded by Ellis Avenue, 57th Street, University Avenue and 59th Street, including Hull Court and the outer edges. Reject buildings across those streets (Regenstein, ISAC, Bartlett, Rockefeller Chapel) and gates or ponds.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+        "title": "University of Chicago Directory Map 2024"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/snell-hitchcock/",
+        "title": "Snell-Hitchcock Hall"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/",
+        "title": "Explore Locations, Architecture at the University of Chicago"
+      },
+      {
+        "url": "https://www.rockefeller.uchicago.edu/the-spaces/bond-chapel/",
+        "title": "Bond Chapel"
+      },
+      {
+        "url": "https://college.uchicago.edu/sites/default/files/documents/Boyer_Kind_0f_University_WEB.pdf",
+        "title": "John W. Boyer, The Kind of University That We Desire to Become"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/cobb_lecture_hall/",
+        "title": "Cobb Lecture Hall"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/main_quadrangle/",
+        "title": "Main Quadrangle"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Cobb Hall",
+        "tier": 10,
+        "aliases": [
+          "cobb",
+          "cobb lecture hall"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Named for Silas Cobb and designed by Henry Ives Cobb. They were not related."
+      },
+      {
+        "a": "Harper Memorial Library",
+        "tier": 10,
+        "aliases": [
+          "harper",
+          "harper library"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Levi Hall",
+        "tier": 30,
+        "aliases": [
+          "levi",
+          "edward h levi hall",
+          "admin building",
+          "administration building",
+          "levy hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kent Chemical Laboratory",
+        "tier": 30,
+        "aliases": [
+          "kent",
+          "kent hall",
+          "kent lab"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Its big lecture hall is an octagon."
+      },
+      {
+        "a": "Eckhart Hall",
+        "tier": 30,
+        "aliases": [
+          "eckhart",
+          "eckart",
+          "math building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ryerson Laboratory",
+        "tier": 30,
+        "aliases": [
+          "ryerson",
+          "ryerson hall",
+          "ryerson physical laboratory"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "There is an observatory on top."
+      },
+      {
+        "a": "Swift Hall",
+        "tier": 30,
+        "aliases": [
+          "swift",
+          "div school",
+          "divinity school"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rosenwald Hall",
+        "tier": 30,
+        "aliases": [
+          "rosenwald",
+          "admissions",
+          "college admissions"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Stuart Hall",
+        "tier": 30,
+        "aliases": [
+          "stuart",
+          "stewart hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Reynolds Club",
+        "tier": 30,
+        "aliases": [
+          "reynolds",
+          "the reynolds club",
+          "reynolds club building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hutchinson Commons",
+        "tier": 30,
+        "aliases": [
+          "hutch",
+          "hutchinson",
+          "hutchinson hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mandel Hall",
+        "tier": 30,
+        "aliases": [
+          "mandel",
+          "leon mandel hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bond Chapel",
+        "tier": 30,
+        "aliases": [
+          "bond",
+          "joseph bond chapel"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Snell Hall",
+        "tier": 30,
+        "aliases": [
+          "snell",
+          "snell hitchcock",
+          "snitchcock"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hitchcock Hall",
+        "tier": 60,
+        "aliases": [
+          "hitchcock",
+          "hitch"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Haskell Hall",
+        "tier": 60,
+        "aliases": [
+          "haskell",
+          "anthropology building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wieboldt Hall",
+        "tier": 60,
+        "aliases": [
+          "wieboldt",
+          "weiboldt",
+          "wiebolt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Classics Building",
+        "tier": 60,
+        "aliases": [
+          "classics",
+          "classics hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Social Science Research Building",
+        "tier": 60,
+        "aliases": [
+          "ssrb",
+          "social sciences",
+          "social science",
+          "ss research",
+          "social sciences building",
+          "1126"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pick Hall",
+        "tier": 60,
+        "aliases": [
+          "pick",
+          "albert pick hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jones Laboratory",
+        "tier": 60,
+        "aliases": [
+          "jones",
+          "george herbert jones laboratory",
+          "jones lab",
+          "jones hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Searle Chemistry Laboratory",
+        "tier": 60,
+        "aliases": [
+          "searle",
+          "searle hall",
+          "searle lab",
+          "searle chemistry"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Goodspeed Hall",
+        "tier": 60,
+        "aliases": [
+          "goodspeed",
+          "good speed",
+          "fulton recital hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Walker Museum",
+        "tier": 60,
+        "aliases": [
+          "walker",
+          "walker hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Foster Hall",
+        "tier": 60,
+        "aliases": [
+          "foster"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gates Hall",
+        "tier": 60,
+        "aliases": [
+          "gates",
+          "gates blake",
+          "gates-blake"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Once a dorm for divinity students."
+      },
+      {
+        "a": "Mitchell Tower",
+        "tier": 60,
+        "aliases": [
+          "mitchell",
+          "the bell tower",
+          "clock tower"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Erman Biology Center",
+        "tier": 85,
+        "aliases": [
+          "erman",
+          "erman hall",
+          "botany building",
+          "erman biology"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Culver Hall",
+        "tier": 85,
+        "aliases": [
+          "culver"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Zoology Building",
+        "tier": 85,
+        "aliases": [
+          "zoology",
+          "zoo building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anatomy Building",
+        "tier": 85,
+        "aliases": [
+          "anatomy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Blake Hall",
+        "tier": 85,
+        "aliases": [
+          "blake"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Beecher Hall",
+        "tier": 100,
+        "aliases": [
+          "beecher"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Opened as a women's dorm, like its neighbors Kelly, Green and Foster."
+      },
+      {
+        "a": "Kelly Hall",
+        "tier": 100,
+        "aliases": [
+          "kelly"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Green Hall",
+        "tier": 100,
+        "aliases": [
+          "green"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-arts-venue",
+    "category": "campus",
+    "prompt": "Name a UChicago museum, gallery, theater or concert hall.",
+    "hint": "Run by UChicago or on its campus.",
+    "rule": "Accept any venue in the sources that the University runs or hosts for exhibitions, plays, films or concerts, including Arts Block spaces on Garfield Boulevard and the Lab Schools' arts hall. Accept a named theater, gallery or screening room inside a bigger building. Reject city and independent venues (DuSable, Griffin MSI, Hyde Park Art Center, Definition Theater) and performing groups.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://dova.uchicago.edu/resources/art-spaces-around-campus",
+        "title": "Arts Across Campus, Department of Visual Arts"
+      },
+      {
+        "url": "https://ut.uchicago.edu/locations",
+        "title": "Locations & Accessibility, University Theater"
+      },
+      {
+        "url": "https://chicagopresents.uchicago.edu/visit/directions-and-parking",
+        "title": "Directions and Parking, UChicago Presents"
+      },
+      {
+        "url": "https://studentcenters.uchicago.edu/facilities-spaces/",
+        "title": "Facilities and Capacities, Student Centers"
+      },
+      {
+        "url": "https://artsandpubliclife.org/artsblock",
+        "title": "Visit Us on the Arts Block, Arts + Public Life"
+      },
+      {
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+        "title": "University of Chicago Directory Map 2024"
+      },
+      {
+        "url": "https://www.studentarts.uchicago.edu/campuspartners",
+        "title": "Campus Partners, Student Arts"
+      },
+      {
+        "url": "https://ihouse.uchicago.edu/events-sample/",
+        "title": "Events, International House"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Garfield_station_(CTA_Green_Line)",
+        "title": "Garfield station (CTA Green Line), Wikipedia"
+      },
+      {
+        "url": "https://web.archive.org/web/20260710174530/https://music.uchicago.edu/goodspeed-hall-fulton-recital-hall",
+        "title": "Goodspeed Hall & Fulton Recital Hall, Department of Music (archived July 2026)"
+      },
+      {
+        "url": "https://filmstudiescenter.uchicago.edu/facilities",
+        "title": "Facilities, Film Studies Center"
+      },
+      {
+        "url": "https://graycenter.uchicago.edu/about",
+        "title": "About, Gray Center for Arts & Inquiry"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/gordon_parks_arts_hall",
+        "title": "Gordon Parks Arts Hall, Architecture at the University of Chicago"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Smart Museum of Art",
+        "tier": 10,
+        "aliases": [
+          "smart",
+          "smart museum",
+          "the smart",
+          "david and alfred smart museum"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Logan Center for the Arts",
+        "tier": 10,
+        "aliases": [
+          "logan",
+          "logan center",
+          "reva and david logan center",
+          "logan arts center",
+          "logan performance hall",
+          "logan center performance hall",
+          "penthouse",
+          "performance penthouse",
+          "logan penthouse"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "ISAC Museum",
+        "tier": 30,
+        "aliases": [
+          "isac",
+          "oriental institute",
+          "oi",
+          "the oi",
+          "institute for the study of ancient cultures",
+          "oriental institute museum",
+          "oi museum"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Around 350,000 artifacts, most of them dug up by its own archaeologists."
+      },
+      {
+        "a": "Mandel Hall",
+        "tier": 30,
+        "aliases": [
+          "mandel",
+          "leon mandel hall"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Court Theatre",
+        "tier": 30,
+        "aliases": [
+          "court",
+          "court theater"
+        ],
+        "src": [
+          5,
+          6
+        ]
+      },
+      {
+        "a": "Rockefeller Chapel",
+        "tier": 30,
+        "aliases": [
+          "rockefeller",
+          "rockefeller memorial chapel",
+          "rocky chapel",
+          "the chapel",
+          "rockefeller chappel"
+        ],
+        "src": [
+          2,
+          6
+        ]
+      },
+      {
+        "a": "Max Palevsky Cinema (Doc Films)",
+        "tier": 30,
+        "aliases": [
+          "doc",
+          "doc films",
+          "docfilms",
+          "max palevsky cinema",
+          "ida noyes cinema",
+          "ida noyes",
+          "palevsky cinema"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "475 seats in Ida Noyes. Doc is the longest-running student film society in the nation."
+      },
+      {
+        "a": "Robie House",
+        "tier": 30,
+        "aliases": [
+          "frank lloyd wright house",
+          "frederick c robie house",
+          "the robie house"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Renaissance Society",
+        "tier": 60,
+        "aliases": [
+          "the ren",
+          "ren",
+          "the renaissance society",
+          "ren society",
+          "renaissance society cobb"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Founded in 1915. It shows contemporary art, not the Renaissance."
+      },
+      {
+        "a": "FXK Theater",
+        "tier": 60,
+        "aliases": [
+          "fxk",
+          "francis x kinahan theater",
+          "kinahan",
+          "reynolds club theater",
+          "kinahan theater",
+          "university theater",
+          "university theatre",
+          "francis x kinahan"
+        ],
+        "src": [
+          1
+        ],
+        "note": "116 seats at the top of the Reynolds Club."
+      },
+      {
+        "a": "Bond Chapel",
+        "tier": 60,
+        "aliases": [
+          "bond",
+          "joseph bond chapel"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Logan Center Gallery",
+        "tier": 60,
+        "aliases": [
+          "logan gallery",
+          "logan center exhibitions",
+          "logan exhibitions"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fulton Recital Hall",
+        "tier": 60,
+        "aliases": [
+          "fulton",
+          "fulton hall",
+          "goodspeed",
+          "goodspeed hall",
+          "goodspeed recital hall"
+        ],
+        "src": [
+          9
+        ],
+        "note": "On the fourth floor of Goodspeed."
+      },
+      {
+        "a": "Neubauer Collegium Gallery",
+        "tier": 85,
+        "aliases": [
+          "neubauer",
+          "neubauer collegium",
+          "neubauer gallery"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Arts Incubator",
+        "tier": 85,
+        "aliases": [
+          "washington park arts incubator",
+          "arts and public life",
+          "arts public life",
+          "apl",
+          "the incubator",
+          "arts block"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Green Line Performing Arts Center",
+        "tier": 85,
+        "aliases": [
+          "green line",
+          "glpac",
+          "green line arts center",
+          "the green line center"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Special Collections Gallery",
+        "tier": 85,
+        "aliases": [
+          "special collections",
+          "special collections research center",
+          "scrc",
+          "reg gallery",
+          "special collections exhibition gallery"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Logan Theater East",
+        "tier": 85,
+        "aliases": [
+          "theater east",
+          "logan east"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A proscenium stage with 105 seats. Theater West is the black box."
+      },
+      {
+        "a": "Logan Theater West",
+        "tier": 85,
+        "aliases": [
+          "theater west",
+          "logan west"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "International House Assembly Hall",
+        "tier": 85,
+        "aliases": [
+          "i house",
+          "assembly hall",
+          "ihouse",
+          "i house assembly hall",
+          "international house"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Film Studies Center",
+        "tier": 85,
+        "aliases": [
+          "fsc",
+          "cobb 307",
+          "cobb screening room",
+          "film studies center cobb"
+        ],
+        "src": [
+          10
+        ],
+        "note": "A 100-seat screening room in Cobb."
+      },
+      {
+        "a": "Logan Screening Room",
+        "tier": 85,
+        "aliases": [
+          "logan center screening room",
+          "logan 201"
+        ],
+        "src": [
+          10
+        ],
+        "note": "129 raked seats in a black box, run with the Film Studies Center."
+      },
+      {
+        "a": "Gordon Parks Arts Hall",
+        "tier": 85,
+        "aliases": [
+          "gordon parks",
+          "gordon parks hall",
+          "lab school theater",
+          "lab schools theater"
+        ],
+        "src": [
+          5,
+          12
+        ],
+        "note": "The Lab Schools' arts building. It has a 750-seat theater."
+      },
+      {
+        "a": "Ida Noyes Third Floor Theater",
+        "tier": 100,
+        "aliases": [
+          "ida noyes theater",
+          "3rd floor theater",
+          "third floor theater",
+          "ida noyes theatre"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Its 1918 mural is called The Masque of Youth."
+      },
+      {
+        "a": "Booth School Art Collection",
+        "tier": 100,
+        "aliases": [
+          "booth art collection",
+          "booth",
+          "harper center art",
+          "booth art",
+          "booth gallery"
+        ],
+        "src": [
+          0
+        ],
+        "note": "More than 400 works in the Harper Center, chosen by a committee of five."
+      },
+      {
+        "a": "Arts Lawn",
+        "tier": 100,
+        "aliases": [
+          "the arts lawn"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "L1 Commons",
+        "tier": 100,
+        "aliases": [
+          "l1",
+          "l1 retail",
+          "l1 creative business accelerator",
+          "l1 retail store",
+          "l1 station"
+        ],
+        "src": [
+          4,
+          8
+        ],
+        "note": "In the old entrance of the Garfield L station."
+      },
+      {
+        "a": "Logan 501",
+        "tier": 100,
+        "aliases": [
+          "theater performance lab",
+          "501",
+          "logan 501 theater performance lab"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Gray Center Lab",
+        "tier": 100,
+        "aliases": [
+          "gray center",
+          "gray center for arts and inquiry",
+          "the gray center",
+          "midway studios"
+        ],
+        "src": [
+          11
+        ],
+        "note": "A 1,100-square-foot space in Midway Studios."
+      }
+    ]
+  },
+  {
+    "id": "campus-south-of-midway",
+    "category": "campus",
+    "prompt": "Name a UChicago building or place south of the Midway.",
+    "hint": "Dorms, schools, dining, fields. College Houses don't count.",
+    "rule": "Accept any University building, school, office, field or tenant drawn on row 6 of the campus map (60th to 61st Street) or its Woodlawn inset, plus dining spots, theaters and institutes that other cited pages place in those buildings. Reject College Houses, individual classrooms, anything north of 60th Street, the Midway park itself, and city businesses.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+        "title": "University of Chicago Directory Map 2024"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/academic-cafes",
+        "title": "Academic Cafes, UChicago Dining"
+      },
+      {
+        "url": "https://intranet.uchicago.edu/tools-and-resources/campus-resources/uchicago-eats",
+        "title": "UChicago Eats, UChicago Intranet"
+      },
+      {
+        "url": "https://dining.uchicago.edu/locations-and-hours/markets",
+        "title": "Markets, UChicago Dining"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/",
+        "title": "Explore Locations, Architecture at the University of Chicago"
+      },
+      {
+        "url": "https://ut.uchicago.edu/locations",
+        "title": "Locations & Accessibility, University Theater"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/laird_bell_law_quadrangle/",
+        "title": "Laird Bell Law Quadrangle"
+      },
+      {
+        "url": "https://registrar.uchicago.edu/staff/classroom-scheduling/buildings-directory",
+        "title": "Classroom Buildings Directory, University Registrar"
+      },
+      {
+        "url": "https://graycenter.uchicago.edu/about",
+        "title": "About, Gray Center for Arts & Inquiry"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Logan Center for the Arts",
+        "tier": 10,
+        "aliases": [
+          "logan",
+          "logan center",
+          "reva and david logan center",
+          "logan performance hall",
+          "logan center gallery",
+          "logan gallery",
+          "logan screening room"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Law School",
+        "tier": 10,
+        "aliases": [
+          "the law school",
+          "law",
+          "laird bell law quadrangle",
+          "laird bell",
+          "uchicago law",
+          "law quad",
+          "kane center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Woodlawn Residential Commons",
+        "tier": 10,
+        "aliases": [
+          "woodlawn",
+          "wrc",
+          "woodlawn commons"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Renee Granville-Grossman Residential Commons",
+        "tier": 10,
+        "aliases": [
+          "south",
+          "renee",
+          "rgg",
+          "south campus",
+          "south campus dorm",
+          "granville grossman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Burton-Judson Courts",
+        "tier": 30,
+        "aliases": [
+          "bj",
+          "burton judson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cathey Dining Commons",
+        "tier": 30,
+        "aliases": [
+          "cathey",
+          "cathy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Woodlawn Dining Commons",
+        "tier": 30,
+        "aliases": [
+          "woodlawn dining",
+          "woodlawn dining hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harris School of Public Policy",
+        "tier": 30,
+        "aliases": [
+          "harris",
+          "harris school",
+          "keller center",
+          "keller",
+          "the keller center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Crown Family School",
+        "tier": 30,
+        "aliases": [
+          "crown",
+          "ssa",
+          "crown school",
+          "social work school",
+          "school of social service administration",
+          "edith abbott hall",
+          "edith abbott",
+          "crown family school of social work"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rubenstein Forum",
+        "tier": 30,
+        "aliases": [
+          "rubenstein",
+          "david rubenstein forum",
+          "the forum",
+          "rubinstein forum"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Study hotel",
+        "tier": 60,
+        "aliases": [
+          "study",
+          "the study",
+          "study hotel",
+          "the study at university of chicago",
+          "study at uchicago"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "D'Angelo Law Library",
+        "tier": 60,
+        "aliases": [
+          "law library",
+          "dangelo",
+          "d angelo"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Midway Studios",
+        "tier": 60,
+        "aliases": [
+          "midway studio",
+          "lorado taft midway studios"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "NORC",
+        "tier": 60,
+        "aliases": [
+          "national opinion research center",
+          "norc at the university of chicago"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "UChicago Press",
+        "tier": 60,
+        "aliases": [
+          "press",
+          "university of chicago press",
+          "the press",
+          "press building",
+          "1427",
+          "1427 e 60th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Campus South Athletic Field",
+        "tier": 60,
+        "aliases": [
+          "south field",
+          "south campus field",
+          "south athletic field",
+          "athletic field",
+          "soccer field",
+          "the field"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Midway Cafe",
+        "tier": 60,
+        "aliases": [
+          "midway market",
+          "midway"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Graham School",
+        "tier": 85,
+        "aliases": [
+          "graham"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Registrar's office",
+        "tier": 85,
+        "aliases": [
+          "registrar",
+          "the registrar",
+          "university registrar"
+        ],
+        "src": [
+          0
+        ],
+        "note": "In the Press building, at 1427 E. 60th."
+      },
+      {
+        "a": "Chicago Theological Seminary",
+        "tier": 85,
+        "aliases": [
+          "cts",
+          "theological seminary",
+          "the seminary"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Toyota Technological Institute",
+        "tier": 85,
+        "aliases": [
+          "ttic",
+          "tti",
+          "ttichicago",
+          "toyota technological institute at chicago",
+          "toyota institute",
+          "6045 s kenwood"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Safety & Security",
+        "tier": 85,
+        "aliases": [
+          "ucpd",
+          "safety",
+          "security",
+          "police",
+          "campus police",
+          "police station",
+          "uchicago police",
+          "6054 s drexel"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Human Resources",
+        "tier": 85,
+        "aliases": [
+          "hr",
+          "human resources office"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Woodlawn charter school campus",
+        "tier": 85,
+        "aliases": [
+          "uchicago charter school",
+          "charter school",
+          "uchicago charter",
+          "uchicago charter school woodlawn",
+          "woodlawn charter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Law Cafe",
+        "tier": 85,
+        "aliases": [
+          "law school cafe"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Harris Cafe",
+        "tier": 85,
+        "aliases": [
+          "harris school cafe"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Cafe Logan",
+        "tier": 85,
+        "aliases": [
+          "logan cafe",
+          "the hunt",
+          "the hunt at cafe logan"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Truth Be Told",
+        "tier": 85,
+        "aliases": [
+          "truth be told tavern"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Bar David",
+        "tier": 85,
+        "aliases": [
+          "bardavid"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Center for Research Libraries",
+        "tier": 85,
+        "aliases": [
+          "crl"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "South Campus Chiller Plant",
+        "tier": 85,
+        "aliases": [
+          "chiller plant",
+          "chiller",
+          "the chiller plant",
+          "south chiller plant"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "A cooling plant by Murphy/Jahn, the firm that did Mansueto."
+      },
+      {
+        "a": "Steam Plant",
+        "tier": 85,
+        "aliases": [
+          "power plant",
+          "the steam plant",
+          "steam"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chapin Hall",
+        "tier": 85,
+        "aliases": [
+          "chapin"
+        ],
+        "src": [
+          7
+        ],
+        "note": "At 1313 E. 60th."
+      },
+      {
+        "a": "Gray Center",
+        "tier": 85,
+        "aliases": [
+          "gray center lab",
+          "gray center for arts and inquiry"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Logan Theater West",
+        "tier": 100,
+        "aliases": [
+          "theater west"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Logan Theater East",
+        "tier": 100,
+        "aliases": [
+          "theater east"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Kimbark South Parking",
+        "tier": 100,
+        "aliases": [
+          "kimbark parking",
+          "kimbark garage",
+          "parking garage",
+          "parking structure",
+          "garage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Drexel South Parking",
+        "tier": 100,
+        "aliases": [
+          "drexel parking",
+          "drexel garage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Edelstone Center",
+        "tier": 100,
+        "aliases": [
+          "edelstone"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Taft House",
+        "tier": 100,
+        "aliases": [
+          "taft",
+          "lorado taft house"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Institute for Mathematical and Statistical Innovation",
+        "tier": 100,
+        "aliases": [
+          "imsi",
+          "math institute"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "1155 E. 60th",
+        "tier": 100,
+        "aliases": [
+          "1155",
+          "1155 e 60th street",
+          "1155 building",
+          "1155 east 60th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "1313 E. 60th",
+        "tier": 100,
+        "aliases": [
+          "1313",
+          "1313 e 60th street",
+          "1313 east 60th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Press Cafe",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "950 E. 61st",
+        "tier": 100,
+        "aliases": [
+          "950",
+          "950 e 61st street",
+          "950 building"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "6011-27 S. Ingleside",
+        "tier": 100,
+        "aliases": [
+          "6011 s ingleside",
+          "6011 ingleside"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-science-building",
+    "category": "campus",
+    "prompt": "Name a UChicago science building.",
+    "hint": "Labs and lecture halls. Hospitals don't count.",
+    "rule": "Accept any building on the campus map or in the Registrar's building directory used mainly for science, mathematics, computing, psychology or engineering teaching or research, on the quads, the science campus, or marked as research space on the medical campus. Reject hospitals, clinics, buildings not yet open (the IonQ Center), and off-campus national labs.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+        "title": "University of Chicago Directory Map 2024"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/",
+        "title": "Explore Locations, Architecture at the University of Chicago"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/browse-buildings-and-grounds-architects.html",
+        "title": "Browse Architects, University of Chicago Photographic Archive"
+      },
+      {
+        "url": "https://registrar.uchicago.edu/staff/classroom-scheduling/buildings-directory",
+        "title": "Classroom Buildings Directory, University Registrar"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Kent Chemical Laboratory",
+        "tier": 10,
+        "aliases": [
+          "kent",
+          "kent hall",
+          "kent lab"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Donnelley Biological Sciences Learning Center",
+        "tier": 10,
+        "aliases": [
+          "bslc",
+          "biological sciences learning center",
+          "donnelley",
+          "donnelly",
+          "bio building",
+          "bsl c"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eckhardt Research Center",
+        "tier": 10,
+        "aliases": [
+          "erc",
+          "eckhardt",
+          "william eckhardt research center",
+          "pme",
+          "pme building",
+          "eckhart research center",
+          "pritzker school of molecular engineering"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Eckhardt with a d. Eckhart Hall, without one, is the math building on the quad."
+      },
+      {
+        "a": "Crerar Library",
+        "tier": 30,
+        "aliases": [
+          "crerar",
+          "john crerar library",
+          "cs building",
+          "jcl",
+          "john crerar",
+          "computer science building"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gordon Center for Integrative Science",
+        "tier": 30,
+        "aliases": [
+          "gcis",
+          "gordon center",
+          "gordon",
+          "gordon center for integrative science building"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kersten Physics Teaching Center",
+        "tier": 30,
+        "aliases": [
+          "kptc",
+          "kersten",
+          "kersten physics",
+          "physics building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ryerson Laboratory",
+        "tier": 30,
+        "aliases": [
+          "ryerson",
+          "ryerson hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eckhart Hall",
+        "tier": 30,
+        "aliases": [
+          "eckhart",
+          "math building",
+          "eckart"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hinds Laboratory",
+        "tier": 30,
+        "aliases": [
+          "hinds",
+          "henry hinds",
+          "hinds geophysical",
+          "geophysical sciences building",
+          "hinds lab",
+          "henry hinds laboratory for geophysical sciences",
+          "geosci"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jones Laboratory",
+        "tier": 60,
+        "aliases": [
+          "jones",
+          "george herbert jones laboratory",
+          "jones lab"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Searle Chemistry Laboratory",
+        "tier": 60,
+        "aliases": [
+          "searle",
+          "searle lab"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cummings Life Science Center",
+        "tier": 60,
+        "aliases": [
+          "cummings",
+          "clsc",
+          "cummings life sciences",
+          "cummings life sciences center"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Michelson Center for Physics",
+        "tier": 60,
+        "aliases": [
+          "michelson",
+          "mcp",
+          "michelson center",
+          "lasr",
+          "michelson physics",
+          "physics research center",
+          "prc",
+          "enrico fermi institute",
+          "efi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Knapp Center for Biomedical Discovery",
+        "tier": 60,
+        "aliases": [
+          "kcbd",
+          "knapp",
+          "knapp center",
+          "gwen and jules knapp center"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Erman Biology Center",
+        "tier": 60,
+        "aliases": [
+          "erman",
+          "ebc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Culver Hall",
+        "tier": 85,
+        "aliases": [
+          "culver"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Zoology Building",
+        "tier": 85,
+        "aliases": [
+          "zoology"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anatomy Building",
+        "tier": 85,
+        "aliases": [
+          "anatomy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Biopsychological Research Building",
+        "tier": 85,
+        "aliases": [
+          "bprb",
+          "biopsych",
+          "bpsb",
+          "biopsychology",
+          "biopsychological research"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Knapp Medical Research Center",
+        "tier": 85,
+        "aliases": [
+          "kmrc",
+          "knapp medical research building",
+          "knapp research center",
+          "kmrb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Abbott Memorial Hall",
+        "tier": 85,
+        "aliases": [
+          "abbott",
+          "abbott hall"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Kovler",
+        "tier": 85,
+        "aliases": [
+          "kovler laboratories",
+          "kovler viral oncology",
+          "kovler lab",
+          "kovler labs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Math-Stat Building",
+        "tier": 85,
+        "aliases": [
+          "math stat",
+          "math stat building",
+          "mathstat",
+          "5727 s university",
+          "statistics mathematics building",
+          "5727"
+        ],
+        "src": [
+          3
+        ],
+        "note": "At 5727 S. University."
+      },
+      {
+        "a": "Psychology buildings (Green, Beecher and Kelly)",
+        "tier": 85,
+        "aliases": [
+          "psychology building",
+          "psych building",
+          "green hall",
+          "green",
+          "beecher",
+          "beecher hall",
+          "kelly",
+          "kelly hall"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Carlson Research Facility",
+        "tier": 100,
+        "aliases": [
+          "carlson",
+          "carlson animal research"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "High Bay Research Building",
+        "tier": 100,
+        "aliases": [
+          "high bay",
+          "highbay",
+          "high bay building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Franklin McLean Research Institute",
+        "tier": 100,
+        "aliases": [
+          "franklin mclean",
+          "fmi",
+          "mclean institute",
+          "franklin mclean institute"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Armour Clinical Research Building",
+        "tier": 100,
+        "aliases": [
+          "armour",
+          "armour research"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Molecular Engineering Modular Offices",
+        "tier": 100,
+        "aliases": [
+          "modular offices",
+          "molecular engineering trailers",
+          "pme trailers",
+          "the modulars"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hyde Park Labs",
+        "tier": 100,
+        "aliases": [
+          "hyde park labs building",
+          "hpl"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Lab space up on 53rd Street, by Harper Court."
+      },
+      {
+        "a": "Fossil Lab",
+        "tier": 100,
+        "aliases": [
+          "the fossil lab",
+          "sereno lab",
+          "fossil lab washington park"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Out near Garfield Boulevard, on the map's inset."
+      },
+      {
+        "a": "Toyota Technological Institute",
+        "tier": 100,
+        "aliases": [
+          "ttic",
+          "toyota",
+          "tti"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ben May Institute",
+        "tier": 100,
+        "aliases": [
+          "ben may",
+          "ben may department",
+          "ben may lab"
+        ],
+        "src": [
+          3
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,10912 @@
+[
+ {
+  "id": "wildcard-sports",
+  "category": "wildcard",
+  "prompt": "Name a sport you can play for UChicago.",
+  "hint": "Varsity or sport club, 2026-27",
+  "rule": "A sport with a UChicago varsity team or an active UChicago sport club in 2026-27. Men, women and coed teams in one sport count once.",
+  "sources": [
+   {
+    "url": "https://athletics.uchicago.edu/",
+    "title": "UChicago Athletics (varsity teams)"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/clubs-active-clubs.aspx",
+    "title": "2026-27 Active Sport Clubs"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Football",
+    "tier": 10,
+    "aliases": [
+     "american football"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Basketball",
+    "tier": 10,
+    "aliases": [
+     "bball",
+     "hoops"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Soccer",
+    "tier": 10,
+    "aliases": [
+     "futbol"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tennis",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Swimming & diving",
+    "tier": 30,
+    "aliases": [
+     "swimming",
+     "diving",
+     "swim",
+     "swim and dive",
+     "swim team"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Track & field",
+    "tier": 30,
+    "aliases": [
+     "track",
+     "running track",
+     "field",
+     "t&f"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Volleyball",
+    "tier": 30,
+    "aliases": [
+     "vball"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Baseball",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Softball",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cross country",
+    "tier": 60,
+    "aliases": [
+     "xc"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wrestling",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lacrosse",
+    "tier": 60,
+    "aliases": [
+     "lax"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rugby",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ultimate Frisbee",
+    "tier": 60,
+    "aliases": [
+     "ultimate",
+     "frisbee"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Crew",
+    "tier": 60,
+    "aliases": [
+     "rowing"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Fencing",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ice hockey",
+    "tier": 60,
+    "aliases": [
+     "hockey"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Badminton",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Squash",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Table tennis",
+    "tier": 60,
+    "aliases": [
+     "ping pong"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Golf",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Climbing",
+    "tier": 60,
+    "aliases": [
+     "rock climbing",
+     "urock",
+     "bouldering"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Gymnastics",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Archery",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Boxing",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Cricket",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Field hockey",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Figure skating",
+    "tier": 85,
+    "aliases": [
+     "ice skating",
+     "skating"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Judo",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Karate",
+    "tier": 85,
+    "aliases": [
+     "shotokan karate",
+     "shotokan"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Tae kwon do",
+    "tier": 85,
+    "aliases": [
+     "taekwondo",
+     "tkd"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Sailing",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Water polo",
+    "tier": 85,
+    "aliases": [
+     "polo"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Triathlon",
+    "tier": 85,
+    "aliases": [
+     "tri"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Cycling",
+    "tier": 85,
+    "aliases": [
+     "velo",
+     "velo club",
+     "biking",
+     "bike racing"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Cheerleading",
+    "tier": 85,
+    "aliases": [
+     "cheer"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Pickleball",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Spikeball",
+    "tier": 85,
+    "aliases": [
+     "roundnet"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Powerlifting",
+    "tier": 85,
+    "aliases": [
+     "barbell",
+     "weightlifting",
+     "lifting",
+     "barbell club"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Distance running",
+    "tier": 85,
+    "aliases": [
+     "road runners",
+     "running",
+     "running club",
+     "run club",
+     "road running",
+     "marathon"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Kendo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Grappling",
+    "tier": 100,
+    "aliases": [
+     "bjj",
+     "brazilian jiu jitsu",
+     "jiu jitsu"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Aikido",
+    "tier": 100,
+    "aliases": [
+     "aikido kokikai",
+     "aikido shin-shin toitsu"
+    ],
+    "src": [
+     1
+    ],
+    "note": "There are two separate aikido clubs."
+   },
+   {
+    "a": "PAMA",
+    "tier": 100,
+    "aliases": [
+     "martial arts"
+    ],
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-conference-rivals",
+  "category": "wildcard",
+  "prompt": "Name a school UChicago has shared a sports conference with.",
+  "hint": "UAA, Big Ten, Midwest and more. Any era",
+  "rule": "A full member of the Big Ten (to 1946), Midwest Conference (1976-87, 2017 on), UAA, SAA (football, 2015-16) or CCIW (women's lacrosse, 2018-24) at a time when UChicago was a member or affiliate, or a fellow affiliate in the same sport as UChicago.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_Athletic_Association",
+    "title": "University Athletic Association"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Big_Ten_Conference",
+    "title": "Big Ten Conference"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Midwest_Conference",
+    "title": "Midwest Conference"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Southern_Athletic_Association",
+    "title": "Southern Athletic Association"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/College_Conference_of_Illinois_and_Wisconsin",
+    "title": "College Conference of Illinois and Wisconsin"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Washington University in St. Louis",
+    "tier": 10,
+    "aliases": [
+     "washu",
+     "wash u",
+     "wustl",
+     "washington university",
+     "washington",
+     "washington university st louis"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Northwestern",
+    "tier": 10,
+    "aliases": [
+     "nu",
+     "northwestern university"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Shared the Big Ten with UChicago from the first meeting."
+   },
+   {
+    "a": "NYU",
+    "tier": 30,
+    "aliases": [
+     "new york university"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Emory",
+    "tier": 30,
+    "aliases": [
+     "emory university"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Carnegie Mellon",
+    "tier": 30,
+    "aliases": [
+     "cmu",
+     "carnegie mellon university"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Case Western Reserve",
+    "tier": 30,
+    "aliases": [
+     "case western",
+     "cwru",
+     "case",
+     "case western reserve university"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Michigan",
+    "tier": 30,
+    "aliases": [
+     "umich",
+     "university of michigan",
+     "u of m"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Illinois",
+    "tier": 30,
+    "aliases": [
+     "uiuc",
+     "university of illinois",
+     "u of i",
+     "illini",
+     "university of illinois urbana-champaign"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Brandeis",
+    "tier": 60,
+    "aliases": [
+     "brandeis university"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rochester",
+    "tier": 60,
+    "aliases": [
+     "university of rochester",
+     "u of r",
+     "urochester"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wisconsin",
+    "tier": 60,
+    "aliases": [
+     "university of wisconsin",
+     "uw madison",
+     "wisconsin madison"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Purdue",
+    "tier": 60,
+    "aliases": [
+     "purdue university"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ohio State",
+    "tier": 60,
+    "aliases": [
+     "osu",
+     "the ohio state university"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Indiana",
+    "tier": 60,
+    "aliases": [
+     "indiana university",
+     "iu"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Johns Hopkins",
+    "tier": 60,
+    "aliases": [
+     "jhu",
+     "hopkins",
+     "john hopkins",
+     "johns hopkins university"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A founding UAA member that later left."
+   },
+   {
+    "a": "Minnesota",
+    "tier": 60,
+    "aliases": [
+     "university of minnesota",
+     "umn"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Iowa",
+    "tier": 60,
+    "aliases": [
+     "university of iowa",
+     "uiowa"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Grinnell",
+    "tier": 85,
+    "aliases": [
+     "grinnell college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Lake Forest",
+    "tier": 85,
+    "aliases": [
+     "lake forest college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Knox",
+    "tier": 85,
+    "aliases": [
+     "knox college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Lawrence",
+    "tier": 85,
+    "aliases": [
+     "lawrence university"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Beloit",
+    "tier": 85,
+    "aliases": [
+     "beloit college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Carleton",
+    "tier": 85,
+    "aliases": [
+     "carleton college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Macalester",
+    "tier": 85,
+    "aliases": [
+     "macalester college",
+     "mac"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Wheaton",
+    "tier": 85,
+    "aliases": [
+     "wheaton college",
+     "wheaton college illinois"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Coe",
+    "tier": 100,
+    "aliases": [
+     "coe college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Cornell College",
+    "tier": 100,
+    "aliases": [
+     "cornell",
+     "cornell college iowa"
+    ],
+    "src": [
+     2
+    ],
+    "note": "The one in Mount Vernon, Iowa."
+   },
+   {
+    "a": "Illinois College",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Monmouth",
+    "tier": 100,
+    "aliases": [
+     "monmouth college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Ripon",
+    "tier": 100,
+    "aliases": [
+     "ripon college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "St. Norbert",
+    "tier": 100,
+    "aliases": [
+     "st. norbert college",
+     "saint norbert",
+     "st norberts",
+     "snc"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Centre",
+    "tier": 100,
+    "aliases": [
+     "centre college"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Rhodes",
+    "tier": 100,
+    "aliases": [
+     "rhodes college"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Sewanee",
+    "tier": 100,
+    "aliases": [
+     "university of the south",
+     "sewanee the university of the south"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Hendrix",
+    "tier": 100,
+    "aliases": [
+     "hendrix college"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Millsaps",
+    "tier": 100,
+    "aliases": [
+     "millsaps college"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Birmingham-Southern",
+    "tier": 100,
+    "aliases": [
+     "birmingham southern college",
+     "bsc"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Berry",
+    "tier": 100,
+    "aliases": [
+     "berry college"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Oglethorpe",
+    "tier": 100,
+    "aliases": [
+     "oglethorpe university"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Luther",
+    "tier": 100,
+    "aliases": [
+     "luther college"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "North Central",
+    "tier": 100,
+    "aliases": [
+     "north central college"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "North Park",
+    "tier": 100,
+    "aliases": [
+     "north park university"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Augustana",
+    "tier": 100,
+    "aliases": [
+     "augustana college"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Carroll",
+    "tier": 100,
+    "aliases": [
+     "carroll university"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Carthage",
+    "tier": 100,
+    "aliases": [
+     "carthage college"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Elmhurst",
+    "tier": 100,
+    "aliases": [
+     "elmhurst university",
+     "elmhurst college"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Illinois Wesleyan",
+    "tier": 100,
+    "aliases": [
+     "illinois wesleyan university",
+     "iwu"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Millikin",
+    "tier": 100,
+    "aliases": [
+     "millikin university"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Dubuque",
+    "tier": 100,
+    "aliases": [
+     "university of dubuque"
+    ],
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-cp1-crew",
+  "category": "wildcard",
+  "prompt": "Name someone who was there when the first nuclear reactor started.",
+  "hint": "Under Stagg Field, December 2, 1942",
+  "rule": "On the list of 49 witnesses to Chicago Pile-1 going critical under Stagg Field on December 2, 1942.",
+  "sources": [
+   {
+    "url": "https://ahf.nuclearmuseum.org/ahf/key-documents/chicago-pile-1-participants/",
+    "title": "Chicago Pile-1 Participants (Nuclear Museum)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1",
+    "title": "Chicago Pile-1"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Enrico Fermi",
+    "tier": 10,
+    "aliases": [
+     "enrico",
+     "fermi"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Announced the pile had gone critical at 3:25 in the afternoon."
+   },
+   {
+    "a": "Arthur Compton",
+    "tier": 30,
+    "aliases": [
+     "arthur h compton",
+     "arthur holly compton",
+     "compton"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Leo Szilard",
+    "tier": 30,
+    "aliases": [
+     "szilárd"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Eugene Wigner",
+    "tier": 30,
+    "aliases": [
+     "wigner"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Brought the Chianti. Everyone signed the bottle."
+   },
+   {
+    "a": "Leona Woods",
+    "tier": 30,
+    "aliases": [
+     "leona marshall",
+     "leona libby",
+     "leona marshall libby",
+     "leona woods marshall",
+     "libby",
+     "leona",
+     "woods"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Built the neutron detectors right after finishing her doctorate."
+   },
+   {
+    "a": "Harold Agnew",
+    "tier": 60,
+    "aliases": [
+     "agnew"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Samuel Allison",
+    "tier": 60,
+    "aliases": [
+     "allison"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Herbert Anderson",
+    "tier": 60,
+    "aliases": [
+     "anderson"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Louis Slotin",
+    "tier": 60,
+    "aliases": [
+     "slotin"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Walter Zinn",
+    "tier": 60,
+    "aliases": [
+     "zinn"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Robert Christy",
+    "tier": 85,
+    "aliases": [
+     "christy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Alvin Graves",
+    "tier": 85,
+    "aliases": [
+     "graves"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Crawford Greenewalt",
+    "tier": 85,
+    "aliases": [
+     "greenewalt"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Norman Hilberry",
+    "tier": 85,
+    "aliases": [
+     "hilberry"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Frank Spedding",
+    "tier": 85,
+    "aliases": [
+     "spedding"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Albert Wattenberg",
+    "tier": 85,
+    "aliases": [
+     "wattenberg"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Weil",
+    "tier": 85,
+    "aliases": [
+     "weil"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Pulled out the final control rod while Fermi read the counters."
+   },
+   {
+    "a": "Volney Wilson",
+    "tier": 85,
+    "aliases": [
+     "bill wilson",
+     "wilson"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "His group built the control rods out of cadmium nailed to wood."
+   },
+   {
+    "a": "Wayne Arnold",
+    "tier": 100,
+    "aliases": [
+     "arnold"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hugh Barton",
+    "tier": 100,
+    "aliases": [
+     "barton"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Thomas Brill",
+    "tier": 100,
+    "aliases": [
+     "brill"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Richard Fox",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stewart Fox",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Carl Gamertsfelder",
+    "tier": 100,
+    "aliases": [
+     "gamertsfelder"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "David Hill",
+    "tier": 100,
+    "aliases": [
+     "hill"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "William Hinch",
+    "tier": 100,
+    "aliases": [
+     "hinch"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Robert E. Johnson",
+    "tier": 100,
+    "aliases": [
+     "johnson",
+     "robert johnson"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "W.R. Kanne",
+    "tier": 100,
+    "aliases": [
+     "kanne"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "August Knuth",
+    "tier": 100,
+    "aliases": [
+     "knuth"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Phillip Grant Koontz",
+    "tier": 100,
+    "aliases": [
+     "koontz",
+     "phillip koontz"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Herbert Kubitschek",
+    "tier": 100,
+    "aliases": [
+     "kubitschek"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harold Lichtenberger",
+    "tier": 100,
+    "aliases": [
+     "lichtenberger"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Maronde",
+    "tier": 100,
+    "aliases": [
+     "maronde"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Anthony Matz",
+    "tier": 100,
+    "aliases": [
+     "matz"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Miller",
+    "tier": 100,
+    "aliases": [
+     "miller"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Monk",
+    "tier": 100,
+    "aliases": [
+     "monk"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Henry Newson",
+    "tier": 100,
+    "aliases": [
+     "newson"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Robert Nobles",
+    "tier": 100,
+    "aliases": [
+     "nobles"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Warren Nyer",
+    "tier": 100,
+    "aliases": [
+     "nyer"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Wilcox Overbeck",
+    "tier": 100,
+    "aliases": [
+     "overbeck"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "J. Howard Parsons",
+    "tier": 100,
+    "aliases": [
+     "j. parsons",
+     "parsons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gerard Pawlicki",
+    "tier": 100,
+    "aliases": [
+     "pawlicki"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Theodore Petry",
+    "tier": 100,
+    "aliases": [
+     "petry"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "David Rudolph",
+    "tier": 100,
+    "aliases": [
+     "rudolph"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Leon Sayvetz",
+    "tier": 100,
+    "aliases": [
+     "sayvetz"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Leo Seren",
+    "tier": 100,
+    "aliases": [
+     "seren"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "William Sturm",
+    "tier": 100,
+    "aliases": [
+     "sturm"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Richard Watts",
+    "tier": 100,
+    "aliases": [
+     "watts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Marvin Wilkening",
+    "tier": 100,
+    "aliases": [
+     "wilkening"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-press-journals",
+  "category": "wildcard",
+  "prompt": "Name an academic journal from the UChicago Press.",
+  "hint": "Current or former titles",
+  "rule": "A journal the University of Chicago Press publishes or has published: any title in the Press's own Crossref deposits (which include earlier titles of its journals) or on Wikipedia's lists of its journals.",
+  "sources": [
+   {
+    "url": "https://api.crossref.org/works?filter=member:200,type:journal-article&facet=container-title:*&rows=0",
+    "title": "Crossref: journals deposited by University of Chicago Press"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_University_of_Chicago_Press_journals",
+    "title": "List of University of Chicago Press journals"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Category:University_of_Chicago_Press_academic_journals",
+    "title": "University of Chicago Press academic journals"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Journal of Political Economy",
+    "tier": 10,
+    "aliases": [
+     "jpe",
+     "political economy"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Now has separate Micro and Macro siblings."
+   },
+   {
+    "a": "Critical Inquiry",
+    "tier": 10,
+    "aliases": [
+     "ci"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "American Journal of Sociology",
+    "tier": 30,
+    "aliases": [
+     "ajs",
+     "sociology"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Current Anthropology",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Ethics",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Signs",
+    "tier": 30,
+    "aliases": [
+     "journal of women in culture and society",
+     "signs journal"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Classical Philology",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Astrophysical Journal",
+    "tier": 30,
+    "aliases": [
+     "apj"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Speculum",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Renaissance Quarterly",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Journal of Modern History",
+    "tier": 60,
+    "aliases": [
+     "jmh",
+     "modern history"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Isis",
+    "tier": 60,
+    "aliases": [
+     "isis journal"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Journal of Politics",
+    "tier": 60,
+    "aliases": [
+     "jop",
+     "politics"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The American Naturalist",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Journal of Religion",
+    "tier": 60,
+    "aliases": [
+     "religion"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Modern Philology",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Journal of Labor Economics",
+    "tier": 60,
+    "aliases": [
+     "jole",
+     "labor economics"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Polity",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Journal of Near Eastern Studies",
+    "tier": 60,
+    "aliases": [
+     "jnes",
+     "near eastern studies"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Library Quarterly",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Journal of Law and Economics",
+    "tier": 60,
+    "aliases": [
+     "jle",
+     "law and economics"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "American Art",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "History of Religions",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Osiris",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Journal of Legal Studies",
+    "tier": 60,
+    "aliases": [
+     "jls",
+     "legal studies"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Crime and Justice",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Supreme Court Review",
+    "tier": 60,
+    "aliases": [
+     "scr"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Journal of Geology",
+    "tier": 60,
+    "aliases": [
+     "geology"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Journal of Business",
+    "tier": 60,
+    "aliases": [
+     "business"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Philosophy of Science",
+    "tier": 60,
+    "aliases": [
+     "phil of science"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The University of Chicago Legal Forum",
+    "tier": 60,
+    "aliases": [
+     "legal forum",
+     "chicago legal forum"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "The Quarterly Review of Biology",
+    "tier": 85,
+    "aliases": [
+     "qrb"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Journal of African American History",
+    "tier": 85,
+    "aliases": [
+     "african american history"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Environmental History",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The China Journal",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "HAU: Journal of Ethnographic Theory",
+    "tier": 85,
+    "aliases": [
+     "journal of ethnographic theory",
+     "hau"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "American Journal of Archaeology",
+    "tier": 85,
+    "aliases": [
+     "aja",
+     "archaeology"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The British Journal for the Philosophy of Science",
+    "tier": 85,
+    "aliases": [
+     "bjps"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Comparative Education Review",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Economic Development and Cultural Change",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Freshwater Science",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "American Political Thought",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "National Tax Journal",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Near Eastern Archaeology",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Portable Gray",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Journal of Political Economy Microeconomics",
+    "tier": 85,
+    "aliases": [
+     "jpe micro",
+     "jpe microeconomics",
+     "political economy microeconomics"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Social Service Review",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Elementary School Journal",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Journal of Political Economy Macroeconomics",
+    "tier": 85,
+    "aliases": [
+     "jpe macro",
+     "jpe macroeconomics",
+     "political economy macroeconomics"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "American Journal of Education",
+    "tier": 85,
+    "aliases": [
+     "aje",
+     "education"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Biological Bulletin",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Journal of Human Capital",
+    "tier": 85,
+    "aliases": [
+     "human capital"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "NBER Macroeconomics Annual",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gesta",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Renaissance Drama",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Journal of British Studies",
+    "tier": 85,
+    "aliases": [
+     "british studies"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "The Sixteenth Century Journal",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Journal of Anthropological Research",
+    "tier": 100,
+    "aliases": [
+     "anthropological research"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Journal of the Society for Social Work and Research",
+    "tier": 100,
+    "aliases": [
+     "society for social work and research"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Early Modern Women",
+    "tier": 100,
+    "aliases": [
+     "emw"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Journal of the Association of Environmental and Resource Economists",
+    "tier": 100,
+    "aliases": [
+     "association of environmental and resource economists"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "International Journal of Plant Sciences",
+    "tier": 100,
+    "aliases": [
+     "plant sciences"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Papers of the Bibliographical Society of America",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Journal of the Association for Consumer Research",
+    "tier": 100,
+    "aliases": [
+     "jacr",
+     "association for consumer research"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Wordsworth Circle",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Journal of Clinical Ethics",
+    "tier": 100,
+    "aliases": [
+     "clinical ethics"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "History of Humanities",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Bulletin of the American Society of Overseas Research",
+    "tier": 100,
+    "aliases": [
+     "basor",
+     "american society of overseas research"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Social History of Alcohol and Drugs",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Source",
+    "tier": 100,
+    "aliases": [
+     "source notes in the history of art"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "West 86th",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ecological and Evolutionary Physiology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "International Journal of American Linguistics",
+    "tier": 100,
+    "aliases": [
+     "american linguistics"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "American Journal of Health Economics",
+    "tier": 100,
+    "aliases": [
+     "health economics"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Schools",
+    "tier": 100,
+    "aliases": [
+     "schools: studies in education"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "European Journal of Sociology",
+    "tier": 100,
+    "aliases": [
+     "archives européennes de sociologie"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Winterthur Portfolio",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Archives of American Art Journal",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Transforming Anthropology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Review of Environmental Economics and Policy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Res: Anthropology and Aesthetics",
+    "tier": 100,
+    "aliases": [
+     "res"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "English Literary Renaissance",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Marine Resource Economics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Art Documentation",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Afterall",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Critical Historical Studies",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Spenser Studies",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Physiological and Biochemical Zoology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "I Tatti Studies",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Journal of Cuneiform Studies",
+    "tier": 100,
+    "aliases": [
+     "cuneiform studies"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maarav",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Journal of the Warburg and Courtauld Institutes",
+    "tier": 100,
+    "aliases": [
+     "warburg and courtauld institutes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Municipal Finance Journal",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Metropolitan Museum Journal",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tax Policy and the Economy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Entrepreneurship and Innovation Policy and the Economy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Environmental and Energy Policy and the Economy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bulletin of the Detroit Institute of Arts",
+    "tier": 100,
+    "aliases": [
+     "detroit institute of arts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "KNOW",
+    "tier": 100,
+    "aliases": [
+     "know journal"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Botanical Gazette",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The School Review",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Biblical World",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Journal of Negro History",
+    "tier": 100,
+    "aliases": [
+     "negro history"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bulletin of the American Schools of Oriental Research",
+    "tier": 100,
+    "aliases": [
+     "american schools of oriental research"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Physiological Zoology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The American Journal of Theology",
+    "tier": 100,
+    "aliases": [
+     "theology"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The International Journal of Ethics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Bulletin of the National Tax Association",
+    "tier": 100,
+    "aliases": [
+     "national tax association"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Journal of the North American Benthological Society",
+    "tier": 100,
+    "aliases": [
+     "north american benthological society"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The American Journal of Semitic Languages and Literatures",
+    "tier": 100,
+    "aliases": [
+     "semitic languages and literatures"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Biblical Archaeologist",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Renaissance News",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Elementary School Teacher",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bulletin of the Detroit Institute of Arts of the City of Detroit",
+    "tier": 100,
+    "aliases": [
+     "detroit institute of arts of the city of detroit"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Journal of Business of the University of Chicago",
+    "tier": 100,
+    "aliases": [
+     "business of the university of chicago"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Southwestern Journal of Anthropology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Journal of Forest History",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Old and New Testament Student",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Old Testament Student",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Australian Journal of Chinese Affairs",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bulletin of the Detroit Museum of Art",
+    "tier": 100,
+    "aliases": [
+     "detroit museum of art"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The American Journal of Archaeology and of the History of the Fine Arts",
+    "tier": 100,
+    "aliases": [
+     "archaeology and of the history of the fine arts"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Studies in the Decorative Arts",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Environmental Review",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hebraica",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Forest and Conservation History",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Social History of Alcohol Review",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Environmental History Review",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Course of Study",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "University Journal of Business",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Supreme Court Economic Review",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Studies in the Renaissance",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Hebrew Student",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "New Mexico Anthropologist",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Elementary School Teacher and Course of Study",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "NBER International Seminar on Macroeconomics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Innovation Policy and the Economy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Freshwater Invertebrate Biology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Journal of the Warburg Institute",
+    "tier": 100,
+    "aliases": [
+     "warburg institute"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Francis W. Parker School Studies in Education",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Botanical Bulletin",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Smithsonian Studies in American Art",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bulletin of the Bibliographical Society of America",
+    "tier": 100,
+    "aliases": [
+     "bibliographical society of america"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Zoological Bulletin",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Forest History",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Opportunities for Research in Renaissance Drama",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bulletin of the American School of Oriental Research in Jerusalem",
+    "tier": 100,
+    "aliases": [
+     "american school of oriental research in jerusalem"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sixteenth Century Essays and Studies",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Getty Research Journal",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "HOPOS",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Signs and Society",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Journal of Law and Courts",
+    "tier": 100,
+    "aliases": [
+     "law and courts"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Infection Control & Hospital Epidemiology",
+    "tier": 100,
+    "aliases": [
+     "iche"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Man and the Economy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Pulmonary Circulation",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-nvc-startups",
+  "category": "wildcard",
+  "prompt": "Name a startup from the New Venture Challenge.",
+  "hint": "Think food delivery, then keep going",
+  "rule": "Listed on the Polsky Center's year-by-year company pages for the Edward L. Kaplan New Venture Challenge, 1997 to 2026, in any track. Former names given there count.",
+  "sources": [
+   {
+    "url": "https://polsky.uchicago.edu/1997-companies/",
+    "title": "New Venture Challenge, 1997 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/1998-companies/",
+    "title": "New Venture Challenge, 1998 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/1999-companies/",
+    "title": "New Venture Challenge, 1999 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2000-companies/",
+    "title": "New Venture Challenge, 2000 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2001-companies/",
+    "title": "New Venture Challenge, 2001 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2002-companies/",
+    "title": "New Venture Challenge, 2002 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2003-companies/",
+    "title": "New Venture Challenge, 2003 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2004-companies/",
+    "title": "New Venture Challenge, 2004 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2005-companies/",
+    "title": "New Venture Challenge, 2005 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2006-companies/",
+    "title": "New Venture Challenge, 2006 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2007-companies/",
+    "title": "New Venture Challenge, 2007 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2008-companies/",
+    "title": "New Venture Challenge, 2008 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2009-companies/",
+    "title": "New Venture Challenge, 2009 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2010-companies/",
+    "title": "New Venture Challenge, 2010 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2011-companies/",
+    "title": "New Venture Challenge, 2011 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2012-companies/",
+    "title": "New Venture Challenge, 2012 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2013-companies/",
+    "title": "New Venture Challenge, 2013 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2014-companies/",
+    "title": "New Venture Challenge, 2014 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2015-companies/",
+    "title": "New Venture Challenge, 2015 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2016-companies/",
+    "title": "New Venture Challenge, 2016 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2017-companies/",
+    "title": "New Venture Challenge, 2017 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2018-companies/",
+    "title": "New Venture Challenge, 2018 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2019-companies/",
+    "title": "New Venture Challenge, 2019 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2020-companies/",
+    "title": "New Venture Challenge, 2020 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2021-companies/",
+    "title": "New Venture Challenge, 2021 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2022-companies/",
+    "title": "New Venture Challenge, 2022 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2023-companies/",
+    "title": "New Venture Challenge, 2023 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2024-companies/",
+    "title": "New Venture Challenge, 2024 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2025-companies/",
+    "title": "New Venture Challenge, 2025 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2026-companies/",
+    "title": "New Venture Challenge, 2026 Companies"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/programs-events/new-venture-challenge/portfolio/",
+    "title": "New Venture Challenge portfolio"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/programs-events/new-venture-challenge/",
+    "title": "New Venture Challenge"
+   }
+  ],
+  "answers": [
+   {
+    "a": "GrubHub",
+    "tier": 10,
+    "aliases": [
+     "grub hub"
+    ],
+    "src": [
+     9,
+     30,
+     31
+    ],
+    "note": "Tied for first in 2006 and took home $17,500."
+   },
+   {
+    "a": "Braintree Payment Solutions",
+    "tier": 30,
+    "aliases": [
+     "braintree",
+     "venmo",
+     "braintree/venmo",
+     "brain tree",
+     "braintree payment"
+    ],
+    "src": [
+     10,
+     30,
+     31
+    ],
+    "note": "Got $25,000 here in 2007. PayPal owns it now."
+   },
+   {
+    "a": "FoxTrot",
+    "tier": 30,
+    "aliases": [
+     "foxtrot market",
+     "fox trot"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Simple Mills",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     17,
+     31
+    ],
+    "note": "Won $30,000 in 2014."
+   },
+   {
+    "a": "Tovala",
+    "tier": 30,
+    "aliases": [
+     "maestro"
+    ],
+    "src": [
+     18
+    ],
+    "note": "Entered as Maestro in 2015 and left with $70,000."
+   },
+   {
+    "a": "Rise Interactive",
+    "tier": 60,
+    "aliases": [
+     "internet marketing institute",
+     "rise"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Entered in 2004 as Internet Marketing Institute."
+   },
+   {
+    "a": "Bump Technologies",
+    "tier": 60,
+    "aliases": [
+     "bump"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "BenchPrep",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "BloomNation",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "LuminAid Lab",
+    "tier": 60,
+    "aliases": [
+     "luminaid",
+     "lumin aid"
+    ],
+    "src": [
+     15,
+     30
+    ],
+    "note": "Makes an inflatable, waterproof solar lantern."
+   },
+   {
+    "a": "Cubii",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     16,
+     30
+    ],
+    "note": "An under-desk elliptical, from the 2013 College track."
+   },
+   {
+    "a": "BallotReady",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "BrewBike",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "GG Leagues",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Club Hub",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "MedSpeed",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ],
+    "note": "Took $20,000 in 1998, the second year of the contest."
+   },
+   {
+    "a": "Bobtail Ice Cream",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Berlin Döner",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "CaptainU",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     11,
+     30
+    ],
+    "note": "Recruiting software for college sports."
+   },
+   {
+    "a": "Nine Naturals",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Base",
+    "tier": 85,
+    "aliases": [
+     "future simple",
+     "base crm",
+     "futuresimple"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Agile MD",
+    "tier": 85,
+    "aliases": [
+     "agile diagnosis"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "PrettyQuick",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Swingbyte",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "MoneyThink",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "CancerIQ",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Hello Tractor",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "ExplOrer Surgical",
+    "tier": 85,
+    "aliases": [
+     "explorer"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "PartySlate",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "TimeDoc",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Squire",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "TransparentCareer",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "AMOpportunities",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "ClostraBio",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "The Minte",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Sweet Karma",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Debate It Forward",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     21,
+     22
+    ]
+   },
+   {
+    "a": "Southsider",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Pippin Title",
+    "tier": 85,
+    "aliases": [
+     "pippin"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Southside Market",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "FreshX",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     27
+    ],
+    "note": "Took home $1,000,000 in 2024."
+   },
+   {
+    "a": "Rayni",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Zoomies Dog Park",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "eFx",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Epotec",
+    "tier": 100,
+    "aliases": [
+     "behavioral solutions"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "ScanDX",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cambridge Metrology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Plexys",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "BuyersUnite",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Buymaterials",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Destination Zone",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "eHealthRecords",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "KnowledgeManagement Solutions",
+    "tier": 100,
+    "aliases": [
+     "knowledgemanagement"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "NanoMedical",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "ReelValue",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "US Tubes",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "BoxDirect",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "brightroom",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "eOTEX",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Implantable Micro Devices",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Leasing Point",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Media Mine",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Process Net",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Sarvega Wireless",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "AccessHub",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "ClaimsExchange",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Central Bark Doggy Day Care",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Encode",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Optoelectronic Assembly",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Phase Optics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Vital Control",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "VolumeMax",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Wireless Ware",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "XSP Software",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Advanced Chromotography Systems",
+    "tier": 100,
+    "aliases": [
+     "advanced chromotography"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "AutoShop",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "CUBIS",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "InfoUnity",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Maroon Biotech",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Ocuity",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "PinPoint",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Symphony Design",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "A-R Immuno",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Cozy Sleep Clinic",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Exact Sport Sciences",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "EZ Phone",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "GreenHedges",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Iterative Therapeutics",
+    "tier": 100,
+    "aliases": [
+     "iterative"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Strongmail",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Vicarious",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "HealthSource",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Infusion",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Interome",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Midway Pharmaceauticals",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Precision",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Ripula Financial",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "ROAR",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "TixNix",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Winco",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Crazy Waters",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Dream Garage",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "eField Trip",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "F2",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "HanPharma",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "KineRx",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Micro Technology Devices",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Prep Me",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Rheox Tech",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "BB Catalyst",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Collectica",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "HybridTronics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Identity Corp",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "InnoSpace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "NiMed America",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "RocketJot",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "SunPhocus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Albion Software",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "EidoSearch",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "HydraStats",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Jaya",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Peekaboo Intimates",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Septet Industries",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Smartalog",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "The Perfect Dinner",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Varna Research",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Cure Particle",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Etoh",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "MBA Nexus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Nursync",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "ProOnGo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "ReTel Technologies",
+    "tier": 100,
+    "aliases": [
+     "retel"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "SoCore Energy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Be On",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Modocis",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Orange Internet Shop",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "eSpace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Alltuition",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "InContext Solutions",
+    "tier": 100,
+    "aliases": [
+     "incontext"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "MasalaWala",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Mercardi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Optometra",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Power2Switch",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Renovatio Labs",
+    "tier": 100,
+    "aliases": [
+     "renovatio"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Virtual Lab",
+    "tier": 100,
+    "aliases": [
+     "virtual"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Vital Labs",
+    "tier": 100,
+    "aliases": [
+     "vital"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Retireeasy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Solentis",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "XPSR",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Auto Planet",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Andreas Baking Company",
+    "tier": 100,
+    "aliases": [
+     "andreas baking"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Bolder Thinking",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Playmonks",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Quantitative Insights",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Rogue Tech",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Saarthi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Line I Jump",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "mHealth Solutions",
+    "tier": 100,
+    "aliases": [
+     "mhealth"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "NewDog Technologies",
+    "tier": 100,
+    "aliases": [
+     "newdog"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Owl",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "RealTime Analytics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Siblus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Erevnos",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Illinois Motorsports Institute",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "ItsFamilyTime",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "OnDevice Research",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "PrudenTel Energy Solutions",
+    "tier": 100,
+    "aliases": [
+     "prudentel energy"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "SmellCo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Taiger",
+    "tier": 100,
+    "aliases": [
+     "playence"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "ActiveKids Today",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Grownection",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Hand and Cloth",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "SoundSense Communications",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "STRONG",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Waste to Watts",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Aquarius Biotechnologies",
+    "tier": 100,
+    "aliases": [
+     "aquarius"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "ArborVita Associates",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Cureeo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "GradMags",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "MouseHouse",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Output Medical",
+    "tier": 100,
+    "aliases": [
+     "output"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "SH2",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Site Diagnostics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Voice Your Opinion",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "ZipFit",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Africa Cargo Express",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "ARX",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Checklist Guys",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Continuity",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Drink Different",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Dry Greening",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Medzpeed",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Dot to Dot",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "First Principals",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Fortify",
+    "tier": 100,
+    "aliases": [
+     "femme"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Foundations College Prep School",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Social Canvas",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "AEOS Technology",
+    "tier": 100,
+    "aliases": [
+     "aeos"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Arc Mobile",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Intelligent Widgets",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Khelo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Kishr",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Matchist",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Project Fixup",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Serenity Sender",
+    "tier": 100,
+    "aliases": [
+     "wit interactive"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Stylisted",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Yella",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Cytosial",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Easy Hang",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Fät",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Gashook",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Kluster Up",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "ProcureBuy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Shutterboxi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Sure2Pay",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "BluFlame Ventures",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Circle of Strut",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "EduLink",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Malone Greene Restaurant Corp",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Project SAM",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Purple Binder",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Almond Toc",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Ameus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Autobike",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Biobalmex",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "ChiFX",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "CreditServe",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "HighStride",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Janus Choice",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "MyCarePlace",
+    "tier": 100,
+    "aliases": [
+     "cancernomics"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "RoomVa",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "SmartLine",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "AnonyMonkey",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "CollegeLately",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Enlistics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "SketchOff",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "UEvents",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Unloader",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "BioConnect",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "CrowdRadar",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "DEO",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Docquity",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "ROIBooster",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Score Pointer",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "FarmStacker",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "HeroTechForge",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Interchange",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Moxie Leadership Academy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "YogaCare",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Activid",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Alameda",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Aluminate",
+    "tier": 100,
+    "aliases": [
+     "reconnex"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Ascent",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "AttnGrabbers",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Briq",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "CogentCare",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Dealrunnr",
+    "tier": 100,
+    "aliases": [
+     "privvy"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "DP Training Solutions",
+    "tier": 100,
+    "aliases": [
+     "dp training"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Earnist",
+    "tier": 100,
+    "aliases": [
+     "ability"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Expertli Pregnant",
+    "tier": 100,
+    "aliases": [
+     "pregnancy home"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Glace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Open Water",
+    "tier": 100,
+    "aliases": [
+     "green sheep water"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Habitual Human Cyberdefense",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Inflection Point",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Lystr",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Markit Medical",
+    "tier": 100,
+    "aliases": [
+     "markit"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "NETenergy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Nomwell",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Rogerina",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Rovy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "TaskPath",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "TripWeave",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "txSolutions",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "VirtualKey",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Weelio",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Athenir",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Basic Ballot",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Flyr",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Ping",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18,
+     24
+    ]
+   },
+   {
+    "a": "UProspie",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Coingo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "MakeXChange",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Meaning Engines",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "MedicalOne",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "PSafeO",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "TBL Capital",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "AMMA",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Arev Armenia",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "CrowdFundED",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Duam",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "SLAPD",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Strawvival",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Advent",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Alcoat",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Anansi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Beatbox",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Ben and Frank",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Ben’s Muffins Co.",
+    "tier": 100,
+    "aliases": [
+     "ben’s muffins"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Coronado Conservation",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "CurEasy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Enabled",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Enlight",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "ExoWear",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Firmitas Biotechnology",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Flag Analytics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Freenters",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Grizzy Tackle",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "LanguageOM",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "LAUNCHyT",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Mi Misura",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "NICORA",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Nip",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "OurHealthMate",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "ParkZen",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Pepr",
+    "tier": 100,
+    "aliases": [
+     "costbyte"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "PQRS",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Riviter",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "SEEN",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Sift",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Speak Easy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "WillowFlare",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "CommonCents",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Ember",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Eumonia",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Finalyze",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Handy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Lumisense",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "MealFlour",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "MycroChange",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "O-Scav",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "SchoolSmart",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "StoryArts",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Whatever It Takes",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "3DMed",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "AnBand",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Appiness",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Big Crowd",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "CATO",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "emFarm",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Enical Health",
+    "tier": 100,
+    "aliases": [
+     "enical"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Ensembl",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "EsoGlove",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "JCredit System",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "OnCall",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "OrganicGRAD",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "SansKritive",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "ScienceTomorrow",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Siidcap",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Soft Glove",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Style Counsel",
+    "tier": 100,
+    "aliases": [
+     "dress book"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Travacadabra",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "uEDGE",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "V Cloud",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Valergy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "ViaBlaze",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "AccessArc",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "ACT3",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "ArtReach",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "DiversifiED",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "EnerLet",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "FinMap",
+    "tier": 100,
+    "aliases": [
+     "easy"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "i4Spy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "JoinGiving",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "KitcheNet",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "LaoTu",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Math Institute of Chicago",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "MAYA",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Mind Matters",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "picomed",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "ReadAskChat",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Solar Bus 4 Schools",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "4Women",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "AnySpace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "AutoMech",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Banyan",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "ezza",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "FA Specialty Foods",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Galilexo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "HelloHealthy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Lancealot",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "LemonBox",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "MediLinx",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "MoveSimple",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "OpenPAC",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Part Analytics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Phyt",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Portefini",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "RWEDI Solutions",
+    "tier": 100,
+    "aliases": [
+     "rwedi"
+    ],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Sinsal",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "SmarterCloud",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Spiff",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "SwitchedSource",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "TaoDrinks",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Tenemun",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Triple",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Verdant Financial Services",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Vest",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Waaves",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Wisegene",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Averia",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Bee Nana",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Chrono",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "CMOS",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Coconut",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Competere",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Cromo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Gather",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Habit Shop",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Treehouse",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "FuSure",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Intelligent Labor Design",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "KinderMate",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Project Gardener",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "TAINA",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "TribeTayling",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Tusome",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Boundless",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Direct Giving Lab",
+    "tier": 100,
+    "aliases": [
+     "direct giving"
+    ],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Electric Spokes",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "ExecConnect for Student Success",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "First Take",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "FlipSide",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "GoodWerk",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Jetson Benefits",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "JuryCheck",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Provide",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Rooster",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Tallgrass",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "VeteranStay",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Coeus.ai",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "FORESEEaBill",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Haystack ABI",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Manifest",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Mindful Urgent Care",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Muu",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "nuBorn Medical",
+    "tier": 100,
+    "aliases": [
+     "nuborn"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Oxalo Therapeutics",
+    "tier": 100,
+    "aliases": [
+     "oxalo"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Seurat Therapeutics",
+    "tier": 100,
+    "aliases": [
+     "seurat"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Athena Ultraviolet",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Pavan",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "PeerBoost",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Quevos",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Altris.AI",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Dr. Mo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "HomePro",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Verity Technologies",
+    "tier": 100,
+    "aliases": [
+     "verity"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "WalletKo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "AIM Clinics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Gather Activism",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Insights for Impact",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Mighty",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Shakti",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Unbreakable",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "VouchCircle",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "My Art Cache",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Aegis AI",
+    "tier": 100,
+    "aliases": [
+     "aegis"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Five to Nine",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Africana Airlines",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Airspace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Apollo Foods",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Beltech",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Digital Adventures",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Iris Light Technologies",
+    "tier": 100,
+    "aliases": [
+     "iris light"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Kambista",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Veda Grace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Podu",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Nahvy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Dr. Shake",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Better Bet",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Wagr",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Paire Health",
+    "tier": 100,
+    "aliases": [
+     "paire"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Otogeni",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "SPP",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Business Services Collective",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Veera Health",
+    "tier": 100,
+    "aliases": [
+     "veera"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Care Advisors",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Duuno",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Taplingua",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Vroom Delivery",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Lighten",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "ETALYC",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Ollipsis Fertility",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Ruby",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Tharzen",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Crave Natural",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Neesh",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Modern Reliance",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "LUKH",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "SvaDish",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Subli",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Teneez",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Talklet",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Women in STEM",
+    "tier": 100,
+    "aliases": [
+     "wistem"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Sucker Punch",
+    "tier": 100,
+    "aliases": [
+     "point nemo"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Emma",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "SellerFan",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "UTours",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Fanmi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Emojent",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "LivingWaters",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "ImpactToolbox",
+    "tier": 100,
+    "aliases": [
+     "i-toolbox"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Brink",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Speeko",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "NeuroPath",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "WhiteLab Genomics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Less Platform",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Set You",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Andes STR",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "phlaxis",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Vetted",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Resette",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Aina",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "ML Tech",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Annuity Risk",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "StoryEasel",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "PainNavigator",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "deetz",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "SHEVOLVE",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "fillow",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "IVY",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "DeepWalk",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "STIX Financials",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "HexNest",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Bridges Health",
+    "tier": 100,
+    "aliases": [
+     "bridges"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "HeartScreen",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "ReconBio",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Match Point",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Driving Forward",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Dar",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Pillars",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Seraphim Gaming",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Tendenza",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "SAEF Legal Aid",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "LadderUp Housing",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Rosita Longevity",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Gravitrek",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Project Hive Pet Company",
+    "tier": 100,
+    "aliases": [
+     "project hive pet"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "OrisDX",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "BlackCurrant",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Canopy Aerospace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Block Rank",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Earthi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Flights",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Softmed Technologies LLP",
+    "tier": 100,
+    "aliases": [
+     "softmed technologies"
+    ],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "TrueToForm",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Medici",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Alloy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Cricket Hill",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "OrganX Scientific",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Haylon Technologies",
+    "tier": 100,
+    "aliases": [
+     "haylon"
+    ],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "StandOut Search",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Natuur Brands",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Tiimu",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Baryl",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "ZERO for Men",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "See-Thru-AI",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Towbly",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "FaRong",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Ozon",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Azentric Perks",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Nimi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "together.science",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Aprendi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Demi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Mizaru",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "ReHive",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "UNLISTED",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "JUJU Spirits",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Digital Keeper",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Solay",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Alnair",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "reOrbital",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "EverLeather",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Marview",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Flashforward",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "inclusive+",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Kadia Health",
+    "tier": 100,
+    "aliases": [
+     "kadia"
+    ],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "WattShift",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Zaars",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Zelia",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "TopTier Lessons",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Quail.ai",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Hazy Bunny",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "EchoLife",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Sakura MedTech",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Demeter",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Populus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Period",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Hibiscus Health",
+    "tier": 100,
+    "aliases": [
+     "hibiscus"
+    ],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Orca",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "The Support Network",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Social Walk",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Yarra",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "ReGen Cell Therapy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Eden Intelligence Financial",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Lambda Function",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Archer Careers",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Pyaari Weddings",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Laxis",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Encore Marketplace Inc.",
+    "tier": 100,
+    "aliases": [
+     "encore marketplace"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Herriot",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Decimal Code",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Owler AI",
+    "tier": 100,
+    "aliases": [
+     "owler"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Slosh Dynamics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Ark Health",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "ORO Intelligence",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Pharos Aerospace",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Stratix",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "TourMe",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Lynkr",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "bellie",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Resolv",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Domain Diligence",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "MethaFarm",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "BYLD Innovations",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Track Patch",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "The Dev Difference",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Iziko Ryacu",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "KindEd",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Kuleta",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Investable",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Marinas Bio",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Autism GPT",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "UpTrials",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Familial",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Panacea",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "p!ng",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Hestus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Lumina AI",
+    "tier": 100,
+    "aliases": [
+     "lumina"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Bera",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "MycoWorks Health",
+    "tier": 100,
+    "aliases": [
+     "mycoworks"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Vantage Robotics",
+    "tier": 100,
+    "aliases": [
+     "vantage"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Clover Labs",
+    "tier": 100,
+    "aliases": [
+     "clover"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Veyda",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Northline Energy",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Synova",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Exactics",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "(P)rind",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Rise Reforming",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Tilden Therapeutics",
+    "tier": 100,
+    "aliases": [
+     "tilden"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Avea Robotics",
+    "tier": 100,
+    "aliases": [
+     "avea"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Vidyasha",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Abel",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Papaya Privacy Co.",
+    "tier": 100,
+    "aliases": [
+     "papaya privacy"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Emerging Donor Alliance",
+    "tier": 100,
+    "aliases": [
+     "eda"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "ReLive",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Kivira",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Prevant",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Slideflow Labs",
+    "tier": 100,
+    "aliases": [
+     "slideflow"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Nestera",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Vidnova Therapeutics",
+    "tier": 100,
+    "aliases": [
+     "vidnova"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Rare Earth Rescue",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Hydrastack",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "BRAIV",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "CareLumi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Inzollo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Unloket",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "eep",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Paytera",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "HandsIn",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Scout",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Hafestus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Haldune",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Roony",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Kinetide",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Lighthouse Solutions",
+    "tier": 100,
+    "aliases": [
+     "lighthouse"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Functional Housing",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Haqqo",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Phinorm",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Morton Labs",
+    "tier": 100,
+    "aliases": [
+     "morton"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Aura Interactive",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "TradeCampus",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Flex",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "KLIQ Ventures",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Lumana",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-greek-life",
+  "category": "wildcard",
+  "prompt": "Name a UChicago fraternity or sorority.",
+  "hint": "Professional and service ones count. Past or present",
+  "rule": "A Greek-letter organization (social, multicultural, professional or service), or a society that grew directly out of one, named as present at UChicago in a cited Chicago Maroon guide from 2013, 2016, 2019 or 2026. Past or present.",
+  "sources": [
+   {
+    "url": "https://chicagomaroon.com/53556/news/greek-life-at-uchicago-a-brief-introduction/",
+    "title": "Greek Life at UChicago: A Brief Introduction (2026)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=27132",
+    "title": "Greek life guide (Chicago Maroon, 2019)"
+   },
+   {
+    "url": "https://www.chicagomaroon.com/article/2016/6/1/snapshot-uchicago-greek-life-demographics-growth-r/",
+    "title": "Snapshot: UChicago Greek life (2016)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=17606",
+    "title": "O-Issue 2013: Greek life"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Alpha Delta Phi",
+    "tier": 10,
+    "aliases": [
+     "alpha delt",
+     "alpha delta",
+     "adphi",
+     "ad phi",
+     "adp"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Psi Upsilon",
+    "tier": 10,
+    "aliases": [
+     "psi u"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Delta Kappa Epsilon",
+    "tier": 30,
+    "aliases": [
+     "dke",
+     "deke",
+     "dekes"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Alpha Epsilon Pi",
+    "tier": 30,
+    "aliases": [
+     "aepi",
+     "a e pi"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Phi Gamma Delta",
+    "tier": 30,
+    "aliases": [
+     "fiji",
+     "phi gam"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Kappa Alpha Theta",
+    "tier": 30,
+    "aliases": [
+     "theta"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Pi Beta Phi",
+    "tier": 30,
+    "aliases": [
+     "pi phi",
+     "piphi"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "Chartered on campus in 2011."
+   },
+   {
+    "a": "Delta Gamma",
+    "tier": 30,
+    "aliases": [
+     "dg"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Sigma Chi",
+    "tier": 30,
+    "aliases": [
+     "sig chi"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "Arrived on campus in 2010."
+   },
+   {
+    "a": "Alpha Omicron Pi",
+    "tier": 60,
+    "aliases": [
+     "aoii",
+     "ao pi",
+     "aopi",
+     "a o pi"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Pi Kappa Alpha",
+    "tier": 60,
+    "aliases": [
+     "pike",
+     "pikes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Zeta Psi",
+    "tier": 60,
+    "aliases": [
+     "zeta",
+     "zete"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Delta Upsilon",
+    "tier": 60,
+    "aliases": [
+     "du"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Phi Delta Theta",
+    "tier": 60,
+    "aliases": [
+     "phi delt",
+     "phi delta"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Alpha Phi Omega",
+    "tier": 60,
+    "aliases": [
+     "apo",
+     "a phi o"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Coed, service-focused and makes no cuts."
+   },
+   {
+    "a": "Alpha Kappa Psi",
+    "tier": 60,
+    "aliases": [
+     "akpsi",
+     "ak psi"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Delta Sigma Pi",
+    "tier": 60,
+    "aliases": [
+     "dsp",
+     "delta sig pi"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sigma Phi Epsilon",
+    "tier": 85,
+    "aliases": [
+     "sig ep",
+     "sigep",
+     "epsilon club",
+     "spe"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "Left its national in 2018 and became the Epsilon Club."
+   },
+   {
+    "a": "Lambda Phi Epsilon",
+    "tier": 85,
+    "aliases": [
+     "lambda",
+     "lambdas",
+     "lpe",
+     "lfe"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "alpha Kappa Delta Phi",
+    "tier": 85,
+    "aliases": [
+     "akdphi",
+     "kdphi",
+     "ak d phi"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Phi Alpha Delta",
+    "tier": 85,
+    "aliases": [
+     "pad"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Alpha Kappa Alpha",
+    "tier": 85,
+    "aliases": [
+     "aka"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Alpha Phi Alpha",
+    "tier": 85,
+    "aliases": [
+     "alphas"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Delta Sigma Theta",
+    "tier": 85,
+    "aliases": [
+     "dst",
+     "deltas"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Kappa Alpha Pi",
+    "tier": 85,
+    "aliases": [
+     "kapi",
+     "ka pi"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kappa Theta Pi",
+    "tier": 85,
+    "aliases": [
+     "ktp"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Oak Society",
+    "tier": 85,
+    "aliases": [
+     "oak",
+     "uchicago oak society"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Not Greek-letter, but started by former Theta members."
+   },
+   {
+    "a": "Iron Key Society",
+    "tier": 85,
+    "aliases": [
+     "iron key"
+    ],
+    "src": [
+     0
+    ],
+    "note": "What the DU chapter turned into."
+   },
+   {
+    "a": "Zeta Beta Tau",
+    "tier": 100,
+    "aliases": [
+     "zbt"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Delta Tau Delta",
+    "tier": 100,
+    "aliases": [
+     "dtd",
+     "delts",
+     "delt"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Lambda Pi Chi",
+    "tier": 100,
+    "aliases": [
+     "lpc"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Phi Iota Alpha",
+    "tier": 100,
+    "aliases": [
+     "fiota",
+     "phiota"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kappa Alpha Psi",
+    "tier": 100,
+    "aliases": [
+     "nupes",
+     "kappas"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sigma Gamma Rho",
+    "tier": 100,
+    "aliases": [
+     "sgrho",
+     "sg rho"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Omega Psi Phi",
+    "tier": 100,
+    "aliases": [
+     "omegas",
+     "ques",
+     "q dogs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kappa Eta Kappa",
+    "tier": 100,
+    "aliases": [
+     "kek",
+     "khk"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-music-groups",
+  "category": "wildcard",
+  "prompt": "Name a UChicago music group.",
+  "hint": "A cappella, bands, choirs, orchestras",
+  "rule": "A student music group or a Department of Music / Rockefeller Chapel performing ensemble listed on a cited university page or named in a cited Chicago Maroon guide. A cappella, bands, choirs and orchestras all count. Past or present.",
+  "sources": [
+   {
+    "url": "https://www.studentarts.uchicago.edu/studentgroups/dance-r4a2y",
+    "title": "Student Arts: Music groups"
+   },
+   {
+    "url": "https://music.uchicago.edu/performance/additional-opportunities",
+    "title": "Department of Music: ensembles and additional opportunities"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=26636",
+    "title": "UChicago a cappella groups (Chicago Maroon, 2019)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=27117",
+    "title": "Music on campus (Chicago Maroon, 2019)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Voices in Your Head",
+    "tier": 10,
+    "aliases": [
+     "voices",
+     "viyh"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ],
+    "note": "Took third at the 2018 ICCA finals with an entirely original set."
+   },
+   {
+    "a": "University Symphony Orchestra",
+    "tier": 10,
+    "aliases": [
+     "symphony",
+     "uso",
+     "symphony orchestra",
+     "university symphony",
+     "orchestra"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "The Ransom Notes",
+    "tier": 30,
+    "aliases": [
+     "ransom"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Run for Cover",
+    "tier": 30,
+    "aliases": [
+     "rfc"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Pep Band",
+    "tier": 30,
+    "aliases": [
+     "uchicago pep band",
+     "band"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jazz Ensemble",
+    "tier": 30,
+    "aliases": [
+     "jazz band",
+     "jazz x-tet",
+     "jazz xtet",
+     "jazz combo",
+     "jazz",
+     "x-tet",
+     "jazz combos"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "University Chorus",
+    "tier": 30,
+    "aliases": [
+     "chorus",
+     "uchicago chorus"
+    ],
+    "src": [
+     1,
+     3
+    ],
+    "note": "Billed as the largest and most inclusive vocal ensemble on campus."
+   },
+   {
+    "a": "Medusa",
+    "tier": 60,
+    "aliases": [
+     "men in drag"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Unaccompanied Women",
+    "tier": 60,
+    "aliases": [
+     "uw"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Rhythm and Jews",
+    "tier": 60,
+    "aliases": [
+     "rhythm n jews"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Aag",
+    "tier": 60,
+    "aliases": [
+     "aag",
+     "uchicago aag"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Make a Joyful Noise",
+    "tier": 60,
+    "aliases": [
+     "majn",
+     "joyful noise"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Motet Choir",
+    "tier": 60,
+    "aliases": [
+     "motet"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "University Chamber Orchestra",
+    "tier": 60,
+    "aliases": [
+     "chamber orchestra",
+     "uco"
+    ],
+    "src": [
+     1,
+     3
+    ],
+    "note": "Doubles as the pit orchestra for Gilbert & Sullivan every March."
+   },
+   {
+    "a": "University Wind Ensemble",
+    "tier": 60,
+    "aliases": [
+     "wind ensemble",
+     "uwe"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Soul Umoja",
+    "tier": 60,
+    "aliases": [
+     "soul umoja gospel choir",
+     "gospel choir",
+     "umoja"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rockefeller Chapel Choir",
+    "tier": 60,
+    "aliases": [
+     "chapel choir",
+     "rockefeller choir"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Dirt Red Brass Band",
+    "tier": 60,
+    "aliases": [
+     "dirt red",
+     "brass band"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Has played with Vulfpeck and for Bernie Sanders."
+   },
+   {
+    "a": "Glee Club",
+    "tier": 85,
+    "aliases": [
+     "cmac",
+     "the university of chicago glee club",
+     "uchicago glee club"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Women's Ensemble",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Early Music Ensemble",
+    "tier": 85,
+    "aliases": [
+     "early music"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "South Asian Music Ensemble",
+    "tier": 85,
+    "aliases": [
+     "same",
+     "same ensemble"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Middle East Orchestra",
+    "tier": 85,
+    "aliases": [
+     "middle east music ensemble",
+     "middle eastern music ensemble",
+     "meme"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Percussion Ensemble",
+    "tier": 85,
+    "aliases": [
+     "percussion"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Guild of Carillonists",
+    "tier": 85,
+    "aliases": [
+     "carillon",
+     "carillon guild",
+     "guild of carillonneurs",
+     "bell ringers",
+     "carillonists",
+     "carillonneurs"
+    ],
+    "src": [
+     1,
+     3
+    ],
+    "note": "Plays 72 bells and gives free lessons to beginners each fall."
+   },
+   {
+    "a": "Gilbert & Sullivan Opera Company",
+    "tier": 85,
+    "aliases": [
+     "gilbert and sullivan",
+     "g&s",
+     "opera company"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Kojo Daiko",
+    "tier": 85,
+    "aliases": [
+     "taiko",
+     "taiko drumming",
+     "daiko"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Koong",
+    "tier": 85,
+    "aliases": [
+     "korean drumming"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Specializes in Samul-Nori, traditional Korean drumming."
+   },
+   {
+    "a": "Music Forum",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Histones",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0
+    ],
+    "note": "An a cappella group made of STEM PhD students."
+   },
+   {
+    "a": "Golosa",
+    "tier": 100,
+    "aliases": [
+     "russian choir",
+     "golosa russian choir"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicago World Music Chorus",
+    "tier": 100,
+    "aliases": [
+     "world music chorus"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Afro-Cuban Folkloric Ensemble",
+    "tier": 100,
+    "aliases": [
+     "afro cuban ensemble"
+    ],
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-stage-groups",
+  "category": "wildcard",
+  "prompt": "Name a UChicago dance, theater or comedy group.",
+  "rule": "A student dance, theater, circus, comedy or spoken word group listed on the Student Arts or TAPS student group pages. A cappella and music-only groups do not count.",
+  "sources": [
+   {
+    "url": "https://www.studentarts.uchicago.edu/studentgroups/dance",
+    "title": "Student Arts: Dance & Movement groups"
+   },
+   {
+    "url": "https://www.studentarts.uchicago.edu/studentgroups/dance-md3m2",
+    "title": "Student Arts: Theater & Performance groups"
+   },
+   {
+    "url": "https://taps.uchicago.edu/performance/student-performance-groups",
+    "title": "TAPS: Student Performance Groups"
+   },
+   {
+    "url": "https://taps.uchicago.edu/dance/dance-council",
+    "title": "TAPS: Dance Council"
+   },
+   {
+    "url": "https://music.uchicago.edu/performance/additional-opportunities",
+    "title": "Department of Music: musical theatre on campus"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Off-Off Campus",
+    "tier": 10,
+    "aliases": [
+     "off off"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Improvising since 1986."
+   },
+   {
+    "a": "University Theater",
+    "tier": 10,
+    "aliases": [
+     "ut",
+     "university theatre",
+     "uchicago theater"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Puts up more than 35 shows a year."
+   },
+   {
+    "a": "University Ballet",
+    "tier": 30,
+    "aliases": [
+     "uballet",
+     "ballet",
+     "ub",
+     "ballet company"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "UChicago Maya",
+    "tier": 30,
+    "aliases": [
+     "maya",
+     "maya dance company",
+     "uchicago maya dance company"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Rhythmic Bodies in Motion",
+    "tier": 30,
+    "aliases": [
+     "rbim",
+     "rhythmic bodies"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "The Dean's Men",
+    "tier": 30,
+    "aliases": [
+     "shakespeare",
+     "shakespeare group"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "All Shakespeare, since 2006."
+   },
+   {
+    "a": "UChicago Bhangra",
+    "tier": 30,
+    "aliases": [
+     "bhangra",
+     "bhangra team"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "UC Dancers",
+    "tier": 60,
+    "aliases": [
+     "ucd",
+     "university of chicago dancers"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ],
+    "note": "Founded in 1978, the oldest dance company on campus."
+   },
+   {
+    "a": "Occam's Razor",
+    "tier": 60,
+    "aliases": [
+     "occams",
+     "occam"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ex Crew",
+    "tier": 60,
+    "aliases": [
+     "excrew"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Groove Theory",
+    "tier": 60,
+    "aliases": [
+     "groove"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Apsara",
+    "tier": 60,
+    "aliases": [
+     "indian classical dance"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Raas",
+    "tier": 60,
+    "aliases": [
+     "raas",
+     "chicago raas team"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Le Vorris & Vox",
+    "tier": 60,
+    "aliases": [
+     "vorris and vox",
+     "circus",
+     "le vorris",
+     "circus club",
+     "vorris"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "It is the circus."
+   },
+   {
+    "a": "neXus",
+    "tier": 60,
+    "aliases": [
+     "nexus dance collective",
+     "kpop dance",
+     "k-pop group"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Tap That!",
+    "tier": 60,
+    "aliases": [
+     "tap dance",
+     "tap"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Commedia dell'Arte",
+    "tier": 60,
+    "aliases": [
+     "commedia",
+     "uchicago commedia"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Cup of Theater",
+    "tier": 60,
+    "aliases": [
+     "cup of theatre"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ballroom & Latin Dance Association",
+    "tier": 60,
+    "aliases": [
+     "ballroom",
+     "blda",
+     "latin dance",
+     "ballroom dance",
+     "ballroom and latin dance"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Swing Dance Society",
+    "tier": 85,
+    "aliases": [
+     "swing dance",
+     "csds",
+     "swing dancing",
+     "swing"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Life of the Mic",
+    "tier": 85,
+    "aliases": [
+     "stand up",
+     "standup",
+     "stand up comedy club",
+     "stand-up comedy"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Catcher in the Rhyme",
+    "tier": 85,
+    "aliases": [
+     "spoken word",
+     "poetry",
+     "slam poetry"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Sensasia",
+    "tier": 85,
+    "aliases": [
+     "sens asia"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dance Council",
+    "tier": 85,
+    "aliases": [
+     "uchicago dance council"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Gilbert & Sullivan Opera Company",
+    "tier": 85,
+    "aliases": [
+     "gilbert and sullivan",
+     "g&s"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Underground Collective",
+    "tier": 100,
+    "aliases": [
+     "ugc"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ankara Magic",
+    "tier": 100,
+    "aliases": [
+     "ankara",
+     "african dance"
+    ],
+    "src": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-publications",
+  "category": "wildcard",
+  "prompt": "Name a UChicago student publication, past or present.",
+  "rule": "A newspaper, magazine, journal, newsletter or yearbook written or run by UChicago students and named in a cited source. Past or present.",
+  "sources": [
+   {
+    "url": "https://chicagomaroon.com/39782/artsandculture/the-write-way-to-get-involved-on-campus-2/",
+    "title": "The Write Way to Get Involved on Campus (2023)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=28616",
+    "title": "The Write Way to Get Involved on Campus (2021)"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=17601",
+    "title": "O-Issue 2013: Student Journalism"
+   },
+   {
+    "url": "https://campub.lib.uchicago.edu/",
+    "title": "Campus Publications (UChicago Library)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Review",
+    "title": "Chicago Review"
+   }
+  ],
+  "answers": [
+   {
+    "a": "The Chicago Maroon",
+    "tier": 10,
+    "aliases": [
+     "maroon"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "In print since 1892."
+   },
+   {
+    "a": "The Shady Dealer",
+    "tier": 10,
+    "aliases": [
+     "chicago shady dealer",
+     "the dealer",
+     "shady"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The Maroon called it the only intentional humor publication on campus."
+   },
+   {
+    "a": "MODA Magazine",
+    "tier": 30,
+    "aliases": [
+     "moda"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Teen Vogue took notice in 2013."
+   },
+   {
+    "a": "The Gate",
+    "tier": 30,
+    "aliases": [
+     "uchicago gate"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bite",
+    "tier": 30,
+    "aliases": [
+     "bite magazine"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Firebird",
+    "tier": 30,
+    "aliases": [
+     "firebird magazine"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Grey City",
+    "tier": 30,
+    "aliases": [
+     "gray city",
+     "grey city journal"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Euphony",
+    "tier": 60,
+    "aliases": [
+     "euphony journal"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Sliced Bread",
+    "tier": 60,
+    "aliases": [
+     "sliced bread magazine"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Memoryhouse",
+    "tier": 60,
+    "aliases": [
+     "memory house",
+     "memoryhouse magazine"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "South Side Weekly",
+    "tier": 60,
+    "aliases": [
+     "southside weekly",
+     "chicago weekly",
+     "the weekly"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Used to be called Chicago Weekly."
+   },
+   {
+    "a": "The Triple Helix",
+    "tier": 60,
+    "aliases": [
+     "tth",
+     "scientia",
+     "science in society review",
+     "science in society",
+     "the spectrum"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Blacklight",
+    "tier": 60,
+    "aliases": [
+     "blacklight magazine",
+     "black light"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Began as an offshoot of the Organization of Black Students."
+   },
+   {
+    "a": "Chicago Review",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     4
+    ],
+    "note": "Philip Roth and Susan Sontag both appeared here as students."
+   },
+   {
+    "a": "Cap and Gown",
+    "tier": 60,
+    "aliases": [
+     "yearbook"
+    ],
+    "src": [
+     3
+    ],
+    "note": "The College yearbook."
+   },
+   {
+    "a": "Expositions",
+    "tier": 60,
+    "aliases": [
+     "expositions magazine"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chicago Journal of Foreign Policy",
+    "tier": 85,
+    "aliases": [
+     "cjfp",
+     "journal of foreign policy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Paul Douglas Institute",
+    "tier": 85,
+    "aliases": [
+     "pdi",
+     "paul douglas"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Exploring Race",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Animus",
+    "tier": 85,
+    "aliases": [
+     "animus journal"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "UChicago Philosophy Review",
+    "tier": 85,
+    "aliases": [
+     "philosophy review",
+     "ucpr",
+     "university of chicago philosophy review"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chicago Journal of Sociology",
+    "tier": 85,
+    "aliases": [
+     "cjs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Promontory Investment Research",
+    "tier": 85,
+    "aliases": [
+     "promontory",
+     "pir"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Intercollegiate Finance Journal",
+    "tier": 85,
+    "aliases": [
+     "ifj"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Midway Review",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "CANA Journal",
+    "tier": 85,
+    "aliases": [
+     "cana"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Vita Excolatur",
+    "tier": 85,
+    "aliases": [
+     "vita"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Counterpoint",
+    "tier": 100,
+    "aliases": [
+     "counterpoint magazine"
+    ],
+    "src": [
+     2
+    ],
+    "note": "A conservative quarterly."
+   },
+   {
+    "a": "Diskord",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ],
+    "note": "An online magazine for progressives."
+   },
+   {
+    "a": "Nonpareil",
+    "tier": 100,
+    "aliases": [
+     "nonpareil magazine"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Noyes Magazine",
+    "tier": 100,
+    "aliases": [
+     "noyes"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Chicago Art Journal",
+    "tier": 100,
+    "aliases": [
+     "art journal"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Chicago Studies Annual",
+    "tier": 100,
+    "aliases": [
+     "chicago studies",
+     "chicago studies annual journal"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Chicago Business",
+    "tier": 100,
+    "aliases": [
+     "chibus",
+     "chicago business web"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Platypus Review",
+    "tier": 100,
+    "aliases": [
+     "platypus"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Whoopsilon",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A fraternity newsletter from 1921."
+   },
+   {
+    "a": "Wild Onions",
+    "tier": 100,
+    "aliases": [
+     "wild onion"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A poetry magazine that lived from 1974 to 1975."
+   },
+   {
+    "a": "Man-Hater",
+    "tier": 100,
+    "aliases": [
+     "manhater"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A collection of essays from 1897."
+   }
+  ]
+ },
+ {
+  "id": "wildcard-dead-languages",
+  "category": "wildcard",
+  "prompt": "Name a dead or ancient language UChicago teaches.",
+  "rule": "An ancient, classical or otherwise historical language (or a named historical stage of one) listed by the Chicago Language Center or Middle Eastern Studies language pages, or offered as a course title in the College Catalog. Not every language runs every year.",
+  "sources": [
+   {
+    "url": "https://languages.uchicago.edu/languages/",
+    "title": "Languages Offered (Chicago Language Center)"
+   },
+   {
+    "url": "https://mes.uchicago.edu/language-programs-resources",
+    "title": "Language Programs (Middle Eastern Studies)"
+   },
+   {
+    "url": "https://mes.uchicago.edu/languages/ancient-egyptian-language-program",
+    "title": "Ancient Egyptian Language Program"
+   },
+   {
+    "url": "https://mes.uchicago.edu/languages/anatolian-languages-program",
+    "title": "Anatolian Languages Program"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/medievalstudies/",
+    "title": "College Catalog: Medieval Studies"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/eastasianlanguagescivilizations/",
+    "title": "College Catalog: East Asian Languages"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Latin",
+    "tier": 10,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ancient Greek",
+    "tier": 10,
+    "aliases": [
+     "greek",
+     "classical greek",
+     "attic greek",
+     "homeric greek"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sanskrit",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Middle Egyptian",
+    "tier": 30,
+    "aliases": [
+     "egyptian",
+     "hieroglyphics",
+     "hieroglyphs",
+     "ancient egyptian",
+     "hieroglyphic"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Written in hieroglyphs and in Hieratic, the quick cursive version."
+   },
+   {
+    "a": "Akkadian",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Biblical Hebrew",
+    "tier": 30,
+    "aliases": [
+     "classical hebrew",
+     "hebrew",
+     "ancient hebrew"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sumerian",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Aramaic",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Old English",
+    "tier": 60,
+    "aliases": [
+     "anglo saxon"
+    ],
+    "src": [
+     4
+    ],
+    "note": "There is also a course on its riddles."
+   },
+   {
+    "a": "Old Babylonian",
+    "tier": 60,
+    "aliases": [
+     "babylonian"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hittite",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "The Hittite word for water is watar."
+   },
+   {
+    "a": "Classical Arabic",
+    "tier": 60,
+    "aliases": [
+     "quranic arabic",
+     "koranic arabic",
+     "arabic"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Koine Greek",
+    "tier": 60,
+    "aliases": [
+     "koine",
+     "biblical greek",
+     "new testament greek"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Classical Chinese",
+    "tier": 60,
+    "aliases": [
+     "literary chinese",
+     "ancient chinese",
+     "old chinese"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Phoenician",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Coptic",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Syriac",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ugaritic",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ottoman Turkish",
+    "tier": 85,
+    "aliases": [
+     "ottoman"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Demotic",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Took over from Late Egyptian around 700 BCE."
+   },
+   {
+    "a": "Ge'ez",
+    "tier": 85,
+    "aliases": [
+     "ethiopic",
+     "classical ethiopic"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Old Egyptian",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Late Egyptian",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Classical Armenian",
+    "tier": 85,
+    "aliases": [
+     "grabar",
+     "old armenian"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Luwian",
+    "tier": 100,
+    "aliases": [
+     "hieroglyphic luwian"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Lycian",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hurrian",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Punic",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Old Turkic",
+    "tier": 100,
+    "aliases": [
+     "turkic",
+     "orkhon turkic"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   }
+  ]
+ }
+]

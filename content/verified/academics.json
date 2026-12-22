@@ -1,0 +1,5952 @@
+[
+  {
+    "id": "academics-major",
+    "category": "academics",
+    "prompt": "Name a major in the College.",
+    "rule": "Accept only the 58 majors listed under Programs of Study in the 2026-27 College Catalog, by full name or common short form. Reject minors, joint degrees, specializations and pre-professional tracks (pre-med, pre-law).",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/programsofstudy/",
+        "title": "Programs of Study, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/mathematics/",
+        "title": "Mathematics, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/philosophy/",
+        "title": "Philosophy, College Catalog 2026-2027"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Economics",
+        "tier": 10,
+        "aliases": [
+          "econ",
+          "business econ",
+          "bizcon",
+          "business economics",
+          "econ major"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Computer Science",
+        "tier": 10,
+        "aliases": [
+          "cs",
+          "compsci",
+          "comp sci",
+          "cmsc",
+          "computer sci"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mathematics",
+        "tier": 10,
+        "aliases": [
+          "math",
+          "maths"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Biological Sciences",
+        "tier": 30,
+        "aliases": [
+          "bio",
+          "biology",
+          "bios"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Political Science",
+        "tier": 30,
+        "aliases": [
+          "poli sci",
+          "polisci",
+          "plsc",
+          "political sci",
+          "poly sci"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Physics",
+        "tier": 30,
+        "aliases": [
+          "phys"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Psychology",
+        "tier": 30,
+        "aliases": [
+          "psych"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Public Policy",
+        "tier": 30,
+        "aliases": [
+          "pub pol",
+          "pubpol",
+          "public policy studies",
+          "pbpl",
+          "pub policy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "History",
+        "tier": 30,
+        "aliases": [
+          "hist"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chemistry",
+        "tier": 30,
+        "aliases": [
+          "chem"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "English Language and Literature",
+        "tier": 30,
+        "aliases": [
+          "english",
+          "engl",
+          "english lit",
+          "english literature"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Statistics",
+        "tier": 30,
+        "aliases": [
+          "stats",
+          "stat"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Philosophy",
+        "tier": 30,
+        "aliases": [
+          "phil"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Neuroscience",
+        "tier": 60,
+        "aliases": [
+          "neuro",
+          "nsci",
+          "neurosci"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Molecular Engineering",
+        "tier": 60,
+        "aliases": [
+          "mol eng",
+          "moleng",
+          "meng",
+          "engineering",
+          "molecular eng",
+          "mole"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Data Science",
+        "tier": 60,
+        "aliases": [
+          "data",
+          "data sci"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sociology",
+        "tier": 60,
+        "aliases": [
+          "soc",
+          "soci"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anthropology",
+        "tier": 60,
+        "aliases": [
+          "anthro"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Linguistics",
+        "tier": 60,
+        "aliases": [
+          "ling"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Global Studies",
+        "tier": 60,
+        "aliases": [
+          "global",
+          "glst",
+          "ir",
+          "international relations"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Law, Letters, and Society",
+        "tier": 60,
+        "aliases": [
+          "llso",
+          "law letters society",
+          "law letters",
+          "lls"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Applied Mathematics",
+        "tier": 60,
+        "aliases": [
+          "applied math",
+          "app math"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A BS from the math department. Not the same thing as CAM."
+      },
+      {
+        "a": "Computational and Applied Mathematics",
+        "tier": 60,
+        "aliases": [
+          "cam",
+          "caam",
+          "comp and applied math",
+          "computational applied math"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Astrophysics",
+        "tier": 60,
+        "aliases": [
+          "astro",
+          "astronomy",
+          "astro physics",
+          "astronomy and astrophysics"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Art History",
+        "tier": 60,
+        "aliases": [
+          "arth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Visual Arts",
+        "tier": 60,
+        "aliases": [
+          "dova",
+          "artv",
+          "art",
+          "studio art"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Creative Writing",
+        "tier": 60,
+        "aliases": [
+          "crwr",
+          "creative",
+          "cw"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cinema and Media Studies",
+        "tier": 60,
+        "aliases": [
+          "cms",
+          "cmst",
+          "film",
+          "cinema",
+          "film studies",
+          "cinema studies",
+          "cinema media studies",
+          "cams"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Music",
+        "tier": 60,
+        "aliases": [
+          "musi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fundamentals: Issues and Texts",
+        "tier": 60,
+        "aliases": [
+          "fundamentals",
+          "fundies",
+          "fndl",
+          "issues and texts"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cognitive Science",
+        "tier": 60,
+        "aliases": [
+          "cog sci",
+          "cogsci",
+          "cogs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Biological Chemistry",
+        "tier": 60,
+        "aliases": [
+          "biochem",
+          "biochemistry",
+          "bio chem",
+          "bcmb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Environmental Science",
+        "tier": 60,
+        "aliases": [
+          "enviro sci",
+          "env sci",
+          "ensc",
+          "environmental sci"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Theater and Performance Studies",
+        "tier": 60,
+        "aliases": [
+          "taps",
+          "theater",
+          "theatre",
+          "drama",
+          "theater performance studies"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Classical Studies",
+        "tier": 60,
+        "aliases": [
+          "classics",
+          "clas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Religious Studies",
+        "tier": 85,
+        "aliases": [
+          "religion",
+          "rlst",
+          "religious"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Geophysical Sciences",
+        "tier": 85,
+        "aliases": [
+          "geosci",
+          "geology",
+          "geos",
+          "geophysics",
+          "geo sci",
+          "geophysical science",
+          "earth science",
+          "earth sciences"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Human Rights",
+        "tier": 85,
+        "aliases": [
+          "hmrt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Environment, Geography, and Urbanization",
+        "tier": 85,
+        "aliases": [
+          "cegu",
+          "geography",
+          "urban studies",
+          "environmental and urban studies",
+          "envs",
+          "environment geography urbanization",
+          "ceg u",
+          "environmental studies",
+          "enst"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Comparative Human Development",
+        "tier": 85,
+        "aliases": [
+          "chdv",
+          "human development",
+          "comp human development",
+          "hd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Comparative Literature",
+        "tier": 85,
+        "aliases": [
+          "comp lit",
+          "complit",
+          "cmlt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gender and Sexuality Studies",
+        "tier": 85,
+        "aliases": [
+          "gnse",
+          "gender studies",
+          "gender",
+          "gender sexuality studies",
+          "womens studies",
+          "gender and womens studies"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "History, Philosophy, and Social Studies of Science and Medicine",
+        "tier": 85,
+        "aliases": [
+          "hips",
+          "history and philosophy of science",
+          "history philosophy social studies of science medicine"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "East Asian Languages and Civilizations",
+        "tier": 85,
+        "aliases": [
+          "ealc",
+          "east asian",
+          "east asian studies",
+          "east asian languages"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Romance Languages and Literatures",
+        "tier": 85,
+        "aliases": [
+          "rll",
+          "romance languages",
+          "rllt",
+          "romance language",
+          "spanish",
+          "french",
+          "italian",
+          "spanish major",
+          "french major"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Media Arts and Design",
+        "tier": 85,
+        "aliases": [
+          "madd",
+          "mad d",
+          "media arts",
+          "game design",
+          "maad"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Race, Diaspora, and Indigeneity",
+        "tier": 85,
+        "aliases": [
+          "rdi",
+          "rdin",
+          "crdi",
+          "race diaspora indigeneity",
+          "cres",
+          "critical race and ethnic studies",
+          "comparative race and ethnic studies",
+          "critical race"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Germanic Studies",
+        "tier": 85,
+        "aliases": [
+          "german",
+          "grmn",
+          "germanic",
+          "german studies"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jewish Studies",
+        "tier": 85,
+        "aliases": [
+          "jwsc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Latin American and Caribbean Studies",
+        "tier": 85,
+        "aliases": [
+          "lacs",
+          "latin american studies",
+          "latin american caribbean studies",
+          "latam studies"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Climate and Sustainable Growth",
+        "tier": 85,
+        "aliases": [
+          "climate",
+          "ccsg",
+          "climate sustainable growth",
+          "sustainable growth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Medieval Studies",
+        "tier": 100,
+        "aliases": [
+          "medieval",
+          "mdvl"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Middle Eastern Studies",
+        "tier": 100,
+        "aliases": [
+          "middle east studies",
+          "nehc",
+          "near eastern studies",
+          "nelc",
+          "mes",
+          "middle eastern",
+          "middle eastern languages"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "South Asian Languages and Civilizations",
+        "tier": 100,
+        "aliases": [
+          "salc",
+          "south asian studies",
+          "south asian",
+          "south asian languages"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Russian and East European Studies",
+        "tier": 100,
+        "aliases": [
+          "rees",
+          "russian",
+          "slavic",
+          "russian studies",
+          "slavic studies"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Archaeology",
+        "tier": 100,
+        "aliases": [
+          "arke",
+          "archeology"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Inquiry and Research in the Humanities",
+        "tier": 100,
+        "aliases": [
+          "irhum",
+          "irh",
+          "irhu",
+          "inquiry research humanities",
+          "inquiry and research"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Philosophy & Allied Fields",
+        "tier": 100,
+        "aliases": [
+          "allied fields",
+          "phil allied fields",
+          "philosophy allied fields",
+          "phil and allied fields"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "A track you design yourself. Philosophy and math is one recent version."
+      }
+    ]
+  },
+  {
+    "id": "academics-minor-only",
+    "category": "academics",
+    "prompt": "Name a minor you can't major in.",
+    "hint": "No major of the same name in the College.",
+    "rule": "Accept only programs on the Minors page of the 2026-27 College Catalog that have no major with the same subject name on the Programs of Study page. Language minors that sit inside a bigger major (French, Spanish, Italian, Portuguese, Catalan) count. Reject Astronomy and Astrophysics and English and Creative Writing, which do have majors.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/minors/",
+        "title": "Minors, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/programsofstudy/",
+        "title": "Programs of Study, College Catalog 2026-2027"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Spanish",
+        "tier": 10,
+        "aliases": [
+          "span",
+          "spanish minor"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "French",
+        "tier": 10,
+        "aliases": [
+          "fren",
+          "french minor"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Entrepreneurship and Innovation",
+        "tier": 30,
+        "aliases": [
+          "entrepreneurship",
+          "entrepreneurship innovation",
+          "booth minor",
+          "innovation"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Education and Society",
+        "tier": 30,
+        "aliases": [
+          "education",
+          "edso",
+          "ed and society",
+          "education society"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Quantum Information Science",
+        "tier": 30,
+        "aliases": [
+          "quantum",
+          "quantum info",
+          "qis",
+          "quantum information",
+          "quantum computing"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Architectural Studies",
+        "tier": 30,
+        "aliases": [
+          "architecture",
+          "arch",
+          "archi",
+          "architectural"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Italian",
+        "tier": 30,
+        "aliases": [
+          "ital"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Health and Society",
+        "tier": 60,
+        "aliases": [
+          "health",
+          "hlth",
+          "health society",
+          "health studies"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Portuguese",
+        "tier": 60,
+        "aliases": [
+          "port"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Computational Neuroscience",
+        "tier": 60,
+        "aliases": [
+          "comp neuro",
+          "compneuro",
+          "comp neuroscience"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Computational Social Science",
+        "tier": 60,
+        "aliases": [
+          "comp soc sci",
+          "css",
+          "comp social science"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Democracy Studies",
+        "tier": 60,
+        "aliases": [
+          "democracy",
+          "dems"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Geographic Information Science",
+        "tier": 60,
+        "aliases": [
+          "gis",
+          "gisc",
+          "geographic information systems",
+          "geographic info science"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Renaissance Studies",
+        "tier": 85,
+        "aliases": [
+          "renaissance",
+          "rens"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Quantitative Social Analysis",
+        "tier": 85,
+        "aliases": [
+          "qsa",
+          "quant social analysis",
+          "quantitative social"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Computational Linguistics",
+        "tier": 85,
+        "aliases": [
+          "comp ling",
+          "compling",
+          "computational ling"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Inequality, Social Problems, and Change",
+        "tier": 85,
+        "aliases": [
+          "inequality",
+          "inequality social problems change",
+          "social problems",
+          "ispc"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Law and Political Economy",
+        "tier": 85,
+        "aliases": [
+          "lpe",
+          "political economy",
+          "law political economy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "American Sign Language and Deaf Studies",
+        "tier": 85,
+        "aliases": [
+          "asl",
+          "sign language",
+          "american sign language",
+          "deaf studies",
+          "asl and deaf studies"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Digital Studies of Language, Culture, and History",
+        "tier": 85,
+        "aliases": [
+          "digital studies",
+          "digs",
+          "digital humanities"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Science Communication and Public Discourse",
+        "tier": 85,
+        "aliases": [
+          "science communication",
+          "scicomm",
+          "sci comm",
+          "scpd",
+          "science comm"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hellenic Studies",
+        "tier": 85,
+        "aliases": [
+          "hellenic",
+          "greek",
+          "modern greek"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Immunoengineering",
+        "tier": 85,
+        "aliases": [
+          "immuno engineering",
+          "immunoeng",
+          "immuno"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Yiddish",
+        "tier": 85,
+        "aliases": [
+          "yddh"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Norwegian Studies",
+        "tier": 85,
+        "aliases": [
+          "norwegian",
+          "norw"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Systems Bioengineering",
+        "tier": 100,
+        "aliases": [
+          "bioengineering",
+          "systems bioeng",
+          "bioeng"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Catalan",
+        "tier": 100,
+        "aliases": [
+          "cata"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Business German",
+        "tier": 100,
+        "aliases": [
+          "german business",
+          "german for business"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A whole minor in doing business in German."
+      },
+      {
+        "a": "Public Thinking",
+        "tier": 100,
+        "aliases": [
+          "pubt"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kreyol and Haitian Studies",
+        "tier": 100,
+        "aliases": [
+          "kreyol",
+          "haitian studies",
+          "haitian creole",
+          "haitian",
+          "creole",
+          "krey"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Computational Molecular Engineering",
+        "tier": 100,
+        "aliases": [
+          "comp mol eng",
+          "comp molecular engineering",
+          "computational meng"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Molecular Engineering of Sustainable Energy and Water Resources",
+        "tier": 100,
+        "aliases": [
+          "sustainable energy and water",
+          "sustainable energy",
+          "water resources",
+          "sustainable energy and water resources"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Molecular Engineering Technology and Innovation",
+        "tier": 100,
+        "aliases": [
+          "meng tech and innovation",
+          "molecular engineering tech",
+          "technology and innovation"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Molecular Science and Engineering of Polymers and Soft Materials",
+        "tier": 100,
+        "aliases": [
+          "polymers",
+          "soft materials",
+          "polymers and soft materials",
+          "polymer science"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Molecular, Cellular, and Tissue Engineering",
+        "tier": 100,
+        "aliases": [
+          "tissue engineering",
+          "cellular engineering",
+          "molecular cellular tissue engineering"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academics-hum-sosc",
+    "category": "academics",
+    "prompt": "Name a Hum or Sosc sequence.",
+    "hint": "Core classes. Civ is a different question.",
+    "rule": "Accept only the Humanities sequences and the Social Sciences sequences listed in the 2026-27 College Catalog as meeting the general education requirement, including sequences marked as not offered this year. Reject civ sequences, writing seminars and Art, Music and Drama core courses.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/humanities/",
+        "title": "Humanities, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/socialsciences/",
+        "title": "Social Sciences, College Catalog 2026-2027"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Human Being and Citizen",
+        "tier": 10,
+        "aliases": [
+          "hbc",
+          "human being citizen",
+          "human being",
+          "citizen",
+          "human beings and citizens"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Power, Identity, Resistance",
+        "tier": 10,
+        "aliases": [
+          "pir",
+          "power",
+          "power identity and resistance",
+          "power identity",
+          "p i r"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Self, Culture, and Society",
+        "tier": 10,
+        "aliases": [
+          "self",
+          "self culture society",
+          "scs",
+          "self culture"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Mind",
+        "tier": 30,
+        "aliases": [
+          "mind sosc"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Classics of Social and Political Thought",
+        "tier": 30,
+        "aliases": [
+          "classics",
+          "cspt",
+          "classics sosc",
+          "classics of social political thought",
+          "social and political thought"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Media Aesthetics",
+        "tier": 30,
+        "aliases": [
+          "media aes",
+          "media",
+          "media aesthetic",
+          "media aesthetics image text sound",
+          "media athetics"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Philosophical Perspectives",
+        "tier": 30,
+        "aliases": [
+          "phil per",
+          "philper",
+          "phil perspectives",
+          "philosophical perspectives on the humanities",
+          "phil pers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Greece and Rome",
+        "tier": 30,
+        "aliases": [
+          "greece rome",
+          "greece and rome texts traditions transformations",
+          "greece"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Readings in World Literature",
+        "tier": 30,
+        "aliases": [
+          "world lit",
+          "readings",
+          "rwl",
+          "readings in world lit",
+          "world literature",
+          "readings world lit"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Social Science Inquiry",
+        "tier": 30,
+        "aliases": [
+          "ssi",
+          "social science enquiry",
+          "inquiry"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Reading Cultures",
+        "tier": 60,
+        "aliases": [
+          "reading cultures collection travel exchange",
+          "reading culture",
+          "rc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Language and the Human",
+        "tier": 60,
+        "aliases": [
+          "language human",
+          "language",
+          "lang and the human",
+          "lath"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Poetry and the Human",
+        "tier": 60,
+        "aliases": [
+          "poetry",
+          "poetry human",
+          "path"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Global Society",
+        "tier": 60,
+        "aliases": [
+          "global",
+          "global soc",
+          "glosoc"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Religion: Cosmos, Conscience, and Community",
+        "tier": 85,
+        "aliases": [
+          "religion",
+          "cosmos",
+          "religion cosmos conscience community",
+          "cosmos conscience and community"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Democracy: Equality, Liberty, and the Dilemmas of Self-Government",
+        "tier": 85,
+        "aliases": [
+          "democracy",
+          "equality liberty and the dilemmas of self government",
+          "democracy sosc",
+          "democracy equality liberty"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Social Science Inquiry: Formal Theory",
+        "tier": 100,
+        "aliases": [
+          "formal theory",
+          "ssi formal theory",
+          "formal"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Introduction to the Humanities",
+        "tier": 100,
+        "aliases": [
+          "intro to hum",
+          "intro to the humanities",
+          "intro to humanities",
+          "intro hum"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Not offered every year."
+      }
+    ]
+  },
+  {
+    "id": "academics-civ",
+    "category": "academics",
+    "prompt": "Name a Civ sequence.",
+    "hint": "On campus or abroad.",
+    "rule": "Accept any sequence on the 2026-27 College Catalog's Civilization Studies page, and any Study Abroad program whose own page says it meets the Civilization Studies Core requirement. A study abroad city with one civ program counts for that program. Reject Hum and Sosc sequences and single non-civ courses.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/civilizationstudies/",
+        "title": "Civilization Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/jewishstudies/",
+        "title": "Jewish Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/athens-greek-antiquity-and-its-legacy",
+        "title": "Athens: Greek Antiquity and Its Legacy, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/barcelona-civilization-western-mediterranean",
+        "title": "Barcelona: Civilization in the Western Mediterranean, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/beijing-east-asia-then-and-now",
+        "title": "Beijing: East Asia, Then and Now, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/cairo-middle-eastern-civilizations",
+        "title": "Cairo: Middle Eastern Civilizations, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/cordoba-crossroads-mediterranean-civilizations",
+        "title": "Cordoba: Crossroads of Mediterranean Civilizations, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/paris-european-civilization",
+        "title": "Paris: European Civilization, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/paris-migration-decolonization-and-diaspora-civilization",
+        "title": "Paris: Migration, Decolonization, and Diaspora Civilization, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/rome-antiquity-baroque",
+        "title": "Rome, Antiquity to the Baroque, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/vienna-western-civilization",
+        "title": "Vienna in Western Civilization, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/vienna-jewish-civilization",
+        "title": "Vienna: Jewish Civilization, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/dakar-african-civilizations",
+        "title": "Dakar: African Civilizations, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/oaxaca-mexico-latin-american-civilizations",
+        "title": "Oaxaca: Mexico in Latin American Civilizations, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/programs",
+        "title": "Programs, UChicago Study Abroad"
+      }
+    ],
+    "answers": [
+      {
+        "a": "America in World Civilization",
+        "tier": 10,
+        "aliases": [
+          "america",
+          "america in world civ",
+          "am civ",
+          "american civ",
+          "us civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Colonizations",
+        "tier": 10,
+        "aliases": [
+          "colonization",
+          "colo",
+          "colonisations",
+          "colonizations civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "History of Western Civilization",
+        "tier": 30,
+        "aliases": [
+          "western civ",
+          "west civ",
+          "western civilization",
+          "history of western civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gender and Sexuality in World Civilizations",
+        "tier": 30,
+        "aliases": [
+          "gender civ",
+          "gnse civ",
+          "gender and sexuality",
+          "gender",
+          "gender and sexuality in world civ",
+          "gender sexuality civ",
+          "gensex"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Music in Western Civilization",
+        "tier": 30,
+        "aliases": [
+          "music civ",
+          "music",
+          "music in western civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "East Asian Civilization",
+        "tier": 30,
+        "aliases": [
+          "east asian civ",
+          "east asia",
+          "east asia civ",
+          "china civ",
+          "japan civ",
+          "korea civ",
+          "ealc civ",
+          "introduction to east asian civilization",
+          "intro to east asian civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ancient Mediterranean World",
+        "tier": 60,
+        "aliases": [
+          "amw",
+          "ancient med",
+          "ancient mediterranean",
+          "ancient civ",
+          "ancient mediterranean civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to Latin American Civilization",
+        "tier": 60,
+        "aliases": [
+          "latin american civ",
+          "latam civ",
+          "latin america",
+          "lat am civ",
+          "latin american civilization"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to African Civilization",
+        "tier": 60,
+        "aliases": [
+          "african civ",
+          "africa",
+          "africa civ",
+          "african civilization"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to the Civilizations of South Asia",
+        "tier": 60,
+        "aliases": [
+          "south asian civ",
+          "south asia",
+          "south asia civ",
+          "salc civ",
+          "south asian civilizations",
+          "south asian civilization"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Islamic Thought and Literature",
+        "tier": 60,
+        "aliases": [
+          "islamic thought",
+          "itl",
+          "islamic civ",
+          "islamic thought and lit",
+          "islam civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Human Rights in World Civilizations",
+        "tier": 60,
+        "aliases": [
+          "human rights",
+          "human rights civ",
+          "hmrt civ",
+          "human rights in world civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Russia and Eurasia",
+        "tier": 60,
+        "aliases": [
+          "russian civ",
+          "russia",
+          "russian civilization",
+          "russia civ",
+          "introduction to russian civilization",
+          "russia and eurasia empires societies cultures",
+          "intro to russian civ"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Used to be called Introduction to Russian Civilization."
+      },
+      {
+        "a": "Science, Culture, and Society in Western Civilization",
+        "tier": 60,
+        "aliases": [
+          "science civ",
+          "hips civ",
+          "science culture and society",
+          "science culture society",
+          "scs in western civ",
+          "history of science civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rome: Antiquity to the Baroque",
+        "tier": 60,
+        "aliases": [
+          "rome",
+          "rome civ",
+          "roman civ",
+          "rome abroad",
+          "antiquity to the baroque"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Athens: Greek Antiquity and Its Legacy",
+        "tier": 60,
+        "aliases": [
+          "athens",
+          "athens civ",
+          "greek antiquity",
+          "greek civ",
+          "greek antiquity and its legacy"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "European Civilization",
+        "tier": 60,
+        "aliases": [
+          "european civ",
+          "euro civ",
+          "europe civ",
+          "paris",
+          "paris civ",
+          "paris european civ",
+          "history of european civilization",
+          "euro"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Taught in Paris, in English or in French."
+      },
+      {
+        "a": "Jewish Civilization",
+        "tier": 85,
+        "aliases": [
+          "jewish civ",
+          "vienna jewish civ",
+          "jewish civilization vienna",
+          "judaic civ",
+          "judaic civilization"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Ancient Near Eastern Thought and Literature",
+        "tier": 85,
+        "aliases": [
+          "anetl",
+          "antl",
+          "ancient near east",
+          "near eastern civ",
+          "near east civ",
+          "ancient near eastern civ",
+          "ancient near eastern thought and lit"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Energy in World Civilizations",
+        "tier": 85,
+        "aliases": [
+          "energy",
+          "energy civ",
+          "energy in world civ"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Civilization in the Western Mediterranean",
+        "tier": 85,
+        "aliases": [
+          "barcelona",
+          "barcelona civ",
+          "western mediterranean",
+          "western med civ"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Vienna in Western Civilization",
+        "tier": 85,
+        "aliases": [
+          "vienna",
+          "vienna civ",
+          "vienna in western civ"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Middle Eastern Civilizations",
+        "tier": 85,
+        "aliases": [
+          "middle east civ",
+          "middle eastern civ",
+          "cairo",
+          "cairo civ",
+          "istanbul",
+          "istanbul civ",
+          "jerusalem",
+          "jerusalem civ",
+          "marrakesh",
+          "marrakesh civ",
+          "morocco civ"
+        ],
+        "src": [
+          5,
+          14
+        ],
+        "note": "Taught abroad: Cairo, Istanbul, Jerusalem and Marrakesh."
+      },
+      {
+        "a": "Ancient Empires",
+        "tier": 85,
+        "aliases": [
+          "empires",
+          "ancient empire",
+          "ancient empires civ",
+          "hittite empire",
+          "ottoman empire",
+          "assyrian empire"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Eight courses, from the Hittites to the Ottomans."
+      },
+      {
+        "a": "Crossroads of Mediterranean Civilizations",
+        "tier": 100,
+        "aliases": [
+          "cordoba",
+          "cordoba civ",
+          "crossroads",
+          "spain civ"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "East Asia, Then and Now",
+        "tier": 100,
+        "aliases": [
+          "beijing",
+          "beijing civ",
+          "then and now"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Migration, Decolonization, and Diaspora",
+        "tier": 100,
+        "aliases": [
+          "diaspora civ",
+          "migration civ",
+          "migration decolonization and diaspora civilization",
+          "migration decolonization diaspora civ",
+          "diaspora"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Dakar: African Civilizations",
+        "tier": 100,
+        "aliases": [
+          "dakar",
+          "dakar civ",
+          "senegal civ"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Mexico in Latin American Civilizations",
+        "tier": 100,
+        "aliases": [
+          "oaxaca",
+          "oaxaca civ",
+          "mexico civ",
+          "mexico",
+          "mexico in latin american civ"
+        ],
+        "src": [
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academics-abroad-city",
+    "category": "academics",
+    "prompt": "Name a city with a College study abroad program.",
+    "hint": "Programs running now. Countries don't count.",
+    "rule": "Accept any city or town where a program on the College's current Study Abroad program list is based, including direct-enrollment partner universities and the September courses. Reject cities with only a Center or an office, and cities from retired programs. Delhi has a Center but no program on the current list.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://study-abroad.uchicago.edu/programs",
+        "title": "Programs, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-programs-all-universities",
+        "title": "British and Irish Programs, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/cambodia-history-tragedy-and-renewal-september-course",
+        "title": "Cambodia: History, Tragedy, and Renewal, UChicago Study Abroad"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Paris",
+        "tier": 10,
+        "aliases": [
+          "center in paris",
+          "paris center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "London",
+        "tier": 10,
+        "aliases": [
+          "london program",
+          "lon"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rome",
+        "tier": 10,
+        "aliases": [
+          "roma"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Barcelona",
+        "tier": 30,
+        "aliases": [
+          "barca"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vienna",
+        "tier": 30,
+        "aliases": [
+          "wien"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Athens",
+        "tier": 30,
+        "aliases": [
+          "athens greece"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hong Kong",
+        "tier": 30,
+        "aliases": [
+          "hk",
+          "hong kong campus",
+          "hongkong"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Berlin",
+        "tier": 30,
+        "aliases": [
+          "berlin germany"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A September course: Conflict, Community, and Sustainability."
+      },
+      {
+        "a": "Edinburgh",
+        "tier": 30,
+        "aliases": [
+          "edinborough",
+          "edinburg",
+          "university of edinburgh"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tokyo",
+        "tier": 30,
+        "aliases": [
+          "waseda",
+          "tokyo japan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Beijing",
+        "tier": 30,
+        "aliases": [
+          "peking"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Oxford",
+        "tier": 30,
+        "aliases": [
+          "oxford university"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cambridge",
+        "tier": 30,
+        "aliases": [
+          "cambridge uk"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jerusalem",
+        "tier": 60,
+        "aliases": [
+          "hebrew university"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Istanbul",
+        "tier": 60,
+        "aliases": [
+          "constantinople"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dublin",
+        "tier": 60,
+        "aliases": [
+          "trinity college dublin"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kyoto",
+        "tier": 60,
+        "aliases": [
+          "kyoto japan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Seoul",
+        "tier": 60,
+        "aliases": [
+          "yonsei"
+        ],
+        "src": [
+          0
+        ],
+        "note": "An exchange with Yonsei University."
+      },
+      {
+        "a": "Cairo",
+        "tier": 60,
+        "aliases": [
+          "cairo egypt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Oaxaca",
+        "tier": 60,
+        "aliases": [
+          "oaxaca de juarez",
+          "oxaca"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dakar",
+        "tier": 60,
+        "aliases": [
+          "dakar senegal"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Milan",
+        "tier": 60,
+        "aliases": [
+          "bocconi",
+          "milano"
+        ],
+        "src": [
+          0
+        ],
+        "note": "An exchange with Bocconi University."
+      },
+      {
+        "a": "Marrakesh",
+        "tier": 60,
+        "aliases": [
+          "marrakech",
+          "marakesh"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shanghai",
+        "tier": 60,
+        "aliases": [
+          "fudan"
+        ],
+        "src": [
+          0
+        ],
+        "note": "An exchange with Fudan University."
+      },
+      {
+        "a": "Santiago",
+        "tier": 60,
+        "aliases": [
+          "santiago de chile",
+          "santiago chile"
+        ],
+        "src": [
+          0
+        ],
+        "note": "An exchange with the Catholic University of Chile."
+      },
+      {
+        "a": "Sydney",
+        "tier": 60,
+        "aliases": [
+          "sidney"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A September course on colonization, health and the environment."
+      },
+      {
+        "a": "Florence",
+        "tier": 60,
+        "aliases": [
+          "firenze"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A September course called Drawing Through the World."
+      },
+      {
+        "a": "Bologna",
+        "tier": 85,
+        "aliases": [
+          "bolonga"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Toledo",
+        "tier": 85,
+        "aliases": [
+          "toledo spain"
+        ],
+        "src": [
+          0
+        ],
+        "note": "For intermediate or advanced Spanish."
+      },
+      {
+        "a": "Cordoba",
+        "tier": 85,
+        "aliases": [
+          "cordova"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bristol",
+        "tier": 85,
+        "aliases": [
+          "university of bristol"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cardiff",
+        "tier": 85,
+        "aliases": [
+          "cardiff wales"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Phnom Penh",
+        "tier": 100,
+        "aliases": [
+          "pnom penh",
+          "phnom pen"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Siem Reap",
+        "tier": 100,
+        "aliases": [
+          "siem riep",
+          "angkor wat"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Palaiseau",
+        "tier": 100,
+        "aliases": [
+          "ecole polytechnique",
+          "l x",
+          "polytechnique"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Where the Ecole Polytechnique exchange sends you."
+      }
+    ]
+  },
+  {
+    "id": "academics-language",
+    "category": "academics",
+    "prompt": "Name a language taught at UChicago.",
+    "hint": "Dead ones count. Coding languages don't.",
+    "rule": "Accept any language listed on the Division of the Arts & Humanities languages page or the Chicago Language Center list (including its English Language Institute), plus languages with a course titled for them in the 2026-27 College Catalog or Graduate Announcements. Different stages count apart only when listed apart (Ottoman Turkish and Turkish, Classical Chinese under Chinese). Reject languages with no current listing or course title.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://artshumanities.uchicago.edu/academic-programs/languages",
+        "title": "Languages, Division of the Arts & Humanities"
+      },
+      {
+        "url": "https://languages.uchicago.edu/languages/",
+        "title": "Languages, Chicago Language Center"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/linguistics/",
+        "title": "Linguistics, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/medievalstudies/",
+        "title": "Medieval Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/departmentofsouthasianlanguagesandcivilizations/",
+        "title": "Department of South Asian Languages and Civilizations, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/romancelanguagesliteratures/",
+        "title": "Romance Languages and Literatures, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/neareasternlanguagescivilizations/",
+        "title": "Middle Eastern Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "https://mes.uchicago.edu/courses",
+        "title": "Courses (UChicago Middle Eastern Studies)"
+      },
+      {
+        "url": "https://mes.uchicago.edu/language-programs-resources",
+        "title": "Language programs (UChicago Middle Eastern Studies)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Spanish",
+        "tier": 10,
+        "aliases": [
+          "espanol",
+          "castilian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "French",
+        "tier": 10,
+        "aliases": [
+          "francais"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chinese",
+        "tier": 10,
+        "aliases": [
+          "mandarin",
+          "mandarin chinese",
+          "classical chinese",
+          "literary chinese"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Japanese",
+        "tier": 30,
+        "aliases": [
+          "nihongo"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "German",
+        "tier": 30,
+        "aliases": [
+          "deutsch"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Korean",
+        "tier": 30,
+        "aliases": [
+          "hangul"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Italian",
+        "tier": 30,
+        "aliases": [
+          "italiano"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Latin",
+        "tier": 30,
+        "aliases": [
+          "classical latin",
+          "medieval latin"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Arabic",
+        "tier": 30,
+        "aliases": [
+          "modern standard arabic",
+          "msa",
+          "quranic arabic",
+          "egyptian arabic",
+          "colloquial arabic"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Russian",
+        "tier": 30,
+        "aliases": [
+          "russkiy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Greek",
+        "tier": 30,
+        "aliases": [
+          "ancient greek",
+          "modern greek",
+          "koine greek",
+          "koine",
+          "attic greek",
+          "classical greek"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hebrew",
+        "tier": 60,
+        "aliases": [
+          "biblical hebrew",
+          "modern hebrew"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Portuguese",
+        "tier": 60,
+        "aliases": [
+          "brazilian portuguese"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hindi",
+        "tier": 60,
+        "aliases": [
+          "hindi urdu"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "American Sign Language",
+        "tier": 60,
+        "aliases": [
+          "asl",
+          "sign language"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sanskrit",
+        "tier": 60,
+        "aliases": [
+          "sanscrit",
+          "vedic",
+          "vedic sanskrit"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Turkish",
+        "tier": 60,
+        "aliases": [
+          "modern turkish"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Persian",
+        "tier": 60,
+        "aliases": [
+          "farsi",
+          "iranian",
+          "dari"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Polish",
+        "tier": 60,
+        "aliases": [
+          "polski"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Middle Egyptian",
+        "tier": 60,
+        "aliases": [
+          "egyptian",
+          "hieroglyphs",
+          "hieroglyphics",
+          "ancient egyptian",
+          "old egyptian",
+          "late egyptian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Swahili",
+        "tier": 60,
+        "aliases": [
+          "kiswahili"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Urdu",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "English",
+        "tier": 60,
+        "aliases": [
+          "english language"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Akkadian",
+        "tier": 85,
+        "aliases": [
+          "accadian",
+          "assyrian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sumerian",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Yiddish",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tamil",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bangla",
+        "tier": 85,
+        "aliases": [
+          "bengali"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tibetan",
+        "tier": 85,
+        "aliases": [
+          "classical tibetan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ukrainian",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Czech",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Norwegian",
+        "tier": 85,
+        "aliases": [
+          "norsk"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Catalan",
+        "tier": 85,
+        "aliases": [
+          "catala"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bosnian/Croatian/Serbian",
+        "tier": 85,
+        "aliases": [
+          "bcs",
+          "serbian",
+          "croatian",
+          "bosnian",
+          "serbo croatian",
+          "bosnian croatian serbian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Haitian Creole",
+        "tier": 85,
+        "aliases": [
+          "kreyol",
+          "creole"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Armenian",
+        "tier": 85,
+        "aliases": [
+          "eastern armenian",
+          "modern armenian",
+          "classical armenian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hittite",
+        "tier": 85,
+        "aliases": [
+          "hitite"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Aramaic",
+        "tier": 85,
+        "aliases": [
+          "biblical aramaic"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Marathi",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kazakh",
+        "tier": 100,
+        "aliases": [
+          "kazak",
+          "qazaq"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Uzbek",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Basque",
+        "tier": 100,
+        "aliases": [
+          "euskara"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Igbo",
+        "tier": 100,
+        "aliases": [
+          "ibo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kinyarwanda",
+        "tier": 100,
+        "aliases": [
+          "rwandan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Old Babylonian",
+        "tier": 100,
+        "aliases": [
+          "babylonian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ugaritic",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Phoenician",
+        "tier": 100,
+        "aliases": [
+          "punic"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Luwian",
+        "tier": 100,
+        "aliases": [
+          "luvian",
+          "hieroglyphic luwian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lycian",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Syriac",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Old Turkic",
+        "tier": 100,
+        "aliases": [
+          "old turkish"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ottoman Turkish",
+        "tier": 100,
+        "aliases": [
+          "ottoman"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Old English",
+        "tier": 100,
+        "aliases": [
+          "anglo saxon"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Telugu",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ],
+        "note": "LING 29411, Linguistic Introduction to Telugu."
+      },
+      {
+        "a": "Prakrit",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          4
+        ],
+        "note": "SALC 38000, Introduction to Prakrit."
+      },
+      {
+        "a": "Old French",
+        "tier": 100,
+        "aliases": [
+          "ancien francais",
+          "medieval french"
+        ],
+        "src": [
+          5
+        ],
+        "note": "FREN 27600, taught as Ancien Francais."
+      },
+      {
+        "a": "Hawaiian",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ],
+        "note": "LING 29416, Structure of Hawaiian."
+      },
+      {
+        "a": "Potawatomi",
+        "tier": 100,
+        "aliases": [
+          "potawotomi"
+        ],
+        "src": [
+          2
+        ],
+        "note": "LING 29400, Structure of Potawatomi."
+      },
+      {
+        "a": "Coptic",
+        "tier": 85,
+        "aliases": [
+          "intro to coptic"
+        ],
+        "note": "EGPT 10201, Introduction to Coptic.",
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Demotic",
+        "tier": 100,
+        "aliases": [
+          "demotic egyptian"
+        ],
+        "note": "EGPT 30120, Introduction to Demotic.",
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Ge'ez",
+        "tier": 100,
+        "aliases": [
+          "geez",
+          "ethiopic",
+          "classical ethiopic"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Hurrian",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academics-school",
+    "category": "academics",
+    "prompt": "Name a UChicago division or school.",
+    "hint": "Not departments, institutes or centers.",
+    "rule": "Accept the College, the four graduate divisions, the seven professional schools and the Graham School as listed in the 2026-27 Graduate Announcements and on uchicago.edu, plus the Laboratory Schools and the UChicago Charter School, which the University also operates. Old names count (SSA, Humanities Division). Reject departments, institutes and closed schools.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "http://graduateannouncements.uchicago.edu/",
+        "title": "Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "https://www.uchicago.edu/academics",
+        "title": "Academics, University of Chicago"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Booth School of Business",
+        "tier": 10,
+        "aliases": [
+          "booth",
+          "business school",
+          "chicago booth",
+          "b school",
+          "gsb",
+          "graduate school of business",
+          "biz school",
+          "biz"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The College",
+        "tier": 10,
+        "aliases": [
+          "college",
+          "undergrad",
+          "undergraduate college"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Law School",
+        "tier": 10,
+        "aliases": [
+          "law",
+          "uchicago law",
+          "the law school"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pritzker School of Medicine",
+        "tier": 30,
+        "aliases": [
+          "med school",
+          "medical school",
+          "pritzker",
+          "medicine",
+          "pritzker med",
+          "school of medicine",
+          "med"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harris School of Public Policy",
+        "tier": 30,
+        "aliases": [
+          "harris",
+          "irving b harris graduate school of public policy studies",
+          "public policy school",
+          "policy school",
+          "public policy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pritzker School of Molecular Engineering",
+        "tier": 30,
+        "aliases": [
+          "pme",
+          "molecular engineering",
+          "engineering school",
+          "pritzker molecular engineering",
+          "ime",
+          "engineering"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Division of the Social Sciences",
+        "tier": 60,
+        "aliases": [
+          "social sciences",
+          "ssd",
+          "social science division",
+          "social sciences division",
+          "sosc division",
+          "sosc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Division of the Physical Sciences",
+        "tier": 60,
+        "aliases": [
+          "physical sciences",
+          "psd",
+          "physical sciences division",
+          "physical science"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Division of the Biological Sciences",
+        "tier": 60,
+        "aliases": [
+          "biological sciences",
+          "bsd",
+          "biological sciences division",
+          "bio sciences",
+          "biological science"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Division of the Arts & Humanities",
+        "tier": 60,
+        "aliases": [
+          "humanities",
+          "arts and humanities",
+          "humanities division",
+          "arts humanities",
+          "division of the humanities",
+          "hum division",
+          "hum",
+          "hum div",
+          "ahd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Crown Family School of Social Work, Policy, and Practice",
+        "tier": 60,
+        "aliases": [
+          "crown",
+          "ssa",
+          "crown family school",
+          "social work school",
+          "school of social service administration",
+          "crown school",
+          "social work"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Laboratory Schools",
+        "tier": 60,
+        "aliases": [
+          "lab",
+          "lab school",
+          "lab schools",
+          "the lab school",
+          "ucls",
+          "laboratory school"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Divinity School",
+        "tier": 60,
+        "aliases": [
+          "divinity",
+          "div school",
+          "div"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "UChicago Charter School",
+        "tier": 85,
+        "aliases": [
+          "charter school",
+          "charter schools",
+          "uchicago charter",
+          "woodlawn charter school"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Three campuses on the South Side."
+      },
+      {
+        "a": "Graham School",
+        "tier": 100,
+        "aliases": [
+          "graham",
+          "graham school of continuing liberal and professional studies",
+          "continuing studies",
+          "continuing ed",
+          "continuing education"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academics-subject-code",
+    "category": "academics",
+    "prompt": "Name a four-letter course code.",
+    "hint": "The letters before the number, as in the catalog.",
+    "rule": "Accept only four-letter subject codes printed on a course, a cross-listing or a subject heading in the 2026-27 College Catalog or Graduate Announcements. The code must be typed exactly: do not fuzzy-match, since many differ by one letter (ARTH and ARTV). Reject building codes, subject names, invented abbreviations and catalog typos (BOIS, MAAD, SASC).",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/history/",
+        "title": "History, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciences/",
+        "title": "Biological Sciences, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/departmentofneareasternlanguagesandcivilizations/",
+        "title": "Department of Middle Eastern Studies, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/genderstudies/",
+        "title": "Gender and Sexuality Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/datascience/",
+        "title": "Data Science, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/southasianlanguagescivilizations/",
+        "title": "South Asian Languages and Civilizations, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/linguistics/",
+        "title": "Linguistics, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/slaviclanguagesliteratures/",
+        "title": "Russian and East European Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/cegu/",
+        "title": "Environment, Geography, and Urbanization, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/comparativeliterature/",
+        "title": "Comparative Literature, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/astronomyastrophysics/",
+        "title": "Astrophysics, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/comparativehumandevelopment/",
+        "title": "Comparative Human Development, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/eastasianlanguagescivilizations/",
+        "title": "East Asian Languages and Civilizations, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/englishlanguageliterature/",
+        "title": "English Language and Literature, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/statistics/",
+        "title": "Statistics, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/biomedicalsciences/",
+        "title": "Master of Science in Biomedical Sciences, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/ccts/",
+        "title": "Committee on Clinical and Translational Science, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/committeeonsocialthought/",
+        "title": "The John U. Nef Committee on Social Thought, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/cognitivescience/",
+        "title": "Cognitive Science, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/latinamericanstudies/",
+        "title": "Latin American and Caribbean Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/lawlettersandsociety/",
+        "title": "Law, Letters, and Society, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/politicalscience/",
+        "title": "Political Science, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/committeeongeneticsgenomicsampsystemsbiology/",
+        "title": "Committee on Genetics, Genomics, and Systems Biology, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/departmentofbiochemistryandmolecularbiology/",
+        "title": "Graduate Program in Biochemistry and Molecular Biophysics, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/departmentofmathematics/financialmathematics/",
+        "title": "Master of Science Program in Financial Mathematics, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/departmentofslaviclanguagesandliteratures/",
+        "title": "Department of Slavic Languages and Literatures, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/theinterdisciplinaryscientisttrainingprogram/",
+        "title": "The Interdisciplinary Scientist Training Program, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/departmentofsouthasianlanguagesandcivilizations/",
+        "title": "Department of South Asian Languages and Civilizations, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://graduateannouncements.uchicago.edu/graduate/interdisciplinaryopportunitiescommitteeonafricanandafricanamericanstudies/",
+        "title": "Committee on African and African American Studies, Graduate Announcements 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/neareasternlanguagescivilizations/",
+        "title": "Middle Eastern Studies, College Catalog 2026-2027"
+      }
+    ],
+    "answers": [
+      {
+        "a": "ECON",
+        "tier": 10,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "HUMA",
+        "tier": 10,
+        "aliases": [],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "MATH",
+        "tier": 10,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "SOSC",
+        "tier": 10,
+        "aliases": [],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "BIOS",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "CHEM",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          1,
+          14
+        ]
+      },
+      {
+        "a": "CMSC",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "ENGL",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "HIST",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "PHIL",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "PHYS",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          1,
+          10
+        ]
+      },
+      {
+        "a": "PSYC",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "STAT",
+        "tier": 30,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "ANTH",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "ARTH",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "ARTV",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "ASTR",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          10,
+          18
+        ]
+      },
+      {
+        "a": "BUSN",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "CHIN",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          9,
+          12
+        ]
+      },
+      {
+        "a": "CMST",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "CRWR",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          3,
+          13
+        ]
+      },
+      {
+        "a": "DATA",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "ECMA",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "FNDL",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Fundamentals: Issues and Texts."
+      },
+      {
+        "a": "FREN",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "GEOS",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          1,
+          8
+        ]
+      },
+      {
+        "a": "GLST",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "GNSE",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "GRMN",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "JAPN",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "KORE",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "LATN",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "LING",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "LLSO",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Law, Letters, and Society."
+      },
+      {
+        "a": "MUSI",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "NSCI",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "PBPL",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "PHSC",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          1,
+          10
+        ]
+      },
+      {
+        "a": "PLSC",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Political Science. POLI is taken, by Polish."
+      },
+      {
+        "a": "SOCI",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "SPAN",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "TAPS",
+        "tier": 60,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "AMER",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "ARAB",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          2,
+          9
+        ]
+      },
+      {
+        "a": "ARCH",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "ASLG",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          6
+        ],
+        "note": "American Sign Language."
+      },
+      {
+        "a": "BCMB",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          1,
+          22
+        ]
+      },
+      {
+        "a": "BPRO",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "CAAM",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          14,
+          24
+        ],
+        "note": "Computational and Applied Mathematics."
+      },
+      {
+        "a": "CATA",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          3
+        ],
+        "note": "Catalan."
+      },
+      {
+        "a": "CEGU",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Environment, Geography, and Urbanization."
+      },
+      {
+        "a": "CHDV",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Comparative Human Development."
+      },
+      {
+        "a": "CHST",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "CLAS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "CLCV",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "CMLT",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "COGS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          3,
+          4
+        ]
+      },
+      {
+        "a": "DEMS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Democracy Studies."
+      },
+      {
+        "a": "EALC",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "EDSO",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "ENSC",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          1,
+          8
+        ]
+      },
+      {
+        "a": "ENST",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "FINM",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          4,
+          14
+        ]
+      },
+      {
+        "a": "GEOG",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          1,
+          8
+        ]
+      },
+      {
+        "a": "GREK",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          3,
+          17
+        ]
+      },
+      {
+        "a": "HEBR",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "HIND",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "HIPS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ],
+        "note": "History, Philosophy, and Social Studies of Science and Medicine."
+      },
+      {
+        "a": "HLTH",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "HMRT",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "INRE",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          2,
+          11
+        ]
+      },
+      {
+        "a": "ISLM",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "ITAL",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "JWSC",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "KNOW",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "LACS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "LAWS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "MACS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          4,
+          18
+        ],
+        "note": "Computational Social Science."
+      },
+      {
+        "a": "MADD",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Media Arts and Design."
+      },
+      {
+        "a": "MAPH",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "MAPS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "MDVL",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Medieval Studies."
+      },
+      {
+        "a": "MENG",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "MPCS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "NEHC",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "NORW",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          9
+        ],
+        "note": "Norwegian."
+      },
+      {
+        "a": "PERS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "POLI",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          7,
+          25
+        ],
+        "note": "It's Polish. Political science is PLSC."
+      },
+      {
+        "a": "PORT",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          8,
+          19
+        ]
+      },
+      {
+        "a": "PPHA",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "RDIN",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Race, Diaspora, and Indigeneity."
+      },
+      {
+        "a": "REES",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "RLST",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "RUSS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          7,
+          25
+        ]
+      },
+      {
+        "a": "SALC",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "SANS",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "SIGN",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "SSAD",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "TURK",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "WRIT",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "AANL",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "AASR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "AKKD",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ],
+        "note": "Akkadian."
+      },
+      {
+        "a": "ANCM",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "ARAM",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "ARKE",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          2
+        ],
+        "note": "Archaeology. ARCH went to Architectural Studies."
+      },
+      {
+        "a": "ARME",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "BANG",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "BASQ",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          3,
+          6
+        ],
+        "note": "Basque."
+      },
+      {
+        "a": "BCSN",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "BIBL",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "a": "BMSC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "BPHS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          23
+        ]
+      },
+      {
+        "a": "BSDG",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "BUSF",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          24
+        ]
+      },
+      {
+        "a": "CABI",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          16
+        ]
+      },
+      {
+        "a": "CAPP",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "CCCT",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "CCSG",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          8,
+          21
+        ],
+        "note": "Climate and Sustainable Growth."
+      },
+      {
+        "a": "CCTS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "CDIN",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "CHSS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "CMES",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "CPNS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          23
+        ]
+      },
+      {
+        "a": "CZEC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          7,
+          25
+        ]
+      },
+      {
+        "a": "DIGS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "DVBI",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          22
+        ]
+      },
+      {
+        "a": "DVPR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "ECEV",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          22
+        ]
+      },
+      {
+        "a": "EGPT",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ],
+        "note": "Egyptian."
+      },
+      {
+        "a": "EVOL",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "GEEZ",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ],
+        "note": "Ge'ez. The heading is there, but no courses right now."
+      },
+      {
+        "a": "GENE",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          22
+        ]
+      },
+      {
+        "a": "GISC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Geographic Information Science."
+      },
+      {
+        "a": "HCHR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "HGEN",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          22
+        ]
+      },
+      {
+        "a": "HIJD",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          9
+        ]
+      },
+      {
+        "a": "HREL",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "IMMU",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "IRHU",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          3
+        ],
+        "note": "Inquiry and Research in the Humanities."
+      },
+      {
+        "a": "ISTP",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          26
+        ]
+      },
+      {
+        "a": "JTAC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          9
+        ]
+      },
+      {
+        "a": "KAZK",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          5
+        ],
+        "note": "Kazakh."
+      },
+      {
+        "a": "KREY",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          19
+        ],
+        "note": "Kreyol."
+      },
+      {
+        "a": "MARA",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          5
+        ],
+        "note": "Marathi."
+      },
+      {
+        "a": "MEDC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16,
+          26
+        ]
+      },
+      {
+        "a": "MGCB",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          22
+        ]
+      },
+      {
+        "a": "MICR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          23
+        ]
+      },
+      {
+        "a": "MOGK",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          6,
+          7
+        ],
+        "note": "Modern Greek."
+      },
+      {
+        "a": "MOLM",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "MOMN",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "MPHY",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "MPMM",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "MSBI",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "MSPH",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "NCDV",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "NEAA",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "NELC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          11,
+          20
+        ]
+      },
+      {
+        "a": "NELG",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          6
+        ]
+      },
+      {
+        "a": "NEUR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "NPHP",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "NTSC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "NURB",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "ORGB",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "PARR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          3,
+          5
+        ]
+      },
+      {
+        "a": "PATH",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "PBHS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "PECO",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "PSMS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "PUBD",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "PUBT",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ],
+        "note": "Public Thinking."
+      },
+      {
+        "a": "QMSA",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "RAME",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          13
+        ]
+      },
+      {
+        "a": "REMS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "RENS",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "RETH",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          21
+        ]
+      },
+      {
+        "a": "RLIT",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "a": "RLLT",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "RLVC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "SCPD",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          1,
+          18
+        ],
+        "note": "Science Communication and Public Discourse."
+      },
+      {
+        "a": "SCTH",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Social Thought."
+      },
+      {
+        "a": "SLAV",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "SUMR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ],
+        "note": "Sumerian."
+      },
+      {
+        "a": "SWAH",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          6
+        ],
+        "note": "Swahili."
+      },
+      {
+        "a": "TAML",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "TBTN",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          5
+        ],
+        "note": "Tibetan."
+      },
+      {
+        "a": "THEO",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "TTIC",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "UGAR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          29
+        ],
+        "note": "Ugaritic."
+      },
+      {
+        "a": "UKRA",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "URDU",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "UZBK",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2,
+          5
+        ],
+        "note": "Uzbek."
+      },
+      {
+        "a": "YDDH",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          3
+        ],
+        "note": "Yiddish."
+      },
+      {
+        "a": "CRES",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          28
+        ],
+        "note": "Comparative Race and Ethnic Studies."
+      },
+      {
+        "a": "ELAM",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "EEUR",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "SOSL",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          25
+        ],
+        "note": "South Slavic."
+      },
+      {
+        "a": "MALA",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          27
+        ]
+      },
+      {
+        "a": "TLGU",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          27
+        ],
+        "note": "Telugu."
+      },
+      {
+        "a": "PANJ",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          27
+        ],
+        "note": "Panjabi."
+      },
+      {
+        "a": "PALI",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          27
+        ]
+      }
+    ],
+    "exact": true
+  },
+  {
+    "id": "academics-ap-credit",
+    "category": "academics",
+    "prompt": "Name an AP exam UChicago gives you something for.",
+    "hint": "Credit, placement or the language requirement.",
+    "rule": "Accept only exams in the AP Credit Table of the 2026-27 College Catalog. Micro and Macro count as one answer, and so do US and Comparative Government, because the table combines them. Calculus AB and BC, the two English exams and the two Physics C exams are also paired, so that a short answer like calc or physics is never ambiguous. Reject the exams the catalog says earn nothing: Computer Science A, Computer Science Principles, Human Geography, Physics 1, Physics 2, Precalculus, Psychology, Research and Seminar.",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/apibalevelexams/",
+        "title": "AP, IB, and A-Level Exams, College Catalog 2026-2027"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Calculus (AB or BC)",
+        "tier": 10,
+        "aliases": [
+          "calculus",
+          "calc",
+          "ap calc",
+          "ap calculus",
+          "calculus ab",
+          "calculus bc",
+          "calc ab",
+          "calc bc",
+          "ab calc",
+          "bc calc",
+          "ap calc ab",
+          "ap calc bc"
+        ],
+        "src": [
+          0
+        ],
+        "note": "BC needs a 4. AB needs a 5."
+      },
+      {
+        "a": "Chemistry",
+        "tier": 10,
+        "aliases": [
+          "chem",
+          "ap chem"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Biology",
+        "tier": 10,
+        "aliases": [
+          "bio",
+          "ap bio"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A 4 is enough here too."
+      },
+      {
+        "a": "United States History",
+        "tier": 30,
+        "aliases": [
+          "apush",
+          "us history",
+          "american history",
+          "ush"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Statistics",
+        "tier": 30,
+        "aliases": [
+          "stats",
+          "ap stats",
+          "stat"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "English (Language or Literature)",
+        "tier": 30,
+        "aliases": [
+          "english",
+          "ap english",
+          "english lit",
+          "english literature",
+          "ap lit",
+          "lit",
+          "english lang",
+          "english language",
+          "ap lang",
+          "lang"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Either exam gets a general elective credit with a 5."
+      },
+      {
+        "a": "Economics (Micro and Macro)",
+        "tier": 30,
+        "aliases": [
+          "econ",
+          "economics",
+          "micro",
+          "macro",
+          "microeconomics",
+          "macroeconomics",
+          "ap econ",
+          "ap micro",
+          "ap macro"
+        ],
+        "src": [
+          0
+        ],
+        "note": "You need a 5 on both Micro and Macro. Together they count as one course."
+      },
+      {
+        "a": "Physics C (Mechanics or E&M)",
+        "tier": 30,
+        "aliases": [
+          "physics",
+          "physics c",
+          "ap physics",
+          "ap physics c",
+          "physics c mechanics",
+          "physics c mech",
+          "mechanics",
+          "mech",
+          "physics c electricity and magnetism",
+          "physics c e and m",
+          "electricity and magnetism",
+          "e and m",
+          "em"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Only the calculus-based ones. Physics 1 and 2 get you nothing."
+      },
+      {
+        "a": "Spanish Language and Culture",
+        "tier": 30,
+        "aliases": [
+          "spanish",
+          "ap spanish",
+          "spanish lang",
+          "spanish language"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A 5 takes care of the language requirement."
+      },
+      {
+        "a": "European History",
+        "tier": 60,
+        "aliases": [
+          "euro",
+          "ap euro",
+          "apeh",
+          "european hist"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "World History: Modern",
+        "tier": 60,
+        "aliases": [
+          "world",
+          "ap world",
+          "world history",
+          "apwh"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Government and Politics (US and Comparative)",
+        "tier": 60,
+        "aliases": [
+          "gov",
+          "ap gov",
+          "us gov",
+          "us government",
+          "comparative government",
+          "comparative gov",
+          "comp gov",
+          "government",
+          "us government and politics",
+          "apgov"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Only as a pair: a 5 on US and a 5 on Comparative."
+      },
+      {
+        "a": "Environmental Science",
+        "tier": 60,
+        "aliases": [
+          "apes",
+          "enviro",
+          "environmental sci",
+          "ap environmental",
+          "env sci"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "French Language and Culture",
+        "tier": 60,
+        "aliases": [
+          "french",
+          "ap french",
+          "french language"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chinese Language and Culture",
+        "tier": 60,
+        "aliases": [
+          "chinese",
+          "mandarin",
+          "ap chinese",
+          "chinese language"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Latin",
+        "tier": 60,
+        "aliases": [
+          "ap latin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Art History",
+        "tier": 60,
+        "aliases": [
+          "arth",
+          "ap art history",
+          "apah"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Music Theory",
+        "tier": 60,
+        "aliases": [
+          "music",
+          "ap music theory",
+          "music theory ap"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Spanish Literature and Culture",
+        "tier": 85,
+        "aliases": [
+          "spanish lit",
+          "ap spanish lit",
+          "spanish literature"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "German Language and Culture",
+        "tier": 85,
+        "aliases": [
+          "german",
+          "ap german",
+          "german language"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Japanese Language and Culture",
+        "tier": 85,
+        "aliases": [
+          "japanese",
+          "ap japanese",
+          "japanese language"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "African American Studies",
+        "tier": 85,
+        "aliases": [
+          "apaas",
+          "african american",
+          "aaas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Drawing",
+        "tier": 85,
+        "aliases": [
+          "ap drawing",
+          "studio art",
+          "ap art",
+          "studio art drawing"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Italian Language and Culture",
+        "tier": 100,
+        "aliases": [
+          "italian",
+          "ap italian",
+          "italian language"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "2-D Art and Design",
+        "tier": 100,
+        "aliases": [
+          "2d art",
+          "2d design",
+          "2d art and design",
+          "2d"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "3-D Art and Design",
+        "tier": 100,
+        "aliases": [
+          "3d art",
+          "3d design",
+          "3d art and design",
+          "3d"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academics-degree",
+    "category": "academics",
+    "prompt": "Name a degree UChicago hands out.",
+    "hint": "Initials are fine.",
+    "rule": "Accept any degree on the University Registrar's Degrees Offered list, plus the Master of Engineering that Pritzker Molecular Engineering offers. Old Latin-order initials (AB, SB, AM, SM) count as the modern degree. Reject majors, minors, certificates, honorary degrees and degrees UChicago does not give, such as EdD, DDS or MSW (Crown's social work master's is an MA).",
+    "checked": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://registrar.uchicago.edu/records/transcripts/transcript-key/degrees-offered/",
+        "title": "Degrees Offered, Office of the University Registrar"
+      },
+      {
+        "url": "https://pme.uchicago.edu/academics/masters-program/curriculum",
+        "title": "Master of Engineering Curriculum, Pritzker School of Molecular Engineering"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Bachelor of Arts",
+        "tier": 10,
+        "aliases": [
+          "ba",
+          "ab",
+          "bachelors",
+          "b a"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bachelor of Science",
+        "tier": 10,
+        "aliases": [
+          "bs",
+          "sb",
+          "b s",
+          "bsc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doctor of Philosophy",
+        "tier": 10,
+        "aliases": [
+          "phd",
+          "ph d",
+          "doctorate"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doctor of Law (JD)",
+        "tier": 30,
+        "aliases": [
+          "jd",
+          "law degree",
+          "j d",
+          "juris doctor",
+          "doctor of law"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doctor of Medicine",
+        "tier": 30,
+        "aliases": [
+          "md",
+          "medical degree",
+          "m d"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Business Administration",
+        "tier": 30,
+        "aliases": [
+          "mba",
+          "booth mba",
+          "m b a",
+          "emba",
+          "executive mba"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Arts",
+        "tier": 30,
+        "aliases": [
+          "ma",
+          "am",
+          "masters",
+          "m a",
+          "mapss",
+          "maph",
+          "ma in social work"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Science",
+        "tier": 30,
+        "aliases": [
+          "ms",
+          "sm",
+          "msc",
+          "m s",
+          "mscapp",
+          "mpcs",
+          "masters in cs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Public Policy",
+        "tier": 60,
+        "aliases": [
+          "mpp",
+          "m p p",
+          "public policy masters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Laws",
+        "tier": 60,
+        "aliases": [
+          "llm",
+          "ll m"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Fine Arts",
+        "tier": 60,
+        "aliases": [
+          "mfa",
+          "m f a"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Divinity",
+        "tier": 60,
+        "aliases": [
+          "mdiv",
+          "m div"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Engineering",
+        "tier": 60,
+        "aliases": [
+          "meng",
+          "m eng",
+          "engineering masters",
+          "masters in engineering"
+        ],
+        "src": [
+          1
+        ],
+        "note": "From Pritzker Molecular Engineering. Students pick from three ways to finish it."
+      },
+      {
+        "a": "Master of Public Health",
+        "tier": 85,
+        "aliases": [
+          "mph",
+          "public health masters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master in Finance",
+        "tier": 85,
+        "aliases": [
+          "mfin",
+          "master of finance",
+          "finance masters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Liberal Arts",
+        "tier": 85,
+        "aliases": [
+          "mla",
+          "liberal arts masters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master in Management",
+        "tier": 85,
+        "aliases": [
+          "mm",
+          "mim",
+          "master of management"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Arts in Teaching",
+        "tier": 85,
+        "aliases": [
+          "mat",
+          "teaching degree"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "International Master of Business Administration",
+        "tier": 85,
+        "aliases": [
+          "imba",
+          "international mba"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doctor of Jurisprudence",
+        "tier": 100,
+        "aliases": [
+          "jsd",
+          "sjd",
+          "doctor of juridical science"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Legal Studies",
+        "tier": 100,
+        "aliases": [
+          "mls",
+          "legal studies masters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Master of Comparative Law",
+        "tier": 100,
+        "aliases": [
+          "mcompl",
+          "mcl"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doctor of Comparative Law",
+        "tier": 100,
+        "aliases": [
+          "dcompl",
+          "dcl"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
+  }
+]
