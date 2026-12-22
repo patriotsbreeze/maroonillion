@@ -23,9 +23,11 @@ goes back to the public view. Preview runs have their own board and never touch 
 
 ## Putting it online
 Keys go in Vercel's settings or a local `.env.local`, never in this repo.
-1. Supabase: create a project, run `supabase/schema.sql` in the SQL editor, copy the project URL (with https://) and
-   the Secret key (`sb_secret_...`, Settings, API Keys).
-2. Vercel: import the repo, set the variables from `.env.example`. Never set `ALLOW_LOCAL` there.
+1. Vercel: import the repo and set `GAME_SECRET` (see `.env.example`). The game works from here, just without a board.
+   Never set `ALLOW_LOCAL` there. Every push to `main` goes live.
+2. The board: `scripts/leaderboard.sh <supabase org id>` creates the Supabase project, loads `supabase/schema.sql`, gives
+   Vercel the keys and saves your early access link in `.data/preview-link.txt`. It never prints a key. By hand: run the
+   schema in the SQL editor, then set the other variables from `.env.example` and redeploy.
 3. Vercel Firewall: add a loose rate limit on `/api/start`, about 60 per 10 minutes for each address. Campus Wi-Fi shares
    addresses, so do not go lower.
 4. Open `/preview?key=...` on the live site, play a run, then open Board and check that your name is on it. If it is not,
