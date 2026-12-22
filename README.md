@@ -1,45 +1,92 @@
-# Maroonillion
+<div align="center">
 
-A daily UChicago trivia game in the Krillion format. Seven prompts, 25 seconds each, and the obvious
-answer is the worst one. Unlocks by itself at midnight Chicago time on Tuesday, January 5, 2027.
+<a href="https://maroonillion.vercel.app"><img src="docs/img/hero.webp" width="100%" alt="A small phoenix with a lantern walks across the UChicago campus at 6 a.m., from Cobb Gate to the Point, as the sun comes up over the lake"></a>
 
-    npm install
-    npm run dev          # http://localhost:3177
-    npm test             # rules: dates, matching, schedule, store
-    npm run content:check
-    node scripts/play.mjs   # plays a whole run in Chrome against the dev server
+### The daily UChicago trivia game where the obvious answer is the worst one.
 
-Before launch, visitors see a countdown and a 3 question warm-up. To play early, open
-`/preview?key=dev` on your machine, or `/preview?key=<PREVIEW_KEY>` on the live site. `/preview?off=1`
-goes back to the public view. Preview runs have their own board and never touch real scores.
+Seven questions a day. 25 seconds each. Doors open at midnight on January 5, 2027.
 
-## How it works
-- `content/verified/*.json`: the prompts and answers, with sources. Read `docs/CONTENT.md` before editing.
-  Day 1 asks the first prompt in each file, day 2 the second, and so on, so reorder a file to plan a day.
-- Answers never reach the browser before you answer. `src/lib/game.ts` judges on the server and keeps the clock.
-- A run travels as a signed token, so the game still works if the database is down. Supabase holds
-  the board, House Cup, "x% said this", and guesses that players say should have counted (`reports` table).
-- Stats, streaks, name, house and an unfinished run are saved in the player's browser.
-- `src/themes/`: the versions. `DEFAULT_THEME` in `src/themes/index.ts` is what the public sees (Kuvia).
-  The others stay reachable at `/?v=descent`, `/?v=elevator` and `/?v=quad`, but only preview visitors get buttons for them.
-  `docs/ART.md` is the art brief, and `/studio?v=descent&pos=400&phase=reveal&tier=100` freezes any moment.
+**[Play the warm-up](https://maroonillion.vercel.app)**
 
-## Putting it online
-Keys go in Vercel's settings or a local `.env.local`, never in this repo.
-1. Supabase: create a project, run `supabase/schema.sql` in the SQL editor, copy the project URL (with https://) and
-   the Secret key (`sb_secret_...`, Settings, API Keys).
-2. Vercel: import the repo, set the variables from `.env.example`. Never set `ALLOW_LOCAL` there.
-3. Vercel Firewall: add a loose rate limit on `/api/start`, about 60 per 10 minutes for each address. Campus Wi-Fi shares
-   addresses, so do not go lower.
-4. Open `/preview?key=...` on the live site, play a run, then open Board and check that your name is on it. If it is not,
-   the database is not connected.
-5. On January 4 check that Supabase has not paused the project (free ones can pause after a quiet week), recheck the food
-   prompts, and repeat step 4.
+</div>
 
-Take a rude name off the board: `update runs set name = null, house = null where day = 1 and name = '...';`
-Read what players say should have counted: `select * from reports order by n desc;`
+<br>
 
-Rehearse launch night: `npm run build`, then
-`ALLOW_LOCAL=1 GAME_SECRET=x FAKE_NOW=2027-01-05T05:59:30Z npm start`.
+## Same question, two answers
 
-Not affiliated with the University of Chicago or Krillion.
+<table>
+<tr>
+<td width="33%"><img src="docs/img/round-ask.png" alt="The question on a phone: Name an L line. The player is typing yellow line"></td>
+<td width="33%"><img src="docs/img/round-obvious.png" alt="Red Line scores 10 points"></td>
+<td width="33%"><img src="docs/img/round-rare.png" alt="Yellow Line scores 100 points, and a phoenix flies across the sky"></td>
+</tr>
+<tr>
+<td align="center">You get a question.</td>
+<td align="center">Say what everyone says: <b>10</b>.</td>
+<td align="center">Say what hardly anyone says: <b>100</b>.</td>
+</tr>
+</table>
+
+Your points are your walk across campus. Score 0 and Ash never leaves Cobb Gate. Score 700 and you see the sunrise.
+
+| | Points | | For "Name an L line" |
+|:-:|:-:|---|---|
+| 🔥 | **100** | One in a Maroonillion | Yellow |
+| 🟥 | **85** | Deep Stacks | Pink, Purple |
+| 🟧 | **60** | Upper Level | Brown, Orange |
+| 🟨 | **30** | Elective | Green, Blue |
+| ⬜ | **10** | Core Requirement | Red |
+| ⬛ | **0** | Overdue | You froze |
+
+Wrong guesses only cost you time. Afterwards you get something to send the group chat:
+
+```
+Maroonillion #1
+⬜🟧🔥🟨🟥⬛🟧 345/700
+At: Harper
+```
+
+## Four ways to get there
+
+Kuvia is the main one. The others are the same game with different scenery.
+
+<table>
+<tr>
+<td width="50%"><a href="https://maroonillion.vercel.app"><img src="docs/img/kuvia.webp" alt="Ash walks past snowy campus buildings as the sky gets lighter"></a><br><b>Kuvia</b><br>It is 6 a.m. in January. Walk to the Point before the sun comes up.</td>
+<td width="50%"><a href="https://maroonillion.vercel.app/?v=descent"><img src="docs/img/descent.webp" alt="A book cart is lowered under the Regenstein Library, down to the first nuclear reactor"></a><br><b>Descent</b><br>Ride a book cart down from the Reg to Chicago Pile-1.</td>
+</tr>
+<tr>
+<td><a href="https://maroonillion.vercel.app/?v=elevator"><img src="docs/img/elevator.webp" alt="Elevator doors open on a new floor each time, with a squirrel waiting next to Ash"></a><br><b>Elevator</b><br>The Reg elevator has more buttons than it should.</td>
+<td><a href="https://maroonillion.vercel.app/?v=quad"><img src="docs/img/quad.webp" alt="A top-down map of campus in autumn, from Cobb Gate to the lake"></a><br><b>Overworld</b><br>Campus as an old handheld game. Do not cut across the grass.</td>
+</tr>
+</table>
+
+## What happens when you guess
+
+<img src="docs/img/guess.png" alt="You type a guess, the server checks it against the answers it keeps in the vault, and your points go to the board">
+
+- **Typos are fine.** "regenstien" counts as the Reg. If it is not sure, it asks "Did you mean". It will never mix up the 171 and the 172.
+- **Reloading does not buy time.** The clock runs on the server.
+- **Everyone gets the same seven**, one from each of these: campus, academics, lore, people, Hyde Park, Chicago, and a wildcard.
+- **Your house can win.** Three people from one house put it on the House Cup. The best average takes it.
+
+## The answers
+
+There are 73 questions and 5,244 answers, and every question lists the sources we checked it against. Think we missed one? Tap "Should have counted?" after the question and it goes on a list for us to check.
+
+> **Spoilers:** all of the answers are in [`content/`](content). Nobody will stop you from reading them. The squirrel will know.
+
+## Run it yourself
+
+```
+npm install
+npm run dev
+```
+
+Then open [localhost:3177/preview?key=dev](http://localhost:3177/preview?key=dev). The rest is in [docs/SETUP.md](docs/SETUP.md).
+
+Built with Next.js, Supabase, and a canvas about 270 pixels tall. All of the art is drawn in code.
+
+<br>
+
+<div align="center"><sub>An unofficial student project in the Krillion format. Not affiliated with the University of Chicago or Krillion.</sub></div>
