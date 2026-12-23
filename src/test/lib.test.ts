@@ -4,7 +4,8 @@ import { cleanName } from "@/lib/names";
 import { CATEGORIES } from "@/lib/rules";
 import { change, load, stats, type Save, type SavedDay } from "@/lib/save";
 import { promptsForDay } from "@/lib/schedule";
-import { FileStore } from "@/lib/store";
+import { DynamoStore } from "@/lib/dynamo";
+import { FileStore, type Store } from "@/lib/store";
 import { addDays, chicagoDay, chicagoMidnight, dayFromNumber, dayNumber, LAUNCH_AT, nextMidnight } from "@/lib/time";
 
 describe("time", () => {
@@ -94,18 +95,56 @@ describe("names", () => {
   });
 });
 
-describe("store", () => {
+// Also runs against a real table: TEST_TABLE=<name> npm test
+const stores: [string, () => Store][] = [["file", () => new FileStore(null)]];
+if (process.env.TEST_TABLE) stores.push(["table", () => new DynamoStore(process.env.TEST_TABLE!)]);
+describe.each(stores)("%s store", (_, make) => {
+  const day = 1e6 + Math.floor(Math.random() * 1e9), q = `q${day}`, me = { id: "r1", day, player: "p1" };
+  const play = async (s: Store, n: number, points: number, name: string | null, house: string | null, at = 5000) => {
+    const r = { id: `x${n}`, day, player: `x${n}` };
+    await s.openRun(r); await s.startPick(r, 0, q, 1000); await s.lockPick(r, 0, points > 50 ? "rare" : "x", points, 2000); return s.finish(r, name, house, at);
+  };
+  const s = make();
   it("keeps the first start, the first answer and one run a day", async () => {
-    const s = new FileStore(null);
-    const a = await s.openRun("r1", 1, "p1"), b = await s.openRun("r2", 1, "p1");
+    const a = await s.openRun(me), b = await s.openRun({ ...me, id: "r2" });
     expect(b.run.id).toBe(a.run.id);
-    expect(await s.startPick("r1", 0, "q", 1000)).toBe(1000);
-    expect(await s.startPick("r1", 0, "q", 9000)).toBe(1000);
-    expect(await s.lockPick("r1", 0, "x", 10, 2000)).toEqual({ answer: "x", points: 10 });
-    expect(await s.lockPick("r1", 0, "y", 100, 3000)).toEqual({ answer: "x", points: 10 });
-    expect(await s.finish("r1", "Ash", "House", 4000)).toBe(10);
-    await s.finish("r1", "Rude", null, 5000);
-    expect((await s.board(1)).top).toEqual([{ name: "Ash", house: "House", score: 10 }]);
+    expect(await s.startPick(me, 0, q, 1000)).toBe(1000);
+    expect(await s.startPick(me, 0, q, 9000)).toBe(1000);
+    expect(await s.lockPick(me, 0, "x", 10, 2000)).toEqual({ answer: "x", points: 10 });
+    expect(await s.lockPick(me, 0, "y", 100, 3000)).toEqual({ answer: "x", points: 10 });
+    await s.startPick(me, 1, `${q}b`, 3000);
+    expect(await s.lockPick(me, 1, null, 0, 4000)).toEqual({ answer: null, points: 0 });
+    expect((await s.openRun(me)).picks.map((p) => [p.idx, p.answer, p.points, !!p.answered_at])).toEqual([[0, "x", 10, true], [1, null, 0, true]]);
+    expect(await s.finish(me, "Ash", "House", 4000)).toBe(10);
+    await s.finish(me, "Rude", null, 5000);
+    expect((await s.board(day)).top).toEqual([{ name: "Ash", house: "House", score: 10 }]);
+    expect((await s.openRun(me)).run).toMatchObject({ score: 10, finished_at: new Date(4000).toISOString() });
+  });
+  it("refuses an answer to a prompt that was never shown", async () => {
+    await expect(s.lockPick({ id: "ghost", day, player: "ghost" }, 0, "x", 10, 1)).rejects.toThrow();
+    await expect(s.finish({ id: "ghost", day, player: "ghost" }, null, null, 1)).rejects.toThrow();
+  });
+  it("ranks, tallies and averages houses", async () => {
+    await Promise.all([play(s, 1, 100, "B", "Snell", 7000), play(s, 2, 100, "A", "Snell", 6000), play(s, 3, 30, null, "Snell"), play(s, 4, 60, "C", "House")]);
+    const b = await s.board(day);
+    expect(b.top.map((t) => t.name)).toEqual(["A", "B", "C", "Ash"]);
+    expect(b.players).toBe(5);
+    expect(b.houses).toEqual([{ house: "Snell", players: 3, average: 76.7 }]);
+    expect(await s.rank(day, 60)).toEqual({ above: 2, players: 5 });
+    expect(await s.tally(q)).toEqual({ x: 2, rare: 3 });
+    expect(await s.tally(`${q}b`)).toEqual({ "": 1 });
+  });
+  it("counts a double click and two tabs once", async () => {
+    const r = { id: "d", day: day + 1, player: "d" };
+    expect(new Set((await Promise.all([r, { ...r, id: "e" }, { ...r, id: "f" }].map((x) => s.openRun(x)))).map((x) => x.run.id)).size).toBe(1);
+    const mine = { ...r, id: (await s.openRun(r)).run.id };
+    expect(new Set(await Promise.all([1, 2, 3].map((t) => s.startPick(mine, 0, `${q}d`, t)))).size).toBe(1);
+    const got = await Promise.all(["a", "b", "c"].map((x, i) => s.lockPick(mine, 0, x, 10 * i, 9)));
+    expect(new Set(got.map((g) => g.answer)).size).toBe(1);
+    await Promise.all([1, 2, 3].map(() => s.finish(mine, "D", null, 9)));
+    expect(await s.board(day + 1)).toMatchObject({ players: 1, top: [{ name: "D", score: got[0].points }] });
+    expect(Object.values(await s.tally(`${q}d`))).toEqual([1]);
+    await s.report(q, "maybe"); await s.report(q, "maybe");
   });
 });
 

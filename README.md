@@ -85,7 +85,7 @@ npm run dev
 
 Then open [localhost:3177/preview?key=dev](http://localhost:3177/preview?key=dev). The rest is in [docs/SETUP.md](docs/SETUP.md).
 
-Built with Next.js, Supabase, and a canvas about 270 pixels tall. All of the art is drawn in code.
+Built with Next.js, one DynamoDB table, and a canvas about 270 pixels tall. All of the art is drawn in code.
 
 <br>
 

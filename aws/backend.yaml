@@ -1,0 +1,48 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Maroonillion. One table for the leaderboard, and a role that only the live Vercel site can use.
+Parameters:
+  Team: { Type: String, Description: Vercel team slug }
+  Project: { Type: String, Default: maroonillion, Description: Vercel project name }
+Resources:
+  Table:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      TableName: maroonillion
+      BillingMode: PAY_PER_REQUEST
+      # A ceiling on spending. Past it the board goes quiet for a moment and the game keeps going.
+      OnDemandThroughput: { MaxReadRequestUnits: 500, MaxWriteRequestUnits: 150 }
+      DeletionProtectionEnabled: true
+      PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
+      AttributeDefinitions:
+        - { AttributeName: pk, AttributeType: S }
+        - { AttributeName: sk, AttributeType: S }
+      KeySchema:
+        - { AttributeName: pk, KeyType: HASH }
+        - { AttributeName: sk, KeyType: RANGE }
+  Vercel:
+    Type: AWS::IAM::OIDCProvider
+    Properties:
+      Url: !Sub https://oidc.vercel.com/${Team}
+      ClientIdList: [!Sub "https://vercel.com/${Team}"]
+  Site:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: The live Maroonillion site on Vercel
+      AssumeRolePolicyDocument:
+        Fn::Sub: |
+          { "Version": "2012-10-17", "Statement": [{
+            "Effect": "Allow", "Action": "sts:AssumeRoleWithWebIdentity",
+            "Principal": { "Federated": "${Vercel.Arn}" },
+            "Condition": { "StringEquals": {
+              "oidc.vercel.com/${Team}:aud": "https://vercel.com/${Team}",
+              "oidc.vercel.com/${Team}:sub": "owner:${Team}:project:${Project}:environment:production" } } }] }
+      Policies:
+        - PolicyName: table
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - { Effect: Allow, Action: ["dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:UpdateItem", "dynamodb:Query"], Resource: !GetAtt Table.Arn }
+Outputs:
+  RoleArn: { Value: !GetAtt Site.Arn }

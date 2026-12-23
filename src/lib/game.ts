@@ -19,6 +19,7 @@ const PREVIEW = 100000; // Preview runs sit on their own board, away from real p
 
 const promptsFor = (r: Pick<Run, "mode" | "day">) => (r.mode === "warmup" ? warmupPrompts : promptsOn(r.day));
 const boardDay = (r: Run) => (r.pre ? r.day + PREVIEW : r.day);
+const runKey = (r: Run) => ({ id: r.id, day: boardDay(r), player: r.player });
 const tallyKey = (r: Run, p: Prompt) => (r.pre ? `preview:${p.id}` : p.id);
 
 export function status(preview: boolean) {
@@ -38,7 +39,7 @@ export async function start(body: Record<string, unknown>, preview: boolean) {
 
   const run: Run = { id: randomUUID(), mode, day, player, i: 0, s: null, p: [], ...(st.preview ? { pre: true } : {}) };
   if (mode === "daily") {
-    const saved = await soft((s) => s.openRun(run.id, boardDay(run), player), null);
+    const saved = await soft((s) => s.openRun(runKey(run)), null);
     if (saved) {
       run.id = saved.run.id;
       // Stop at the first gap, so that a lost write cannot pair answers with the wrong prompts.
@@ -64,7 +65,7 @@ export async function ask(body: Record<string, unknown>) {
   const { run, prompts, prompt } = need(body);
   const t = now();
   let began = run.s ?? t;
-  if (run.mode === "daily") began = await soft((s) => s.startPick(run.id, run.i, tallyKey(run, prompt), t), began);
+  if (run.mode === "daily") began = await soft((s) => s.startPick(runKey(run), run.i, tallyKey(run, prompt), t), began);
   const sent = now();
   if (began === t) began = sent; // this call started the clock, so the wait for the database is not the player's time
   run.s = began;
@@ -103,7 +104,7 @@ export async function answer(body: Record<string, unknown>) {
     found = prompt.answers[m.index];
   }
   if (run.mode === "daily") {
-    const kept = await soft((s) => s.lockPick(run.id, run.i, found?.a ?? null, found?.tier ?? 0, t), null);
+    const kept = await soft((s) => s.lockPick(runKey(run), run.i, found?.a ?? null, found?.tier ?? 0, t), null);
     if (kept) found = prompt.answers.find((x) => x.a === kept.answer) ?? null;
   }
   const view = await reveal(run, prompt, found);
@@ -136,15 +137,15 @@ export async function finish(body: Record<string, unknown>) {
   if (run.mode === "daily" && inTime) {
     const house = HOUSES.some((h) => h.name === body.house) || body.house === "Off campus" ? String(body.house) : null;
     await soft(async (s) => {
-      const saved = await s.openRun(run.id, boardDay(run), run.player), prompts = promptsFor(run);
+      const saved = await s.openRun(runKey(run)), prompts = promptsFor(run);
       if (saved.run.id !== run.id || saved.run.finished_at) return;
       // Fill in any answer whose write was lost, so that the board shows the score the player saw.
       const have = new Set(saved.picks.filter((p) => p.answered_at).map((p) => p.idx));
       await Promise.all(run.p.map(async (p, i) => {
         if (have.has(i)) return;
-        await s.startPick(run.id, i, tallyKey(run, prompts[i]), now()); await s.lockPick(run.id, i, p.a, p.pts, now());
+        await s.startPick(runKey(run), i, tallyKey(run, prompts[i]), now()); await s.lockPick(runKey(run), i, p.a, p.pts, now());
       }));
-      await s.finish(run.id, cleanName(body.name), house, now());
+      await s.finish(runKey(run), cleanName(body.name), house, now());
     }, undefined, 5000);
   }
   return recap(run);
