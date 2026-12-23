@@ -1,4 +1,4 @@
-// Plays the real API and the real page against a running server. node scripts/play.mjs [base] [version]
+// Plays the real API and the real page against a running server. [KEY=<PREVIEW_KEY>] node scripts/play.mjs [base] [version] [desktop|phone]
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 const base = process.argv[2] ?? "http://localhost:3177", v = process.argv[3] ?? "kuvia", size = process.argv[4] ?? "desktop";
@@ -10,7 +10,7 @@ ctx.setDefaultTimeout(8000); const page = await ctx.newPage(), errors = [];
 page.on("pageerror", (e) => errors.push(e.message)); page.on("console", (m) => m.type() === "error" && !/40\d/.test(m.text()) && errors.push(m.text()));
 const seen = []; page.on("response", async (r) => { if (r.url().includes("/api/")) seen.push(await r.text().catch(() => "")); });
 
-await page.goto(`${base}/preview?key=dev&v=${v}`); await page.waitForSelector(".go");
+await page.goto(`${base}/preview?key=${process.env.KEY ?? "dev"}&v=${v}`); await page.waitForSelector(".go");
 const name = `T${Date.now() % 1e6}`;
 await page.fill(".who input", name); await page.selectOption(".who select", { index: 2 });
 await page.click(".go");

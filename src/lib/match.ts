@@ -33,11 +33,19 @@ const GENERIC = new Set("a an and at in of on the to university chicago uchicago
 const core = (s: string) => s.split(" ").filter((w) => !GENERIC.has(w));
 const within = (small: string[], big: string[]) => small.length > 0 && small.every((w) => big.includes(w));
 
+/** Cleaned-up names for each answer list, worked out once. The longest list has thousands of people. */
+const cleaned = new WeakMap<Matchable[], string[][]>();
+const keysOf = (answers: Matchable[]) => {
+  let keys = cleaned.get(answers);
+  if (!keys) cleaned.set(answers, keys = answers.map((x) => [x.a, ...(x.aliases ?? [])].map(norm)));
+  return keys;
+};
+
 export function match(guess: string, answers: Matchable[], exact = false): Match {
   const g = norm(guess);
   if (!g) return { kind: "miss" };
   const gs = squash(g);
-  const keys = answers.map((x) => [x.a, ...(x.aliases ?? [])].map(norm));
+  const keys = keysOf(answers);
 
   let i = keys.findIndex((ks) => ks.includes(g));
   if (i < 0) i = keys.findIndex((ks) => ks.some((k) => squash(k) === gs));
