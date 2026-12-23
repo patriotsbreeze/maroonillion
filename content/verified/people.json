@@ -76597,6 +76597,82 @@
    {
     "url": "https://classes.cs.uchicago.edu/archive/2015/winter/12200-1/new.collegecatalog.uchicago.edu/thecollege/archives/catalog0910/pdf_10/SOSC.pdf",
     "title": "College catalog 2009-10, Social Sciences"
+   },
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/documents/SSCD/SOSC%20info%20sheet-171-Religion.pdf",
+    "title": "Religion: Cosmos, Conscience, and Community, SOSC 171-172-173 info sheet (UChicago College)"
+   },
+   {
+    "url": "https://people.ucsc.edu/~abestone/courses/uchicago/11501_2004/node2.html",
+    "title": "Philosophical Perspectives (Hum 115), Autumn 2004 syllabus, Abe Stone"
+   },
+   {
+    "url": "https://people.ucsc.edu/~abestone/courses/uchicago/11601_2004/node2.html",
+    "title": "Philosophical Perspectives (Hum 116), Winter 2004 syllabus, Abe Stone"
+   },
+   {
+    "url": "https://humanities-web.s3.us-east-2.amazonaws.com/college-prod/s3fs-public/documents/humanities-core-courses/PP%20WN.pdf",
+    "title": "Philosophical Perspectives winter syllabus (UChicago College)"
+   },
+   {
+    "url": "https://humanities-web.s3.us-east-2.amazonaws.com/college-prod/s3fs-public/documents/humanities-core-courses/HBC%20WN.pdf",
+    "title": "Human Being and Citizen winter syllabus (UChicago College)"
+   },
+   {
+    "url": "https://humanities-web.s3.us-east-2.amazonaws.com/college-prod/s3fs-public/2021-08/sosc%2014300.pdf",
+    "title": "Mind III, SOSC 14300 syllabus (UChicago College)"
+   },
+   {
+    "url": "https://lauren-perez-23x5.squarespace.com/s/SOSC-13100-Syllabus-2017.pdf",
+    "title": "Social Science Inquiry I, SOSC 13100, 2017 syllabus, Lauren Perez"
+   },
+   {
+    "url": "https://home.uchicago.edu/~johnlucy/coursematerials/CH121-13-syl.pdf",
+    "title": "Self, Culture, and Society I, SOSC 12100, 2013 syllabus, John Lucy"
+   },
+   {
+    "url": "http://home.uchicago.edu/~jlmartin/Self,%20Culture%20and%20Society%20Syllabus%20Autumn%202009.pdf",
+    "title": "Self, Culture and Society, Autumn 2009 syllabus, John Levi Martin"
+   },
+   {
+    "url": "https://www.chloeahmann.com/teaching",
+    "title": "Teaching page, Chloe Ahmann"
+   },
+   {
+    "url": "https://maddyelfenbein.wordpress.com/wp-content/uploads/2015/12/elfenbein-cspt-winter-2016-syllabus1.pdf",
+    "title": "Classics of Social and Political Thought II, Winter 2016 syllabus, Maddy Elfenbein"
+   },
+   {
+    "url": "https://www.joshuacraze.com/s/Spring-2015-Syllabus.pdf",
+    "title": "Power, Identity and Resistance III, Spring 2015 syllabus, Joshua Craze"
+   },
+   {
+    "url": "https://www.joshuacraze.com/s/Spring-2016-Syllabus.pdf",
+    "title": "Power, Identity and Resistance III, Spring 2016 syllabus, Joshua Craze"
+   },
+   {
+    "url": "https://humanities-web.s3.us-east-2.amazonaws.com/college-prod/s3fs-public/documents/John's%20White%20Papers/Boyer_Cosmos_WEB.pdf",
+    "title": "A Twentieth-Century Cosmos: The New Plan and the Origins of General Education at Chicago, John W. Boyer (UChicago College)"
+   },
+   {
+    "url": "https://chicagomaroon.com/26749/grey-city/cultural-history-mankind/",
+    "title": "The Cultural History of Mankind?, Chicago Maroon"
+   },
+   {
+    "url": "https://humanities-web.s3.us-east-2.amazonaws.com/college-prod/s3fs-public/documents/humanities-core-courses/PP%20SP.pdf",
+    "title": "Philosophical Perspectives III syllabus, Spring (HUMA 11700)"
+   },
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/documents/humanities-core-courses/PATH%20SP21.pdf",
+    "title": "Poetry and the Human syllabus, Spring 2021"
+   },
+   {
+    "url": "https://humanities-web.s3.us-east-2.amazonaws.com/college-prod/s3fs-public/documents/humanities-core-courses/PATH%20SP.pdf",
+    "title": "Poetry and the Human syllabus, Spring (HUMA 18200)"
+   },
+   {
+    "url": "https://humanities-web.s3.us-east-2.amazonaws.com/college-prod/s3fs-public/documents/humanities-core-courses/MA%20WN.pdf",
+    "title": "Media Aesthetics: Text syllabus, Winter 2019 (HUMA 16100)"
    }
   ],
   "answers": [
@@ -79216,6 +79292,126 @@
      98
     ],
     "note": "Invisible Man ended the year in Human Being and Citizen in 2006-07."
+   },
+   {
+    "a": "Jean-Paul Sartre",
+    "tier": 85,
+    "aliases": [
+     "sartre",
+     "satre",
+     "jean paul sartre",
+     "jean-paul satre"
+    ],
+    "src": [
+     115,
+     116
+    ]
+   },
+   {
+    "a": "Charles Darwin",
+    "tier": 85,
+    "aliases": [
+     "darwin",
+     "origin of species",
+     "on the origin of species"
+    ],
+    "src": [
+     117,
+     118
+    ]
+   },
+   {
+    "a": "Epictetus",
+    "tier": 85,
+    "aliases": [
+     "epictitus",
+     "epictetus discourses",
+     "enchiridion"
+    ],
+    "src": [
+     108
+    ]
+   },
+   {
+    "a": "Xenophon",
+    "tier": 85,
+    "aliases": [
+     "xenephon",
+     "zenophon",
+     "memorabilia"
+    ],
+    "src": [
+     105
+    ]
+   },
+   {
+    "a": "Gottfried Wilhelm Leibniz",
+    "tier": 85,
+    "aliases": [
+     "leibniz",
+     "leibnitz",
+     "gottfried leibniz",
+     "monadology"
+    ],
+    "src": [
+     107,
+     106
+    ]
+   },
+   {
+    "a": "Mencius",
+    "tier": 85,
+    "aliases": [
+     "mengzi",
+     "meng tzu",
+     "menscius"
+    ],
+    "src": [
+     104
+    ]
+   },
+   {
+    "a": "Benedict Anderson",
+    "tier": 85,
+    "aliases": [
+     "anderson",
+     "ben anderson",
+     "imagined communities"
+    ],
+    "src": [
+     113
+    ]
+   },
+   {
+    "a": "Henrik Ibsen",
+    "tier": 85,
+    "aliases": [
+     "ibsen",
+     "henrick ibsen",
+     "henrik ibson",
+     "ibson",
+     "a doll's house",
+     "a dolls house"
+    ],
+    "src": [
+     119
+    ]
+   },
+   {
+    "a": "W. B. Yeats",
+    "tier": 85,
+    "aliases": [
+     "yeats",
+     "william butler yeats",
+     "wb yeats",
+     "w b yeats",
+     "yates",
+     "easter 1916"
+    ],
+    "src": [
+     120,
+     121
+    ]
    },
    {
     "a": "Christopher Columbus",
@@ -83503,6 +83699,72 @@
     ],
     "src": [
      50
+    ]
+   },
+   {
+    "a": "Amos Tversky",
+    "tier": 100,
+    "aliases": [
+     "tversky",
+     "tverski",
+     "tversky and kahneman"
+    ],
+    "src": [
+     109,
+     110
+    ]
+   },
+   {
+    "a": "E. P. Thompson",
+    "tier": 100,
+    "aliases": [
+     "thompson",
+     "ep thompson",
+     "e.p. thompson",
+     "edward thompson"
+    ],
+    "src": [
+     111,
+     112
+    ]
+   },
+   {
+    "a": "Charles Mills",
+    "tier": 100,
+    "aliases": [
+     "mills",
+     "charles w. mills",
+     "charles w mills",
+     "racial contract",
+     "the racial contract"
+    ],
+    "src": [
+     114
+    ]
+   },
+   {
+    "a": "Carole Pateman",
+    "tier": 100,
+    "aliases": [
+     "pateman",
+     "carol pateman",
+     "sexual contract",
+     "the sexual contract"
+    ],
+    "src": [
+     114
+    ]
+   },
+   {
+    "a": "Du Fu",
+    "tier": 100,
+    "aliases": [
+     "tu fu",
+     "dufu",
+     "tufu"
+    ],
+    "src": [
+     122
     ]
    }
   ]

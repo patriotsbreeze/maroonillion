@@ -77,9 +77,10 @@ export function match(guess: string, answers: Matchable[], exact = false): Match
     if (d < best) { second = best; best = d; at = idx; len = l; near = n; } else if (d < second) second = d;
   });
   if (at < 0 || best === second) return { kind: "miss" };
-  // A changed short word is usually a different word: the lab school is not the law school. Ask instead.
+  // A changed short word is usually a different word: the lab school is not the law school. So is a changed first
+  // letter: Way Back is not Payback. Ask instead.
   const a = g.split(" "), b = near.split(" "), off = a.length === b.length ? b.findIndex((w, j) => w !== a[j]) : -1;
-  const other = b.length > 1 && off >= 0 && b[off].length < 5;
+  const other = (b.length > 1 && off >= 0 && b[off].length < 5) || near[0] !== g[0];
   if (best === 1 && len >= 6 && second > 2 && !other) return { kind: "hit", index: at };
   const slack = len >= 9 ? 3 : len >= 7 ? 2 : len >= 4 ? 1 : 0;
   return best <= slack ? { kind: "close", index: at } : { kind: "miss" };
