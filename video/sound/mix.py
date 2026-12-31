@@ -38,7 +38,7 @@ def logged(name, start, upto=None):
 def thud(at, vol=0.3): fx.add(kick(), at, vol); fx.add(lp(noise(int(0.08 * SR), 12000, 4), 1800) * np.exp(-np.arange(int(0.08 * SR)) / SR * 50), at, vol * 0.7)   # paper landing
 
 # 1. Hook: the 100 rings straight away, then the lone 10 answers it.
-app(100, 0.0, 1.05); ring(196, 0.0, 0.09); app(10, 0.5, 0.9); thud(1.0, 0.26)
+app(100, 0.0, 1.05); ring(196, 0.0, 0.09); app(10, 0.5, 0.9); thud(1.25, 0.26)
 pad(["E3", "B3", "G4"], 0.0, 3.0, 0.017); bass("E2", 1.0, 2); bass("E2", 2.0, 1); bass("D2", 2.5, 1)
 drums(1.0, 4, kicks=(0, 2), snares=(3,), hats=2, vol=0.85); arp(["E4", "G4", "B4", "D5"], 1.0, 4, 0.034, 2); lead("B4", 1.0, 0.5, 0.05); lead("D5", 1.5, 0.5, 0.05); lead("E5", 2.0, 1, 0.055); lead("D5", 2.5, 1, 0.055)
 # 2. Ladder: one step up for each row.

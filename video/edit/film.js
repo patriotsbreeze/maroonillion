@@ -14,10 +14,10 @@ export function label(lines, x, y, { font = MID, px = 5, mid = false, pop = 99, 
 }
 export const gem = (x, y, s, tier) => { rect(x, y, s, s, C.night); rect(x + 8, y + 8, s - 16, s - 16, GEM[tier]); rect(x + 8, y + 8, s - 16, 8, "#ffffff55"); };
 /** The largest name that leaves clear air before the number. */
-export const room = (name, pts, { w, px, num, tag = true }) => { for (; px > 3; px--) if ((tag ? 60 + px * 9 : 36) + width(name, jersey(px)) + 44 + width(String(pts), jersey(num)) + 36 <= w) break; return px; };
+export const room = (name, pts, { w, px, num, tag = true }) => { for (; px > 3; px--) if ((tag ? 60 + Math.max(36, px * 9) : 36) + width(name, jersey(px)) + 44 + width(String(pts), jersey(num)) + 36 <= w) break; return px; };
 /** An answer and what it is worth. num is the font pixel of the number. */
 export function plate(x, y, w, h, name, pts, { px = 6, num = 10, d = 0, hot = false, tag = true } = {}) {
-  y += d; px = room(name, pts, { w, px, num, tag }); card(x, y, w, h, { fill: hot ? "#fff2d2" : C.paper, lip: hot ? "#ffdc9c" : C.paper2 }); const s = px * 9;
+  y += d; px = room(name, pts, { w, px, num, tag }); card(x, y, w, h, { fill: hot ? "#fff2d2" : C.paper, lip: hot ? "#ffdc9c" : C.paper2 }); const s = Math.max(36, px * 9);
   if (tag) gem(x + 32, Math.round(y + h / 2 - s / 2 - 4), s, pts); text(name, tag ? x + 32 + s + 28 : x + 36, Math.round(y + h / 2 + px * 7.5 - 6), { font: jersey(px), color: C.ink }); text(String(pts), x + w - 36, Math.round(y + h / 2 + num * 7.5 - 6), { font: jersey(num), color: C.ink, align: "right" });
 }
 /** The share squares, drawn as pixels so that they look the same on every phone. */
@@ -43,15 +43,15 @@ export const knitRow = (x, y, w, h) => { rect(x, y, w, h, C.yarn); for (let i = 
 export const knitCol = (x, y, w, h) => { rect(x, y, w, h, C.yarn); for (let j = 0; j < h; j += 8) for (let i = 0; i < w; i += 8) if (((i / 8) + (j / 8)) % 4 === 0) rect(x + i, y + j, 8, 8, C.yarn2); for (let j = 60; j < h; j += 160) flake(x + w / 2 - 12, y + j, 8); };
 export const flake = (x, y, p) => { rect(x + p, y, p, p * 3, C.flake); rect(x, y + p, p * 3, p, C.flake); };
 
-const RULE = ["The obvious answer", "is the worst one."], TURN = 60;
+const RULE = ["The obvious answer", "is the worst one."], TURN = 75;
 async function hook(n) {
   const { q, low, high } = D.hook; await halves(n, SEAM);
   if (TALL) {
-    if (n < TURN) { const f = Math.min(...q.map((l) => fitPx(l, 900, 5))); label(q, W / 2, 224, { mid: true, font: jersey(f), px: f }); } else label(RULE, W / 2, 216, { mid: true, font: SUB, px: 4, pop: n - TURN });
-    const px = room(high, 100, { w: 880, px: 6, num: 10, tag: false }); plate(100, 592, 880, 136, low, 10, { px, num: 8, tag: false }); plate(100, 1232, 880, 176, high, 100, { px, num: 10, hot: true, tag: false }); return;
+    if (n < TURN) { const f = Math.min(q.length > 1 ? 4 : 5, ...q.map((l) => fitPx(l, 900, 5))); label(q, W / 2, 224, { mid: true, font: jersey(f), px: f }); } else label(RULE, W / 2, 216, { mid: true, font: SUB, px: 4, pop: n - TURN });
+    const px = room(high, 100, { w: 880, px: 6, num: 9, tag: false }); plate(100, 592, 880, 136, low, 10, { px, num: 7, tag: false }); plate(100, 1232, 880, 176, high, 100, { px, num: 9, hot: true, tag: false }); return;
   }
   if (n < TURN) label(q, W / 2, q.length > 1 ? 32 : 40, { mid: true, font: q.length > 1 ? MID : BIG, px: q.length > 1 ? 5 : 6 }); else label(RULE, W / 2, 32, { mid: true, font: MID, px: 5, pop: n - TURN });
-  const num = room(high, 100, { w: 832, px: 6, num: 11, tag: false }) < 5 ? 9 : 11, px = room(high, 100, { w: 832, px: 6, num, tag: false }); plate(56, 796, 832, 228, low, 10, { px, num, tag: false }); plate(1032, 796, 832, 228, high, 100, { px, num, hot: true, tag: false });
+  const num = room(high, 100, { w: 832, px: 6, num: 11, tag: false }) < 5 ? 8 : 11, px = room(high, 100, { w: 832, px: 6, num, tag: false }); plate(56, 796, 832, 228, low, 10, { px, num, tag: false }); plate(1032, 796, 832, 228, high, 100, { px, num, hot: true, tag: false });
 }
 export const fitPx = (s, w, px) => { while (px > 3 && width(s, jersey(px)) > w) px--; return px; }, fit = (s, w, px) => jersey(fitPx(s, w, px));
 
@@ -77,30 +77,30 @@ async function walk(i) {
   await clip(N("walk"), i); if (i >= 15 && i < 210) label(TALL ? ["Points walk you", "across campus."] : "Points walk you across campus.", W / 2, TALL ? 296 : 72, { mid: true, font: MID, px: 5, pop: i - 15 });
 }
 export function slip(x, y, w, h, { title, kind, n, score, max, at }) {
-  card(x, y, w, h); text(title, x + 44, y + 84, { font: FINE, color: C.dim }); const p = 11, s = p * 9 + p;
-  for (let k = 0; k < n; k++) square(x + 44 + k * s, y + 120, p, kind);
-  text(`${score}`, x + 44, y + h - 116, { font: jersey(8), color: C.ink }); const sw = width(`${score}`, jersey(8)); text(`/${max}`, x + 44 + sw + 12, y + h - 116, { font: SUB, color: C.dim }); text(`At: ${at}`, x + 44, y + h - 40, { font: FINE, color: C.ink });
+  card(x, y, w, h); text(title, x + 44, y + 72, { font: FINE, color: C.dim }); const p = 11, s = p * 9 + p;
+  for (let k = 0; k < n; k++) square(x + 44 + k * s, y + 100, p, kind);
+  text(`${score}`, x + 44, y + h - 96, { font: jersey(8), color: C.ink }); const sw = width(`${score}`, jersey(8)); text(`/${max}`, x + 44 + sw + 12, y + h - 96, { font: SUB, color: C.dim }); text(`At: ${at}`, x + 44, y + h - 28, { font: FINE, color: C.ink });
 }
 async function share(n, i) {
   await clip(N("walk"), n - T.walk); const S = D.share, drop = 12 * Math.max(0, i - 166) ** 2, a = i < 4 ? 32 - i * 8 : 0, b = i - 30 < 4 ? 32 - (i - 30) * 8 : 0;
   const lo = { title: S.title, kind: "white", n: S.n, score: S.low, max: S.max, at: "Cobb Gate" }, hi = { title: S.title, kind: "fire", n: S.n, score: S.max, max: S.max, at: "Promontory Point" };
-  if (TALL) { slip(100, 296 - a + drop, 880, 516, lo); if (i >= 30) slip(100, 860 - b + drop, 880, 516, hi); return; }
-  slip(64, 72 - a + drop, 856, 520, lo); if (i >= 30) slip(1000, 72 - b + drop, 856, 520, hi);
+  if (TALL) { slip(100, 120 - a + drop, 880, 444, lo); if (i >= 30) slip(100, 604 - b + drop, 880, 444, hi); return; }
+  slip(64, 56 - a + drop, 856, 444, lo); if (i >= 30) slip(1000, 56 - b + drop, 856, 444, hi);
 }
 async function cup(n, i) {
   await clip(N("walk"), n - T.walk); const [bx, by, bw, bh] = (await meta(N("cup"))).box, d = i < 4 ? 32 - i * 8 : 0, z = 1;
   // The sheet is a picture of the real board, set on the game's card. Never scaled, so its type stays sharp.
-  const w = Math.round(bw * z), h = Math.round(bh * z), x = TALL ? snap((W - w) / 2) : 72, y = (TALL ? 464 : 40) - d;
-  card(x, y, w, h, { lip: null }); await clipBox(N("cup"), [bx + 6, by + 6, bw - 12, bh - 12], [x + 6, y + 6, w - 12, h - 12]);
+  const w = Math.round(bw * z), h = Math.round(bh * z), x = TALL ? snap((W - w) / 2) : 72, y = (TALL ? 376 : 40) - d;
+  card(x, y, w, h, { lip: null }); await clipBox(N("cup"), [bx + 12, by + 12, bw - 24, bh - 24], [x + 12, y + 12, w - 24, h - 24]);
   const stamp = { px: 4, font: SUB, fill: C.accent, color: C.cream, lip: C.yarn2 };
-  if (TALL) { label("Sample scores.", W / 2, 304, { mid: true, ...stamp }); label(["Best house", "average wins."], W / 2, 1208, { mid: true, font: SUB, px: 4 }); return; }
-  label(["Sample", "scores."], x + w + 72, 40, stamp); label("Best house average wins.", 72, 904, { font: MID, px: 5 });
+  if (TALL) { label("Sample scores.", W / 2, 216, { mid: true, ...stamp }); label(["Best average", "wins the Cup."], W / 2, 1208, { mid: true, font: SUB, px: 4 }); return; }
+  label(["Sample", "scores."], x + w + 72, 40, stamp); label("Best average wins the Cup.", 72, 904, { font: MID, px: 5 });
 }
 async function clipBox(name, [sx, sy, sw, sh], [dx, dy, dw, dh]) { const b = await createImageBitmap(await (await fetch(`/clips/${name}/00000.png`)).blob()), m = await meta(name), s = b.width / m.film[0]; g.drawImage(b, sx * s, sy * s, sw * s, sh * s, dx, dy, dw, dh); }
-const SAY = { elevator: "Also: an elevator.", descent: "Also: a reactor.", quad: "Also: autumn." };
+const SAY = { elevator: "Or play in an elevator.", descent: "Or in a reactor.", quad: "Or in autumn." };
 /** The other worlds, each with the address that opens it. */
 async function worlds(i) {
-  const [v, from] = WORLDS.findLast((w) => i >= w[1]), px = 5, y = TALL ? 1130 : 832, w = snap(width(SAY.elevator, jersey(px)) + px * 14), h = 200, x = snap((W - w) / 2);
+  const [v, from] = WORLDS.findLast((w) => i >= w[1]), px = TALL ? 4 : 5, y = TALL ? 1296 : 832, w = snap(width(SAY.elevator, jersey(px)) + px * 14), h = 200, x = snap((W - w) / 2);
   await clip(N(v), i - from); card(x, y, w, h); text(SAY[v], W / 2, y + 100, { font: jersey(px), color: C.ink, align: "center" }); text(`/?v=${v}`, W / 2, y + 170, { font: FINE, color: C.accent, align: "center" });
 }
 async function turn(i) { await clip(N("turn"), i); spot("Your turn.", i, TALL ? {} : { font: BIG, px: 6 }); }
