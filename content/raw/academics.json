@@ -18722,5 +18722,7567 @@
     ]
    }
   ]
+ },
+ {
+  "id": "academics-religion-class",
+  "category": "academics",
+  "prompt": "Name a religion in this year's UChicago course catalog.",
+  "hint": "Branches count. It can be in a class title or description.",
+  "rule": "Accept any religion, branch, sect, religious movement or belief about gods (atheism, polytheism) that a course title or course description in the 2026-2027 College Catalog names or plainly covers, including the religions of ancient peoples. The name of the followers counts for the religion. A branch that the catalog does not name scores as the parent it does name (Baptist as Protestantism, Jesuit as Catholicism, Wicca as Witchcraft, Vodou as African traditional religion). Reject religions that no 2026-2027 entry names (Baha'i, Rastafari, Falun Gong, Satanism, Druze), schools of philosophy (Stoicism, Neoplatonism), political movements (Zionism), fictional religions, and single gods, texts or saints.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/classicalstudies/",
+    "title": "Classical Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/anthropology/",
+    "title": "Anthropology, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/religiousstudies/",
+    "title": "Religious Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/jewishstudies/",
+    "title": "Jewish Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/southasianlanguagescivilizations/",
+    "title": "South Asian Languages and Civilizations, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/history/",
+    "title": "History, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/genderstudies/",
+    "title": "Gender and Sexuality Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/neareasternlanguagescivilizations/",
+    "title": "Middle Eastern Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/eastasianlanguagescivilizations/",
+    "title": "East Asian Languages and Civilizations, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/medievalstudies/",
+    "title": "Medieval Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/romancelanguagesliteratures/",
+    "title": "Romance Languages and Literatures, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/humanrights/",
+    "title": "Human Rights, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/publicpolicystudies/",
+    "title": "Public Policy, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/fundamentalsissuesandtexts/",
+    "title": "Fundamentals: Issues and Texts, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/comparativeliterature/",
+    "title": "Comparative Literature, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/arthistory/",
+    "title": "Art History, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/scienceandmedicinehips/",
+    "title": "History, Philosophy, and Social Studies of Science and Medicine (HIPS), College Catalog 2026-2027"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Christianity",
+    "tier": 10,
+    "aliases": [
+     "christian",
+     "christians",
+     "christianty",
+     "cristianity",
+     "jesus",
+     "christ",
+     "jehovahs witness",
+     "jehovahs witnesses",
+     "gnosticism",
+     "gnostic",
+     "christian science",
+     "non denominational",
+     "unitarian"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Islam",
+    "tier": 10,
+    "aliases": [
+     "muslim",
+     "muslims",
+     "moslem",
+     "islamic",
+     "muslim religion",
+     "ahmadiyya"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Islamic Thought and Literature runs as a three quarter sequence."
+   },
+   {
+    "a": "Judaism",
+    "tier": 10,
+    "aliases": [
+     "jewish",
+     "jew",
+     "jews",
+     "judiasm",
+     "judaisim",
+     "conservative judaism",
+     "karaite",
+     "secular judaism"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "One class pairs it with humor in the Middle Ages."
+   },
+   {
+    "a": "Buddhism",
+    "tier": 10,
+    "aliases": [
+     "buddhist",
+     "buddhists",
+     "budhism",
+     "buddism",
+     "buddishm",
+     "buddha"
+    ],
+    "src": [
+     2,
+     4
+    ],
+    "note": "One class is titled Is Buddhism a Religion?"
+   },
+   {
+    "a": "Hinduism",
+    "tier": 30,
+    "aliases": [
+     "hindu",
+     "hindus",
+     "hinduisim",
+     "hindusim",
+     "vedic religion",
+     "vedanta",
+     "yoga",
+     "brahmanism"
+    ],
+    "src": [
+     4,
+     2
+    ],
+    "note": "One intro course covers roadside religion and ghost stories."
+   },
+   {
+    "a": "Catholicism",
+    "tier": 30,
+    "aliases": [
+     "catholic",
+     "catholics",
+     "roman catholic",
+     "roman catholicism",
+     "catholic church",
+     "catholisism",
+     "jesuit",
+     "jesuits",
+     "franciscan",
+     "dominican",
+     "pope"
+    ],
+    "src": [
+     5,
+     0
+    ]
+   },
+   {
+    "a": "Protestantism",
+    "tier": 30,
+    "aliases": [
+     "protestant",
+     "protestants",
+     "lutheran",
+     "lutheranism",
+     "calvinism",
+     "calvinist",
+     "baptist",
+     "methodist",
+     "presbyterian",
+     "anglican",
+     "anglicanism",
+     "episcopalian",
+     "episcopal",
+     "quaker",
+     "quakers",
+     "quakerism",
+     "amish",
+     "mennonite",
+     "seventh day adventist",
+     "adventist",
+     "church of england",
+     "reformed"
+    ],
+    "src": [
+     5,
+     6,
+     2
+    ]
+   },
+   {
+    "a": "Mormonism",
+    "tier": 60,
+    "aliases": [
+     "mormon",
+     "mormons",
+     "lds",
+     "latter day saints",
+     "church of jesus christ of latter day saints",
+     "mormonisim",
+     "ex mormon"
+    ],
+    "src": [
+     6,
+     7
+    ],
+    "note": "Two classes: one on feminism and agency, one on meeting Armenians in the Middle East."
+   },
+   {
+    "a": "Sikhism",
+    "tier": 60,
+    "aliases": [
+     "sikh",
+     "sikhs",
+     "sihkism",
+     "seikhism",
+     "sihk",
+     "sikism"
+    ],
+    "src": [
+     2
+    ],
+    "note": "It turns up in the reading for a class called simply Love."
+   },
+   {
+    "a": "Daoism",
+    "tier": 60,
+    "aliases": [
+     "taoism",
+     "taoist",
+     "daoist",
+     "tao",
+     "dao",
+     "dowism",
+     "daoisim"
+    ],
+    "src": [
+     2,
+     8
+    ],
+    "note": "One class compares the body in Chinese Daoism and Buddhism."
+   },
+   {
+    "a": "Confucianism",
+    "tier": 60,
+    "aliases": [
+     "confucian",
+     "confucius",
+     "confusionism",
+     "confucionism",
+     "neo confucianism",
+     "new confucianism",
+     "ruism"
+    ],
+    "src": [
+     2,
+     8
+    ],
+    "note": "One class spends its quarter on the Four Books."
+   },
+   {
+    "a": "Shinto",
+    "tier": 60,
+    "aliases": [
+     "shintoism",
+     "shintoist",
+     "shinto religion",
+     "shintou"
+    ],
+    "src": [
+     8
+    ],
+    "note": "The class asks how Spirited Away reflects it."
+   },
+   {
+    "a": "Jainism",
+    "tier": 60,
+    "aliases": [
+     "jain",
+     "jains",
+     "janism",
+     "jainisim",
+     "jaina"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Its class counts as a gateway course for the Religious Studies major."
+   },
+   {
+    "a": "Zoroastrianism",
+    "tier": 60,
+    "aliases": [
+     "zoroastrian",
+     "zoroastrians",
+     "zoroaster",
+     "zoroastrism",
+     "zorastrianism",
+     "zoroastrianisim",
+     "parsi",
+     "parsis",
+     "mazdaism"
+    ],
+    "src": [
+     5,
+     7
+    ]
+   },
+   {
+    "a": "Atheism",
+    "tier": 60,
+    "aliases": [
+     "atheist",
+     "atheists",
+     "athiesm",
+     "athiest",
+     "none",
+     "no religion",
+     "agnostic",
+     "agnosticism",
+     "agnostics"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Sufism",
+    "tier": 60,
+    "aliases": [
+     "sufi",
+     "sufis",
+     "sufi islam",
+     "islamic mysticism",
+     "sufisim"
+    ],
+    "src": [
+     7,
+     1,
+     9
+    ],
+    "note": "Jewish Sufism is a course of its own."
+   },
+   {
+    "a": "Sunni Islam",
+    "tier": 30,
+    "aliases": [
+     "sunni",
+     "sunnis",
+     "sunnism",
+     "sunni muslim"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Shia Islam",
+    "tier": 30,
+    "aliases": [
+     "shia",
+     "shiite",
+     "shiites",
+     "shi'a",
+     "shi'ite",
+     "shiism",
+     "shiite islam",
+     "shia muslim",
+     "twelver",
+     "zaydi",
+     "zaidi",
+     "ismaili",
+     "fatimid"
+    ],
+    "src": [
+     2,
+     7
+    ],
+    "note": "A whole class reads the primary sources for its formative period."
+   },
+   {
+    "a": "Zen Buddhism",
+    "tier": 60,
+    "aliases": [
+     "zen",
+     "chan",
+     "chan buddhism",
+     "japanese zen",
+     "zen buddhist",
+     "zenism"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Japan and China each get a class. The Chinese one is Zen Before Zen."
+   },
+   {
+    "a": "Greek religion",
+    "tier": 60,
+    "aliases": [
+     "greek",
+     "ancient greek religion",
+     "greek mythology",
+     "greek gods",
+     "greek polytheism",
+     "hellenism",
+     "hellenic religion",
+     "greek pantheon",
+     "greek myth"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roman religion",
+    "tier": 60,
+    "aliases": [
+     "roman",
+     "ancient roman religion",
+     "roman mythology",
+     "roman gods",
+     "roman polytheism",
+     "roman pantheon"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Egyptian religion",
+    "tier": 85,
+    "aliases": [
+     "ancient egyptian religion",
+     "egyptian mythology",
+     "egyptian gods",
+     "egyptian polytheism",
+     "egyptian",
+     "egypt",
+     "ancient egypt",
+     "kemetism"
+    ],
+    "src": [
+     7,
+     0
+    ]
+   },
+   {
+    "a": "Mesopotamian religion",
+    "tier": 85,
+    "aliases": [
+     "sumerian religion",
+     "babylonian religion",
+     "mesopotamian mythology",
+     "mesopotamian gods",
+     "mesopotamian",
+     "sumerian"
+    ],
+    "src": [
+     7,
+     0
+    ]
+   },
+   {
+    "a": "Paganism",
+    "tier": 60,
+    "aliases": [
+     "pagan",
+     "norse",
+     "viking religion",
+     "celtic paganism",
+     "pagans",
+     "paganisim",
+     "neopaganism",
+     "norse paganism",
+     "norse mythology",
+     "druidism",
+     "druid",
+     "heathenism",
+     "heathen"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Witchcraft",
+    "tier": 85,
+    "aliases": [
+     "wicca",
+     "wiccan",
+     "witches",
+     "witch",
+     "witchcraft religion"
+    ],
+    "src": [
+     10,
+     1
+    ]
+   },
+   {
+    "a": "Scientology",
+    "tier": 60,
+    "aliases": [
+     "scientologist",
+     "scientologists",
+     "church of scientology",
+     "scientolgy"
+    ],
+    "src": [
+     1,
+     11
+    ],
+    "note": "A class on religious freedom law covers its start in the 1950s."
+   },
+   {
+    "a": "New Age",
+    "tier": 85,
+    "aliases": [
+     "new age movement",
+     "new age spirituality",
+     "new ageism",
+     "new age religion"
+    ],
+    "src": [
+     5
+    ],
+    "note": "It appears in a class called Age of Aquarius."
+   },
+   {
+    "a": "Cults and new religious movements",
+    "tier": 85,
+    "aliases": [
+     "cult",
+     "cults",
+     "new religious movement",
+     "new religious movements",
+     "nrm",
+     "nrms"
+    ],
+    "src": [
+     1,
+     5
+    ]
+   },
+   {
+    "a": "Rajneesh movement",
+    "tier": 100,
+    "aliases": [
+     "rajneesh",
+     "osho",
+     "rajneeshpuram",
+     "rajneeshee",
+     "rajneeshees",
+     "bhagwan"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Pentecostalism",
+    "tier": 85,
+    "aliases": [
+     "pentecostal",
+     "pentecostals",
+     "pentacostal",
+     "pentacostalism",
+     "charismatic christianity",
+     "charismatic"
+    ],
+    "src": [
+     2
+    ],
+    "note": "It has its own class, Global Pentecostalism."
+   },
+   {
+    "a": "Evangelicalism",
+    "tier": 60,
+    "aliases": [
+     "evangelical",
+     "evangelicals",
+     "evangelical christianity",
+     "evangelism",
+     "evangelist",
+     "evangelicalism movement",
+     "born again christian"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Prosperity gospel",
+    "tier": 100,
+    "aliases": [
+     "prosperity theology",
+     "gospel of prosperity",
+     "health and wealth gospel",
+     "the prosperity gospel"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "One of its two classes is titled God Wants You Rich."
+   },
+   {
+    "a": "Religious fundamentalism",
+    "tier": 85,
+    "aliases": [
+     "fundamentalism",
+     "fundamentalist",
+     "fundamentalists",
+     "christian fundamentalism",
+     "protestant fundamentalism"
+    ],
+    "src": [
+     5,
+     2
+    ]
+   },
+   {
+    "a": "Puritanism",
+    "tier": 85,
+    "aliases": [
+     "puritan",
+     "puritans",
+     "puritanisim"
+    ],
+    "src": [
+     5
+    ],
+    "note": "One class runs from the Puritans to the planet Mars."
+   },
+   {
+    "a": "Liberation theology",
+    "tier": 100,
+    "aliases": [
+     "black theology",
+     "black liberation theology",
+     "catholic liberation theology",
+     "liberation theologies"
+    ],
+    "src": [
+     12,
+     13
+    ]
+   },
+   {
+    "a": "Orthodox Christianity",
+    "tier": 30,
+    "aliases": [
+     "eastern orthodox",
+     "orthodox",
+     "greek orthodox",
+     "russian orthodox",
+     "eastern orthodoxy",
+     "orthodox church",
+     "eastern orthodox church",
+     "christian orthodox",
+     "eastern christianity",
+     "orthodox christian"
+    ],
+    "src": [
+     7,
+     6,
+     0
+    ]
+   },
+   {
+    "a": "Ethiopian Orthodoxy",
+    "tier": 100,
+    "aliases": [
+     "ethiopian orthodox",
+     "ethiopian christianity",
+     "ethiopian orthodox church",
+     "ethiopian church",
+     "tewahedo"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Coptic Christianity",
+    "tier": 85,
+    "aliases": [
+     "coptic",
+     "copts",
+     "copt",
+     "coptic orthodox",
+     "coptic church"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Maronite Christianity",
+    "tier": 100,
+    "aliases": [
+     "maronite",
+     "maronites",
+     "maronite church",
+     "maronite catholic"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Armenian Christianity",
+    "tier": 100,
+    "aliases": [
+     "armenian orthodox",
+     "armenian apostolic",
+     "armenian church",
+     "armenian apostolic church",
+     "armenian christian"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Assyrian Christianity",
+    "tier": 100,
+    "aliases": [
+     "church of the east",
+     "assyrian church",
+     "assyrian church of the east",
+     "nestorian",
+     "nestorianism"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Syriac Orthodoxy",
+    "tier": 100,
+    "aliases": [
+     "syriac orthodox",
+     "syriac christianity",
+     "syriac church",
+     "syrian orthodox",
+     "syriac"
+    ],
+    "src": [
+     7,
+     0
+    ]
+   },
+   {
+    "a": "Arianism",
+    "tier": 100,
+    "aliases": [
+     "arian",
+     "arian christianity",
+     "arians",
+     "arian heresy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hasidic Judaism",
+    "tier": 85,
+    "aliases": [
+     "hasidic",
+     "hasidism",
+     "hassidic",
+     "chasidic",
+     "chassidic",
+     "hasid",
+     "hasidim",
+     "neo hasidism",
+     "chabad"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Orthodox Judaism",
+    "tier": 60,
+    "aliases": [
+     "orthodox jew",
+     "jewish orthodox",
+     "orthodox jewish",
+     "modern orthodox",
+     "modern orthodox judaism",
+     "ultra orthodox",
+     "haredi"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Reform Judaism",
+    "tier": 60,
+    "aliases": [
+     "reform",
+     "reform jewish",
+     "reform jew",
+     "reformed judaism",
+     "reformed jew"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Rabbinic Judaism",
+    "tier": 100,
+    "aliases": [
+     "rabbinic",
+     "rabbinical judaism",
+     "rabbinism",
+     "rabbinic jewish"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Kabbalah",
+    "tier": 85,
+    "aliases": [
+     "kabala",
+     "kabbala",
+     "cabala",
+     "qabalah",
+     "jewish mysticism",
+     "kaballah"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Israelite religion",
+    "tier": 100,
+    "aliases": [
+     "ancient israelite religion",
+     "israelite",
+     "yahwism",
+     "ancient israelite",
+     "israelites"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Manichaeism",
+    "tier": 100,
+    "aliases": [
+     "manichaeanism",
+     "manichean",
+     "manicheanism",
+     "manicheism",
+     "manichaean",
+     "manichaeans",
+     "mani"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "A class on ancient Iran covers its development inside the empire."
+   },
+   {
+    "a": "Phoenician religion",
+    "tier": 100,
+    "aliases": [
+     "phoenician",
+     "punic religion",
+     "canaanite religion",
+     "phonecian religion",
+     "carthaginian religion"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Its class goes through temples, amulets and the religion of seafarers."
+   },
+   {
+    "a": "Etruscan religion",
+    "tier": 100,
+    "aliases": [
+     "etruscan",
+     "etruscans",
+     "etruscan mythology",
+     "etruscan gods"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mystery cults",
+    "tier": 100,
+    "aliases": [
+     "orphism",
+     "orphic",
+     "cult of dionysus",
+     "mystery religions",
+     "eleusinian mysteries",
+     "mystery cult",
+     "mystery religion"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hermeticism",
+    "tier": 100,
+    "aliases": [
+     "hermetism",
+     "hermetic",
+     "hermeticisim",
+     "hermetic religion"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Theravada Buddhism",
+    "tier": 85,
+    "aliases": [
+     "theravada",
+     "therevada",
+     "theravadan",
+     "theravada buddhist",
+     "hinayana"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Mahayana Buddhism",
+    "tier": 85,
+    "aliases": [
+     "mahayana",
+     "mahayana buddhist",
+     "mahayan"
+    ],
+    "src": [
+     15,
+     4
+    ]
+   },
+   {
+    "a": "Tibetan Buddhism",
+    "tier": 60,
+    "aliases": [
+     "tibetan",
+     "tibetan buddhist",
+     "vajrayana",
+     "vajrayana buddhism",
+     "lamaism",
+     "tibet buddhism",
+     "dalai lama"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Pure Land Buddhism",
+    "tier": 100,
+    "aliases": [
+     "pure land",
+     "pureland",
+     "pure land buddhist",
+     "jodo shinshu",
+     "shin buddhism"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Tiantai Buddhism",
+    "tier": 100,
+    "aliases": [
+     "tiantai",
+     "tendai",
+     "tendai buddhism",
+     "tian tai",
+     "neo tiantai"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Huayan Buddhism",
+    "tier": 100,
+    "aliases": [
+     "huayan",
+     "hua yan",
+     "kegon",
+     "huayan school"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Nichiren Buddhism",
+    "tier": 100,
+    "aliases": [
+     "nichiren",
+     "nichiren shu",
+     "soka gakkai",
+     "nichirenism"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Yogacara Buddhism",
+    "tier": 100,
+    "aliases": [
+     "yogacara",
+     "yogachara",
+     "consciousness only",
+     "yogacara school"
+    ],
+    "src": [
+     8
+    ],
+    "note": "It shares a class with the French philosopher Henri Bergson."
+   },
+   {
+    "a": "Engaged Buddhism",
+    "tier": 100,
+    "aliases": [
+     "socially engaged buddhism",
+     "engaged buddhist"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Humanistic Buddhism",
+    "tier": 100,
+    "aliases": [
+     "humanist buddhism",
+     "humanistic buddhist"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Dalit Buddhism",
+    "tier": 100,
+    "aliases": [
+     "ambedkarite buddhism",
+     "navayana",
+     "dalit buddhist",
+     "ambedkar buddhism"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Tantra",
+    "tier": 85,
+    "aliases": [
+     "tantric",
+     "tantrism",
+     "tantric buddhism",
+     "tantric hinduism",
+     "tantras"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Its class is titled Sex, Drugs, and Mantras."
+   },
+   {
+    "a": "Hare Krishna",
+    "tier": 60,
+    "aliases": [
+     "hare krishnas",
+     "krishna",
+     "iskcon",
+     "krishna devotion",
+     "hari krishna",
+     "krishna consciousness",
+     "bhakti"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The course includes dressing Krishna and preparing food offerings."
+   },
+   {
+    "a": "Vaishnavism",
+    "tier": 100,
+    "aliases": [
+     "vaisnavism",
+     "vaishnava",
+     "vaishnav",
+     "vishnuism"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Shaivism",
+    "tier": 100,
+    "aliases": [
+     "shaivite",
+     "saivism",
+     "shaiva",
+     "shivaism",
+     "savism",
+     "shaivisim"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Shaktism",
+    "tier": 100,
+    "aliases": [
+     "saktism",
+     "shakta",
+     "shakti",
+     "shaktisim"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Shamanism",
+    "tier": 85,
+    "aliases": [
+     "shaman",
+     "shamans",
+     "shamanic",
+     "shamanisim",
+     "siberian shamanism",
+     "mongolian shamanism",
+     "tengrism"
+    ],
+    "src": [
+     14,
+     1
+    ],
+    "note": "Shamanic Literature reads texts from Evenki, Khakas, Manchu and Tuvan."
+   },
+   {
+    "a": "Mysticism",
+    "tier": 85,
+    "aliases": [
+     "mystic",
+     "mystics",
+     "mystical",
+     "misticism",
+     "mystisism"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Animism",
+    "tier": 85,
+    "aliases": [
+     "animist",
+     "animists",
+     "animisim",
+     "new animism"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Polytheism",
+    "tier": 85,
+    "aliases": [
+     "polytheist",
+     "polytheistic",
+     "polythiesm",
+     "many gods"
+    ],
+    "src": [
+     3,
+     15
+    ]
+   },
+   {
+    "a": "Monotheism",
+    "tier": 85,
+    "aliases": [
+     "monotheist",
+     "monotheistic",
+     "monothiesm",
+     "one god"
+    ],
+    "src": [
+     5,
+     3
+    ]
+   },
+   {
+    "a": "Pantheism",
+    "tier": 100,
+    "aliases": [
+     "pantheist",
+     "pantheists",
+     "pantheistic",
+     "panthiesm"
+    ],
+    "src": [
+     2,
+     13
+    ]
+   },
+   {
+    "a": "Spiritualism",
+    "tier": 100,
+    "aliases": [
+     "spiritualist",
+     "spiritism",
+     "spiritualists",
+     "spiritist"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Bon",
+    "tier": 100,
+    "aliases": [
+     "bon religion",
+     "tibetan bon",
+     "bonpo",
+     "bon tradition",
+     "yungdrung bon"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Its history is reading material in second year Tibetan."
+   },
+   {
+    "a": "Santeria",
+    "tier": 85,
+    "aliases": [
+     "santeria religion",
+     "santaria",
+     "lucumi",
+     "regla de ocha",
+     "santero"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The class studies it as practiced in Chicago."
+   },
+   {
+    "a": "African traditional religion",
+    "tier": 85,
+    "aliases": [
+     "african",
+     "african religion",
+     "african religions",
+     "african traditional religions",
+     "traditional african religion",
+     "voodoo",
+     "vodou",
+     "vodun",
+     "yoruba",
+     "yoruba religion",
+     "ifa",
+     "orisha",
+     "african spirituality"
+    ],
+    "src": [
+     5,
+     1
+    ],
+    "note": "Its class opens by asking who gets to decide what African religion is."
+   },
+   {
+    "a": "Afro-Brazilian religion",
+    "tier": 100,
+    "aliases": [
+     "candomble",
+     "umbanda",
+     "afro brazilian religions",
+     "condomble",
+     "macumba"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Indigenous religion",
+    "tier": 60,
+    "aliases": [
+     "indigenous religions",
+     "native american religion",
+     "native american religions",
+     "native american",
+     "indigenous",
+     "native american spirituality",
+     "native religions",
+     "american indian religion",
+     "pueblo religion",
+     "hawaiian religion"
+    ],
+    "src": [
+     16,
+     11
+    ]
+   },
+   {
+    "a": "Maya religion",
+    "tier": 100,
+    "aliases": [
+     "mayan religion",
+     "mayan",
+     "maya",
+     "mayan gods",
+     "mayan mythology"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Aztec religion",
+    "tier": 100,
+    "aliases": [
+     "aztec",
+     "aztecs",
+     "aztec gods",
+     "aztec mythology",
+     "mexica religion"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Inca religion",
+    "tier": 100,
+    "aliases": [
+     "inca",
+     "incan",
+     "incas",
+     "incan religion",
+     "inca gods",
+     "inca mythology"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Nation of Islam",
+    "tier": 85,
+    "aliases": [
+     "the nation of islam",
+     "noi",
+     "black muslims",
+     "nation islam",
+     "black muslim"
+    ],
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "academics-one-word-class",
+  "category": "academics",
+  "prompt": "Name a UChicago class with a one-word title.",
+  "hint": "No subtitles. Ignore I, II or III. Current College catalog.",
+  "rule": "Accept any course whose full title is a single word somewhere in the 2026-2027 College Catalog, in a course description or in a program course list, whether or not it runs this year. A leading The, sequence numbers (I, II, III) and any subtitle on only one quarter of a sequence are ignored, so Calculus I and Colonizations count. Words joined by a hyphen or slash with no spaces count as one word, and titles in other languages count. Reject titles with more words (Organic Chemistry, Introduction to Linguistics), titles that need a subtitle after a colon (Hamlet: Adventures of a Text), and nicknames of longer titles (Orgo, Stats).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/mathematics/",
+    "title": "Mathematics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/economics/",
+    "title": "Economics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/physics/",
+    "title": "Physics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/astronomyastrophysics/",
+    "title": "Astronomy and Astrophysics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/englishlanguageliterature/",
+    "title": "English Language and Literature, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/germanicstudies/",
+    "title": "Germanic Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/cinemamediastudies/",
+    "title": "Cinema and Media Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/visualarts/",
+    "title": "Visual Arts, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/chemistry/",
+    "title": "Chemistry, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/religiousstudies/",
+    "title": "Religious Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/anthropology/",
+    "title": "Anthropology, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/scienceandmedicinehips/",
+    "title": "History, Philosophy, and Social Studies of Science and Medicine (HIPS), College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/statistics/",
+    "title": "Statistics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/history/",
+    "title": "History, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciences/",
+    "title": "Biological Sciences, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/linguistics/",
+    "title": "Linguistics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/fundamentalsissuesandtexts/",
+    "title": "Fundamentals: Issues and Texts, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/music/",
+    "title": "Music, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/arthistory/",
+    "title": "Art History, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/neuroscience/",
+    "title": "Neuroscience, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/geophysicalsciences/",
+    "title": "Geophysical Sciences, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/MediaArtsandDesign/",
+    "title": "Media Arts and Design, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/genderstudies/",
+    "title": "Gender and Sexuality Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/politicalscience/",
+    "title": "Political Science, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/comparativeliterature/",
+    "title": "Comparative Literature, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/southasianlanguagescivilizations/",
+    "title": "South Asian Languages and Civilizations, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/lawpe/",
+    "title": "Law, Politics, and Economics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/cognitivescience/",
+    "title": "Cognitive Science, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/environmentalscience/",
+    "title": "Environmental Science, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/quantitativesocialanalysis/",
+    "title": "Quantitative Social Analysis, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/molecularengineering/",
+    "title": "Molecular Engineering, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/classicalstudies/",
+    "title": "Classical Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/jewishstudies/",
+    "title": "Jewish Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/romancelanguagesliteratures/",
+    "title": "Romance Languages and Literatures, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/neareasternlanguagescivilizations/",
+    "title": "Near Eastern Languages and Civilizations, College Catalog 2026-2027"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Calculus",
+    "tier": 10,
+    "aliases": [
+     "calc",
+     "calc 1",
+     "calc 2",
+     "calc 3",
+     "calculus 1",
+     "calculus 2",
+     "calculus 3",
+     "calculas",
+     "calculus i"
+    ],
+    "src": [
+     0
+    ],
+    "note": "MATH 15100 opens in Autumn with limits and limit proofs."
+   },
+   {
+    "a": "Econometrics",
+    "tier": 10,
+    "aliases": [
+     "metrics",
+     "econo metrics",
+     "econometric",
+     "econmetrics",
+     "econ metrics"
+    ],
+    "src": [
+     1
+    ],
+    "note": "ECON 21020. Econ majors are nudged to finish it by the end of third year."
+   },
+   {
+    "a": "Mechanics",
+    "tier": 30,
+    "aliases": [
+     "mech",
+     "mechanic",
+     "mechancis",
+     "physics mechanics"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Algebra",
+    "tier": 30,
+    "aliases": [
+     "algebra 1",
+     "algebra 2",
+     "algebra 3",
+     "algebra i",
+     "algabra"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Analysis",
+    "tier": 30,
+    "aliases": [
+     "analysis 1",
+     "analysis 2",
+     "analysis 3",
+     "analysis i",
+     "anaylsis",
+     "analisis"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stars",
+    "tier": 30,
+    "aliases": [
+     "star",
+     "the stars",
+     "astronomy stars"
+    ],
+    "src": [
+     3
+    ],
+    "note": "ASTR 12700 explains how stars make carbon and oxygen in the first place."
+   },
+   {
+    "a": "Poetry",
+    "tier": 30,
+    "aliases": [
+     "poems",
+     "poem",
+     "potery",
+     "peotry"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Film",
+    "tier": 30,
+    "aliases": [
+     "films",
+     "movies",
+     "german film"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "The German course goes through nine films, made from 1932 to 2012."
+   },
+   {
+    "a": "Painting",
+    "tier": 30,
+    "aliases": [
+     "paint",
+     "paintings",
+     "painting class"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Thermodynamics",
+    "tier": 30,
+    "aliases": [
+     "thermo",
+     "thermodynamic",
+     "thermo dynamics",
+     "thermodyanmics"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Fiction",
+    "tier": 60,
+    "aliases": [
+     "fictions",
+     "prose fiction",
+     "ficton"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Love",
+    "tier": 60,
+    "aliases": [
+     "love class",
+     "luv"
+    ],
+    "src": [
+     9
+    ],
+    "note": "RLST 23619. The thinkers run from Gandhi to bell hooks."
+   },
+   {
+    "a": "Death",
+    "tier": 60,
+    "aliases": [
+     "death class",
+     "deth"
+    ],
+    "src": [
+     10,
+     11
+    ]
+   },
+   {
+    "a": "Drama",
+    "tier": 60,
+    "aliases": [
+     "dramas",
+     "german drama",
+     "darma"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Optimization",
+    "tier": 60,
+    "aliases": [
+     "optimisation",
+     "optimize",
+     "optimizations",
+     "optimzation"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Galaxies",
+    "tier": 60,
+    "aliases": [
+     "galaxy",
+     "the galaxy",
+     "galaxys",
+     "galexies"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Money",
+    "tier": 60,
+    "aliases": [
+     "money class",
+     "mony",
+     "moneys"
+    ],
+    "src": [
+     13
+    ],
+    "note": "HIST 29921. Readings include Aristotle, Locke, Marx, Simmel and Keynes."
+   },
+   {
+    "a": "Biodiversity",
+    "tier": 60,
+    "aliases": [
+     "biodiv",
+     "bio diversity",
+     "biodiverse",
+     "biodiveristy"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Electronics",
+    "tier": 60,
+    "aliases": [
+     "electronic",
+     "electronics lab",
+     "elctronics"
+    ],
+    "src": [
+     2
+    ],
+    "note": "The catalog warns that this is not a course in the physics of semiconductors."
+   },
+   {
+    "a": "Bioethics",
+    "tier": 60,
+    "aliases": [
+     "bio ethics",
+     "bioethic",
+     "biomedical ethics",
+     "bioehtics"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Investments",
+    "tier": 60,
+    "aliases": [
+     "investment",
+     "investing",
+     "invest",
+     "investements"
+    ],
+    "src": [
+     1
+    ],
+    "note": "BUSN 20400. MBA students are not allowed in."
+   },
+   {
+    "a": "Swahili",
+    "tier": 60,
+    "aliases": [
+     "kiswahili",
+     "swahili 1",
+     "swahili 2",
+     "swahili 3",
+     "swahilli",
+     "swahili i"
+    ],
+    "src": [
+     15
+    ],
+    "note": "SWAH 25200. The catalog says it is easy to pronounce and quick to learn."
+   },
+   {
+    "a": "Colonizations",
+    "tier": 60,
+    "aliases": [
+     "colonization",
+     "colonizations civ",
+     "colonisations",
+     "colonisation",
+     "colonizations 1",
+     "colonizations 2",
+     "colonizations 3"
+    ],
+    "src": [
+     10
+    ],
+    "note": "All three quarters of it count for the Civ requirement."
+   },
+   {
+    "a": "Frankenstein",
+    "tier": 60,
+    "aliases": [
+     "frankinstein",
+     "frankenstien",
+     "frankenstine"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Video",
+    "tier": 60,
+    "aliases": [
+     "videos",
+     "video art",
+     "vid"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Rock",
+    "tier": 60,
+    "aliases": [
+     "rock music",
+     "rock and roll",
+     "rock n roll"
+    ],
+    "src": [
+     17
+    ],
+    "note": "The description says teaching you to appreciate rock is not the goal."
+   },
+   {
+    "a": "Memoir",
+    "tier": 60,
+    "aliases": [
+     "memoirs",
+     "memior",
+     "memoire"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Exoplanets",
+    "tier": 60,
+    "aliases": [
+     "exoplanet",
+     "exo planets",
+     "exoplanents"
+    ],
+    "src": [
+     3
+    ],
+    "note": "ASTR 12720. In Spring 2027 it is part of the Paris astronomy program."
+   },
+   {
+    "a": "Collage",
+    "tier": 85,
+    "aliases": [
+     "collages",
+     "collaging",
+     "colage"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Truth",
+    "tier": 85,
+    "aliases": [
+     "the truth",
+     "truths",
+     "truthe"
+    ],
+    "src": [
+     15
+    ],
+    "note": "LING 26020 also sorts out the kinds of untruth, such as lies versus b.s."
+   },
+   {
+    "a": "Impressionism",
+    "tier": 85,
+    "aliases": [
+     "impressionist",
+     "impressionists",
+     "impresionism"
+    ],
+    "src": [
+     18
+    ],
+    "note": "ARTH 15520 asks whether the movement was all that Parisian."
+   },
+   {
+    "a": "Morphology",
+    "tier": 85,
+    "aliases": [
+     "morph",
+     "morphologies",
+     "morpholgy"
+    ],
+    "src": [
+     15
+    ],
+    "note": "LING 21000 opens by asking why the plural of child is not childs."
+   },
+   {
+    "a": "Historiography",
+    "tier": 85,
+    "aliases": [
+     "historiographies",
+     "history methods",
+     "historigraphy"
+    ],
+    "src": [
+     13
+    ],
+    "note": "HIST 29803. Required for every history major."
+   },
+   {
+    "a": "Neuroanatomy",
+    "tier": 85,
+    "aliases": [
+     "neuro anatomy",
+     "neuroanat",
+     "neural anatomy"
+    ],
+    "src": [
+     19
+    ],
+    "note": "Taught in Paris, with dissections of mammal, fish and bird brains."
+   },
+   {
+    "a": "Neuropharmacology",
+    "tier": 85,
+    "aliases": [
+     "neuropharm",
+     "neuro pharmacology",
+     "neuropharmacolgy"
+    ],
+    "src": [
+     19,
+     14
+    ]
+   },
+   {
+    "a": "Neurogenetics",
+    "tier": 85,
+    "aliases": [
+     "neuro genetics",
+     "neurogenetic",
+     "neurogenentics"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Mineralogy",
+    "tier": 85,
+    "aliases": [
+     "minerology",
+     "minerals",
+     "mineral"
+    ],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Embryology",
+    "tier": 85,
+    "aliases": [
+     "embryo",
+     "embryos",
+     "embriology"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Immunobiology",
+    "tier": 85,
+    "aliases": [
+     "immuno biology",
+     "immunobio",
+     "immune biology"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Afrofuturism",
+    "tier": 85,
+    "aliases": [
+     "afro futurism",
+     "afrofuturist",
+     "afro-futurism",
+     "afrofuture"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Eurovision",
+    "tier": 85,
+    "aliases": [
+     "euro vision",
+     "eurovision song contest",
+     "eurovison"
+    ],
+    "src": [
+     17
+    ],
+    "note": "MUSI 23509. A whole course on the song contest that dates to 1956."
+   },
+   {
+    "a": "Girlhood",
+    "tier": 85,
+    "aliases": [
+     "girl hood",
+     "girlhoods",
+     "girls"
+    ],
+    "src": [
+     4,
+     22
+    ]
+   },
+   {
+    "a": "Moby-Dick",
+    "tier": 85,
+    "aliases": [
+     "moby dick",
+     "mobydick",
+     "moby",
+     "mobi dick"
+    ],
+    "src": [
+     4
+    ],
+    "note": "ENGL 10434. The whole quarter is one novel."
+   },
+   {
+    "a": "Populism",
+    "tier": 85,
+    "aliases": [
+     "populist",
+     "populisim",
+     "populists"
+    ],
+    "src": [
+     23
+    ],
+    "note": "PLSC 25834 is taught in the Barcelona public policy program."
+   },
+   {
+    "a": "Orientalism",
+    "tier": 85,
+    "aliases": [
+     "orientalist",
+     "orientalisim",
+     "orientalism said"
+    ],
+    "src": [
+     24,
+     25
+    ]
+   },
+   {
+    "a": "Diaspora(s)",
+    "tier": 85,
+    "aliases": [
+     "diaspora",
+     "diasporas",
+     "the diaspora",
+     "diaspra"
+    ],
+    "src": [
+     13
+    ],
+    "note": "HIST 12706. The parentheses are part of the title."
+   },
+   {
+    "a": "Portraits",
+    "tier": 85,
+    "aliases": [
+     "portrait",
+     "portraiture",
+     "portriats"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Nigeria",
+    "tier": 85,
+    "aliases": [
+     "nigera",
+     "nigerian",
+     "nigeira"
+    ],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Paradoxes",
+    "tier": 85,
+    "aliases": [
+     "paradox",
+     "the paradoxes",
+     "paradoxs"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Descartes",
+    "tier": 85,
+    "aliases": [
+     "decartes",
+     "rene descartes",
+     "descarte"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Voices",
+    "tier": 85,
+    "aliases": [
+     "voice",
+     "the voices",
+     "voicess"
+    ],
+    "src": [
+     15
+    ],
+    "note": "Each week covers one kind of voice, such as an accent or a dialect."
+   },
+   {
+    "a": "Fundamentalism",
+    "tier": 85,
+    "aliases": [
+     "fundamentalist",
+     "fundamentalists",
+     "fundementalism"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Geobiology",
+    "tier": 85,
+    "aliases": [
+     "geo biology",
+     "geobio",
+     "geobiolgy"
+    ],
+    "src": [
+     28,
+     20
+    ]
+   },
+   {
+    "a": "Estimation",
+    "tier": 85,
+    "aliases": [
+     "estimate",
+     "estimation 1",
+     "estimating",
+     "estimation i"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Biogeography",
+    "tier": 100,
+    "aliases": [
+     "bio geography",
+     "biogeo",
+     "biogeographic"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Nanomedicine",
+    "tier": 100,
+    "aliases": [
+     "nano medicine",
+     "nanomed",
+     "nano med"
+    ],
+    "src": [
+     30
+    ]
+   },
+   {
+    "a": "QuantumLab",
+    "tier": 100,
+    "aliases": [
+     "quantum lab",
+     "quantum laboratory",
+     "quantumlabs"
+    ],
+    "src": [
+     30
+    ],
+    "note": "MENG 26200. Yes, it is spelled as one word."
+   },
+   {
+    "a": "Immunopathology",
+    "tier": 100,
+    "aliases": [
+     "immuno pathology",
+     "immunopath",
+     "immune pathology"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Geochronology",
+    "tier": 100,
+    "aliases": [
+     "geo chronology",
+     "geochron",
+     "geochronolgy"
+    ],
+    "src": [
+     20
+    ],
+    "note": "GEOS 22200 covers dating mountains, ice cores and the Shroud of Turin."
+   },
+   {
+    "a": "Paleoclimatology",
+    "tier": 100,
+    "aliases": [
+     "paleo climatology",
+     "paleoclimate",
+     "palaeoclimatology",
+     "paleoclimatolgy"
+    ],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Sociophonetics",
+    "tier": 100,
+    "aliases": [
+     "socio phonetics",
+     "sociophonetic",
+     "socialphonetics"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Autoethnography",
+    "tier": 100,
+    "aliases": [
+     "auto ethnography",
+     "autoethnographic",
+     "autoethnographies"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "The Atmosphere",
+    "tier": 85,
+    "aliases": [
+     "atmosphere",
+     "atmospheres",
+     "atmos",
+     "atmosfere"
+    ],
+    "src": [
+     20,
+     28
+    ]
+   },
+   {
+    "a": "The Brontës",
+    "tier": 85,
+    "aliases": [
+     "brontes",
+     "bronte",
+     "bronte sisters",
+     "the bronte sisters",
+     "brontay"
+    ],
+    "src": [
+     4,
+     16,
+     22
+    ],
+    "note": "ENGL 28855. It asks what changes if the sisters count as collaborators."
+   },
+   {
+    "a": "The Mahābhārata",
+    "tier": 100,
+    "aliases": [
+     "mahabharata",
+     "mahabarata",
+     "mahabharat",
+     "mahabarat"
+    ],
+    "src": [
+     25
+    ],
+    "note": "SALC 20401. The epic is said to be fifteen times the length of the Bible."
+   },
+   {
+    "a": "The Sublime",
+    "tier": 100,
+    "aliases": [
+     "sublime",
+     "sublimes",
+     "sublimity"
+    ],
+    "src": [
+     31
+    ]
+   },
+   {
+    "a": "Captivity",
+    "tier": 100,
+    "aliases": [
+     "captive",
+     "captives",
+     "captivty"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Datasets",
+    "tier": 100,
+    "aliases": [
+     "data sets",
+     "dataset",
+     "data set"
+    ],
+    "src": [
+     10
+    ],
+    "note": "ANTH 23312. A statistics course built around archaeology and its gaps."
+   },
+   {
+    "a": "Caricature",
+    "tier": 100,
+    "aliases": [
+     "caricatures",
+     "charicature",
+     "caracature"
+    ],
+    "src": [
+     21
+    ],
+    "note": "MADD 13012 runs from ancient comedy to the viral meme."
+   },
+   {
+    "a": "Iconoclasm",
+    "tier": 100,
+    "aliases": [
+     "iconoclast",
+     "iconoclasms",
+     "iconoclasim"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Deuteronomy",
+    "tier": 100,
+    "aliases": [
+     "deut",
+     "duteronomy",
+     "book of deuteronomy"
+    ],
+    "src": [
+     32
+    ],
+    "note": "JWSC 20600. All the biblical readings are in Hebrew."
+   },
+   {
+    "a": "Herodotus",
+    "tier": 100,
+    "aliases": [
+     "herodotos",
+     "heroditus",
+     "herodutus"
+    ],
+    "src": [
+     31
+    ],
+    "note": "CLCV 27723. Knowing ancient Greek is welcome but not required."
+   },
+   {
+    "a": "Eisenstein",
+    "tier": 100,
+    "aliases": [
+     "sergei eisenstein",
+     "einsenstein",
+     "eisenstien"
+    ],
+    "src": [
+     18
+    ],
+    "note": "ARTH 26710. The full catalog description is three letters: TBD."
+   },
+   {
+    "a": "Pasolini",
+    "tier": 100,
+    "aliases": [
+     "pier paolo pasolini",
+     "passolini",
+     "pasollini"
+    ],
+    "src": [
+     33
+    ]
+   },
+   {
+    "a": "Gramsci",
+    "tier": 100,
+    "aliases": [
+     "antonio gramsci",
+     "gramschi",
+     "gramski"
+    ],
+    "src": [
+     33
+    ]
+   },
+   {
+    "a": "Racine",
+    "tier": 100,
+    "aliases": [
+     "jean racine",
+     "racin",
+     "rasine"
+    ],
+    "src": [
+     33
+    ]
+   },
+   {
+    "a": "Goldoni",
+    "tier": 100,
+    "aliases": [
+     "carlo goldoni",
+     "goldonni",
+     "goldini"
+    ],
+    "src": [
+     33
+    ]
+   },
+   {
+    "a": "Bruno/Campanella",
+    "tier": 100,
+    "aliases": [
+     "bruno campanella",
+     "bruno and campanella",
+     "bruno",
+     "campanella"
+    ],
+    "src": [
+     33
+    ]
+   },
+   {
+    "a": "Brevitas",
+    "tier": 100,
+    "aliases": [
+     "brevita",
+     "brevitus",
+     "brevitas calvino"
+    ],
+    "src": [
+     33
+    ],
+    "note": "An Italian course on aphorisms, epigrams and other short forms."
+   },
+   {
+    "a": "Inquisiciones",
+    "tier": 100,
+    "aliases": [
+     "inquisicion",
+     "inquisitions",
+     "the inquisition",
+     "inquisition"
+    ],
+    "src": [
+     33
+    ]
+   },
+   {
+    "a": "Lycian",
+    "tier": 100,
+    "aliases": [
+     "lycian language",
+     "lician",
+     "lycean"
+    ],
+    "src": [
+     34
+    ],
+    "note": "Students start with tomb inscriptions. Elementary Hittite comes first."
+   },
+   {
+    "a": "Ugaritic",
+    "tier": 100,
+    "aliases": [
+     "ugaritic 1",
+     "ugaritic 2",
+     "ugaritic 3",
+     "ugarit",
+     "ugaritic i"
+    ],
+    "src": [
+     34
+    ],
+    "note": "The texts date to about 1250 BC. A year of Classical Hebrew comes first."
+   },
+   {
+    "a": "Metamedia",
+    "tier": 100,
+    "aliases": [
+     "meta media",
+     "metamedium",
+     "meta-media"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Metapictures",
+    "tier": 100,
+    "aliases": [
+     "meta pictures",
+     "metapicture",
+     "meta picture"
+    ],
+    "src": [
+     21
+    ],
+    "note": "Based on an exhibition of pictures within pictures, first staged in Beijing."
+   },
+   {
+    "a": "ARTGAMES",
+    "tier": 100,
+    "aliases": [
+     "art games",
+     "artgame",
+     "art game"
+    ],
+    "src": [
+     21,
+     7
+    ],
+    "note": "MADD 20500. The catalog prints the title in all capitals."
+   },
+   {
+    "a": "Queer/Trans/Media",
+    "tier": 100,
+    "aliases": [
+     "queer trans media",
+     "queer trans and media",
+     "queertransmedia"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Photo/Modernism/Esthetic",
+    "tier": 100,
+    "aliases": [
+     "photo modernism esthetic",
+     "photo modernism aesthetic",
+     "photo modernism"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Erzaehlen",
+    "tier": 100,
+    "aliases": [
+     "erzählen",
+     "erzahlen",
+     "erzehlen",
+     "ertzahlen"
+    ],
+    "src": [
+     5
+    ],
+    "note": "An advanced German course on prose, with new authors every year."
+   },
+   {
+    "a": "Gedicht",
+    "tier": 100,
+    "aliases": [
+     "gedichte",
+     "gedict",
+     "gedicht german"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Philosophie",
+    "tier": 100,
+    "aliases": [
+     "german philosophie",
+     "philosofie",
+     "philosophie german"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Architektur",
+    "tier": 100,
+    "aliases": [
+     "arkitektur",
+     "architektur german",
+     "german architektur"
+    ],
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "academics-astronomy-physics-class",
+  "category": "academics",
+  "prompt": "Name a physics or astronomy class at UChicago.",
+  "hint": "Undergrad classes, 2023 to now. Core ones count.",
+  "rule": "Accept any undergraduate class with a PHYS or ASTR number that the College Catalog names in any edition from 2023-24 through 2026-27; any Core PHSC class in those editions about physics, astronomy, planets or physical estimation; and any class from another department in the 2026-27 catalog with Physics, Quantum or Fluid Dynamics in its title. Parts of a sequence, honors versions and near identical classes count as one answer. Course numbers count, and so does a topic that one class plainly covers. Reject graduate only classes, other PHSC classes on chemistry, climate or geology, and math, statistics, chemistry or engineering classes without those words in the title.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/physics/",
+    "title": "Physics, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/astronomyastrophysics/",
+    "title": "Astrophysics, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/physicalsciences/",
+    "title": "Physical Sciences Core, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/archives/2023-2024/thecollege/astronomyastrophysics/",
+    "title": "Astronomy and Astrophysics, College Catalog 2023-24"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/archives/2024-2025/thecollege/astronomyastrophysics/",
+    "title": "Astronomy and Astrophysics, College Catalog 2024-25"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/archives/2025-2026/thecollege/astronomyastrophysics/",
+    "title": "Astronomy and Astrophysics, College Catalog 2025-26"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/archives/2024-2025/thecollege/physics/",
+    "title": "Physics, College Catalog 2024-25"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/archives/2023-2024/thecollege/physicalsciences/",
+    "title": "Physical Sciences, College Catalog 2023-24"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciences/",
+    "title": "Biological Sciences, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/geophysicalsciences/",
+    "title": "Geophysical Sciences, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/molecularengineering/",
+    "title": "Molecular Engineering, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/computerscience/",
+    "title": "Computer Science, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/cognitivescience/",
+    "title": "Cognitive Science, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/philosophy/",
+    "title": "Philosophy, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/chemistry/",
+    "title": "Chemistry, College Catalog 2026-27"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/mathematics/",
+    "title": "Mathematics, College Catalog 2026-27"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Mechanics",
+    "tier": 10,
+    "aliases": [
+     "intro mechanics",
+     "honors mechanics",
+     "mech",
+     "mechanics 1",
+     "classical mechanics",
+     "newtonian mechanics",
+     "honors mech",
+     "130s",
+     "140s",
+     "physics 130s",
+     "130s physics",
+     "physics 140s",
+     "140s physics",
+     "honors physics",
+     "intro physics",
+     "intro to physics",
+     "physics c mechanics",
+     "mecanics",
+     "machanics",
+     "phys 13100",
+     "physics 13100",
+     "13100",
+     "phys 131",
+     "physics 131",
+     "131",
+     "phys 14100",
+     "physics 14100",
+     "14100",
+     "phys 141",
+     "physics 141",
+     "141"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Electricity and Magnetism",
+    "tier": 10,
+    "aliases": [
+     "e and m",
+     "e&m",
+     "em",
+     "e m",
+     "eandm",
+     "electricity",
+     "magnetism",
+     "electromagnetism",
+     "electro magnetism",
+     "electromag",
+     "honors electricity and magnetism",
+     "honors e and m",
+     "honors e&m",
+     "honors em",
+     "e and m 1",
+     "electricity and magnitism",
+     "electrodynamics",
+     "electricty and magnetism",
+     "phys 13200",
+     "physics 13200",
+     "13200",
+     "phys 132",
+     "physics 132",
+     "132",
+     "phys 14200",
+     "physics 14200",
+     "14200",
+     "phys 142",
+     "physics 142",
+     "142"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "General Physics",
+    "tier": 10,
+    "aliases": [
+     "physics",
+     "120s",
+     "gen phys 1",
+     "gen phys 2",
+     "gen phys 3",
+     "physics 1",
+     "physics 2",
+     "physics 3",
+     "gen phys",
+     "gen physics",
+     "general phys",
+     "general physics 1",
+     "general physics 2",
+     "general physics 3",
+     "general physics i",
+     "general physics ii",
+     "general physics iii",
+     "physics 120s",
+     "120s physics",
+     "premed physics",
+     "pre med physics",
+     "physics 101",
+     "general physics iii at mbl",
+     "basic physics",
+     "phys 12100",
+     "physics 12100",
+     "12100",
+     "phys 121",
+     "physics 121",
+     "121",
+     "phys 12200",
+     "physics 12200",
+     "12200",
+     "phys 122",
+     "physics 122",
+     "122",
+     "phys 12300",
+     "physics 12300",
+     "12300",
+     "phys 123",
+     "physics 123",
+     "123",
+     "phys 12400",
+     "physics 12400",
+     "12400",
+     "phys 124",
+     "physics 124",
+     "124"
+    ],
+    "src": [
+     0,
+     9
+    ],
+    "note": "Built for biology students and pre-meds. Calculus appears only as needed."
+   },
+   {
+    "a": "Quantum Mechanics",
+    "tier": 10,
+    "aliases": [
+     "quantum",
+     "quantum mech",
+     "quantum physics",
+     "qm",
+     "quantum 1",
+     "quantum 2",
+     "quantum mechanics 1",
+     "quantum mechanics 2",
+     "quantum mechanics i",
+     "quantum mechanics ii",
+     "intro to quantum mechanics",
+     "introductory quantum mechanics",
+     "intermediate quantum mechanics",
+     "engineering quantum mechanics",
+     "quantum theory",
+     "quantum mechanic",
+     "quantum mecanics",
+     "phys 23410",
+     "physics 23410",
+     "23410",
+     "phys 23510",
+     "physics 23510",
+     "23510",
+     "phys 23400",
+     "physics 23400",
+     "23400",
+     "phys 234",
+     "physics 234",
+     "234",
+     "chem 26100",
+     "meng 21300"
+    ],
+    "src": [
+     0,
+     10,
+     14
+    ]
+   },
+   {
+    "a": "Waves, Optics, and Heat",
+    "tier": 30,
+    "aliases": [
+     "waves",
+     "optics",
+     "light",
+     "sound",
+     "acoustics",
+     "light and sound",
+     "heat",
+     "waves and optics",
+     "waves optics heat",
+     "honors waves",
+     "honors waves optics and heat",
+     "woh",
+     "wave optics and heat",
+     "optics and heat",
+     "waves and heat",
+     "light and waves",
+     "phys 13300",
+     "physics 13300",
+     "phys 133",
+     "physics 133",
+     "phys 14300",
+     "physics 14300",
+     "14300",
+     "phys 143",
+     "physics 143",
+     "143"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Black Holes",
+    "tier": 30,
+    "aliases": [
+     "black hole",
+     "gravitational waves",
+     "blackholes",
+     "black holes class",
+     "intro to black holes",
+     "blackhole",
+     "core black holes",
+     "astr 12610",
+     "astro 12610",
+     "12610",
+     "phsc 12610"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The lab work includes a robotic telescope."
+   },
+   {
+    "a": "The Big Bang",
+    "tier": 30,
+    "aliases": [
+     "big bang",
+     "bigbang",
+     "big bang theory",
+     "the big bang theory",
+     "core big bang",
+     "big bang class",
+     "astr 12620",
+     "astro 12620",
+     "12620",
+     "phsc 12620"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Stars",
+    "tier": 30,
+    "aliases": [
+     "star",
+     "the stars",
+     "stars class",
+     "core stars",
+     "intro to stars",
+     "sun",
+     "astr 12700",
+     "astro 12700",
+     "12700",
+     "astr 127",
+     "astro 127",
+     "127",
+     "phsc 12700",
+     "phsc 127"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Galaxies",
+    "tier": 30,
+    "aliases": [
+     "galaxy",
+     "galaxys",
+     "galaxies class",
+     "core galaxies",
+     "gallaxies",
+     "the galaxy",
+     "intro to galaxies",
+     "astr 12710",
+     "astro 12710",
+     "12710",
+     "phsc 12710"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Starts from Galileo pointing a telescope skyward and ends up at dark matter."
+   },
+   {
+    "a": "Exoplanets",
+    "tier": 30,
+    "aliases": [
+     "exoplanet",
+     "exo planets",
+     "planets",
+     "planet",
+     "planetary",
+     "extrasolar planets",
+     "exo planet",
+     "core exoplanets",
+     "planetary science",
+     "other planets",
+     "astr 12720",
+     "astro 12720",
+     "12720",
+     "phsc 12720"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Introduction to Astrophysics",
+    "tier": 30,
+    "aliases": [
+     "astrophysics",
+     "intro to astrophysics",
+     "intro astrophysics",
+     "astro",
+     "intro astronomy",
+     "astrophysics 1",
+     "astronomy",
+     "intro to astronomy",
+     "introduction to astronomy",
+     "intro astro",
+     "intro to astro",
+     "astro 101",
+     "astronomy 101",
+     "astro physics",
+     "general astronomy",
+     "astr 13300",
+     "astro 13300",
+     "astr 133",
+     "astro 133"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Physics for Future Presidents",
+    "tier": 30,
+    "aliases": [
+     "future presidents",
+     "physics for presidents",
+     "pffp",
+     "physics for future president",
+     "presidents physics",
+     "physics for future presidents 1",
+     "physics for future presidents energy and sustainability",
+     "physics for future presidents fundamental concepts and applications",
+     "physics for poets",
+     "energy and sustainability",
+     "physics for non majors",
+     "core physics",
+     "phsc 11600",
+     "11600",
+     "phsc 116",
+     "116",
+     "phsc 11700",
+     "11700",
+     "phsc 117",
+     "117"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Advanced Quantum Mechanics",
+    "tier": 60,
+    "aliases": [
+     "advanced quantum",
+     "quantum 3",
+     "quantum mechanics 3",
+     "quantum mechanics iii",
+     "adv quantum",
+     "advanced qm",
+     "advanced quantum physics",
+     "advanced quantum mech",
+     "phys 24310",
+     "physics 24310",
+     "24310"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Intermediate Mechanics",
+    "tier": 60,
+    "aliases": [
+     "intermediate mech",
+     "lagrangian mechanics",
+     "hamiltonian mechanics",
+     "intermediate classical mechanics",
+     "analytical mechanics",
+     "advanced mechanics",
+     "inter mechanics",
+     "mechanics 2",
+     "phys 18500",
+     "physics 18500",
+     "18500",
+     "phys 185",
+     "physics 185",
+     "185"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Intermediate Electricity and Magnetism",
+    "tier": 60,
+    "aliases": [
+     "intermediate e and m",
+     "intermediate e&m",
+     "intermediate em",
+     "intermediate electricity and magnetism 1",
+     "intermediate electricity and magnetism 2",
+     "intermediate electricity and magnetism i",
+     "intermediate electricity and magnetism ii",
+     "advanced e and m",
+     "advanced e&m",
+     "advanced electricity and magnetism",
+     "e and m 2",
+     "intermediate electromagnetism",
+     "phys 22500",
+     "physics 22500",
+     "22500",
+     "phys 225",
+     "physics 225",
+     "225",
+     "phys 22700",
+     "physics 22700",
+     "22700",
+     "phys 227",
+     "physics 227",
+     "227"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Statistical and Thermal Physics",
+    "tier": 60,
+    "aliases": [
+     "stat mech",
+     "statistical mechanics",
+     "thermodynamics",
+     "thermo",
+     "thermal physics",
+     "statistical physics",
+     "stat thermal",
+     "thermal",
+     "stat phys",
+     "stat and thermal physics",
+     "stat and thermal",
+     "thermodynamic",
+     "thermal and statistical physics",
+     "phys 27900",
+     "physics 27900",
+     "27900",
+     "phys 279",
+     "physics 279",
+     "279"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Experimental Physics",
+    "tier": 60,
+    "aliases": [
+     "experimental",
+     "lab",
+     "physics lab",
+     "experimental physics 1",
+     "experimental physics 2",
+     "experimental physics 3",
+     "experimental physics i",
+     "experimental physics ii",
+     "experimental physics iii",
+     "advanced lab",
+     "experimental phys",
+     "exp phys",
+     "lab physics",
+     "advanced physics lab",
+     "phys 21101",
+     "physics 21101",
+     "21101",
+     "phys 21102",
+     "physics 21102",
+     "21102",
+     "phys 21103",
+     "physics 21103",
+     "21103"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A lab sequence that lasts all year."
+   },
+   {
+    "a": "Electronics",
+    "tier": 60,
+    "aliases": [
+     "electronic",
+     "circuits",
+     "intro to electronics",
+     "electronics lab",
+     "electronics class",
+     "circuitry",
+     "electonics",
+     "phys 22600",
+     "physics 22600",
+     "22600",
+     "phys 226",
+     "physics 226",
+     "226"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The catalog warns that it is not a course in the physics of semiconductors."
+   },
+   {
+    "a": "Solid State Physics",
+    "tier": 60,
+    "aliases": [
+     "solid state",
+     "condensed matter",
+     "condensed matter physics",
+     "solidstate",
+     "solid state phys",
+     "solids",
+     "intro to solid state physics",
+     "phys 23600",
+     "physics 23600",
+     "23600",
+     "phys 236",
+     "physics 236",
+     "236"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nuclei and Elementary Particles",
+    "tier": 60,
+    "aliases": [
+     "particle physics",
+     "particle",
+     "high energy",
+     "nuclear physics",
+     "elementary particles",
+     "nuclei",
+     "particles",
+     "nuclear",
+     "nuclei and particles",
+     "nuclear and particle physics",
+     "particle phys",
+     "elementary particle physics",
+     "high energy physics",
+     "atomic physics",
+     "phys 23700",
+     "physics 23700",
+     "phys 237",
+     "physics 237"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Quantum Field Theory",
+    "tier": 60,
+    "aliases": [
+     "quantum field theory",
+     "qft",
+     "intro to quantum field theory",
+     "intro to qft",
+     "field theory",
+     "quantum fields",
+     "intro qft",
+     "phys 24510",
+     "physics 24510",
+     "24510"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Closes with ideas about what lies beyond the Standard Model."
+   },
+   {
+    "a": "Computational Physics",
+    "tier": 60,
+    "aliases": [
+     "comp phys",
+     "comp physics",
+     "computer physics",
+     "physics coding",
+     "computational phys",
+     "coding for physics",
+     "computation physics",
+     "physics simulations",
+     "phys 25000",
+     "physics 25000",
+     "phys 250",
+     "physics 250"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Spacetime and Black Holes",
+    "tier": 60,
+    "aliases": [
+     "spacetime",
+     "space time",
+     "space time and black holes",
+     "general relativity",
+     "relativity",
+     "gr",
+     "special relativity",
+     "theory of relativity",
+     "gravity",
+     "gen rel",
+     "einstein",
+     "space time black holes",
+     "phys 26400",
+     "physics 26400",
+     "phys 264",
+     "physics 264"
+    ],
+    "src": [
+     0
+    ],
+    "note": "An introduction to general relativity, event horizons included."
+   },
+   {
+    "a": "Mathematical Methods in Physics",
+    "tier": 60,
+    "aliases": [
+     "math methods",
+     "math methods in physics",
+     "mathematical methods",
+     "mathematical methods of physics",
+     "math for physics",
+     "methods of math physics",
+     "math methods in the physical sciences",
+     "mathematical methods in the physical sciences",
+     "phys 22100",
+     "physics 22100",
+     "phys 221",
+     "physics 221"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Matter, Energy, Space, and Time",
+    "tier": 60,
+    "aliases": [
+     "mest",
+     "matter energy space time",
+     "space and time",
+     "matter and energy",
+     "matter energy",
+     "matter",
+     "energy space and time",
+     "space",
+     "matter space energy and time",
+     "matter space and time",
+     "astr 12600",
+     "astro 12600",
+     "12600",
+     "astr 126",
+     "astro 126",
+     "126",
+     "phsc 12600",
+     "phsc 126"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "The Search for Extraterrestrial Life",
+    "tier": 60,
+    "aliases": [
+     "extraterrestrial life",
+     "aliens",
+     "alien",
+     "search for aliens",
+     "search for extraterrestrial life",
+     "extra terrestrial life",
+     "alien life",
+     "seti",
+     "astrobiology",
+     "search for life",
+     "extraterrestrials",
+     "et",
+     "astr 18000",
+     "astro 18000",
+     "18000",
+     "astr 180",
+     "astro 180",
+     "180",
+     "phsc 18000",
+     "phsc 180"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Runs from moons in the Solar System out to life around other stars."
+   },
+   {
+    "a": "The Milky Way",
+    "tier": 60,
+    "aliases": [
+     "milky way",
+     "milkyway",
+     "milky way galaxy",
+     "our galaxy",
+     "the milkyway",
+     "astr 18100",
+     "astro 18100",
+     "18100",
+     "astr 181",
+     "astro 181",
+     "181",
+     "phsc 18100",
+     "phsc 181"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "The Origin and Evolution of the Universe",
+    "tier": 60,
+    "aliases": [
+     "origin of the universe",
+     "evolution of the universe",
+     "the universe",
+     "universe",
+     "origins of the universe",
+     "origin and evolution of universe",
+     "origins and evolution of the universe",
+     "history of the universe",
+     "astr 18200",
+     "astro 18200",
+     "18200",
+     "astr 182",
+     "astro 182",
+     "182",
+     "phsc 18200",
+     "phsc 182"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Off limits if you have already taken The Big Bang."
+   },
+   {
+    "a": "The Physics of Stars",
+    "tier": 60,
+    "aliases": [
+     "physics of stars",
+     "stellar physics",
+     "stellar astrophysics",
+     "star physics",
+     "stellar evolution",
+     "stars physics",
+     "physics of stars an introduction",
+     "stellar structure",
+     "astrophysics of stars",
+     "astr 24100",
+     "astro 24100",
+     "24100",
+     "astr 241",
+     "astro 241",
+     "241",
+     "astr 11901",
+     "astro 11901",
+     "11901",
+     "phsc 11901"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Cosmological Physics",
+    "tier": 60,
+    "aliases": [
+     "cosmology",
+     "cosmo",
+     "cosmological",
+     "intro to cosmology",
+     "physical cosmology",
+     "physics of cosmology",
+     "cosmology physics",
+     "cosmological phys",
+     "astr 24300",
+     "astro 24300",
+     "24300",
+     "astr 243",
+     "astro 243",
+     "243"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Its prerequisite is either radiation processes or quantum mechanics."
+   },
+   {
+    "a": "Physics and Contemporary Architecture",
+    "tier": 60,
+    "aliases": [
+     "physics and architecture",
+     "architecture physics",
+     "physics of architecture",
+     "contemporary architecture",
+     "architecture and physics",
+     "physics architecture",
+     "architecture",
+     "phsc 11800",
+     "11800",
+     "phsc 118",
+     "118",
+     "arch 11800",
+     "chst 11800"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Modern Physics",
+    "tier": 60,
+    "aliases": [
+     "modern physics in the everyday world",
+     "paradoxes in modern physics",
+     "modern physics 1",
+     "modern physics 2",
+     "everyday physics",
+     "physics paradoxes",
+     "paradoxes",
+     "modern phys",
+     "phsc 11100",
+     "11100",
+     "phsc 111",
+     "111",
+     "phsc 11200",
+     "11200",
+     "phsc 112",
+     "112"
+    ],
+    "src": [
+     7
+    ],
+    "note": "One half covered lasers and microwaves, the other half paradoxes."
+   },
+   {
+    "a": "Origin and Evolution of the Solar System and the Earth",
+    "tier": 60,
+    "aliases": [
+     "solar system",
+     "the solar system",
+     "origin of the solar system",
+     "evolution of the solar system",
+     "origin and evolution of the solar system",
+     "solar system and the earth",
+     "origin of the earth",
+     "phsc 10100",
+     "10100",
+     "phsc 101",
+     "101"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Quantum Computing",
+    "tier": 60,
+    "aliases": [
+     "quantum computation",
+     "intro to quantum computing",
+     "introduction to quantum computing",
+     "quantum computers",
+     "quantum computer",
+     "quantum computer systems",
+     "quantum computing an introduction",
+     "quantum information",
+     "quantum info",
+     "cmsc 22880",
+     "cmsc 19928",
+     "cmsc 22900",
+     "meng 26400"
+    ],
+    "src": [
+     10,
+     11
+    ]
+   },
+   {
+    "a": "Fluid Measurement and Visualization",
+    "tier": 85,
+    "aliases": [
+     "fluids",
+     "fluid dynamics",
+     "fluid mechanics",
+     "fluid measurement",
+     "fluid visualization",
+     "fluid physics",
+     "fluid",
+     "fluid flow",
+     "measuring fluids",
+     "phys 26200",
+     "physics 26200",
+     "phys 262",
+     "physics 262"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Covers particle, laser and shadowgraph ways of making a flow visible."
+   },
+   {
+    "a": "Creative Machines and Innovative Instrumentation",
+    "tier": 85,
+    "aliases": [
+     "creative machines",
+     "innovative instrumentation",
+     "instrumentation",
+     "creative machine",
+     "machines",
+     "creative machines and instrumentation",
+     "building machines",
+     "creative machines and innovative instruments",
+     "phys 21400",
+     "physics 21400",
+     "21400",
+     "phys 214",
+     "physics 214",
+     "214",
+     "astr 21400",
+     "astro 21400",
+     "astr 214",
+     "astro 214",
+     "cmsc 21400"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Shared with astronomy and computer science. No previous experience is expected."
+   },
+   {
+    "a": "Participation in Research",
+    "tier": 85,
+    "aliases": [
+     "research",
+     "undergrad research",
+     "undergraduate research",
+     "physics research",
+     "astronomy research",
+     "astrophysics research",
+     "independent research",
+     "independent study",
+     "phys 29700",
+     "physics 29700",
+     "29700",
+     "phys 297",
+     "physics 297",
+     "297",
+     "astr 29700",
+     "astro 29700",
+     "astr 297",
+     "astro 297"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bachelor's Thesis",
+    "tier": 85,
+    "aliases": [
+     "thesis",
+     "honors thesis",
+     "ba thesis",
+     "bs thesis",
+     "senior thesis",
+     "bachelors thesis 1",
+     "physics thesis",
+     "astrophysics thesis",
+     "bachelor thesis",
+     "astronomy thesis",
+     "phys 29100",
+     "physics 29100",
+     "29100",
+     "phys 291",
+     "physics 291",
+     "291",
+     "phys 29200",
+     "physics 29200",
+     "29200",
+     "phys 292",
+     "physics 292",
+     "292",
+     "phys 29300",
+     "physics 29300",
+     "29300",
+     "phys 293",
+     "physics 293",
+     "293",
+     "astr 29900",
+     "astro 29900",
+     "29900",
+     "astr 299",
+     "astro 299",
+     "299"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nonlinear Dynamics and Chaos",
+    "tier": 85,
+    "aliases": [
+     "chaos",
+     "chaos theory",
+     "nonlinear dynamics",
+     "non linear dynamics",
+     "non linear dynamics and chaos",
+     "nonlinear",
+     "dynamical systems",
+     "dynamics",
+     "phys 25200",
+     "physics 25200",
+     "25200",
+     "phys 252",
+     "physics 252",
+     "252"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Big Discoveries and Big Problems about the Universe",
+    "tier": 85,
+    "aliases": [
+     "big discoveries and big problems",
+     "big problems and big discoveries",
+     "big problems and big discoveries about the universe",
+     "big discoveries",
+     "big problems about the universe",
+     "big discoveries about the universe",
+     "big problems",
+     "problems about the universe",
+     "astr 19500",
+     "astro 19500",
+     "19500",
+     "astr 195",
+     "astro 195",
+     "195"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Introduction to Python Programming with Applications to Astrophysics",
+    "tier": 85,
+    "aliases": [
+     "python",
+     "intro to python",
+     "python for astrophysics",
+     "intro to python programming with applications to astrophysics",
+     "astrophysics python",
+     "python programming",
+     "introduction to python",
+     "intro to python with applications to astrophysics",
+     "astro python",
+     "coding",
+     "astr 20500",
+     "astro 20500",
+     "20500",
+     "astr 205",
+     "astro 205",
+     "205"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Statistical Techniques in Astrophysics",
+    "tier": 85,
+    "aliases": [
+     "statistical techniques",
+     "statistics in astrophysics",
+     "stats for astrophysics",
+     "astrophysics stats",
+     "astrostatistics",
+     "astro stats",
+     "statistical astrophysics",
+     "statistical methods in astrophysics",
+     "astr 21000",
+     "astro 21000",
+     "21000",
+     "astr 210",
+     "astro 210",
+     "210"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Computational Techniques in Astrophysics",
+    "tier": 85,
+    "aliases": [
+     "computational techniques",
+     "computational astrophysics",
+     "comp astro",
+     "comp astrophysics",
+     "computational methods in astrophysics",
+     "astro computing",
+     "computational astronomy",
+     "astr 21100",
+     "astro 21100",
+     "21100",
+     "astr 211",
+     "astro 211",
+     "211"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Observational Techniques in Astrophysics",
+    "tier": 85,
+    "aliases": [
+     "observational techniques",
+     "observational astronomy",
+     "observational astrophysics",
+     "telescopes",
+     "telescope",
+     "observing",
+     "observational techniques in astronomy",
+     "astronomy lab",
+     "astr 21200",
+     "astro 21200",
+     "astr 212",
+     "astro 212"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Students may use a telescope on campus or drive a distant one by remote."
+   },
+   {
+    "a": "Physics of Galaxies",
+    "tier": 85,
+    "aliases": [
+     "the physics of galaxies",
+     "galaxy physics",
+     "galactic physics",
+     "galaxies physics",
+     "astrophysics of galaxies",
+     "galaxy astrophysics",
+     "astr 23900",
+     "astro 23900",
+     "23900",
+     "astr 239",
+     "astro 239",
+     "239"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Radiation Processes in Astrophysics",
+    "tier": 85,
+    "aliases": [
+     "radiation processes",
+     "radiation",
+     "radiative processes",
+     "radiative processes in astrophysics",
+     "radiation in astrophysics",
+     "radiation physics",
+     "radiation process",
+     "astr 25400",
+     "astro 25400",
+     "25400",
+     "astr 254",
+     "astro 254",
+     "254"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Astrophysics of Exoplanets",
+    "tier": 85,
+    "aliases": [
+     "exoplanet astrophysics",
+     "physics of exoplanets",
+     "exoplanets astrophysics",
+     "exoplanet physics",
+     "astrophysics of planets",
+     "advanced exoplanets",
+     "astr 25800",
+     "astro 25800",
+     "25800",
+     "astr 258",
+     "astro 258",
+     "258"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The topic list includes the colonization of exoplanets."
+   },
+   {
+    "a": "Field Course in Astronomy and Astrophysics",
+    "tier": 85,
+    "aliases": [
+     "field course",
+     "astronomy field course",
+     "field course in astronomy",
+     "astrophysics field course",
+     "field course in astrophysics",
+     "astro field course",
+     "astronomy field trip",
+     "astr 29001",
+     "astro 29001",
+     "29001",
+     "astr 29002",
+     "astro 29002",
+     "29002",
+     "astr 29003",
+     "astro 29003",
+     "29003"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Ends in a paper meant for a professional journal. Capped at 10 students."
+   },
+   {
+    "a": "The Physics of the Dark Universe",
+    "tier": 85,
+    "aliases": [
+     "dark matter",
+     "dark universe",
+     "physics of the dark universe",
+     "dark energy",
+     "physics of dark matter",
+     "dark matter and dark energy",
+     "dark universe physics",
+     "astr 24500",
+     "astro 24500",
+     "24500",
+     "astr 245",
+     "astro 245",
+     "245"
+    ],
+    "src": [
+     4
+    ],
+    "note": "About 85 percent of the mass in the universe is its subject. Nobody knows what it is."
+   },
+   {
+    "a": "From Fossils to Fermi's Paradox",
+    "tier": 85,
+    "aliases": [
+     "fermis paradox",
+     "fermi paradox",
+     "fossils to fermis paradox",
+     "fossils to fermi",
+     "origin and evolution of intelligent life",
+     "intelligent life",
+     "from fossils to fermis paradox origin and evolution of intelligent life",
+     "astr 18700",
+     "astro 18700",
+     "18700",
+     "astr 187",
+     "astro 187",
+     "187"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Asks if we are alone, using paleontology, cognitive science and astronomy."
+   },
+   {
+    "a": "Are We Doomed? Confronting the End of the World",
+    "tier": 85,
+    "aliases": [
+     "are we doomed",
+     "end of the world",
+     "doomed",
+     "confronting the end of the world",
+     "apocalypse",
+     "doomsday",
+     "are we doomed class",
+     "we are doomed",
+     "astr 21700",
+     "astro 21700",
+     "21700",
+     "astr 217",
+     "astro 217",
+     "217"
+    ],
+    "src": [
+     3
+    ],
+    "note": "The perils on offer included nuclear war, climate change and pandemics."
+   },
+   {
+    "a": "What Makes a Planet Habitable?",
+    "tier": 85,
+    "aliases": [
+     "habitable planets",
+     "planet habitability",
+     "habitable planet",
+     "habitability",
+     "planetary habitability",
+     "what makes a planet livable",
+     "what makes planets habitable",
+     "astr 22060",
+     "astro 22060",
+     "22060",
+     "geos 22060"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Histories of Women in Science",
+    "tier": 85,
+    "aliases": [
+     "women in science",
+     "history of women in science",
+     "women in stem",
+     "women in astronomy",
+     "women in physics",
+     "astr 23700",
+     "astro 23700",
+     "astr 237",
+     "astro 237",
+     "phsc 27010"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Life in the Universe",
+    "tier": 85,
+    "aliases": [
+     "life in the universe 1",
+     "life in the universe 2",
+     "life in universe",
+     "development of life on earth",
+     "life on other planets",
+     "life elsewhere in the universe",
+     "interstellar travel",
+     "phsc 11400",
+     "11400",
+     "phsc 114",
+     "114",
+     "phsc 11500",
+     "11500",
+     "phsc 115",
+     "115"
+    ],
+    "src": [
+     7
+    ],
+    "note": "The second half took up the physics of travel between stars and galaxies."
+   },
+   {
+    "a": "Getting Something for Nothing",
+    "tier": 85,
+    "aliases": [
+     "something for nothing",
+     "fermi problems",
+     "fermi estimation",
+     "estimation",
+     "fermi problem",
+     "getting something from nothing",
+     "back of the envelope",
+     "phsc 11900",
+     "11900",
+     "phsc 119",
+     "119",
+     "geos 25600"
+    ],
+    "src": [
+     2
+    ],
+    "note": "A whole course on Fermi problems."
+   },
+   {
+    "a": "Earth as a Planet",
+    "tier": 85,
+    "aliases": [
+     "earth as a planet exploring our place in the universe",
+     "exploring our place in the universe",
+     "our place in the universe",
+     "earth planet",
+     "earth",
+     "planet earth",
+     "phsc 10800",
+     "10800",
+     "phsc 108",
+     "108"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Biological Physics",
+    "tier": 85,
+    "aliases": [
+     "biophysics",
+     "bio physics",
+     "physics of biology",
+     "physics of life",
+     "biology physics",
+     "biological phys",
+     "physics of living systems",
+     "phys 25500",
+     "physics 25500",
+     "25500",
+     "phys 255",
+     "physics 255",
+     "255",
+     "bios 21506"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Introduction to Medical Physics and Medical Imaging",
+    "tier": 85,
+    "aliases": [
+     "medical physics",
+     "medical imaging",
+     "intro to medical physics",
+     "med physics",
+     "intro to medical physics and medical imaging",
+     "med phys",
+     "introduction to medical physics",
+     "health physics",
+     "bios 29326"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Physics of the Earth",
+    "tier": 85,
+    "aliases": [
+     "the physics of the earth",
+     "earth physics",
+     "geophysics",
+     "intro to geophysics",
+     "physics of earth",
+     "geos 21200"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Topics in Mathematical Physics",
+    "tier": 100,
+    "aliases": [
+     "mathematical physics",
+     "math physics",
+     "tensors",
+     "math phys",
+     "group theory",
+     "tensors and groups",
+     "theoretical physics",
+     "phys 22300",
+     "physics 22300",
+     "22300",
+     "phys 223",
+     "physics 223",
+     "223"
+    ],
+    "src": [
+     6
+    ],
+    "note": "A short introduction to tensors and groups."
+   },
+   {
+    "a": "Science with Large Astronomical Surveys",
+    "tier": 100,
+    "aliases": [
+     "astronomical surveys",
+     "large surveys",
+     "science with large surveys",
+     "large astronomical surveys",
+     "sky surveys",
+     "astronomy surveys",
+     "surveys",
+     "astr 28500",
+     "astro 28500",
+     "28500",
+     "astr 285",
+     "astro 285",
+     "285"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Undergraduate Research Seminar",
+    "tier": 100,
+    "aliases": [
+     "research seminar",
+     "astronomy seminar",
+     "astrophysics seminar",
+     "undergrad research seminar",
+     "astro seminar",
+     "seminar",
+     "astr 29800",
+     "astro 29800",
+     "29800",
+     "astr 298",
+     "astro 298",
+     "298"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Philosophical Problems in Cosmology",
+    "tier": 100,
+    "aliases": [
+     "philosophy of cosmology",
+     "philosophical problems",
+     "philosophical cosmology",
+     "philosophical problems of cosmology",
+     "cosmology philosophy",
+     "astr 18800",
+     "astro 18800",
+     "18800",
+     "astr 188",
+     "astro 188",
+     "188",
+     "phsc 18800",
+     "phsc 188"
+    ],
+    "src": [
+     3
+    ],
+    "note": "It considered whether the universe might be a computer simulation."
+   },
+   {
+    "a": "Interpreting Nature: On the Relation Between Art and Science",
+    "tier": 100,
+    "aliases": [
+     "interpreting nature",
+     "art and science",
+     "relation between art and science",
+     "on the relation between art and science",
+     "science and art",
+     "astr 18850",
+     "astro 18850",
+     "18850"
+    ],
+    "src": [
+     5
+    ],
+    "note": "The final project goes into an art exhibit."
+   },
+   {
+    "a": "Mapping the Heavens: Early Astronomical Surveys",
+    "tier": 100,
+    "aliases": [
+     "mapping the heavens",
+     "early astronomical surveys",
+     "mapping the sky",
+     "mapping the stars",
+     "star maps",
+     "history of astronomy surveys",
+     "astr 18900",
+     "astro 18900",
+     "18900",
+     "astr 189",
+     "astro 189",
+     "189",
+     "phsc 18900",
+     "phsc 189"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Used the original photographic glass plates, mostly as scans."
+   },
+   {
+    "a": "Tutorial in Astronomy and Astrophysics",
+    "tier": 100,
+    "aliases": [
+     "astronomy tutorial",
+     "tutorial in astronomy",
+     "astrophysics tutorial",
+     "tutorial",
+     "tutorial in astrophysics",
+     "astr 20000",
+     "astro 20000",
+     "20000",
+     "astr 200",
+     "astro 200",
+     "200"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Machine Learning and Data Science in Astrophysics",
+    "tier": 100,
+    "aliases": [
+     "introduction to machine learning and data science with applications in astrophysics",
+     "intro to machine learning and data science with applications in astrophysics",
+     "machine learning",
+     "machine learning in astrophysics",
+     "ml",
+     "astro machine learning",
+     "data science in astrophysics",
+     "astrophysics machine learning",
+     "ai",
+     "astr 22100",
+     "astro 22100",
+     "astr 221",
+     "astro 221"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Historical Highlights in Astronomy from Hipparcos to Hubble",
+    "tier": 100,
+    "aliases": [
+     "hipparcos to hubble",
+     "historical highlights in astronomy",
+     "history of astronomy",
+     "astronomy history",
+     "from hipparcos to hubble",
+     "historical astronomy",
+     "hubble",
+     "astr 23500",
+     "astro 23500",
+     "23500",
+     "astr 235",
+     "astro 235",
+     "235"
+    ],
+    "src": [
+     5
+    ],
+    "note": "The catalog promises a run from ancient Greeks to modern Geeks."
+   },
+   {
+    "a": "Order-of-Magnitude Astrophysics",
+    "tier": 100,
+    "aliases": [
+     "order of magnitude",
+     "order of magnitude physics",
+     "orders of magnitude",
+     "order of magnitude estimation",
+     "astr 25000",
+     "astro 25000",
+     "astr 250",
+     "astro 250"
+    ],
+    "src": [
+     3
+    ],
+    "note": "Practice at getting roughly the right answer on the back of an envelope."
+   },
+   {
+    "a": "Sense and Sensibility and Science",
+    "tier": 100,
+    "aliases": [
+     "sense and sensibility",
+     "sense sensibility and science",
+     "sense sensibility science",
+     "sense and sensability and science",
+     "astr 26021",
+     "astro 26021",
+     "26021"
+    ],
+    "src": [
+     5
+    ],
+    "note": "About the errors humans make when they think, and how science tries to limit them."
+   },
+   {
+    "a": "Current Topics in Astrophysics",
+    "tier": 100,
+    "aliases": [
+     "topics in astrophysics",
+     "current topics",
+     "astrophysics topics",
+     "current astrophysics",
+     "astr 28200",
+     "astro 28200",
+     "28200",
+     "astr 282",
+     "astro 282",
+     "282"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Cosmic Surveys",
+    "tier": 100,
+    "aliases": [
+     "cosmic survey",
+     "galaxy surveys",
+     "cosmology surveys",
+     "survey cosmology",
+     "cosmological surveys",
+     "astr 28600",
+     "astro 28600",
+     "28600",
+     "astr 286",
+     "astro 286",
+     "286"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Counterhistories of Mathematics and Astronomy",
+    "tier": 100,
+    "aliases": [
+     "counterhistories",
+     "counter histories of mathematics and astronomy",
+     "counterhistories of astronomy",
+     "counterhistories of math and astronomy",
+     "history of math and astronomy",
+     "counterhistory of astronomy",
+     "astr 29000",
+     "astro 29000",
+     "29000",
+     "astr 290",
+     "astro 290",
+     "290",
+     "hips 27010"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Cosmos and Conscience: Looking for Ourselves Elsewhere",
+    "tier": 100,
+    "aliases": [
+     "cosmos and conscience",
+     "cosmos",
+     "looking for ourselves elsewhere",
+     "cosmos and consciousness",
+     "the cosmos",
+     "astr 23000",
+     "astro 23000",
+     "23000",
+     "astr 230",
+     "astro 230",
+     "230"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Physics of Behavior",
+    "tier": 100,
+    "aliases": [
+     "behavior physics",
+     "behavioral physics",
+     "physics of behaviour",
+     "the physics of behavior",
+     "bios 22258"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Goes from ion channels in single cells up to the flight paths of flocks."
+   },
+   {
+    "a": "Geophysical Fluid Dynamics",
+    "tier": 100,
+    "aliases": [
+     "gfd",
+     "geophysical fluids",
+     "geo fluid dynamics",
+     "geophysical fluid mechanics",
+     "geophysical fluid dynamics foundations",
+     "atmospheric physics",
+     "geos 24230",
+     "geos 24240",
+     "geos 24250"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Polymer Physics",
+    "tier": 100,
+    "aliases": [
+     "polymers",
+     "polymer",
+     "physics of polymers",
+     "polymer phys",
+     "soft matter",
+     "meng 25120"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Physics of Solid State Semiconductor Devices",
+    "tier": 100,
+    "aliases": [
+     "semiconductor physics",
+     "semiconductors",
+     "semiconductor devices",
+     "physics of semiconductors",
+     "solid state semiconductor devices",
+     "semi conductors",
+     "semiconductor",
+     "meng 26620"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Intermediate Quantum Engineering",
+    "tier": 100,
+    "aliases": [
+     "quantum engineering",
+     "intermediate quantum engineering 1",
+     "intermediate quantum engineering 2",
+     "quantum eng",
+     "quantum engineering 2",
+     "meng 26100",
+     "meng 26110"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "QuantumLab",
+    "tier": 100,
+    "aliases": [
+     "quantum lab",
+     "quantum labs",
+     "quantum laboratory",
+     "quantum experiments",
+     "meng 26200"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Foundations of Quantum Optics",
+    "tier": 100,
+    "aliases": [
+     "quantum optics",
+     "intro to quantum optics",
+     "foundation of quantum optics",
+     "quantum light",
+     "meng 26500"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Electronic and Quantum Materials for Technology",
+    "tier": 100,
+    "aliases": [
+     "quantum materials",
+     "electronic and quantum materials",
+     "electronic materials",
+     "quantum materials for technology",
+     "meng 26600"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Solid-State Spins for Quantum Science and Technology",
+    "tier": 100,
+    "aliases": [
+     "solid state spins",
+     "spins",
+     "quantum science",
+     "quantum science and technology",
+     "quantum technology",
+     "spin physics",
+     "meng 26640"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Quantum Molecular and Materials Modeling",
+    "tier": 100,
+    "aliases": [
+     "quantum modeling",
+     "quantum molecular modeling",
+     "quantum materials modeling",
+     "molecular and materials modeling",
+     "quantum simulation",
+     "chem 26800",
+     "meng 25510"
+    ],
+    "src": [
+     10,
+     14
+    ]
+   },
+   {
+    "a": "Mathematics of Quantum Mechanics",
+    "tier": 100,
+    "aliases": [
+     "math of quantum mechanics",
+     "math of quantum",
+     "mathematics of quantum",
+     "quantum math",
+     "maths of quantum mechanics",
+     "math 18600"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Aristotle's Physics: Matter, Form, and Motion",
+    "tier": 100,
+    "aliases": [
+     "aristotles physics",
+     "aristotle physics",
+     "aristotle",
+     "matter form and motion",
+     "physics by aristotle",
+     "phil 23115"
+    ],
+    "src": [
+     13
+    ],
+    "note": "A philosophy course. The reading is much of Aristotle's first three books."
+   }
+  ]
+ },
+ {
+  "id": "academics-theater-dance-class",
+  "category": "academics",
+  "prompt": "Name a theater or dance class at UChicago.",
+  "hint": "Any TAPS number in this year's catalog. Tech counts too.",
+  "rule": "Accept any course with a TAPS (Theater and Performance Studies) number anywhere in the 2026-2027 College Catalog: the TAPS page plus courses on other program pages cross listed with a TAPS number, including those marked as not offered this year. Sister courses on one subject count as one answer, and a style or topic a course plainly covers (ballet, stage management) counts for that course. Reject student groups, gym classes, and courses with no TAPS number in this catalog.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/theaterperformancestudies/",
+    "title": "Theater and Performance Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/MediaArtsandDesign/",
+    "title": "Media Arts and Design, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/englishlanguageliterature/",
+    "title": "English Language and Literature, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/music/",
+    "title": "Music, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/visualarts/",
+    "title": "Visual Arts, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/genderstudies/",
+    "title": "Gender and Sexuality Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/romancelanguagesliteratures/",
+    "title": "Romance Languages and Literatures, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/rdin/",
+    "title": "Race, Diaspora, and Indigeneity, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/southasianlanguagescivilizations/",
+    "title": "South Asian Languages and Civilizations, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/creativewriting/",
+    "title": "Creative Writing, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/comparativeliterature/",
+    "title": "Comparative Literature, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/architecturalstudies/",
+    "title": "Architectural Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/classicalstudies/",
+    "title": "Classical Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/cegu/",
+    "title": "Environment, Geography, and Urbanization, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/history/",
+    "title": "History, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/sciencecommunicationpublicdiscourse/",
+    "title": "Science Communication and Public Discourse, College Catalog 2026-2027"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Acting Fundamentals",
+    "tier": 10,
+    "aliases": [
+     "acting",
+     "intro to acting",
+     "fundamentals of acting",
+     "acting class",
+     "acting fundementals",
+     "scene study",
+     "beginning acting",
+     "acting 101",
+     "taps 10200",
+     "10200"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dance Technique Classes",
+    "tier": 10,
+    "aliases": [
+     "dance",
+     "dance class",
+     "dance technique",
+     "ballet",
+     "hip hop",
+     "hip hop dance",
+     "jazz",
+     "jazz dance",
+     "modern dance",
+     "west african dance",
+     "african dance",
+     "classical dance",
+     "afro diasporic dance",
+     "balet",
+     "intro to ballet",
+     "beginning ballet",
+     "taps 26001",
+     "26001"
+    ],
+    "src": [
+     0
+    ],
+    "note": "You get credit after a year of showing up, eight classes out of ten each quarter."
+   },
+   {
+    "a": "Introduction to Stage Design",
+    "tier": 10,
+    "aliases": [
+     "stage design",
+     "intro to stage design",
+     "intro stage design",
+     "theater design",
+     "theatre design",
+     "intro to theater design",
+     "theatrical design",
+     "taps 10700",
+     "10700"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fundamentals of Playwriting",
+    "tier": 30,
+    "aliases": [
+     "playwriting",
+     "play writing",
+     "playwrighting",
+     "intro to playwriting",
+     "playwriting fundamentals",
+     "writing plays",
+     "beginning playwriting",
+     "playwright",
+     "taps 23930",
+     "23930"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Students are told to shamelessly steal tricks from Euripides and Shakespeare."
+   },
+   {
+    "a": "Improv and Sketch",
+    "tier": 30,
+    "aliases": [
+     "improv",
+     "improvisation",
+     "improv comedy",
+     "sketch comedy",
+     "sketch",
+     "comedy",
+     "improv and sketch comedy",
+     "intro to improv",
+     "second city",
+     "improv class",
+     "taps 23600",
+     "23600"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Built on lessons from the iO, the Annoyance and the Second City."
+   },
+   {
+    "a": "Drama: Embodiment and Transformation",
+    "tier": 30,
+    "aliases": [
+     "drama",
+     "embodiment and transformation",
+     "drama embodiment",
+     "drama class",
+     "drama core",
+     "intro to drama",
+     "embodiment",
+     "taps 10100",
+     "10100"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Contemporary Dance Practices",
+    "tier": 30,
+    "aliases": [
+     "contemporary dance",
+     "contemporary dance practice",
+     "contemporary",
+     "contemp dance",
+     "intro to dance",
+     "dance practices",
+     "intro to contemporary dance",
+     "taps 10800",
+     "10800"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Directing",
+    "tier": 30,
+    "aliases": [
+     "directing",
+     "intro to directing",
+     "directing class",
+     "stage directing",
+     "theater directing",
+     "directing 101",
+     "play directing",
+     "taps 23000",
+     "23000"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shakespeare: Histories, Comedies, Tragedies and Romances",
+    "tier": 30,
+    "aliases": [
+     "shakespeare",
+     "shakespear",
+     "shakespeare histories and comedies",
+     "shakespeare tragedies and romances",
+     "shakespeare comedies",
+     "shakespeare tragedies",
+     "shakespeare histories",
+     "shakespeare romances",
+     "histories and comedies",
+     "tragedies and romances",
+     "taps 28405",
+     "28405",
+     "taps 28406",
+     "28406"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Split over two courses. One takes the histories and comedies, the other the tragedies."
+   },
+   {
+    "a": "Lighting Design & Technology",
+    "tier": 30,
+    "aliases": [
+     "lighting",
+     "lighting design",
+     "stage lighting",
+     "light design",
+     "lights",
+     "lighting class",
+     "theater lighting",
+     "taps 28150",
+     "28150"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Text and Performance",
+    "tier": 60,
+    "aliases": [
+     "text and perf",
+     "text performance",
+     "texts and performance",
+     "text and performance core",
+     "taps 10300",
+     "10300"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Moving and Thinking / Thinking and Moving",
+    "tier": 60,
+    "aliases": [
+     "moving and thinking",
+     "thinking and moving",
+     "moving thinking",
+     "thinking moving",
+     "moving and thinking thinking and moving core",
+     "taps 10900",
+     "10900"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Costume Design and Technology for the Stage",
+    "tier": 60,
+    "aliases": [
+     "costume design",
+     "costumes",
+     "costume",
+     "costuming",
+     "costume design and technology",
+     "intro to costume design",
+     "costume class",
+     "taps 27550",
+     "27550"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Sound Design & Technology",
+    "tier": 60,
+    "aliases": [
+     "sound design",
+     "sound",
+     "sound tech",
+     "theater sound design",
+     "sound engineering",
+     "taps 27810",
+     "27810"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Scenic Design & Technology",
+    "tier": 60,
+    "aliases": [
+     "scenic design",
+     "set design",
+     "set building",
+     "sets",
+     "scenery",
+     "scenic design and tech",
+     "set construction",
+     "building sets",
+     "taps 28000",
+     "28000"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Theater & Performance Studies",
+    "tier": 60,
+    "aliases": [
+     "intro to theater",
+     "intro to theatre",
+     "intro to taps",
+     "theater studies",
+     "theater and performance studies",
+     "theatre and performance studies",
+     "performance studies",
+     "intro to performance studies",
+     "introduction to theatre and performance studies",
+     "theater 101",
+     "taps 101",
+     "taps 22900",
+     "22900"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Beginning Screenwriting",
+    "tier": 60,
+    "aliases": [
+     "screenwriting",
+     "screen writing",
+     "script writing",
+     "scriptwriting",
+     "intro to screenwriting",
+     "screenwriting 1",
+     "screenplay writing",
+     "screenplay",
+     "taps 15500",
+     "15500"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Introduction to Puppetry",
+    "tier": 60,
+    "aliases": [
+     "puppetry",
+     "puppets",
+     "puppet",
+     "puppet making",
+     "intro to puppetry",
+     "puppet class",
+     "puppeteering",
+     "puppet theater",
+     "shadow puppets",
+     "taps 27700",
+     "27700"
+    ],
+    "src": [
+     4
+    ],
+    "note": "You study puppets, then build your own."
+   },
+   {
+    "a": "The Broadway Effect",
+    "tier": 60,
+    "aliases": [
+     "broadway",
+     "broadway effect",
+     "broadway musicals",
+     "musicals",
+     "musical theater",
+     "musical theatre",
+     "musicals and the shaping of american culture",
+     "taps 21880",
+     "21880"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The shows run from West Side Story to Rent to Hamilton."
+   },
+   {
+    "a": "Writing the TV Pilot",
+    "tier": 60,
+    "aliases": [
+     "tv pilot",
+     "tv writing",
+     "television writing",
+     "writing for tv",
+     "writing a tv pilot",
+     "tv pilots",
+     "writing for television",
+     "screenwriting tv",
+     "taps 25550",
+     "25550"
+    ],
+    "src": [
+     0
+    ],
+    "note": "You leave with a pilot script and a show bible."
+   },
+   {
+    "a": "Choreographic Methods",
+    "tier": 60,
+    "aliases": [
+     "choreography",
+     "choreographing",
+     "intro to choreography",
+     "choreographic",
+     "making dances",
+     "choreo",
+     "choreografy",
+     "choreography methods",
+     "taps 26110",
+     "26110"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Acting for the Camera",
+    "tier": 60,
+    "aliases": [
+     "camera acting",
+     "acting for camera",
+     "film acting",
+     "screen acting",
+     "acting for film",
+     "on camera acting",
+     "acting on camera",
+     "stop performing start being",
+     "acting for tv",
+     "taps 21650",
+     "21650"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The subtitle is Stop Performing, Start Being."
+   },
+   {
+    "a": "Movement for Actors",
+    "tier": 60,
+    "aliases": [
+     "movement",
+     "actor movement",
+     "movement for acting",
+     "stage movement",
+     "movement class",
+     "physical theater",
+     "taps 21730",
+     "21730"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Dance Studies",
+    "tier": 60,
+    "aliases": [
+     "dance studies",
+     "intro to dance studies",
+     "dance history",
+     "history of dance",
+     "dance theory",
+     "taps 26105",
+     "26105"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Production",
+    "tier": 60,
+    "aliases": [
+     "production",
+     "intro to production",
+     "theater production",
+     "stage management",
+     "stage managing",
+     "play production",
+     "tech theater",
+     "backstage",
+     "tech",
+     "stage crew",
+     "taps 22950",
+     "22950"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "American Drama of the 20th and 21st Centuries",
+    "tier": 60,
+    "aliases": [
+     "american drama",
+     "20th century american drama",
+     "21st century american drama",
+     "twentieth century american drama",
+     "twenty first century american drama",
+     "modern american drama",
+     "contemporary american drama",
+     "american plays",
+     "american theater",
+     "taps 20110",
+     "20110",
+     "taps 20120",
+     "20120"
+    ],
+    "src": [
+     2,
+     0
+    ],
+    "note": "Two courses, one per century. The older one opens with Long Day's Journey into Night."
+   },
+   {
+    "a": "The Mind as Stage: Podcasting",
+    "tier": 60,
+    "aliases": [
+     "podcasting",
+     "mind as stage",
+     "podcast",
+     "podcasts",
+     "making a podcast",
+     "podcast class",
+     "the mind as a stage",
+     "taps 28320",
+     "28320"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dance Improvisation in Theory and Practice",
+    "tier": 85,
+    "aliases": [
+     "dance improvisation",
+     "dance improv",
+     "improv dance",
+     "movement improvisation",
+     "improvised dance",
+     "taps 26215",
+     "26215"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Songwriting for Musical Theater",
+    "tier": 85,
+    "aliases": [
+     "songwriting",
+     "song writing",
+     "musical songwriting",
+     "songwriting for musicals",
+     "writing songs",
+     "songwriting for musical theatre",
+     "taps 21860",
+     "21860"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Musical Theater Writing",
+    "tier": 85,
+    "aliases": [
+     "musical theatre writing",
+     "intro to musical theater writing",
+     "introduction to musical theater writing",
+     "advanced musical theater writing",
+     "writing musicals",
+     "writing a musical",
+     "musical writing",
+     "intro to musical theatre writing",
+     "taps 21810",
+     "21810",
+     "taps 22360",
+     "22360"
+    ],
+    "src": [
+     3,
+     0
+    ],
+    "note": "In the intro course everyone ends the quarter with a ten minute musical."
+   },
+   {
+    "a": "New Musical Development",
+    "tier": 85,
+    "aliases": [
+     "new musical",
+     "new musicals",
+     "musical development",
+     "developing a new musical",
+     "new musical development artistic team",
+     "new musical development writing team",
+     "taps 24080",
+     "24080",
+     "taps 24081",
+     "24081"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Making and Meaning in the American Musical",
+    "tier": 85,
+    "aliases": [
+     "american musical",
+     "american musicals",
+     "making and meaning",
+     "history of musicals",
+     "history of the american musical",
+     "history of musical theater",
+     "taps 28467",
+     "28467"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "(re)Queering the American Musical",
+    "tier": 85,
+    "aliases": [
+     "requeering the american musical",
+     "queering the american musical",
+     "queer musicals",
+     "queering musicals",
+     "queer musical",
+     "re queering",
+     "taps 22690",
+     "22690"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Fun Home, Falsettos and Hedwig and the Angry Inch are on the tentative list."
+   },
+   {
+    "a": "Queering the American Family Drama",
+    "tier": 85,
+    "aliases": [
+     "queering the family drama",
+     "american family drama",
+     "family drama",
+     "queer family drama",
+     "queering family drama",
+     "taps 22680",
+     "22680"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Writing the Feature Film",
+    "tier": 85,
+    "aliases": [
+     "feature film",
+     "writing a feature film",
+     "feature film writing",
+     "writing a movie",
+     "writing movies",
+     "advanced screenwriting",
+     "feature screenwriting",
+     "film",
+     "taps 25450",
+     "25450"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Directing the Classics",
+    "tier": 85,
+    "aliases": [
+     "classics directing",
+     "directing classics",
+     "directing classic plays",
+     "directing classical plays",
+     "direct the classics",
+     "taps 23120",
+     "23120"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dramaturgy: Theory & Practice",
+    "tier": 85,
+    "aliases": [
+     "dramaturgy",
+     "dramaturg",
+     "dramaturgy theory",
+     "intro to dramaturgy",
+     "dramaturge",
+     "taps 20705",
+     "20705"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Devising Fundamentals",
+    "tier": 85,
+    "aliases": [
+     "devising",
+     "devised theater",
+     "devised theatre",
+     "fundamentals of devising",
+     "clowning",
+     "clown",
+     "devising theater",
+     "taps 22700",
+     "22700"
+    ],
+    "src": [
+     1
+    ],
+    "note": "No script to begin with, plus some principles of clowning."
+   },
+   {
+    "a": "Costume Construction for Fashion and Performance",
+    "tier": 85,
+    "aliases": [
+     "costume construction",
+     "sewing",
+     "costume making",
+     "making costumes",
+     "sewing class",
+     "garment construction",
+     "costume sewing",
+     "taps 27530",
+     "27530"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Hand stitches first, then sewing machines."
+   },
+   {
+    "a": "Multimedia Fashion Design",
+    "tier": 85,
+    "aliases": [
+     "fashion design",
+     "fashion",
+     "fashion class",
+     "multimedia fashion",
+     "designing fashion",
+     "taps 27540",
+     "27540"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Costuming the Shape of Heroes and Villains",
+    "tier": 85,
+    "aliases": [
+     "heroes and villains",
+     "costuming heroes and villains",
+     "costumes for heroes and villains",
+     "hero and villain costumes",
+     "superhero costumes",
+     "heros and villains",
+     "taps 27520",
+     "27520"
+    ],
+    "src": [
+     4
+    ],
+    "note": "The final project is a costume design for heroes and villains."
+   },
+   {
+    "a": "Projection Design & Technology",
+    "tier": 85,
+    "aliases": [
+     "projection design",
+     "projections",
+     "projection",
+     "projection mapping",
+     "theater projection",
+     "video design",
+     "taps 27440",
+     "27440"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Scene Painting",
+    "tier": 85,
+    "aliases": [
+     "scenic painting",
+     "set painting",
+     "painting sets",
+     "scene paint",
+     "theater painting",
+     "painting scenery",
+     "taps 27100",
+     "27100"
+    ],
+    "src": [
+     4
+    ],
+    "note": "You learn to paint faux surfaces for the stage."
+   },
+   {
+    "a": "Stage Design: Worldbuilding",
+    "tier": 85,
+    "aliases": [
+     "worldbuilding",
+     "world building",
+     "stage design world building",
+     "world building stage design",
+     "worldbuilding design",
+     "taps 28010",
+     "28010"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Games & Performance",
+    "tier": 85,
+    "aliases": [
+     "games and performance",
+     "games",
+     "gaming and performance",
+     "invitation and immersion",
+     "games performance",
+     "immersive performance",
+     "immersive theater",
+     "sleep no more",
+     "game performance",
+     "taps 24415",
+     "24415",
+     "taps 24450",
+     "24450"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Live Action Role Playing Games",
+    "tier": 85,
+    "aliases": [
+     "larp",
+     "larping",
+     "larps",
+     "live action role play",
+     "live action role playing",
+     "dungeons and dragons",
+     "dnd",
+     "role playing games",
+     "games and performance live action role playing games",
+     "rpg",
+     "taps 24420",
+     "24420"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The class was set up around an immersive event at the Reg."
+   },
+   {
+    "a": "Transmedia Puzzle Design & Performance",
+    "tier": 85,
+    "aliases": [
+     "puzzle design",
+     "puzzles",
+     "puzzle",
+     "transmedia puzzle",
+     "transmedia puzzle design",
+     "escape rooms",
+     "escape room",
+     "making puzzles",
+     "puzzle hunts",
+     "taps 24410",
+     "24410"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Taught with a master puzzler, the commissioner of the Mystery League."
+   },
+   {
+    "a": "Dancing Chicago",
+    "tier": 85,
+    "aliases": [
+     "chicago dance",
+     "chicago dance history",
+     "dance in chicago",
+     "dancing in chicago",
+     "dancing chi",
+     "taps 26225",
+     "26225"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It goes looking for dance in nightclubs, settlement houses and world's fairs."
+   },
+   {
+    "a": "The Theater of Sports",
+    "tier": 85,
+    "aliases": [
+     "theater of sports",
+     "theatre of sports",
+     "sports theater",
+     "sports",
+     "theater and sports",
+     "sports plays",
+     "theater of sport",
+     "taps 26315",
+     "26315"
+    ],
+    "src": [
+     0
+    ],
+    "note": "You read plays about sports, then go to actual games."
+   },
+   {
+    "a": "Gender and the Dancing Body",
+    "tier": 85,
+    "aliases": [
+     "dancing body",
+     "gender and dance",
+     "gender in dance",
+     "dance and gender",
+     "the dancing body",
+     "gender and dancing",
+     "taps 26235",
+     "26235"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hip Hop and House: Mapping Black Social Dance",
+    "tier": 85,
+    "aliases": [
+     "black social dance",
+     "mapping black social dance",
+     "house dance",
+     "hip hop and house",
+     "house",
+     "social dance",
+     "street dance",
+     "mapping black social dance hip hop and house in the community and onstage",
+     "taps 26290",
+     "26290"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Dancing South Asia",
+    "tier": 85,
+    "aliases": [
+     "south asian dance",
+     "indian dance",
+     "bollywood dance",
+     "south asia dance",
+     "dance in south asia",
+     "taps 26212",
+     "26212"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Performing East Asia",
+    "tier": 85,
+    "aliases": [
+     "east asian theater",
+     "east asian performance",
+     "kpop",
+     "k pop",
+     "east asian dance",
+     "peking opera",
+     "chinese opera",
+     "chinese dance",
+     "performing east asia new directions in theater music and dance",
+     "taps 20550",
+     "20550"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Peking opera, butoh and K-pop share one syllabus."
+   },
+   {
+    "a": "Evolution of Improvisation in Chicago",
+    "tier": 85,
+    "aliases": [
+     "history of improv",
+     "improv history",
+     "chicago improv",
+     "evolution of improv",
+     "improvisation in chicago",
+     "evolution of improv in chicago",
+     "improv in chicago",
+     "taps 24550",
+     "24550"
+    ],
+    "src": [
+     1
+    ],
+    "note": "It follows improv from Hull House to the Compass Players in Hyde Park."
+   },
+   {
+    "a": "Opera without Borders",
+    "tier": 85,
+    "aliases": [
+     "opera",
+     "operas",
+     "opera without boarders",
+     "opera class",
+     "opera with no borders",
+     "taps 26511",
+     "26511"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Medea and the Making of Theater",
+    "tier": 85,
+    "aliases": [
+     "medea",
+     "media and the making of theater",
+     "making of theater",
+     "greek tragedy",
+     "greek theater",
+     "euripides",
+     "greek drama",
+     "making of theatre",
+     "taps 24720",
+     "24720"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Timed to a Court Theatre show that moves Medea to Pilsen."
+   },
+   {
+    "a": "Molière",
+    "tier": 85,
+    "aliases": [
+     "moliere",
+     "moliere comedy power and subversion",
+     "comedy power and subversion",
+     "moliere embodied",
+     "molier",
+     "tartuffe",
+     "taps 28470",
+     "28470",
+     "taps 28478",
+     "28478"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "There are two courses. One gets into how his comedies distrust doctors."
+   },
+   {
+    "a": "Beckett and Media",
+    "tier": 85,
+    "aliases": [
+     "beckett",
+     "samuel beckett",
+     "becket",
+     "waiting for godot",
+     "godot",
+     "beckett media",
+     "taps 25950",
+     "25950"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to French Theater",
+    "tier": 85,
+    "aliases": [
+     "french theater",
+     "french theatre",
+     "intro to french theater",
+     "french drama",
+     "intro to french theatre",
+     "french plays",
+     "taps 24878",
+     "24878"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Italian Comic Theater",
+    "tier": 85,
+    "aliases": [
+     "italian theater",
+     "italian comedy",
+     "italian theatre",
+     "italian comic theatre",
+     "comic theater",
+     "italian drama",
+     "taps 28702",
+     "28702"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Lost Plays Workshop",
+    "tier": 85,
+    "aliases": [
+     "lost plays",
+     "lost plays workshop",
+     "recovering shakespeares stage",
+     "lost shakespeare",
+     "lost shakespeare plays",
+     "cardenio",
+     "shakespeares stage",
+     "taps 20370",
+     "20370"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The class tries to piece together plays that vanished, including Shakespeare's Cardenio."
+   },
+   {
+    "a": "Camp and Theatre of the Ridiculous",
+    "tier": 85,
+    "aliases": [
+     "camp",
+     "theatre of the ridiculous",
+     "theater of the ridiculous",
+     "camp and theater of the ridiculous",
+     "ridiculous theater",
+     "camp and ridiculous",
+     "camp theater",
+     "taps 23410",
+     "23410"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Theater and Performance in Latin America",
+    "tier": 85,
+    "aliases": [
+     "latin american theater",
+     "theater in latin america",
+     "performance in latin america",
+     "latin american performance",
+     "latin american theatre",
+     "theatre in latin america",
+     "taps 28479",
+     "28479"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "South Asian Drama, Global Perspectives",
+    "tier": 85,
+    "aliases": [
+     "south asian drama",
+     "indian drama",
+     "indian theater",
+     "south asian theater",
+     "south asian theatre",
+     "indian theatre",
+     "taps 20512",
+     "20512"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Performance Art Installation",
+    "tier": 85,
+    "aliases": [
+     "performance art",
+     "performance installation",
+     "introduction to performance installation",
+     "intro to performance installation",
+     "performing diaspora",
+     "imagining the end",
+     "installation art",
+     "performance art installations performing diaspora",
+     "performance art installation imagining the end",
+     "taps 22290",
+     "22290",
+     "taps 22310",
+     "22310",
+     "taps 22315",
+     "22315"
+    ],
+    "src": [
+     4,
+     0
+    ],
+    "note": "One version builds a piece out of a Thornton Wilder play about the end of the world."
+   },
+   {
+    "a": "Playwriting: Discovery and Risk",
+    "tier": 85,
+    "aliases": [
+     "discovery and risk",
+     "playwriting discovery",
+     "playwriting risk",
+     "intermediate playwriting",
+     "playwriting discovery risk",
+     "taps 23960",
+     "23960"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Writing the Short, Short Play",
+    "tier": 85,
+    "aliases": [
+     "short short play",
+     "short plays",
+     "writing short plays",
+     "micro drama",
+     "short play",
+     "writing the short play",
+     "microdrama",
+     "ten minute plays",
+     "one act plays",
+     "taps 23980",
+     "23980"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The plays in question can run five minutes or less."
+   },
+   {
+    "a": "Theater About Theater",
+    "tier": 85,
+    "aliases": [
+     "theatre about theatre",
+     "plays about plays",
+     "metatheater",
+     "meta theater",
+     "play within a play",
+     "metatheatre",
+     "taps 28431",
+     "28431"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Theater for Social Change",
+    "tier": 85,
+    "aliases": [
+     "theatre for social change",
+     "social change",
+     "theater of the oppressed",
+     "theatre of the oppressed",
+     "political theater",
+     "activist theater",
+     "taps 28421",
+     "28421"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Pro Show",
+    "tier": 85,
+    "aliases": [
+     "taps pro show",
+     "the pro show",
+     "proshow",
+     "professional show",
+     "pro shows",
+     "taps 25170",
+     "25170"
+    ],
+    "src": [
+     0
+    ],
+    "note": "You can take it again for credit."
+   },
+   {
+    "a": "BA Colloquium",
+    "tier": 85,
+    "aliases": [
+     "theater and performance studies ba colloquium",
+     "colloquium",
+     "ba project",
+     "taps ba",
+     "thesis",
+     "ba thesis",
+     "ba colloquium 1",
+     "ba colloquium 2",
+     "ba colloquium i",
+     "ba colloquium ii",
+     "senior thesis",
+     "theater and performance studies ba colloquium i",
+     "theater and performance studies ba colloquium ii",
+     "taps 29801",
+     "29801",
+     "taps 29802",
+     "29802"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Oral History & Podcasting",
+    "tier": 85,
+    "aliases": [
+     "oral history",
+     "oral histories",
+     "oral history podcast",
+     "oral history podcasting",
+     "taps 28330",
+     "28330"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Race, Performance, Performativity",
+    "tier": 85,
+    "aliases": [
+     "race and performance",
+     "performativity",
+     "race performance",
+     "race performativity",
+     "race and performativity",
+     "taps 25850",
+     "25850"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Styles and Practice in Storytelling",
+    "tier": 85,
+    "aliases": [
+     "storytelling",
+     "story telling",
+     "styles in storytelling",
+     "storytelling class",
+     "styles and practices in storytelling",
+     "taps 22500",
+     "22500"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Sociology of the Arts",
+    "tier": 85,
+    "aliases": [
+     "sociology of art",
+     "sociology of arts",
+     "arts sociology",
+     "sociology and the arts",
+     "soc of the arts",
+     "taps 20407",
+     "20407"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "An Actor Observes",
+    "tier": 100,
+    "aliases": [
+     "actor observes",
+     "an actor observing",
+     "observation for actors",
+     "the actor observes",
+     "actors observe",
+     "taps 21700",
+     "21700"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Performing Human: Attention, Action, and Presence",
+    "tier": 100,
+    "aliases": [
+     "performing human",
+     "attention action and presence",
+     "performing humans",
+     "meisner",
+     "stanislavski",
+     "taps 21740",
+     "21740"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Director as Creative Leader",
+    "tier": 100,
+    "aliases": [
+     "creative leader",
+     "the director as creative leader",
+     "director as leader",
+     "leadership for directors",
+     "creative leadership",
+     "taps 23130",
+     "23130"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Playwriting: Queer Form & Court Theatre's New Musical",
+    "tier": 100,
+    "aliases": [
+     "queer form",
+     "queer playwriting",
+     "playwriting queer form",
+     "court theatres new musical",
+     "queer plays",
+     "taps 23915",
+     "23915"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Playwriting and Performing with Non-Fiction Sources",
+    "tier": 100,
+    "aliases": [
+     "nonfiction playwriting",
+     "non fiction playwriting",
+     "playwriting with nonfiction",
+     "documentary theater",
+     "playwriting and performing with nonfiction sources",
+     "nonfiction theater",
+     "verbatim theater",
+     "taps 23990",
+     "23990"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Katherine Dunham: Politics in Motion",
+    "tier": 100,
+    "aliases": [
+     "katherine dunham",
+     "dunham",
+     "politics in motion",
+     "catherine dunham",
+     "dunham technique",
+     "taps 26260",
+     "26260"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Dunham was a dancer and an anthropologist."
+   },
+   {
+    "a": "Site-Based Practice: Choreographing the Smart Museum or Logan Center",
+    "tier": 100,
+    "aliases": [
+     "site based practice",
+     "choreographing the smart museum",
+     "choreographing the logan center",
+     "site specific dance",
+     "choreographing the smart",
+     "choreographing logan",
+     "site based practice choreographing the smart museum",
+     "site based practice choreographing the logan center",
+     "taps 26280",
+     "26280",
+     "taps 26285",
+     "26285"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "The final performance happens inside the building."
+   },
+   {
+    "a": "Embodied Histories",
+    "tier": 100,
+    "aliases": [
+     "embodied history",
+     "bodies and history",
+     "history through dance",
+     "embodying history",
+     "taps 26275",
+     "26275"
+    ],
+    "src": [
+     14
+    ],
+    "note": "A dancer and a historian teach it together."
+   },
+   {
+    "a": "Dance, Identity, and Appropriation",
+    "tier": 100,
+    "aliases": [
+     "dance and identity",
+     "dance appropriation",
+     "cultural appropriation",
+     "dance and appropriation",
+     "dance identity appropriation",
+     "nutcracker",
+     "taps 26220",
+     "26220"
+    ],
+    "src": [
+     7
+    ],
+    "note": "It covers a dance act on the Midway at the 1893 fair and a cigarette ad."
+   },
+   {
+    "a": "Black Experimentation in Dance",
+    "tier": 100,
+    "aliases": [
+     "black dance",
+     "experimental dance",
+     "black experimental dance",
+     "black experimentation",
+     "experimentation in dance",
+     "taps 26240",
+     "26240"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Performance Lab: Devising Dance Theater",
+    "tier": 100,
+    "aliases": [
+     "dance theater",
+     "devising dance theater",
+     "performance lab",
+     "dance theatre",
+     "devising dance",
+     "devising dance theatre",
+     "taps 24903",
+     "24903"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Screendance: Movement and New Media",
+    "tier": 100,
+    "aliases": [
+     "screendance",
+     "screen dance",
+     "dance on film",
+     "dance film",
+     "dance on camera",
+     "movement and new media",
+     "videodance",
+     "taps 28360",
+     "28360"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Early filmmakers used dancers as test subjects, which is where the class begins."
+   },
+   {
+    "a": "VTubers and Experimental Livestreaming",
+    "tier": 100,
+    "aliases": [
+     "vtubers",
+     "vtuber",
+     "vtubing",
+     "livestreaming",
+     "live streaming",
+     "streaming",
+     "twitch",
+     "experimental livestreaming",
+     "hatsune miku",
+     "taps 24470",
+     "24470"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Shadow puppets and Hatsune Miku both come up."
+   },
+   {
+    "a": "Eurovision",
+    "tier": 100,
+    "aliases": [
+     "eurovison",
+     "euro vision",
+     "eurovision song contest",
+     "eurovision class",
+     "the eurovision song contest",
+     "taps 23509",
+     "23509"
+    ],
+    "src": [
+     3
+    ],
+    "note": "The contest has run since 1956."
+   },
+   {
+    "a": "Performing Skateboard Poetics",
+    "tier": 100,
+    "aliases": [
+     "skateboard poetics",
+     "skateboarding",
+     "skateboard",
+     "skating",
+     "skateboards",
+     "performing skateboard poetics style motion and space",
+     "skate",
+     "taps 20420",
+     "20420"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Students finish by making a short performance."
+   },
+   {
+    "a": "Lies, Mess, Gossip",
+    "tier": 100,
+    "aliases": [
+     "gossip",
+     "lies mess and gossip",
+     "lies",
+     "mess",
+     "gossip class",
+     "lies and gossip",
+     "taps 20238",
+     "20238"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Performing Nature",
+    "tier": 100,
+    "aliases": [
+     "nature",
+     "performing as nature",
+     "nature performance",
+     "acting like a tree",
+     "being a tree",
+     "taps 22550",
+     "22550"
+    ],
+    "src": [
+     13
+    ],
+    "note": "It asks what it is like to be a bat, a tree or a slime mold."
+   },
+   {
+    "a": "Chance in Performance",
+    "tier": 100,
+    "aliases": [
+     "chance",
+     "chance performance",
+     "chance and performance",
+     "randomness in performance",
+     "john cage",
+     "taps 22600",
+     "22600"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Spectacle in Miniature",
+    "tier": 100,
+    "aliases": [
+     "miniature",
+     "miniatures",
+     "toy theater",
+     "spectacle in miniatures",
+     "tiny theater",
+     "mini theater",
+     "taps 27080",
+     "27080"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Goldoni",
+    "tier": 100,
+    "aliases": [
+     "carlo goldoni",
+     "goldini",
+     "goldoni class",
+     "goldonni",
+     "taps 28420",
+     "28420"
+    ],
+    "src": [
+     6
+    ],
+    "note": "One whole course on one Italian playwright of the eighteenth century."
+   },
+   {
+    "a": "The Worlds of Harlequin: Commedia dell'Arte",
+    "tier": 100,
+    "aliases": [
+     "commedia dell arte",
+     "commedia",
+     "harlequin",
+     "worlds of harlequin",
+     "comedia dell arte",
+     "comedia",
+     "commedia del arte",
+     "masks",
+     "taps 28480",
+     "28480"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Masks, stock characters and the Italian knack for pantomime."
+   },
+   {
+    "a": "Machiavelli: Politics and Theater",
+    "tier": 100,
+    "aliases": [
+     "machiavelli",
+     "machiavelli politics and theatre",
+     "machiavelli theater",
+     "machiavelli and theater",
+     "politics and theater",
+     "machiaveli",
+     "the mandrake",
+     "taps 28481",
+     "28481"
+    ],
+    "src": [
+     6
+    ],
+    "note": "He also wrote comedy. The course puts The Mandrake next to the politics."
+   },
+   {
+    "a": "Racine",
+    "tier": 100,
+    "aliases": [
+     "jean racine",
+     "racine tragedies",
+     "racine class",
+     "phedre",
+     "racine plays",
+     "taps 28476",
+     "28476"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction à la comédie",
+    "tier": 100,
+    "aliases": [
+     "introduction a la comedie rire societe et genre",
+     "french comedy",
+     "comedie",
+     "intro to french comedy",
+     "la comedie",
+     "intro a la comedie",
+     "taps 28475",
+     "28475"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Introduction au théâtre maghrébin",
+    "tier": 100,
+    "aliases": [
+     "theatre maghrebin",
+     "maghrebi theater",
+     "north african theater",
+     "maghreb theater",
+     "intro au theatre maghrebin",
+     "moroccan theater",
+     "north african theatre",
+     "taps 24612",
+     "24612"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Practices of Classicism in the French Seventeenth Century",
+    "tier": 100,
+    "aliases": [
+     "french classicism",
+     "classicism",
+     "practices of classicism",
+     "french seventeenth century",
+     "practices of classicism in the french 17th century",
+     "seventeenth century france",
+     "taps 25222",
+     "25222"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Theater in East and Central Europe",
+    "tier": 100,
+    "aliases": [
+     "east european theater",
+     "eastern european theater",
+     "central european theater",
+     "theater in eastern europe",
+     "between power and powerlessness",
+     "chekhov",
+     "theater in east and central europe between power and powerlessness",
+     "russian theater",
+     "theater of the absurd",
+     "taps 25214",
+     "25214"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Theater of Premodern South Asia",
+    "tier": 100,
+    "aliases": [
+     "premodern south asian theater",
+     "sanskrit drama",
+     "sanskrit theater",
+     "premodern south asia",
+     "ancient indian theater",
+     "kalidasa",
+     "taps 20513",
+     "20513"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Sense and Sensation in Premodern Japanese Theater & Literature",
+    "tier": 100,
+    "aliases": [
+     "japanese theater",
+     "kabuki",
+     "noh",
+     "japanese theatre",
+     "noh theater",
+     "sense and sensation",
+     "bunraku",
+     "premodern japanese theater",
+     "japanese drama",
+     "taps 20590",
+     "20590"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Horror and wonder each count as a sensation here."
+   },
+   {
+    "a": "Shrews! Unladylike Conduct on Stage and Page",
+    "tier": 100,
+    "aliases": [
+     "shrews",
+     "shrew",
+     "unladylike conduct",
+     "taming of the shrew",
+     "unladylike",
+     "shrews unladylike conduct on stage and page in early modern england",
+     "taps 20360",
+     "20360"
+    ],
+    "src": [
+     5
+    ],
+    "note": "The central question is who gets to wear the pants."
+   },
+   {
+    "a": "Playing with the Past",
+    "tier": 100,
+    "aliases": [
+     "playing with the past shakespeare aeschylus and hansberry on the contemporary stage",
+     "hansberry",
+     "lorraine hansberry",
+     "shakespeare aeschylus and hansberry",
+     "aeschylus",
+     "playing the past",
+     "taps 20710",
+     "20710"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "What Makes a Classic Theater",
+    "tier": 100,
+    "aliases": [
+     "classic theater",
+     "classic theatre",
+     "what makes a classic",
+     "what makes a classic theatre",
+     "what makes a classic theater from core mission to concept",
+     "taps 20730",
+     "20730"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It brings up Coca Cola and Air Jordans on the way to Court Theatre."
+   },
+   {
+    "a": "Adaptation Laboratory: Staging Berlin at Court Theatre",
+    "tier": 100,
+    "aliases": [
+     "adaptation laboratory",
+     "staging berlin",
+     "adaptation lab",
+     "berlin",
+     "staging berlin at court theatre",
+     "taps 25050",
+     "25050"
+    ],
+    "src": [
+     4
+    ],
+    "note": "The Berlin in question is a graphic novel."
+   },
+   {
+    "a": "Urban Dramas: Theater, Performance and the City",
+    "tier": 100,
+    "aliases": [
+     "urban dramas",
+     "urban drama",
+     "theater and the city",
+     "theatre and the city",
+     "theater performance and the city",
+     "city theater",
+     "urban theater",
+     "taps 20200",
+     "20200"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Opera Across Media",
+    "tier": 100,
+    "aliases": [
+     "opera and media",
+     "opera on film",
+     "opera and film",
+     "opera in media",
+     "opera and cinema",
+     "taps 26516",
+     "26516"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Opera in the Age of Its Mechanical Reproducibility",
+    "tier": 100,
+    "aliases": [
+     "magic flute",
+     "the magic flute",
+     "opera in the age of mechanical reproduction",
+     "mechanical reproducibility",
+     "opera in the age of mechanical reproducibility",
+     "taps 28422",
+     "28422"
+    ],
+    "src": [
+     1
+    ],
+    "note": "It is mostly about productions of The Magic Flute."
+   },
+   {
+    "a": "Contemporary Opera",
+    "tier": 100,
+    "aliases": [
+     "contemporary opera i",
+     "contemporary opera ii",
+     "beyond drama",
+     "contemporary opera theory",
+     "beyond drama contemporary opera ii performance",
+     "contemporary opera i theory",
+     "modern opera",
+     "contemporary opera performance",
+     "taps 34801",
+     "34801",
+     "taps 34802",
+     "34802"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "From Theater Games to Gaming Theater",
+    "tier": 100,
+    "aliases": [
+     "theater games",
+     "gaming theater",
+     "theatre games",
+     "theater games to gaming theater",
+     "game theater",
+     "taps 20230",
+     "20230"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Playable Theater and Transmedia Games",
+    "tier": 100,
+    "aliases": [
+     "playable theater",
+     "transmedia games",
+     "playable theatre",
+     "transmedia gaming",
+     "interactive theater",
+     "taps 24460",
+     "24460"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Alternate Reality Games: Theory and Production",
+    "tier": 100,
+    "aliases": [
+     "alternate reality games",
+     "args",
+     "arg",
+     "alternate reality",
+     "alternate reality gaming",
+     "alternative reality games",
+     "taps 28466",
+     "28466"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Transmedia Theater: A Maker's Lab",
+    "tier": 100,
+    "aliases": [
+     "transmedia theater",
+     "live experience design",
+     "networked performance",
+     "makers lab",
+     "transmedia theatre",
+     "experience design",
+     "transmedia theater live experience design and networked performance a makers lab",
+     "taps 28455",
+     "28455"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Virtual Theaters",
+    "tier": 100,
+    "aliases": [
+     "virtual theater",
+     "virtual theatre",
+     "zoom theater",
+     "virtual theatres",
+     "online theater",
+     "closet drama",
+     "ai theater",
+     "taps 20312",
+     "20312"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Plays on Zoom and plays by algorithm both count."
+   },
+   {
+    "a": "Computer as Theater",
+    "tier": 100,
+    "aliases": [
+     "computers as theater",
+     "computer theater",
+     "computer as theatre",
+     "computer theatre",
+     "ui design",
+     "taps 28220",
+     "28220"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Staging the Internet",
+    "tier": 100,
+    "aliases": [
+     "internet",
+     "the internet",
+     "staging internet",
+     "internet theater",
+     "stage the internet",
+     "taps 26530",
+     "26530"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Pivot to Digital",
+    "tier": 100,
+    "aliases": [
+     "digital performance",
+     "pivot to digital adapting performance practices to online spaces",
+     "digital theater",
+     "online performance",
+     "adapting performance practices to online spaces",
+     "taps 20620",
+     "20620"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Performance as Event",
+    "tier": 100,
+    "aliases": [
+     "performance event",
+     "performance as an event",
+     "performances as events",
+     "event performance",
+     "taps 28250",
+     "28250"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Contemporary Political Strategies in Performance",
+    "tier": 100,
+    "aliases": [
+     "political strategies",
+     "political performance",
+     "political strategies in performance",
+     "politics and performance",
+     "contemporary political strategies",
+     "protest art",
+     "taps 25515",
+     "25515"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Bodies at Work: Art & Civic Responsibility",
+    "tier": 100,
+    "aliases": [
+     "bodies at work",
+     "art and civic responsibility",
+     "civic responsibility",
+     "intimacy design",
+     "intimacy coordination",
+     "intimacy coordinator",
+     "taps 26302",
+     "26302"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "The Practice of Teaching Artistry",
+    "tier": 100,
+    "aliases": [
+     "teaching artistry",
+     "teaching artist",
+     "teaching artists",
+     "community engagement",
+     "community engagement and transformative education",
+     "community engagement and transformative education the practice of teaching artistry",
+     "teaching theater",
+     "taps 22505",
+     "22505"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Scores and Graphic Performance",
+    "tier": 100,
+    "aliases": [
+     "graphic performance",
+     "graphic scores",
+     "performance scores",
+     "scores",
+     "scores and graphics",
+     "graphic score",
+     "taps 24118",
+     "24118"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Sound Practices: Performing with Sound",
+    "tier": 100,
+    "aliases": [
+     "sound practices",
+     "performing with sound",
+     "sound practice",
+     "sound performance",
+     "sound art",
+     "taps 22320",
+     "22320"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sounding Bodies",
+    "tier": 100,
+    "aliases": [
+     "sound bodies",
+     "sounding body",
+     "the sounding body",
+     "sound and the body",
+     "sounding the body",
+     "taps 18355",
+     "18355"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Sound and Scandal: How Media Make Believe",
+    "tier": 100,
+    "aliases": [
+     "sound and scandal",
+     "lip sync",
+     "lip syncing",
+     "lipsync",
+     "how media make believe",
+     "lip synching",
+     "taps 20208",
+     "20208"
+    ],
+    "src": [
+     1
+    ],
+    "note": "A course on lip syncing, from Milli Vanilli to drag."
+   },
+   {
+    "a": "Setting Sound Standards",
+    "tier": 100,
+    "aliases": [
+     "sound standards",
+     "setting sound standards music media and censorship in south asia",
+     "censorship in south asia",
+     "music and censorship in south asia",
+     "music media and censorship in south asia",
+     "taps 20215",
+     "20215"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "The Sonic Image",
+    "tier": 100,
+    "aliases": [
+     "sonic image",
+     "sonic images",
+     "sound and image",
+     "sonic imaging",
+     "taps 22351",
+     "22351"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Black Noise: Music, Media, Literature",
+    "tier": 100,
+    "aliases": [
+     "black noise",
+     "noise",
+     "black music",
+     "black sound",
+     "music media literature",
+     "taps 20205",
+     "20205"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Black Quietude",
+    "tier": 100,
+    "aliases": [
+     "quietude",
+     "black quiet",
+     "quiet",
+     "blackness and quiet",
+     "black quietness",
+     "taps 24252",
+     "24252"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Immersive Sound Design for Live Performance",
+    "tier": 100,
+    "aliases": [
+     "immersive sound design",
+     "immersive sound",
+     "sound design for live performance",
+     "live sound design",
+     "sound for live performance",
+     "taps 27850",
+     "27850"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Sound & Light in Motion",
+    "tier": 100,
+    "aliases": [
+     "sound and light",
+     "light and sound",
+     "sound light and motion",
+     "light and sound in motion",
+     "lights and sound",
+     "taps 27430",
+     "27430"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Painting with Light in Space",
+    "tier": 100,
+    "aliases": [
+     "painting with light",
+     "light painting",
+     "painting light",
+     "paint with light",
+     "painting with light and space",
+     "taps 27420",
+     "27420"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Scenography: Static and Kinetic Forms",
+    "tier": 100,
+    "aliases": [
+     "scenography",
+     "static and kinetic forms",
+     "senography",
+     "scenography class",
+     "kinetic forms",
+     "taps 27410",
+     "27410"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Model Making: Sustainable and Creative Environments",
+    "tier": 100,
+    "aliases": [
+     "model making",
+     "modelmaking",
+     "models",
+     "set models",
+     "scale models",
+     "making models",
+     "model building",
+     "taps 28050",
+     "28050"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "How Design Thinks",
+    "tier": 100,
+    "aliases": [
+     "design thinking",
+     "how designers think",
+     "how design think",
+     "design thinks",
+     "taps 27450",
+     "27450"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Mindfulness: Experience and Media",
+    "tier": 100,
+    "aliases": [
+     "mindfulness",
+     "mindfullness",
+     "meditation",
+     "mindfulness and media",
+     "mindfulness class",
+     "taps 20507",
+     "20507"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Yes, it really carries a theater number."
+   },
+   {
+    "a": "Media Ecology: Embodiment & Software",
+    "tier": 100,
+    "aliases": [
+     "media ecology",
+     "embodiment and software",
+     "media ecologies",
+     "ecology of media",
+     "taps 28452",
+     "28452"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Imagining Futures: Speculative Design and Social Justice",
+    "tier": 100,
+    "aliases": [
+     "imagining futures",
+     "speculative design",
+     "speculative design and social justice",
+     "imagining the future",
+     "afrofuturism",
+     "taps 28432",
+     "28432"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Adaptation: Text and Image",
+    "tier": 100,
+    "aliases": [
+     "adaptation",
+     "text and image",
+     "image and text",
+     "adaptations",
+     "comics",
+     "taps 28465",
+     "28465"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Alice in Wonderland is on the menu, and so are comics."
+   },
+   {
+    "a": "Adaptation for the Screen",
+    "tier": 100,
+    "aliases": [
+     "screen adaptation",
+     "adapting for the screen",
+     "film adaptation",
+     "book to film",
+     "adaptation to screen",
+     "taps 25505",
+     "25505"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Creating a Web Series",
+    "tier": 100,
+    "aliases": [
+     "web series",
+     "short form digital storytelling",
+     "webseries",
+     "digital storytelling",
+     "short form digital storytelling creating a web series",
+     "making a web series",
+     "taps 25910",
+     "25910"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Celebrity Cultures: Divas, Queers, and Drags in Latin America",
+    "tier": 100,
+    "aliases": [
+     "celebrity cultures",
+     "divas",
+     "drag",
+     "celebrity culture",
+     "divas queers and drags",
+     "drag queens",
+     "celebrities",
+     "latin american divas",
+     "taps 24090",
+     "24090"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Eva Perón and Walter Mercado are both on it."
+   },
+   {
+    "a": "Blackness in Latin America",
+    "tier": 100,
+    "aliases": [
+     "blackness in latin america popular culture performance and visual art and discourses of mestizaje",
+     "black latin america",
+     "mestizaje",
+     "afro latin performance",
+     "reggaeton",
+     "taps 25805",
+     "25805"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "US Imperialism and Cultural Practice in Latin America",
+    "tier": 100,
+    "aliases": [
+     "us imperialism",
+     "imperialism in latin america",
+     "american imperialism",
+     "us imperialism in latin america",
+     "cultural practice in latin america",
+     "taps 28473",
+     "28473"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
  }
 ]

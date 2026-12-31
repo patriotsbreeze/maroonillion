@@ -72,7 +72,7 @@ Kuvia is the main one. The others are the same game with different scenery.
 
 ## The answers
 
-There are 150 questions and 25,291 answers, and every question lists the sources we checked it against. Think we missed one? Tap "Should have counted?" after the question and it goes on a list for us to check.
+There are 178 questions and 27,853 answers, and every question lists the sources we checked it against. Think we missed one? Tap "Should have counted?" after the question and it goes on a list for us to check.
 
 > **Spoilers:** all of the answers are in [`content/`](content). Nobody will stop you from reading them. The squirrel will know.
 

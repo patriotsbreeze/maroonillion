@@ -36257,5 +36257,5992 @@
         ]
       }
     ]
+  },
+  {
+    "id": "wildcard-american-girl",
+    "category": "wildcard",
+    "prompt": "Name an American Girl doll.",
+    "hint": "First names are fine. Retired, baby and Disney dolls count.",
+    "rule": "Accept any named doll made or sold by American Girl or Pleasant Company, current or retired: historical characters and their best friends, Girl of the Year and companions, contemporary characters, World by Us, WellieWishers, AG Sisters, Hopscotch Hill School, Girls of Many Lands, Disney dolls and collector or crossover dolls. First names are enough, so dolls who share a first name are one answer. Dolls sold without a character name count by product name (Bitty Baby, Bitty Twins, Truly Me, Create Your Own). Reject lines whose dolls have their own names, pets and plush, outfits, book characters never made as dolls, and other companies' dolls.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_American_Girl_characters",
+        "title": "List of American Girl characters, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/American_Girl",
+        "title": "American Girl, Wikipedia"
+      },
+      {
+        "url": "https://www.americangirl.com/collections/girl-of-the-year",
+        "title": "Girl of the Year, American Girl"
+      },
+      {
+        "url": "https://www.americangirl.com/pages/about-ag-sisters",
+        "title": "About AG Sisters, American Girl"
+      },
+      {
+        "url": "https://www.toyboxphilosopher.com/2024/05/girls-of-many-lands-from-american-girl.html",
+        "title": "Girls of Many Lands from American Girl, The Toy Box Philosopher"
+      },
+      {
+        "url": "https://agfan.pages.dev/hopscotch-hill-school/",
+        "title": "Hopscotch Hill School, AG Fan"
+      },
+      {
+        "url": "https://www.americangirl.com/collections/disney-collection",
+        "title": "Disney collection, American Girl"
+      },
+      {
+        "url": "https://thetoyinsider.com/american-girl-wicked-collection-launch/",
+        "title": "American Girl Wicked Collection, The Toy Insider"
+      },
+      {
+        "url": "https://bleedingcool.com/collectibles/new-america-girl-x-kpop-demon-hunters-dolls-up-for-pre-order",
+        "title": "American Girl x KPop Demon Hunters dolls, Bleeding Cool"
+      },
+      {
+        "url": "https://toybook.com/monster-high-american-girl-frankie-stein-doll-launch/",
+        "title": "Monster High x American Girl Frankie Stein doll, The Toy Book"
+      },
+      {
+        "url": "https://www.mojo-nation.com/mattel-brings-american-girl-and-wednesday-together-for-limited-edition-collector-doll",
+        "title": "American Girl and Wednesday collector doll, Mojo Nation"
+      },
+      {
+        "url": "https://toybook.com/mattel-megan-moroney-american-girl-collection-launch/",
+        "title": "American Girl x Megan Moroney, The Toy Book"
+      },
+      {
+        "url": "https://thetoyinsider.com/american-girl-nutcracker-collection",
+        "title": "American Girl Nutcracker Sugar Plum Fairy doll, The Toy Insider"
+      },
+      {
+        "url": "https://thetoyinsider.com/american-girl-fao-schwarz-toy-soldier-doll-news/",
+        "title": "American Girl x FAO Schwarz Toy Soldier doll, The Toy Insider"
+      },
+      {
+        "url": "https://www.americangirl.com/pages/collector-series",
+        "title": "Special releases and collector dolls, American Girl"
+      },
+      {
+        "url": "https://www.americangirl.com/pages/create-your-own-dolls",
+        "title": "Create Your Own doll, American Girl"
+      },
+      {
+        "url": "https://agfan.pages.dev/girls-of-many-lands/",
+        "title": "Girls of Many Lands, AG Fan"
+      },
+      {
+        "url": "https://www.sheknows.com/parenting/articles/3091000/american-girl-holiday-doll/",
+        "title": "American Girl 2024 holiday doll, SheKnows"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Samantha Parkington",
+        "tier": 10,
+        "aliases": [
+          "samantha",
+          "sam",
+          "samantha parkinton",
+          "parkington",
+          "samatha",
+          "sammy",
+          "samantha doll",
+          "american girl samantha"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Archived in 2009, brought back in 2014."
+      },
+      {
+        "a": "Molly McIntire",
+        "tier": 10,
+        "aliases": [
+          "molly",
+          "mollie",
+          "molly mcintyre",
+          "mcintire",
+          "molly mackintire",
+          "molly mcentire",
+          "molly doll",
+          "american girl molly",
+          "molly with the glasses",
+          "molly glasses"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "From a made-up Illinois town called Jefferson."
+      },
+      {
+        "a": "Kit Kittredge",
+        "tier": 10,
+        "aliases": [
+          "kit",
+          "kittredge",
+          "kit kitteridge",
+          "kitt",
+          "margaret kittredge",
+          "kit kitridge",
+          "kit doll",
+          "american girl kit",
+          "kit from the movie"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A Cincinnati Reds fan who types her own news reports."
+      },
+      {
+        "a": "Felicity Merriman",
+        "tier": 30,
+        "aliases": [
+          "felicity",
+          "felicity merryman",
+          "merriman",
+          "felicty",
+          "filicity",
+          "lissie",
+          "felicity doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Josefina Montoya",
+        "tier": 30,
+        "aliases": [
+          "josefina",
+          "josephina",
+          "montoya",
+          "josafina",
+          "josefina montoia",
+          "josephine",
+          "josefina doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Has a pet goat named Sombrita."
+      },
+      {
+        "a": "Kirsten Larson",
+        "tier": 30,
+        "aliases": [
+          "kirsten",
+          "kristen",
+          "larson",
+          "kirstin",
+          "kirsten larsen",
+          "kiersten",
+          "kristin",
+          "kirsten doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Addy Walker",
+        "tier": 30,
+        "aliases": [
+          "addy",
+          "addie",
+          "adi",
+          "addy walker doll",
+          "aduke walker",
+          "addie walker",
+          "addy doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kaya",
+        "tier": 30,
+        "aliases": [
+          "kaya'aton'my",
+          "kaia",
+          "kya",
+          "kayah",
+          "kaya aton my",
+          "kayaatonmy",
+          "kaya doll",
+          "american girl kaya",
+          "kaya native american",
+          "native american doll",
+          "native american girl"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The only doll in the historical line who does not show her teeth."
+      },
+      {
+        "a": "Rebecca Rubin",
+        "tier": 30,
+        "aliases": [
+          "rebecca",
+          "rebekah",
+          "becky",
+          "rubin",
+          "rebeca",
+          "beckie",
+          "rebecca doll",
+          "rebecca the jewish one"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Wants to be a movie actress. Her family disapproves."
+      },
+      {
+        "a": "Julie Albright",
+        "tier": 30,
+        "aliases": [
+          "julie",
+          "albright",
+          "julie allbright",
+          "jules",
+          "juli",
+          "julie doll",
+          "american girl julie",
+          "70s girl julie",
+          "70s doll julie",
+          "julie from the 70s"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ivy Ling",
+        "tier": 60,
+        "aliases": [
+          "ivy",
+          "ling",
+          "ivy lin",
+          "ivey",
+          "ivy doll",
+          "70s girl ivy",
+          "70s doll ivy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Caroline Abbott",
+        "tier": 60,
+        "aliases": [
+          "caroline",
+          "carolyn",
+          "abbott",
+          "caroline abbot",
+          "carolina",
+          "caroline doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marie-Grace Gardner",
+        "tier": 60,
+        "aliases": [
+          "marie grace",
+          "mariegrace",
+          "marie",
+          "marie grace gardener",
+          "gardner",
+          "mary grace",
+          "marie grace gardner doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cécile",
+        "tier": 60,
+        "aliases": [
+          "cecile rey",
+          "cecile",
+          "cecil",
+          "cecille",
+          "cecilia",
+          "cecile amelie rey",
+          "cecily",
+          "cecile revel",
+          "cecile doll"
+        ],
+        "src": [
+          0,
+          4,
+          16
+        ],
+        "note": "Two dolls: one from 1853 New Orleans, one from 1711 France."
+      },
+      {
+        "a": "Maryellen Larkin",
+        "tier": 60,
+        "aliases": [
+          "maryellen",
+          "mary ellen",
+          "larkin",
+          "mary ellen larkin",
+          "marielen",
+          "mary ellen larken",
+          "maryellen doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Melody Ellison",
+        "tier": 60,
+        "aliases": [
+          "melody",
+          "ellison",
+          "melodie",
+          "melody elison",
+          "melody doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nanea Mitchell",
+        "tier": 60,
+        "aliases": [
+          "nanea",
+          "mitchell",
+          "nanaya",
+          "nania",
+          "nanea michell",
+          "hawaii doll nanea",
+          "nanea doll",
+          "hawaiian girl nanea",
+          "hawaiian doll nanea",
+          "the hawaiian one nanea"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Courtney Moore",
+        "tier": 60,
+        "aliases": [
+          "courtney",
+          "courtny",
+          "moore",
+          "cortney",
+          "courteney",
+          "80s girl",
+          "courtney doll"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Her own accessories include a tiny Pac-Man arcade game."
+      },
+      {
+        "a": "Emily Bennett",
+        "tier": 85,
+        "aliases": [
+          "emily",
+          "bennett",
+          "emily bennet",
+          "emilie",
+          "emly",
+          "emily doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ruthie Smithens",
+        "tier": 85,
+        "aliases": [
+          "ruthie",
+          "ruth",
+          "smithens",
+          "ruthy",
+          "ruthie smithers",
+          "ruthie doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nellie O'Malley",
+        "tier": 85,
+        "aliases": [
+          "nellie",
+          "nelly",
+          "o'malley",
+          "omalley",
+          "nelly omalley",
+          "nell",
+          "nellie doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Elizabeth Cole",
+        "tier": 85,
+        "aliases": [
+          "elizabeth",
+          "cole",
+          "elisabeth",
+          "liz",
+          "lizzie",
+          "bitsy",
+          "elizabeth doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Claudie Wells",
+        "tier": 85,
+        "aliases": [
+          "claudie",
+          "claudia",
+          "claudy",
+          "wells",
+          "claudette",
+          "claudie doll"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Created with novelist Brit Bennett, who had tweeted about wanting to write one."
+      },
+      {
+        "a": "Isabel",
+        "tier": 85,
+        "aliases": [
+          "isabel hoffman",
+          "isobel",
+          "isabell",
+          "izabel",
+          "isabel hoffmann",
+          "izzy",
+          "isabel campion",
+          "isabel doll"
+        ],
+        "src": [
+          0,
+          4,
+          16
+        ],
+        "note": "Two dolls: a 1999 twin from Seattle and a girl from 1592 England."
+      },
+      {
+        "a": "Nicki",
+        "tier": 85,
+        "aliases": [
+          "nicki hoffman",
+          "nicki fleming",
+          "nicky",
+          "nikki",
+          "niki",
+          "fleming",
+          "nicki hoffmann",
+          "nicki doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two dolls: one trains a service dog, one is a 1999 twin."
+      },
+      {
+        "a": "Lindsey Bergman",
+        "tier": 85,
+        "aliases": [
+          "lindsey",
+          "lindsay",
+          "bergman",
+          "lindsy",
+          "lindsay bergman",
+          "lindsey doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The first Girl of the Year, in 2001. Came with a scooter and a laptop."
+      },
+      {
+        "a": "Kailey Hopkins",
+        "tier": 85,
+        "aliases": [
+          "kailey",
+          "kaylee",
+          "kayley",
+          "hopkins",
+          "kaley",
+          "kaylie",
+          "caylee",
+          "kailey doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Marisol Luna",
+        "tier": 85,
+        "aliases": [
+          "marisol",
+          "luna",
+          "marisole",
+          "maricel",
+          "marysol",
+          "marisol doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Moves out of Pilsen to a suburb with no dance studio."
+      },
+      {
+        "a": "Jess McConnell",
+        "tier": 85,
+        "aliases": [
+          "jess",
+          "jessica",
+          "mcconnell",
+          "jess mcconnel",
+          "jessie",
+          "jess doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Mia St. Clair",
+        "tier": 60,
+        "aliases": [
+          "mia",
+          "mia st clair",
+          "mia saint clair",
+          "st clair",
+          "miya",
+          "mia doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Better at hockey, but chooses figure skating."
+      },
+      {
+        "a": "Chrissa Maxwell",
+        "tier": 60,
+        "aliases": [
+          "chrissa",
+          "crissa",
+          "krissa",
+          "maxwell",
+          "chrisa",
+          "chryssa",
+          "chrissa doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gwen",
+        "tier": 85,
+        "aliases": [
+          "gwen thompson",
+          "gwenn",
+          "thompson",
+          "gwendolyn",
+          "gwen thomson",
+          "gwen doll"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Sonali Matthews",
+        "tier": 100,
+        "aliases": [
+          "sonali",
+          "matthews",
+          "sonaly",
+          "sonali mathews",
+          "sonalie",
+          "sonali doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lanie Holland",
+        "tier": 60,
+        "aliases": [
+          "lanie",
+          "laney",
+          "holland",
+          "lainey",
+          "lany",
+          "laynie",
+          "lanie doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kanani Akina",
+        "tier": 60,
+        "aliases": [
+          "kanani",
+          "akina",
+          "kenani",
+          "kanoni",
+          "canani",
+          "hawaii doll kanani",
+          "kanani doll",
+          "hawaiian girl kanani",
+          "hawaiian doll kanani",
+          "the hawaiian one kanani"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Helps run the family shave ice shop on Kauai."
+      },
+      {
+        "a": "McKenna Brooks",
+        "tier": 60,
+        "aliases": [
+          "mckenna",
+          "makenna",
+          "mackenna",
+          "brooks",
+          "mikenna",
+          "mc kenna",
+          "mckena",
+          "mckenna doll",
+          "mckenna the gymnast",
+          "mckenna gymnast",
+          "girl of the year mckenna"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Saige Copeland",
+        "tier": 60,
+        "aliases": [
+          "saige",
+          "sage",
+          "copeland",
+          "saige copland",
+          "sage copeland",
+          "saige doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Isabelle Palmer",
+        "tier": 60,
+        "aliases": [
+          "isabelle",
+          "palmer",
+          "isabella",
+          "izabelle",
+          "isabelle palmar",
+          "isabelle doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Grace Thomas",
+        "tier": 60,
+        "aliases": [
+          "grace",
+          "thomas",
+          "gracie",
+          "grace tomas",
+          "grace doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A baker whose T-shirt says Paris, Je T'aime."
+      },
+      {
+        "a": "Lea",
+        "tier": 60,
+        "aliases": [
+          "lea clark",
+          "leah",
+          "leia",
+          "lea clarke",
+          "leah clark",
+          "clark",
+          "lea doll"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Gabriela McBride",
+        "tier": 60,
+        "aliases": [
+          "gabriela",
+          "gabriella",
+          "gabby",
+          "mcbride",
+          "gabi",
+          "gabrielle",
+          "gabriela doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Luciana Vega",
+        "tier": 60,
+        "aliases": [
+          "luciana",
+          "vega",
+          "lucianna",
+          "lucy",
+          "luchiana",
+          "luciana doll",
+          "luciana the astronaut",
+          "luciana astronaut",
+          "astronaut",
+          "astronaut girl"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Eleven, and plans to be the first person on Mars."
+      },
+      {
+        "a": "Blaire Wilson",
+        "tier": 85,
+        "aliases": [
+          "blaire",
+          "blair",
+          "wilson",
+          "blare",
+          "blair wilson",
+          "blaire doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Lives on a farm with its own restaurant and B&B."
+      },
+      {
+        "a": "Joss Kendrick",
+        "tier": 85,
+        "aliases": [
+          "joss",
+          "kendrick",
+          "jos",
+          "jocelyn",
+          "joss kendricks",
+          "joss doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kira Bailey",
+        "tier": 85,
+        "aliases": [
+          "kira",
+          "bailey",
+          "kyra",
+          "keira",
+          "kira baily",
+          "kiera",
+          "kira doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Corinne Tan",
+        "tier": 85,
+        "aliases": [
+          "corinne",
+          "corrine",
+          "corin",
+          "corinne tann",
+          "korinne",
+          "corrinne",
+          "corinne doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gwynn Tan",
+        "tier": 100,
+        "aliases": [
+          "gwynn",
+          "gwyn",
+          "gwynne",
+          "gwyn tan",
+          "corinne's sister",
+          "gwynn doll"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kavi Sharma",
+        "tier": 85,
+        "aliases": [
+          "kavi",
+          "sharma",
+          "kavika",
+          "kavika sharma",
+          "kavie",
+          "kavi doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lila Monetti",
+        "tier": 85,
+        "aliases": [
+          "lila",
+          "monetti",
+          "lyla",
+          "lila moneti",
+          "lilah",
+          "lila doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Summer McKinny",
+        "tier": 85,
+        "aliases": [
+          "summer",
+          "mckinny",
+          "summer mckinney",
+          "mckinney",
+          "sumer",
+          "summer doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Raquel Reyes",
+        "tier": 85,
+        "aliases": [
+          "raquel",
+          "reyes",
+          "racquel",
+          "raquelle",
+          "2026 girl of the year",
+          "raquel doll"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Samantha's great-great-granddaughter. Plays pickleball, wants to DJ."
+      },
+      {
+        "a": "Daisy Davenport",
+        "tier": 85,
+        "aliases": [
+          "daisy",
+          "davenport",
+          "daisey",
+          "dasiy",
+          "2027 girl of the year",
+          "daisy doll"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "Girl of the Year for 2027. Her set includes a camp cabin."
+      },
+      {
+        "a": "Tenney Grant",
+        "tier": 85,
+        "aliases": [
+          "tenney",
+          "tenny",
+          "grant",
+          "tennyson",
+          "tenley",
+          "tenney doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Logan",
+        "tier": 85,
+        "aliases": [
+          "logan everett",
+          "everett",
+          "loagn",
+          "logan everet",
+          "boy doll logan",
+          "logan doll"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "One is the first 18-inch boy doll, a drummer. The other is a schoolgirl."
+      },
+      {
+        "a": "Z Yang",
+        "tier": 85,
+        "aliases": [
+          "z",
+          "yang",
+          "zee",
+          "suzanne yang",
+          "suzie yang",
+          "zyang",
+          "z yang doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Makes stop motion videos. Short for Suzanne."
+      },
+      {
+        "a": "Evette Peeters",
+        "tier": 100,
+        "aliases": [
+          "evette",
+          "yvette",
+          "peeters",
+          "evette peters",
+          "evet",
+          "evette doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Maritza Ochoa",
+        "tier": 100,
+        "aliases": [
+          "maritza",
+          "ochoa",
+          "mariza",
+          "maritsa",
+          "marizta",
+          "maritza doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Makena Williams",
+        "tier": 100,
+        "aliases": [
+          "makena",
+          "williams",
+          "makina",
+          "makeena",
+          "makena wiliams",
+          "makena doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Willa",
+        "tier": 85,
+        "aliases": [
+          "wila",
+          "willah",
+          "welliewisher willa",
+          "wellie wisher willa",
+          "welliewishers willa",
+          "wellie wishers willa",
+          "willa doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ashlyn",
+        "tier": 85,
+        "aliases": [
+          "ashlynn",
+          "ashlin",
+          "ashlynne",
+          "ashlen",
+          "welliewisher ashlyn",
+          "wellie wisher ashlyn",
+          "welliewishers ashlyn",
+          "wellie wishers ashlyn",
+          "ashlyn doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Camille",
+        "tier": 85,
+        "aliases": [
+          "camile",
+          "kamille",
+          "camila",
+          "welliewisher camille",
+          "wellie wisher camille",
+          "welliewishers camille",
+          "wellie wishers camille",
+          "camille doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Emerson",
+        "tier": 85,
+        "aliases": [
+          "emmerson",
+          "emersen",
+          "emmy",
+          "welliewisher emerson",
+          "wellie wisher emerson",
+          "welliewishers emerson",
+          "wellie wishers emerson",
+          "emerson doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kendall",
+        "tier": 85,
+        "aliases": [
+          "kendal",
+          "kendell",
+          "kendyl",
+          "welliewisher kendall",
+          "wellie wisher kendall",
+          "welliewishers kendall",
+          "wellie wishers kendall",
+          "kendall doll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bryant",
+        "tier": 100,
+        "aliases": [
+          "briant",
+          "bryan",
+          "brian",
+          "boy doll bryant",
+          "welliewisher bryant",
+          "wellie wisher bryant",
+          "welliewishers bryant",
+          "wellie wishers bryant",
+          "bryant doll"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The first boy WellieWisher. His outfit has green wings."
+      },
+      {
+        "a": "Francie",
+        "tier": 100,
+        "aliases": [
+          "francy",
+          "francie ag sister",
+          "frances",
+          "frankie ag sister",
+          "francie doll"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Jozette",
+        "tier": 100,
+        "aliases": [
+          "josette",
+          "jozet",
+          "jozette ag sister",
+          "josett",
+          "jozette doll"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Wesley",
+        "tier": 100,
+        "aliases": [
+          "wesly",
+          "wesley ag sister",
+          "westley",
+          "wes",
+          "wesley doll"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Bitty Baby",
+        "tier": 30,
+        "aliases": [
+          "bitty babies",
+          "little bitty baby",
+          "bitty",
+          "bity baby",
+          "itty bitty baby",
+          "biddy baby",
+          "baby doll",
+          "bitty baby doll"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Bitty Twins",
+        "tier": 85,
+        "aliases": [
+          "bitty twin",
+          "the twins",
+          "bity twins",
+          "biddy twins",
+          "twins",
+          "bitty twins doll"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Truly Me",
+        "tier": 30,
+        "aliases": [
+          "just like you",
+          "my american girl",
+          "american girl of today",
+          "trulyme",
+          "look alike doll",
+          "lookalike",
+          "truly me doll",
+          "one that looks like me",
+          "just like me",
+          "just like me doll"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Has had four names since 1995 and more than 100 different dolls."
+      },
+      {
+        "a": "Create Your Own",
+        "tier": 60,
+        "aliases": [
+          "custom doll",
+          "create your own doll",
+          "cyo",
+          "design your own",
+          "customized doll",
+          "build your own",
+          "custom",
+          "custom one"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Minuk",
+        "tier": 100,
+        "aliases": [
+          "minook",
+          "minuck",
+          "minuk alaska",
+          "menuk",
+          "minuk doll"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Nine inches tall, from 1890 Alaska."
+      },
+      {
+        "a": "Neela",
+        "tier": 100,
+        "aliases": [
+          "nila",
+          "neila",
+          "neela india",
+          "neelah",
+          "neela sen",
+          "neela doll"
+        ],
+        "src": [
+          4,
+          16
+        ]
+      },
+      {
+        "a": "Spring Pearl",
+        "tier": 100,
+        "aliases": [
+          "springpearl",
+          "spring perl",
+          "pearl",
+          "spring pearl china",
+          "chou spring pearl",
+          "spring pearl doll"
+        ],
+        "src": [
+          4,
+          16
+        ]
+      },
+      {
+        "a": "Saba",
+        "tier": 100,
+        "aliases": [
+          "sabah",
+          "saba ethiopia",
+          "sabba",
+          "saba doll"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Kathleen",
+        "tier": 100,
+        "aliases": [
+          "cathleen",
+          "kathlene",
+          "kathleen ireland",
+          "katheleen",
+          "kathleen murphy",
+          "kathleen doll"
+        ],
+        "src": [
+          4,
+          16
+        ]
+      },
+      {
+        "a": "Leyla",
+        "tier": 100,
+        "aliases": [
+          "layla",
+          "leyla turkey",
+          "laila",
+          "leylah",
+          "leila",
+          "leyla doll"
+        ],
+        "src": [
+          4
+        ],
+        "note": "From 1720 Turkey. Her line was discontinued in 2005."
+      },
+      {
+        "a": "Hallie",
+        "tier": 100,
+        "aliases": [
+          "halle",
+          "hally",
+          "haley",
+          "hallie hopscotch hill",
+          "hallie doll"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Her book is about her handwriting. It is horrible."
+      },
+      {
+        "a": "Skylar",
+        "tier": 100,
+        "aliases": [
+          "skyler",
+          "skyla",
+          "schuyler",
+          "skylar hopscotch hill",
+          "skylar doll"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Elsa",
+        "tier": 60,
+        "aliases": [
+          "queen elsa",
+          "frozen elsa",
+          "snow queen elsa",
+          "elza",
+          "disney elsa",
+          "elsa doll"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Anna",
+        "tier": 85,
+        "aliases": [
+          "princess anna",
+          "frozen anna",
+          "ana",
+          "queen anna",
+          "disney anna",
+          "anna doll"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Ariel",
+        "tier": 60,
+        "aliases": [
+          "the little mermaid",
+          "little mermaid",
+          "princess ariel",
+          "arial",
+          "arielle",
+          "ariel doll"
+        ],
+        "src": [
+          6,
+          1
+        ]
+      },
+      {
+        "a": "Belle",
+        "tier": 60,
+        "aliases": [
+          "princess belle",
+          "beauty and the beast",
+          "bell",
+          "disney belle",
+          "belle doll"
+        ],
+        "src": [
+          6,
+          1
+        ]
+      },
+      {
+        "a": "Cinderella",
+        "tier": 60,
+        "aliases": [
+          "cinderela",
+          "princess cinderella",
+          "cindarella",
+          "disney cinderella",
+          "cinderella doll"
+        ],
+        "src": [
+          6,
+          1
+        ]
+      },
+      {
+        "a": "Jasmine",
+        "tier": 85,
+        "aliases": [
+          "princess jasmine",
+          "jasmin",
+          "yasmine",
+          "disney jasmine",
+          "jasmine doll"
+        ],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Rapunzel",
+        "tier": 85,
+        "aliases": [
+          "tangled",
+          "princess rapunzel",
+          "rapunzle",
+          "rapunsel",
+          "repunzel",
+          "rapunzel doll"
+        ],
+        "src": [
+          6,
+          1
+        ]
+      },
+      {
+        "a": "Tiana",
+        "tier": 85,
+        "aliases": [
+          "princess tiana",
+          "princess and the frog",
+          "tianna",
+          "teana",
+          "tiana doll"
+        ],
+        "src": [
+          6,
+          1
+        ]
+      },
+      {
+        "a": "Moana",
+        "tier": 85,
+        "aliases": [
+          "disney moana",
+          "mohana",
+          "moanna",
+          "princess moana",
+          "moana doll"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Simea",
+        "tier": 100,
+        "aliases": [
+          "moana's sister",
+          "simeia",
+          "moana 2 simea",
+          "semea",
+          "simea doll"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Elphaba",
+        "tier": 85,
+        "aliases": [
+          "elphie",
+          "elfaba",
+          "alphaba",
+          "wicked witch",
+          "elphaba thropp",
+          "elpheba",
+          "elphaba doll",
+          "wicked doll elphaba"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Glinda",
+        "tier": 85,
+        "aliases": [
+          "galinda",
+          "glenda",
+          "glinda the good witch",
+          "glynda",
+          "good witch",
+          "glinda doll",
+          "wicked doll glinda"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Rumi",
+        "tier": 85,
+        "aliases": [
+          "roomi",
+          "rumi huntrix",
+          "rumi kpop demon hunters",
+          "rumy",
+          "rumi doll"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Mira",
+        "tier": 85,
+        "aliases": [
+          "meera",
+          "mira huntrix",
+          "mira kpop demon hunters",
+          "myra",
+          "mira doll"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Zoey",
+        "tier": 85,
+        "aliases": [
+          "zoe",
+          "zoey huntrix",
+          "zoey kpop demon hunters",
+          "zoie",
+          "zooey",
+          "zoey doll"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Wednesday Addams",
+        "tier": 85,
+        "aliases": [
+          "wednesday",
+          "wednesday adams",
+          "addams",
+          "wensday",
+          "wednsday",
+          "wednesday doll"
+        ],
+        "src": [
+          10
+        ],
+        "note": "Comes with Thing and two bags of piranhas. 6,000 were made."
+      },
+      {
+        "a": "Frankie Stein",
+        "tier": 100,
+        "aliases": [
+          "frankie",
+          "frankenstein",
+          "monster high",
+          "frankie stien",
+          "franky stein",
+          "frankie doll"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Barbie",
+        "tier": 85,
+        "aliases": [
+          "barbie by american girl",
+          "classic barbie",
+          "peaches n cream barbie",
+          "peaches and cream barbie",
+          "barbee",
+          "barbie doll"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Megan Moroney",
+        "tier": 100,
+        "aliases": [
+          "megan",
+          "moroney",
+          "megan maroney",
+          "meghan moroney",
+          "meagan",
+          "megan doll"
+        ],
+        "src": [
+          11
+        ],
+        "note": "A country singer. The first 18-inch doll in the line sold at Target."
+      },
+      {
+        "a": "Sugar Plum Fairy",
+        "tier": 100,
+        "aliases": [
+          "sugarplum fairy",
+          "nutcracker",
+          "nutcracker doll",
+          "nutcracker fairy",
+          "sugar plum",
+          "swarovski doll sugar plum",
+          "sugar plum fairy doll"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Wears more than 240 Swarovski crystals. 5,000 were made."
+      },
+      {
+        "a": "Toy Soldier",
+        "tier": 100,
+        "aliases": [
+          "fao schwarz",
+          "fao schwarz doll",
+          "fao toy soldier",
+          "soldier",
+          "toy soldier doll"
+        ],
+        "src": [
+          13,
+          1
+        ]
+      },
+      {
+        "a": "Holiday Collector Doll",
+        "tier": 100,
+        "aliases": [
+          "holiday doll",
+          "berry sparkle",
+          "holiday collector",
+          "christmas doll",
+          "sapphire splendor",
+          "glimmering gold",
+          "winter princess",
+          "swarovski doll holiday",
+          "pink stardust"
+        ],
+        "src": [
+          1,
+          14,
+          17
+        ]
+      },
+      {
+        "a": "Sweet as Rose",
+        "tier": 100,
+        "aliases": [
+          "sweet as a rose",
+          "rose doll",
+          "sweet as rose collector doll"
+        ],
+        "src": [
+          1
+        ],
+        "note": "One was made. The gown has at least 1,000 Swarovski crystals."
+      },
+      {
+        "a": "Boho Chic",
+        "tier": 100,
+        "aliases": [
+          "boho",
+          "boho chic collector doll",
+          "bohochic"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Fuchsia Feathers",
+        "tier": 100,
+        "aliases": [
+          "fuschia feathers",
+          "fuchsia",
+          "pink feathers",
+          "fuchsia feathers collector doll"
+        ],
+        "src": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildcard-big-ten-mascots",
+    "category": "wildcard",
+    "prompt": "Name a Big Ten mascot.",
+    "hint": "Past ones and live animals count. So does UChicago's.",
+    "rule": "Any mascot, current or former, official or unofficial, costumed or live, that a cited source documents as having represented one of the 18 current Big Ten schools or UChicago, a founding member. A school or team name counts as that school's main mascot. Named dogs that share a name count once. The Illinois kingfisher counts because a costume has appeared. Reject mascots that were only proposed (Alma Otter, Mallard Drake), statues that were never mascots, and mascots of other conferences or other campuses.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_college_mascots_in_the_United_States",
+        "title": "List of college mascots in the United States, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Big_Ten_Conference",
+        "title": "Big Ten Conference, Wikipedia"
+      },
+      {
+        "url": "https://athletics.uchicago.edu/sports/2023/6/12/maroons-phoenix.aspx",
+        "title": "Maroons and the Phoenix, UChicago Athletics"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Brutus_Buckeye",
+        "title": "Brutus Buckeye, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bucky_Badger",
+        "title": "Bucky Badger, Wikipedia"
+      },
+      {
+        "url": "https://onwisconsin.uwalumni.com/2208/",
+        "title": "Badger Beauty, On Wisconsin Magazine"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Michigan_Wolverines",
+        "title": "Michigan Wolverines, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Biff,_the_Michigan_Wolverine",
+        "title": "Biff, the Michigan Wolverine, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sparty",
+        "title": "Sparty, Wikipedia"
+      },
+      {
+        "url": "https://msutoday.msu.edu/news/2026/01/zeke-the-wonderdog-a-legacy-that-endures",
+        "title": "Zeke the Wonderdog, MSUToday"
+      },
+      {
+        "url": "https://www.northwestern.edu/magazine/fall2014/campuslife/then-the-evolution-of-willie.html",
+        "title": "The Evolution of Willie, Northwestern Magazine"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Willie_the_Wildcat_(Northwestern)",
+        "title": "Willie the Wildcat (Northwestern), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Purdue_Pete",
+        "title": "Purdue Pete, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Boilermaker_Special",
+        "title": "Boilermaker Special, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nittany_Lion",
+        "title": "Nittany Lion, Wikipedia"
+      },
+      {
+        "url": "https://www.psu.edu/news/research/story/probing-question-why-do-schools-have-mascots",
+        "title": "Why do schools have mascots?, Penn State"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Oregon_Duck",
+        "title": "The Oregon Duck, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Goldy_Gopher",
+        "title": "Goldy Gopher, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Herky_the_Hawk",
+        "title": "Herky the Hawk, Wikipedia"
+      },
+      {
+        "url": "https://ouriowaheritage.com/our-iowa-heritage-sui-mascots",
+        "title": "SUI Mascots, Our Iowa Heritage"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Testudo_(mascot)",
+        "title": "Testudo (mascot), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nebraska_Cornhuskers",
+        "title": "Nebraska Cornhuskers, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lil%27_Red",
+        "title": "Lil' Red, Wikipedia"
+      },
+      {
+        "url": "https://blogs.libraries.indiana.edu/iubarchives/2025/10/13/how-we-got-hoosier/",
+        "title": "How We Got Hoosier, IU Libraries"
+      },
+      {
+        "url": "https://idsnews.com/article/2019/10/forty-years-have-passed-since-iu-has-last-sported-a-mascot",
+        "title": "Forty years since IU last sported a mascot, Indiana Daily Student"
+      },
+      {
+        "url": "https://newsroom.ucla.edu/magazine/ucla-mascots-history-rags-bruins",
+        "title": "UCLA mascots history, UCLA Newsroom"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/UCLA_Bruins",
+        "title": "UCLA Bruins, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Traveler_(mascot)",
+        "title": "Traveler (mascot), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/George_Tirebiter",
+        "title": "George Tirebiter, Wikipedia"
+      },
+      {
+        "url": "https://scarletknights.com/sports/2017/6/11/cheer-knight-html",
+        "title": "Sir Henry, the Scarlet Knight, Rutgers Athletics"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rutgers_Scarlet_Knights",
+        "title": "Rutgers Scarlet Knights, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chief_Illiniwek",
+        "title": "Chief Illiniwek, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini",
+        "title": "Illinois Fighting Illini, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dubs_(mascot)",
+        "title": "Dubs (mascot), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Harry_the_Husky",
+        "title": "Harry the Husky, Wikipedia"
+      },
+      {
+        "url": "https://magazine.washington.edu/feature/celebrate-the-uws-14-live-mascots-this-international-dog-day/",
+        "title": "The UW's 14 live mascots, UW Magazine"
+      },
+      {
+        "url": "https://northbynorthwestern.github.io/nbn-archive/story/everything-you-wanted-to-know-about-willie-but-wer/index.html",
+        "title": "Everything you wanted to know about Willie, North by Northwestern"
+      },
+      {
+        "url": "https://library.osu.edu/site/archives/2014/07/18/welcome-to-the-dog-days-of-summer/",
+        "title": "Welcome to the dog days of summer, Ohio State University Archives"
+      },
+      {
+        "url": "https://www.espn.com/blog/bigten/post/_/id/28167/a-mascot-for-michigan",
+        "title": "A mascot for Michigan?, ESPN"
+      },
+      {
+        "url": "https://www.idsnews.com/article/2016/03/spec-hoosier",
+        "title": "Hoo...Hoo...Hoosiers, Indiana Daily Student"
+      },
+      {
+        "url": "https://www.aol.com/ius-trident-only-symbol-happened-085922067.html",
+        "title": "What happened to IU's goat, bison and eagle mascots?, Herald-Times via AOL"
+      },
+      {
+        "url": "https://www.homefieldapparel.com/blogs/homefield-history/iu-bison-mascot-history",
+        "title": "IU Bison mascot history, Homefield"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Brutus Buckeye",
+        "tier": 10,
+        "aliases": [
+          "brutus",
+          "buckeye",
+          "buckeyes",
+          "ohio state",
+          "osu",
+          "brutus the buckeye",
+          "the nut",
+          "ohio state buckeye",
+          "ohio state buckeyes",
+          "brutis",
+          "brutus the nut"
+        ],
+        "src": [
+          3,
+          0
+        ]
+      },
+      {
+        "a": "Bucky Badger",
+        "tier": 10,
+        "aliases": [
+          "bucky",
+          "badger",
+          "badgers",
+          "wisconsin",
+          "wisconsin badger",
+          "wisconsin badgers",
+          "bucky the badger",
+          "buckingham badger",
+          "buckingham u badger",
+          "live badger"
+        ],
+        "src": [
+          4,
+          0
+        ],
+        "note": "Full name Buckingham U. Badger. The U. stands for U."
+      },
+      {
+        "a": "Wolverine",
+        "tier": 10,
+        "aliases": [
+          "wolverines",
+          "michigan",
+          "michigan wolverine",
+          "michigan wolverines",
+          "the wolverine",
+          "wolverene",
+          "live wolverine",
+          "stuffed wolverine"
+        ],
+        "src": [
+          6,
+          7
+        ],
+        "note": "Michigan has no costume. It tried live wolverines in 1927 and they got too ferocious."
+      },
+      {
+        "a": "Sparty",
+        "tier": 30,
+        "aliases": [
+          "spartan",
+          "spartans",
+          "michigan state",
+          "msu",
+          "sparty the spartan",
+          "michigan state spartan",
+          "michigan state spartans",
+          "gruff sparty",
+          "aggies"
+        ],
+        "src": [
+          8,
+          0
+        ]
+      },
+      {
+        "a": "Willie the Wildcat",
+        "tier": 30,
+        "aliases": [
+          "willie",
+          "willy",
+          "wildcat",
+          "wildcats",
+          "northwestern",
+          "willie wildcat",
+          "willy the wildcat",
+          "willy wildcat",
+          "northwestern wildcat",
+          "northwestern wildcats",
+          "northwestern willie"
+        ],
+        "src": [
+          11,
+          0
+        ],
+        "note": "The Wildcats nickname came from a Tribune writer covering a loss to UChicago."
+      },
+      {
+        "a": "Phil the Phoenix",
+        "tier": 30,
+        "aliases": [
+          "phil",
+          "phoenix",
+          "uchicago phoenix",
+          "maroon",
+          "maroons",
+          "uchicago",
+          "chicago maroons",
+          "pheonix",
+          "phil the pheonix",
+          "phil phoenix",
+          "university of chicago"
+        ],
+        "src": [
+          2,
+          1
+        ],
+        "note": "UChicago is the only full member to have permanently left the Big Ten."
+      },
+      {
+        "a": "Purdue Pete",
+        "tier": 30,
+        "aliases": [
+          "pete",
+          "boilermaker",
+          "boilermakers",
+          "purdue",
+          "purdue boilermaker",
+          "purdue boilermakers",
+          "pete the boilermaker"
+        ],
+        "src": [
+          12,
+          0
+        ],
+        "note": "First drawn in 1940 as a logo for a bookstore."
+      },
+      {
+        "a": "Nittany Lion",
+        "tier": 30,
+        "aliases": [
+          "nittany",
+          "penn state",
+          "lion",
+          "nittany lions",
+          "penn state lion",
+          "psu",
+          "nitany lion",
+          "nittney lion",
+          "the lion",
+          "mountain lion"
+        ],
+        "src": [
+          14,
+          0
+        ],
+        "note": "Invented on the spot in 1904 by a student embarrassed at Princeton."
+      },
+      {
+        "a": "The Oregon Duck",
+        "tier": 30,
+        "aliases": [
+          "puddles",
+          "duck",
+          "ducks",
+          "oregon",
+          "puddles the duck",
+          "oregon ducks",
+          "donald duck",
+          "donald",
+          "webfoot",
+          "webfoots",
+          "fighting duck",
+          "oregon duck mascot",
+          "oregon donald duck"
+        ],
+        "src": [
+          16,
+          0
+        ],
+        "note": "Disney let Oregon use Donald Duck on a handshake."
+      },
+      {
+        "a": "Goldy Gopher",
+        "tier": 30,
+        "aliases": [
+          "goldy",
+          "goldie",
+          "gopher",
+          "gophers",
+          "golden gopher",
+          "golden gophers",
+          "minnesota",
+          "goldy the gopher",
+          "goldie gopher",
+          "minnesota gophers",
+          "goldie the gopher",
+          "minnesota gopher"
+        ],
+        "src": [
+          17,
+          0
+        ],
+        "note": "The model is really a thirteen-lined ground squirrel."
+      },
+      {
+        "a": "Herky the Hawk",
+        "tier": 60,
+        "aliases": [
+          "herky",
+          "hawkeye",
+          "hawkeyes",
+          "iowa",
+          "hawk",
+          "herkie",
+          "herky hawk",
+          "iowa hawkeye",
+          "iowa hawkeyes",
+          "hercules",
+          "herkey",
+          "hawkeye bird"
+        ],
+        "src": [
+          18,
+          0
+        ]
+      },
+      {
+        "a": "Testudo",
+        "tier": 60,
+        "aliases": [
+          "terrapin",
+          "terrapins",
+          "terp",
+          "terps",
+          "maryland",
+          "turtle",
+          "maryland terrapin",
+          "maryland terrapins",
+          "testudo the terrapin",
+          "testudo the turtle",
+          "maryland turtle"
+        ],
+        "src": [
+          20,
+          0
+        ],
+        "note": "Johns Hopkins students stole the bronze Testudo in 1947."
+      },
+      {
+        "a": "Herbie Husker",
+        "tier": 60,
+        "aliases": [
+          "herbie",
+          "cornhusker",
+          "cornhuskers",
+          "husker",
+          "huskers",
+          "nebraska",
+          "herbie the husker",
+          "big red",
+          "nebraska cornhuskers",
+          "herby husker",
+          "bugeaters",
+          "nebraska cornhusker"
+        ],
+        "src": [
+          21,
+          22,
+          0
+        ]
+      },
+      {
+        "a": "Hoosier the Bison",
+        "tier": 60,
+        "aliases": [
+          "hoosier",
+          "hoosiers",
+          "bison",
+          "indiana",
+          "iu",
+          "indiana bison",
+          "buffalo",
+          "indiana hoosier",
+          "indiana hoosiers",
+          "hoosier bison",
+          "indiana buffalo"
+        ],
+        "src": [
+          23,
+          0
+        ],
+        "note": "Returned in August 2025 by parachute."
+      },
+      {
+        "a": "Joe Bruin",
+        "tier": 60,
+        "aliases": [
+          "joe",
+          "bruin",
+          "bruins",
+          "ucla",
+          "bear",
+          "ucla bruin",
+          "ucla bruins",
+          "joe the bruin",
+          "little joe bruin",
+          "little joe",
+          "grizzlies",
+          "ucla bear",
+          "cubs"
+        ],
+        "src": [
+          26,
+          25,
+          0
+        ],
+        "note": "The live Little Joe, a bear cub, outgrew UCLA and went to a circus."
+      },
+      {
+        "a": "Tommy Trojan",
+        "tier": 60,
+        "aliases": [
+          "tommy",
+          "trojan",
+          "trojans",
+          "usc",
+          "usc trojan",
+          "usc trojans",
+          "tommy the trojan",
+          "trojan warrior",
+          "southern california",
+          "the trojan guy",
+          "trojan guy"
+        ],
+        "src": [
+          27,
+          0
+        ]
+      },
+      {
+        "a": "Traveler",
+        "tier": 60,
+        "aliases": [
+          "traveller",
+          "usc horse",
+          "the horse",
+          "horse",
+          "white horse",
+          "traveler the horse",
+          "trojan horse",
+          "traveler ix"
+        ],
+        "src": [
+          27,
+          0
+        ],
+        "note": "The first rider wore a costume Charlton Heston had used in Ben Hur."
+      },
+      {
+        "a": "Scarlet Knight",
+        "tier": 60,
+        "aliases": [
+          "sir henry",
+          "knight",
+          "knights",
+          "rutgers",
+          "scarlet knights",
+          "rutgers scarlet knight",
+          "rutgers knight",
+          "sir henry the scarlet knight",
+          "henry",
+          "queensmen"
+        ],
+        "src": [
+          29,
+          30,
+          0
+        ]
+      },
+      {
+        "a": "Chief Illiniwek",
+        "tier": 60,
+        "aliases": [
+          "illini",
+          "fighting illini",
+          "illinois",
+          "the chief",
+          "chief",
+          "chief illini",
+          "illiniwek",
+          "uiuc",
+          "chief illiniwick",
+          "illinois fighting illini",
+          "princess illiniwek"
+        ],
+        "src": [
+          31,
+          32
+        ],
+        "note": "Retired in 2007. Illinois has not picked a replacement."
+      },
+      {
+        "a": "Dubs",
+        "tier": 60,
+        "aliases": [
+          "husky",
+          "huskies",
+          "washington",
+          "dubs the husky",
+          "washington husky",
+          "washington huskies",
+          "dubs ii",
+          "uw husky",
+          "uw",
+          "dubs 2",
+          "malamute",
+          "dubs i",
+          "dubs 1",
+          "washington dog",
+          "uw dog"
+        ],
+        "src": [
+          33,
+          35,
+          0
+        ],
+        "note": "The Washington Husky is really an Alaskan malamute."
+      },
+      {
+        "a": "Harry the Husky",
+        "tier": 85,
+        "aliases": [
+          "harry",
+          "harry husky",
+          "harry the huskie",
+          "costumed husky",
+          "hairy the husky",
+          "husky dawg",
+          "the husky dawg"
+        ],
+        "src": [
+          34,
+          0
+        ]
+      },
+      {
+        "a": "Josephine Bruin",
+        "tier": 85,
+        "aliases": [
+          "josephine",
+          "josie",
+          "josie bruin",
+          "josephine the bruin",
+          "josefine bruin",
+          "girl bruin"
+        ],
+        "src": [
+          26,
+          25,
+          0
+        ],
+        "note": "The live Josephine was a bear kept in a student chairman's backyard."
+      },
+      {
+        "a": "Lil' Red",
+        "tier": 85,
+        "aliases": [
+          "lil red",
+          "little red",
+          "lil red husker",
+          "inflatable husker",
+          "nebraska inflatable",
+          "inflatable farm boy",
+          "lill red"
+        ],
+        "src": [
+          22,
+          21,
+          0
+        ],
+        "note": "An inflatable farm boy who often bounces on his head."
+      },
+      {
+        "a": "Boilermaker Special",
+        "tier": 85,
+        "aliases": [
+          "train",
+          "the train",
+          "purdue train",
+          "locomotive",
+          "boilermaker train",
+          "purdue locomotive",
+          "boiler maker special"
+        ],
+        "src": [
+          13,
+          12,
+          0
+        ],
+        "note": "Purdue's official mascot is this truck dressed as a train. Pete is not."
+      },
+      {
+        "a": "Kingfisher",
+        "tier": 85,
+        "aliases": [
+          "belted kingfisher",
+          "illinois kingfisher",
+          "king fisher",
+          "the kingfisher",
+          "illini kingfisher",
+          "kingfisher bird"
+        ],
+        "src": [
+          32,
+          31
+        ],
+        "note": "Unofficial. The Illinois University Senate backed it 105 to 2."
+      },
+      {
+        "a": "George Tirebiter",
+        "tier": 85,
+        "aliases": [
+          "tirebiter",
+          "george",
+          "tire biter",
+          "george tire biter",
+          "usc dog",
+          "george tirebiter ii",
+          "tyrebiter"
+        ],
+        "src": [
+          28
+        ],
+        "note": "A stray named for biting car tires. Official USC mascot from 1947."
+      },
+      {
+        "a": "Biff the Wolverine",
+        "tier": 85,
+        "aliases": [
+          "biff",
+          "biff the michigan wolverine",
+          "biff wolverine",
+          "michigan biff",
+          "bif"
+        ],
+        "src": [
+          7,
+          6
+        ]
+      },
+      {
+        "a": "Zeke the Wonder Dog",
+        "tier": 85,
+        "aliases": [
+          "zeke",
+          "zeke the wonderdog",
+          "wonder dog",
+          "wonderdog",
+          "michigan state dog",
+          "frisbee dog",
+          "zeke ii",
+          "zeke iii",
+          "zeke iv",
+          "zeke 2",
+          "zeke 3",
+          "zeke 4"
+        ],
+        "src": [
+          9
+        ],
+        "note": "The first Zeke earned a varsity letter from Michigan State."
+      },
+      {
+        "a": "Bennie the Wolverine",
+        "tier": 100,
+        "aliases": [
+          "bennie",
+          "benny",
+          "benny the wolverine",
+          "bennie wolverine",
+          "benny wolverine"
+        ],
+        "src": [
+          7,
+          6
+        ]
+      },
+      {
+        "a": "Willy the Wolverine",
+        "tier": 100,
+        "aliases": [
+          "willy wolverine",
+          "willie the wolverine",
+          "willie wolverine",
+          "willy the michigan wolverine"
+        ],
+        "src": [
+          6
+        ],
+        "note": "A 1980s student creation that Michigan rejected."
+      },
+      {
+        "a": "Becky Badger",
+        "tier": 100,
+        "aliases": [
+          "becky",
+          "becky the badger",
+          "female badger",
+          "girl badger",
+          "beckie badger",
+          "bucky's girlfriend"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Never official. A Madison bank created her."
+      },
+      {
+        "a": "Regdab",
+        "tier": 100,
+        "aliases": [
+          "regdab raccoon",
+          "regdab the raccoon",
+          "wisconsin raccoon",
+          "badger backwards"
+        ],
+        "src": [
+          4
+        ],
+        "note": "A live raccoon who replaced a badger. The name is badger backwards."
+      },
+      {
+        "a": "Furpaw",
+        "tier": 100,
+        "aliases": [
+          "fur paw",
+          "furpaw the bear",
+          "furpaw bear",
+          "northwestern bear",
+          "fir paw"
+        ],
+        "src": [
+          10
+        ],
+        "note": "A bear cub banished from Northwestern after a losing season."
+      },
+      {
+        "a": "Rowdy",
+        "tier": 100,
+        "aliases": [
+          "rowdy the boilermaker",
+          "purdue rowdy",
+          "rowdie",
+          "inflatable boilermaker"
+        ],
+        "src": [
+          12,
+          0
+        ],
+        "note": "Pete's ten foot inflatable sidekick, 1997 to 2007."
+      },
+      {
+        "a": "Boilermaker X-tra Special",
+        "tier": 100,
+        "aliases": [
+          "xtra special",
+          "x tra special",
+          "extra special",
+          "boilermaker xtra special",
+          "boilermaker extra special",
+          "golf cart train",
+          "mini train"
+        ],
+        "src": [
+          13
+        ],
+        "note": "A small version of the Purdue train, built on a golf cart."
+      },
+      {
+        "a": "Old Coaly",
+        "tier": 100,
+        "aliases": [
+          "coaly",
+          "old coaly the mule",
+          "mule",
+          "penn state mule",
+          "coaly the mule",
+          "old coley",
+          "old coally"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Penn State bulldogs",
+        "tier": 100,
+        "aliases": [
+          "penn state bulldog",
+          "two bulldogs",
+          "the two bulldogs",
+          "penn state dogs"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Mandrake",
+        "tier": 100,
+        "aliases": [
+          "roboduck",
+          "robo duck",
+          "duck vader",
+          "mandrake the duck",
+          "mandrake duck",
+          "robot duck"
+        ],
+        "src": [
+          16
+        ],
+        "note": "A Nike design from 2002. Students called him Duck Vader."
+      },
+      {
+        "a": "Burch the Bear",
+        "tier": 100,
+        "aliases": [
+          "burch",
+          "birch the bear",
+          "iowa bear",
+          "birch",
+          "burch bear"
+        ],
+        "src": [
+          18,
+          19
+        ]
+      },
+      {
+        "a": "Rex the ROTC dog",
+        "tier": 100,
+        "aliases": [
+          "rex",
+          "rex the dog",
+          "iowa dog",
+          "rotc dog",
+          "rex ii",
+          "great dane",
+          "iowa great dane"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Corncob Man",
+        "tier": 100,
+        "aliases": [
+          "corn cob man",
+          "corncob",
+          "corn man",
+          "old man cornhusker",
+          "cornhead guy",
+          "johnnie husker",
+          "ear of corn",
+          "corn guy"
+        ],
+        "src": [
+          21,
+          22
+        ]
+      },
+      {
+        "a": "Husky the Husker",
+        "tier": 100,
+        "aliases": [
+          "huskie the husker",
+          "husky husker",
+          "huskie husker",
+          "husky the cornhusker"
+        ],
+        "src": [
+          21,
+          22
+        ]
+      },
+      {
+        "a": "Harry Husker",
+        "tier": 100,
+        "aliases": [
+          "mr big red",
+          "mister big red",
+          "harry the husker",
+          "harry the cornhusker",
+          "harry cornhusker"
+        ],
+        "src": [
+          21,
+          22
+        ]
+      },
+      {
+        "a": "Ox the Bulldog",
+        "tier": 100,
+        "aliases": [
+          "ox",
+          "indiana bulldog",
+          "ox bulldog",
+          "iu bulldog"
+        ],
+        "src": [
+          23,
+          24
+        ]
+      },
+      {
+        "a": "Mr. Hoosier Pride",
+        "tier": 100,
+        "aliases": [
+          "hoosier pride",
+          "mister hoosier pride",
+          "mr pride",
+          "indiana cowboy"
+        ],
+        "src": [
+          23,
+          24
+        ],
+        "note": "A 1979 cowboy with a red beard. He was gone by the end of the school year."
+      },
+      {
+        "a": "Mr. Hoosier Schoolmaster",
+        "tier": 100,
+        "aliases": [
+          "hoosier schoolmaster",
+          "schoolmaster",
+          "the hoosier schoolmaster",
+          "mister hoosier schoolmaster",
+          "hoosier school master"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Indiana owl",
+        "tier": 100,
+        "aliases": [
+          "owl",
+          "iu owl",
+          "hoosier owl",
+          "the owl"
+        ],
+        "src": [
+          23,
+          24
+        ]
+      },
+      {
+        "a": "Indiana raccoon",
+        "tier": 100,
+        "aliases": [
+          "iu raccoon",
+          "hoosier raccoon",
+          "indiana racoon"
+        ],
+        "src": [
+          23,
+          24
+        ]
+      },
+      {
+        "a": "Indiana eagle",
+        "tier": 100,
+        "aliases": [
+          "eagle",
+          "bald eagle",
+          "iu eagle",
+          "hoosier eagle",
+          "gray eagle",
+          "golden eagle"
+        ],
+        "src": [
+          23,
+          24,
+          40
+        ]
+      },
+      {
+        "a": "Indiana goat",
+        "tier": 100,
+        "aliases": [
+          "goat",
+          "iu goat",
+          "hoosier goat",
+          "billy goat",
+          "crimson goat"
+        ],
+        "src": [
+          24,
+          40
+        ]
+      },
+      {
+        "a": "Indiana collie",
+        "tier": 100,
+        "aliases": [
+          "collie",
+          "border collie",
+          "iu collie",
+          "hoosier collie"
+        ],
+        "src": [
+          23,
+          24
+        ]
+      },
+      {
+        "a": "Rags",
+        "tier": 100,
+        "aliases": [
+          "rags the dog",
+          "ucla dog",
+          "rags the stray",
+          "raggs"
+        ],
+        "src": [
+          25
+        ],
+        "note": "UCLA's first unofficial mascot was a stray found by a gardener."
+      },
+      {
+        "a": "Chanticleer",
+        "tier": 100,
+        "aliases": [
+          "rutgers rooster",
+          "rooster",
+          "chicken",
+          "chanticleer the rooster",
+          "rutgers chicken",
+          "chantecler",
+          "chanticlear"
+        ],
+        "src": [
+          29,
+          30
+        ],
+        "note": "A Rutgers rooster. The coach said everybody knew it was a chicken."
+      },
+      {
+        "a": "Sunny Boy",
+        "tier": 100,
+        "aliases": [
+          "sonny boy",
+          "sundodger",
+          "sundodgers",
+          "sun dodger",
+          "sun dodgers",
+          "sunny",
+          "sonny"
+        ],
+        "src": [
+          34
+        ],
+        "note": "A gold statuette, lost in an auditorium after three years."
+      },
+      {
+        "a": "Frosty",
+        "tier": 100,
+        "aliases": [
+          "frosty i",
+          "frosty ii",
+          "frosty the husky",
+          "frosty 1",
+          "frosty 2"
+        ],
+        "src": [
+          33,
+          35
+        ],
+        "note": "Washington's first live dog sometimes caught a taxi home to his frat."
+      },
+      {
+        "a": "Wasky",
+        "tier": 100,
+        "aliases": [
+          "wasky ii",
+          "wasky the husky",
+          "wasky i",
+          "waskie",
+          "wasky 2"
+        ],
+        "src": [
+          33,
+          35
+        ]
+      },
+      {
+        "a": "Ski",
+        "tier": 100,
+        "aliases": [
+          "ski the husky",
+          "washington ski"
+        ],
+        "src": [
+          33,
+          35
+        ]
+      },
+      {
+        "a": "Denali",
+        "tier": 100,
+        "aliases": [
+          "denali the husky",
+          "washington denali",
+          "denalli"
+        ],
+        "src": [
+          33,
+          35
+        ]
+      },
+      {
+        "a": "King Chinook",
+        "tier": 100,
+        "aliases": [
+          "chinook",
+          "king chinook the husky",
+          "king chinnook"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Regent Denali",
+        "tier": 100,
+        "aliases": [
+          "regent",
+          "regent denali the husky",
+          "regent denalli"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Sundodger Denali",
+        "tier": 100,
+        "aliases": [
+          "sun dodger denali",
+          "sundodger denali the husky",
+          "sundodger denalli"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "King Redoubt",
+        "tier": 100,
+        "aliases": [
+          "redoubt",
+          "king redoubt the husky",
+          "king redout"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Prince Redoubt",
+        "tier": 100,
+        "aliases": [
+          "prince redoubt the husky",
+          "prince redout",
+          "prince"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Spirit",
+        "tier": 100,
+        "aliases": [
+          "spirit the husky",
+          "washington spirit",
+          "spirit the dog"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Winnie the Wildcat",
+        "tier": 100,
+        "aliases": [
+          "winnie",
+          "winnie wildcat",
+          "winny",
+          "winny the wildcat"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Wilhelmina Wildcat",
+        "tier": 100,
+        "aliases": [
+          "wilhelmina",
+          "wilhelmina the wildcat",
+          "wilma",
+          "wilma wildcat",
+          "wilma the wildcat"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Quacky",
+        "tier": 100,
+        "aliases": [
+          "quacky the cat",
+          "quacky the wildcat",
+          "quackie",
+          "stuffed cat",
+          "stuffed wildcat"
+        ],
+        "src": [
+          36
+        ],
+        "note": "A stuffed cat named for Northwestern's Latin motto, Quaecumque sunt vera."
+      },
+      {
+        "a": "Chris the police dog",
+        "tier": 100,
+        "aliases": [
+          "chris",
+          "chris the dog",
+          "police dog",
+          "ohio state dog",
+          "osu dog",
+          "buckeye dog",
+          "german shepherd"
+        ],
+        "src": [
+          37
+        ],
+        "note": "Ohio State's first unofficial mascot. He jumped through hoops at games in 1941."
+      },
+      {
+        "a": "Whiskey and Brandy",
+        "tier": 100,
+        "aliases": [
+          "whiskey",
+          "whisky",
+          "brandy",
+          "whiskey the dog",
+          "brandy the dog",
+          "whisky and brandy",
+          "michigan dog",
+          "michigan dogs"
+        ],
+        "src": [
+          38
+        ],
+        "note": "Two dogs who did halftime shows at Michigan."
+      },
+      {
+        "a": "Keze",
+        "tier": 100,
+        "aliases": [
+          "keze the wonder dog",
+          "keze the wonderdog",
+          "keze the dog"
+        ],
+        "src": [
+          9
+        ],
+        "note": "A chocolate Lab who filled in for Zeke in 1981. A newspaper contest named her."
+      },
+      {
+        "a": "Crimson Bull",
+        "tier": 100,
+        "aliases": [
+          "indiana bull",
+          "iu bull",
+          "bull"
+        ],
+        "src": [
+          39
+        ]
+      },
+      {
+        "a": "Indiana skunk",
+        "tier": 100,
+        "aliases": [
+          "skunk",
+          "iu skunk",
+          "hoosier skunk"
+        ],
+        "src": [
+          41,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildcard-john-hughes",
+    "category": "wildcard",
+    "prompt": "Name a movie John Hughes wrote, directed or produced.",
+    "hint": "King of 80s teen movies. Sequels and prequels count.",
+    "rule": "Accept any released film with a writing, story, directing or producing credit for John Hughes (including as Edmond Dantes), plus Dumb and Dumber, which he conceived and worked on uncredited. Also accept every released sequel, prequel, reboot, spin-off or short film in those film series, with or without him: Home Alone, Vacation, Beethoven, live-action 101 Dalmatians, Dumb and Dumber, Dennis the Menace. Series means the Hughes film and what followed it, not earlier films of the same name. Reject TV series and pilots, unproduced scripts, animated Disney Dalmatians films as separate answers, and films without his credit such as Jack (1996, made by his company) or National Lampoon's Animal House.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/John_Hughes_(filmmaker)",
+        "title": "John Hughes (filmmaker), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Home_Alone_(franchise)",
+        "title": "Home Alone (franchise), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Vacation_(film_series)",
+        "title": "National Lampoon's Vacation (film series), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Beethoven_(franchise)",
+        "title": "Beethoven (franchise), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/101_Dalmatians_(franchise)",
+        "title": "101 Dalmatians (franchise), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+        "title": "Dumb and Dumber, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dumb_and_Dumber_(franchise)",
+        "title": "Dumb and Dumber (franchise), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dennis_the_Menace_(1993_film)",
+        "title": "Dennis the Menace (1993 film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Breakfast_Club",
+        "title": "The Breakfast Club, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ferris_Bueller%27s_Day_Off",
+        "title": "Ferris Bueller's Day Off, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Uncle_Buck",
+        "title": "Uncle Buck, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Career_Opportunities_(film)",
+        "title": "Career Opportunities (film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/She%27s_Having_a_Baby",
+        "title": "She's Having a Baby, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Baby%27s_Day_Out",
+        "title": "Baby's Day Out, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Just_Visiting_(film)",
+        "title": "Just Visiting (film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Reach_the_Rock",
+        "title": "Reach the Rock, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Drillbit_Taylor",
+        "title": "Drillbit Taylor, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nate_and_Hayes",
+        "title": "Savage Islands (Nate and Hayes), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dutch_(1991_film)",
+        "title": "Dutch (1991 film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Only_the_Lonely_(film)",
+        "title": "Only the Lonely (film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Maid_in_Manhattan",
+        "title": "Maid in Manhattan, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Flubber_(film)",
+        "title": "Flubber (film), Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "The Breakfast Club",
+        "tier": 10,
+        "aliases": [
+          "breakfast club",
+          "breakfast",
+          "brekfast club",
+          "breakfest club",
+          "breakfast club movie",
+          "the detention movie"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "Shot at a closed high school in Des Plaines, Illinois."
+      },
+      {
+        "a": "Ferris Bueller's Day Off",
+        "tier": 10,
+        "aliases": [
+          "ferris bueller",
+          "ferris",
+          "bueller",
+          "ferris buller",
+          "ferris beuller",
+          "faris bueller",
+          "day off",
+          "ferris buellers day off"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "The script took Hughes under a week. The gang skips school and goes to the Art Institute."
+      },
+      {
+        "a": "Home Alone",
+        "tier": 10,
+        "aliases": [
+          "home alone 1",
+          "home alone one",
+          "the first home alone",
+          "original home alone",
+          "home alone movie",
+          "homealone",
+          "kevin home alone"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Hughes finished the first draft in nine days."
+      },
+      {
+        "a": "Sixteen Candles",
+        "tier": 30,
+        "aliases": [
+          "16 candles",
+          "sixteen candle",
+          "candles",
+          "sixteen candels",
+          "16 candels",
+          "6teen candles"
+        ],
+        "src": [
+          0
+        ],
+        "note": "His debut as a director."
+      },
+      {
+        "a": "Pretty in Pink",
+        "tier": 30,
+        "aliases": [
+          "pretty n pink",
+          "pretty and pink",
+          "pink",
+          "prety in pink",
+          "pretty in pink movie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Home Alone 2: Lost in New York",
+        "tier": 30,
+        "aliases": [
+          "home alone 2",
+          "home alone two",
+          "home alone ii",
+          "lost in new york",
+          "home alone new york",
+          "home alone lost in new york",
+          "second home alone",
+          "home alone in new york"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Planes, Trains and Automobiles",
+        "tier": 30,
+        "aliases": [
+          "planes trains",
+          "planes trains automobiles",
+          "trains planes and automobiles",
+          "planes trains and cars",
+          "plains trains and automobiles",
+          "automobiles",
+          "planes trains automobile",
+          "planes",
+          "trains",
+          "planes trains and autos"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "National Lampoon's Christmas Vacation",
+        "tier": 30,
+        "aliases": [
+          "christmas vacation",
+          "xmas vacation",
+          "lampoon christmas vacation",
+          "national lampoons christmas",
+          "national lampoon christmas vacation",
+          "griswold christmas",
+          "the griswold christmas movie",
+          "vacation 3",
+          "vacation three",
+          "vacation christmas",
+          "lampoons christmas",
+          "christmas vacation 1989",
+          "xmas vacation movie",
+          "christmas vacation movie"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Uncle Buck",
+        "tier": 60,
+        "aliases": [
+          "buck",
+          "unkle buck",
+          "uncle buc",
+          "uncle buck movie"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "The Russell house exterior is a real colonial in Evanston."
+      },
+      {
+        "a": "Weird Science",
+        "tier": 60,
+        "aliases": [
+          "wierd science",
+          "weird sience",
+          "science",
+          "weird science movie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "National Lampoon's Vacation",
+        "tier": 60,
+        "aliases": [
+          "vacation",
+          "national lampoon vacation",
+          "vacation 1983",
+          "lampoons vacation",
+          "the first vacation",
+          "griswold vacation",
+          "walley world",
+          "original vacation",
+          "vacation 1",
+          "vacation one",
+          "chevy chase vacation"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Grew out of his magazine story Vacation '58."
+      },
+      {
+        "a": "101 Dalmatians",
+        "tier": 60,
+        "aliases": [
+          "101 dalmations",
+          "101 dalmatians live action",
+          "dalmatians",
+          "dalmations",
+          "one hundred and one dalmatians",
+          "live action 101 dalmatians",
+          "hundred and one dalmatians",
+          "101 dalmatians 1996",
+          "dalmatian",
+          "dalmation"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Only the 1996 one with Glenn Close is his. The cartoon is from 1961."
+      },
+      {
+        "a": "Beethoven",
+        "tier": 60,
+        "aliases": [
+          "beethoven 1",
+          "beethoven the dog",
+          "beethoven dog movie",
+          "bethoven",
+          "beethovan",
+          "the dog beethoven",
+          "first beethoven"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Credited to Edmond Dantes, his pen name from The Count of Monte Cristo."
+      },
+      {
+        "a": "Some Kind of Wonderful",
+        "tier": 60,
+        "aliases": [
+          "some kinda wonderful",
+          "wonderful",
+          "kind of wonderful",
+          "somekind of wonderful"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Home Alone 3",
+        "tier": 60,
+        "aliases": [
+          "home alone three",
+          "home alone iii",
+          "third home alone",
+          "home alone 3 movie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Flubber",
+        "tier": 60,
+        "aliases": [
+          "flubber movie",
+          "fluber",
+          "flubbers",
+          "robin williams flubber"
+        ],
+        "src": [
+          0,
+          21
+        ],
+        "note": "A remake of The Absent-Minded Professor from 1961."
+      },
+      {
+        "a": "National Lampoon's European Vacation",
+        "tier": 60,
+        "aliases": [
+          "european vacation",
+          "europe vacation",
+          "lampoon european vacation",
+          "national lampoon european vacation",
+          "vacation europe",
+          "vacation 2",
+          "euro vacation",
+          "vacation two",
+          "lampoons european vacation"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Miracle on 34th Street",
+        "tier": 60,
+        "aliases": [
+          "miracle on 34th",
+          "miracle on thirty fourth street",
+          "34th street",
+          "miracle 34th street",
+          "miracle on 34 street",
+          "miracle on 34th street 1994",
+          "miracle on 34th st",
+          "miracle",
+          "miracle on 34th street remake"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dennis the Menace",
+        "tier": 60,
+        "aliases": [
+          "dennis",
+          "denis the menace",
+          "dennis menace",
+          "dennis the menace 1993",
+          "dennis the menace movie"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Maid in Manhattan",
+        "tier": 85,
+        "aliases": [
+          "maid in manhatten",
+          "made in manhattan",
+          "maid manhattan",
+          "the jlo maid movie",
+          "jlo maid",
+          "the maid movie"
+        ],
+        "src": [
+          0,
+          20
+        ],
+        "note": "The story credit goes to Edmond Dantes, his pen name."
+      },
+      {
+        "a": "Mr. Mom",
+        "tier": 85,
+        "aliases": [
+          "mister mom",
+          "mr mum",
+          "mr mom movie",
+          "mom",
+          "mr moms"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Baby's Day Out",
+        "tier": 85,
+        "aliases": [
+          "babys day out",
+          "baby day out",
+          "babies day out",
+          "baby bink",
+          "a babys day out"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "A nine month old escapes three kidnappers and crawls around Chicago."
+      },
+      {
+        "a": "The Great Outdoors",
+        "tier": 85,
+        "aliases": [
+          "great outdoors",
+          "great outdoor",
+          "outdoors",
+          "the great out doors"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dumb and Dumber",
+        "tier": 85,
+        "aliases": [
+          "dumb and dumber 1",
+          "dumb dumber",
+          "dumb n dumber",
+          "dumb and dummer",
+          "dumb & dumber",
+          "dumb and dumb"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "He had the idea first and asked for his name to come off it. His title was Ski Nuts."
+      },
+      {
+        "a": "She's Having a Baby",
+        "tier": 85,
+        "aliases": [
+          "shes having a baby",
+          "she is having a baby",
+          "having a baby",
+          "shes having baby"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "A few scenes were shot inside the Field Museum."
+      },
+      {
+        "a": "Curly Sue",
+        "tier": 85,
+        "aliases": [
+          "curley sue",
+          "curly sue movie",
+          "sue",
+          "curlie sue"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The last film he directed."
+      },
+      {
+        "a": "Drillbit Taylor",
+        "tier": 85,
+        "aliases": [
+          "drill bit taylor",
+          "drillbit",
+          "drillbit tailor",
+          "drill bit",
+          "taylor"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "Home Sweet Home Alone",
+        "tier": 85,
+        "aliases": [
+          "home alone 6",
+          "home sweet home",
+          "home alone 2021",
+          "new home alone",
+          "home alone disney plus",
+          "home alone reboot",
+          "home alone six"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Career Opportunities",
+        "tier": 85,
+        "aliases": [
+          "career opportunity",
+          "carreer opportunities",
+          "career oppurtunities",
+          "the target movie",
+          "career opportunites",
+          "the target janitor movie",
+          "the one with the target janitor"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "The lead is a night janitor at a Target."
+      },
+      {
+        "a": "Only the Lonely",
+        "tier": 85,
+        "aliases": [
+          "only the lonley",
+          "only lonely",
+          "lonely",
+          "the lonely"
+        ],
+        "src": [
+          0,
+          19
+        ],
+        "note": "Produced by Hughes, written and directed by Chris Columbus."
+      },
+      {
+        "a": "Just Visiting",
+        "tier": 100,
+        "aliases": [
+          "just visting",
+          "visiting",
+          "just visiting movie",
+          "les visiteurs remake"
+        ],
+        "src": [
+          0,
+          14
+        ],
+        "note": "A medieval knight and his serf land in 21st century Chicago."
+      },
+      {
+        "a": "Dutch",
+        "tier": 100,
+        "aliases": [
+          "driving me crazy",
+          "dutch movie",
+          "dutch 1991",
+          "duch"
+        ],
+        "src": [
+          0,
+          18
+        ],
+        "note": "Outside the US it was called Driving Me Crazy."
+      },
+      {
+        "a": "National Lampoon's Class Reunion",
+        "tier": 100,
+        "aliases": [
+          "class reunion",
+          "lampoon class reunion",
+          "national lampoon class reunion",
+          "reunion",
+          "national lampoon reunion"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The first movie he got a writing credit on, in 1982."
+      },
+      {
+        "a": "Nate and Hayes",
+        "tier": 100,
+        "aliases": [
+          "savage islands",
+          "nate & hayes",
+          "nate and hays",
+          "nate hayes",
+          "savage island"
+        ],
+        "src": [
+          0,
+          17
+        ]
+      },
+      {
+        "a": "Reach the Rock",
+        "tier": 100,
+        "aliases": [
+          "reach for the rock",
+          "reach rock",
+          "reach that rock",
+          "reach the rocks"
+        ],
+        "src": [
+          0,
+          15
+        ],
+        "note": "It grossed $4,960."
+      },
+      {
+        "a": "New Port South",
+        "tier": 100,
+        "aliases": [
+          "newport south",
+          "new port",
+          "port south",
+          "newport"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vegas Vacation",
+        "tier": 60,
+        "aliases": [
+          "las vegas vacation",
+          "vacation vegas",
+          "national lampoon vegas vacation",
+          "national lampoons vegas vacation",
+          "vacation 4",
+          "vegas",
+          "vacation four"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Vacation (2015)",
+        "tier": 85,
+        "aliases": [
+          "vacation 2015",
+          "new vacation",
+          "vacation reboot",
+          "the new vacation movie",
+          "vacation ed helms",
+          "vacation 5",
+          "vacation remake"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "National Lampoon's Christmas Vacation 2",
+        "tier": 100,
+        "aliases": [
+          "christmas vacation 2",
+          "christmas vacation two",
+          "cousin eddies island adventure",
+          "xmas vacation 2",
+          "christmas vacation ii",
+          "cousin eddie",
+          "cousin eddie movie"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Hotel Hell Vacation",
+        "tier": 100,
+        "aliases": [
+          "hotel hell",
+          "hell vacation",
+          "hotel vacation"
+        ],
+        "src": [
+          2
+        ],
+        "note": "A short film that was really an ad for HomeAway."
+      },
+      {
+        "a": "Home Alone 4",
+        "tier": 85,
+        "aliases": [
+          "home alone four",
+          "home alone iv",
+          "fourth home alone",
+          "home alone 4 taking back the house",
+          "taking back the house",
+          "home alone 2002"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A TV movie on ABC. Kevin is back, played by someone else."
+      },
+      {
+        "a": "Home Alone: The Holiday Heist",
+        "tier": 100,
+        "aliases": [
+          "home alone 5",
+          "holiday heist",
+          "the holiday heist",
+          "home alone five",
+          "home alone v",
+          "home alone holiday heist",
+          "fifth home alone",
+          "home alone 2012"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Beethoven's 2nd",
+        "tier": 85,
+        "aliases": [
+          "beethoven 2",
+          "beethovens 2nd",
+          "beethovens second",
+          "beethoven two",
+          "beethoven 2nd",
+          "beethoven ii",
+          "second beethoven"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Beethoven's 3rd",
+        "tier": 100,
+        "aliases": [
+          "beethoven 3",
+          "beethovens 3rd",
+          "beethovens third",
+          "beethoven three",
+          "beethoven 3rd",
+          "beethoven iii"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Beethoven's 4th",
+        "tier": 100,
+        "aliases": [
+          "beethoven 4",
+          "beethovens 4th",
+          "beethovens fourth",
+          "beethoven four",
+          "beethoven 4th",
+          "beethoven iv"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Beethoven's 5th",
+        "tier": 100,
+        "aliases": [
+          "beethoven 5",
+          "beethovens 5th",
+          "beethovens fifth",
+          "beethoven five",
+          "beethoven 5th",
+          "beethoven v"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Beethoven's Big Break",
+        "tier": 100,
+        "aliases": [
+          "beethoven big break",
+          "big break",
+          "beethoven 6",
+          "beethovens big brake",
+          "beethovens 6th"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Beethoven's Christmas Adventure",
+        "tier": 100,
+        "aliases": [
+          "beethoven christmas",
+          "beethoven christmas adventure",
+          "beethovens christmas",
+          "beethoven 7",
+          "christmas adventure"
+        ],
+        "src": [
+          3
+        ],
+        "note": "The one where the dog talks. Tom Arnold did the voice."
+      },
+      {
+        "a": "Beethoven's Treasure Tail",
+        "tier": 100,
+        "aliases": [
+          "beethoven treasure tail",
+          "beethovens treasure",
+          "treasure tail",
+          "beethoven 8",
+          "beethovens treasure tale",
+          "treasure tale"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "102 Dalmatians",
+        "tier": 85,
+        "aliases": [
+          "102 dalmations",
+          "one hundred and two dalmatians",
+          "101 dalmatians 2",
+          "102 dalmatian",
+          "102 dalmation"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Cruella",
+        "tier": 85,
+        "aliases": [
+          "cruela",
+          "cruella de vil",
+          "cruella deville",
+          "cruella movie",
+          "cruella 2021",
+          "emma stone cruella",
+          "cruella emma stone"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Dumb and Dumber To",
+        "tier": 85,
+        "aliases": [
+          "dumb and dumber 2",
+          "dumb and dumber two",
+          "dumb and dumber too",
+          "dumb and dumber ii",
+          "dumb and dumber sequel",
+          "dumb and dumber 3",
+          "dumb and dumber 2014"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Dumb and Dumberer: When Harry Met Lloyd",
+        "tier": 100,
+        "aliases": [
+          "dumb and dumberer",
+          "dumberer",
+          "when harry met lloyd",
+          "dumb and dumber prequel",
+          "dumb dumberer",
+          "dumb and dumber when harry met lloyd"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Dennis the Menace Strikes Again",
+        "tier": 100,
+        "aliases": [
+          "dennis strikes again",
+          "dennis the menace 2",
+          "strikes again",
+          "dennis the menace two",
+          "menace strikes again",
+          "dennis 2"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Don Rickles took over from Walter Matthau as Mr. Wilson."
+      },
+      {
+        "a": "A Dennis the Menace Christmas",
+        "tier": 100,
+        "aliases": [
+          "dennis the menace christmas",
+          "dennis christmas",
+          "dennis the menace xmas",
+          "dennis the menace 3",
+          "menace christmas"
+        ],
+        "src": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildcard-mortal-kombat",
+    "category": "wildcard",
+    "prompt": "Name a Mortal Kombat fighter.",
+    "hint": "Chicago's games, not the movies. Bosses and guests count.",
+    "rule": "Accept any named character you can play as, summon as a Kameo Fighter or face as a boss in a released Mortal Kombat video game, spin-offs and guest fighters included. Alter egos and cyborg versions of one fighter count as that fighter. Reject characters who appear only in the films, shows or comics (Cole Young), characters cut before release (Belokk), and people who only talk or stand in the background (Gemini). Reject generic enemies (guards, robots, bridge keepers, the dinosaur, Orochi Hellbeasts).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Characters_of_the_Mortal_Kombat_series",
+        "title": "Characters of the Mortal Kombat series, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_1",
+        "title": "Mortal Kombat 1, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_11",
+        "title": "Mortal Kombat 11, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_vs._DC_Universe",
+        "title": "Mortal Kombat vs. DC Universe, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mortal_Kombat:_Armageddon",
+        "title": "Mortal Kombat: Armageddon, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_Mythologies:_Sub-Zero",
+        "title": "Mortal Kombat Mythologies: Sub-Zero, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mortal_Kombat:_Special_Forces",
+        "title": "Mortal Kombat: Special Forces, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/NetherRealm_Studios",
+        "title": "NetherRealm Studios, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Scorpion_(Mortal_Kombat)",
+        "title": "Scorpion, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sub-Zero_(Mortal_Kombat)",
+        "title": "Sub-Zero, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Raiden_(Mortal_Kombat)",
+        "title": "Raiden, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Johnny_Cage",
+        "title": "Johnny Cage, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Baraka_(Mortal_Kombat)",
+        "title": "Baraka, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jax_(Mortal_Kombat)",
+        "title": "Jax, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Midway_Games",
+        "title": "Midway Games, Wikipedia"
+      },
+      {
+        "url": "https://www.gamesradar.com/mortal-kombat-coming-ps-vita-spring-comes-freddy-krueger-and-kratos-included/",
+        "title": "Mortal Kombat coming to PS Vita, GamesRadar"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Scorpion",
+        "tier": 10,
+        "aliases": [
+          "scorpian",
+          "scorpio",
+          "yellow ninja",
+          "get over here",
+          "get over here guy",
+          "hanzo hasashi",
+          "hanzo",
+          "mk scorpion",
+          "scorpion guy"
+        ],
+        "src": [
+          0,
+          4,
+          8
+        ],
+        "note": "His first ninja costume was adapted from one bought at a Chicago costume shop."
+      },
+      {
+        "a": "Sub-Zero",
+        "tier": 10,
+        "aliases": [
+          "subzero",
+          "sub zero",
+          "blue ninja",
+          "ice ninja",
+          "ice guy",
+          "bi han",
+          "kuai liang",
+          "cyber sub zero"
+        ],
+        "src": [
+          0,
+          4,
+          9
+        ],
+        "note": "An early name for him was Tundra."
+      },
+      {
+        "a": "Liu Kang",
+        "tier": 10,
+        "aliases": [
+          "lu kang",
+          "lui kang",
+          "liu kane",
+          "luke kang",
+          "kang",
+          "fire god liu kang",
+          "lou kang",
+          "liu"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Raiden",
+        "tier": 30,
+        "aliases": [
+          "rayden",
+          "raidan",
+          "raidn",
+          "radon",
+          "lord raiden",
+          "dark raiden",
+          "thunder god",
+          "god of thunder",
+          "lightning guy",
+          "lightning god"
+        ],
+        "src": [
+          0,
+          4,
+          10
+        ],
+        "note": "His famous yelling is not Japanese. It is gibberish, voiced by a Midway employee."
+      },
+      {
+        "a": "Johnny Cage",
+        "tier": 30,
+        "aliases": [
+          "jonny cage",
+          "johnny",
+          "cage",
+          "john cage",
+          "johnnie cage",
+          "jean claude van damme",
+          "van damme"
+        ],
+        "src": [
+          0,
+          4,
+          11
+        ],
+        "note": "Inspired by Jean-Claude Van Damme, who finally lent his likeness to a Mortal Kombat 1 skin."
+      },
+      {
+        "a": "Sonya Blade",
+        "tier": 30,
+        "aliases": [
+          "sonya",
+          "sonia",
+          "sonia blade",
+          "sonja",
+          "sonja blade",
+          "blade",
+          "sonya blaid"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Kitana",
+        "tier": 30,
+        "aliases": [
+          "katana",
+          "princess kitana",
+          "kitanna",
+          "fan girl",
+          "lady with the fans",
+          "catana"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Mileena",
+        "tier": 30,
+        "aliases": [
+          "milena",
+          "melina",
+          "malina",
+          "mileina",
+          "meleena",
+          "princess mileena"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Goro",
+        "tier": 30,
+        "aliases": [
+          "gorro",
+          "prince goro",
+          "goro the shokan"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "A stop motion clay figure on screen. He was almost called Gongoro."
+      },
+      {
+        "a": "Shao Kahn",
+        "tier": 30,
+        "aliases": [
+          "shao khan",
+          "shao",
+          "shaokahn",
+          "kahn",
+          "khan",
+          "general shao",
+          "emperor shao kahn",
+          "shau kahn"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Kano",
+        "tier": 30,
+        "aliases": [
+          "cano",
+          "kayno",
+          "laser eye guy"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Reptile",
+        "tier": 60,
+        "aliases": [
+          "reptil",
+          "green ninja",
+          "lizard guy",
+          "syzoth",
+          "reptille"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Shang Tsung",
+        "tier": 60,
+        "aliases": [
+          "shang sung",
+          "shang tsang",
+          "shang",
+          "tsung",
+          "shang tzung",
+          "chang tsung",
+          "shang tsun",
+          "titan shang tsung"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Baraka",
+        "tier": 60,
+        "aliases": [
+          "barraka",
+          "baracka",
+          "blade arms guy"
+        ],
+        "src": [
+          0,
+          4,
+          12
+        ],
+        "note": "His teeth were artificial nails stuck to a mask. His arm blades were shiny cardboard."
+      },
+      {
+        "a": "Jax Briggs",
+        "tier": 60,
+        "aliases": [
+          "jax",
+          "jacks",
+          "jaxx",
+          "major briggs",
+          "jackson briggs",
+          "major jax",
+          "metal arms guy"
+        ],
+        "src": [
+          0,
+          4,
+          13
+        ],
+        "note": "He was meant to be called Kurtis Stryker. A later fighter got the name."
+      },
+      {
+        "a": "Kung Lao",
+        "tier": 60,
+        "aliases": [
+          "kung lau",
+          "lao",
+          "kung low",
+          "hat guy",
+          "guy with the hat",
+          "kung lao hat"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Jade",
+        "tier": 60,
+        "aliases": [
+          "jaid",
+          "jayde",
+          "green kitana"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Noob Saibot",
+        "tier": 60,
+        "aliases": [
+          "noob",
+          "saibot",
+          "noob sabot",
+          "noob saibott",
+          "noobsaibot",
+          "black ninja",
+          "noob cybot"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Boon and Tobias, the creators' last names, spelled backwards."
+      },
+      {
+        "a": "Smoke",
+        "tier": 60,
+        "aliases": [
+          "smoak",
+          "cyber smoke",
+          "human smoke",
+          "tomas vrbada",
+          "smoke ninja",
+          "gray ninja",
+          "grey ninja"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "The Joker",
+        "tier": 60,
+        "aliases": [
+          "joker",
+          "mr j",
+          "jokr"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Batman",
+        "tier": 60,
+        "aliases": [
+          "bat man",
+          "bruce wayne",
+          "the bat"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Superman",
+        "tier": 60,
+        "aliases": [
+          "super man",
+          "clark kent",
+          "kal el"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Homelander",
+        "tier": 60,
+        "aliases": [
+          "home lander",
+          "homelander from the boys",
+          "the boys guy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Omni-Man",
+        "tier": 60,
+        "aliases": [
+          "omniman",
+          "omni man",
+          "omni",
+          "nolan grayson",
+          "invincibles dad"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Freddy Krueger",
+        "tier": 60,
+        "aliases": [
+          "freddy",
+          "freddy kruger",
+          "freddie krueger",
+          "krueger",
+          "freddy kreuger",
+          "nightmare on elm street guy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jason Voorhees",
+        "tier": 60,
+        "aliases": [
+          "jason",
+          "jason vorhees",
+          "voorhees",
+          "friday the 13th guy",
+          "jason voorhes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Terminator",
+        "tier": 60,
+        "aliases": [
+          "terminator",
+          "t 800",
+          "t800",
+          "arnold schwarzenegger terminator"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Cassie Cage",
+        "tier": 60,
+        "aliases": [
+          "cassie",
+          "casey cage",
+          "cassy cage",
+          "cassandra cage",
+          "johnny cages daughter",
+          "kassie cage"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Kenshi",
+        "tier": 60,
+        "aliases": [
+          "kenshi takahashi",
+          "kenshee",
+          "blind guy",
+          "blind swordsman",
+          "kenchi"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Ermac",
+        "tier": 60,
+        "aliases": [
+          "ermack",
+          "red ninja",
+          "er mac",
+          "urmac"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "RoboCop",
+        "tier": 60,
+        "aliases": [
+          "robo cop",
+          "robocop",
+          "alex murphy",
+          "robot cop"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Cyrax",
+        "tier": 85,
+        "aliases": [
+          "cyrex",
+          "sirax",
+          "yellow robot",
+          "cirax",
+          "yellow cyborg",
+          "cyrix"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "The cyber ninjas were inspired by the Predator and Boba Fett."
+      },
+      {
+        "a": "Sektor",
+        "tier": 85,
+        "aliases": [
+          "sector",
+          "red robot",
+          "red cyborg",
+          "sektor robot",
+          "secktor"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "His nickname during production was Ketchup."
+      },
+      {
+        "a": "Sindel",
+        "tier": 85,
+        "aliases": [
+          "queen sindel",
+          "cindel",
+          "syndel",
+          "empress sindel",
+          "sindell"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Before she had a name, the developers called her The Bride and Muchacha."
+      },
+      {
+        "a": "Kabal",
+        "tier": 85,
+        "aliases": [
+          "cabal",
+          "kaball",
+          "kabbal",
+          "gas mask guy"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ],
+        "note": "Working name Sandman. The design borrows from the Tusken Raiders of Star Wars."
+      },
+      {
+        "a": "Nightwolf",
+        "tier": 85,
+        "aliases": [
+          "night wolf",
+          "knight wolf",
+          "nitewolf"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Stryker",
+        "tier": 85,
+        "aliases": [
+          "kurtis stryker",
+          "striker",
+          "curtis stryker",
+          "cop guy",
+          "riot cop"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Sheeva",
+        "tier": 85,
+        "aliases": [
+          "shiva",
+          "sheva",
+          "sheevah",
+          "four armed woman"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ],
+        "note": "She got the job partly because a smaller Goro takes up less of the screen."
+      },
+      {
+        "a": "Rain",
+        "tier": 85,
+        "aliases": [
+          "prince rain",
+          "purple ninja",
+          "rane",
+          "purple rain"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Yes, the purple ninja is named after the Prince song."
+      },
+      {
+        "a": "Kintaro",
+        "tier": 85,
+        "aliases": [
+          "kentaro",
+          "kintarro",
+          "tiger goro",
+          "kintaru"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "First planned as a tiger who walks upright. The costume was too complicated."
+      },
+      {
+        "a": "Motaro",
+        "tier": 85,
+        "aliases": [
+          "centaur",
+          "the centaur",
+          "motarro",
+          "mortaro",
+          "centaur guy"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Inspired by a toy that turned into a centaur. Armageddon took away his hind legs."
+      },
+      {
+        "a": "Quan Chi",
+        "tier": 85,
+        "aliases": [
+          "quan",
+          "quan chee",
+          "kwan chi",
+          "quanchi",
+          "quan chi sorcerer",
+          "qwan chi"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Shinnok",
+        "tier": 85,
+        "aliases": [
+          "shinnock",
+          "shinok",
+          "lord shinnok",
+          "shinock",
+          "corrupted shinnok"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Fujin",
+        "tier": 85,
+        "aliases": [
+          "wind god",
+          "fujin wind god",
+          "god of wind",
+          "foojin"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Tanya",
+        "tier": 85,
+        "aliases": [
+          "tania",
+          "tonya",
+          "tanyah"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Named after Ed Boon's sister Tania."
+      },
+      {
+        "a": "Skarlet",
+        "tier": 85,
+        "aliases": [
+          "scarlet",
+          "scarlett",
+          "skarlett",
+          "lady in red"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "She began as a rumor about a glitch in Mortal Kombat II."
+      },
+      {
+        "a": "Frost",
+        "tier": 85,
+        "aliases": [
+          "frost lin kuei",
+          "girl sub zero",
+          "female sub zero",
+          "ice girl"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "a": "D'Vorah",
+        "tier": 85,
+        "aliases": [
+          "dvorah",
+          "devorah",
+          "deborah",
+          "devora",
+          "bug lady",
+          "insect lady",
+          "dvora"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The name comes from the Hebrew word for bee."
+      },
+      {
+        "a": "Kotal Kahn",
+        "tier": 85,
+        "aliases": [
+          "kotal",
+          "kotal khan",
+          "cotal kahn",
+          "kotahl kahn"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Erron Black",
+        "tier": 85,
+        "aliases": [
+          "aaron black",
+          "eron black",
+          "erron",
+          "cowboy",
+          "the cowboy",
+          "erin black"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Jacqui Briggs",
+        "tier": 85,
+        "aliases": [
+          "jacqui",
+          "jackie briggs",
+          "jacky briggs",
+          "jacquie briggs",
+          "jacqueline briggs",
+          "jaxs daughter",
+          "jackie"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Kung Jin",
+        "tier": 85,
+        "aliases": [
+          "jin",
+          "kung gin",
+          "kung jinn",
+          "archer guy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Geras",
+        "tier": 85,
+        "aliases": [
+          "geras",
+          "garas",
+          "jeras",
+          "sand guy",
+          "geraz"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Cetrion",
+        "tier": 85,
+        "aliases": [
+          "setrion",
+          "cetrian",
+          "citrion",
+          "cetrion goddess"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Kollector",
+        "tier": 85,
+        "aliases": [
+          "collector",
+          "the kollector",
+          "the collector",
+          "six armed guy"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Kronika",
+        "tier": 85,
+        "aliases": [
+          "chronica",
+          "cronica",
+          "kronica",
+          "chronika"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The final boss of Mortal Kombat 11. First planned as a man."
+      },
+      {
+        "a": "Li Mei",
+        "tier": 85,
+        "aliases": [
+          "lee mei",
+          "li may",
+          "limei",
+          "lei mei",
+          "li mai"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Ashrah",
+        "tier": 85,
+        "aliases": [
+          "ashra",
+          "asherah",
+          "ashura",
+          "asrah"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Havik",
+        "tier": 85,
+        "aliases": [
+          "havoc",
+          "havic",
+          "havick",
+          "havok",
+          "titan havik"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "He started out as a spare costume for Noob Saibot."
+      },
+      {
+        "a": "Bo' Rai Cho",
+        "tier": 85,
+        "aliases": [
+          "bo rai cho",
+          "borracho",
+          "boraicho",
+          "bo rai chi",
+          "drunk guy",
+          "drunken master",
+          "bo raicho"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "A play on borracho, Spanish for drunk."
+      },
+      {
+        "a": "Nitara",
+        "tier": 85,
+        "aliases": [
+          "natara",
+          "nitarra",
+          "vampire",
+          "the vampire",
+          "vampire girl",
+          "megan fox"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Megan Fox voices her in Mortal Kombat 1."
+      },
+      {
+        "a": "Reiko",
+        "tier": 85,
+        "aliases": [
+          "rayko",
+          "raiko",
+          "general reiko",
+          "reyko"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Predator",
+        "tier": 85,
+        "aliases": [
+          "the predator",
+          "preditor",
+          "yautja"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Alien",
+        "tier": 85,
+        "aliases": [
+          "xenomorph",
+          "the alien",
+          "zenomorph",
+          "the xenomorph"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Leatherface",
+        "tier": 85,
+        "aliases": [
+          "leather face",
+          "texas chainsaw guy",
+          "chainsaw guy",
+          "texas chainsaw massacre guy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kratos",
+        "tier": 85,
+        "aliases": [
+          "god of war",
+          "cratos",
+          "kratos god of war",
+          "god of war guy"
+        ],
+        "src": [
+          0,
+          15
+        ],
+        "note": "PlayStation versions only."
+      },
+      {
+        "a": "Spawn",
+        "tier": 85,
+        "aliases": [
+          "al simmons",
+          "spawn image comics",
+          "spon"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "John Rambo",
+        "tier": 85,
+        "aliases": [
+          "rambo",
+          "sylvester stallone",
+          "stallone",
+          "sly stallone"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Peacemaker",
+        "tier": 85,
+        "aliases": [
+          "peace maker",
+          "john cena",
+          "cena"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "John Cena did the voice."
+      },
+      {
+        "a": "Ghostface",
+        "tier": 85,
+        "aliases": [
+          "ghost face",
+          "scream",
+          "scream guy",
+          "ghostface scream",
+          "scream killer"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "T-1000",
+        "tier": 85,
+        "aliases": [
+          "t1000",
+          "t 1000",
+          "liquid metal guy",
+          "liquid terminator",
+          "robert patrick"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Conan the Barbarian",
+        "tier": 85,
+        "aliases": [
+          "conan",
+          "barbarian",
+          "conan barbarian",
+          "conan the barbarian arnold",
+          "arnold schwarzenegger conan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Wonder Woman",
+        "tier": 85,
+        "aliases": [
+          "wonderwoman",
+          "diana prince",
+          "wonder women"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "The Flash",
+        "tier": 85,
+        "aliases": [
+          "flash",
+          "barry allen"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Catwoman",
+        "tier": 85,
+        "aliases": [
+          "cat woman",
+          "selina kyle",
+          "catwomen"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Green Lantern",
+        "tier": 85,
+        "aliases": [
+          "greenlantern",
+          "hal jordan",
+          "green lantern hal jordan"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Lex Luthor",
+        "tier": 85,
+        "aliases": [
+          "lex",
+          "luthor",
+          "lex luther",
+          "luther"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Shazam",
+        "tier": 100,
+        "aliases": [
+          "captain marvel",
+          "billy batson",
+          "shazaam"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Darkseid",
+        "tier": 100,
+        "aliases": [
+          "dark seid",
+          "darkside",
+          "dark side",
+          "darksied"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Deathstroke",
+        "tier": 100,
+        "aliases": [
+          "death stroke",
+          "slade wilson",
+          "slade",
+          "deathstroke the terminator"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Dark Kahn",
+        "tier": 100,
+        "aliases": [
+          "dark khan",
+          "darkahn",
+          "dark shao kahn"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Shao Kahn and Darkseid, accidentally merged into one final boss."
+      },
+      {
+        "a": "Chameleon",
+        "tier": 100,
+        "aliases": [
+          "camelion",
+          "cameleon",
+          "male chameleon",
+          "chamelion"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Khameleon",
+        "tier": 100,
+        "aliases": [
+          "kameleon",
+          "female chameleon",
+          "khamelion",
+          "kamelion",
+          "chameleon with a k",
+          "girl chameleon"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Not a typo. Chameleon and Khameleon are different fighters."
+      },
+      {
+        "a": "Sareena",
+        "tier": 100,
+        "aliases": [
+          "sarina",
+          "serena",
+          "sereena",
+          "sarena"
+        ],
+        "src": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Jarek",
+        "tier": 100,
+        "aliases": [
+          "jareck",
+          "jarrek",
+          "jerek",
+          "yarek"
+        ],
+        "src": [
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "a": "Kai",
+        "tier": 100,
+        "aliases": [
+          "kye",
+          "kai white lotus",
+          "ky"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Meat",
+        "tier": 100,
+        "aliases": [
+          "meat guy",
+          "the meat",
+          "skinless guy"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Started as a skin that any Mortal Kombat 4 fighter could wear."
+      },
+      {
+        "a": "Tremor",
+        "tier": 100,
+        "aliases": [
+          "tremors",
+          "brown ninja",
+          "tremer",
+          "rock ninja"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Blaze",
+        "tier": 100,
+        "aliases": [
+          "blaize",
+          "blaze fire elemental",
+          "fire elemental",
+          "torch"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Fans called him Torch. Midway worried about the Human Torch and chose this."
+      },
+      {
+        "a": "Drahmin",
+        "tier": 100,
+        "aliases": [
+          "dramin",
+          "drahman",
+          "drahmen",
+          "draman"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Moloch",
+        "tier": 100,
+        "aliases": [
+          "molock",
+          "molok",
+          "moloc",
+          "molluck"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Hsu Hao",
+        "tier": 100,
+        "aliases": [
+          "su hao",
+          "shu hao",
+          "hsu how",
+          "hsuhao",
+          "xu hao"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Mavado",
+        "tier": 100,
+        "aliases": [
+          "malvado",
+          "movado",
+          "mavato",
+          "mavaddo"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Mokap",
+        "tier": 100,
+        "aliases": [
+          "mocap",
+          "mo cap",
+          "motion capture guy",
+          "moe cap"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "A motion capture actor, based on the artist who did the motion capture."
+      },
+      {
+        "a": "Dairou",
+        "tier": 100,
+        "aliases": [
+          "dairu",
+          "dairo",
+          "dyrou",
+          "dairoh"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Darrius",
+        "tier": 100,
+        "aliases": [
+          "darius",
+          "darious",
+          "derrius"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Hotaru",
+        "tier": 100,
+        "aliases": [
+          "hataru",
+          "hotaro",
+          "hoturu"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "His name is the Japanese word for firefly."
+      },
+      {
+        "a": "Kira",
+        "tier": 100,
+        "aliases": [
+          "kyra",
+          "keira",
+          "kiera"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Kobra",
+        "tier": 100,
+        "aliases": [
+          "cobra",
+          "cobra guy",
+          "kobrah"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Called Ben Masters in development because he looked like Ken from Street Fighter."
+      },
+      {
+        "a": "Onaga",
+        "tier": 100,
+        "aliases": [
+          "dragon king",
+          "the dragon king",
+          "onaga dragon king",
+          "onager"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Shujinko",
+        "tier": 100,
+        "aliases": [
+          "shu jinko",
+          "shujinco",
+          "shojinko",
+          "shujenko"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Daegon",
+        "tier": 100,
+        "aliases": [
+          "dagon",
+          "daegan",
+          "dagan",
+          "daygon"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Taven",
+        "tier": 100,
+        "aliases": [
+          "tavin",
+          "tavern",
+          "tayven",
+          "tavan"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Ferra/Torr",
+        "tier": 100,
+        "aliases": [
+          "ferra",
+          "torr",
+          "ferra and torr",
+          "fera",
+          "tor",
+          "ferra torr",
+          "fera and tor",
+          "ferator"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Takeda Takahashi",
+        "tier": 100,
+        "aliases": [
+          "takeda",
+          "takada",
+          "takeda takahasi",
+          "kenshis son"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Triborg",
+        "tier": 100,
+        "aliases": [
+          "tri borg",
+          "tryborg",
+          "tribourg"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Floyd",
+        "tier": 100,
+        "aliases": [
+          "pink floyd",
+          "pink ninja",
+          "floyd the pink ninja"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A pink ninja and secret boss. The name is a Pink Floyd reference."
+      },
+      {
+        "a": "Janet Cage",
+        "tier": 100,
+        "aliases": [
+          "janet",
+          "female johnny cage",
+          "girl johnny cage",
+          "jannet cage"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Madam Bo",
+        "tier": 100,
+        "aliases": [
+          "madame bo",
+          "madam beau",
+          "madam boh",
+          "tea house lady"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "She runs a tea house."
+      },
+      {
+        "a": "Kia",
+        "tier": 100,
+        "aliases": [
+          "kia assassin",
+          "kiya"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Jataaka",
+        "tier": 100,
+        "aliases": [
+          "jataka",
+          "jatakka",
+          "jatarka"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Earth God",
+        "tier": 100,
+        "aliases": [
+          "god of earth",
+          "earth elemental",
+          "god of the earth"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Water God",
+        "tier": 100,
+        "aliases": [
+          "god of water",
+          "water elemental",
+          "god of the water"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "God of Fire",
+        "tier": 100,
+        "aliases": [
+          "god of the fire"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "No Face",
+        "tier": 100,
+        "aliases": [
+          "noface",
+          "no face guy",
+          "mr no face"
+        ],
+        "src": [
+          6
+        ],
+        "note": "Uses a flamethrower. Has no nose, ears or hair."
+      },
+      {
+        "a": "Tasia",
+        "tier": 100,
+        "aliases": [
+          "tasha",
+          "tazia",
+          "taysia"
+        ],
+        "src": [
+          6
+        ]
+      }
+    ]
   }
 ]

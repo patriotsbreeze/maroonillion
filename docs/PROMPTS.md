@@ -3,7 +3,7 @@
 The seven prompts for each day, without the answers. Day 0 is the set for testers; day 1 is Tuesday, January 5, 2027.
 The order inside a day is by category here. From day 2 on, the game shuffles it.
 
-The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 20 they start to repeat.
+The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 24 they start to repeat.
 
 ## Day 0: for testers, before launch
 
@@ -214,3 +214,43 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 - **Hyde Park:** Name a country that showed up at the 1893 World's Fair.
 - **Chicago:** Name a U.S. state that is also a Chicago street.
 - **Wild card:** Name a song from the musical Chicago.
+
+## Day 21: Monday, January 25, 2027
+
+- **Campus:** Name a UChicago building that got torn down.
+- **Academics:** Name a religion in this year's College course catalog.
+- **Lore:** Name a real person seen or mentioned in Oppenheimer.
+- **People:** Name a character from Divergent.
+- **Hyde Park:** Name an official landmark in Hyde Park, Kenwood or Woodlawn.
+- **Chicago:** Name an act that has played a concert at Wrigley Field.
+- **Wild card:** Name an American Girl doll.
+
+## Day 22: Tuesday, January 26, 2027
+
+- **Campus:** Name an attraction on the Midway at the 1893 World's Fair.
+- **Academics:** Name a UChicago class with a one-word title.
+- **Lore:** Name an event at a UChicago track meet.
+- **People:** Name a character from the Dark Knight trilogy.
+- **Hyde Park:** Name an artist on one of Obama's last two summer playlists.
+- **Chicago:** Name a state you can reach on one Amtrak train from Chicago.
+- **Wild card:** Name a Big Ten mascot.
+
+## Day 23: Wednesday, January 27, 2027
+
+- **Campus:** Name a building at the UChicago hospital.
+- **Academics:** Name a physics or astronomy class at UChicago.
+- **Lore:** Name something football got from UChicago's coach Stagg.
+- **People:** Name someone a Chicago convention nominated for president or VP.
+- **Hyde Park:** Name a place of worship in Hyde Park, Kenwood or Woodlawn.
+- **Chicago:** Name a Six Flags Great America ride, past or present.
+- **Wild card:** Name a movie John Hughes wrote, directed or produced.
+
+## Day 24: Thursday, January 28, 2027
+
+- **Campus:** Name a Frank Lloyd Wright building in Chicago or Oak Park.
+- **Academics:** Name a theater or dance class at UChicago.
+- **Lore:** Name a state Bernie Sanders won in a presidential primary.
+- **People:** Name a Bears starting quarterback since 1950.
+- **Hyde Park:** Name a place, sport or sight in Jackson Park.
+- **Chicago:** Name a Lolla headliner since it moved to Chicago.
+- **Wild card:** Name a Mortal Kombat fighter.

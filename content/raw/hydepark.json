@@ -21402,5 +21402,6079 @@
     ]
    }
   ]
+ },
+ {
+  "id": "hydepark-official-landmarks",
+  "category": "hydepark",
+  "prompt": "Name an official landmark in Hyde Park, Kenwood or Woodlawn.",
+  "hint": "Listed by name: city landmark or National Register.",
+  "rule": "Accept any place in the Hyde Park, Kenwood or Woodlawn community areas that has its own designation as a Chicago Landmark or landmark district, or its own listing on the National Register of Historic Places (National Historic Landmarks included), as of December 2026. Parks and boulevards whose listing reaches into these areas count, so Washington Park is in. Reject buildings that are only part of a listed district (Obama's house, the Main Quad, Cobb Hall), places never designated (Regenstein, Mansueto), and landmarks in other community areas (South Shore Cultural Center, Parkway Gardens, DuSable Museum).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.chicagolandmarkreports.org/neighborhood/hyde-park/",
+    "title": "Chicago Landmarks in Hyde Park, Chicago Landmark Reports"
+   },
+   {
+    "url": "https://www.chicagolandmarkreports.org/neighborhood/kenwood/",
+    "title": "Chicago Landmarks in Kenwood, Chicago Landmark Reports"
+   },
+   {
+    "url": "https://www.chicagolandmarkreports.org/neighborhood/woodlawn/",
+    "title": "Chicago Landmarks in Woodlawn, Chicago Landmark Reports"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_South_Side_Chicago",
+    "title": "National Register listings in South Side Chicago, Wikipedia"
+   },
+   {
+    "url": "https://www.nps.gov/subjects/nationalregister/upload/national-register-listed_20260522.xlsx",
+    "title": "National Register listed properties, National Park Service, May 2026"
+   },
+   {
+    "url": "https://www.chicagolandmarkreports.org/landmark/shoreland-hotel-l291/",
+    "title": "Shoreland Hotel, Chicago Landmark Reports"
+   },
+   {
+    "url": "https://www.chicagolandmarkreports.org/landmark/statue-of-the-republic-l191/",
+    "title": "Statue of the Republic, Chicago Landmark Reports"
+   },
+   {
+    "url": "https://www.chicagolandmarkreports.org/landmark/muddy-waters-house-l370/",
+    "title": "Muddy Waters House, Chicago Landmark Reports"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_Apartments_(Chicago)",
+    "title": "University Apartments, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/George_Herbert_Jones_Laboratory",
+    "title": "George Herbert Jones Laboratory, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hotel_Del_Prado",
+    "title": "Hotel Del Prado, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hotel_Windermere",
+    "title": "Hotel Windermere, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Elijah_Muhammad_House",
+    "title": "Elijah Muhammad House, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sutherland_Hotel",
+    "title": "Sutherland Hotel, Wikipedia"
+   },
+   {
+    "url": "https://www.chicagolandmarkreports.org/landmark/keck-gottschalk-keck-apartments-l126/",
+    "title": "Keck-Gottschalk-Keck Apartments, Chicago Landmark Reports"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Flamingo-on-the-Lake_Apartments",
+    "title": "Flamingo-on-the-Lake Apartments, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Strand_Hotel_(Chicago)",
+    "title": "Strand Hotel, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Till_House",
+    "title": "Till House, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Robie House",
+    "tier": 10,
+    "aliases": [
+     "robie",
+     "frederick c robie house",
+     "frederick robie house",
+     "frank lloyd wright house",
+     "flw house",
+     "the frank lloyd wright house",
+     "roby house",
+     "robbie house",
+     "frank lloyd wright"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Rockefeller Chapel",
+    "tier": 10,
+    "aliases": [
+     "rockefeller memorial chapel",
+     "rockefeller",
+     "rocky chapel",
+     "rock chapel",
+     "rockefeller church",
+     "the chapel",
+     "rockafeller chapel",
+     "rockerfeller chapel"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Built 1925 to 1928. A city landmark only since November 2004."
+   },
+   {
+    "a": "Museum of Science and Industry",
+    "tier": 10,
+    "aliases": [
+     "msi",
+     "griffin museum of science and industry",
+     "griffin msi",
+     "science museum",
+     "science and industry",
+     "palace of fine arts",
+     "museum of science & industry",
+     "the science and industry museum",
+     "griffin museum"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Built as the Palace of Fine Arts. The city's landmark record dates it to 1891 to 1893."
+   },
+   {
+    "a": "Promontory Point",
+    "tier": 30,
+    "aliases": [
+     "the point",
+     "promontory",
+     "point",
+     "promontary point",
+     "promentory point",
+     "promintory point"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ],
+    "note": "On the National Register in 2018, a city landmark in 2023."
+   },
+   {
+    "a": "Jackson Park",
+    "tier": 30,
+    "aliases": [
+     "jackson park historic landscape district",
+     "jackson park historic district",
+     "jackson"
+    ],
+    "src": [
+     3,
+     4
+    ],
+    "note": "Shares one National Register listing with Washington Park and the Midway."
+   },
+   {
+    "a": "Midway Plaisance",
+    "tier": 30,
+    "aliases": [
+     "the midway",
+     "midway",
+     "midway plaisance park",
+     "midway plaisance park and roadway",
+     "plaisance",
+     "midway plaissance",
+     "midway pleasance"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Washington Park",
+    "tier": 60,
+    "aliases": [
+     "washington park historic district",
+     "wash park",
+     "washington"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Site of the First Self-Sustaining Nuclear Reaction",
+    "tier": 30,
+    "aliases": [
+     "chicago pile 1",
+     "cp1",
+     "cp 1",
+     "chicago pile",
+     "chicago pile one",
+     "nuclear energy",
+     "nuclear energy sculpture",
+     "nuclear energy statue",
+     "henry moore sculpture",
+     "henry moore",
+     "first nuclear reaction",
+     "nuclear reactor",
+     "first nuclear reactor",
+     "site of first nuclear reaction",
+     "site of the first nuclear reaction",
+     "first nuclear chain reaction",
+     "nuclear chain reaction site",
+     "nuclear reaction site",
+     "first self sustaining nuclear chain reaction",
+     "stagg field",
+     "old stagg field",
+     "manhattan project site"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Statue of the Republic",
+    "tier": 30,
+    "aliases": [
+     "the golden lady",
+     "golden lady",
+     "gold statue",
+     "golden statue",
+     "gold lady",
+     "the republic",
+     "republic",
+     "republic statue",
+     "golden statue in jackson park",
+     "lady of the republic",
+     "big gold statue"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "This one is a 1918 copy. It stands where the fair's Administration Building was."
+   },
+   {
+    "a": "U-505",
+    "tier": 30,
+    "aliases": [
+     "u505",
+     "u boat",
+     "uboat",
+     "u 505 submarine",
+     "the submarine",
+     "submarine",
+     "german submarine",
+     "msi submarine",
+     "sub",
+     "german u boat"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Shoreland Hotel",
+    "tier": 60,
+    "aliases": [
+     "shoreland",
+     "the shoreland",
+     "shoreland apartments",
+     "shoreland hall",
+     "shorland"
+    ],
+    "src": [
+     0,
+     4,
+     5
+    ],
+    "note": "Past guests include Amelia Earhart, Eleanor Roosevelt and Elvis."
+   },
+   {
+    "a": "Blackstone Library",
+    "tier": 60,
+    "aliases": [
+     "blackstone",
+     "blackstone branch",
+     "blackstone branch library",
+     "t b blackstone library",
+     "kenwood library",
+     "cpl blackstone"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "KAM Isaiah Israel Temple",
+    "tier": 60,
+    "aliases": [
+     "kam isaiah israel",
+     "kam",
+     "kamii",
+     "kam temple",
+     "kam synagogue",
+     "kam isaiah",
+     "isaiah israel",
+     "kehilath anshe maarav isaiah israel",
+     "synagogue across from obamas house",
+     "the synagogue"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "63rd Street Bathing Pavilion",
+    "tier": 60,
+    "aliases": [
+     "63rd street beach house",
+     "63rd street beach",
+     "63rd street beachhouse",
+     "63rd street pavilion",
+     "63rd st beach",
+     "63rd st beach house",
+     "63rd street bathing house",
+     "63rd beach",
+     "bathing pavilion",
+     "beach house",
+     "63rd street beach pavilion"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Muddy Waters House",
+    "tier": 60,
+    "aliases": [
+     "muddy waters",
+     "muddy waters home",
+     "muddy waters mojo museum",
+     "mojo museum",
+     "muddy water house"
+    ],
+    "src": [
+     1,
+     3,
+     4,
+     7
+    ],
+    "note": "His name went on the doors in the wrong order: Waters Muddy."
+   },
+   {
+    "a": "Hyde Park Union Church",
+    "tier": 60,
+    "aliases": [
+     "union church",
+     "hyde park union",
+     "hpuc",
+     "hyde park baptist church",
+     "first baptist church of hyde park"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The newest city landmark in the area. Designated July 2024, built 1906."
+   },
+   {
+    "a": "Hyde Park Bank",
+    "tier": 60,
+    "aliases": [
+     "hyde park kenwood national bank building",
+     "hyde park bank building",
+     "hyde park national bank",
+     "hyde park kenwood national bank",
+     "53rd street bank",
+     "bank on 53rd",
+     "hyde park kenwood bank",
+     "the bank on 53rd street"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hitchcock Hall",
+    "tier": 60,
+    "aliases": [
+     "charles hitchcock hall",
+     "hitchcock",
+     "snell hitchcock",
+     "snell-hitchcock hall",
+     "hitchcock house",
+     "snitchcock",
+     "hitchcock dorm"
+    ],
+    "src": [
+     3,
+     4
+    ],
+    "note": "On the National Register since December 1974."
+   },
+   {
+    "a": "George Herbert Jones Laboratory",
+    "tier": 60,
+    "aliases": [
+     "jones laboratory",
+     "jones lab",
+     "jones",
+     "george herbert jones lab",
+     "room 405",
+     "room 405 jones",
+     "jones 405",
+     "room 405 george herbert jones laboratory",
+     "plutonium room",
+     "gh jones",
+     "ghj",
+     "plutonium lab"
+    ],
+    "src": [
+     3,
+     4,
+     9
+    ],
+    "note": "The landmark is Room 405, where plutonium was first isolated in August 1942."
+   },
+   {
+    "a": "Hyde Park-Kenwood Historic District",
+    "tier": 60,
+    "aliases": [
+     "hyde park historic district",
+     "hyde park kenwood district",
+     "hyde park district",
+     "hyde park",
+     "hp kenwood historic district"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Kenwood District",
+    "tier": 60,
+    "aliases": [
+     "kenwood historic district",
+     "kenwood landmark district",
+     "kenwood",
+     "kenwood mansions"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "North Kenwood District",
+    "tier": 85,
+    "aliases": [
+     "north kenwood",
+     "north kenwood historic district",
+     "north kenwood multiple resource district"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicago Park Boulevard System",
+    "tier": 85,
+    "aliases": [
+     "chicago park boulevard system historic district",
+     "park boulevard system",
+     "boulevard system",
+     "chicago boulevards",
+     "drexel boulevard",
+     "drexel blvd",
+     "drexel",
+     "the boulevards",
+     "chicago boulevard system"
+    ],
+    "src": [
+     3,
+     4
+    ],
+    "note": "One 2018 listing covers eight parks plus Oakwood and Drexel Boulevards."
+   },
+   {
+    "a": "Promontory Apartments",
+    "tier": 85,
+    "aliases": [
+     "promontory apartment building",
+     "mies building",
+     "mies van der rohe apartments",
+     "mies apartments",
+     "mies van der rohe building",
+     "the promontory apartments",
+     "mies van der rohe",
+     "promontary apartments"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Midway Studios",
+    "tier": 60,
+    "aliases": [
+     "lorado taft midway studios",
+     "lorado taft's midway studios",
+     "lorado taft studios",
+     "lorado taft studio",
+     "taft studios",
+     "lorado taft",
+     "taft midway studios",
+     "midway studio",
+     "lorado taft house"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Heller House",
+    "tier": 85,
+    "aliases": [
+     "isidore heller house",
+     "isidore h heller house",
+     "isadore heller house",
+     "heller",
+     "isadore h heller house"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ],
+    "note": "Also by Frank Lloyd Wright, twelve years before Robie House."
+   },
+   {
+    "a": "Lorraine Hansberry House",
+    "tier": 60,
+    "aliases": [
+     "hansberry house",
+     "lorraine hansberry",
+     "hansberry",
+     "lorraine hansberry home",
+     "raisin in the sun house",
+     "hansbury house",
+     "lorraine hansbury house"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Emmett Till and Mamie Till-Mobley House",
+    "tier": 60,
+    "aliases": [
+     "emmett till house",
+     "till house",
+     "till mobley house",
+     "emmett till",
+     "emmett till home",
+     "till house museum",
+     "mamie till house",
+     "emmet till house",
+     "mamie till mobley house",
+     "emmett and mamie till mobley house"
+    ],
+    "src": [
+     2,
+     17
+    ],
+    "note": "A city landmark since January 2021, on St. Lawrence in West Woodlawn."
+   },
+   {
+    "a": "St. Gelasius Church",
+    "tier": 85,
+    "aliases": [
+     "st gelasius church building",
+     "st gelasius",
+     "shrine of christ the king",
+     "shrine of christ the king sovereign priest",
+     "christ the king",
+     "christ the king shrine",
+     "saint gelasius",
+     "st clara church",
+     "st clara"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Elijah Muhammad House",
+    "tier": 85,
+    "aliases": [
+     "the honorable elijah muhammad house",
+     "elijah muhammad",
+     "sajdah house",
+     "elijah muhammad home",
+     "elijah mohammed house",
+     "nation of islam house",
+     "muhammad house"
+    ],
+    "src": [
+     3,
+     4,
+     12
+    ],
+    "note": "Also called Sajdah House. Muhammad Ali and James Baldwin were hosted here."
+   },
+   {
+    "a": "Powhatan Apartments",
+    "tier": 85,
+    "aliases": [
+     "powhatan",
+     "the powhatan",
+     "powhatan building",
+     "powhattan",
+     "powatan"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Hotel Windermere",
+    "tier": 85,
+    "aliases": [
+     "hotel windermere east",
+     "windermere",
+     "windermere east",
+     "windermere house",
+     "windermere hotel",
+     "the windermere",
+     "windemere",
+     "windermere apartments"
+    ],
+    "src": [
+     3,
+     4,
+     11
+    ],
+    "note": "Windermere West was torn down in 1959 for a parking lot."
+   },
+   {
+    "a": "Hotel Del Prado",
+    "tier": 85,
+    "aliases": [
+     "del prado",
+     "the del prado",
+     "del prado hotel",
+     "del prado apartments",
+     "delprado",
+     "del prado building"
+    ],
+    "src": [
+     3,
+     4,
+     10
+    ],
+    "note": "Built in 1918, the oldest of Hyde Park's apartment hotels from that boom."
+   },
+   {
+    "a": "Flamingo Apartments",
+    "tier": 85,
+    "aliases": [
+     "flamingo on the lake apartments",
+     "flamingo",
+     "the flamingo",
+     "flamingo on the lake",
+     "flamingo apartment hotel",
+     "flamingo hotel"
+    ],
+    "src": [
+     3,
+     4,
+     15
+    ],
+    "note": "Built in 1927 with an outdoor pool and a bathhouse."
+   },
+   {
+    "a": "University Apartments",
+    "tier": 85,
+    "aliases": [
+     "university park condominiums",
+     "university park condos",
+     "university park",
+     "i m pei apartments",
+     "im pei buildings",
+     "im pei apartments",
+     "im pei towers",
+     "monoxide island",
+     "the toasters",
+     "i m pei buildings",
+     "i m pei",
+     "im pei",
+     "pei towers",
+     "55th street towers"
+    ],
+    "src": [
+     3,
+     4,
+     8
+    ],
+    "note": "Two I. M. Pei towers, known locally as Monoxide Island."
+   },
+   {
+    "a": "St. Thomas the Apostle Church",
+    "tier": 85,
+    "aliases": [
+     "st thomas church and convent",
+     "st thomas church",
+     "st thomas the apostle",
+     "st thomas",
+     "saint thomas the apostle",
+     "saint thomas church",
+     "st thomas convent"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Kenwood United Church of Christ",
+    "tier": 85,
+    "aliases": [
+     "kenwood evangelical church",
+     "kenwood united church",
+     "kenwood church",
+     "kenwood ucc",
+     "kenwood ellis church",
+     "kenwood ellis community church"
+    ],
+    "src": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Sutherland Hotel",
+    "tier": 85,
+    "aliases": [
+     "sutherland",
+     "the sutherland",
+     "sutherland apartments",
+     "sutherland lounge"
+    ],
+    "src": [
+     3,
+     4,
+     13
+    ],
+    "note": "Its Sutherland Lounge was a well known jazz room."
+   },
+   {
+    "a": "Greenwood Row House District",
+    "tier": 85,
+    "aliases": [
+     "greenwood row houses",
+     "greenwood rowhouses",
+     "greenwood row house",
+     "greenwood avenue row houses",
+     "greenwood district",
+     "row houses on greenwood",
+     "rowhouses on greenwood",
+     "greenwood"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "McGill House",
+    "tier": 100,
+    "aliases": [
+     "john a mcgill house",
+     "mcgill mansion",
+     "mcgill",
+     "dr john a mcgill house",
+     "mcgill parc"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Compton House",
+    "tier": 85,
+    "aliases": [
+     "arthur h compton house",
+     "arthur compton house",
+     "compton",
+     "arthur compton"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Millikan House",
+    "tier": 85,
+    "aliases": [
+     "robert a millikan house",
+     "robert millikan house",
+     "millikan",
+     "robert millikan",
+     "milikan house"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Lillie House",
+    "tier": 100,
+    "aliases": [
+     "frank r lillie house",
+     "frank lillie house",
+     "lillie",
+     "frank lillie",
+     "lilly house"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Keck-Gottschalk-Keck Apartments",
+    "tier": 100,
+    "aliases": [
+     "keck gottschalk keck",
+     "keck apartments",
+     "keck gottschalk apartments",
+     "keck and keck apartments",
+     "keck and keck",
+     "keck",
+     "keck building"
+    ],
+    "src": [
+     0,
+     14
+    ],
+    "note": "Two architect brothers built themselves a three-flat with a friend. Finished 1937."
+   },
+   {
+    "a": "American School of Correspondence",
+    "tier": 100,
+    "aliases": [
+     "american school",
+     "american school building",
+     "american school of correspondance",
+     "american correspondence school",
+     "correspondence school",
+     "850 e 58th street"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chicago Beach Hotel",
+    "tier": 85,
+    "aliases": [
+     "chicago beach apartments",
+     "chicago beach",
+     "chicago beach hotel apartments",
+     "chicago beach apartment hotel"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "East Park Towers",
+    "tier": 100,
+    "aliases": [
+     "east park tower",
+     "east park",
+     "east park towers apartments",
+     "east park apartments"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Mayfair Apartments",
+    "tier": 100,
+    "aliases": [
+     "mayfair",
+     "the mayfair",
+     "mayfair apartment building",
+     "mayfair building"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Poinsettia Apartments",
+    "tier": 100,
+    "aliases": [
+     "poinsettia",
+     "the poinsettia",
+     "poinsetta apartments",
+     "poinsetta",
+     "pointsettia apartments"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Jackson Shore Apartments",
+    "tier": 100,
+    "aliases": [
+     "jackson shore",
+     "jackson shores",
+     "jackson shore apartment building",
+     "jackson shores apartments"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "The Narragansett",
+    "tier": 100,
+    "aliases": [
+     "narragansett",
+     "narragansett apartments",
+     "naragansett",
+     "narraganset",
+     "narragansett building"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Strand Hotel",
+    "tier": 100,
+    "aliases": [
+     "strand",
+     "the strand",
+     "strand apartments",
+     "the strand apartments",
+     "strand hotel apartments"
+    ],
+    "src": [
+     3,
+     4,
+     16
+    ],
+    "note": "Opened in 1915. The last apartment hotel building left standing in Woodlawn."
+   },
+   {
+    "a": "South Side Trust and Savings Bank",
+    "tier": 100,
+    "aliases": [
+     "south side trust & savings bank building",
+     "south side trust",
+     "south side trust and savings bank building",
+     "south side bank",
+     "south side trust and savings",
+     "south side savings bank",
+     "southside trust and savings bank"
+    ],
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-obama-playlist",
+  "category": "hydepark",
+  "prompt": "Name an artist on one of Obama's last two summer playlists.",
+  "hint": "Summer 2024 and 2026. Featured artists count.",
+  "rule": "Accept any artist credited, as lead, co-lead or featured guest, on a song in Barack Obama's summer 2024 playlist (44 songs) or summer 2026 playlist (46 songs). There was no summer 2025 playlist. Reject artists who are only on his year-end favorites lists or on earlier summer playlists, and songwriters, producers or samples that the lists do not credit.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.obama.org/stories/president-obamas-favorite-books-and-music-summer-2024/",
+    "title": "President Obama's favorite books and music, summer 2024, Obama Foundation"
+   },
+   {
+    "url": "https://theneedledrop.com/news/barack-obama-shares-his-summer-2024-playlist/",
+    "title": "Barack Obama shares his summer 2024 playlist, The Needle Drop"
+   },
+   {
+    "url": "https://americansongwriter.com/barack-obama-reveals-his-summer-playlist-including-the-late-glen-hansard-noah-kahan-charley-crockett-and-more/",
+    "title": "Barack Obama's full summer 2026 playlist, American Songwriter"
+   },
+   {
+    "url": "https://www.hola.com/us/entertainment/20260731915897/barack-obama-summer-playlist-2026/",
+    "title": "Barack Obama's summer playlist 2026, Hola"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth,_Wind_%26_Fire",
+    "title": "Earth, Wind & Fire, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chaka_Khan",
+    "title": "Chaka Khan, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Howlin%27_Wolf",
+    "title": "Howlin' Wolf, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Common_(rapper)",
+    "title": "Common (rapper), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Digable_Planets",
+    "title": "Digable Planets, Wikipedia"
+   },
+   {
+    "url": "https://thegrio.com/2026/07/30/barack-obama-2026-summer-playlist-doechii-drake-black-music/",
+    "title": "Barack Obama shares 2026 summer playlist, theGrio"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Drake",
+    "tier": 10,
+    "aliases": [
+     "drizzy",
+     "champagne papi",
+     "aubrey graham",
+     "drizzy drake"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "He picked Ran to Atlanta, which brings along Future and Molly Santana."
+   },
+   {
+    "a": "Beyoncé",
+    "tier": 10,
+    "aliases": [
+     "beyonce",
+     "queen bey",
+     "beyonce knowles",
+     "bey",
+     "beyonse",
+     "beyonce knowles carter"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Texas Hold 'Em sits second to last on the 2024 list."
+   },
+   {
+    "a": "SZA",
+    "tier": 10,
+    "aliases": [
+     "solana rowe",
+     "siza",
+     "scissa"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "On the 2026 list with Doechii, for Girl, Get Up."
+   },
+   {
+    "a": "The Beatles",
+    "tier": 10,
+    "aliases": [
+     "beatles",
+     "beetles",
+     "the beetles",
+     "beatels",
+     "fab four"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Revolution is the one a former president chose."
+   },
+   {
+    "a": "Bad Bunny",
+    "tier": 30,
+    "aliases": [
+     "benito",
+     "badbunny",
+     "conejo malo",
+     "san benito"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Billie Eilish",
+    "tier": 30,
+    "aliases": [
+     "billie",
+     "billy eilish",
+     "billie elish",
+     "billy elish",
+     "eilish",
+     "billie eyelash"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Charli XCX",
+    "tier": 30,
+    "aliases": [
+     "charli",
+     "charlie xcx",
+     "charlixcx",
+     "charli xxc",
+     "xcx",
+     "brat"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "He picked 365, not 360."
+   },
+   {
+    "a": "Megan Thee Stallion",
+    "tier": 30,
+    "aliases": [
+     "megan",
+     "megan the stallion",
+     "meg thee stallion",
+     "meg the stallion",
+     "hot girl meg",
+     "thee stallion",
+     "tina snow"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Noah Kahan",
+    "tier": 30,
+    "aliases": [
+     "kahan",
+     "noah khan",
+     "noah kahn",
+     "noah cahan"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "He wrote on X that he could finally rest."
+   },
+   {
+    "a": "Doechii",
+    "tier": 30,
+    "aliases": [
+     "doechi",
+     "doechie",
+     "dochii",
+     "doechii the don",
+     "swamp princess",
+     "doechee"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Shaboozey",
+    "tier": 30,
+    "aliases": [
+     "shaboozy",
+     "shaboosey",
+     "shabouzey",
+     "shaboosie",
+     "shaboozie"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A Bar Song (Tipsy) opened the 2024 list."
+   },
+   {
+    "a": "Future",
+    "tier": 30,
+    "aliases": [
+     "nayvadius",
+     "future hendrix",
+     "pluto"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Marvin Gaye",
+    "tier": 30,
+    "aliases": [
+     "marvin gay",
+     "gaye",
+     "marvin"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Yes, it was Let's Get It On."
+   },
+   {
+    "a": "The Rolling Stones",
+    "tier": 30,
+    "aliases": [
+     "rolling stones",
+     "the stones",
+     "stones",
+     "mick jagger"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The 2024 list specifies the mono version of Satisfaction."
+   },
+   {
+    "a": "Coldplay",
+    "tier": 30,
+    "aliases": [
+     "cold play",
+     "chris martin",
+     "coldplay band"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Johnny Cash",
+    "tier": 30,
+    "aliases": [
+     "cash",
+     "man in black",
+     "jonny cash",
+     "johnny kash"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "David Bowie",
+    "tier": 30,
+    "aliases": [
+     "bowie",
+     "ziggy stardust",
+     "david bowey",
+     "davey bowie"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "2Pac",
+    "tier": 30,
+    "aliases": [
+     "tupac",
+     "two pac",
+     "tupac shakur",
+     "2 pac",
+     "pac",
+     "makaveli"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bob Marley and the Wailers",
+    "tier": 30,
+    "aliases": [
+     "bob marley",
+     "the wailers",
+     "wailers",
+     "bob marley and wailers",
+     "bob marly"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bob Dylan",
+    "tier": 30,
+    "aliases": [
+     "dylan",
+     "bob dillon",
+     "bob dillan",
+     "robert zimmerman"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Of all the Dylan songs, he picked Silvio."
+   },
+   {
+    "a": "Tyla",
+    "tier": 30,
+    "aliases": [
+     "tila",
+     "tyla water",
+     "tyla seethal",
+     "tylaa"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "The only artist on both lists."
+   },
+   {
+    "a": "The Strokes",
+    "tier": 60,
+    "aliases": [
+     "strokes",
+     "the stroke",
+     "julian casablancas"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Raye",
+    "tier": 60,
+    "aliases": [
+     "ray e",
+     "rachel keen",
+     "raye uk"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Her song is titled Where Is My Husband!"
+   },
+   {
+    "a": "Hozier",
+    "tier": 60,
+    "aliases": [
+     "hoosier",
+     "hozer",
+     "andrew hozier byrne",
+     "hosier"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "A guest on Rubber Band Man by Mumford & Sons."
+   },
+   {
+    "a": "Mumford & Sons",
+    "tier": 60,
+    "aliases": [
+     "mumford",
+     "mumford and son",
+     "mumfords",
+     "marcus mumford"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Dr. Dre",
+    "tier": 60,
+    "aliases": [
+     "dre",
+     "doctor dre",
+     "dr dray",
+     "andre young"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "On the 2024 list as a guest on No Diggity."
+   },
+   {
+    "a": "Common",
+    "tier": 60,
+    "aliases": [
+     "common sense",
+     "lonnie lynn",
+     "rashid lynn",
+     "common rapper"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "Chicago rapper. As a kid he was a ball boy for the Bulls."
+   },
+   {
+    "a": "GloRilla",
+    "tier": 60,
+    "aliases": [
+     "glorila",
+     "glo rilla",
+     "big glo",
+     "gorilla",
+     "glo"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nas",
+    "tier": 60,
+    "aliases": [
+     "nasir jones",
+     "nas escobar",
+     "nasty nas",
+     "naz"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Morgan Wallen",
+    "tier": 60,
+    "aliases": [
+     "wallen",
+     "morgan wallin",
+     "morgan walen"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A guest on Moneybagg Yo's Whiskey Whiskey."
+   },
+   {
+    "a": "Gunna",
+    "tier": 60,
+    "aliases": [
+     "gunnah",
+     "wunna",
+     "gunna wunna"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Earth, Wind & Fire",
+    "tier": 60,
+    "aliases": [
+     "earth wind fire",
+     "ewf",
+     "earth wind and fire band",
+     "ew and f",
+     "earth wind",
+     "maurice white"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "Formed in Chicago in 1969."
+   },
+   {
+    "a": "Sheryl Crow",
+    "tier": 60,
+    "aliases": [
+     "cheryl crow",
+     "sheryl crowe",
+     "cheryl crowe",
+     "sheryl"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "She called his pick a deep deep cut from her second record."
+   },
+   {
+    "a": "Nina Simone",
+    "tier": 60,
+    "aliases": [
+     "simone",
+     "nina simon",
+     "eunice waymon"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Neil Young",
+    "tier": 60,
+    "aliases": [
+     "neal young",
+     "niel young",
+     "neil"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "The Police",
+    "tier": 60,
+    "aliases": [
+     "police",
+     "the polices",
+     "police band"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "The Temptations",
+    "tier": 60,
+    "aliases": [
+     "temptations",
+     "the temps",
+     "temptation",
+     "temps"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "The Supremes",
+    "tier": 60,
+    "aliases": [
+     "supremes",
+     "diana ross and the supremes",
+     "diana ross",
+     "supreme"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "A Tribe Called Quest",
+    "tier": 60,
+    "aliases": [
+     "tribe called quest",
+     "atcq",
+     "tribe",
+     "q tip",
+     "a tribe"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Chaka Khan",
+    "tier": 60,
+    "aliases": [
+     "chaka",
+     "chaka kahn",
+     "chaka con",
+     "chaka kan"
+    ],
+    "src": [
+     2,
+     3,
+     5
+    ],
+    "note": "Raised around Hyde Park."
+   },
+   {
+    "a": "Tommy Richman",
+    "tier": 60,
+    "aliases": [
+     "richman",
+     "tommy richmond",
+     "tommy rich man"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tems",
+    "tier": 60,
+    "aliases": [
+     "temz",
+     "tems nigeria",
+     "temilade openiyi"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Willow",
+    "tier": 60,
+    "aliases": [
+     "willow smith",
+     "willow smith singer",
+     "willo"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The 2024 list has her Symptom of Life."
+   },
+   {
+    "a": "Saweetie",
+    "tier": 60,
+    "aliases": [
+     "sawetie",
+     "saweety",
+     "sweetie",
+     "icy girl",
+     "saweatie"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "H.E.R.",
+    "tier": 60,
+    "aliases": [
+     "h e r",
+     "her",
+     "gabi wilson",
+     "gabriella wilson"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Norah Jones",
+    "tier": 60,
+    "aliases": [
+     "nora jones",
+     "norah",
+     "norah johns"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sting",
+    "tier": 60,
+    "aliases": [
+     "gordon sumner",
+     "sting singer",
+     "stings"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Got a solo pick in 2024. The Police made it in 2026."
+   },
+   {
+    "a": "Etta James",
+    "tier": 60,
+    "aliases": [
+     "etta",
+     "eta james",
+     "etta jame"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Anderson .Paak",
+    "tier": 60,
+    "aliases": [
+     "anderson paak",
+     "anderson pack",
+     "anderson pak",
+     "paak",
+     "dj pee wee",
+     "anderson park"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "His reaction in the comments: That's my dog!"
+   },
+   {
+    "a": "Zara Larsson",
+    "tier": 60,
+    "aliases": [
+     "zara larson",
+     "zara",
+     "sara larsson",
+     "zara larrson"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Vince Staples",
+    "tier": 60,
+    "aliases": [
+     "vince",
+     "vince staple",
+     "staples"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Luther Vandross",
+    "tier": 60,
+    "aliases": [
+     "luther",
+     "vandross",
+     "luther vandros",
+     "luther van dross"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Blackstreet",
+    "tier": 60,
+    "aliases": [
+     "black street",
+     "blackstreets",
+     "teddy riley"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rema",
+    "tier": 85,
+    "aliases": [
+     "remy boy rema",
+     "divine ikubor",
+     "rema calm down",
+     "reema"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ozuna",
+    "tier": 85,
+    "aliases": [
+     "osuna",
+     "ozuna pr",
+     "juan carlos ozuna"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Anuel AA",
+    "tier": 85,
+    "aliases": [
+     "anuel",
+     "annuel",
+     "anuel aa pr",
+     "anuel a a"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Feid",
+    "tier": 85,
+    "aliases": [
+     "ferxxo",
+     "faid",
+     "feid ferxxo"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Manuel Turizo",
+    "tier": 85,
+    "aliases": [
+     "turizo",
+     "manuel turiso",
+     "mtz"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Moneybagg Yo",
+    "tier": 85,
+    "aliases": [
+     "moneybag yo",
+     "money bagg yo",
+     "moneybagg",
+     "money bag yo",
+     "moneybag"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "BossMan Dlow",
+    "tier": 85,
+    "aliases": [
+     "bossman",
+     "dlow",
+     "boss man dlow",
+     "bossman d low",
+     "bossman delo"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "He told Obama's comments it was a motion party."
+   },
+   {
+    "a": "Kelela",
+    "tier": 85,
+    "aliases": [
+     "kalela",
+     "kelella",
+     "kelala"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Leon Thomas",
+    "tier": 85,
+    "aliases": [
+     "leon thomas iii",
+     "leon",
+     "leon thomas the third"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Charley Crockett",
+    "tier": 85,
+    "aliases": [
+     "crockett",
+     "charlie crockett",
+     "charley crocket",
+     "charlie crocket"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Glen Hansard",
+    "tier": 85,
+    "aliases": [
+     "hansard",
+     "glenn hansard",
+     "the swell season",
+     "glen hansord"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "His Song of Good Hope opens the 2026 list."
+   },
+   {
+    "a": "Damian Marley",
+    "tier": 85,
+    "aliases": [
+     "damian jr gong marley",
+     "jr gong",
+     "junior gong",
+     "damien marley",
+     "damian"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Howlin' Wolf",
+    "tier": 85,
+    "aliases": [
+     "howling wolf",
+     "howlin wolfe",
+     "chester burnett",
+     "howlin"
+    ],
+    "src": [
+     2,
+     3,
+     6
+    ],
+    "note": "Moved to Chicago in late 1952 at the urging of Leonard Chess."
+   },
+   {
+    "a": "Buena Vista Social Club",
+    "tier": 85,
+    "aliases": [
+     "buena vista",
+     "bvsc",
+     "buenavista social club",
+     "buena vista club"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Los Lobos",
+    "tier": 85,
+    "aliases": [
+     "lobos",
+     "los lobo",
+     "loslobos"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Sam & Dave",
+    "tier": 85,
+    "aliases": [
+     "sam and dave duo",
+     "sam dave",
+     "sam moore",
+     "sam n dave"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "JoJo",
+    "tier": 85,
+    "aliases": [
+     "joanna levesque",
+     "jo jo",
+     "jojo levesque",
+     "jojo singer"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A guest on PJ Morton's Say So. K-Ci & JoJo are listed separately."
+   },
+   {
+    "a": "K-Ci & JoJo",
+    "tier": 85,
+    "aliases": [
+     "kci and jojo",
+     "k ci",
+     "kci",
+     "kc and jojo",
+     "casey and jojo",
+     "k c and jojo"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "PJ Morton",
+    "tier": 85,
+    "aliases": [
+     "p j morton",
+     "pj mortin",
+     "morton",
+     "p j"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Miracles",
+    "tier": 85,
+    "aliases": [
+     "miracles",
+     "smokey robinson",
+     "smokey robinson and the miracles",
+     "smokey"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Charles Mingus",
+    "tier": 85,
+    "aliases": [
+     "mingus",
+     "charlie mingus",
+     "charles mingis"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nick Drake",
+    "tier": 85,
+    "aliases": [
+     "nicholas drake",
+     "nic drake",
+     "nick drak"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The other Drake. He was on the 2024 list."
+   },
+   {
+    "a": "Keith Richards",
+    "tier": 85,
+    "aliases": [
+     "keith richard",
+     "keith richardson",
+     "keef"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Listed by name on a 2024 pick with Hubert Sumlin, apart from the Stones."
+   },
+   {
+    "a": "Jill Scott",
+    "tier": 85,
+    "aliases": [
+     "jilly from philly",
+     "jil scott",
+     "gill scott",
+     "jill"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lucinda Williams",
+    "tier": 85,
+    "aliases": [
+     "lucinda",
+     "lucinda william",
+     "lucy williams"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Myles Smith",
+    "tier": 85,
+    "aliases": [
+     "miles smith",
+     "myles smyth",
+     "myles"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Paul Russell",
+    "tier": 85,
+    "aliases": [
+     "paul russel",
+     "paul rusell",
+     "lil boo thang guy",
+     "lil boo thang"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Digable Planets",
+    "tier": 85,
+    "aliases": [
+     "digable planet",
+     "diggable planets",
+     "digable",
+     "digible planets"
+    ],
+    "src": [
+     0,
+     1,
+     8
+    ],
+    "note": "Rebirth of Slick won them a Grammy."
+   },
+   {
+    "a": "Artemas",
+    "tier": 85,
+    "aliases": [
+     "artemis",
+     "artimas",
+     "artemas diamandis"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cleo Sol",
+    "tier": 85,
+    "aliases": [
+     "cleo soul",
+     "cleo",
+     "cleosol"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Yebba",
+    "tier": 85,
+    "aliases": [
+     "yeba",
+     "abbey smith",
+     "yebba smith"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Sonny Rollins",
+    "tier": 85,
+    "aliases": [
+     "rollins",
+     "sony rollins",
+     "sunny rollins",
+     "sonny rollin"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Strode Rode closes the 2026 list."
+   },
+   {
+    "a": "Pharoah Sanders",
+    "tier": 85,
+    "aliases": [
+     "pharaoh sanders",
+     "pharoh sanders",
+     "pharoah",
+     "pharaoh"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Samara Joy",
+    "tier": 85,
+    "aliases": [
+     "samara",
+     "samarra joy",
+     "samara joy mclendon"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bonny Light Horseman",
+    "tier": 100,
+    "aliases": [
+     "bonnie light horseman",
+     "bonny light",
+     "bonny horseman",
+     "bonny light horsemen"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hope Tala",
+    "tier": 100,
+    "aliases": [
+     "hope talla",
+     "tala",
+     "hope tahla"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Enny",
+    "tier": 100,
+    "aliases": [
+     "enny rapper",
+     "ennie",
+     "enny uk"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Queen Pen",
+    "tier": 100,
+    "aliases": [
+     "queenpen",
+     "queen penn",
+     "lynise walters"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The other guest on No Diggity."
+   },
+   {
+    "a": "Carminho",
+    "tier": 100,
+    "aliases": [
+     "carmino",
+     "carminio",
+     "carmenho"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "He listed O Quarto, and specified the soundtrack version."
+   },
+   {
+    "a": "Calimossa",
+    "tier": 100,
+    "aliases": [
+     "calimosa",
+     "cali mossa",
+     "callimossa"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hubert Sumlin",
+    "tier": 100,
+    "aliases": [
+     "sumlin",
+     "hubert sumlen",
+     "hubert"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chris Jedi",
+    "tier": 100,
+    "aliases": [
+     "chris jeday",
+     "jedi",
+     "chris yedi"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gaby Music",
+    "tier": 100,
+    "aliases": [
+     "gabymusic",
+     "gabby music",
+     "gaby"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dei V",
+    "tier": 100,
+    "aliases": [
+     "deiv",
+     "dei v pr",
+     "day v",
+     "dei 5"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Skillibeng",
+    "tier": 100,
+    "aliases": [
+     "skillibang",
+     "skilibeng",
+     "skilli beng",
+     "skilli"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pasquale Grasso",
+    "tier": 100,
+    "aliases": [
+     "grasso",
+     "pasquale",
+     "pascale grasso"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Guests on Someone to Watch Over Me with Samara Joy."
+   },
+   {
+    "a": "Gabriel Jacoby",
+    "tier": 100,
+    "aliases": [
+     "jacoby",
+     "gabriel jacobi",
+     "gabriel jacobe"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "October London",
+    "tier": 100,
+    "aliases": [
+     "october",
+     "october london singer",
+     "octoberlondon"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Fred Hammond",
+    "tier": 100,
+    "aliases": [
+     "hammond",
+     "fred hamond",
+     "fred hammon"
+    ],
+    "src": [
+     2,
+     3,
+     9
+    ],
+    "note": "The gospel pick on the 2026 list. It is called I Feel Good."
+   },
+   {
+    "a": "Rawayana",
+    "tier": 100,
+    "aliases": [
+     "rawallana",
+     "rawayanna",
+     "raguayana"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Vale Pintos",
+    "tier": 100,
+    "aliases": [
+     "pintos",
+     "vale pinto",
+     "valepintos",
+     "valle pintos"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Brytiago",
+    "tier": 100,
+    "aliases": [
+     "britiago",
+     "bryant myers brytiago",
+     "bryitago"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Casper Mágico",
+    "tier": 100,
+    "aliases": [
+     "casper",
+     "casper magic",
+     "kasper magico",
+     "nio garcia and casper"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Héctor \"El Father\"",
+    "tier": 100,
+    "aliases": [
+     "hector el father",
+     "el father",
+     "hector father",
+     "hector el bambino",
+     "hector delgado"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Gvrden Boy",
+    "tier": 100,
+    "aliases": [
+     "garden boy",
+     "gvrdenboy",
+     "gardenboy",
+     "gvrden"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Temper City",
+    "tier": 100,
+    "aliases": [
+     "tempercity",
+     "temper",
+     "temper citi"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Molly Santana",
+    "tier": 100,
+    "aliases": [
+     "molly",
+     "mollysantana",
+     "molly santanna"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Baby Rose",
+    "tier": 100,
+    "aliases": [
+     "babyrose",
+     "baby rose singer",
+     "babey rose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Abel Selaocoe",
+    "tier": 100,
+    "aliases": [
+     "abel",
+     "selaocoe",
+     "abel selaoco",
+     "abel selacoe"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Trugoy the Dove",
+    "tier": 100,
+    "aliases": [
+     "trugoy",
+     "dave from de la soul",
+     "de la soul",
+     "plug two",
+     "dave jolicoeur"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Credited on A Tribe Called Quest's Award Tour."
+   },
+   {
+    "a": "Lizz Wright",
+    "tier": 100,
+    "aliases": [
+     "liz wright",
+     "lizz right",
+     "liz right"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Habib Koité & Bamada",
+    "tier": 100,
+    "aliases": [
+     "habib koite",
+     "habib",
+     "koite",
+     "bamada",
+     "habib koita"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Ledisi",
+    "tier": 100,
+    "aliases": [
+     "ledissi",
+     "ledesi",
+     "ladisi",
+     "ledisi young"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Paul Jackson Jr.",
+    "tier": 100,
+    "aliases": [
+     "paul jackson",
+     "paul jackson junior",
+     "paul jackson jnr"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "A guest on Ledisi's You Go to My Head."
+   }
+  ]
+ },
+ {
+  "id": "hydepark-places-of-worship",
+  "category": "hydepark",
+  "prompt": "Name a place of worship in Hyde Park, Kenwood or Woodlawn.",
+  "hint": "Any faith. Campus chapels and centers count.",
+  "rule": "Accept any church, synagogue, mosque, chapel, prayer room, campus religious center, seminary or other congregation that a cited source places in the Hyde Park, Kenwood or Woodlawn community area, or directly across a boundary street. Congregations sharing a building count separately. A congregation that recently merged, moved or stopped meeting still counts if a source lists it. Reject places elsewhere in the city or suburbs that the UChicago list also carries, such as Mosque Maryam, Masjid al-Ihsan, Ancient Dragon Zen Gate, Holy Name Cathedral, Fourth Presbyterian and the Baha'i House of Worship, and student groups with no space of their own.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://spirit.uchicago.edu/spaces/places-for-prayer/",
+    "title": "Places for Prayer, UChicago Spiritual Life"
+   },
+   {
+    "url": "https://spirit.uchicago.edu/spaces/traditions/christian/",
+    "title": "Christian spaces, UChicago Spiritual Life"
+   },
+   {
+    "url": "https://spirit.uchicago.edu/spaces/traditions",
+    "title": "Spaces by tradition, UChicago Spiritual Life"
+   },
+   {
+    "url": "https://spirit.uchicago.edu/community/religious-spiritual-groups/muslim/",
+    "title": "Muslim groups and prayer spaces, UChicago Spiritual Life"
+   },
+   {
+    "url": "https://hpkinterfaith.org/member-organizations/",
+    "title": "Member Organizations, Hyde Park and Kenwood Interfaith Council"
+   },
+   {
+    "url": "https://southside.uchicago.edu/Religion%20Now/Religion%20in%20Hyde%20Park.html",
+    "title": "Walking Tour of Religion in Hyde Park, Kenwood and Woodlawn, UChicago"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=%5Bplace_of_worship%5D&format=json&limit=40&bounded=1&viewbox=-87.608,41.817,-87.57,41.8015",
+    "title": "Places of worship in Kenwood, OpenStreetMap"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=%5Bplace_of_worship%5D&format=json&limit=40&bounded=1&viewbox=-87.608,41.8015,-87.57,41.785",
+    "title": "Places of worship in Hyde Park, OpenStreetMap"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=%5Bplace_of_worship%5D&format=json&limit=40&bounded=1&viewbox=-87.6085,41.785,-87.575,41.7725",
+    "title": "Places of worship in Woodlawn, OpenStreetMap"
+   },
+   {
+    "url": "https://www.irs.gov/pub/irs-soi/eo_il.csv",
+    "title": "Exempt organizations in Illinois, IRS"
+   },
+   {
+    "url": "https://www.christianity.com/church-directory/illinois/chicago",
+    "title": "Chicago church directory, Christianity.com"
+   },
+   {
+    "url": "https://www.rockefeller.uchicago.edu/",
+    "title": "Rockefeller Chapel, University of Chicago"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rockefeller_Chapel",
+    "title": "Rockefeller Chapel, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KAM_Isaiah_Israel",
+    "title": "KAM Isaiah Israel, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shrine_of_Christ_the_King",
+    "title": "Shrine of Christ the King, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Chicago)",
+    "title": "First Presbyterian Church, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/First_Unitarian_Church_of_Chicago",
+    "title": "First Unitarian Church of Chicago, Wikipedia"
+   },
+   {
+    "url": "https://openhousechicago.org/sites/reclNsf4jYcxJ6UtW",
+    "title": "Hyde Park Union Church, Open House Chicago"
+   },
+   {
+    "url": "https://openhousechicago.org/sites/rectL2lqB36JCJKp9",
+    "title": "Augustana Lutheran Church, Open House Chicago"
+   },
+   {
+    "url": "https://www.oca.org/parishes/OCA-MW-HYPOCX",
+    "title": "St. Makarios Mission, Orthodox Church in America"
+   },
+   {
+    "url": "https://ddh.uchicago.edu/about/building-chapel-library/",
+    "title": "Building, Chapel, and Library, Disciples Divinity House"
+   },
+   {
+    "url": "https://www.uchicagohillel.org/",
+    "title": "UChicago Hillel"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/patients-visitors/visitor-information/spiritual-care",
+    "title": "Spiritual Care, UChicago Medicine"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/comer/patients-and-visitors/visitor-information/spiritual-care",
+    "title": "Spiritual Care, Comer Children's Hospital"
+   },
+   {
+    "url": "https://thevc.org/",
+    "title": "Vineyard Church of Hyde Park"
+   },
+   {
+    "url": "https://hpkumc.org/",
+    "title": "Hyde Park Korean United Methodist Church"
+   },
+   {
+    "url": "https://intervarsity.uchicago.edu/churches.html",
+    "title": "Find a Church, InterVarsity at UChicago"
+   },
+   {
+    "url": "https://www.chicagocatholic.com/chicagoland/-/article/2021/07/07/historic-bronzeville-churches-mark-inaugural-mass-as-new-pari-1",
+    "title": "Historic Bronzeville churches mark inaugural Mass as new parish, Chicago Catholic"
+   },
+   {
+    "url": "https://crownschool.uchicago.edu/student-life/advocates-forum/freedom-earth-ethnographic-study-hyde-parks-university-church",
+    "title": "Study of University Church, Crown Family School"
+   },
+   {
+    "url": "https://www.claretcenter.org/",
+    "title": "Claret Center"
+   },
+   {
+    "url": "https://www.crcna.org/churches/2705",
+    "title": "Hyde Park CRC, Christian Reformed Church"
+   },
+   {
+    "url": "https://spirit.uchicago.edu/community/religious-spiritual-groups/christian/",
+    "title": "Christian groups, UChicago Spiritual Life"
+   },
+   {
+    "url": "https://www.christchicago.org/?p=25",
+    "title": "Christ Church Chicago"
+   },
+   {
+    "url": "https://fbcchicago.org/",
+    "title": "First Baptist Church of Chicago"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Rockefeller Chapel",
+    "tier": 10,
+    "aliases": [
+     "rockefeller",
+     "rockefeller memorial chapel",
+     "rocky chapel",
+     "rock chapel",
+     "rockefeller church",
+     "rockefellar chapel",
+     "the rock"
+    ],
+    "src": [
+     0,
+     7,
+     12
+    ],
+    "note": "72 bells, and by covenant the tallest building on campus."
+   },
+   {
+    "a": "Bond Chapel",
+    "tier": 10,
+    "aliases": [
+     "bond",
+     "joseph bond chapel",
+     "joseph bond",
+     "div school chapel",
+     "divinity school chapel",
+     "swift hall chapel"
+    ],
+    "src": [
+     0,
+     7,
+     11
+    ],
+    "note": "Under renovation. Open 3:30 to 5 on weekdays when the University is in session."
+   },
+   {
+    "a": "Hillel",
+    "tier": 30,
+    "aliases": [
+     "newberger hillel",
+     "newberger hillel center",
+     "uchicago hillel",
+     "hillel house",
+     "hillel center",
+     "the hillel",
+     "newberger"
+    ],
+    "src": [
+     0,
+     21
+    ],
+    "note": "At 5715 South Woodlawn."
+   },
+   {
+    "a": "Calvert House",
+    "tier": 30,
+    "aliases": [
+     "calvert",
+     "catholic center",
+     "calvert catholic center",
+     "uchicago catholic center",
+     "newman center",
+     "calvert house catholic center"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chabad",
+    "tier": 30,
+    "aliases": [
+     "rohr chabad",
+     "rohr chabad center",
+     "chabad house",
+     "uchicago chabad",
+     "chabad of hyde park",
+     "chabad hyde park",
+     "habad"
+    ],
+    "src": [
+     0,
+     9,
+     21
+    ],
+    "note": "The IRS has it at 5700 South Woodlawn. Hillel is at 5715."
+   },
+   {
+    "a": "Hyde Park Union Church",
+    "tier": 30,
+    "aliases": [
+     "hyde park union",
+     "union church",
+     "hpuc",
+     "hp union church",
+     "hyde park baptist church",
+     "hyde park baptist"
+    ],
+    "src": [
+     0,
+     7,
+     17
+    ],
+    "note": "It was Hyde Park Baptist. William Rainey Harper joined."
+   },
+   {
+    "a": "St. Thomas the Apostle",
+    "tier": 30,
+    "aliases": [
+     "st thomas",
+     "saint thomas",
+     "st thomas church",
+     "st thomas the apostle church",
+     "saint thomas the apostle",
+     "st thomas the apostle catholic church",
+     "st thomas apostle",
+     "st toms",
+     "saint thomas the apostle catholic church"
+    ],
+    "src": [
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "a": "University Church",
+    "tier": 60,
+    "aliases": [
+     "university church chicago",
+     "university church disciples of christ",
+     "university church of christ",
+     "sanctuary cafe",
+     "u church",
+     "university disciples of christ"
+    ],
+    "src": [
+     0,
+     7,
+     28
+    ],
+    "note": "Behind the red doors is also the Sanctuary Café."
+   },
+   {
+    "a": "Augustana Lutheran Church",
+    "tier": 60,
+    "aliases": [
+     "augustana",
+     "augustana lutheran",
+     "augustana church",
+     "lutheran church",
+     "augustana lutheran church of hyde park",
+     "agustana",
+     "lutheran campus ministry"
+    ],
+    "src": [
+     0,
+     7,
+     18
+    ],
+    "note": "Architect Edward Dart wanted it to remind you of a monastery."
+   },
+   {
+    "a": "First Unitarian Church",
+    "tier": 60,
+    "aliases": [
+     "first unitarian",
+     "unitarian church",
+     "unitarian",
+     "first unitarian church of chicago",
+     "first unitarian society",
+     "uu church",
+     "unitarian universalist",
+     "unitarian universalist church"
+    ],
+    "src": [
+     0,
+     7,
+     16
+    ],
+    "note": "The Chicago Children's Choir started here in 1956."
+   },
+   {
+    "a": "KAM Isaiah Israel",
+    "tier": 60,
+    "aliases": [
+     "kam",
+     "kamii",
+     "kam temple",
+     "kam isaiah israel congregation",
+     "kam isaiah israel temple",
+     "kam synagogue",
+     "isaiah israel",
+     "kehilath anshe maariv"
+    ],
+    "src": [
+     0,
+     6,
+     13
+    ],
+    "note": "The thing that looks like a minaret is the chimney."
+   },
+   {
+    "a": "Congregation Rodfei Zedek",
+    "tier": 60,
+    "aliases": [
+     "rodfei zedek",
+     "rodfei",
+     "rodfei tzedek",
+     "congregation rodfei",
+     "rodfe zedek",
+     "rodfei zedek synagogue"
+    ],
+    "src": [
+     0,
+     7,
+     4
+    ]
+   },
+   {
+    "a": "Brent House",
+    "tier": 60,
+    "aliases": [
+     "brent",
+     "episcopal center",
+     "brent house episcopal center",
+     "bishop brent",
+     "bishop brent house",
+     "bishop brent episcopal center",
+     "episcopal campus ministry",
+     "canterbury club"
+    ],
+    "src": [
+     0,
+     7,
+     31
+    ],
+    "note": "Sunday Eucharist at 5:30, then a vegetarian home cooked meal."
+   },
+   {
+    "a": "57th Street Meeting of Friends",
+    "tier": 60,
+    "aliases": [
+     "quaker house",
+     "quakers",
+     "quaker",
+     "quaker meeting",
+     "quaker meeting house",
+     "friends meeting",
+     "57th street meeting",
+     "57th street friends",
+     "meeting of friends",
+     "society of friends",
+     "quaker church"
+    ],
+    "src": [
+     0,
+     7,
+     4
+    ]
+   },
+   {
+    "a": "Apostolic Church of God",
+    "tier": 60,
+    "aliases": [
+     "apostolic",
+     "apostolic church",
+     "acog",
+     "apostolic church of god woodlawn"
+    ],
+    "src": [
+     0,
+     8,
+     5
+    ],
+    "note": "The sanctuary has 3,000 seats."
+   },
+   {
+    "a": "Shrine of Christ the King",
+    "tier": 60,
+    "aliases": [
+     "christ the king",
+     "shrine",
+     "christ the king shrine",
+     "institute of christ the king",
+     "institute of christ the king sovereign priest",
+     "st gelasius",
+     "saint gelasius",
+     "latin mass church",
+     "shrine of christ the king sovereign priest",
+     "save the shrine",
+     "st clara"
+    ],
+    "src": [
+     0,
+     8,
+     14
+    ],
+    "note": "Slated for demolition after closing in 2002. A city landmark by 2004."
+   },
+   {
+    "a": "First Presbyterian Church",
+    "tier": 60,
+    "aliases": [
+     "first presbyterian",
+     "first presbyterian church of chicago",
+     "first pres",
+     "presbyterian church",
+     "1st presbyterian",
+     "first presbyterian chicago"
+    ],
+    "src": [
+     0,
+     8,
+     15
+    ],
+    "note": "Founded in 1833, two months before Chicago was a town."
+   },
+   {
+    "a": "Vineyard Church of Hyde Park",
+    "tier": 60,
+    "aliases": [
+     "vineyard",
+     "vineyard church",
+     "hyde park vineyard",
+     "the vineyard",
+     "hyde park vineyard church"
+    ],
+    "src": [
+     0,
+     24
+    ]
+   },
+   {
+    "a": "Christ Church Chicago",
+    "tier": 60,
+    "aliases": [
+     "christ church",
+     "christ church woodlawn",
+     "holy trinity",
+     "holy trinity church",
+     "holy trinity church hyde park",
+     "htc",
+     "holy trinity hyde park",
+     "christ church chicago woodlawn"
+    ],
+    "src": [
+     0,
+     2,
+     8,
+     32
+    ]
+   },
+   {
+    "a": "Church of Jesus Christ of Latter-day Saints",
+    "tier": 60,
+    "aliases": [
+     "mormon church",
+     "mormon",
+     "mormons",
+     "lds",
+     "lds church",
+     "latter day saints",
+     "mormon chapel",
+     "mormon temple",
+     "hyde park chapel",
+     "church of latter day saints",
+     "hyde park ward"
+    ],
+    "src": [
+     0,
+     7,
+     4
+    ]
+   },
+   {
+    "a": "Masjid al-Faatir",
+    "tier": 60,
+    "aliases": [
+     "masjid al fatir",
+     "al faatir",
+     "al fatir",
+     "mosque",
+     "masjid",
+     "masjid al faatir mosque",
+     "kenwood mosque",
+     "47th street mosque",
+     "masjid faatir"
+    ],
+    "src": [
+     0,
+     6,
+     5
+    ],
+    "note": "At 1200 East 47th Street."
+   },
+   {
+    "a": "Regenstein prayer room",
+    "tier": 60,
+    "aliases": [
+     "reg prayer room",
+     "the reg",
+     "reg",
+     "regenstein",
+     "regenstein library",
+     "reg b level",
+     "reg b level prayer room",
+     "regenstein library prayer room",
+     "library prayer room",
+     "muslim prayer space"
+    ],
+    "src": [
+     3
+    ],
+    "note": "On the B Level. You need a UChicago ID to get in."
+   },
+   {
+    "a": "Ida Noyes prayer rooms",
+    "tier": 60,
+    "aliases": [
+     "ida noyes",
+     "ida noyes hall",
+     "ida noyes prayer room",
+     "ida",
+     "ida noyes basement",
+     "meditation room",
+     "ida noyes meditation room",
+     "muslim prayer room",
+     "hindu prayer room",
+     "spiritual life center",
+     "spiritual life",
+     "prayer room",
+     "interfaith center"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "St. Paul and the Redeemer",
+    "tier": 85,
+    "aliases": [
+     "st paul and the redeemer",
+     "st paul",
+     "st pauls",
+     "saint pauls",
+     "spr",
+     "st paul and redeemer",
+     "st paul and the redeemer episcopal church",
+     "episcopal church",
+     "saint paul and the redeemer",
+     "redeemer",
+     "st pauls episcopal"
+    ],
+    "src": [
+     0,
+     6,
+     4
+    ]
+   },
+   {
+    "a": "United Church of Hyde Park",
+    "tier": 85,
+    "aliases": [
+     "united church",
+     "uchp",
+     "united church hyde park",
+     "united hyde park church"
+    ],
+    "src": [
+     0,
+     7,
+     4
+    ]
+   },
+   {
+    "a": "Kenwood United Church of Christ",
+    "tier": 85,
+    "aliases": [
+     "kenwood ucc",
+     "kenwood united",
+     "kenwood church",
+     "kenwood united church",
+     "kenwood evangelical church",
+     "kenwood evangelical"
+    ],
+    "src": [
+     0,
+     6,
+     4
+    ]
+   },
+   {
+    "a": "First Baptist Church of Chicago",
+    "tier": 85,
+    "aliases": [
+     "first baptist",
+     "first baptist church",
+     "first baptist chicago",
+     "1st baptist",
+     "1st baptist church"
+    ],
+    "src": [
+     6,
+     9,
+     33
+    ]
+   },
+   {
+    "a": "Hyde Park Seventh-day Adventist Church",
+    "tier": 85,
+    "aliases": [
+     "seventh day adventist",
+     "seventh day adventist church",
+     "adventist church",
+     "sda",
+     "sda church",
+     "hyde park sda",
+     "7th day adventist",
+     "hyde park adventist",
+     "seventh day adventist church of hyde park"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Hyde Park in name. It is on Drexel Boulevard in North Kenwood."
+   },
+   {
+    "a": "St. Ambrose",
+    "tier": 85,
+    "aliases": [
+     "saint ambrose",
+     "st ambrose church",
+     "st ambrose catholic church",
+     "saint ambrose church",
+     "our lady of africa"
+    ],
+    "src": [
+     6,
+     9,
+     27
+    ],
+    "note": "In 2021 it merged with four other parishes into Our Lady of Africa."
+   },
+   {
+    "a": "St. Makarios Orthodox Mission",
+    "tier": 85,
+    "aliases": [
+     "st makarios",
+     "saint makarios",
+     "makarios",
+     "orthodox church",
+     "orthodox mission",
+     "st makarios the great",
+     "st makarios mission",
+     "st macarios",
+     "st makarios orthodox church"
+    ],
+    "src": [
+     0,
+     7,
+     19
+    ],
+    "note": "Services are in the upper room of the United Church of Hyde Park."
+   },
+   {
+    "a": "Hyde Park Korean United Methodist Church",
+    "tier": 85,
+    "aliases": [
+     "korean church",
+     "korean methodist church",
+     "korean united methodist church",
+     "hyde park korean church",
+     "hpkumc",
+     "hyde park korean methodist",
+     "methodist church"
+    ],
+    "src": [
+     0,
+     25
+    ],
+    "note": "Third floor of Hyde Park Union Church."
+   },
+   {
+    "a": "Living Hope Church",
+    "tier": 85,
+    "aliases": [
+     "living hope",
+     "living hope church chicago",
+     "living hope woodlawn",
+     "living hope presbyterian"
+    ],
+    "src": [
+     0,
+     8,
+     26
+    ]
+   },
+   {
+    "a": "Catholic Theological Union",
+    "tier": 85,
+    "aliases": [
+     "ctu",
+     "catholic theological",
+     "catholic theological union chapel",
+     "ctu chapel",
+     "catholic seminary"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "a": "Chicago Theological Seminary",
+    "tier": 85,
+    "aliases": [
+     "cts",
+     "chicago theological",
+     "cts chapel",
+     "theological seminary",
+     "chicago theological seminary chapel"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Lutheran School of Theology",
+    "tier": 85,
+    "aliases": [
+     "lstc",
+     "lutheran school of theology at chicago",
+     "lutheran seminary",
+     "lutheran school",
+     "lstc chapel",
+     "lutheran school of theology chapel"
+    ],
+    "src": [
+     0,
+     4,
+     9
+    ],
+    "note": "The IRS has it on the fourth floor of 5416 South Cornell. McCormick is on five."
+   },
+   {
+    "a": "McCormick Theological Seminary",
+    "tier": 85,
+    "aliases": [
+     "mccormick",
+     "mccormick seminary",
+     "mccormick chapel",
+     "presbyterian seminary",
+     "mccormick theological",
+     "mccormack seminary"
+    ],
+    "src": [
+     0,
+     1,
+     9
+    ]
+   },
+   {
+    "a": "Chapel of the Holy Grail",
+    "tier": 85,
+    "aliases": [
+     "holy grail chapel",
+     "holy grail",
+     "disciples divinity house",
+     "disciples house",
+     "ddh",
+     "disciples divinity house chapel",
+     "disciples",
+     "holy grail church"
+    ],
+    "src": [
+     1,
+     20
+    ],
+    "note": "Inside Disciples Divinity House. The stained glass tells the grail legend."
+   },
+   {
+    "a": "Comer Children's Hospital chapel",
+    "tier": 85,
+    "aliases": [
+     "comer chapel",
+     "piccolo chapel",
+     "comer",
+     "comer hospital chapel",
+     "comer childrens hospital",
+     "childrens hospital chapel",
+     "comer hospital"
+    ],
+    "src": [
+     0,
+     23
+    ],
+    "note": "It is called the Piccolo Chapel, and it never closes."
+   },
+   {
+    "a": "Mitchell Hospital chapel",
+    "tier": 85,
+    "aliases": [
+     "mitchell chapel",
+     "hospital chapel",
+     "mitchell",
+     "mitchell hospital",
+     "uchicago hospital chapel",
+     "bernard mitchell hospital chapel",
+     "chapel bernard a mitchell hospital",
+     "uchicago medicine chapel",
+     "med center chapel"
+    ],
+    "src": [
+     0,
+     22
+    ],
+    "note": "Catholic Mass on Wednesdays at 11:30."
+   },
+   {
+    "a": "Center for Care and Discovery chapel",
+    "tier": 100,
+    "aliases": [
+     "ccd chapel",
+     "center for care and discovery",
+     "ccd",
+     "care and discovery chapel",
+     "chapel center for care and discovery",
+     "seventh floor chapel"
+    ],
+    "src": [
+     0,
+     22
+    ]
+   },
+   {
+    "a": "Ellis Avenue Church",
+    "tier": 100,
+    "aliases": [
+     "ellis church",
+     "ellis avenue",
+     "ellis ave church",
+     "ellis ave"
+    ],
+    "src": [
+     0,
+     4,
+     10
+    ]
+   },
+   {
+    "a": "Cornerstone Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "cornerstone",
+     "cornerstone baptist",
+     "cornerstone church",
+     "cornerstone independent baptist",
+     "cornerstone independent baptist church"
+    ],
+    "src": [
+     0,
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Hyde Park Christian Reformed Church",
+    "tier": 100,
+    "aliases": [
+     "hyde park crc",
+     "crc",
+     "christian reformed church",
+     "christian reformed",
+     "hyde park reformed church",
+     "reformed church"
+    ],
+    "src": [
+     7,
+     30,
+     9
+    ]
+   },
+   {
+    "a": "Hyde Park Alliance Church",
+    "tier": 100,
+    "aliases": [
+     "alliance church",
+     "hyde park alliance",
+     "christian and missionary alliance",
+     "hyde park alliance church of the christian and missionary alliance"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Hyde Park Muslim Family Circle",
+    "tier": 100,
+    "aliases": [
+     "muslim family circle",
+     "hpmfc",
+     "hyde park muslim family",
+     "hyde park family circle"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Shambhala Meditation Hyde Park",
+    "tier": 100,
+    "aliases": [
+     "shambhala",
+     "shambala",
+     "shambhala meditation",
+     "shambhala hyde park",
+     "shambhala center",
+     "shambhala meditation center"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Urban Village Church",
+    "tier": 100,
+    "aliases": [
+     "urban village",
+     "urban village church hyde park",
+     "uvc",
+     "urban village hyde park",
+     "urban village church hyde park woodlawn"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Claret Center",
+    "tier": 100,
+    "aliases": [
+     "claret",
+     "the claret center",
+     "claret house",
+     "claretian center"
+    ],
+    "src": [
+     0,
+     29
+    ]
+   },
+   {
+    "a": "Sirat Chicago",
+    "tier": 100,
+    "aliases": [
+     "sirat",
+     "siraat",
+     "sirat chicago mosque",
+     "siraat chicago"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Jewish Enrichment Center",
+    "tier": 100,
+    "aliases": [
+     "jec",
+     "jewish enrichment",
+     "the jewish enrichment center",
+     "jewish enrichment centre"
+    ],
+    "src": [
+     9
+    ],
+    "note": "The IRS lists it at the same address as Rodfei Zedek."
+   },
+   {
+    "a": "Eighth Church of Christ, Scientist",
+    "tier": 100,
+    "aliases": [
+     "eighth church",
+     "8th church of christ scientist",
+     "christian science",
+     "christian science church",
+     "church of christ scientist",
+     "8th church",
+     "christian scientists",
+     "christian science society"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "University Bible Fellowship",
+    "tier": 100,
+    "aliases": [
+     "ubf",
+     "university bible",
+     "bible fellowship",
+     "living word community church",
+     "living word church",
+     "university bible fellowship church"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "International Creative Ministries",
+    "tier": 100,
+    "aliases": [
+     "creative ministries",
+     "icm",
+     "international creative",
+     "international creative ministry"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Beloved Community Covenant Church",
+    "tier": 100,
+    "aliases": [
+     "beloved community",
+     "beloved community church",
+     "beloved covenant church",
+     "beloved community covenant"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Pleasant Gift Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "pleasant gift",
+     "pleasant gift baptist church",
+     "pleasant gift mb church",
+     "pleasant gift church"
+    ],
+    "src": [
+     6,
+     10
+    ]
+   },
+   {
+    "a": "Church of God on Drexel",
+    "tier": 100,
+    "aliases": [
+     "church of god",
+     "drexel church of god",
+     "church of god drexel",
+     "drexel church",
+     "church of god chicago"
+    ],
+    "src": [
+     6,
+     9
+    ]
+   },
+   {
+    "a": "Carter Paradise Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "carter paradise",
+     "carter paradise baptist church",
+     "carter paradise church",
+     "carter paradise mb church"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Citylight International Assembly",
+    "tier": 100,
+    "aliases": [
+     "citylight",
+     "city light",
+     "citylight church",
+     "city light church",
+     "the citylight international assembly"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "First Mount Calvary Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "first mount calvary",
+     "mount calvary",
+     "mt calvary",
+     "first mt calvary",
+     "mount calvary baptist church",
+     "first mount calvary baptist church",
+     "1st mount calvary"
+    ],
+    "src": [
+     5,
+     9
+    ],
+    "note": "The University's walking tour calls it small and friendly."
+   },
+   {
+    "a": "Christian Temple Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "christian temple",
+     "christian temple church",
+     "christian temple baptist"
+    ],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Cosmopolitan Church of Prayer",
+    "tier": 100,
+    "aliases": [
+     "cosmopolitan church",
+     "cosmopolitan",
+     "cosmo",
+     "cosmopolitan prayer church"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Langley Avenue Church of God",
+    "tier": 100,
+    "aliases": [
+     "langley church",
+     "langley church of god",
+     "langley avenue church",
+     "langley ave church of god"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Living Testimony Ministry",
+    "tier": 100,
+    "aliases": [
+     "living testimony",
+     "living testimony church",
+     "living testimony ministries",
+     "living testament ministry"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "South Side Gospel Church",
+    "tier": 100,
+    "aliases": [
+     "south side gospel",
+     "southside gospel church",
+     "southside gospel",
+     "gospel church"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Vineyard Spiritual Temple",
+    "tier": 100,
+    "aliases": [
+     "spiritual temple",
+     "vineyard temple",
+     "vineyard spiritual",
+     "vineyard spiritual church"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Not the Vineyard Church. This one is on 67th Street."
+   },
+   {
+    "a": "Woodlawn AME Church",
+    "tier": 100,
+    "aliases": [
+     "woodlawn african methodist episcopal church",
+     "woodlawn ame",
+     "ame church",
+     "ame",
+     "african methodist episcopal church",
+     "african methodist episcopal"
+    ],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Woodlawn Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "woodlawn baptist",
+     "woodlawn church",
+     "woodlawn baptist church chicago",
+     "baptist church woodlawn"
+    ],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Family of Faith",
+    "tier": 100,
+    "aliases": [
+     "family of faith church",
+     "family of faith evangelist temple",
+     "family of faith church of god in christ",
+     "family of faith cogic"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Concord Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "concord",
+     "concord baptist church",
+     "concord baptist",
+     "concord mb church",
+     "concord church"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "Christway Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "christway",
+     "christ way baptist church",
+     "christway baptist church",
+     "christ way",
+     "christway church"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Original Mount Pleasant Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "mount pleasant",
+     "mt pleasant",
+     "original mount pleasant",
+     "mount pleasant baptist church",
+     "mt pleasant baptist church",
+     "original mt pleasant baptist church"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Vernon Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "vernon baptist",
+     "vernon church",
+     "vernon",
+     "vernon baptist chicago"
+    ],
+    "src": [
+     10
+    ],
+    "note": "It is on Champlain, not Vernon."
+   },
+   {
+    "a": "St. Philip Lutheran Church",
+    "tier": 100,
+    "aliases": [
+     "st philip",
+     "st philips",
+     "saint philip",
+     "saint philips",
+     "st philips lutheran church",
+     "st phillip lutheran",
+     "saint philip lutheran church"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "New Beginnings Church",
+    "tier": 100,
+    "aliases": [
+     "new beginnings",
+     "new beginnings church of chicago",
+     "new beginning church"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "Greater Faith Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "greater faith",
+     "greater faith mb church",
+     "greater faith baptist church",
+     "greater faith church"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "First House of Prayer",
+    "tier": 100,
+    "aliases": [
+     "house of prayer",
+     "first house of prayer church",
+     "1st house of prayer",
+     "house of prayer church"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "New Paradise Missionary Baptist Church",
+    "tier": 100,
+    "aliases": [
+     "new paradise",
+     "new paradise baptist church",
+     "new paradise church",
+     "new paradise mb church"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Church of Ephesus",
+    "tier": 100,
+    "aliases": [
+     "ephesus",
+     "ephesus church",
+     "church of ephesis",
+     "church of ephesians"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Lamb of God Christian Church",
+    "tier": 100,
+    "aliases": [
+     "lamb of god",
+     "lamb of god church",
+     "lamb of god christian",
+     "the lamb of god"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Church of God Prayer Tower",
+    "tier": 100,
+    "aliases": [
+     "prayer tower",
+     "prayer tower church",
+     "church of god tower",
+     "prayer tower church of god"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Mountain of Fire and Miracles Ministries",
+    "tier": 100,
+    "aliases": [
+     "mountain of fire",
+     "mountain of fire and miracles",
+     "mfm",
+     "fire and miracles",
+     "mountain of fire church"
+    ],
+    "src": [
+     9
+    ],
+    "note": "At 6259 South Cottage Grove."
+   },
+   {
+    "a": "Temple of Divine Science",
+    "tier": 100,
+    "aliases": [
+     "divine science",
+     "divine science temple",
+     "divine science church",
+     "temple of science"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Peace and Goodwill Christian Mission",
+    "tier": 100,
+    "aliases": [
+     "peace and goodwill",
+     "peace and goodwill mission",
+     "peace and good will",
+     "goodwill mission"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "St. Peter Word Church",
+    "tier": 100,
+    "aliases": [
+     "st peter",
+     "saint peter",
+     "st peters",
+     "st peter church",
+     "saint peters",
+     "st peter word"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "God's Word to the Nations",
+    "tier": 100,
+    "aliases": [
+     "gods word to the nations bible training center",
+     "gods word",
+     "word to the nations",
+     "gods word bible center"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "God's Divine Order Ministries",
+    "tier": 100,
+    "aliases": [
+     "gods divine order",
+     "divine order",
+     "divine order ministries",
+     "divine order church"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Dominion at Woodlawn",
+    "tier": 100,
+    "aliases": [
+     "dominion",
+     "dominion woodlawn",
+     "dominion church",
+     "dominion at woodlawn chicago"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Outreach Ministries of God's Kingdom",
+    "tier": 100,
+    "aliases": [
+     "outreach ministries",
+     "outreach ministries of god",
+     "outreach ministries of gods kingdom international",
+     "gods kingdom outreach"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Prayer Center Rescue Mission",
+    "tier": 100,
+    "aliases": [
+     "prayer center",
+     "rescue mission",
+     "prayer center cogic",
+     "prayer center rescue mission cogic"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Parkway Gardens Christian Church",
+    "tier": 100,
+    "aliases": [
+     "parkway gardens",
+     "parkway gardens church",
+     "parkway christian church",
+     "parkway gardens disciples of christ"
+    ],
+    "src": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-jackson-park-things",
+  "category": "hydepark",
+  "prompt": "Name a place, sport or sight in Jackson Park.",
+  "hint": "Obama Center counts. Animals and streets do not.",
+  "rule": "A facility, sport or outdoor activity, named feature, building, bridge, artwork or garden in Jackson Park (56th to 67th Street, lakefront, museum and Obama Presidential Center included) that the Park District, the Obama Foundation, the park's advisory council, Wikipedia, OpenStreetMap or another cited page places there now. Rooms and exhibits inside the museum or the Obama Center count as the building itself unless listed separately. Reject animals, streets, bus stops, features demolished since the 1893 fair, and anything on the Midway or Promontory Point.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/jackson-andrew-park",
+    "title": "Jackson (Andrew) Park (Chicago Park District)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jackson_Park_(Chicago)",
+    "title": "Jackson Park (Chicago), Wikipedia"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/63rd-street-beach",
+    "title": "63rd Street Beach (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/57th-street-beach",
+    "title": "57th Street Beach (Chicago Park District)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/outdoor-spaces-activities/",
+    "title": "Outdoor spaces (Obama Foundation)"
+   },
+   {
+    "url": "https://www.obama.org/visit/campus/home-court/",
+    "title": "Home Court (Obama Foundation)"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/news/11-things-you-can-do-at-the-obama-presidential-center-without-a-ticket-071726",
+    "title": "11 things to do at the Obama Presidential Center without a ticket (Time Out)"
+   },
+   {
+    "url": "https://www.jacksonparkadvisorycouncil.org/about-the-park/history/",
+    "title": "History and timeline (Jackson Park Advisory Council)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/about-us/news/golden-lady-shining-again-jackson-parks-statue-republic-rededicated-following-1",
+    "title": "Statue of the Republic rededicated (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/about-us/news/cherry-blossoms-have-arrived-experience-stunning-pink-and-white-blooms-jackson-park",
+    "title": "Cherry blossoms in Jackson Park (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/osaka-garden",
+    "title": "Osaka Garden (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/jackson-fishing-area",
+    "title": "Jackson Fishing Area (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/jackson-park-golf-course-18-hole",
+    "title": "Jackson Park Golf Course (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/jackson-park-63rd-st-beach-dunes",
+    "title": "63rd St. Beach Dunes (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/sky-landing-artwork",
+    "title": "Sky Landing (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/fishing-eagle-artwork",
+    "title": "Fishing Eagle (Chicago Park District)"
+   },
+   {
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/57th-street-underpass-mural-artwork",
+    "title": "57th Street Underpass Mural (Chicago Park District)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jackson_Bark",
+    "title": "Jackson Bark, Wikipedia"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20170707/hyde-park/jackson-park-lawn-bowling-club-free-bowling",
+    "title": "Jackson Park lawn bowling club (DNAinfo)"
+   },
+   {
+    "url": "https://www.landmarks.org/preservation-programs/richard-h-driehaus-foundation-preservation-awards/2005-award-recipients/public-works-project/",
+    "title": "Animal Bridge award (Landmarks Illinois)"
+   },
+   {
+    "url": "https://www.choosechicago.com/blog/tours-attractions/spend-a-day-at-and-around-the-obama-presidential-center-itineraries-for-families-culture-lovers-and-more/",
+    "title": "A day around the Obama Presidential Center (Choose Chicago)"
+   },
+   {
+    "url": "https://www.choosechicago.com/listing/jackson-park",
+    "title": "Jackson Park (Choose Chicago)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/4345327378",
+    "title": "Flock (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/7855493481",
+    "title": "Mother Peace (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/4345812256",
+    "title": "Frederick Douglass Commemorative Marker (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/12760570121",
+    "title": "Purple Martins Nesting Area (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/relation/19693523",
+    "title": "Iowa Building (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/24925442",
+    "title": "Jackson Harbor Station (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/211213313",
+    "title": "Southern Shore Yacht Club (OpenStreetMap)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/1069470488",
+    "title": "Stephen's Bridge (OpenStreetMap)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Golf course",
+    "tier": 10,
+    "aliases": [
+     "golf",
+     "golfing",
+     "jackson park golf course",
+     "18 hole golf course",
+     "golf club",
+     "jackson park golf",
+     "play golf",
+     "putting green",
+     "golf clubhouse",
+     "putt"
+    ],
+    "src": [
+     0,
+     12
+    ],
+    "note": "Free until 1920, and named the world's busiest course in 1925."
+   },
+   {
+    "a": "Griffin Museum of Science and Industry",
+    "tier": 10,
+    "aliases": [
+     "msi",
+     "museum",
+     "museum of science and industry",
+     "science museum",
+     "griffin msi",
+     "museum of science",
+     "u 505",
+     "submarine",
+     "science and industry",
+     "gmsi",
+     "palace of fine arts",
+     "museums",
+     "coal mine"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The building is the 1893 fair's Fine Arts Palace."
+   },
+   {
+    "a": "Obama Presidential Center",
+    "tier": 10,
+    "aliases": [
+     "obama center",
+     "obama",
+     "obama library",
+     "opc",
+     "obama museum",
+     "obama presidential library",
+     "presidential center",
+     "obama tower",
+     "obamalisk",
+     "obama campus",
+     "forum",
+     "obama playground",
+     "museum tower",
+     "sky room",
+     "barack obama presidential center",
+     "the obama center",
+     "oval office",
+     "obama foundation"
+    ],
+    "src": [
+     1,
+     6
+    ]
+   },
+   {
+    "a": "Japanese garden",
+    "tier": 10,
+    "aliases": [
+     "osaka",
+     "phoenix",
+     "osaka garden",
+     "garden of the phoenix",
+     "phoenix garden",
+     "japanese gardens",
+     "garden",
+     "gardens",
+     "zen garden",
+     "japan garden",
+     "osaka japanese garden",
+     "tea house"
+    ],
+    "src": [
+     10,
+     0,
+     1
+    ],
+    "note": "Never more than 50 guests at a time, and no photography."
+   },
+   {
+    "a": "Beach",
+    "tier": 30,
+    "aliases": [
+     "beaches",
+     "the beach",
+     "sand",
+     "go to the beach",
+     "lakefront",
+     "shore",
+     "sunbathing",
+     "tanning",
+     "sandy beach"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "57th Street Beach",
+    "tier": 30,
+    "aliases": [
+     "57th st beach",
+     "57th beach",
+     "57 beach",
+     "57th street",
+     "57th",
+     "boardwalk",
+     "beach walk"
+    ],
+    "src": [
+     3,
+     0
+    ]
+   },
+   {
+    "a": "63rd Street Beach",
+    "tier": 30,
+    "aliases": [
+     "63rd st beach",
+     "63rd beach",
+     "63 beach",
+     "63rd street",
+     "63rd"
+    ],
+    "src": [
+     2,
+     0
+    ],
+    "note": "The beach house has rooms you can rent."
+   },
+   {
+    "a": "67th Street Beach",
+    "tier": 100,
+    "aliases": [
+     "67th st beach",
+     "67th beach",
+     "67 beach",
+     "67th street",
+     "rocky beach"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Swimming",
+    "tier": 30,
+    "aliases": [
+     "swim",
+     "lake swimming",
+     "open water swimming",
+     "distance swimming",
+     "swimming area",
+     "wading",
+     "go swimming"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Permitted from 11 to 7 in beach season, while lifeguards are on duty."
+   },
+   {
+    "a": "Cherry blossoms",
+    "tier": 30,
+    "aliases": [
+     "cherry trees",
+     "cherry blossom",
+     "cherry blossom trees",
+     "sakura",
+     "cherry tree",
+     "blossoms",
+     "cherry blossom grove",
+     "cherries"
+    ],
+    "src": [
+     9,
+     0
+    ],
+    "note": "The Park District tracks the bloom in numbered stages."
+   },
+   {
+    "a": "Wooded Island",
+    "tier": 30,
+    "aliases": [
+     "woods",
+     "wooded isle",
+     "the island",
+     "island",
+     "paul douglas nature sanctuary",
+     "nature sanctuary",
+     "forest",
+     "woodland",
+     "trees",
+     "tree",
+     "natural area",
+     "natural areas",
+     "nature"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lagoon",
+    "tier": 30,
+    "aliases": [
+     "lagoons",
+     "east lagoon",
+     "west lagoon",
+     "jackson park lagoon",
+     "the lagoon",
+     "lake lagoon",
+     "lagoon walk"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Lake Michigan",
+    "tier": 30,
+    "aliases": [
+     "lake",
+     "the lake",
+     "lake view",
+     "michigan",
+     "great lake",
+     "lake michigan shore"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Statue of the Republic",
+    "tier": 30,
+    "aliases": [
+     "golden lady",
+     "statue",
+     "statues",
+     "statue of republic",
+     "world's fair statue",
+     "gold statue",
+     "the republic",
+     "golden statue",
+     "gold lady",
+     "golden woman",
+     "big gold lady",
+     "lady of the republic",
+     "monument",
+     "republic statue"
+    ],
+    "src": [
+     8,
+     0
+    ],
+    "note": "The 1893 original stood 65 feet tall. This one is 24."
+   },
+   {
+    "a": "Lakefront Trail",
+    "tier": 30,
+    "aliases": [
+     "lakefront path",
+     "trail",
+     "lakeshore trail",
+     "bike path",
+     "bike trail",
+     "lake shore trail",
+     "lake trail",
+     "lft",
+     "trails",
+     "running trail",
+     "path",
+     "paths"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Tennis",
+    "tier": 30,
+    "aliases": [
+     "tennis courts",
+     "tennis court",
+     "play tennis",
+     "courts",
+     "tennis lessons",
+     "tenis"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Basketball",
+    "tier": 30,
+    "aliases": [
+     "basketball courts",
+     "basketball court",
+     "hoops",
+     "play basketball",
+     "bball",
+     "ball court"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Playground",
+    "tier": 30,
+    "aliases": [
+     "playgrounds",
+     "swings",
+     "slides",
+     "slide",
+     "jungle gym",
+     "play area",
+     "kids playground",
+     "swing set"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The Park District lists seven of them."
+   },
+   {
+    "a": "Harbor",
+    "tier": 30,
+    "aliases": [
+     "harbors",
+     "marina",
+     "boats",
+     "boating",
+     "sailing",
+     "sail",
+     "sailboats",
+     "yachts",
+     "harbour",
+     "boat harbor",
+     "docks",
+     "dock",
+     "jackson park harbor",
+     "yachting"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Biking",
+    "tier": 30,
+    "aliases": [
+     "bike",
+     "cycling",
+     "bike ride",
+     "ride a bike",
+     "bicycling",
+     "bike riding",
+     "biking trail",
+     "cycle"
+    ],
+    "src": [
+     4,
+     1
+    ]
+   },
+   {
+    "a": "Running",
+    "tier": 30,
+    "aliases": [
+     "run",
+     "jogging",
+     "jog",
+     "go for a run",
+     "runing",
+     "go running"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Walking",
+    "tier": 30,
+    "aliases": [
+     "walk",
+     "hiking",
+     "hike",
+     "stroll",
+     "nature walk",
+     "nature trail",
+     "nature trails",
+     "hiking trail",
+     "walking paths",
+     "walking trail",
+     "walking trails",
+     "go for a walk",
+     "walkways"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Picnic",
+    "tier": 30,
+    "aliases": [
+     "picnics",
+     "picnicking",
+     "picnic groves",
+     "picnic tables",
+     "picnic area",
+     "grilling",
+     "bbq",
+     "barbecue",
+     "grills",
+     "picnic grove",
+     "cookout",
+     "picnic table",
+     "grill"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Fishing",
+    "tier": 60,
+    "aliases": [
+     "fish",
+     "fishing area",
+     "go fishing",
+     "fishing pier",
+     "pier",
+     "angling"
+    ],
+    "src": [
+     11,
+     0,
+     1
+    ],
+    "note": "Allowed in the Columbia Basin, right behind the museum."
+   },
+   {
+    "a": "Birdwatching",
+    "tier": 60,
+    "aliases": [
+     "birding",
+     "birds",
+     "bird watching",
+     "bird sanctuary",
+     "birdwatch",
+     "bird trail",
+     "bird watch",
+     "watching birds"
+    ],
+    "src": [
+     13,
+     1,
+     20
+    ],
+    "note": "Over 300 species have been observed in the park."
+   },
+   {
+    "a": "Driving range",
+    "tier": 60,
+    "aliases": [
+     "golf driving range",
+     "the driving range",
+     "range",
+     "golf range",
+     "hit golf balls",
+     "drivng range"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Baseball",
+    "tier": 60,
+    "aliases": [
+     "baseball field",
+     "baseball fields",
+     "baseball diamond",
+     "softball",
+     "softball field",
+     "ball field",
+     "catch",
+     "tee ball"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Soccer",
+    "tier": 60,
+    "aliases": [
+     "soccer field",
+     "soccer fields",
+     "soccer pitch",
+     "futbol",
+     "play soccer",
+     "football soccer field",
+     "pickup soccer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Football",
+    "tier": 60,
+    "aliases": [
+     "football field",
+     "football fields",
+     "flag football",
+     "touch football",
+     "american football"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Multi-purpose fields",
+    "tier": 60,
+    "aliases": [
+     "fields",
+     "field",
+     "athletic fields",
+     "sports field",
+     "grass field",
+     "grass",
+     "lacrosse",
+     "rugby",
+     "turf",
+     "turf field",
+     "artificial turf",
+     "hayes field",
+     "playing fields",
+     "ultimate frisbee",
+     "frisbee",
+     "ultimate",
+     "multipurpose field",
+     "open field"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Volleyball",
+    "tier": 60,
+    "aliases": [
+     "volleyball court",
+     "volleyball courts",
+     "beach volleyball",
+     "sand volleyball",
+     "volley ball"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pickleball",
+    "tier": 60,
+    "aliases": [
+     "pickleball courts",
+     "pickleball court",
+     "pickle ball",
+     "pickle ball courts",
+     "play pickleball",
+     "pickelball"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Running track",
+    "tier": 60,
+    "aliases": [
+     "track",
+     "track and field",
+     "jackson track",
+     "running tracks",
+     "the track",
+     "run laps"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Gym",
+    "tier": 60,
+    "aliases": [
+     "gymnasium",
+     "indoor gym",
+     "gymnasiums",
+     "basketball gym",
+     "sports hall",
+     "indoor courts"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fitness center",
+    "tier": 60,
+    "aliases": [
+     "weight room",
+     "weights",
+     "weightlifting",
+     "work out",
+     "workout",
+     "exercise",
+     "fitness centre",
+     "fitness room",
+     "lifting",
+     "treadmill"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fieldhouse",
+    "tier": 60,
+    "aliases": [
+     "field house",
+     "jackson park fieldhouse",
+     "jackson fieldhouse",
+     "community center",
+     "rec center",
+     "park building",
+     "recreation center"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dog park",
+    "tier": 60,
+    "aliases": [
+     "jackson bark",
+     "dog run",
+     "dogs",
+     "dog",
+     "walk your dog",
+     "dog walking",
+     "walk the dog",
+     "dogpark",
+     "dog parks",
+     "walk a dog"
+    ],
+    "src": [
+     17,
+     1
+    ],
+    "note": "Jackson Bark was four tennis courts first."
+   },
+   {
+    "a": "Sledding",
+    "tier": 60,
+    "aliases": [
+     "sled hill",
+     "sledding hill",
+     "great lawn",
+     "sled",
+     "hill",
+     "obama hill",
+     "sleding",
+     "lawn",
+     "sledding on the great lawn"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Home Court",
+    "tier": 60,
+    "aliases": [
+     "obama home court",
+     "obama basketball court",
+     "obama gym",
+     "homecourt",
+     "main court",
+     "obama court",
+     "nba court"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "The Obama Center's basketball court is NBA regulation size."
+   },
+   {
+    "a": "Chicago Public Library branch",
+    "tier": 60,
+    "aliases": [
+     "library",
+     "public library",
+     "cpl",
+     "obama branch library",
+     "chicago public library",
+     "books",
+     "library branch",
+     "read a book",
+     "reading room"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Beach house",
+    "tier": 60,
+    "aliases": [
+     "63rd street beach house",
+     "63rd street bathing pavilion",
+     "bathing pavilion",
+     "beach pavilion",
+     "beachhouse",
+     "pavilion",
+     "57th street beach house",
+     "63rd street pavilion",
+     "bath house",
+     "showers"
+    ],
+    "src": [
+     2,
+     1,
+     3
+    ],
+    "note": "Finished in 1919 with hundreds of wooden changing booths."
+   },
+   {
+    "a": "Community garden",
+    "tier": 60,
+    "aliases": [
+     "vegetable garden",
+     "community gardens",
+     "jackson park community garden",
+     "vegetable gardens",
+     "gardening",
+     "veggie garden"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Restrooms",
+    "tier": 60,
+    "aliases": [
+     "bathroom",
+     "bathrooms",
+     "restroom",
+     "toilet",
+     "toilets",
+     "comfort station",
+     "ladies comfort station",
+     "porta potty"
+    ],
+    "src": [
+     2,
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Beach food stands",
+    "tier": 60,
+    "aliases": [
+     "concession stand",
+     "concessions",
+     "snack bar",
+     "food stand",
+     "food",
+     "snacks",
+     "belly up",
+     "tasty grill",
+     "food stands",
+     "beach food",
+     "hot dogs",
+     "ice cream",
+     "reggies",
+     "reggies on the beach"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Parking lots",
+    "tier": 60,
+    "aliases": [
+     "parking",
+     "parking lot",
+     "park your car",
+     "metered parking",
+     "car park",
+     "parking garage"
+    ],
+    "src": [
+     2,
+     0
+    ]
+   },
+   {
+    "a": "Bike rental",
+    "tier": 60,
+    "aliases": [
+     "divvy",
+     "divvy bikes",
+     "bike share",
+     "rent a bike",
+     "divvy station",
+     "bike rentals",
+     "divvy bike",
+     "rental bikes"
+    ],
+    "src": [
+     2,
+     20
+    ]
+   },
+   {
+    "a": "Benches",
+    "tier": 60,
+    "aliases": [
+     "bench",
+     "sit on a bench",
+     "sit",
+     "park bench",
+     "park benches",
+     "seating"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "La Rabida Children's Hospital",
+    "tier": 60,
+    "aliases": [
+     "la rabida",
+     "larabida",
+     "la rabida hospital",
+     "hospital",
+     "childrens hospital",
+     "children's hospital",
+     "la rabida childrens hospital"
+    ],
+    "src": [
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Bobolink Meadow",
+    "tier": 60,
+    "aliases": [
+     "bobolink",
+     "bobolink meadows",
+     "meadow",
+     "prairie",
+     "bobolink prairie",
+     "the meadow",
+     "nature preserve",
+     "wildflowers",
+     "bobolinks meadow"
+    ],
+    "src": [
+     0,
+     21
+    ]
+   },
+   {
+    "a": "Boat launch",
+    "tier": 85,
+    "aliases": [
+     "kayaking",
+     "kayak",
+     "canoeing",
+     "canoe",
+     "boat ramp",
+     "paddleboarding",
+     "kayaks",
+     "launch a boat",
+     "paddle boarding",
+     "kayak launch",
+     "boat launches",
+     "paddling"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Lawn bowling",
+    "tier": 85,
+    "aliases": [
+     "bowling",
+     "bowling green",
+     "lawn bowls",
+     "lakeside lawn bowling club",
+     "lawnbowling",
+     "bowls",
+     "bowling greens",
+     "bocce"
+    ],
+    "src": [
+     18,
+     1
+    ],
+    "note": "The club has offered free open play and lent out the equipment."
+   },
+   {
+    "a": "Croquet",
+    "tier": 85,
+    "aliases": [
+     "croquet club",
+     "chicago croquet club",
+     "croquet lawn",
+     "croquet court",
+     "croket",
+     "play croquet"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The Chicago Croquet Club shares its grass with the lawn bowlers."
+   },
+   {
+    "a": "Sand dunes",
+    "tier": 85,
+    "aliases": [
+     "dunes",
+     "beach dunes",
+     "63rd street beach dunes",
+     "63rd street dunes",
+     "dune",
+     "sand dune"
+    ],
+    "src": [
+     13,
+     0
+    ],
+    "note": "About 12 acres, with prickly pear cactus."
+   },
+   {
+    "a": "Splash pad",
+    "tier": 85,
+    "aliases": [
+     "water spray feature",
+     "spray feature",
+     "fountain",
+     "fountains",
+     "spray park",
+     "water playground",
+     "interactive water feature",
+     "splashpad",
+     "sprinklers",
+     "water park",
+     "sprinkler",
+     "water feature"
+    ],
+    "src": [
+     2,
+     0
+    ]
+   },
+   {
+    "a": "Sandboxes",
+    "tier": 85,
+    "aliases": [
+     "sandbox",
+     "sand box",
+     "sand pit",
+     "sand boxes",
+     "sandpit",
+     "sand castle",
+     "sandcastle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Columbia Basin",
+    "tier": 85,
+    "aliases": [
+     "columbian basin",
+     "pond",
+     "basin",
+     "north pond",
+     "columbia pond",
+     "reflecting pool",
+     "reflecting pond",
+     "pond behind msi",
+     "the pond",
+     "museum pond"
+    ],
+    "src": [
+     0,
+     9,
+     11
+    ]
+   },
+   {
+    "a": "Moon Bridge",
+    "tier": 85,
+    "aliases": [
+     "japanese bridge",
+     "moonbridge",
+     "japanese garden bridge",
+     "red bridge",
+     "arched bridge"
+    ],
+    "src": [
+     7,
+     16
+    ]
+   },
+   {
+    "a": "Koi pond",
+    "tier": 85,
+    "aliases": [
+     "koi",
+     "koi fish",
+     "fish pond",
+     "coi pond",
+     "koy pond",
+     "japanese pond"
+    ],
+    "src": [
+     1,
+     20
+    ]
+   },
+   {
+    "a": "Flower garden",
+    "tier": 85,
+    "aliases": [
+     "floral gardens",
+     "flowers",
+     "flower gardens",
+     "floral garden",
+     "rose garden",
+     "flower beds",
+     "flower bed",
+     "perennial garden"
+    ],
+    "src": [
+     0,
+     21
+    ]
+   },
+   {
+    "a": "59th Street Harbor",
+    "tier": 85,
+    "aliases": [
+     "59th street marina",
+     "59th harbor",
+     "59th st harbor",
+     "59th marina",
+     "museum shores yacht club",
+     "59 harbor"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Yacht club",
+    "tier": 85,
+    "aliases": [
+     "jackson park yacht club",
+     "southern shore yacht club",
+     "yacht clubs",
+     "sailing club",
+     "jpyc",
+     "the yacht club",
+     "boat club"
+    ],
+    "src": [
+     1,
+     7,
+     28
+    ],
+    "note": "The 1902 clubhouse was scrap lumber built on a scow."
+   },
+   {
+    "a": "Clarence Darrow Bridge",
+    "tier": 85,
+    "aliases": [
+     "darrow bridge",
+     "bridge",
+     "bridges",
+     "clarence darrow memorial bridge",
+     "north pond bridge",
+     "clarence darrow",
+     "footbridge",
+     "north bridge"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Sky Landing",
+    "tier": 85,
+    "aliases": [
+     "yoko ono sculpture",
+     "yoko ono",
+     "skylanding",
+     "sculpture",
+     "sculptures",
+     "lotus sculpture",
+     "yoko ono art",
+     "art",
+     "artwork",
+     "public art",
+     "lotus petals",
+     "steel petals"
+    ],
+    "src": [
+     14,
+     0
+    ],
+    "note": "Twelve lotus petals by Yoko Ono, each 12 feet tall."
+   },
+   {
+    "a": "57th Street underpass mural",
+    "tier": 85,
+    "aliases": [
+     "mural",
+     "murals",
+     "underpass",
+     "mosaic",
+     "mosaics",
+     "underpass mural",
+     "57th street underpass",
+     "tunnel",
+     "57th street mural",
+     "underpass mosaic",
+     "57th street tunnel"
+    ],
+    "src": [
+     16,
+     0
+    ]
+   },
+   {
+    "a": "Skyline view",
+    "tier": 85,
+    "aliases": [
+     "skyline",
+     "view of the skyline",
+     "city view",
+     "view",
+     "views",
+     "skyline views",
+     "chicago skyline",
+     "view of downtown",
+     "sunrise",
+     "city skyline",
+     "watch the sunrise"
+    ],
+    "src": [
+     3,
+     20
+    ]
+   },
+   {
+    "a": "Women's Garden",
+    "tier": 85,
+    "aliases": [
+     "womens garden",
+     "woman's garden",
+     "obama womens garden",
+     "womans garden",
+     "perennial womens garden",
+     "women garden"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "John Lewis Plaza",
+    "tier": 85,
+    "aliases": [
+     "plaza",
+     "obama plaza",
+     "john lewis",
+     "obama statue",
+     "obama sculpture",
+     "the john lewis plaza",
+     "obama statues"
+    ],
+    "src": [
+     4,
+     6
+    ],
+    "note": "Home to a nearly 7 foot sculpture of the Obamas."
+   },
+   {
+    "a": "Obama Center fruit and vegetable garden",
+    "tier": 85,
+    "aliases": [
+     "fruit and vegetable garden",
+     "eleanor roosevelt garden",
+     "teaching kitchen",
+     "obama garden",
+     "fruit garden",
+     "eleanor roosevelt fruit and vegetable garden",
+     "obama vegetable garden"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Tafari's Kitchen",
+    "tier": 85,
+    "aliases": [
+     "tafaris kitchen",
+     "obama restaurant",
+     "restaurant",
+     "tafari kitchen",
+     "tafaris",
+     "obama cafe",
+     "cafe",
+     "obama center restaurant"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Drinking fountains",
+    "tier": 85,
+    "aliases": [
+     "drinking fountain",
+     "water fountain",
+     "water fountains",
+     "drinking water",
+     "bubbler",
+     "drink water"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Wetland Walk",
+    "tier": 100,
+    "aliases": [
+     "wetlands",
+     "wetland",
+     "wetlands walk",
+     "marsh",
+     "obama wetland",
+     "wetland trail",
+     "wet land walk"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Ann Dunham Water Terrace",
+    "tier": 100,
+    "aliases": [
+     "water terrace",
+     "ann dunham",
+     "ann dunham terrace",
+     "maya lin fountain",
+     "maya lin",
+     "ann dunham fountain",
+     "obama fountain"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Clubrooms",
+    "tier": 100,
+    "aliases": [
+     "clubroom",
+     "meeting rooms",
+     "meeting room",
+     "club room",
+     "multipurpose room",
+     "party room",
+     "event space",
+     "multi purpose rooms",
+     "wedding",
+     "weddings",
+     "event rental"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Day camp",
+    "tier": 100,
+    "aliases": [
+     "summer camp",
+     "camp",
+     "park kids",
+     "after school program",
+     "day camps",
+     "after school programs",
+     "kids camp",
+     "parkkids"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Arts and crafts",
+    "tier": 100,
+    "aliases": [
+     "crafts",
+     "art class",
+     "arts & crafts",
+     "craft class",
+     "art classes",
+     "arts and craft"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Inner Harbor",
+    "tier": 100,
+    "aliases": [
+     "jackson park inner harbor",
+     "inner harbour",
+     "inner marina",
+     "the inner harbor"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Outer Harbor",
+    "tier": 100,
+    "aliases": [
+     "jackson park outer harbor",
+     "outer harbour",
+     "outer marina",
+     "yacht harbor",
+     "yacht basin",
+     "the outer harbor"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music Court Bridge",
+    "tier": 100,
+    "aliases": [
+     "blues brothers bridge",
+     "music court",
+     "east lagoon bridge",
+     "the music court",
+     "bridge from the blues brothers",
+     "music bridge"
+    ],
+    "src": [
+     1,
+     7
+    ],
+    "note": "The Blues Brothers drove across it in the 1980 film."
+   },
+   {
+    "a": "Nancy Hays Bridge",
+    "tier": 100,
+    "aliases": [
+     "nancy c hays bridge",
+     "nancy hayes bridge",
+     "nancy hays",
+     "wooded island bridge",
+     "hays bridge",
+     "bridge to wooded island"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Animal Bridge",
+    "tier": 100,
+    "aliases": [
+     "hippo bridge",
+     "rhino bridge",
+     "hippos",
+     "animal head bridge",
+     "the animal bridge",
+     "rhinos",
+     "hippo and rhino bridge"
+    ],
+    "src": [
+     19,
+     7
+    ],
+    "note": "Its carvings include ship prows and the heads of hippos and rhinos."
+   },
+   {
+    "a": "Stephen's Bridge",
+    "tier": 100,
+    "aliases": [
+     "stephens bridge",
+     "stephen bridge",
+     "steven's bridge",
+     "stevens bridge",
+     "south wooded island bridge"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Iowa Building",
+    "tier": 100,
+    "aliases": [
+     "iowa",
+     "iowa pavilion",
+     "the iowa building",
+     "iowa shelter",
+     "iowa comfort station",
+     "56th street shelter"
+    ],
+    "src": [
+     26,
+     7
+    ],
+    "note": "The state's pavilion is gone. The name passed to a comfort station."
+   },
+   {
+    "a": "Old Coast Guard station",
+    "tier": 100,
+    "aliases": [
+     "coast guard station",
+     "coast guard",
+     "jackson harbor station",
+     "life saving station",
+     "jackson park coast guard station",
+     "harbor station",
+     "coast guard building",
+     "watchtower"
+    ],
+    "src": [
+     7,
+     27
+    ]
+   },
+   {
+    "a": "Burnham golf shelter",
+    "tier": 100,
+    "aliases": [
+     "golf shelter",
+     "burnham building",
+     "burnham golf building",
+     "burnham shelter",
+     "golf shelter building"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Torii gate",
+    "tier": 100,
+    "aliases": [
+     "torii",
+     "japanese gate",
+     "tori gate",
+     "garden gate",
+     "japanese torii gate",
+     "gate"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Garden waterfall",
+    "tier": 100,
+    "aliases": [
+     "waterfall",
+     "japanese garden waterfall",
+     "water fall",
+     "waterfalls",
+     "the waterfall"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Fishing Eagle",
+    "tier": 100,
+    "aliases": [
+     "fishing eagle sculpture",
+     "eagle",
+     "eagle statue",
+     "eagle carving",
+     "wooden eagle",
+     "eagle sculpture",
+     "tree carving"
+    ],
+    "src": [
+     15,
+     0
+    ],
+    "note": "Carved with a chainsaw in two weeks."
+   },
+   {
+    "a": "Flock",
+    "tier": 100,
+    "aliases": [
+     "flock sculpture",
+     "margot mcmahon",
+     "margot mcmahon sculpture",
+     "the flock",
+     "bird sculpture",
+     "bird tree sculpture"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Mother Peace",
+    "tier": 100,
+    "aliases": [
+     "mother peace sculpture",
+     "mother peace carving",
+     "gary keenan",
+     "mother peace statue",
+     "mother peace tree"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Frederick Douglass marker",
+    "tier": 100,
+    "aliases": [
+     "frederick douglass",
+     "frederick douglass plaque",
+     "frederick douglas",
+     "douglass marker",
+     "frederick douglass memorial",
+     "douglass plaque",
+     "plaque",
+     "historical marker"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Purple martin nesting area",
+    "tier": 100,
+    "aliases": [
+     "purple martins",
+     "purple martin houses",
+     "birdhouses",
+     "birdhouse",
+     "purple martin",
+     "bird houses",
+     "martin houses",
+     "bird house"
+    ],
+    "src": [
+     25
+    ]
+   }
+  ]
  }
 ]

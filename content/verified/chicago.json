@@ -19612,5 +19612,8398 @@
         "note": "New Hampshire Avenue runs only from 5628 to 5799 North."
       }
     ]
+  },
+  {
+    "id": "chicago-wrigley-concerts",
+    "category": "chicago",
+    "prompt": "Name an act that has played a concert at Wrigley Field.",
+    "hint": "Headliners, openers or guests, music or comedy, since 2005.",
+    "rule": "Accept any headliner, co-headliner or opening act billed for a ticketed stadium concert or comedy show on the field at Wrigley Field from September 2005 through 2026, plus guests a cited source has performing or dancing on that stage, and the singers and comics at the 2006 Gay Games closing ceremony. A member of the lineup that played counts as their band. Reject people who only walked on, such as Dennis Rodman and Ernie Banks with Pearl Jam; Carrie Underwood, who was a hologram in 2012; Dierks Bentley, who did not play the 2009 Rascal Flatts date; shows that were canceled or moved (Jonas Brothers 2025 with Marshmello and Boys Like Girls), future bookings such as Forrest Frank in July 2027, Gallagher Way and club shows, street festivals, anthem and seventh inning singers at ball games, and performers at hockey or football games.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Wrigley_Field",
+        "title": "Wrigley Field, Wikipedia (concert table)"
+      },
+      {
+        "url": "https://www.songkick.com/venues/4616-wrigley-field/gigography",
+        "title": "Wrigley Field past concerts, 2018 to 2026, Songkick"
+      },
+      {
+        "url": "https://www.songkick.com/venues/4616-wrigley-field/gigography?page=2",
+        "title": "Wrigley Field past concerts, 2010 to 2018, Songkick"
+      },
+      {
+        "url": "https://www.songkick.com/venues/4616-wrigley-field/gigography?page=3",
+        "title": "Wrigley Field past concerts, 2010 and earlier, Songkick"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_events_at_Wrigley_Field",
+        "title": "List of events at Wrigley Field, Wikipedia"
+      },
+      {
+        "url": "https://chicago.suntimes.com/music/2025/05/16/wrigley-field-concert-memories-history-stadium-rock-jimmy-buffett-pearl-jam-tom-petty",
+        "title": "20 years of Wrigley Field concert memories, Chicago Sun-Times"
+      },
+      {
+        "url": "https://www.nbcchicago.com/news/local/a-complete-list-of-summer-concerts-coming-to-wrigley-field/3464309/",
+        "title": "Wrigley Field concerts in 2024, NBC Chicago"
+      },
+      {
+        "url": "https://www.nbcchicago.com/news/local/here-are-all-the-concerts-taking-place-at-wrigley-field-this-year/2876964/",
+        "title": "Wrigley Field concerts in 2022, NBC Chicago"
+      },
+      {
+        "url": "https://www.spinmagazine.com/2026/07/john-mulaney-wrigley-field/",
+        "title": "John Mulaney at Wrigley Field, SPIN"
+      },
+      {
+        "url": "https://www.mlb.com/cubs/tickets/concerts/ateez",
+        "title": "ATEEZ at Wrigley Field, Chicago Cubs"
+      },
+      {
+        "url": "https://chicago.suntimes.com/music/2026/07/15/review-noah-kahan-wrigley-field-chicago-great-divide-tour",
+        "title": "Noah Kahan at Wrigley Field review, Chicago Sun-Times"
+      },
+      {
+        "url": "https://chicago.suntimes.com/music/2026/06/12/mumford-sons-prizefighter-tour-wrigley-field-chicago-storms-delay",
+        "title": "Mumford & Sons at Wrigley Field review, Chicago Sun-Times"
+      },
+      {
+        "url": "https://relix.com/features/detail/lets_revisit_many_of_the_great_musical_moments_at_wrigley_field",
+        "title": "Great Musical Moments at Wrigley Field, Relix"
+      },
+      {
+        "url": "https://ivegotthehippyshakes.substack.com/p/maroon-5-and-blackbear-at-wrigley-field-another-get-off-my-lawn-night",
+        "title": "Maroon 5 and Blackbear at Wrigley Field"
+      },
+      {
+        "url": "https://www.jambase.com/article/mumford-sons-caamp-dylan-gossett-wrigley-field-setlist-video",
+        "title": "Mumford & Sons at Wrigley Field, JamBase"
+      },
+      {
+        "url": "https://holler.country/news/breaking/morgan-wallen-performs-for-first-time-since-vocal-injury-in-chicago",
+        "title": "Morgan Wallen at Wrigley Field, Holler"
+      },
+      {
+        "url": "https://www.rascalflatts.com/news/all/rascal-flatts-sell-out-wrigley-field",
+        "title": "Rascal Flatts Sell Out Wrigley Field, Rascal Flatts"
+      },
+      {
+        "url": "https://www.cbsnews.com/amp/chicago/news/caroline-jones-zac-brown-band-to-return-to-play-at-wrigley-field",
+        "title": "Caroline Jones and Zac Brown Band at Wrigley Field, CBS Chicago"
+      },
+      {
+        "url": "https://holler.country/news/general/post-malone-and-jelly-rolls-2025-wrigley-field-chicago-illinois-show-everything-you-need-to-know/",
+        "title": "Post Malone and Jelly Roll at Wrigley Field, Holler"
+      },
+      {
+        "url": "https://billyjoel.com/?p=1550",
+        "title": "Billy Joel at Wrigley Field, August 27, 2015, billyjoel.com"
+      },
+      {
+        "url": "https://www.jambase.com/article/dead-company-wrigley-field-chicago-setlist",
+        "title": "Dead & Company at Wrigley Field, 2019, JamBase"
+      },
+      {
+        "url": "https://www.jambase.com/article/pearl-jam-debuts-ten-outtake-welcomes-danny-clinch-at-wrigley-field-finale",
+        "title": "Pearl Jam at Wrigley Field, 2018, JamBase"
+      },
+      {
+        "url": "https://thepinknews.com/2006/07/25/cyndi-lauper-closes-gay-games",
+        "title": "Cyndi Lauper closes Gay Games, PinkNews"
+      },
+      {
+        "url": "https://chicago.gopride.com/news/amp.cfm/articleid/4030225",
+        "title": "Gay Games closing ceremony, GoPride Chicago"
+      },
+      {
+        "url": "https://illinoisentertainer.com/2012/06/brad-paisleys-virtual-reality-review/",
+        "title": "Brad Paisley at Wrigley Field review, Illinois Entertainer"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Billy Joel",
+        "tier": 10,
+        "aliases": [
+          "billy joe l",
+          "billie joel",
+          "bily joel",
+          "piano man",
+          "billy joell"
+        ],
+        "src": [
+          0,
+          2,
+          12
+        ],
+        "note": "By late 2016 he had played Wrigley five times, more than anyone else."
+      },
+      {
+        "a": "Lady Gaga",
+        "tier": 10,
+        "aliases": [
+          "gaga",
+          "ladygaga",
+          "lady ga ga",
+          "mother monster"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "First woman to headline the ballpark, in 2017."
+      },
+      {
+        "a": "Fall Out Boy",
+        "tier": 10,
+        "aliases": [
+          "fob",
+          "falloutboy",
+          "fallout boy",
+          "pete wentz",
+          "patrick stump"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "The 2023 show was so loud that people heard it in Ravenswood."
+      },
+      {
+        "a": "Noah Kahan",
+        "tier": 10,
+        "aliases": [
+          "kahan",
+          "noah kahn",
+          "noah khan",
+          "noah cahan"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "Took a phone call from God on stage about his hole in one."
+      },
+      {
+        "a": "Green Day",
+        "tier": 30,
+        "aliases": [
+          "greenday",
+          "billie joe armstrong",
+          "billie joe",
+          "greeen day",
+          "tre cool",
+          "mike dirnt"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "note": "The 2024 plan was Dookie and American Idiot, both in full."
+      },
+      {
+        "a": "Foo Fighters",
+        "tier": 30,
+        "aliases": [
+          "foo fighter",
+          "foos",
+          "the foos",
+          "dave grohl",
+          "foofighters",
+          "taylor hawkins"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Pearl Jam",
+        "tier": 30,
+        "aliases": [
+          "pearljam",
+          "eddie vedder",
+          "vedder",
+          "pearl jamm"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "A 2013 storm delay pushed the show to 2 a.m. The city then added steep fines."
+      },
+      {
+        "a": "Paul McCartney",
+        "tier": 30,
+        "aliases": [
+          "mccartney",
+          "sir paul",
+          "paul mcartney",
+          "macca",
+          "paul mccartny"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Two nights in 2011 grossed nearly $11 million."
+      },
+      {
+        "a": "Bruce Springsteen",
+        "tier": 30,
+        "aliases": [
+          "springsteen",
+          "the boss",
+          "bruce",
+          "e street band",
+          "bruce springsteen and the e street band",
+          "bruce springstein",
+          "springstein",
+          "steven van zandt",
+          "little steven",
+          "max weinberg"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          12
+        ],
+        "note": "Eddie Vedder turned up both nights in 2012."
+      },
+      {
+        "a": "Morgan Wallen",
+        "tier": 30,
+        "aliases": [
+          "wallen",
+          "morgan wallin",
+          "morgan walen",
+          "wallin"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "Headlined two nights in June 2023 and brought out Lil Durk on the first."
+      },
+      {
+        "a": "Post Malone",
+        "tier": 30,
+        "aliases": [
+          "posty",
+          "postmalone",
+          "post",
+          "post mallone"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "John Mulaney",
+        "tier": 30,
+        "aliases": [
+          "mulaney",
+          "john mulaney live",
+          "john mulany",
+          "mullaney",
+          "john melaney"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ],
+        "note": "First comedian to play the park. He drew more than 40,000."
+      },
+      {
+        "a": "Jonas Brothers",
+        "tier": 30,
+        "aliases": [
+          "jonas bros",
+          "the jobros",
+          "jobros",
+          "jonas",
+          "nick jonas",
+          "joe jonas",
+          "kevin jonas"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pink",
+        "tier": 30,
+        "aliases": [
+          "p!nk",
+          "p nk",
+          "pnk",
+          "alecia moore",
+          "p ink"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "Flew around the ballpark in 2023."
+      },
+      {
+        "a": "Elton John",
+        "tier": 30,
+        "aliases": [
+          "elton",
+          "sir elton",
+          "rocket man",
+          "eltonjohn",
+          "elton john and billy joel",
+          "billy joel and elton john"
+        ],
+        "src": [
+          0,
+          3,
+          5
+        ],
+        "note": "The Cubs told the press that his concerts would help them win at baseball."
+      },
+      {
+        "a": "Mumford & Sons",
+        "tier": 30,
+        "aliases": [
+          "mumford",
+          "mumford sons",
+          "mumfords",
+          "marcus mumford",
+          "mumford and son"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ],
+        "note": "Storms pushed their 2026 start to about 10:45 p.m."
+      },
+      {
+        "a": "Dead & Company",
+        "tier": 60,
+        "aliases": [
+          "dead and co",
+          "dead co",
+          "john mayer",
+          "bob weir",
+          "bobby weir",
+          "grateful dead",
+          "the dead",
+          "dead company",
+          "mickey hart",
+          "bill kreutzmann",
+          "oteil burbridge",
+          "jeff chimenti"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "A July 2017 show set the park's single concert record, 43,600 tickets."
+      },
+      {
+        "a": "Chris Stapleton",
+        "tier": 60,
+        "aliases": [
+          "stapleton",
+          "chris stapelton",
+          "chris stapletin",
+          "stapelton"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "note": "Opened for Tom Petty in 2017, headlined in 2022."
+      },
+      {
+        "a": "Tyler Childers",
+        "tier": 60,
+        "aliases": [
+          "childers",
+          "tyler childress",
+          "childress",
+          "tyler childer"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Luke Bryan",
+        "tier": 60,
+        "aliases": [
+          "bryan",
+          "luke brian",
+          "luke bryant"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "a": "Zac Brown Band",
+        "tier": 60,
+        "aliases": [
+          "zac brown",
+          "zbb",
+          "zach brown band",
+          "zach brown",
+          "zack brown band",
+          "zack brown"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "note": "Headlined in 2014, 2015, 2017 and 2022."
+      },
+      {
+        "a": "Dave Matthews Band",
+        "tier": 60,
+        "aliases": [
+          "dmb",
+          "dave matthews",
+          "dave mathews band",
+          "dave mathews"
+        ],
+        "src": [
+          0,
+          2,
+          12
+        ],
+        "note": "Released the 2010 shows as an album, Live at Wrigley Field."
+      },
+      {
+        "a": "Guns N' Roses",
+        "tier": 60,
+        "aliases": [
+          "gnr",
+          "guns and roses",
+          "guns n roses",
+          "guns roses",
+          "axl rose",
+          "slash",
+          "duff mckagan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "AC/DC",
+        "tier": 60,
+        "aliases": [
+          "acdc",
+          "ac dc",
+          "angus young",
+          "ac and dc",
+          "brian johnson"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ],
+        "note": "Joe Maddon blamed their 2015 show for wrecking the infield."
+      },
+      {
+        "a": "The Lumineers",
+        "tier": 60,
+        "aliases": [
+          "lumineers",
+          "luminers",
+          "the luminers",
+          "lumineer",
+          "wesley schultz"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Maroon 5",
+        "tier": 60,
+        "aliases": [
+          "maroon five",
+          "maroon5",
+          "adam levine",
+          "marroon 5"
+        ],
+        "src": [
+          1,
+          13
+        ],
+        "note": "Adam Levine wore a Cubs jersey with the number 21."
+      },
+      {
+        "a": "Weezer",
+        "tier": 60,
+        "aliases": [
+          "wheezer",
+          "weazer",
+          "rivers cuomo",
+          "weeser"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tom Petty and the Heartbreakers",
+        "tier": 60,
+        "aliases": [
+          "tom petty",
+          "petty",
+          "the heartbreakers",
+          "tom petty heartbreakers",
+          "tom pety"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ],
+        "note": "The keyboardist got to play the ballpark organ in 2017."
+      },
+      {
+        "a": "Jimmy Buffett",
+        "tier": 60,
+        "aliases": [
+          "buffett",
+          "jimmy buffet",
+          "buffet",
+          "margaritaville",
+          "jimmy bufett"
+        ],
+        "src": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "note": "Started it all over Labor Day weekend in 2005."
+      },
+      {
+        "a": "Chris Brown",
+        "tier": 60,
+        "aliases": [
+          "chris breezy",
+          "breezy",
+          "cris brown",
+          "chrisbrown"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stray Kids",
+        "tier": 60,
+        "aliases": [
+          "skz",
+          "straykids",
+          "stray kidz",
+          "stray kid",
+          "bang chan",
+          "felix",
+          "hyunjin"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "They and ATEEZ were the first K-pop at the ballpark."
+      },
+      {
+        "a": "Phish",
+        "tier": 60,
+        "aliases": [
+          "fish",
+          "trey anastasio",
+          "phishh",
+          "phissh"
+        ],
+        "src": [
+          0,
+          2,
+          4,
+          12
+        ],
+        "note": "Debuted an a cappella Space Oddity here in 2016."
+      },
+      {
+        "a": "Def Leppard",
+        "tier": 60,
+        "aliases": [
+          "def leopard",
+          "deaf leopard",
+          "def lepard",
+          "def leppord",
+          "deff leppard",
+          "joe elliott"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "a": "Journey",
+        "tier": 60,
+        "aliases": [
+          "journy",
+          "journey band",
+          "the band journey",
+          "neal schon",
+          "arnel pineda"
+        ],
+        "src": [
+          0,
+          2,
+          6
+        ]
+      },
+      {
+        "a": "The Police",
+        "tier": 60,
+        "aliases": [
+          "police",
+          "sting",
+          "the police band",
+          "stewart copeland",
+          "andy summers"
+        ],
+        "src": [
+          0,
+          3,
+          4
+        ],
+        "note": "Two sold out reunion shows in July 2007."
+      },
+      {
+        "a": "Jelly Roll",
+        "tier": 60,
+        "aliases": [
+          "jellyroll",
+          "jelly role",
+          "jely roll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Smashing Pumpkins",
+        "tier": 60,
+        "aliases": [
+          "smashing pumpkins",
+          "pumpkins",
+          "billy corgan",
+          "smashing pumpkin"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ],
+        "note": "Here in 2024 as Green Day's guests, not as the headliner."
+      },
+      {
+        "a": "Kelly Clarkson",
+        "tier": 85,
+        "aliases": [
+          "clarkson",
+          "kelly clarksen",
+          "kellyclarkson"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ],
+        "note": "Special guest at Jason Aldean's 2013 show."
+      },
+      {
+        "a": "Backstreet Boys",
+        "tier": 60,
+        "aliases": [
+          "bsb",
+          "back street boys",
+          "backstreet",
+          "backstreet boy",
+          "nick carter",
+          "aj mclean",
+          "brian littrell",
+          "kevin richardson",
+          "howie dorough"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Opened for Florida Georgia Line in 2017, as did Nelly."
+      },
+      {
+        "a": "Machine Gun Kelly",
+        "tier": 60,
+        "aliases": [
+          "mgk",
+          "machinegun kelly",
+          "machine gun kelley"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "Opened for Fall Out Boy in 2018."
+      },
+      {
+        "a": "RUFUS DU SOL",
+        "tier": 60,
+        "aliases": [
+          "rufus",
+          "rufus de sol",
+          "rufusdusol",
+          "rufus du soul"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "ATEEZ",
+        "tier": 85,
+        "aliases": [
+          "ateeze",
+          "atez",
+          "a teez"
+        ],
+        "src": [
+          1,
+          5,
+          9
+        ]
+      },
+      {
+        "a": "Mötley Crüe",
+        "tier": 60,
+        "aliases": [
+          "motley crew",
+          "crue",
+          "motley",
+          "motly crue",
+          "tommy lee",
+          "vince neil",
+          "nikki sixx"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Aventura",
+        "tier": 85,
+        "aliases": [
+          "romeo santos",
+          "aventure",
+          "avenutra",
+          "adventura"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Almost 28,000 people came in August 2021."
+      },
+      {
+        "a": "Roger Waters",
+        "tier": 85,
+        "aliases": [
+          "waters",
+          "the wall",
+          "roger walters"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ],
+        "note": "Phoned WXRT afterward to compare the acoustics to London opera houses."
+      },
+      {
+        "a": "Rascal Flatts",
+        "tier": 85,
+        "aliases": [
+          "rascal flats",
+          "flatts",
+          "rascall flatts",
+          "rascal flat",
+          "gary levox"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "First country group to play the ballpark, in 2009."
+      },
+      {
+        "a": "Brad Paisley",
+        "tier": 85,
+        "aliases": [
+          "paisley",
+          "brad paisly",
+          "brad pasley"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Jason Aldean",
+        "tier": 85,
+        "aliases": [
+          "aldean",
+          "jason aldeen",
+          "aldeen",
+          "jason aldine"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Footage from his 2013 show went into a concert DVD."
+      },
+      {
+        "a": "Blake Shelton",
+        "tier": 85,
+        "aliases": [
+          "shelton",
+          "blake sheldon",
+          "blake shelten"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "James Taylor",
+        "tier": 85,
+        "aliases": [
+          "james tayler",
+          "sweet baby james"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Florida Georgia Line",
+        "tier": 85,
+        "aliases": [
+          "fgl",
+          "florida georgia",
+          "georgia florida line",
+          "florida georgia lines"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Miranda Lambert",
+        "tier": 85,
+        "aliases": [
+          "lambert",
+          "miranda lambart",
+          "miranda lamber"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Opened two summers running, for Brad Paisley and then Jason Aldean."
+      },
+      {
+        "a": "Darius Rucker",
+        "tier": 85,
+        "aliases": [
+          "rucker",
+          "hootie",
+          "darius ruker"
+        ],
+        "src": [
+          0,
+          3,
+          16
+        ]
+      },
+      {
+        "a": "Joan Jett & the Blackhearts",
+        "tier": 85,
+        "aliases": [
+          "joan jett",
+          "jett",
+          "the blackhearts",
+          "blackhearts",
+          "joan jet"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Poison",
+        "tier": 85,
+        "aliases": [
+          "bret michaels",
+          "poisen",
+          "the band poison"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Cheap Trick",
+        "tier": 85,
+        "aliases": [
+          "cheaptrick",
+          "rick nielsen",
+          "cheap tricks"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Opened for Zac Brown Band in 2014 and Foo Fighters in 2015."
+      },
+      {
+        "a": "Jason Mraz",
+        "tier": 85,
+        "aliases": [
+          "mraz",
+          "jason mrazz",
+          "jason maraz"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Nelly",
+        "tier": 85,
+        "aliases": [
+          "nely",
+          "nelley"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sam Hunt",
+        "tier": 85,
+        "aliases": [
+          "samhunt",
+          "hunt"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Dan + Shay",
+        "tier": 85,
+        "aliases": [
+          "dan and shay",
+          "dan shay",
+          "dan shea",
+          "dan and shea"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Little Big Town",
+        "tier": 85,
+        "aliases": [
+          "lbt",
+          "littlebigtown",
+          "little big towns"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rise Against",
+        "tier": 85,
+        "aliases": [
+          "riseagainst",
+          "rise agianst",
+          "tim mcilrath"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Alkaline Trio",
+        "tier": 85,
+        "aliases": [
+          "alkaline 3",
+          "alk trio",
+          "alkaline"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Academy Is...",
+        "tier": 100,
+        "aliases": [
+          "the academy is",
+          "academy is",
+          "the academy",
+          "william beckett"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Buddy Guy",
+        "tier": 85,
+        "aliases": [
+          "buddyguy",
+          "buddy guys",
+          "budy guy"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Warmed up the crowd for Mulaney with \"Sweet Home Chicago.\""
+      },
+      {
+        "a": "David Letterman",
+        "tier": 85,
+        "aliases": [
+          "letterman",
+          "dave letterman",
+          "david leterman"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Introduced Mulaney in 2026 and asked if the Beatles were there."
+      },
+      {
+        "a": "Fred Armisen",
+        "tier": 85,
+        "aliases": [
+          "armisen",
+          "fred armison",
+          "fred armistan",
+          "armison"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Richard Kind",
+        "tier": 100,
+        "aliases": [
+          "richard kinde",
+          "kind"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Emceed Mulaney's show in a \"Mayor\" sash."
+      },
+      {
+        "a": "Mavis Staples",
+        "tier": 85,
+        "aliases": [
+          "mavis",
+          "staples",
+          "staple singers",
+          "mavis staple"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Hardy",
+        "tier": 85,
+        "aliases": [
+          "michael hardy",
+          "hardey"
+        ],
+        "src": [
+          1,
+          15
+        ]
+      },
+      {
+        "a": "Bailey Zimmerman",
+        "tier": 85,
+        "aliases": [
+          "zimmerman",
+          "bailey zimmermann",
+          "baily zimmerman"
+        ],
+        "src": [
+          1,
+          6,
+          15
+        ]
+      },
+      {
+        "a": "Jon Batiste",
+        "tier": 85,
+        "aliases": [
+          "batiste",
+          "john batiste",
+          "jon baptiste",
+          "john baptiste"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gigi Perez",
+        "tier": 85,
+        "aliases": [
+          "gigi",
+          "gg perez",
+          "gigi peres"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Caamp",
+        "tier": 85,
+        "aliases": [
+          "camp",
+          "the band caamp",
+          "caammp"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          14
+        ],
+        "note": "Storms cut their 2026 set, but members joined Mumford & Sons on stage."
+      },
+      {
+        "a": "James Bay",
+        "tier": 100,
+        "aliases": [
+          "jamesbay",
+          "james bey"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "The Pretenders",
+        "tier": 85,
+        "aliases": [
+          "pretenders",
+          "chrissie hynde",
+          "pretender"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Opened for Def Leppard and Journey in 2018 and Guns N' Roses in 2023."
+      },
+      {
+        "a": "Bonnie Raitt",
+        "tier": 85,
+        "aliases": [
+          "raitt",
+          "bonnie rait",
+          "bonnie rate"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Jackson Browne",
+        "tier": 85,
+        "aliases": [
+          "browne",
+          "jackson brown",
+          "jacksonbrowne"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Huey Lewis and the News",
+        "tier": 85,
+        "aliases": [
+          "huey lewis",
+          "huey lewis news",
+          "hughie lewis"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Steve Miller Band",
+        "tier": 85,
+        "aliases": [
+          "steve miller",
+          "the steve miller band",
+          "space cowboy"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Pat Benatar & Neil Giraldo",
+        "tier": 85,
+        "aliases": [
+          "pat benatar",
+          "benatar",
+          "neil giraldo",
+          "pat benetar"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gavin DeGraw",
+        "tier": 100,
+        "aliases": [
+          "degraw",
+          "gavin de graw"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Rancid",
+        "tier": 85,
+        "aliases": [
+          "rancid band",
+          "ransid",
+          "tim armstrong"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "The Linda Lindas",
+        "tier": 85,
+        "aliases": [
+          "linda lindas",
+          "linda linda",
+          "the linda linda"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Grouplove",
+        "tier": 85,
+        "aliases": [
+          "group love",
+          "grouplov",
+          "the band grouplove"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "blackbear",
+        "tier": 85,
+        "aliases": [
+          "black bear",
+          "blackbeer",
+          "blakbear"
+        ],
+        "src": [
+          1,
+          13
+        ],
+        "note": "Closed his 2021 opening set with Hot Girl Bummer."
+      },
+      {
+        "a": "Ava Max",
+        "tier": 85,
+        "aliases": [
+          "avamax",
+          "ava maxx",
+          "eva max"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Summer Walker",
+        "tier": 85,
+        "aliases": [
+          "summerwalker",
+          "summer walkers"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bryson Tiller",
+        "tier": 85,
+        "aliases": [
+          "tiller",
+          "brysontiller",
+          "bryson tyler"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sierra Ferrell",
+        "tier": 100,
+        "aliases": [
+          "ferrell",
+          "sierra ferrel",
+          "sierra farrell"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Catfish and the Bottlemen",
+        "tier": 100,
+        "aliases": [
+          "catfish",
+          "catb",
+          "catfish and the bottleman",
+          "catfish bottlemen"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "The Breeders",
+        "tier": 100,
+        "aliases": [
+          "breeders",
+          "kim deal",
+          "the breeder"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "The Struts",
+        "tier": 100,
+        "aliases": [
+          "struts",
+          "the strutts"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "The Interrupters",
+        "tier": 100,
+        "aliases": [
+          "interrupters",
+          "the interupters"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Naked Raygun",
+        "tier": 100,
+        "aliases": [
+          "raygun",
+          "naked ray gun",
+          "naked reagan"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ],
+        "note": "Chicago punks who opened for Foo Fighters in 2015."
+      },
+      {
+        "a": "Urge Overkill",
+        "tier": 100,
+        "aliases": [
+          "urge",
+          "urge over kill",
+          "overkill"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Touched by Ghoul",
+        "tier": 100,
+        "aliases": [
+          "touched by a ghoul",
+          "ghoul",
+          "touched by ghouls"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Melkbelly",
+        "tier": 100,
+        "aliases": [
+          "melk belly",
+          "milkbelly",
+          "milk belly"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Mammoth WVH",
+        "tier": 100,
+        "aliases": [
+          "mammoth",
+          "wolfgang van halen",
+          "wolfgang"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Glen Hansard",
+        "tier": 100,
+        "aliases": [
+          "hansard",
+          "glenn hansard",
+          "glen hansarde"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Vintage Trouble",
+        "tier": 100,
+        "aliases": [
+          "vintage troubles",
+          "vintage truble"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Fiction Plane",
+        "tier": 100,
+        "aliases": [
+          "fictionplane",
+          "fiction plain",
+          "fiction planes"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Boz Scaggs",
+        "tier": 100,
+        "aliases": [
+          "scaggs",
+          "boz skaggs",
+          "boz",
+          "bozz scaggs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jake Owen",
+        "tier": 100,
+        "aliases": [
+          "jakeowen",
+          "jake owens",
+          "owen"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Thomas Rhett",
+        "tier": 85,
+        "aliases": [
+          "rhett",
+          "thomas rett",
+          "tomas rhett"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Jon Pardi",
+        "tier": 100,
+        "aliases": [
+          "pardi",
+          "john pardi",
+          "jon pardy"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Carly Pearce",
+        "tier": 100,
+        "aliases": [
+          "pearce",
+          "carly pierce",
+          "carley pearce"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Dustin Lynch",
+        "tier": 100,
+        "aliases": [
+          "lynch",
+          "dustin linch"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hunter Hayes",
+        "tier": 100,
+        "aliases": [
+          "hayes",
+          "hunter hays"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chris Lane",
+        "tier": 100,
+        "aliases": [
+          "chrislane",
+          "chris layne"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chris Young",
+        "tier": 100,
+        "aliases": [
+          "chrisyoung",
+          "chris yung"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "The Band Perry",
+        "tier": 100,
+        "aliases": [
+          "band perry",
+          "kimberly perry",
+          "the perry band"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Opened in 2012 and came back to open again in 2014."
+      },
+      {
+        "a": "Jerrod Niemann",
+        "tier": 100,
+        "aliases": [
+          "niemann",
+          "jarrod niemann",
+          "jerrod neiman"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Pistol Annies",
+        "tier": 100,
+        "aliases": [
+          "pistol annie",
+          "the pistol annies",
+          "ashley monroe"
+        ],
+        "src": [
+          4,
+          24
+        ]
+      },
+      {
+        "a": "Neal McCoy",
+        "tier": 100,
+        "aliases": [
+          "mccoy",
+          "neil mccoy",
+          "neal mcoy"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Vince Gill",
+        "tier": 100,
+        "aliases": [
+          "gill",
+          "vincent gill",
+          "vince gil"
+        ],
+        "src": [
+          3,
+          16
+        ]
+      },
+      {
+        "a": "Darrell Scott",
+        "tier": 100,
+        "aliases": [
+          "darryl scott",
+          "darrell scot"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Tracy Lawrence",
+        "tier": 100,
+        "aliases": [
+          "tracey lawrence",
+          "tracy laurence"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Chayce Beckham",
+        "tier": 100,
+        "aliases": [
+          "beckham",
+          "chase beckham",
+          "chayce"
+        ],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Parker McCollum",
+        "tier": 100,
+        "aliases": [
+          "mccollum",
+          "parker mccullum",
+          "parker mcollum"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Ernest",
+        "tier": 100,
+        "aliases": [
+          "ernest keith smith",
+          "earnest",
+          "ernest k"
+        ],
+        "src": [
+          1,
+          15
+        ]
+      },
+      {
+        "a": "Lil Durk",
+        "tier": 85,
+        "aliases": [
+          "durk",
+          "lil dirk",
+          "lildurk"
+        ],
+        "src": [
+          15
+        ],
+        "note": "Joined Morgan Wallen in 2023 for the live debut of Stand By Me."
+      },
+      {
+        "a": "Robert Randolph & the Family Band",
+        "tier": 100,
+        "aliases": [
+          "robert randolph",
+          "the family band",
+          "robert randolf"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Highwomen",
+        "tier": 85,
+        "aliases": [
+          "highwomen",
+          "brandi carlile",
+          "maren morris",
+          "high women",
+          "amanda shires",
+          "natalie hemby"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "The Dirty Knobs",
+        "tier": 100,
+        "aliases": [
+          "dirty knobs",
+          "mike campbell",
+          "dirty knobs with mike campbell"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Classless Act",
+        "tier": 100,
+        "aliases": [
+          "classless",
+          "classless acts"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Royal & the Serpent",
+        "tier": 100,
+        "aliases": [
+          "royal serpent",
+          "royal and serpent",
+          "royal the serpent"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Lawrence",
+        "tier": 100,
+        "aliases": [
+          "lawrence band",
+          "clyde lawrence",
+          "gracie lawrence"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dylan Gossett",
+        "tier": 100,
+        "aliases": [
+          "gossett",
+          "dylan gosset",
+          "dillon gossett"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ],
+        "note": "Lost his 2026 set to storms, then sang one song with Mumford & Sons."
+      },
+      {
+        "a": "Wednesday",
+        "tier": 100,
+        "aliases": [
+          "the band wednesday",
+          "wednesday band",
+          "karly hartzman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Annabelle Dinda",
+        "tier": 100,
+        "aliases": [
+          "dinda",
+          "annabel dinda",
+          "annabelle dinder"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fcukers",
+        "tier": 100,
+        "aliases": [
+          "fckers",
+          "the fcukers",
+          "fcuker"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Tom Morello",
+        "tier": 85,
+        "aliases": [
+          "morello",
+          "tom morrello"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Joined Springsteen in 2012, along with Eddie Vedder."
+      },
+      {
+        "a": "DJ White Shadow",
+        "tier": 100,
+        "aliases": [
+          "white shadow",
+          "whiteshadow",
+          "paul blair"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "DJ Chris Holmes",
+        "tier": 100,
+        "aliases": [
+          "chris holmes",
+          "dj holmes"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "DeeJay Silver",
+        "tier": 100,
+        "aliases": [
+          "dj silver",
+          "dee jay silver"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "DJ Rock",
+        "tier": 100,
+        "aliases": [
+          "dj rock music",
+          "deejay rock"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "KidCutUp",
+        "tier": 100,
+        "aliases": [
+          "kid cut up",
+          "dj kidcutup",
+          "kid cutup"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Caroline Jones",
+        "tier": 100,
+        "aliases": [
+          "carolyn jones",
+          "caroline jone"
+        ],
+        "src": [
+          17
+        ],
+        "note": "Opened for Jimmy Buffett here, then came back with Zac Brown Band in 2022."
+      },
+      {
+        "a": "Chandler Walters",
+        "tier": 100,
+        "aliases": [
+          "walters",
+          "chandler walter"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Amy Schumer",
+        "tier": 100,
+        "aliases": [
+          "schumer",
+          "amy shumer"
+        ],
+        "src": [
+          19
+        ],
+        "note": "Danced barefoot on Billy Joel's piano during Uptown Girl in 2015."
+      },
+      {
+        "a": "Jennifer Lawrence",
+        "tier": 100,
+        "aliases": [
+          "j law",
+          "jlaw",
+          "jen lawrence"
+        ],
+        "src": [
+          19
+        ],
+        "note": "Danced barefoot on Billy Joel's piano during Uptown Girl in 2015."
+      },
+      {
+        "a": "Rob Moose",
+        "tier": 100,
+        "aliases": [
+          "moose"
+        ],
+        "src": [
+          14
+        ],
+        "note": "Played violin in the Mumford & Sons encore in 2026."
+      },
+      {
+        "a": "Sikiru Adepoju",
+        "tier": 100,
+        "aliases": [
+          "sikiru",
+          "adepoju"
+        ],
+        "src": [
+          20
+        ],
+        "note": "Percussionist who sat in with Dead & Company in 2019."
+      },
+      {
+        "a": "Danny Clinch",
+        "tier": 100,
+        "aliases": [
+          "clinch",
+          "danny clinche"
+        ],
+        "src": [
+          21
+        ],
+        "note": "Played harmonica on Pearl Jam's Baba O'Riley cover in 2018."
+      },
+      {
+        "a": "Cyndi Lauper",
+        "tier": 100,
+        "aliases": [
+          "lauper",
+          "cindy lauper",
+          "cyndi"
+        ],
+        "src": [
+          22,
+          23
+        ],
+        "note": "Closed the 2006 Gay Games here dressed as the Statue of Liberty."
+      },
+      {
+        "a": "Betty",
+        "tier": 100,
+        "aliases": [
+          "the band betty",
+          "betty band"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Sharon McNight",
+        "tier": 100,
+        "aliases": [
+          "mcnight",
+          "sharon mcknight"
+        ],
+        "src": [
+          23
+        ],
+        "note": "Sang Stand by Your Man at the 2006 Gay Games closing."
+      },
+      {
+        "a": "Ari Gold",
+        "tier": 100,
+        "aliases": [
+          "ari golde"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Kristine W",
+        "tier": 100,
+        "aliases": [
+          "kristine",
+          "christine w"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Jason & deMarco",
+        "tier": 100,
+        "aliases": [
+          "jason demarco",
+          "demarco"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Ant",
+        "tier": 100,
+        "aliases": [
+          "ant the comedian",
+          "comedian ant"
+        ],
+        "src": [
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicago-amtrak-states",
+    "category": "chicago",
+    "prompt": "Name a state you can reach on one Amtrak train from Chicago.",
+    "hint": "No changing trains. Illinois and DC count.",
+    "rule": "Accept any state, plus Washington, DC, with a scheduled passenger stop in January 2027 on an Amtrak train that starts at Chicago Union Station, including through cars (Boston on the Lake Shore Limited, Portland on the Empire Builder, Los Angeles on the Texas Eagle). The Floridian counts because it runs until March 2027. Illinois counts. Reject states that need a second train or a Thruway bus, such as Oklahoma, Connecticut, Rhode Island, Vermont, New Hampshire, Maine and Alabama, and states with no such train: South Dakota, Wyoming, Alaska and Hawaii. Reject cities (NYC is let through as New York) and Canadian provinces.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://content.amtrak.com/content/timetable/Cardinal.pdf",
+        "title": "Cardinal timetable, Amtrak"
+      },
+      {
+        "url": "https://content.amtrak.com/content/timetable/Lake%20Shore%20Limited.pdf",
+        "title": "Lake Shore Limited timetable, Amtrak"
+      },
+      {
+        "url": "https://content.amtrak.com/content/timetable/Southwest%20Chief.pdf",
+        "title": "Southwest Chief timetable, Amtrak"
+      },
+      {
+        "url": "https://content.amtrak.com/content/timetable/Texas%20Eagle.pdf",
+        "title": "Texas Eagle timetable, Amtrak"
+      },
+      {
+        "url": "https://content.amtrak.com/content/timetable/Empire%20Builder.pdf",
+        "title": "Empire Builder timetable, Amtrak"
+      },
+      {
+        "url": "https://content.amtrak.com/content/timetable/City%20of%20New%20Orleans.pdf",
+        "title": "City of New Orleans timetable, Amtrak"
+      },
+      {
+        "url": "https://content.amtrak.com/content/timetable/Floridian.pdf",
+        "title": "Floridian timetable, Amtrak"
+      },
+      {
+        "url": "https://content.amtrak.com/content/timetable/Wolverine.pdf",
+        "title": "Wolverine timetable, Amtrak"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/California_Zephyr",
+        "title": "California Zephyr, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Amtrak_routes",
+        "title": "List of Amtrak routes, Wikipedia"
+      },
+      {
+        "url": "https://chicago.suntimes.com/transportation/2026/12/22/amtrak-capitol-limited-chicago-dc-resumes-floridian-silver-star",
+        "title": "Capitol Limited returns in March, Chicago Sun-Times"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lake_Shore_Limited",
+        "title": "Lake Shore Limited, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "New York",
+        "tier": 10,
+        "aliases": [
+          "ny",
+          "nyc",
+          "new york state",
+          "new york city",
+          "newyork",
+          "new yrok",
+          "upstate new york"
+        ],
+        "src": [
+          1,
+          0,
+          9
+        ]
+      },
+      {
+        "a": "Wisconsin",
+        "tier": 10,
+        "aliases": [
+          "wi",
+          "wisc",
+          "wisco",
+          "wisconson",
+          "wisconsion",
+          "winsconsin",
+          "wis"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Michigan",
+        "tier": 30,
+        "aliases": [
+          "mi",
+          "mich",
+          "michigan state",
+          "michagan",
+          "michican",
+          "mitchigan"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "California",
+        "tier": 30,
+        "aliases": [
+          "ca",
+          "cali",
+          "calif",
+          "california state",
+          "califronia",
+          "cally"
+        ],
+        "src": [
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Illinois",
+        "tier": 10,
+        "aliases": [
+          "il",
+          "ill",
+          "illinoise",
+          "illinios",
+          "ilinois",
+          "illnois"
+        ],
+        "src": [
+          3,
+          5
+        ]
+      },
+      {
+        "a": "Washington, DC",
+        "tier": 30,
+        "aliases": [
+          "dc",
+          "d.c.",
+          "washington dc",
+          "district of columbia",
+          "the district",
+          "washington d c",
+          "wash dc"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Not a state, but two trains from Chicago stop at its Union Station."
+      },
+      {
+        "a": "Indiana",
+        "tier": 30,
+        "aliases": [
+          "in",
+          "ind",
+          "indianna",
+          "indianana",
+          "hoosier state"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Missouri",
+        "tier": 30,
+        "aliases": [
+          "mo",
+          "missour",
+          "misouri",
+          "missourri",
+          "mizzou",
+          "misery"
+        ],
+        "src": [
+          3,
+          2
+        ]
+      },
+      {
+        "a": "Minnesota",
+        "tier": 30,
+        "aliases": [
+          "mn",
+          "minn",
+          "minnesotta",
+          "minisota",
+          "minnasota",
+          "minesota"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Louisiana",
+        "tier": 30,
+        "aliases": [
+          "la",
+          "louisianna",
+          "lousiana",
+          "luisiana",
+          "lousianna"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Ohio",
+        "tier": 30,
+        "aliases": [
+          "oh",
+          "ohoi",
+          "ohio state",
+          "buckeye state"
+        ],
+        "src": [
+          1,
+          6,
+          0
+        ]
+      },
+      {
+        "a": "Texas",
+        "tier": 30,
+        "aliases": [
+          "tx",
+          "tex",
+          "texes",
+          "texas state",
+          "lone star state"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Washington",
+        "tier": 30,
+        "aliases": [
+          "wa",
+          "wash",
+          "washington state",
+          "state of washington",
+          "washingtin"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Florida",
+        "tier": 60,
+        "aliases": [
+          "fl",
+          "fla",
+          "flordia",
+          "floridia",
+          "sunshine state"
+        ],
+        "src": [
+          6,
+          10,
+          9
+        ],
+        "note": "The Chicago to Miami train is due to end in March 2027, after starting in November 2024."
+      },
+      {
+        "a": "Pennsylvania",
+        "tier": 60,
+        "aliases": [
+          "pa",
+          "penn",
+          "pennsylvannia",
+          "pensylvania",
+          "pennslyvania",
+          "pencilvania",
+          "penna"
+        ],
+        "src": [
+          1,
+          6,
+          0
+        ]
+      },
+      {
+        "a": "Massachusetts",
+        "tier": 60,
+        "aliases": [
+          "ma",
+          "mass",
+          "massachusets",
+          "massachusettes",
+          "massachussetts",
+          "masachusets"
+        ],
+        "src": [
+          1,
+          11
+        ],
+        "note": "The Lake Shore Limited splits in two at Albany. One half goes to Boston."
+      },
+      {
+        "a": "Colorado",
+        "tier": 60,
+        "aliases": [
+          "co",
+          "colo",
+          "colordo",
+          "collorado",
+          "colarado"
+        ],
+        "src": [
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Iowa",
+        "tier": 60,
+        "aliases": [
+          "ia",
+          "iowas",
+          "ioawa",
+          "hawkeye state"
+        ],
+        "src": [
+          2,
+          8
+        ],
+        "note": "The Southwest Chief makes exactly one Iowa stop, in Fort Madison."
+      },
+      {
+        "a": "Tennessee",
+        "tier": 60,
+        "aliases": [
+          "tn",
+          "tenn",
+          "tennesee",
+          "tenessee",
+          "tennesse",
+          "tenesee"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Oregon",
+        "tier": 60,
+        "aliases": [
+          "or",
+          "ore",
+          "oregan",
+          "origon"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "New Jersey",
+        "tier": 60,
+        "aliases": [
+          "nj",
+          "jersey",
+          "new jersy",
+          "new jersey state",
+          "new jerseey",
+          "garden state"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Virginia",
+        "tier": 60,
+        "aliases": [
+          "va",
+          "virgina",
+          "virgnia",
+          "verginia"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Kansas",
+        "tier": 60,
+        "aliases": [
+          "ks",
+          "kan",
+          "kansass",
+          "kanzas",
+          "kansas state"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Yes, it stops in Dodge City. From Chicago, the train leaves there at 4:14 am."
+      },
+      {
+        "a": "Maryland",
+        "tier": 85,
+        "aliases": [
+          "md",
+          "maryand",
+          "marlyand",
+          "marryland",
+          "mary land"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Nebraska",
+        "tier": 85,
+        "aliases": [
+          "ne",
+          "neb",
+          "nebr",
+          "nebraksa",
+          "nabraska",
+          "nebrasca"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Five stops: Omaha, Lincoln, Hastings, Holdrege and McCook."
+      },
+      {
+        "a": "Kentucky",
+        "tier": 85,
+        "aliases": [
+          "ky",
+          "kentuky",
+          "kentucy",
+          "kentuckey",
+          "kentuckee"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "The City of New Orleans stops here once, in Fulton, in the small hours."
+      },
+      {
+        "a": "Arizona",
+        "tier": 85,
+        "aliases": [
+          "az",
+          "ariz",
+          "arizonia",
+          "arazona",
+          "arizone"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "New Mexico",
+        "tier": 85,
+        "aliases": [
+          "nm",
+          "n mexico",
+          "new mexcio",
+          "newmexico",
+          "new mexico state"
+        ],
+        "src": [
+          2
+        ],
+        "note": "One of the stops is Las Vegas. Las Vegas, New Mexico."
+      },
+      {
+        "a": "Montana",
+        "tier": 85,
+        "aliases": [
+          "mt",
+          "mont",
+          "montanna",
+          "montanta",
+          "big sky country"
+        ],
+        "src": [
+          4
+        ],
+        "note": "The Empire Builder makes 11 winter stops here, including one called Cut Bank."
+      },
+      {
+        "a": "Utah",
+        "tier": 85,
+        "aliases": [
+          "ut",
+          "uta",
+          "utha",
+          "uath",
+          "beehive state"
+        ],
+        "src": [
+          8
+        ],
+        "note": "One of the four stops is a town called Helper."
+      },
+      {
+        "a": "Nevada",
+        "tier": 85,
+        "aliases": [
+          "nv",
+          "nev",
+          "navada",
+          "nevade",
+          "neveda"
+        ],
+        "src": [
+          8
+        ],
+        "note": "The stops are Elko, Winnemucca and Reno. Las Vegas is not one of them."
+      },
+      {
+        "a": "Mississippi",
+        "tier": 85,
+        "aliases": [
+          "ms",
+          "miss",
+          "missisippi",
+          "mississipi",
+          "misissippi",
+          "missippi"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Seven stops, including Yazoo City."
+      },
+      {
+        "a": "Georgia",
+        "tier": 85,
+        "aliases": [
+          "ga",
+          "geogia",
+          "goergia",
+          "georiga",
+          "peach state"
+        ],
+        "src": [
+          6
+        ],
+        "note": "One stop, Savannah, between 1 and 5 in the morning in either direction."
+      },
+      {
+        "a": "North Dakota",
+        "tier": 85,
+        "aliases": [
+          "nd",
+          "n dakota",
+          "no dakota",
+          "north dakoda",
+          "north dekota",
+          "nodak"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "North Carolina",
+        "tier": 85,
+        "aliases": [
+          "nc",
+          "n carolina",
+          "north carolinia",
+          "north carolna",
+          "north caroline"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "West Virginia",
+        "tier": 100,
+        "aliases": [
+          "wv",
+          "wva",
+          "w virginia",
+          "west virgina",
+          "west va",
+          "w va"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "The Cardinal makes eight stops here. The Floridian adds Harpers Ferry and Martinsburg."
+      },
+      {
+        "a": "South Carolina",
+        "tier": 100,
+        "aliases": [
+          "sc",
+          "s carolina",
+          "south carolinia",
+          "south carolna",
+          "south caroline"
+        ],
+        "src": [
+          6
+        ],
+        "note": "Three stops: Camden, Columbia and Denmark. All of them fall between 11 pm and 6 am."
+      },
+      {
+        "a": "Arkansas",
+        "tier": 100,
+        "aliases": [
+          "ar",
+          "ark",
+          "arkansaw",
+          "arkensas",
+          "arkanas",
+          "arkasas"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Six stops, one of them in a town called Hope."
+      },
+      {
+        "a": "Idaho",
+        "tier": 100,
+        "aliases": [
+          "id",
+          "ida",
+          "idahoe",
+          "idaho state",
+          "idoho",
+          "gem state"
+        ],
+        "src": [
+          4
+        ],
+        "note": "One stop, Sandpoint, and the train always gets there after midnight."
+      },
+      {
+        "a": "Delaware",
+        "tier": 100,
+        "aliases": [
+          "de",
+          "del",
+          "deleware",
+          "delawere",
+          "dellaware",
+          "delewear"
+        ],
+        "src": [
+          0
+        ],
+        "note": "One stop, Wilmington, on the Cardinal. It runs three days a week."
+      }
+    ]
+  },
+  {
+    "id": "chicago-six-flags-rides",
+    "category": "chicago",
+    "prompt": "Name a Six Flags Great America ride, past or present.",
+    "hint": "In Gurnee. Gone rides count, the water park does not.",
+    "rule": "Any ride that operates or has operated inside Six Flags Great America in Gurnee, Illinois (Marriott's Great America from 1976 to 1984), under any of its names, plus the rides the park has announced for 2027. Coasters, flat rides, kiddie rides, water rides, transport rides, go karts and the ropes course count. Reject Hurricane Harbor slides, shows, theaters, films, haunted houses, playgrounds (Pirate's Playship and Pepe Le Pew's Peak are the exceptions, since the former attractions list names them), canceled projects and rides at other Six Flags parks.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Six_Flags_Great_America_attractions",
+        "title": "List of Six Flags Great America attractions, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_former_Six_Flags_Great_America_attractions",
+        "title": "List of former Six Flags Great America attractions, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Six_Flags_Great_America",
+        "title": "Six Flags Great America, Wikipedia"
+      },
+      {
+        "url": "https://www.sixflags.com/greatamerica/new-in-2027",
+        "title": "Camp Timber Trail, new in 2027, Six Flags Great America"
+      },
+      {
+        "url": "https://coasterpedia.net/wiki/Six_Flags_Great_America",
+        "title": "Six Flags Great America, Coasterpedia"
+      },
+      {
+        "url": "https://greatamericaparks.com/great-america-rides/",
+        "title": "Marriott's Great America rides, GreatAmericaParks.com"
+      },
+      {
+        "url": "https://greatamericaparks.com/great-america-rides/davey-jones-dinghies/",
+        "title": "Davey Jones Dinghies, GreatAmericaParks.com"
+      },
+      {
+        "url": "https://greatamericaparks.com/great-america-rides/buzzy-bee/",
+        "title": "Buzzy Bee, GreatAmericaParks.com"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Six_Flags_Great_America&oldid=608789215",
+        "title": "Six Flags Great America, Wikipedia (May 2014 version)"
+      },
+      {
+        "url": "https://greatamericaparks.com/great-america-rides/delta-flyer-eagles-flight/",
+        "title": "Delta Flyer / Eagle's Flight, GreatAmericaParks.com"
+      },
+      {
+        "url": "http://www.coasterchild.com/parkinfo/history.html",
+        "title": "Six Flags Great America history, Coasterchild"
+      },
+      {
+        "url": "http://www.coasterchild.com/oldrides/oldrides.html",
+        "title": "Six Flags Great America old rides, Coasterchild"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Raging Bull",
+        "tier": 10,
+        "aliases": [
+          "bull",
+          "ragin bull",
+          "raging bul",
+          "the bull",
+          "raging bulls"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Batman: The Ride",
+        "tier": 10,
+        "aliases": [
+          "batman",
+          "batman ride",
+          "bat man",
+          "batman coaster",
+          "batman backwards",
+          "batman rollercoaster"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "The first inverted roller coaster in the world, 1992."
+      },
+      {
+        "a": "Goliath",
+        "tier": 10,
+        "aliases": [
+          "golith",
+          "goliath coaster",
+          "golaith",
+          "goliath wooden coaster"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "Took over the plot where Iron Wolf stood."
+      },
+      {
+        "a": "Superman: Ultimate Flight",
+        "tier": 30,
+        "aliases": [
+          "superman",
+          "superman ride",
+          "super man",
+          "superman flight",
+          "superman coaster",
+          "superman roller coaster"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "The Joker",
+        "tier": 30,
+        "aliases": [
+          "joker",
+          "joker ride",
+          "joker free fly coaster"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "American Eagle",
+        "tier": 30,
+        "aliases": [
+          "eagle",
+          "the eagle",
+          "american eagle coaster",
+          "american eagles"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "The two tracks add up to about 9,300 feet of wood coaster."
+      },
+      {
+        "a": "Viper",
+        "tier": 30,
+        "aliases": [
+          "the viper",
+          "vipor",
+          "viper coaster",
+          "wooden viper"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "A mirror image of the Coney Island Cyclone, built in house."
+      },
+      {
+        "a": "X-Flight",
+        "tier": 30,
+        "aliases": [
+          "x flight",
+          "xflight",
+          "ex flight",
+          "x flite",
+          "x flight coaster"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Maxx Force",
+        "tier": 30,
+        "aliases": [
+          "max force",
+          "maxforce",
+          "maxxforce",
+          "maxx",
+          "max forse"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "0 to 78 miles per hour in 1.8 seconds."
+      },
+      {
+        "a": "Giant Drop",
+        "tier": 30,
+        "aliases": [
+          "drop tower",
+          "the giant drop",
+          "the drop",
+          "great drop",
+          "drop of doom",
+          "giant drop tower",
+          "free fall",
+          "freefall",
+          "drop ride",
+          "tower drop"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "a": "The Flash: Vertical Velocity",
+        "tier": 30,
+        "aliases": [
+          "flash",
+          "vertical velocity",
+          "v2",
+          "the flash",
+          "flash ride",
+          "flash vertical velocity",
+          "velocity",
+          "flash coaster",
+          "flash roller coaster",
+          "v2 ride"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Demon",
+        "tier": 30,
+        "aliases": [
+          "the demon",
+          "demon coaster",
+          "turn of the century",
+          "daemon"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "Opened as Turn of the Century. The loops and the demon came in 1980."
+      },
+      {
+        "a": "Wrath of Rakshasa",
+        "tier": 30,
+        "aliases": [
+          "rakshasa",
+          "wrath",
+          "wrath of raksasha",
+          "raksasha",
+          "wrath of rakshasha",
+          "rakshasha",
+          "dive coaster",
+          "wrath of the rakshasa",
+          "raksha"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Whizzer",
+        "tier": 30,
+        "aliases": [
+          "the whizzer",
+          "wizzer",
+          "willards whizzer",
+          "wizer",
+          "whizer"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "Set to close in 2002 until guests were outraged. Shockwave went instead."
+      },
+      {
+        "a": "The Dark Knight Coaster",
+        "tier": 30,
+        "aliases": [
+          "dark knight",
+          "the dark knight",
+          "dark night",
+          "batman dark knight",
+          "dark knight ride"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Columbia Carousel",
+        "tier": 30,
+        "aliases": [
+          "carousel",
+          "merry go round",
+          "carousal",
+          "columbia",
+          "double decker carousel",
+          "carosel",
+          "the carousel",
+          "carousel ride",
+          "columbian carousel"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "At 100 feet, the second tallest carousel in the world."
+      },
+      {
+        "a": "Justice League: Battle for Metropolis",
+        "tier": 60,
+        "aliases": [
+          "justice league",
+          "battle for metropolis",
+          "justice league ride",
+          "metropolis",
+          "dark ride",
+          "justice league battle"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Sky Striker",
+        "tier": 60,
+        "aliases": [
+          "skystriker",
+          "striker",
+          "pendulum",
+          "sky strike",
+          "giant pendulum",
+          "pendulum ride"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Roaring Rapids",
+        "tier": 60,
+        "aliases": [
+          "rapids",
+          "roaring river",
+          "white water rampage",
+          "river rapids",
+          "raging rapids",
+          "the rapids",
+          "water rapids",
+          "rapids ride",
+          "river ride",
+          "raft ride",
+          "white water rafting"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Logger's Run",
+        "tier": 60,
+        "aliases": [
+          "loggers run",
+          "log ride",
+          "log flume",
+          "loggers",
+          "logger run",
+          "log run",
+          "lumberjack ride",
+          "log flume ride",
+          "logs"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Little Dipper",
+        "tier": 60,
+        "aliases": [
+          "dipper",
+          "the little dipper",
+          "lil dipper",
+          "kiddieland coaster"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Ran at Kiddieland from 1950 to 2009, then moved here."
+      },
+      {
+        "a": "Aquaman Splashdown",
+        "tier": 60,
+        "aliases": [
+          "aquaman",
+          "yankee clipper",
+          "aqua man",
+          "splashdown",
+          "aquaman ride",
+          "aquaman splash",
+          "ice mountain splash"
+        ],
+        "src": [
+          0,
+          4,
+          10
+        ]
+      },
+      {
+        "a": "Sky Trek Tower",
+        "tier": 60,
+        "aliases": [
+          "sky tower",
+          "sky trek",
+          "skytrek",
+          "observation tower",
+          "skytrek tower",
+          "the tower",
+          "tower",
+          "sky track tower"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Rue Le Dodge",
+        "tier": 60,
+        "aliases": [
+          "bumper cars",
+          "rue la dodge",
+          "dodgems",
+          "bumper car",
+          "rue de dodge",
+          "le dodge",
+          "rue le doge",
+          "bumper cars ride"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Billed as the largest bumper car floor in the world."
+      },
+      {
+        "a": "DC Super-Villains Swing",
+        "tier": 60,
+        "aliases": [
+          "swings",
+          "swing ride",
+          "whirligig",
+          "super villains swing",
+          "flying swings",
+          "supervillains swing",
+          "chair swing",
+          "the swings",
+          "dc swings",
+          "swing",
+          "villains swing",
+          "gotham city swinger",
+          "big swings",
+          "swing set",
+          "spinning swings",
+          "wave swinger",
+          "the swing ride"
+        ],
+        "src": [
+          0,
+          4,
+          8
+        ]
+      },
+      {
+        "a": "Great America Scenic Railway",
+        "tier": 60,
+        "aliases": [
+          "train",
+          "scenic railway",
+          "railroad",
+          "railway",
+          "the train",
+          "scenic railroad",
+          "train ride",
+          "great america railroad",
+          "choo choo train"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "River Rocker",
+        "tier": 60,
+        "aliases": [
+          "pirate ship",
+          "swinging ship",
+          "the pirate ship",
+          "river rocket",
+          "boat swing",
+          "swinging pirate ship",
+          "viking ship"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Déjà Vu",
+        "tier": 60,
+        "aliases": [
+          "deja vu",
+          "dejavu",
+          "daja vu",
+          "deja vue"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "Lasted six years here. Now at Silverwood as Aftershock."
+      },
+      {
+        "a": "Iron Wolf",
+        "tier": 60,
+        "aliases": [
+          "ironwolf",
+          "the iron wolf",
+          "stand up coaster",
+          "iron wolfe"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Ragin' Cajun",
+        "tier": 60,
+        "aliases": [
+          "raging cajun",
+          "ragin cajun",
+          "cajun coaster",
+          "ragin cajin",
+          "raging cajin"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Mardi Gras Hangover",
+        "tier": 60,
+        "aliases": [
+          "hangover",
+          "the hangover",
+          "fireball",
+          "mardi gra hangover",
+          "giant loop"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Chubasco",
+        "tier": 60,
+        "aliases": [
+          "teacups",
+          "tea cups",
+          "tea cup ride",
+          "chubusco",
+          "spinning teacups",
+          "teacup",
+          "cups",
+          "chubasko"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "The teacups are inside the fake mission building."
+      },
+      {
+        "a": "Fiddler's Fling",
+        "tier": 60,
+        "aliases": [
+          "fiddlers fling",
+          "fiddler",
+          "the fiddlers fling",
+          "fiddlers",
+          "fiddle fling"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "The Lobster",
+        "tier": 60,
+        "aliases": [
+          "lobster",
+          "east river crawler",
+          "octopus",
+          "lobster ride",
+          "the octopus",
+          "east river"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Spent 1992 to 2017 as East River Crawler, then got its shellfish back."
+      },
+      {
+        "a": "Triple Play",
+        "tier": 60,
+        "aliases": [
+          "tripleplay",
+          "triple plays",
+          "troika"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Condor",
+        "tier": 60,
+        "aliases": [
+          "the condor",
+          "condors",
+          "condor ride",
+          "kondor"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Sprocket Rockets",
+        "tier": 60,
+        "aliases": [
+          "spacelys sprocket rockets",
+          "chirp chaser",
+          "sprocket rocket",
+          "jetsons coaster",
+          "spaceleys sprocket rockets",
+          "sprockets"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Reopens in 2027 as Chirp Chaser, a coaster about birds."
+      },
+      {
+        "a": "King Chaos",
+        "tier": 60,
+        "aliases": [
+          "chaos",
+          "kings chaos",
+          "king kaos",
+          "top spin"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Revolution",
+        "tier": 60,
+        "aliases": [
+          "the revolution",
+          "revolutions",
+          "frisbee",
+          "frisbee ride"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Hometown Fun Machine",
+        "tier": 85,
+        "aliases": [
+          "scrambler",
+          "the scrambler",
+          "fun machine",
+          "saskatchewan scrambler",
+          "home town fun machine"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "Its 1976 name was Saskatchewan Scrambler."
+      },
+      {
+        "a": "Ricochet",
+        "tier": 85,
+        "aliases": [
+          "ricochette",
+          "big top",
+          "ricoshet",
+          "rickochet",
+          "rick o shay"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Painted with cow spots."
+      },
+      {
+        "a": "Big Easy Balloons",
+        "tier": 85,
+        "aliases": [
+          "balloons",
+          "balloon ride",
+          "balloon race",
+          "big easy",
+          "big easy balloon",
+          "hot air balloons"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Krazy Kars",
+        "tier": 85,
+        "aliases": [
+          "crazy cars",
+          "crazy kars",
+          "krazy cars",
+          "kiddie cars"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Krazy Kups",
+        "tier": 85,
+        "aliases": [
+          "crazy cups",
+          "crazy kups",
+          "krazy cups",
+          "kiddie teacups",
+          "dorothys rosy tea cups",
+          "kids teacups"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "Used to be Dorothy's Rosy Tea Cups, from the Wiggles."
+      },
+      {
+        "a": "Up, Up & Away",
+        "tier": 85,
+        "aliases": [
+          "up up away",
+          "yummy yummy fruit salad",
+          "up and away",
+          "up up up and away",
+          "fruit salad"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "Formerly named Yummy Yummy Fruit Salad."
+      },
+      {
+        "a": "ZoomJets",
+        "tier": 85,
+        "aliases": [
+          "zoom jets",
+          "big red planes",
+          "zoom jet",
+          "zoomjet"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "a": "Bouncer",
+        "tier": 85,
+        "aliases": [
+          "the bouncer",
+          "bouncers",
+          "bouncin with wags",
+          "bouncing with wags"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "a": "Lady Bugs",
+        "tier": 85,
+        "aliases": [
+          "ladybugs",
+          "ladybug",
+          "love bugz",
+          "petunias love bugz",
+          "love bugs",
+          "lady bug",
+          "ladybug ride"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Red Baron",
+        "tier": 85,
+        "aliases": [
+          "the red baron",
+          "red barron",
+          "red barons",
+          "baron planes"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Tot's Livery",
+        "tier": 100,
+        "aliases": [
+          "tots livery",
+          "tot livery",
+          "tots delivery",
+          "tots"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Sky Hawk",
+        "tier": 85,
+        "aliases": [
+          "skyhawk",
+          "the sky hawk",
+          "sky hawks",
+          "suspended family coaster"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Due in 2027. Already billed as the Midwest's fastest of its kind."
+      },
+      {
+        "a": "Trail Trotters",
+        "tier": 100,
+        "aliases": [
+          "trail trotter",
+          "trotters",
+          "trail trots"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Shockwave",
+        "tier": 85,
+        "aliases": [
+          "shock wave",
+          "the shockwave",
+          "shockwaves",
+          "shock wave coaster"
+        ],
+        "src": [
+          1,
+          4,
+          2
+        ],
+        "note": "Seven inversions, and the tallest coaster in the world when it opened."
+      },
+      {
+        "a": "Tidal Wave",
+        "tier": 85,
+        "aliases": [
+          "tidalwave",
+          "the tidal wave",
+          "tidal waves",
+          "shuttle loop"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Z-Force",
+        "tier": 85,
+        "aliases": [
+          "z force",
+          "zforce",
+          "zee force"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Rolling Thunder",
+        "tier": 85,
+        "aliases": [
+          "bobsled",
+          "rollin thunder",
+          "the bobsled",
+          "bobsleds",
+          "bobsled coaster"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Gulf Coaster",
+        "tier": 100,
+        "aliases": [
+          "the gulf coaster",
+          "gulf coast",
+          "gulf coasters"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "One season only, 1976."
+      },
+      {
+        "a": "Splashwater Falls",
+        "tier": 85,
+        "aliases": [
+          "splash water falls",
+          "splashwater",
+          "splash falls",
+          "shoot the chutes",
+          "splash water"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "One boat was kept as a Fright Fest prop."
+      },
+      {
+        "a": "Buccaneer Battle",
+        "tier": 85,
+        "aliases": [
+          "bucaneer battle",
+          "buccaneer",
+          "pirate battle",
+          "buccaneers battle",
+          "bucanneer battle",
+          "pirate boat ride"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Dare Devil Dive",
+        "tier": 85,
+        "aliases": [
+          "daredevil dive",
+          "daredevil",
+          "skycoaster",
+          "sky coaster",
+          "dare devil",
+          "dare devil drop"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Space Shuttle America",
+        "tier": 85,
+        "aliases": [
+          "space shuttle",
+          "the space shuttle",
+          "motion simulator",
+          "shuttle america",
+          "space simulator"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "The Orbit",
+        "tier": 85,
+        "aliases": [
+          "orbit",
+          "orleans orbit",
+          "the orbits",
+          "orbiter"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Great America Raceway",
+        "tier": 85,
+        "aliases": [
+          "antique cars",
+          "barney oldfield speedway",
+          "raceway",
+          "old time cars",
+          "old fashioned cars",
+          "barney oldfield",
+          "car ride"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "Lost its figure eight track to make room for Splashwater Falls."
+      },
+      {
+        "a": "Winner's Circle Go Karts",
+        "tier": 60,
+        "aliases": [
+          "go karts",
+          "go kart",
+          "gokarts",
+          "go carts",
+          "winners circle",
+          "winners circle go karts",
+          "gokart"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "The Edge",
+        "tier": 85,
+        "aliases": [
+          "edge",
+          "the edge ride"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "The Jester's Wild Ride",
+        "tier": 85,
+        "aliases": [
+          "jesters wild ride",
+          "jester",
+          "jesters wild",
+          "jester ride",
+          "the jester"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "Later went to Mexico as The Joker y Harley Quinn."
+      },
+      {
+        "a": "Power Dive",
+        "tier": 85,
+        "aliases": [
+          "powerdive",
+          "the power dive",
+          "power dives"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Cajun Cliffhanger",
+        "tier": 85,
+        "aliases": [
+          "cliffhanger",
+          "cliff hanger",
+          "cajun cliff hanger",
+          "the cliffhanger",
+          "rotor"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Sky Whirl",
+        "tier": 85,
+        "aliases": [
+          "skywhirl",
+          "triple ferris wheel",
+          "sky wheel",
+          "triple wheel",
+          "skywhirl ferris wheel"
+        ],
+        "src": [
+          1,
+          4,
+          2
+        ],
+        "note": "A custom triple ferris wheel, 110 feet tall."
+      },
+      {
+        "a": "Eagle's Flight and Delta Flyer",
+        "tier": 85,
+        "aliases": [
+          "eagles flight",
+          "delta flyer",
+          "sky ride",
+          "gondola",
+          "skyride",
+          "eagle flight",
+          "gondolas",
+          "cable cars",
+          "deltas flyer"
+        ],
+        "src": [
+          1,
+          4,
+          2,
+          9
+        ],
+        "note": "One gondola line with two names, depending on which end you boarded."
+      },
+      {
+        "a": "Southern Cross",
+        "tier": 100,
+        "aliases": [
+          "the southern cross",
+          "southern cross gondola",
+          "southern cross sky ride"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Ferris Wheel",
+        "tier": 60,
+        "aliases": [
+          "ferris wheel",
+          "the ferris wheel",
+          "farris wheel",
+          "big wheel",
+          "eli wheel"
+        ],
+        "src": [
+          1
+        ],
+        "note": "It stood wedged between a train station and a sky ride station."
+      },
+      {
+        "a": "Ameri-Go-Round",
+        "tier": 100,
+        "aliases": [
+          "ameri go round",
+          "amerigoround",
+          "america go round",
+          "american go round"
+        ],
+        "src": [
+          1,
+          5
+        ],
+        "note": "Built in the 1910s. Now sits in storage containers at the park."
+      },
+      {
+        "a": "Sky Trail",
+        "tier": 100,
+        "aliases": [
+          "ropes course",
+          "skytrail",
+          "rope course",
+          "high ropes"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Trailblazer",
+        "tier": 100,
+        "aliases": [
+          "trail blazer",
+          "trailblazers",
+          "trail blazers"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Hay Baler",
+        "tier": 100,
+        "aliases": [
+          "haybaler",
+          "hay bailer",
+          "the hay baler",
+          "hay bale"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Bottoms Up",
+        "tier": 100,
+        "aliases": [
+          "bottom up",
+          "bottoms ups",
+          "bottomsup"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Hilltopper",
+        "tier": 100,
+        "aliases": [
+          "industrial revolution",
+          "hill topper",
+          "the hilltopper"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Spinnaker",
+        "tier": 100,
+        "aliases": [
+          "spinaker",
+          "the spinnaker",
+          "spinnakers"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Yukon Yahoo",
+        "tier": 100,
+        "aliases": [
+          "yukon yahoos",
+          "the yukon yahoo"
+        ],
+        "src": [
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Traffique Jam",
+        "tier": 100,
+        "aliases": [
+          "traffic jam",
+          "trafique jam",
+          "the traffic jam",
+          "traffic jams"
+        ],
+        "src": [
+          1,
+          5
+        ],
+        "note": "Antique cars, but spelled for Orleans Place."
+      },
+      {
+        "a": "Davy Jones' Dinghies",
+        "tier": 100,
+        "aliases": [
+          "davey jones dinghies",
+          "davy jones dinghies",
+          "davy jones",
+          "davey jones",
+          "dinghies"
+        ],
+        "src": [
+          4,
+          6
+        ],
+        "note": "It sat on a pedestal above another ride."
+      },
+      {
+        "a": "Kiddie Antiques",
+        "tier": 100,
+        "aliases": [
+          "kiddie antique",
+          "kiddie antique cars",
+          "kids antiques"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Kiddie Combo",
+        "tier": 100,
+        "aliases": [
+          "kiddy combo",
+          "kiddie combos",
+          "kids combo"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Hometown & Orleans Street Railway",
+        "tier": 100,
+        "aliases": [
+          "trolley",
+          "trolley cars",
+          "street railway",
+          "trolleys",
+          "the trolley",
+          "streetcar",
+          "hometown and orleans trolley",
+          "hometown trolley",
+          "allies trolley"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Crazy Bus",
+        "tier": 85,
+        "aliases": [
+          "wilderness wagon",
+          "scooby doo",
+          "scooby doos mystery machine",
+          "mystery machine",
+          "scooby doo mystery machine",
+          "the bus",
+          "scooby doo bus",
+          "scooby doo ride",
+          "scooby"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "Was Scooby Doo's Mystery Machine. Returns in 2027 as Wilderness Wagon."
+      },
+      {
+        "a": "Yahoo River",
+        "tier": 85,
+        "aliases": [
+          "creek cruiser",
+          "yogis yahoo river",
+          "yogi bear",
+          "yogi",
+          "yogi bear boats",
+          "yogi river"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Buzzy Beez",
+        "tier": 85,
+        "aliases": [
+          "bee boppin",
+          "buzzy bees",
+          "buzzy bee",
+          "porkys buzzy beez",
+          "bees",
+          "bee ride",
+          "porkys buzzy bees",
+          "bee bopping"
+        ],
+        "src": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "a": "Bedrock Boulder Roller",
+        "tier": 100,
+        "aliases": [
+          "bedrock boulder",
+          "flintstones ferris wheel",
+          "boulder roller",
+          "bedrock",
+          "kiddie ferris wheel"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Rocky Road Rescue Service",
+        "tier": 100,
+        "aliases": [
+          "rocky road rescue",
+          "rocky road",
+          "flintstones carousel",
+          "rescue service"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Looney Tooter",
+        "tier": 100,
+        "aliases": [
+          "looney tooter",
+          "loony tooter",
+          "looney tunes train",
+          "kiddie train",
+          "bugs bunny train"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Waddaview Charter Service",
+        "tier": 100,
+        "aliases": [
+          "waddaview",
+          "waddaview national park charter service",
+          "what a view",
+          "charter service",
+          "waddaview national park"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Pepe Le Pew's Peak",
+        "tier": 100,
+        "aliases": [
+          "pepe le pew",
+          "pepe le pews peak",
+          "pepe le pew peak",
+          "pepe lepew",
+          "pepe"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Pirate's Playship",
+        "tier": 100,
+        "aliases": [
+          "pirates playship",
+          "pirate playship",
+          "ss feathersword",
+          "pirate play ship",
+          "captain feathersword"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Le Bump",
+        "tier": 100,
+        "aliases": [
+          "kiddie bumper cars",
+          "kids bumper cars",
+          "the bump"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Bumper cars for children. The rapids ride took over its spot."
+      }
+    ]
+  },
+  {
+    "id": "chicago-lolla-headliners",
+    "category": "chicago",
+    "prompt": "Name a Lolla headliner since it moved to Chicago.",
+    "hint": "Closed one of the two big stages or Perry's, 2005 to 2026.",
+    "rule": "Accept any act that closed a night on one of the two largest stages (north and south ends) at Lollapalooza in Grant Park from 2005 through 2026, or closed Perry's stage from 2009 on, and any act a cited source calls a headliner of a Chicago edition. A famous member counts as the band. Sets cut short by weather count. Also tolerated: well known acts that closed a smaller concert stage. Reject daytime and support slots on any stage, even right before the closer (Chappell Roan 2024, Doechii 2025, Noah Kahan 2023), acts that canceled (Beastie Boys 2009, DaBaby 2021), the 2020 stream, the 1991 to 2003 tours, and editions outside Chicago.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year",
+        "title": "List of Lollapalooza lineups by year, Wikipedia"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/music/ranking-every-lollapalooza-lineup-from-2005-to-today",
+        "title": "Ranking every Lollapalooza lineup from 2005, Time Out Chicago"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/news/the-complete-lollapalooza-2018-schedule-has-arrived-050818",
+        "title": "The complete Lollapalooza 2018 schedule, Time Out Chicago"
+      },
+      {
+        "url": "https://patch.com/illinois/chicago/lollapalooza-2018-guide-whos-headlining-when-they-play",
+        "title": "Lollapalooza 2018 guide, Chicago Patch"
+      },
+      {
+        "url": "https://chicago.suntimes.com/2018/8/5/18467648/lollapalooza-2018-photo-gallery-day-4",
+        "title": "Lollapalooza 2018 day 4 photos, Chicago Sun-Times"
+      },
+      {
+        "url": "https://chicago.suntimes.com/2018/8/3/18315620/lollapalooza-2018-photo-gallery-day-2",
+        "title": "Lollapalooza 2018 day 2 photos, Chicago Sun-Times"
+      },
+      {
+        "url": "https://bigtakeover.com/concerts/lollapalooza-2018-pre-coverage",
+        "title": "Lollapalooza 2018 preview, The Big Takeover"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/blog/lollapalooza-has-released-its-daily-festival-schedule-050917",
+        "title": "Lollapalooza 2017 daily schedule, Time Out Chicago"
+      },
+      {
+        "url": "https://www.nbcchicago.com/news/local/lollapalooza-2017-band-schedule/14150/",
+        "title": "Lollapalooza 2017 schedule, NBC Chicago"
+      },
+      {
+        "url": "https://www.edmtunes.com/2017/08/lollapalooza-day-one-evacuated-due-weather/",
+        "title": "Lollapalooza 2017 day one evacuated, EDMTunes"
+      },
+      {
+        "url": "https://abc7chicago.com/post/lolla-lineup-2025-lollapalooza-announces-performance-times-4-days-music-artists-grant-park-downtown-chicago/16427370/",
+        "title": "Lollapalooza 2025 performance times, ABC7 Chicago"
+      },
+      {
+        "url": "https://dailynorthwestern.com/2025/07/30/lateststories/the-dailys-2025-lollapalooza-preview/",
+        "title": "2025 Lollapalooza preview, The Daily Northwestern"
+      },
+      {
+        "url": "https://au.rollingstone.com/music/music-news/dom-dolla-lollapalooza-festival-private-jet-80974",
+        "title": "Dom Dolla at Lollapalooza, Rolling Stone Australia"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/news/lollapalooza-2026-lineup-updated-set-times-and-streaming-schedule-the-full-list-to-keep-track-of-072926",
+        "title": "Lollapalooza 2026 set times by stage, Time Out Chicago"
+      },
+      {
+        "url": "https://blog.ticketmaster.com/10-lollapalooza-performances-history-pearl-jam-kanye-metallica-lady-gaga/",
+        "title": "Lollapalooza performances that made history, Ticketmaster"
+      },
+      {
+        "url": "https://news.pollstar.com/2025/08/04/lollapalooza-wraps-up-historic-2025-edition-with-memorable-sets-from-sabrina-carpenter-olivia-rodrigo-aap-rocky-many-more/",
+        "title": "Lollapalooza 2025 wrap, Pollstar"
+      },
+      {
+        "url": "https://www.nbcchicago.com/news/local/after-tyler-the-creator-cancellation-heres-a-look-at-whos-headlining-lollapalooza/3470191/",
+        "title": "Who is headlining Lollapalooza 2024, NBC Chicago"
+      },
+      {
+        "url": "https://blockclubchicago.org/2023/08/05/tomorrow-x-together-is-first-k-pop-band-to-headline-lollapalooza/",
+        "title": "Tomorrow X Together headline Lollapalooza, Block Club Chicago"
+      },
+      {
+        "url": "https://floodmagazine.com/52413/lollapalooza-2018/",
+        "title": "Lollapalooza 2018, FLOOD Magazine"
+      },
+      {
+        "url": "https://www.grammy.com/news/dua-lipa-zedd-international-artists-takeover-lollapalooza/",
+        "title": "International artists at Lollapalooza 2018, GRAMMY.com"
+      },
+      {
+        "url": "https://northbynorthwestern.com/?p=3727",
+        "title": "Lollapalooza 2025 best moments, North by Northwestern"
+      },
+      {
+        "url": "https://dailynorthwestern.com/2025/08/04/ae/the-dailys-lollapalooza-2025-recap/",
+        "title": "Lollapalooza 2025 recap, The Daily Northwestern"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/news/lollapalooza-2024-lineup-and-set-times-the-full-schedule-you-need-to-know-073124",
+        "title": "Lollapalooza 2024 set times by stage, Time Out Chicago"
+      },
+      {
+        "url": "https://www.avclub.com/lollapalooza-2005-1798208727",
+        "title": "Lollapalooza 2005, The A.V. Club"
+      },
+      {
+        "url": "https://www.rollingstone.com/music/music-news/lollapalooza-livestream-watch-jack-white-post-malone-vampire-weekend-more-705667",
+        "title": "Lollapalooza 2018 livestream schedule, Rolling Stone"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Olivia Rodrigo",
+        "tier": 10,
+        "aliases": [
+          "rodrigo",
+          "olivia rodriguez",
+          "olivia rodrigues",
+          "o rod",
+          "livvy",
+          "liv rodrigo"
+        ],
+        "src": [
+          10,
+          20
+        ],
+        "note": "Drew a record crowd of more than 115,000 in 2025, then brought out Weezer."
+      },
+      {
+        "a": "Sabrina Carpenter",
+        "tier": 10,
+        "aliases": [
+          "sabrina",
+          "carpenter",
+          "sabrina carpender",
+          "sabrina c",
+          "short n sweet"
+        ],
+        "src": [
+          10,
+          20
+        ],
+        "note": "Brought out Earth, Wind & Fire in 2025 and finished with Espresso and fireworks."
+      },
+      {
+        "a": "Tyler, the Creator",
+        "tier": 10,
+        "aliases": [
+          "tyler",
+          "tyler creator",
+          "tyler the creater",
+          "igor",
+          "tyler okonma"
+        ],
+        "src": [
+          0,
+          10,
+          16
+        ],
+        "note": "Dropped out as a 2024 headliner, then closed Thursday in 2025."
+      },
+      {
+        "a": "Charli xcx",
+        "tier": 30,
+        "aliases": [
+          "charli",
+          "charlie xcx",
+          "charlie",
+          "xcx",
+          "charly xcx",
+          "brat"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Billie Eilish",
+        "tier": 30,
+        "aliases": [
+          "billie",
+          "eilish",
+          "billie elish",
+          "billy eilish",
+          "billie ellish",
+          "billie eyelash"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kendrick Lamar",
+        "tier": 30,
+        "aliases": [
+          "kendrick",
+          "lamar",
+          "kdot",
+          "k dot",
+          "kendrik lamar",
+          "kung fu kenny"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chance the Rapper",
+        "tier": 30,
+        "aliases": [
+          "chance",
+          "chance rapper",
+          "chano",
+          "chance the raper",
+          "lil chano",
+          "rapper chance"
+        ],
+        "src": [
+          7,
+          8,
+          14
+        ],
+        "note": "His 2017 set was believed to be the biggest Lolla crowd up to then."
+      },
+      {
+        "a": "Kanye West",
+        "tier": 30,
+        "aliases": [
+          "kanye",
+          "ye",
+          "yeezy",
+          "kayne west",
+          "kanye west ye"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ],
+        "note": "Headlined in 2006 and again in 2008, on the Graduation tour."
+      },
+      {
+        "a": "Lady Gaga",
+        "tier": 30,
+        "aliases": [
+          "gaga",
+          "ladygaga",
+          "lady ga ga",
+          "mother monster"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ],
+        "note": "Played the tiny BMI stage in 2007, then headlined in 2010."
+      },
+      {
+        "a": "Ariana Grande",
+        "tier": 30,
+        "aliases": [
+          "ariana",
+          "ari",
+          "ariana grande butera",
+          "arianna grande",
+          "grande"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Post Malone",
+        "tier": 30,
+        "aliases": [
+          "posty",
+          "postmalone",
+          "post",
+          "post mallone"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Weeknd",
+        "tier": 30,
+        "aliases": [
+          "weeknd",
+          "the weekend",
+          "weekend",
+          "abel tesfaye",
+          "abel"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Closed in 2015 and again in 2018."
+      },
+      {
+        "a": "Bruno Mars",
+        "tier": 30,
+        "aliases": [
+          "bruno",
+          "mars",
+          "brunomars",
+          "bruno marz"
+        ],
+        "src": [
+          3,
+          5
+        ]
+      },
+      {
+        "a": "Tate McRae",
+        "tier": 30,
+        "aliases": [
+          "tate",
+          "mcrae",
+          "tate mccrae",
+          "tate mcray",
+          "tate mcrea"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "SZA",
+        "tier": 30,
+        "aliases": [
+          "sizza",
+          "scissor",
+          "sza solana",
+          "siza"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "Travis Scott",
+        "tier": 30,
+        "aliases": [
+          "travis",
+          "la flame",
+          "cactus jack",
+          "travi scott",
+          "travi$ scott"
+        ],
+        "src": [
+          2,
+          18
+        ],
+        "note": "Played the eve of an album drop in 2018. People climbed poles to see him."
+      },
+      {
+        "a": "Childish Gambino",
+        "tier": 30,
+        "aliases": [
+          "gambino",
+          "donald glover",
+          "childish",
+          "childish gambeano"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Red Hot Chili Peppers",
+        "tier": 30,
+        "aliases": [
+          "rhcp",
+          "chili peppers",
+          "chilli peppers",
+          "red hot chilli peppers",
+          "red hot chili pepper",
+          "the chili peppers"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Closed in 2006, 2012, 2016 and 2023."
+      },
+      {
+        "a": "Miley Cyrus",
+        "tier": 30,
+        "aliases": [
+          "miley",
+          "cyrus",
+          "miley cirus"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lana Del Rey",
+        "tier": 30,
+        "aliases": [
+          "lana",
+          "ldr",
+          "lana del ray",
+          "lana delrey",
+          "del rey"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dua Lipa",
+        "tier": 30,
+        "aliases": [
+          "dua",
+          "lipa",
+          "dualipa",
+          "dua leepa"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Green Day",
+        "tier": 30,
+        "aliases": [
+          "greenday",
+          "billie joe armstrong",
+          "billie joe",
+          "gren day"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Closed in 2010 and again in 2022."
+      },
+      {
+        "a": "Foo Fighters",
+        "tier": 30,
+        "aliases": [
+          "foos",
+          "foo fighter",
+          "dave grohl",
+          "the foos",
+          "foofighters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lorde",
+        "tier": 30,
+        "aliases": [
+          "lord",
+          "ella yelich o connor",
+          "lorde royals",
+          "lourde"
+        ],
+        "src": [
+          7,
+          8,
+          9,
+          13
+        ],
+        "note": "Weather ended her 2017 set about three songs in. She closed Thursday in 2026."
+      },
+      {
+        "a": "Metallica",
+        "tier": 30,
+        "aliases": [
+          "metalica",
+          "james hetfield",
+          "lars ulrich",
+          "mettalica"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Headlined in 2015 and 2022."
+      },
+      {
+        "a": "The Killers",
+        "tier": 30,
+        "aliases": [
+          "killers",
+          "brandon flowers",
+          "killers band",
+          "the killer"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          16,
+          22
+        ],
+        "note": "Headliners in 2005, 2009, 2013, 2017 and 2024."
+      },
+      {
+        "a": "Megan Thee Stallion",
+        "tier": 60,
+        "aliases": [
+          "megan",
+          "meg thee stallion",
+          "megan the stallion",
+          "meg the stallion",
+          "thee stallion",
+          "hot girl meg"
+        ],
+        "src": [
+          0,
+          16
+        ],
+        "note": "Took over the 2024 headline slot when Tyler, the Creator dropped out."
+      },
+      {
+        "a": "Blink-182",
+        "tier": 60,
+        "aliases": [
+          "blink",
+          "blink182",
+          "blink 182",
+          "travis barker",
+          "blink one eighty two"
+        ],
+        "src": [
+          0,
+          8,
+          16
+        ]
+      },
+      {
+        "a": "Hozier",
+        "tier": 60,
+        "aliases": [
+          "hozer",
+          "andrew hozier",
+          "andrew hozier byrne",
+          "hozier byrne",
+          "hosier"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "A$AP Rocky",
+        "tier": 60,
+        "aliases": [
+          "asap rocky",
+          "asap",
+          "aap rocky",
+          "rocky",
+          "a ap rocky",
+          "asaprocky"
+        ],
+        "src": [
+          10,
+          21
+        ],
+        "note": "Had more songs ready in 2025. The 10 p.m. curfew cut him off."
+      },
+      {
+        "a": "Twice",
+        "tier": 60,
+        "aliases": [
+          "twice kpop",
+          "twice k pop",
+          "nayeon",
+          "twise",
+          "kpop twice",
+          "twice the kpop group"
+        ],
+        "src": [
+          10,
+          15
+        ],
+        "note": "First K-pop girl group to headline Lolla, in 2025."
+      },
+      {
+        "a": "Luke Combs",
+        "tier": 60,
+        "aliases": [
+          "combs",
+          "luke comb",
+          "luke coombs",
+          "coombs"
+        ],
+        "src": [
+          10,
+          15
+        ],
+        "note": "First country singer to headline the festival. He put on a Cubs jersey."
+      },
+      {
+        "a": "Arctic Monkeys",
+        "tier": 60,
+        "aliases": [
+          "arctic monkey",
+          "artic monkeys",
+          "alex turner",
+          "artic monkey",
+          "the arctic monkeys"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Closed in 2014 and again in 2018."
+      },
+      {
+        "a": "J. Cole",
+        "tier": 60,
+        "aliases": [
+          "j cole",
+          "jcole",
+          "cole",
+          "jermaine cole",
+          "jay cole"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eminem",
+        "tier": 60,
+        "aliases": [
+          "slim shady",
+          "marshall mathers",
+          "em",
+          "emenem",
+          "eminim"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Coldplay",
+        "tier": 60,
+        "aliases": [
+          "cold play",
+          "chris martin",
+          "coldpaly"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Paul McCartney",
+        "tier": 60,
+        "aliases": [
+          "mccartney",
+          "sir paul",
+          "paul mcartney",
+          "macca",
+          "paul mccartny"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Daft Punk",
+        "tier": 60,
+        "aliases": [
+          "daftpunk",
+          "daft",
+          "daft punks",
+          "thomas bangalter"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ],
+        "note": "Time Out called their 2007 show the greatest headlining set of modern Lolla."
+      },
+      {
+        "a": "Radiohead",
+        "tier": 60,
+        "aliases": [
+          "radio head",
+          "thom yorke",
+          "tom yorke",
+          "raidohead"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed in 2008 and 2016."
+      },
+      {
+        "a": "Twenty One Pilots",
+        "tier": 60,
+        "aliases": [
+          "21 pilots",
+          "top",
+          "21pilots",
+          "twenty one pilot",
+          "twentyone pilots",
+          "tyler joseph"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The 1975",
+        "tier": 60,
+        "aliases": [
+          "1975",
+          "matty healy",
+          "the nineteen seventy five",
+          "matt healy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tame Impala",
+        "tier": 60,
+        "aliases": [
+          "tame",
+          "kevin parker",
+          "tame impalla",
+          "impala"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Chainsmokers",
+        "tier": 60,
+        "aliases": [
+          "chainsmokers",
+          "chain smokers",
+          "the chain smokers",
+          "chainsmoker"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "Closed the Bud Light stage in 2019, then Perry's in 2026."
+      },
+      {
+        "a": "Skrillex",
+        "tier": 60,
+        "aliases": [
+          "skrilex",
+          "sonny moore",
+          "skrillix",
+          "scrillex"
+        ],
+        "src": [
+          0,
+          1,
+          16
+        ]
+      },
+      {
+        "a": "Calvin Harris",
+        "tier": 60,
+        "aliases": [
+          "calvin",
+          "calvin haris",
+          "harris"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Arcade Fire",
+        "tier": 60,
+        "aliases": [
+          "arcadefire",
+          "win butler",
+          "the arcade fire",
+          "arcade fires"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          8
+        ]
+      },
+      {
+        "a": "The Strokes",
+        "tier": 60,
+        "aliases": [
+          "strokes",
+          "julian casablancas",
+          "the stroke"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed the north field in 2010. They were back to close Thursday in 2019."
+      },
+      {
+        "a": "Vampire Weekend",
+        "tier": 60,
+        "aliases": [
+          "vampire weeknd",
+          "ezra koenig",
+          "vw",
+          "vampires weekend"
+        ],
+        "src": [
+          3,
+          18
+        ],
+        "note": "Played opposite The Weeknd in 2018. A choice of weekends."
+      },
+      {
+        "a": "Jack White",
+        "tier": 60,
+        "aliases": [
+          "jack white iii",
+          "jackwhite"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Mumford & Sons",
+        "tier": 60,
+        "aliases": [
+          "mumford",
+          "mumford sons",
+          "mumfords",
+          "marcus mumford",
+          "mumford and son"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Olivia Dean",
+        "tier": 60,
+        "aliases": [
+          "dean",
+          "olivia deen",
+          "olivia deane"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Jennie",
+        "tier": 60,
+        "aliases": [
+          "jennie kim",
+          "jenny",
+          "blackpink",
+          "black pink",
+          "jennie blackpink",
+          "jennie ruby jane",
+          "jennie from blackpink"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "The Smashing Pumpkins",
+        "tier": 60,
+        "aliases": [
+          "smashing pumpkins",
+          "pumpkins",
+          "billy corgan",
+          "smashing pumpkin"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "John Summit",
+        "tier": 60,
+        "aliases": [
+          "summit",
+          "jon summit",
+          "john sumit"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Stray Kids",
+        "tier": 60,
+        "aliases": [
+          "skz",
+          "straykids",
+          "stray kid",
+          "stray kidz"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "J-Hope",
+        "tier": 60,
+        "aliases": [
+          "jhope",
+          "j hope",
+          "bts",
+          "hobi",
+          "jung hoseok",
+          "j hope bts",
+          "jhope from bts",
+          "jhope bts"
+        ],
+        "src": [
+          0,
+          17
+        ],
+        "note": "First Korean artist to headline a major U.S. festival, in 2022."
+      },
+      {
+        "a": "Karol G",
+        "tier": 60,
+        "aliases": [
+          "karolg",
+          "karol",
+          "carol g",
+          "la bichota",
+          "bichota"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "J Balvin",
+        "tier": 60,
+        "aliases": [
+          "balvin",
+          "jbalvin",
+          "jose balvin",
+          "j balvan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lil Baby",
+        "tier": 60,
+        "aliases": [
+          "lilbaby",
+          "lil bby",
+          "little baby"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Machine Gun Kelly",
+        "tier": 60,
+        "aliases": [
+          "mgk",
+          "machinegun kelly",
+          "colson baker",
+          "machine gun kelley"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marshmello",
+        "tier": 60,
+        "aliases": [
+          "marshmallow",
+          "marshmelo",
+          "mello",
+          "dj marshmello"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pearl Jam",
+        "tier": 60,
+        "aliases": [
+          "pearljam",
+          "eddie vedder",
+          "vedder",
+          "perl jam"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rage Against the Machine",
+        "tier": 60,
+        "aliases": [
+          "ratm",
+          "rage",
+          "zack de la rocha",
+          "rage against machine",
+          "tom morello",
+          "rage against"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Fans crashed the gates in 2008, the year they closed Saturday."
+      },
+      {
+        "a": "Florence + the Machine",
+        "tier": 60,
+        "aliases": [
+          "florence",
+          "florence and the machine",
+          "florence the machine",
+          "florence welch",
+          "florence machine",
+          "fatm"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tomorrow X Together",
+        "tier": 85,
+        "aliases": [
+          "txt",
+          "tomorrow by together",
+          "tomorrow together",
+          "tomorrow x together txt",
+          "tubatu"
+        ],
+        "src": [
+          0,
+          17
+        ],
+        "note": "First South Korean band to headline Lolla in Grant Park, in 2023."
+      },
+      {
+        "a": "Melanie Martinez",
+        "tier": 85,
+        "aliases": [
+          "melanie",
+          "mel martinez",
+          "crybaby",
+          "melany martinez",
+          "melanie martines"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "Future",
+        "tier": 85,
+        "aliases": [
+          "future hendrix",
+          "future rapper",
+          "future x metro boomin",
+          "future and metro boomin",
+          "we don t trust you",
+          "future metro"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "Metro Boomin",
+        "tier": 85,
+        "aliases": [
+          "metro",
+          "metro booming",
+          "metroboomin",
+          "young metro"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "Rüfüs Du Sol",
+        "tier": 85,
+        "aliases": [
+          "rufus du sol",
+          "rufus",
+          "rufus de sol",
+          "rufus dusol",
+          "rds",
+          "rufus do sol"
+        ],
+        "src": [
+          10,
+          21
+        ],
+        "note": "Last time they had played Lolla, they said, the crowd was 300 or 400."
+      },
+      {
+        "a": "Korn",
+        "tier": 85,
+        "aliases": [
+          "korn band",
+          "jonathan davis",
+          "kornn",
+          "ko n"
+        ],
+        "src": [
+          10,
+          15
+        ],
+        "note": "The 2025 set was their first Lolla in 28 years."
+      },
+      {
+        "a": "Odesza",
+        "tier": 85,
+        "aliases": [
+          "odeza",
+          "odessa",
+          "odezsa",
+          "oddesza",
+          "odesa"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Closed Bud Light in 2018 and T-Mobile in 2023."
+      },
+      {
+        "a": "The xx",
+        "tier": 85,
+        "aliases": [
+          "xx",
+          "jamie xx",
+          "the x x",
+          "the double x"
+        ],
+        "src": [
+          7,
+          8,
+          13
+        ],
+        "note": "Headlined in 2017 opposite Chance the Rapper, and closed again in 2026."
+      },
+      {
+        "a": "The National",
+        "tier": 85,
+        "aliases": [
+          "national",
+          "matt berninger",
+          "the nationals"
+        ],
+        "src": [
+          3,
+          5
+        ],
+        "note": "Closed Bud Light in 2018, up against Bruno Mars."
+      },
+      {
+        "a": "Flume",
+        "tier": 85,
+        "aliases": [
+          "flum",
+          "harley streten",
+          "flumes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kygo",
+        "tier": 85,
+        "aliases": [
+          "kaigo",
+          "kygo dj",
+          "kigo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Illenium",
+        "tier": 85,
+        "aliases": [
+          "ilenium",
+          "illenium dj",
+          "illennium",
+          "illinium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Journey",
+        "tier": 85,
+        "aliases": [
+          "journey band",
+          "dont stop believin",
+          "don t stop believing",
+          "jorney"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Young Thug",
+        "tier": 85,
+        "aliases": [
+          "thugger",
+          "youngthug",
+          "thug",
+          "yung thug"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "LCD Soundsystem",
+        "tier": 85,
+        "aliases": [
+          "lcd",
+          "lcd sound system",
+          "james murphy",
+          "lcd soundsystems"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Disclosure",
+        "tier": 85,
+        "aliases": [
+          "disclosure duo",
+          "disclosures",
+          "howard and guy lawrence"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ellie Goulding",
+        "tier": 85,
+        "aliases": [
+          "ellie",
+          "goulding",
+          "elli goulding",
+          "ellie golding"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Major Lazer",
+        "tier": 85,
+        "aliases": [
+          "major laser",
+          "majorlazer",
+          "major lazor"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "Closed the Bud Light stage in 2016 and Perry's in 2026."
+      },
+      {
+        "a": "Sam Smith",
+        "tier": 85,
+        "aliases": [
+          "samsmith",
+          "sam smyth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bassnectar",
+        "tier": 85,
+        "aliases": [
+          "bass nectar",
+          "basnectar"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Outkast",
+        "tier": 85,
+        "aliases": [
+          "out kast",
+          "outcast",
+          "andre 3000",
+          "big boi",
+          "andre three thousand"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kings of Leon",
+        "tier": 85,
+        "aliases": [
+          "kol",
+          "king of leon",
+          "kings of lion",
+          "caleb followill"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed in 2009 and 2014."
+      },
+      {
+        "a": "Nine Inch Nails",
+        "tier": 85,
+        "aliases": [
+          "nin",
+          "trent reznor",
+          "nine inch nail",
+          "9 inch nails"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed in 2008 and 2013."
+      },
+      {
+        "a": "The Cure",
+        "tier": 85,
+        "aliases": [
+          "cure",
+          "robert smith",
+          "the cures"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Phoenix",
+        "tier": 85,
+        "aliases": [
+          "phoenix band",
+          "pheonix",
+          "thomas mars"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Black Keys",
+        "tier": 85,
+        "aliases": [
+          "black keys",
+          "black key",
+          "dan auerbach",
+          "the black key"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "On the bill in 2005, 2007, 2008 and 2010 before they got to close, in 2012."
+      },
+      {
+        "a": "Black Sabbath",
+        "tier": 85,
+        "aliases": [
+          "sabbath",
+          "ozzy osbourne",
+          "ozzy",
+          "blacksabbath"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Time Out says the 2012 set played to a half empty field."
+      },
+      {
+        "a": "Avicii",
+        "tier": 85,
+        "aliases": [
+          "avici",
+          "avichi",
+          "tim bergling",
+          "aviici"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Justice",
+        "tier": 85,
+        "aliases": [
+          "justice duo",
+          "justice band",
+          "french justice"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Muse",
+        "tier": 85,
+        "aliases": [
+          "muse band",
+          "matt bellamy",
+          "muze"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          9
+        ],
+        "note": "Closed in 2007 and 2011. In 2017 the storm gave them about three songs."
+      },
+      {
+        "a": "deadmau5",
+        "tier": 85,
+        "aliases": [
+          "deadmaus",
+          "dead mouse",
+          "deadmouse",
+          "dead mau5",
+          "joel zimmerman"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ],
+        "note": "Drew a sea of people in 2011 while the rain poured down."
+      },
+      {
+        "a": "Weezer",
+        "tier": 85,
+        "aliases": [
+          "weezer band",
+          "rivers cuomo",
+          "wezzer",
+          "weaser"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed a stage at the first Chicago Lolla in 2005."
+      },
+      {
+        "a": "Soundgarden",
+        "tier": 85,
+        "aliases": [
+          "sound garden",
+          "chris cornell",
+          "soundgardens"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tool",
+        "tier": 85,
+        "aliases": [
+          "tool band",
+          "maynard",
+          "maynard james keenan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "DJ Snake",
+        "tier": 85,
+        "aliases": [
+          "djsnake",
+          "snake",
+          "dj snakes"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Zedd",
+        "tier": 85,
+        "aliases": [
+          "zed",
+          "anton zaslavski",
+          "zeddd"
+        ],
+        "src": [
+          0,
+          2,
+          19
+        ],
+        "note": "Fans stood on porta potties to see him close Perry's in 2018."
+      },
+      {
+        "a": "Martin Garrix",
+        "tier": 85,
+        "aliases": [
+          "garrix",
+          "martin garix",
+          "martin garricks"
+        ],
+        "src": [
+          0,
+          10
+        ]
+      },
+      {
+        "a": "Steve Aoki",
+        "tier": 85,
+        "aliases": [
+          "aoki",
+          "steve aioki",
+          "steveaoki",
+          "cake guy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Diplo",
+        "tier": 85,
+        "aliases": [
+          "dj diplo",
+          "diplow",
+          "thomas wesley"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dom Dolla",
+        "tier": 85,
+        "aliases": [
+          "domdolla",
+          "dollapalooza",
+          "dom dola",
+          "dom doller"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Stranded in Ibiza before his 2025 set. Lolla sent a private jet."
+      },
+      {
+        "a": "Kaskade",
+        "tier": 85,
+        "aliases": [
+          "cascade",
+          "kaskad",
+          "kascade"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Closed Perry's in 2012, 2015 and 2022."
+      },
+      {
+        "a": "Kid Cudi",
+        "tier": 85,
+        "aliases": [
+          "cudi",
+          "kid cuddy",
+          "kidcudi",
+          "cudder",
+          "kid cuddi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lil Uzi Vert",
+        "tier": 85,
+        "aliases": [
+          "lil uzi",
+          "uzi",
+          "uzi vert",
+          "little uzi vert"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Playboi Carti",
+        "tier": 85,
+        "aliases": [
+          "carti",
+          "playboy carti",
+          "playboi cardi",
+          "king vamp"
+        ],
+        "src": [
+          0,
+          18
+        ],
+        "note": "Closed the American Eagle stage in 2018. The crowd was lost in a cloud of dust."
+      },
+      {
+        "a": "Modest Mouse",
+        "tier": 85,
+        "aliases": [
+          "modestmouse",
+          "isaac brock",
+          "modest mice"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jane's Addiction",
+        "tier": 85,
+        "aliases": [
+          "janes addiction",
+          "perry farrell",
+          "jane addiction",
+          "perry farrel",
+          "perry ferrell"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Death Cab for Cutie",
+        "tier": 85,
+        "aliases": [
+          "death cab",
+          "dcfc",
+          "deathcab",
+          "ben gibbard death cab"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Postal Service",
+        "tier": 85,
+        "aliases": [
+          "postal service",
+          "usps",
+          "such great heights",
+          "the post service",
+          "ben gibbard postal service"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Frank Ocean",
+        "tier": 85,
+        "aliases": [
+          "frank",
+          "ocean",
+          "frankocean",
+          "frank oceans"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Closed the Google Play stage in 2012."
+      },
+      {
+        "a": "Porter Robinson",
+        "tier": 85,
+        "aliases": [
+          "porter",
+          "porter robison",
+          "porter robertson"
+        ],
+        "src": [
+          9
+        ],
+        "note": "Was about half an hour into closing Perry's in 2017 when the park evacuated."
+      },
+      {
+        "a": "The Lumineers",
+        "tier": 85,
+        "aliases": [
+          "lumineers",
+          "luminers",
+          "ho hey",
+          "the luminers"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Closed the Lake Shore stage in 2013."
+      },
+      {
+        "a": "Halsey",
+        "tier": 85,
+        "aliases": [
+          "halsy",
+          "halsie",
+          "ashley frangipane"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jack Harlow",
+        "tier": 85,
+        "aliases": [
+          "harlow",
+          "jack harlo",
+          "jackharlow"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Benson Boone",
+        "tier": 85,
+        "aliases": [
+          "benson",
+          "boone",
+          "benson boon",
+          "backflip guy"
+        ],
+        "src": [
+          0,
+          22
+        ],
+        "note": "Closed the IHG stage on Thursday in 2024."
+      },
+      {
+        "a": "Khalid",
+        "tier": 85,
+        "aliases": [
+          "kalid",
+          "khalid robinson",
+          "khaled",
+          "khalid singer"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Kesha",
+        "tier": 85,
+        "aliases": [
+          "ke$ha",
+          "ke ha",
+          "keha",
+          "kesha sebert",
+          "tik tok"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Closed the little BMI stage in 2009."
+      },
+      {
+        "a": "Depeche Mode",
+        "tier": 100,
+        "aliases": [
+          "depeche",
+          "dave gahan",
+          "depech mode",
+          "depeshe mode"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "In 2009 they closed something called the Chicago 2016 Stage."
+      },
+      {
+        "a": "Widespread Panic",
+        "tier": 100,
+        "aliases": [
+          "wsp",
+          "wide spread panic",
+          "widespread"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed the SBC West Stage in 2005."
+      },
+      {
+        "a": "Pixies",
+        "tier": 100,
+        "aliases": [
+          "the pixies",
+          "frank black",
+          "black francis",
+          "pixie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Primus",
+        "tier": 100,
+        "aliases": [
+          "les claypool",
+          "primus band",
+          "primis"
+        ],
+        "src": [
+          1
+        ],
+        "note": "At the top of the 2005 poster, but not the last act on their stage."
+      },
+      {
+        "a": "Dinosaur Jr.",
+        "tier": 100,
+        "aliases": [
+          "dinosaur jr",
+          "dinosaur junior",
+          "dino jr",
+          "j mascis"
+        ],
+        "src": [
+          1
+        ],
+        "note": "At the top of the 2005 poster, but not the last act on their stage."
+      },
+      {
+        "a": "Ween",
+        "tier": 100,
+        "aliases": [
+          "ween band",
+          "gene ween",
+          "weem"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "In 2006 they were billed above Wilco."
+      },
+      {
+        "a": "Manu Chao",
+        "tier": 100,
+        "aliases": [
+          "manuchao",
+          "manu ciao",
+          "manu chow"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Raconteurs",
+        "tier": 100,
+        "aliases": [
+          "raconteurs",
+          "racontours",
+          "the racontuers",
+          "brendan benson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Flaming Lips",
+        "tier": 100,
+        "aliases": [
+          "flaming lips",
+          "wayne coyne",
+          "flaming lip"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Wilco",
+        "tier": 100,
+        "aliases": [
+          "jeff tweedy",
+          "wilco band",
+          "wilko",
+          "tweedy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ben Harper",
+        "tier": 100,
+        "aliases": [
+          "ben harper and the innocent criminals",
+          "innocent criminals",
+          "harper",
+          "ben harpur"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Iggy and the Stooges",
+        "tier": 100,
+        "aliases": [
+          "iggy pop",
+          "the stooges",
+          "stooges",
+          "iggy",
+          "iggy pop and the stooges"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Interpol",
+        "tier": 100,
+        "aliases": [
+          "interpol band",
+          "paul banks",
+          "interpole"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Yeah Yeah Yeahs",
+        "tier": 100,
+        "aliases": [
+          "yyys",
+          "yeah yeah yeah",
+          "karen o",
+          "the yeah yeah yeahs"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Stepped into the Beastie Boys' slot in 2009."
+      },
+      {
+        "a": "My Morning Jacket",
+        "tier": 100,
+        "aliases": [
+          "mmj",
+          "jim james",
+          "morning jacket",
+          "my morning jackets"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Girl Talk",
+        "tier": 100,
+        "aliases": [
+          "girltalk",
+          "gregg gillis",
+          "girl talk dj"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Closed the Citi Stage in 2008. Time Out dates the DJ era from that set."
+      },
+      {
+        "a": "Zeds Dead",
+        "tier": 100,
+        "aliases": [
+          "zedsdead",
+          "zed s dead",
+          "zeds ded"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Crystal Castles",
+        "tier": 100,
+        "aliases": [
+          "crystal castle",
+          "cristal castles",
+          "alice glass"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Mac DeMarco",
+        "tier": 100,
+        "aliases": [
+          "mac",
+          "demarco",
+          "mac demarko",
+          "mac de marco"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Rae Sremmurd",
+        "tier": 100,
+        "aliases": [
+          "rae sremurd",
+          "rae sremmund",
+          "swae lee",
+          "ray sremmurd",
+          "black beatles"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Galantis",
+        "tier": 100,
+        "aliases": [
+          "galantus",
+          "galantes",
+          "gallantis"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Excision",
+        "tier": 100,
+        "aliases": [
+          "excission",
+          "excision dj",
+          "exision"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Alesso",
+        "tier": 100,
+        "aliases": [
+          "allesso",
+          "aleso",
+          "dj alesso"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "RL Grime",
+        "tier": 100,
+        "aliases": [
+          "rlgrime",
+          "rl grimes",
+          "r l grime"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "NGHTMRE",
+        "tier": 100,
+        "aliases": [
+          "nightmare",
+          "nghtmare",
+          "nghtmre dj",
+          "gud vibrations nghtmre"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Slander",
+        "tier": 100,
+        "aliases": [
+          "slander duo",
+          "dj slander",
+          "slanders",
+          "gud vibrations slander"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Snails",
+        "tier": 100,
+        "aliases": [
+          "dj snails",
+          "snails dj",
+          "vomitstep"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sheck Wes",
+        "tier": 100,
+        "aliases": [
+          "sheckwes",
+          "mo bamba",
+          "shek wes",
+          "sheck west"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "$uicideboy$",
+        "tier": 100,
+        "aliases": [
+          "suicideboys",
+          "suicide boys",
+          "uicideboy",
+          "uicideboys",
+          "suicideboy",
+          "g59"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Alison Wonderland",
+        "tier": 100,
+        "aliases": [
+          "allison wonderland",
+          "alice in wonderland",
+          "alison wonder land"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Zhu",
+        "tier": 100,
+        "aliases": [
+          "zhu dj",
+          "zoo",
+          "dj zhu"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rezz",
+        "tier": 100,
+        "aliases": [
+          "rez",
+          "space mom",
+          "dj rezz"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Denzel Curry",
+        "tier": 100,
+        "aliases": [
+          "denzel",
+          "denzal curry",
+          "zeltron",
+          "denzel currie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Subtronics",
+        "tier": 100,
+        "aliases": [
+          "subtronic",
+          "sub tronics",
+          "sub tronix"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pusha T",
+        "tier": 100,
+        "aliases": [
+          "pushat",
+          "pusha",
+          "push a t",
+          "king push"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Louis the Child",
+        "tier": 100,
+        "aliases": [
+          "louis child",
+          "ltc",
+          "lewis the child",
+          "louie the child"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fisher",
+        "tier": 100,
+        "aliases": [
+          "fisher dj",
+          "dj fisher",
+          "losing it",
+          "paul fisher"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Knock2",
+        "tier": 100,
+        "aliases": [
+          "knock 2",
+          "knock two",
+          "knocktwo"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Two Friends",
+        "tier": 100,
+        "aliases": [
+          "2 friends",
+          "twofriends",
+          "big bootie mix",
+          "big bootie"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Worship",
+        "tier": 100,
+        "aliases": [
+          "worship dnb",
+          "sub focus",
+          "worship drum and bass"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Disco Lines",
+        "tier": 100,
+        "aliases": [
+          "disco line",
+          "discolines",
+          "disco lines dj"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Empire of the Sun",
+        "tier": 100,
+        "aliases": [
+          "empire of sun",
+          "eots",
+          "luke steele",
+          "walking on a dream"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "2ManyDJs",
+        "tier": 100,
+        "aliases": [
+          "2 many djs",
+          "too many djs",
+          "soulwax",
+          "two many djs",
+          "2many djs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Digitalism",
+        "tier": 100,
+        "aliases": [
+          "digitalism dj",
+          "digitalizm",
+          "digitalisim"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pretty Lights",
+        "tier": 100,
+        "aliases": [
+          "prettylights",
+          "pretty light",
+          "derek vincent smith"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Santigold",
+        "tier": 100,
+        "aliases": [
+          "santogold",
+          "santi gold",
+          "santi white"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Steve Angello",
+        "tier": 100,
+        "aliases": [
+          "angello",
+          "steve angelo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Knife Party",
+        "tier": 100,
+        "aliases": [
+          "knifeparty",
+          "knife partey",
+          "internet friends",
+          "rob swire"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Krewella",
+        "tier": 100,
+        "aliases": [
+          "krewela",
+          "crewella",
+          "kruella"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nero",
+        "tier": 100,
+        "aliases": [
+          "nero dj",
+          "nero band",
+          "nerro",
+          "promises nero"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Flosstradamus",
+        "tier": 100,
+        "aliases": [
+          "floss",
+          "flostradamus",
+          "flosstradamous",
+          "flossy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hardwell",
+        "tier": 100,
+        "aliases": [
+          "hard well",
+          "dj hardwell",
+          "hardwel"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Die Antwoord",
+        "tier": 100,
+        "aliases": [
+          "die antword",
+          "antwoord",
+          "yolandi",
+          "ninja and yolandi",
+          "die antwort"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Spoon",
+        "tier": 100,
+        "aliases": [
+          "spoon band",
+          "britt daniel",
+          "spooon"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Patti Smith",
+        "tier": 100,
+        "aliases": [
+          "patty smith",
+          "patti smyth",
+          "pattismith"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "TV on the Radio",
+        "tier": 100,
+        "aliases": [
+          "tvotr",
+          "tv on radio",
+          "tv on the radios"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hot Chip",
+        "tier": 100,
+        "aliases": [
+          "hotchip",
+          "hot chips",
+          "hot chip band"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Beach House",
+        "tier": 100,
+        "aliases": [
+          "beachhouse",
+          "the beach house",
+          "victoria legrand"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cat Power",
+        "tier": 100,
+        "aliases": [
+          "catpower",
+          "chan marshall",
+          "cat powers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Animal Collective",
+        "tier": 100,
+        "aliases": [
+          "animal collectives",
+          "ancoll",
+          "anco",
+          "panda bear"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Silversun Pickups",
+        "tier": 100,
+        "aliases": [
+          "silver sun pickups",
+          "silversun",
+          "silversun pickup"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Band of Horses",
+        "tier": 100,
+        "aliases": [
+          "band of horse",
+          "bandofhorses",
+          "the funeral band"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cypress Hill",
+        "tier": 100,
+        "aliases": [
+          "cypresshill",
+          "cypruss hill",
+          "cyprus hill",
+          "b real"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Violent Femmes",
+        "tier": 100,
+        "aliases": [
+          "violent fems",
+          "the violent femmes",
+          "femmes",
+          "gordon gano"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sleater-Kinney",
+        "tier": 100,
+        "aliases": [
+          "sleater kinney",
+          "sleaterkinney",
+          "carrie brownstein",
+          "slater kinney"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "M83",
+        "tier": 100,
+        "aliases": [
+          "m 83",
+          "m eighty three",
+          "midnight city"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bloc Party",
+        "tier": 100,
+        "aliases": [
+          "block party",
+          "kele okereke",
+          "blocparty"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Miike Snow",
+        "tier": 100,
+        "aliases": [
+          "mike snow",
+          "miikesnow",
+          "miike snows"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Grimes",
+        "tier": 100,
+        "aliases": [
+          "claire boucher",
+          "grimez",
+          "grimes singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ghost",
+        "tier": 100,
+        "aliases": [
+          "ghost band",
+          "ghost bc",
+          "papa emeritus",
+          "tobias forge"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vic Mensa",
+        "tier": 100,
+        "aliases": [
+          "vicmensa",
+          "mensa",
+          "vic menza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lykke Li",
+        "tier": 100,
+        "aliases": [
+          "likke li",
+          "lykke lee",
+          "lyke li",
+          "i follow rivers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "G-Eazy",
+        "tier": 100,
+        "aliases": [
+          "g eazy",
+          "geazy",
+          "g easy",
+          "gerald"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Flying Lotus",
+        "tier": 100,
+        "aliases": [
+          "flylo",
+          "flying lotos",
+          "fly lo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gary Clark Jr.",
+        "tier": 100,
+        "aliases": [
+          "gary clark jr",
+          "gary clark",
+          "gary clark junior"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Phantogram",
+        "tier": 100,
+        "aliases": [
+          "phantagram",
+          "phantograms",
+          "phantom gram"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cut Copy",
+        "tier": 100,
+        "aliases": [
+          "cutcopy",
+          "cut and copy",
+          "cut copies"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Young the Giant",
+        "tier": 100,
+        "aliases": [
+          "young giant",
+          "youngthegiant",
+          "ytg"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Head and the Heart",
+        "tier": 100,
+        "aliases": [
+          "head and the heart",
+          "head and heart",
+          "the head and heart"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Madeon",
+        "tier": 100,
+        "aliases": [
+          "madeonn",
+          "madion",
+          "hugo leclercq"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bring Me the Horizon",
+        "tier": 100,
+        "aliases": [
+          "bmth",
+          "bring me horizon",
+          "oli sykes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kim Petras",
+        "tier": 100,
+        "aliases": [
+          "petras",
+          "kim petra",
+          "kim petrus"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Omar Apollo",
+        "tier": 100,
+        "aliases": [
+          "omar",
+          "omar apolo",
+          "apollo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Oliver Tree",
+        "tier": 100,
+        "aliases": [
+          "olivertree",
+          "oliver trees",
+          "oliver tre"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Caroline Polachek",
+        "tier": 100,
+        "aliases": [
+          "polachek",
+          "caroline polacheck",
+          "caroline polacek",
+          "caroline"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Willow",
+        "tier": 100,
+        "aliases": [
+          "willow smith",
+          "wilow",
+          "whip my hair"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "girl in red",
+        "tier": 100,
+        "aliases": [
+          "girlinred",
+          "the girl in red",
+          "marie ulven"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lainey Wilson",
+        "tier": 100,
+        "aliases": [
+          "lainey",
+          "laney wilson",
+          "lainy wilson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Yung Gravy",
+        "tier": 100,
+        "aliases": [
+          "young gravy",
+          "gravy",
+          "yung gravey"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Knocked Loose",
+        "tier": 100,
+        "aliases": [
+          "knock loose",
+          "knockedloose",
+          "bryan garris"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Rose",
+        "tier": 100,
+        "aliases": [
+          "rose band",
+          "the rose kpop",
+          "kim woosung"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Two Door Cinema Club",
+        "tier": 100,
+        "aliases": [
+          "tdcc",
+          "two door",
+          "2 door cinema club",
+          "two doors cinema club"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Yoasobi",
+        "tier": 100,
+        "aliases": [
+          "yoa sobi",
+          "yoasobe",
+          "yoasobi band"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Viagra Boys",
+        "tier": 100,
+        "aliases": [
+          "viagraboys",
+          "viagra boy",
+          "viagra"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Freddie Gibbs",
+        "tier": 100,
+        "aliases": [
+          "freddy gibbs",
+          "gibbs",
+          "gangsta gibbs"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "DJ Trixie Mattel",
+        "tier": 100,
+        "aliases": [
+          "trixie mattel",
+          "trixie",
+          "trixie matel"
+        ],
+        "src": [
+          13
+        ],
+        "note": "Had the 9 to 10 p.m. slot on the Airbnb stage in 2026."
+      },
+      {
+        "a": "Ado",
+        "tier": 100,
+        "aliases": [
+          "ado singer",
+          "ado japan",
+          "usseewa"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Chvrches",
+        "tier": 100,
+        "aliases": [
+          "churches",
+          "chverches",
+          "lauren mayberry",
+          "chvrchs"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "St. Vincent",
+        "tier": 100,
+        "aliases": [
+          "st vincent",
+          "saint vincent",
+          "annie clark",
+          "st vincint"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "NF",
+        "tier": 100,
+        "aliases": [
+          "nf rapper",
+          "nathan feuerstein"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "King Princess",
+        "tier": 100,
+        "aliases": [
+          "kingprincess",
+          "mikaela straus"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Slash",
+        "tier": 100,
+        "aliases": [
+          "slash guns n roses",
+          "slash and myles kennedy",
+          "myles kennedy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Judah & the Lion",
+        "tier": 100,
+        "aliases": [
+          "judah and lion",
+          "judah the lion",
+          "judah"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mark Ronson",
+        "tier": 100,
+        "aliases": [
+          "ronson",
+          "mark ronsen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eric Church",
+        "tier": 100,
+        "aliases": [
+          "church",
+          "eric churh"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Andrew Bird",
+        "tier": 100,
+        "aliases": [
+          "andrewbird",
+          "andrew byrd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "of Montreal",
+        "tier": 100,
+        "aliases": [
+          "montreal",
+          "kevin barnes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chromeo",
+        "tier": 100,
+        "aliases": [
+          "cromeo",
+          "chromio"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Edward Sharpe and the Magnetic Zeros",
+        "tier": 100,
+        "aliases": [
+          "edward sharpe",
+          "magnetic zeros",
+          "edward sharp",
+          "edward sharp and the magnetic zeros"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Neon Trees",
+        "tier": 100,
+        "aliases": [
+          "neon tree",
+          "tyler glenn"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Temper Trap",
+        "tier": 100,
+        "aliases": [
+          "temper trap",
+          "sweet disposition"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jimmy Cliff",
+        "tier": 100,
+        "aliases": [
+          "jimmycliff",
+          "jimmy clif"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Christina Perri",
+        "tier": 100,
+        "aliases": [
+          "perri",
+          "christina perry",
+          "cristina perri"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Pretty Reckless",
+        "tier": 100,
+        "aliases": [
+          "pretty reckless",
+          "taylor momsen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cold War Kids",
+        "tier": 100,
+        "aliases": [
+          "cold war kid",
+          "cwk"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Beirut",
+        "tier": 100,
+        "aliases": [
+          "zach condon",
+          "beruit"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Explosions in the Sky",
+        "tier": 100,
+        "aliases": [
+          "explosions",
+          "eits",
+          "explosion in the sky"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ratatat",
+        "tier": 100,
+        "aliases": [
+          "rat a tat",
+          "ratatatat"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wale",
+        "tier": 100,
+        "aliases": [
+          "wale rapper",
+          "walé"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Walk Off the Earth",
+        "tier": 100,
+        "aliases": [
+          "walk off earth",
+          "wote"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Royal Blood",
+        "tier": 100,
+        "aliases": [
+          "royalblood"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Last Shadow Puppets",
+        "tier": 100,
+        "aliases": [
+          "last shadow puppets",
+          "shadow puppets",
+          "miles kane"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Flatbush Zombies",
+        "tier": 100,
+        "aliases": [
+          "flatbush",
+          "flatbush zombie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Angels & Airwaves",
+        "tier": 100,
+        "aliases": [
+          "ava",
+          "angels airwaves",
+          "angels and airwave",
+          "tom delonge"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marc Rebillet",
+        "tier": 100,
+        "aliases": [
+          "rebillet",
+          "loop daddy",
+          "mark rebillet"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Big Wild",
+        "tier": 100,
+        "aliases": [
+          "bigwild"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ashnikko",
+        "tier": 100,
+        "aliases": [
+          "ashniko",
+          "ashnico"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Banks",
+        "tier": 100,
+        "aliases": [
+          "jillian banks",
+          "banks singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bob Moses",
+        "tier": 100,
+        "aliases": [
+          "bobmoses"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chelsea Cutler",
+        "tier": 100,
+        "aliases": [
+          "cutler",
+          "chelsea cuttler"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Polo & Pan",
+        "tier": 100,
+        "aliases": [
+          "polo pan",
+          "polo and pam"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gayle",
+        "tier": 100,
+        "aliases": [
+          "gayle abcdefu",
+          "abcdefu"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "L'Impératrice",
+        "tier": 100,
+        "aliases": [
+          "l imperatrice",
+          "limperatrice",
+          "imperatrice"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Garden",
+        "tier": 100,
+        "aliases": [
+          "garden",
+          "the garden band"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Backseat Lovers",
+        "tier": 100,
+        "aliases": [
+          "backseat lovers",
+          "back seat lovers",
+          "kilby girl"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jessie Reyez",
+        "tier": 100,
+        "aliases": [
+          "reyez",
+          "jessie reyes",
+          "jesse reyez"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "In This Moment",
+        "tier": 100,
+        "aliases": [
+          "in the moment",
+          "maria brink"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Daði Freyr",
+        "tier": 100,
+        "aliases": [
+          "dadi freyr",
+          "dadi",
+          "dadi freyer",
+          "daoi freyr",
+          "daði"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Hippo Campus",
+        "tier": 100,
+        "aliases": [
+          "hippocampus",
+          "hippo"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Ben Böhmer",
+        "tier": 100,
+        "aliases": [
+          "ben bohmer",
+          "bohmer",
+          "ben boehmer"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Kevin Abstract",
+        "tier": 100,
+        "aliases": [
+          "abstract",
+          "kevin abstrack"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Broken Social Scene",
+        "tier": 100,
+        "aliases": [
+          "bss",
+          "broken social"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The New Pornographers",
+        "tier": 100,
+        "aliases": [
+          "new pornographers",
+          "neko case"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Thievery Corporation",
+        "tier": 100,
+        "aliases": [
+          "thievery corp",
+          "thievery"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Peter Bjorn and John",
+        "tier": 100,
+        "aliases": [
+          "peter bjorn john",
+          "pb and j",
+          "young folks"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Rapture",
+        "tier": 100,
+        "aliases": [
+          "rapture",
+          "house of jealous lovers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Deerhunter",
+        "tier": 100,
+        "aliases": [
+          "deer hunter",
+          "bradford cox"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Digable Planets",
+        "tier": 100,
+        "aliases": [
+          "digable",
+          "digible planets",
+          "diggable planets"
+        ],
+        "src": [
+          0,
+          23
+        ],
+        "note": "Closed at the far end of the field from Weezer in 2005."
+      },
+      {
+        "a": "aespa",
+        "tier": 100,
+        "aliases": [
+          "espa",
+          "ae spa",
+          "karina"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Wet Leg",
+        "tier": 100,
+        "aliases": [
+          "wetleg",
+          "wet legs",
+          "chaise longue"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Geese",
+        "tier": 100,
+        "aliases": [
+          "geese band",
+          "cameron winter"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Portugal. The Man",
+        "tier": 100,
+        "aliases": [
+          "portugal the man",
+          "portugal",
+          "feel it still",
+          "ptm"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "The Wailers",
+        "tier": 100,
+        "aliases": [
+          "wailers",
+          "bob marley and the wailers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "CSS",
+        "tier": 100,
+        "aliases": [
+          "cansei de ser sexy",
+          "css band"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Battles",
+        "tier": 100,
+        "aliases": [
+          "battles band"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Cool Kids",
+        "tier": 100,
+        "aliases": [
+          "cool kids"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Walkmen",
+        "tier": 100,
+        "aliases": [
+          "walkmen",
+          "hamilton leithauser"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Dandy Warhols",
+        "tier": 100,
+        "aliases": [
+          "dandy warhols",
+          "dandy warhol"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Café Tacvba",
+        "tier": 100,
+        "aliases": [
+          "cafe tacuba",
+          "cafe tacvba",
+          "tacuba"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Femi Kuti",
+        "tier": 100,
+        "aliases": [
+          "kuti",
+          "femi kutti"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lady Sovereign",
+        "tier": 100,
+        "aliases": [
+          "lady sov",
+          "sovereign"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Blues Traveler",
+        "tier": 100,
+        "aliases": [
+          "blues traveller",
+          "john popper"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Blackalicious",
+        "tier": 100,
+        "aliases": [
+          "blackalicous",
+          "gift of gab"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sharon Jones & the Dap-Kings",
+        "tier": 100,
+        "aliases": [
+          "sharon jones",
+          "dap kings"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Stephen Malkmus",
+        "tier": 100,
+        "aliases": [
+          "malkmus",
+          "stephen malkmus and the jicks"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Atmosphere",
+        "tier": 100,
+        "aliases": [
+          "atmosphere rapper",
+          "slug atmosphere"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Slightly Stoopid",
+        "tier": 100,
+        "aliases": [
+          "slightly stupid"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Darkside",
+        "tier": 100,
+        "aliases": [
+          "dark side",
+          "nicolas jaar"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Arcs",
+        "tier": 100,
+        "aliases": [
+          "arcs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dev",
+        "tier": 100,
+        "aliases": [
+          "dev singer",
+          "like a g6"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lorna Shore",
+        "tier": 100,
+        "aliases": [
+          "lornashore"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mckenna Grace",
+        "tier": 100,
+        "aliases": [
+          "mckenna",
+          "mckena grace",
+          "mackenna grace"
+        ],
+        "src": [
+          0,
+          22
+        ]
+      },
+      {
+        "a": "Nothing, Nowhere",
+        "tier": 100,
+        "aliases": [
+          "nothing nowhere"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dillon Francis",
+        "tier": 100,
+        "aliases": [
+          "dillon",
+          "dylan francis",
+          "dillion francis",
+          "dj hanzel"
+        ],
+        "src": [
+          24
+        ]
+      }
+    ]
   }
 ]

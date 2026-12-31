@@ -10308,5 +10308,4355 @@
     ]
    }
   ]
+ },
+ {
+  "id": "campus-gone-building",
+  "category": "campus",
+  "prompt": "Name a campus building that isn't there anymore.",
+  "hint": "Torn down, not just closed or sold. Dorms and labs count.",
+  "rule": "Accept any building or stadium of the University (including the 1856 to 1886 university), or owned by it when it came down, that has been demolished. Evidence is a report of demolition, a demolished mark in the library's Photographic Archive (the word Demolished, or a grid code with an added H), or, for Phemister, Whitman and Ingleside, an archive record plus absence from the 2024 campus map. Reject buildings that still stand under another use or owner (Shoreland, Broadview, Blackstone, Maclean, New Grad, Breckinridge, Stony Island, Bartlett Gym, Wyler, Young Memorial), unbuilt proposals, and neighborhood buildings the University never owned.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/technicalinfo.html",
+    "title": "Technical Information (grid codes with an added H mark demolished sites), University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://www.lib.uchicago.edu/photofiles/about.html",
+    "title": "About the Archival Photofiles, University of Chicago Library"
+   },
+   {
+    "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+    "title": "University of Chicago Directory Map 2024"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Housing_at_the_University_of_Chicago",
+    "title": "Housing at the University of Chicago, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stagg_Field",
+    "title": "Stagg Field, Wikipedia"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=25722",
+    "title": "Unbuilt UChicago: The University's Many Attempts to Build a Megadorm, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagomaroon.com/44914/news/demolition-of-accelerator-and-high-energy-physics-buildings-begins-university-to-build-new-engineering-and-science-facility/",
+    "title": "Demolition of Accelerator and High Energy Physics Buildings Begins, Chicago Maroon"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/long-and-strange-lives-enrico-fermis-accelerator-building-university-chicago",
+    "title": "The long and strange lives of Enrico Fermi's accelerator building, UChicago News"
+   },
+   {
+    "url": "https://geosci.uchicago.edu/chisir/ChiSIR-RI.html",
+    "title": "Research Institutes building 1950-2012, Department of the Geophysical Sciences"
+   },
+   {
+    "url": "https://125.uchicago.edu/then-and-now/research-institutes-william-eckhardt-research-center/",
+    "title": "Research Institutes / William Eckhardt Research Center, 125th Anniversary"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20130228/hyde-park/university-of-chicago-plans-raze-original-faculty-club",
+    "title": "University of Chicago Plans to Raze Original Faculty Club, DNAinfo"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20160331/hyde-park/u-of-c-demolish-mott-building-make-way-for-star-architects-project",
+    "title": "U. of C. To Demolish Mott Building, DNAinfo"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Men%27s_Gymnasium_(University_of_Chicago)",
+    "title": "Men's Gymnasium (University of Chicago), Wikipedia"
+   },
+   {
+    "url": "https://college.uchicago.edu/news/campus-stories/library-isnt-evolution-harper-memorial-library",
+    "title": "The library that isn't: the evolution of Harper Memorial Library, UChicago College"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=1110",
+    "title": "More grey city, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagoyimby.com/2023/06/demolition-completes-for-harper-court-phase-2-in-hyde-park.html",
+    "title": "Demolition Completes for Harper Court Phase 2, Chicago YIMBY"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20130403/hyde-park/ronald-reagans-boyhood-home-being-demolished-by-university-of-chicago",
+    "title": "Ronald Reagan's Boyhood Home Being Demolished by University of Chicago, DNAinfo"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/old-hospital-in-hyde-park-is-now-a-memory",
+    "title": "Old Hospital In Hyde Park Is Now A Memory, CBS Chicago"
+   },
+   {
+    "url": "https://chicagomaroon.com/27156/news/university-demolish-taxi-building/",
+    "title": "University to Demolish Taxi Building, Chicago Maroon"
+   },
+   {
+    "url": "https://thecore.uchicago.edu/Winter2017/departments/postwar-prefabs.shtml",
+    "title": "Forgotten history: Postwar prefabs, The Core"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/George_Williams_College_(Chicago)",
+    "title": "George Williams College (Chicago), Wikipedia"
+   },
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/documents/Boyer_Kind_0f_University_WEB.pdf",
+    "title": "John W. Boyer, The Kind of University That We Desire to Become"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Old_University_of_Chicago",
+    "title": "Old University of Chicago, Wikipedia"
+   },
+   {
+    "url": "https://www.energy.gov/sites/default/files/2022-07/ChicagoSouthFactSheet.pdf",
+    "title": "Chicago South, Illinois, Site Fact Sheet, U.S. Department of Energy"
+   },
+   {
+    "url": "https://chicago.urbanize.city/node/12618",
+    "title": "Campus South parking structure at 1306 E. 61st, Urbanize Chicago"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-02190.xml",
+    "title": "Ellis Hall, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-04985.xml",
+    "title": "Lexington Hall, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf7-02277.xml",
+    "title": "Greenwood Hall, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-06494.xml",
+    "title": "Ricketts Laboratory North, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-02216.xml",
+    "title": "Experimental Biology Building, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-00506.xml",
+    "title": "Barnes Laboratory, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07310.xml",
+    "title": "Shop Building, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-01898.xml",
+    "title": "Computation Center, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-04836.xml",
+    "title": "Kimbark Hall, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-00665.xml",
+    "title": "Beatrice Hotel, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-08932.xml",
+    "title": "Zoller Research Facility, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07568.xml",
+    "title": "Social Service Administration Research Center, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07306.xml",
+    "title": "Shanty, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-05692.xml",
+    "title": "Dallas B. Phemister Hall, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-08389.xml",
+    "title": "Whitman Laboratory, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07439.xml",
+    "title": "Snell Hall, From East 2, University of Chicago Photographic Archive"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Pierce Tower",
+    "tier": 10,
+    "aliases": [
+     "pierce",
+     "pierce hall",
+     "stanley pierce hall",
+     "stanley r pierce hall",
+     "peirce",
+     "peirce tower",
+     "pearce tower",
+     "pierce dorm",
+     "pierce dining hall"
+    ],
+    "src": [
+     3,
+     5
+    ],
+    "note": "Famous for exploding toilets near the end. Down in 2013, and Campus North took the site."
+   },
+   {
+    "a": "Old Stagg Field",
+    "tier": 10,
+    "aliases": [
+     "stagg field",
+     "stagg",
+     "original stagg field",
+     "old stagg",
+     "west stands",
+     "the stands",
+     "marshall field",
+     "football stadium",
+     "old football stadium",
+     "the stadium",
+     "old stadium",
+     "stag field",
+     "stagg stadium",
+     "fermi pile",
+     "the fermi pile",
+     "the pile",
+     "nuclear reactor",
+     "squash court",
+     "squash courts",
+     "chicago pile 1",
+     "cp 1",
+     "cp1",
+     "racquets court"
+    ],
+    "src": [
+     4,
+     23
+    ],
+    "note": "Final capacity 50,000. The Reg covers much of the site."
+   },
+   {
+    "a": "Accelerator Building",
+    "tier": 30,
+    "aliases": [
+     "accelerator",
+     "the accelerator",
+     "acc",
+     "particle accelerator",
+     "particle accelerator building",
+     "cyclotron building",
+     "cyclotron",
+     "synchrocyclotron",
+     "fermi accelerator",
+     "atom smasher",
+     "acelerator building"
+    ],
+    "src": [
+     6,
+     7
+    ],
+    "note": "Fermi's cyclotron lived here. Later, crews built balloon experiments in its high bay."
+   },
+   {
+    "a": "Woodward Court",
+    "tier": 30,
+    "aliases": [
+     "woodward",
+     "woodward dorm",
+     "new dorms",
+     "new dorm",
+     "woodward hall",
+     "woodword court",
+     "woodard court"
+    ],
+    "src": [
+     3,
+     14
+    ],
+    "note": "Opened under the name New Dorms. The Booth building took its spot."
+   },
+   {
+    "a": "High Energy Physics Building",
+    "tier": 60,
+    "aliases": [
+     "hep",
+     "high energy physics",
+     "hep building",
+     "high energy physics lab",
+     "high energy building"
+    ],
+    "src": [
+     6,
+     7
+    ]
+   },
+   {
+    "a": "Research Institutes",
+    "tier": 60,
+    "aliases": [
+     "research institute",
+     "research institutes building",
+     "ri",
+     "ri building",
+     "fermi institute",
+     "enrico fermi institute",
+     "old fermi institute",
+     "james franck institute",
+     "franck institute",
+     "jfi",
+     "efi"
+    ],
+    "src": [
+     8,
+     9
+    ],
+    "note": "Lasted from 1950 to 2012. Eckhardt Research Center stands there now."
+   },
+   {
+    "a": "Ingleside Hall",
+    "tier": 60,
+    "aliases": [
+     "ingleside",
+     "old quad club",
+     "old quadrangle club",
+     "original quadrangle club",
+     "original quad club",
+     "old faculty club",
+     "faculty club",
+     "campus post office",
+     "post office",
+     "old post office"
+    ],
+    "src": [
+     10,
+     2
+    ],
+    "note": "Built 1896 as the faculty club. It lost 12 feet from its middle when it was moved."
+   },
+   {
+    "a": "Mott Building",
+    "tier": 60,
+    "aliases": [
+     "mott",
+     "charles stewart mott building",
+     "industrial relations center",
+     "irc",
+     "charles mott building",
+     "1225 e 60th",
+     "motts building",
+     "moot building"
+    ],
+    "src": [
+     11
+    ],
+    "note": "Meant to be the first of eight buildings. It made way for the Rubenstein Forum."
+   },
+   {
+    "a": "Old Gymnasium and Library",
+    "tier": 60,
+    "aliases": [
+     "old gym",
+     "old gymnasium",
+     "mens gym",
+     "mens gymnasium",
+     "first gym",
+     "original gym",
+     "wooden gym",
+     "temporary gym",
+     "womens gym",
+     "womens gymnasium",
+     "first library",
+     "old library",
+     "original library",
+     "temporary library",
+     "old press building",
+     "university of chicago gymnasium"
+    ],
+    "src": [
+     12,
+     13
+    ],
+    "note": "A one story temporary building shared by the library, the Press and both gyms."
+   },
+   {
+    "a": "Old Harper Court",
+    "tier": 60,
+    "aliases": [
+     "harper court",
+     "original harper court",
+     "harper court shops",
+     "old harper court shopping center",
+     "harper court shopping center",
+     "harper ct"
+    ],
+    "src": [
+     14,
+     15
+    ],
+    "note": "Built for shops and artists pushed off 55th Street by urban renewal."
+   },
+   {
+    "a": "Ronald Reagan's boyhood home",
+    "tier": 85,
+    "aliases": [
+     "reagan",
+     "reagan house",
+     "reagan home",
+     "ronald reagan house",
+     "ronald reagan home",
+     "reagans house",
+     "reagan apartment",
+     "reagans apartment",
+     "ronald reagan",
+     "ronald reagan apartment",
+     "regan house",
+     "832 e 57th"
+    ],
+    "src": [
+     16
+    ],
+    "note": "An apartment building at 832 E. 57th. The University bought it in 2004 and razed it in 2013."
+   },
+   {
+    "a": "Doctors Hospital",
+    "tier": 85,
+    "aliases": [
+     "doctors hospital of hyde park",
+     "illinois central hospital",
+     "hyde park community hospital",
+     "ic hospital",
+     "illinois central community hospital",
+     "doctor hospital",
+     "stony island hospital",
+     "old hospital",
+     "the old hospital"
+    ],
+    "src": [
+     17
+    ],
+    "note": "Opened in 1916 for railroad workers and the public. It stood at 5800 S. Stony Island."
+   },
+   {
+    "a": "American Taxi Service Building",
+    "tier": 85,
+    "aliases": [
+     "taxi building",
+     "the taxi building",
+     "american taxi",
+     "american taxi service",
+     "taxi garage",
+     "taxi service building",
+     "cab building"
+    ],
+    "src": [
+     18
+    ],
+    "note": "The University tore it down with no plans for the lot except sod and a fence."
+   },
+   {
+    "a": "Ellis Hall",
+    "tier": 85,
+    "aliases": [
+     "ellis",
+     "old bookstore",
+     "old law school",
+     "the old bookstore",
+     "original law school",
+     "old campus bookstore",
+     "old university bookstore"
+    ],
+    "src": [
+     25,
+     1
+    ],
+    "note": "Lab School, then law school, then bookstore. Gone in 1970."
+   },
+   {
+    "a": "Lexington Hall",
+    "tier": 85,
+    "aliases": [
+     "lexington",
+     "lexinton hall",
+     "lexigton hall",
+     "lex hall",
+     "lexington gym"
+    ],
+    "src": [
+     26,
+     1,
+     0
+    ]
+   },
+   {
+    "a": "Greenwood Hall",
+    "tier": 85,
+    "aliases": [
+     "greenwood",
+     "greenwood dorm",
+     "greenwood residence hall",
+     "green wood hall"
+    ],
+    "src": [
+     27,
+     0
+    ],
+    "note": "A dorm for undergrads and transfers at 5400 S. Greenwood, demolished in the mid 1980s."
+   },
+   {
+    "a": "Postwar prefabs",
+    "tier": 85,
+    "aliases": [
+     "prefabs",
+     "prefab",
+     "pre fabs",
+     "prefab housing",
+     "veterans housing",
+     "student temporary housing",
+     "temporary housing",
+     "barracks",
+     "gi housing",
+     "midway prefabs",
+     "married student housing",
+     "veteran housing",
+     "quonset huts",
+     "law school prefabs"
+    ],
+    "src": [
+     19
+    ],
+    "note": "190 converted barracks for married students. Rent was $45 a month, indoor ice included."
+   },
+   {
+    "a": "Boucher Hall",
+    "tier": 85,
+    "aliases": [
+     "boucher",
+     "chauncey boucher hall",
+     "george williams college",
+     "george williams",
+     "george williams college building",
+     "bouchet hall",
+     "chauncy boucher hall",
+     "ymca college"
+    ],
+    "src": [
+     20,
+     21
+    ]
+   },
+   {
+    "a": "Old University of Chicago",
+    "tier": 85,
+    "aliases": [
+     "douglas hall",
+     "first university of chicago",
+     "original university of chicago",
+     "old university building",
+     "the old university",
+     "old uchicago",
+     "old u of c",
+     "original uchicago",
+     "stephen douglas hall",
+     "old university"
+    ],
+    "src": [
+     22
+    ],
+    "note": "The first try at a university, near 34th and Cottage Grove. Its main building was razed in 1890."
+   },
+   {
+    "a": "Ricketts Laboratory",
+    "tier": 85,
+    "aliases": [
+     "ricketts",
+     "ricketts lab",
+     "ricketts north",
+     "ricketts south",
+     "ricketts laboratory north",
+     "ricketts laboratory south",
+     "rickets",
+     "rickets lab",
+     "ricketts hall"
+    ],
+    "src": [
+     28,
+     1,
+     23
+    ],
+    "note": "A north and a south building, both for lab animals."
+   },
+   {
+    "a": "Visual Sciences Center",
+    "tier": 100,
+    "aliases": [
+     "visual sciences",
+     "visual science center",
+     "experimental biology building",
+     "american meat institute",
+     "meat institute",
+     "the meat institute",
+     "experimental biology",
+     "visual sciences building"
+    ],
+    "src": [
+     29
+    ],
+    "note": "The archive also files this one under American Meat Institute."
+   },
+   {
+    "a": "New Chemistry Laboratory",
+    "tier": 100,
+    "aliases": [
+     "new chemistry",
+     "new chem",
+     "new chemistry building",
+     "new chem lab",
+     "new chemistry annex",
+     "met lab",
+     "metallurgical laboratory",
+     "metallurgical lab",
+     "new chemistry lab",
+     "manhattan project lab"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Barnes Laboratory",
+    "tier": 100,
+    "aliases": [
+     "barnes",
+     "barnes lab",
+     "charles reid barnes laboratory",
+     "botany greenhouses",
+     "greenhouse",
+     "greenhouses",
+     "botany greenhouse",
+     "barns lab",
+     "the greenhouses"
+    ],
+    "src": [
+     30
+    ]
+   },
+   {
+    "a": "Old Power Plant and Shop Building",
+    "tier": 100,
+    "aliases": [
+     "old power plant",
+     "shop building",
+     "the shop",
+     "old shop",
+     "storehouse",
+     "powerhouse",
+     "power house",
+     "old power house",
+     "old steam plant",
+     "shops building"
+    ],
+    "src": [
+     31
+    ],
+    "note": "A power plant, then a storehouse. Taken down from 1983 to make way for Crerar."
+   },
+   {
+    "a": "Computation Center",
+    "tier": 100,
+    "aliases": [
+     "computer center",
+     "computation centre",
+     "computing center",
+     "institute for computer research",
+     "old computer center",
+     "old computation center",
+     "computational center"
+    ],
+    "src": [
+     32,
+     0
+    ]
+   },
+   {
+    "a": "Kimbark Hall",
+    "tier": 100,
+    "aliases": [
+     "kimbark",
+     "kimbark lab school",
+     "kimbark building",
+     "kimbark school"
+    ],
+    "src": [
+     33,
+     0
+    ]
+   },
+   {
+    "a": "Hotel Beatrice",
+    "tier": 100,
+    "aliases": [
+     "beatrice",
+     "beatrice hotel",
+     "the beatrice",
+     "hotel beatrix",
+     "beatrice hall"
+    ],
+    "src": [
+     34,
+     0
+    ],
+    "note": "The first women's dorm was a hotel at 57th and Dorchester, for 1892 to 1893."
+   },
+   {
+    "a": "Zoller Research Facility",
+    "tier": 100,
+    "aliases": [
+     "zoller",
+     "toxicity laboratory",
+     "toxicity lab",
+     "zoller lab",
+     "zoller building",
+     "tox lab",
+     "zoller laboratory"
+    ],
+    "src": [
+     35,
+     0
+    ]
+   },
+   {
+    "a": "SSA Research Center",
+    "tier": 100,
+    "aliases": [
+     "social service administration research center",
+     "ssa research",
+     "ssa research building",
+     "social service research center",
+     "crown family research center"
+    ],
+    "src": [
+     36,
+     0
+    ]
+   },
+   {
+    "a": "The Shanty",
+    "tier": 100,
+    "aliases": [
+     "shanty",
+     "tennis shanty",
+     "tennis court shanty",
+     "tennis hut",
+     "warming hut",
+     "tennis shack"
+    ],
+    "src": [
+     37,
+     0
+    ],
+    "note": "A small structure beside the Ingleside tennis courts. The archive really does call it that."
+   },
+   {
+    "a": "Phemister Hall",
+    "tier": 100,
+    "aliases": [
+     "phemister",
+     "dallas b phemister hall",
+     "dallas phemister hall",
+     "interns and residents apartments",
+     "residents apartments",
+     "phemster hall",
+     "interns apartments",
+     "interns housing"
+    ],
+    "src": [
+     38,
+     2
+    ],
+    "note": "An apartment house for hospital interns and residents at 57th and Drexel."
+   },
+   {
+    "a": "Whitman Laboratory",
+    "tier": 100,
+    "aliases": [
+     "whitman",
+     "whitman lab",
+     "charles o whitman laboratory",
+     "whitman hall",
+     "zoology lab",
+     "whitman zoology lab",
+     "witman lab"
+    ],
+    "src": [
+     39,
+     2
+    ]
+   },
+   {
+    "a": "Snell and Cobb heating plant",
+    "tier": 100,
+    "aliases": [
+     "heating plant",
+     "snell heating plant",
+     "cobb heating plant",
+     "boiler house",
+     "old heating plant",
+     "first heating plant",
+     "boiler room"
+    ],
+    "src": [
+     40
+    ],
+    "note": "A small building beside Snell, replaced by the power plant of 1902."
+   },
+   {
+    "a": "Kimbark field house",
+    "tier": 100,
+    "aliases": [
+     "old field house",
+     "61st street field house",
+     "lab school field house",
+     "kimbark avenue field house",
+     "small field house"
+    ],
+    "src": [
+     24
+    ]
+   }
+  ]
+ },
+ {
+  "id": "campus-worlds-fair-midway",
+  "category": "campus",
+  "prompt": "Name an attraction on the Midway at the 1893 World's Fair.",
+  "hint": "Rides, shows, villages, animals, food. Not the White City.",
+  "rule": "Accept every numbered exhibit in Flinn's Official Guide to Midway Plaisance (revised to August 10, 1893), every concession on the Midway list in Higinbotham's Report of the President, and the named rides, shows, performers and features inside them that a cited source places on the Midway. Merge names for the same concession; nurseries count as one. Buffalo Bill's Wild West (next door) and the Eskimo Village (Jackson Park) are accepted as common near misses. Reject the main fair buildings, the moving sidewalk on the pier, the Columbus ships, the lagoon boats, products that debuted at the fair, and projected Midway exhibits absent from both final lists (Blue Grotto of Capri).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.loc.gov/item/05028671/",
+    "title": "Official Guide to Midway Plaisance, John J. Flinn, 1893, Library of Congress"
+   },
+   {
+    "url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t2z31q023.txt",
+    "title": "Report of the President, World's Columbian Exposition, H. N. Higinbotham, 1898"
+   },
+   {
+    "url": "https://archive.org/stream/randmcnallycosha00wade/randmcnallycosha00wade_djvu.txt",
+    "title": "Rand, McNally handbook of the World's Columbian Exposition, 1893"
+   },
+   {
+    "url": "https://archive.org/stream/bookfair9banc/bookfair9banc_djvu.txt",
+    "title": "The Book of the Fair, Hubert Howe Bancroft, Midway Plaisance chapter"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World%27s_Columbian_Exposition",
+    "title": "World's Columbian Exposition, Wikipedia"
+   },
+   {
+    "url": "https://www.pbs.org/wgbh/americanexperience/features/houdini-exposition",
+    "title": "Houdini and the World's Columbian Exposition, PBS American Experience"
+   },
+   {
+    "url": "https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/",
+    "title": "World's Columbian Exposition of 1893, PBS American Experience"
+   },
+   {
+    "url": "https://exhibitcitynews.com/the-1893-midway-americas-first-amusement-park/",
+    "title": "The 1893 Midway: America's First Amusement Park, Exhibit City News"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Ferris Wheel",
+    "tier": 10,
+    "aliases": [
+     "the wheel",
+     "ferris",
+     "big wheel",
+     "giant wheel",
+     "great wheel",
+     "chicago wheel",
+     "farris wheel",
+     "ferriswheel",
+     "observation wheel",
+     "the first ferris wheel"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Fifty cents for two turns. It opened about six weeks late."
+   },
+   {
+    "a": "Buffalo Bill's Wild West",
+    "tier": 30,
+    "aliases": [
+     "buffalo bill",
+     "buffalo bills",
+     "wild west show",
+     "wild west",
+     "buffalo bills wild west show",
+     "buffalo bill cody",
+     "cowboy show",
+     "cowboys",
+     "annie oakley",
+     "rodeo",
+     "bill cody"
+    ],
+    "src": [
+     4,
+     7
+    ],
+    "note": "Never on the Midway. Denied a spot, he set up just outside the fair. We count it."
+   },
+   {
+    "a": "Street in Cairo",
+    "tier": 30,
+    "aliases": [
+     "cairo street",
+     "street of cairo",
+     "the streets of cairo",
+     "cairo",
+     "a street in cairo",
+     "streets of cairo",
+     "egypt",
+     "egyptian village",
+     "egyptian street",
+     "cairo village",
+     "little cairo",
+     "egypt village",
+     "egyptian exhibit"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "Out earned the Ferris Wheel, about $788,000 to $733,000."
+   },
+   {
+    "a": "Belly dancers",
+    "tier": 30,
+    "aliases": [
+     "belly dancing",
+     "belly dance",
+     "little egypt",
+     "hoochie coochie",
+     "hootchy kootchy",
+     "dancing girls",
+     "egyptian dancers",
+     "danse du ventre",
+     "bellydancers",
+     "exotic dancers",
+     "belly dancer",
+     "dancers",
+     "dancing",
+     "dance",
+     "egyptian belly dancers",
+     "dance show"
+    ],
+    "src": [
+     4,
+     5,
+     7
+    ],
+    "note": "The official guide says only that watching was entirely a matter of taste."
+   },
+   {
+    "a": "Hagenbeck's Animal Show",
+    "tier": 30,
+    "aliases": [
+     "hagenbeck",
+     "hagenbecks",
+     "animal show",
+     "trained animals",
+     "zoo",
+     "the zoo",
+     "lions",
+     "lion show",
+     "lion tamer",
+     "tigers",
+     "circus",
+     "menagerie",
+     "elephants",
+     "elephant",
+     "dwarf elephant",
+     "bears",
+     "polar bear",
+     "monkeys",
+     "animals",
+     "wild animals",
+     "hagenbecks menagerie",
+     "hagenback",
+     "parrots",
+     "lion taming",
+     "hagenbecks zoological arena",
+     "hagenbecks arena",
+     "petting zoo",
+     "lion",
+     "tiger",
+     "bear",
+     "monkey",
+     "monkey show",
+     "elephant ride",
+     "elephant rides",
+     "pigs",
+     "trained pigs",
+     "roller skating bears",
+     "dog show",
+     "leopards",
+     "panthers"
+    ],
+    "src": [
+     0,
+     2,
+     7
+    ],
+    "note": "Lions on horseback, performing pigs, and a dwarf elephant named Lilly."
+   },
+   {
+    "a": "Camel and donkey rides",
+    "tier": 30,
+    "aliases": [
+     "camel rides",
+     "camels",
+     "camel",
+     "camel ride",
+     "donkey rides",
+     "donkeys",
+     "donkey ride",
+     "riding camels",
+     "donkey"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "German Village",
+    "tier": 30,
+    "aliases": [
+     "germany",
+     "german",
+     "german castle",
+     "german beer garden",
+     "beer garden",
+     "beer hall",
+     "german town",
+     "germany village",
+     "beer",
+     "deutsches dorf",
+     "bavarian village",
+     "german museum",
+     "ethnographic museum",
+     "german restaurant",
+     "german food",
+     "museum"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The largest concession on the strip. It had a castle with a moat and a drawbridge."
+   },
+   {
+    "a": "Irish Village",
+    "tier": 30,
+    "aliases": [
+     "ireland",
+     "irish",
+     "blarney castle",
+     "blarney stone",
+     "kissing the blarney stone",
+     "irish industrial village",
+     "lady aberdeens irish village",
+     "lady aberdeen",
+     "ireland village",
+     "irish industries",
+     "irish castle"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Kissing the Blarney Stone cost extra."
+   },
+   {
+    "a": "Donegal Castle",
+    "tier": 85,
+    "aliases": [
+     "donegal",
+     "mrs harts irish village",
+     "mrs hart",
+     "second irish village",
+     "donegal irish village",
+     "donegal village",
+     "the other irish village",
+     "donegal castle village"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The other Irish village. The Midway had two, each with its own castle."
+   },
+   {
+    "a": "Ice Railway",
+    "tier": 60,
+    "aliases": [
+     "snow and ice railway",
+     "ice railroad",
+     "ice slide",
+     "toboggan",
+     "tobogganing",
+     "toboggan slide",
+     "bobsled",
+     "bobsledding",
+     "sledding",
+     "sled ride",
+     "sleigh ride",
+     "ice train",
+     "roller coaster",
+     "rollercoaster",
+     "ice skating rink",
+     "ice rink",
+     "ice skating",
+     "ice coaster",
+     "ice roller coaster",
+     "ice ride",
+     "coaster"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "A bobsled ride on real ice, in summer. Two laps for ten cents."
+   },
+   {
+    "a": "Captive Balloon",
+    "tier": 60,
+    "aliases": [
+     "hot air balloon",
+     "balloon",
+     "balloon ride",
+     "hot air balloon ride",
+     "hot air balloons",
+     "balloon rides",
+     "balloon park",
+     "tethered balloon",
+     "captive balloon park",
+     "ballon",
+     "balloons",
+     "hydrogen balloon"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Two dollars a ride, until the balloon was wrecked early in the season."
+   },
+   {
+    "a": "Old Vienna",
+    "tier": 60,
+    "aliases": [
+     "austrian village",
+     "austria",
+     "vienna",
+     "vienna village",
+     "viennese village",
+     "austrian",
+     "alt wien",
+     "old viena",
+     "austria village"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chinese Village",
+    "tier": 60,
+    "aliases": [
+     "china",
+     "chinese theater",
+     "chinese theatre",
+     "joss house",
+     "chinese",
+     "chinese temple",
+     "chinese tea garden",
+     "wah mee",
+     "chinatown",
+     "china village",
+     "chinese tea house",
+     "chinese joss house",
+     "tea house",
+     "tea garden",
+     "chinese food",
+     "chinese restaurant",
+     "chinese opera"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Turkish Village",
+    "tier": 60,
+    "aliases": [
+     "turkey",
+     "turkish",
+     "constantinople street",
+     "ottoman village",
+     "turkish theater",
+     "turkish bazaar",
+     "turkish bazar",
+     "turkish cafe",
+     "turkish coffee",
+     "constantinople",
+     "istanbul",
+     "turkey village",
+     "turkish mosque",
+     "moorish mosque",
+     "mosque",
+     "turkish carpet weaving",
+     "turkish theatre",
+     "bazaar",
+     "ottoman empire",
+     "turkish restaurant",
+     "turkish dance hall",
+     "dance hall",
+     "turkish dancers"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Turkish sedan chairs",
+    "tier": 100,
+    "aliases": [
+     "sedan chairs",
+     "sedan chair",
+     "sedan chair rides",
+     "sedan chair ride",
+     "palanquin",
+     "litter ride"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Carried by Turks. The guide tells you to agree on the price before you sit down."
+   },
+   {
+    "a": "Javanese Village",
+    "tier": 60,
+    "aliases": [
+     "java",
+     "java village",
+     "javanese",
+     "indonesia",
+     "indonesian village",
+     "dutch settlement",
+     "dutch village",
+     "dutch east indies",
+     "javanese theater",
+     "indonesian",
+     "gamelan",
+     "gamelan orchestra",
+     "javanese settlement",
+     "java theater"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Japanese Bazaar",
+    "tier": 60,
+    "aliases": [
+     "japan",
+     "japanese bazar",
+     "japanese",
+     "japanese village",
+     "japanese market",
+     "japanese shop",
+     "japan bazaar",
+     "japan village",
+     "japanese store"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dahomey Village",
+    "tier": 60,
+    "aliases": [
+     "dahomey",
+     "dahomean village",
+     "african village",
+     "africa",
+     "west african village",
+     "benin",
+     "dahomy",
+     "dahomeyan village",
+     "african",
+     "human zoo",
+     "human zoos",
+     "people zoo",
+     "human exhibits",
+     "dahomeans",
+     "african exhibit",
+     "benin village"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "American Indian Village",
+    "tier": 60,
+    "aliases": [
+     "native american village",
+     "indian village",
+     "native americans",
+     "native american",
+     "native american exhibit",
+     "american indians",
+     "indian reservation",
+     "native village",
+     "indigenous village",
+     "sioux",
+     "potawatomi",
+     "winnebago",
+     "ho chunk",
+     "wigwams",
+     "tepees",
+     "teepees",
+     "winnebago village"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The guide admits that the Potawatomi and Winnebago had held Chicago under a century earlier."
+   },
+   {
+    "a": "Sitting Bull's Cabin",
+    "tier": 85,
+    "aliases": [
+     "sitting bull",
+     "sitting bulls log cabin",
+     "sitting bull cabin",
+     "sitting bull log cabin",
+     "sitting bulls house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lapland Village",
+    "tier": 85,
+    "aliases": [
+     "lapland",
+     "laplanders",
+     "sami village",
+     "sami",
+     "reindeer",
+     "reindeers",
+     "lapps",
+     "finland",
+     "norway",
+     "lapp village",
+     "laps",
+     "scandinavian village",
+     "lapland settlement",
+     "saami village",
+     "reindeer village"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Two of the reindeer were born right there on the Midway."
+   },
+   {
+    "a": "Eskimo Village",
+    "tier": 85,
+    "aliases": [
+     "inuit village",
+     "eskimo",
+     "eskimos",
+     "inuit",
+     "igloo",
+     "labrador village",
+     "esquimaux village",
+     "esquimau village",
+     "igloos",
+     "innuit colony"
+    ],
+    "src": [
+     3
+    ],
+    "note": "By the lagoon in Jackson Park, but one 1893 history files it under the Midway. We count it."
+   },
+   {
+    "a": "Moorish Palace",
+    "tier": 60,
+    "aliases": [
+     "moorish",
+     "moorish castle",
+     "alhambra",
+     "moroccan palace",
+     "moors palace",
+     "palace",
+     "morocco",
+     "moorish theater",
+     "moorish temple",
+     "moor palace",
+     "harem"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mirror maze",
+    "tier": 60,
+    "aliases": [
+     "hall of mirrors",
+     "house of mirrors",
+     "labyrinth",
+     "maze",
+     "fun house",
+     "funhouse",
+     "mirrors",
+     "magic maze",
+     "optical illusions",
+     "kaleidoscope",
+     "mirror house",
+     "optical illusion",
+     "palm garden"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Inside the Moorish Palace, along with a bottomless well and a cave of red devils."
+   },
+   {
+    "a": "Wax museum",
+    "tier": 60,
+    "aliases": [
+     "wax works",
+     "waxworks",
+     "wax figures",
+     "waxwork",
+     "wax statues",
+     "panopticon",
+     "marie antoinette",
+     "guillotine",
+     "wax",
+     "madame tussauds",
+     "chamber of horrors",
+     "wax sculptures"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "The first thing you saw was a sign asking you not to talk to the wax figures."
+   },
+   {
+    "a": "Persian Palace",
+    "tier": 85,
+    "aliases": [
+     "persia",
+     "persian",
+     "persian theater",
+     "iran",
+     "persian cafe",
+     "persian village",
+     "persian concession",
+     "persian theatre",
+     "strongman",
+     "strong man",
+     "strongmen",
+     "wrestlers",
+     "wrestling",
+     "iranian village",
+     "persian bazaar",
+     "persian palace of eros"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Its show closed with Peter Samson, billed as the strongest man in the world."
+   },
+   {
+    "a": "Persian Tent",
+    "tier": 85,
+    "aliases": [
+     "fortune teller",
+     "fortune tellers",
+     "fortune telling",
+     "fortuneteller",
+     "psychic",
+     "palm reader",
+     "shah of persias tent",
+     "persian fortune teller",
+     "palm reading",
+     "palmistry"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Algerian and Tunisian Village",
+    "tier": 60,
+    "aliases": [
+     "algeria",
+     "tunisia",
+     "algerian village",
+     "tunisian village",
+     "algerian",
+     "tunisian",
+     "algiers",
+     "tunis",
+     "snake charmers",
+     "snake charmer",
+     "snakes",
+     "snake charming",
+     "algerian theater",
+     "algiers and tunis",
+     "north african village",
+     "algerian dancers",
+     "sword swallower",
+     "snake"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Wild East Show",
+    "tier": 85,
+    "aliases": [
+     "bedouin camp",
+     "bedouins",
+     "bedouin",
+     "ottoman hippodrome",
+     "arab camp",
+     "ottomans arab camp",
+     "arabs",
+     "arabian village",
+     "arab village",
+     "bedouin encampment",
+     "arabia",
+     "arab horsemen",
+     "arabian horses",
+     "horse show",
+     "hippodrome",
+     "bedouin village",
+     "horse riding",
+     "horses"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Its performers first planned to use the South Side baseball park."
+   },
+   {
+    "a": "Bedouin Arab Concert Hall",
+    "tier": 100,
+    "aliases": [
+     "arab concert hall",
+     "bedouin concert hall",
+     "bedouin concert",
+     "arab concert"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "South Sea Islands Village",
+    "tier": 85,
+    "aliases": [
+     "samoan village",
+     "samoa",
+     "samoans",
+     "south sea islanders",
+     "south sea island village",
+     "south seas village",
+     "polynesian village",
+     "fiji",
+     "fijian village",
+     "pacific islanders",
+     "pacific islands",
+     "polynesia",
+     "tonga",
+     "new zealand",
+     "hawaiian theater",
+     "hula",
+     "hula dancers",
+     "hula dancing",
+     "maori",
+     "south pacific village",
+     "hawaiian village",
+     "sumatra",
+     "borneo",
+     "wild man of borneo",
+     "south sea",
+     "samoan dancers",
+     "pacific island village"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Johore Village",
+    "tier": 100,
+    "aliases": [
+     "johore",
+     "johor",
+     "johor village",
+     "malaysia",
+     "malay village",
+     "malayan village",
+     "johore bungalow",
+     "jahore village",
+     "malaysian village",
+     "malaya",
+     "malaysian bungalow",
+     "jahore"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "East India Bazaar",
+    "tier": 85,
+    "aliases": [
+     "india",
+     "east indian village",
+     "east indian bazaar",
+     "indian bazaar",
+     "indian bazar",
+     "east india",
+     "bombay bazaar",
+     "east indian palace",
+     "indian market",
+     "east indian",
+     "india bazaar",
+     "india village",
+     "south asian bazaar"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Brazilian Concert Hall",
+    "tier": 85,
+    "aliases": [
+     "brazil",
+     "brazilian",
+     "brazilian dancers",
+     "brazilian music hall",
+     "brazil concert hall",
+     "brazilian dance hall",
+     "brazilian dance",
+     "brazilian dancing",
+     "samba"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hungarian Cafe",
+    "tier": 85,
+    "aliases": [
+     "hungary",
+     "hungarian",
+     "hungarian orpheum",
+     "orpheum",
+     "hungarian roof garden",
+     "hungarian concert pavilion",
+     "hungarian restaurant",
+     "roof garden",
+     "rooftop garden",
+     "hungarian theater",
+     "hungarian village",
+     "vaudeville"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bulgarian Curiosities",
+    "tier": 100,
+    "aliases": [
+     "bulgaria",
+     "bulgarian",
+     "bulgarian shop",
+     "bulgarian bazaar",
+     "bulgarian exhibit",
+     "bulgarian village"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Vienna Cafe",
+    "tier": 85,
+    "aliases": [
+     "viennese cafe",
+     "coffee",
+     "vienna coffee house",
+     "vienna bakery",
+     "cafe",
+     "coffee shop",
+     "coffee house",
+     "vienna restaurant",
+     "coffeehouse",
+     "cafes",
+     "vienna bakery cafe and theater"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Swimming pool",
+    "tier": 85,
+    "aliases": [
+     "natatorium",
+     "pool",
+     "the natatorium",
+     "indoor pool",
+     "indoor swimming pool",
+     "swimming",
+     "baths",
+     "public baths",
+     "natatorum",
+     "bath house",
+     "swimming bath"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "The guide's entire review is that it was run after the usual fashion."
+   },
+   {
+    "a": "World's Congress of Beauty",
+    "tier": 60,
+    "aliases": [
+     "congress of beauty",
+     "beauty show",
+     "beauty pageant",
+     "beauty contest",
+     "international dress and costume exhibit",
+     "international beauty show",
+     "40 ladies from 40 nations",
+     "forty beauties",
+     "costume show",
+     "beauties",
+     "fashion show",
+     "beauty congress",
+     "world congress of beauty",
+     "international costume exhibit",
+     "beautiful women",
+     "beauty contests"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Women in national dress. The official guide says their main job was to be looked at."
+   },
+   {
+    "a": "Libbey Glass Works",
+    "tier": 60,
+    "aliases": [
+     "libbey glass",
+     "libbey",
+     "libby glass",
+     "glass factory",
+     "libbey glass company",
+     "glass blowing",
+     "glassblowing",
+     "glass blowers",
+     "glassblowers",
+     "glass works",
+     "libby",
+     "libby glass works",
+     "glass making",
+     "cut glass",
+     "glass"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Venice and Murano Glass",
+    "tier": 85,
+    "aliases": [
+     "venetian glass",
+     "murano glass",
+     "murano",
+     "venice",
+     "venice murano glass exhibit",
+     "venetian glass blowing",
+     "venetian glassblowing",
+     "venice murano",
+     "italian glass",
+     "venetian",
+     "venice glass",
+     "italian village"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Parisian Crystal Works",
+    "tier": 100,
+    "aliases": [
+     "crystal works",
+     "parisian art glassware",
+     "spun glass",
+     "glass spinning",
+     "parisian glassware company",
+     "french glass",
+     "parisian glass",
+     "crystal",
+     "french crystal"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Eiffel Tower model",
+    "tier": 60,
+    "aliases": [
+     "eiffel tower",
+     "model of the eiffel tower",
+     "mini eiffel tower",
+     "eiffel tower replica",
+     "eifel tower",
+     "eiffle tower",
+     "fake eiffel tower",
+     "miniature eiffel tower",
+     "small eiffel tower",
+     "little eiffel tower"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Twenty feet tall, with 650,000 pieces and eight working elevators."
+   },
+   {
+    "a": "St. Peter's Basilica model",
+    "tier": 85,
+    "aliases": [
+     "st peters",
+     "st peters basilica",
+     "model of st peters",
+     "saint peters",
+     "saint peters basilica",
+     "st peters cathedral",
+     "vatican",
+     "st peters model",
+     "vatican model",
+     "model of the vatican",
+     "st peters church",
+     "swiss guards",
+     "papal throne",
+     "rome"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Guarded by two men dressed as the pope's Swiss Guards."
+   },
+   {
+    "a": "Kilauea volcano panorama",
+    "tier": 60,
+    "aliases": [
+     "volcano",
+     "kilauea",
+     "kilauea panorama",
+     "volcano panorama",
+     "hawaiian volcano",
+     "volcano cyclorama",
+     "hawaii volcano",
+     "cyclorama",
+     "panorama of kilauea",
+     "hawaii",
+     "kilauea volcano",
+     "kilauea cyclorama",
+     "crater of kilauea",
+     "volcano show",
+     "kiluea",
+     "panorama",
+     "lava"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A painted Hawaiian crater, paid for by Honolulu investors."
+   },
+   {
+    "a": "Bernese Alps panorama",
+    "tier": 85,
+    "aliases": [
+     "bernese alps",
+     "swiss alps",
+     "alps",
+     "alps panorama",
+     "swiss panorama",
+     "switzerland",
+     "panorama of the bernese alps",
+     "swiss alps panorama",
+     "swiss village",
+     "swiss mountains",
+     "alpine panorama"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pompeii panorama",
+    "tier": 85,
+    "aliases": [
+     "pompeii",
+     "pompeii show",
+     "vesuvius",
+     "mount vesuvius",
+     "pompei",
+     "pompei panorama",
+     "views of pompeii",
+     "mt vesuvius",
+     "panorama of pompeii",
+     "pompeii exhibit"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Electric Scenic Theater",
+    "tier": 85,
+    "aliases": [
+     "electric theater",
+     "scenic theater",
+     "electric theatre",
+     "electric scenic theatre",
+     "a day in the alps",
+     "scenic theatre",
+     "electric light show",
+     "light show",
+     "electricity show"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "It ran one show, A Day in the Alps, on about 250 light bulbs and some yodeling."
+   },
+   {
+    "a": "Zoopraxographical Hall",
+    "tier": 85,
+    "aliases": [
+     "muybridge",
+     "eadweard muybridge",
+     "zoopraxiscope",
+     "movie theater",
+     "movies",
+     "movie",
+     "moving pictures",
+     "first movie theater",
+     "zoopraxiscopic hall",
+     "motion pictures",
+     "muybridge movies",
+     "film",
+     "cinema",
+     "edward muybridge",
+     "zoopraxographical",
+     "galloping horse",
+     "zoopraxiscopic exhibit",
+     "movie theatre",
+     "films",
+     "animal locomotion"
+    ],
+    "src": [
+     2,
+     4
+    ],
+    "note": "Eadweard Muybridge charged admission here to watch his animals move."
+   },
+   {
+    "a": "Tachyscope",
+    "tier": 100,
+    "aliases": [
+     "tachyscopes",
+     "anschutz tachyscopes",
+     "electrotachyscope",
+     "electro photographic tachyscope",
+     "anschutz",
+     "electrotachyscopes",
+     "anschutz tachyscope",
+     "peep show",
+     "schnellseher"
+    ],
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Camera obscura",
+    "tier": 85,
+    "aliases": [
+     "camera obscura tree of wonder",
+     "tree of wonder",
+     "the tree of wonder",
+     "camera obscure",
+     "camera",
+     "pinhole camera"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Egyptian Temple",
+    "tier": 60,
+    "aliases": [
+     "temple of luxor",
+     "luxor temple",
+     "luxor",
+     "mummies",
+     "mummy",
+     "egyptian tombs",
+     "tombs",
+     "egyptian mummies",
+     "egyptian tomb",
+     "tombs of the ancient kings",
+     "pyramids",
+     "pharaohs",
+     "tomb",
+     "obelisks",
+     "temple"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Sudanese huts",
+    "tier": 100,
+    "aliases": [
+     "sudan",
+     "sudanese",
+     "sudanese village",
+     "soudanese huts",
+     "nubian village",
+     "nubians",
+     "nubian",
+     "soudanese",
+     "nubia",
+     "sudanese huts and dancers"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "California Ostrich Farm",
+    "tier": 85,
+    "aliases": [
+     "ostrich farm",
+     "ostriches",
+     "ostrich",
+     "ostrich ranch",
+     "ostrich rides",
+     "ostrich riding",
+     "ostritches",
+     "california ostriches"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "The official guide calls the ostrich an Australian bird. One was named J. G. Blaine."
+   },
+   {
+    "a": "Diving bell",
+    "tier": 85,
+    "aliases": [
+     "diving exhibit",
+     "submarine diving",
+     "deep sea diving",
+     "divers",
+     "diving",
+     "submarine",
+     "us submarine diving company",
+     "diving show",
+     "diving bell exhibit",
+     "scuba diving",
+     "deep sea divers",
+     "submarine exhibit",
+     "diver",
+     "diving tank"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Colorado Gold Mine",
+    "tier": 85,
+    "aliases": [
+     "gold mine",
+     "colorado gold mining exhibit",
+     "gold mining",
+     "miners",
+     "mine",
+     "coal mine",
+     "gold",
+     "colorado mine",
+     "mining exhibit",
+     "gold panning",
+     "mining",
+     "model gold mine"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "New England Log Cabin",
+    "tier": 85,
+    "aliases": [
+     "log cabin",
+     "old times log cabin",
+     "cabin",
+     "colonial cabin",
+     "pioneer cabin",
+     "new england",
+     "colonial log cabin",
+     "new england kitchen",
+     "old time log cabin",
+     "new england farmers dinner",
+     "farmers dinner",
+     "log cabins",
+     "log cabin restaurant",
+     "colonial village"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The restaurant next door was built around beans."
+   },
+   {
+    "a": "French Cider Press",
+    "tier": 85,
+    "aliases": [
+     "cider press",
+     "cider",
+     "french cider",
+     "french pavilion",
+     "apple cider",
+     "cider mill",
+     "france",
+     "french village",
+     "hard cider",
+     "french cider pavilion",
+     "normandy",
+     "french"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Ten cents a glass."
+   },
+   {
+    "a": "German Sausage House",
+    "tier": 100,
+    "aliases": [
+     "wienerwurst house",
+     "german wienerwurst house",
+     "hot dogs",
+     "hot dog",
+     "sausage",
+     "sausages",
+     "bratwurst",
+     "vienna beef",
+     "vienna sausage",
+     "hot dog stand",
+     "sausage stand",
+     "wiener stand",
+     "bratwurst glocklein",
+     "sausage house"
+    ],
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Garden Restaurant",
+    "tier": 100,
+    "aliases": [
+     "restaurant",
+     "restaurants",
+     "the garden restaurant",
+     "moorish garden restaurant",
+     "food stands",
+     "food",
+     "places to eat"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Workingmen's Home",
+    "tier": 100,
+    "aliases": [
+     "workingmans home",
+     "model home",
+     "model house",
+     "philadelphia workingmans home",
+     "philadelphia house",
+     "working mans home",
+     "workers cottage",
+     "rowhouse",
+     "row house",
+     "workingmens house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Diamond Match Company",
+    "tier": 100,
+    "aliases": [
+     "diamond match",
+     "match factory",
+     "matches",
+     "match company",
+     "diamond match co",
+     "diamond matches",
+     "match exhibit"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Number 1 in the official guide. It gave you the full story of how a match is made."
+   },
+   {
+    "a": "Adams Express Company",
+    "tier": 100,
+    "aliases": [
+     "adams express",
+     "express office",
+     "adams express office",
+     "shipping office",
+     "express company",
+     "post office",
+     "adams express exhibit"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Barre Sliding Railway",
+    "tier": 100,
+    "aliases": [
+     "sliding railway",
+     "water railway",
+     "sliding railroad",
+     "barre railway",
+     "hydraulic railway",
+     "gliding railway",
+     "elevated railway",
+     "water train",
+     "train"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Trains on a film of water. The guidebook sent you to it first. It never ran."
+   },
+   {
+    "a": "Military Camping Ground",
+    "tier": 100,
+    "aliases": [
+     "military camp",
+     "military encampment",
+     "military camping grounds",
+     "soldiers",
+     "military",
+     "army camp",
+     "cadets",
+     "cadet camp",
+     "military parade",
+     "military drills"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Weed exhibit",
+    "tier": 100,
+    "aliases": [
+     "weeds",
+     "weed",
+     "orange judd farmer weed exhibit",
+     "orange judd",
+     "weed garden",
+     "orange judd farmer",
+     "weed display",
+     "orange judd weed exhibit"
+    ],
+    "src": [
+     0
+    ],
+    "note": "More than 135 kinds of farm weeds, each neatly labeled."
+   },
+   {
+    "a": "Wisconsin Cranberry Marsh",
+    "tier": 100,
+    "aliases": [
+     "cranberry marsh",
+     "cranberry bog",
+     "cranberries",
+     "cranberry",
+     "wisconsin cranberry bog",
+     "wisconsin",
+     "cranberry farm",
+     "cranberry bogs"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Orange grove and plant nurseries",
+    "tier": 100,
+    "aliases": [
+     "plant nursery",
+     "nursery",
+     "nurseries",
+     "california nursery",
+     "orange grove",
+     "orange trees",
+     "citrus trees",
+     "california citrus",
+     "oranges",
+     "french fruit trees",
+     "fruit trees",
+     "wisconsin evergreens",
+     "evergreen exhibit",
+     "elgin plant exhibit",
+     "trees",
+     "plants",
+     "nursery exhibit",
+     "garden",
+     "gardens",
+     "flowers",
+     "california nursery and citrus tree exhibit",
+     "orchard",
+     "greenhouse"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Harry Houdini",
+    "tier": 60,
+    "aliases": [
+     "houdini",
+     "magic show",
+     "magician",
+     "magicians",
+     "brothers houdini",
+     "magic",
+     "the houdini brothers",
+     "hudini",
+     "houdini magic show",
+     "harry hudini",
+     "escape artist"
+    ],
+    "src": [
+     4,
+     5
+    ],
+    "note": "He was nineteen, and half of an act called The Brothers Houdini."
+   },
+   {
+    "a": "Scott Joplin",
+    "tier": 85,
+    "aliases": [
+     "joplin",
+     "ragtime",
+     "ragtime music",
+     "ragtime piano",
+     "ragtime pianist",
+     "scot joplin"
+    ],
+    "src": [
+     6,
+     7
+    ]
+   },
+   {
+    "a": "Concerts and bands",
+    "tier": 60,
+    "aliases": [
+     "concert",
+     "concerts",
+     "band",
+     "bands",
+     "german band",
+     "music",
+     "live music",
+     "military band",
+     "orchestra",
+     "brass band",
+     "marching band",
+     "concert garden",
+     "german military band",
+     "musicians",
+     "music hall",
+     "irish music",
+     "polka"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The German Village alone kept two military bands playing daily."
+   },
+   {
+    "a": "Sword fighting",
+    "tier": 85,
+    "aliases": [
+     "sword fights",
+     "sword fight",
+     "sword fighters",
+     "swords",
+     "sword dance",
+     "sword dancers",
+     "swordsmen",
+     "fencing",
+     "sword fighter"
+    ],
+    "src": [
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Jugglers",
+    "tier": 85,
+    "aliases": [
+     "juggler",
+     "juggling",
+     "hindu jugglers",
+     "hindoo jugglers",
+     "acrobats",
+     "conjurers",
+     "conjurors",
+     "conjurer",
+     "hindu juggler",
+     "indian jugglers",
+     "acrobat",
+     "street performers"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Boxing matches",
+    "tier": 100,
+    "aliases": [
+     "boxing",
+     "boxing match",
+     "boxers",
+     "boxer",
+     "prizefights",
+     "prize fights",
+     "prizefighting",
+     "boxing ring"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Two-headed pig",
+    "tier": 100,
+    "aliases": [
+     "2 headed pig",
+     "two headed animal",
+     "pig with two heads",
+     "sideshow",
+     "freak show",
+     "side show",
+     "sideshows",
+     "oddities",
+     "freakshow",
+     "curiosities",
+     "pig"
+    ],
+    "src": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "campus-hospital-building",
+  "category": "campus",
+  "prompt": "Name a building at the UChicago hospital.",
+  "hint": "Medical campus in Hyde Park. Labs and garages count.",
+  "rule": "Accept any building, named wing or garage listed under UChicago Medicine on the 2024 campus map, shaded as part of the medical campus on the hospital's own map, or listed by BSD Facilities as a Medical Center building, plus the Student Wellness Center, the adult emergency department and the Drexel garage. The Cancer Pavilion counts before it opens. Reject demolished buildings, clinics outside Hyde Park, La Rabida, and nearby non-medical buildings such as Crerar Library and the Eckhardt Research Center.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+    "title": "University of Chicago Directory Map 2024"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/-/media/pdfs/adult-pdfs/patients-and-visitors/patients/medical-campus-map.pdf",
+    "title": "Medical Campus map, UChicago Medicine"
+   },
+   {
+    "url": "https://mbsaa.uchicago.edu/2026/07/evolution-of-the-university-of-chicagos-medical-campus/",
+    "title": "Evolution of the University of Chicago's Medical Campus"
+   },
+   {
+    "url": "https://bsdfacilities.uchicago.edu/other-useful-links",
+    "title": "Medical Center Buildings list, BSD Facilities"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/patients-visitors/patient-information/directions-and-maps/parking",
+    "title": "Parking at our Hyde Park Campus, UChicago Medicine"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-adult-emergency-hyde-park",
+    "title": "Adult Emergency Room, Hyde Park"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/forefront/cancer-articles/pavilion-one-year-countdown",
+    "title": "One-year countdown to the AbbVie Foundation Cancer Pavilion"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/center_for_care_and_discovery1/",
+    "title": "Center for Care and Discovery, UChicago Architecture"
+   },
+   {
+    "url": "https://pediatrics.uchicago.edu/about-landing-page",
+    "title": "Our History, Department of Pediatrics"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/forefront/news/renovation-project-wins-historical-honors",
+    "title": "Renovation project wins historical honors"
+   },
+   {
+    "url": "https://radonc.uchicago.edu/about/history",
+    "title": "History, Radiation and Cellular Oncology"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/knapp_center_for_biomedical_discovery/",
+    "title": "Knapp Center for Biomedical Discovery, UChicago Architecture"
+   },
+   {
+    "url": "https://wellness.uchicago.edu/about/student-wellness-center",
+    "title": "Student Wellness Center"
+   },
+   {
+    "url": "https://mchughconstruction.com/project/university-of-chicago-drexel-avenue-parking-structure/",
+    "title": "Drexel Avenue Parking Structure, McHugh Construction"
+   },
+   {
+    "url": "https://wc.uchicago.edu/files/2024/05/All-Campus-and-Off-Campus-Lactation-Rooms-v7.pdf",
+    "title": "Campus lactation rooms by building, UChicago"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/forefront/patient-care-articles/uchicago-medicine-celebrates-90-years-of-patient-care",
+    "title": "The University of Chicago Medicine celebrates 90 years"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Duchossois Center for Advanced Medicine",
+    "tier": 10,
+    "aliases": [
+     "dcam",
+     "d cam",
+     "duchossois",
+     "duchossois center",
+     "center for advanced medicine",
+     "duchossoi",
+     "duchesois",
+     "duchossois center for advanced medicine dcam"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Comer Children's Hospital",
+    "tier": 10,
+    "aliases": [
+     "comer",
+     "comer childrens",
+     "childrens hospital",
+     "comer hospital",
+     "comer center",
+     "comer ii",
+     "comer 2",
+     "comer center for children and specialty care",
+     "family birth center",
+     "birth center",
+     "labor and delivery",
+     "maternity ward",
+     "pediatric er",
+     "childrens emergency"
+    ],
+    "src": [
+     0,
+     1,
+     8,
+     14
+    ],
+    "note": "Endowed by Gary Comer, who founded Lands' End."
+   },
+   {
+    "a": "Center for Care and Discovery",
+    "tier": 10,
+    "aliases": [
+     "ccd",
+     "care and discovery",
+     "center for care",
+     "center of care and discovery",
+     "new hospital pavilion",
+     "sky lobby",
+     "main hospital",
+     "trauma center"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "The largest building on campus: ten stories, over a million square feet."
+   },
+   {
+    "a": "Bernard A. Mitchell Hospital",
+    "tier": 30,
+    "aliases": [
+     "mitchell",
+     "mitchell hospital",
+     "bernard mitchell",
+     "bernard mitchell hospital",
+     "mitchel hospital",
+     "bernard mitchell hosp"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Adult Emergency Department",
+    "tier": 30,
+    "aliases": [
+     "emergency room",
+     "er",
+     "the er",
+     "ed",
+     "emergency department",
+     "emergency",
+     "adult er",
+     "adult emergency",
+     "adult emergency room"
+    ],
+    "src": [
+     1,
+     5
+    ],
+    "note": "Its entrance is on the ground floor of the Parking B garage."
+   },
+   {
+    "a": "Student Wellness Center",
+    "tier": 30,
+    "aliases": [
+     "student wellness",
+     "wellness center",
+     "wellness",
+     "uchicago student wellness",
+     "student health",
+     "student health services",
+     "student health center",
+     "student counseling"
+    ],
+    "src": [
+     0,
+     12
+    ],
+    "note": "Expanded from the old student health clinic, with its own door on 59th Street."
+   },
+   {
+    "a": "AbbVie Foundation Cancer Pavilion",
+    "tier": 30,
+    "aliases": [
+     "cancer pavilion",
+     "cancer center",
+     "abbvie",
+     "abbvie pavilion",
+     "abbvie cancer pavilion",
+     "new cancer center",
+     "cancer hospital",
+     "cancer building",
+     "comprehensive cancer center"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Scheduled to open to patients in April 2027. The lobby plan includes a teaching kitchen."
+   },
+   {
+    "a": "Billings Hospital",
+    "tier": 60,
+    "aliases": [
+     "billings",
+     "albert merritt billings hospital",
+     "albert merritt billings",
+     "billing hospital",
+     "billings building"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The first hospital on campus. It opened in October 1927 with 215 beds."
+   },
+   {
+    "a": "Medical Campus Parking A",
+    "tier": 60,
+    "aliases": [
+     "parking a",
+     "garage a",
+     "parking garage a",
+     "parking garage",
+     "garage",
+     "hospital garage",
+     "hospital parking",
+     "parking structure",
+     "lot a",
+     "maryland garage"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Medical Campus Parking B",
+    "tier": 60,
+    "aliases": [
+     "parking b",
+     "garage b",
+     "parking garage b",
+     "b garage",
+     "lot b"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "Patients park on the first six levels. Staff get the top two."
+   },
+   {
+    "a": "Donnelley Biological Sciences Learning Center",
+    "tier": 60,
+    "aliases": [
+     "bslc",
+     "donnelley",
+     "donnelley hall",
+     "biological sciences learning center",
+     "bio sciences learning center",
+     "pritzker",
+     "pritzker school of medicine",
+     "med school",
+     "medical school",
+     "donnelly",
+     "bslc greenhouse",
+     "donnelley greenhouse"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Home of the Pritzker School of Medicine. It became Donnelley Hall in 1998."
+   },
+   {
+    "a": "Knapp Center for Biomedical Discovery",
+    "tier": 60,
+    "aliases": [
+     "kcbd",
+     "knapp center",
+     "biomedical discovery",
+     "gwen and jules knapp center",
+     "center for biomedical discovery",
+     "knapp center for biomedical"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ],
+    "note": "Ten stories, mostly glass, even on the inside walls."
+   },
+   {
+    "a": "Gordon Center for Integrative Science",
+    "tier": 60,
+    "aliases": [
+     "gcis",
+     "gordon center",
+     "gordon",
+     "integrative science",
+     "center for integrative science",
+     "gordon center for integrative sciences"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cummings Life Science Center",
+    "tier": 60,
+    "aliases": [
+     "cummings",
+     "clsc",
+     "cummings life sciences center",
+     "cummings life sciences",
+     "cummings center",
+     "cumings"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ronald McDonald House",
+    "tier": 60,
+    "aliases": [
+     "ronald mcdonald",
+     "ronald mcdonald house charities",
+     "mcdonald house",
+     "rmh",
+     "ronald mcdonalds house"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Friend Family Health Center",
+    "tier": 85,
+    "aliases": [
+     "friend health",
+     "friend family health",
+     "friend family",
+     "friend health center",
+     "friend clinic",
+     "friend"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Goldblatt Pavilion",
+    "tier": 85,
+    "aliases": [
+     "goldblat pavilion",
+     "goldblatt pavillion",
+     "goldblatt lobby",
+     "860 e 59th"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Added in 1961 to join the maternity hospital to everything else."
+   },
+   {
+    "a": "Goldblatt",
+    "tier": 85,
+    "aliases": [
+     "goldblatt building",
+     "goldblatt hospital",
+     "goldblatt memorial hospital",
+     "nathan goldblatt",
+     "goldblat"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Lying-In Hospital",
+    "tier": 85,
+    "aliases": [
+     "lying in",
+     "chicago lying in",
+     "lying in hospital",
+     "cli",
+     "lying inn hospital",
+     "maternity hospital",
+     "marp",
+     "laying in hospital"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The old maternity hospital. Dermatology and Emergency Medicine now have offices in it."
+   },
+   {
+    "a": "Wyler Pavilion",
+    "tier": 85,
+    "aliases": [
+     "wyler",
+     "wyler childrens hospital",
+     "wyler building",
+     "wyler hospital",
+     "wyler childrens",
+     "wiler"
+    ],
+    "src": [
+     0,
+     1,
+     8
+    ],
+    "note": "Named for the Wylers, who endowed the children's hospital of 1967."
+   },
+   {
+    "a": "Surgery Brain Research Pavilion",
+    "tier": 85,
+    "aliases": [
+     "sbri",
+     "surgery brain",
+     "brain research pavilion",
+     "5812 s ellis",
+     "5812 south ellis",
+     "brain research",
+     "surgery brain research institute",
+     "surgery brain research",
+     "j building",
+     "sbrp"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Abbott Memorial Hall",
+    "tier": 85,
+    "aliases": [
+     "abbott",
+     "abbott hall",
+     "abbot",
+     "abbot hall",
+     "abbott memorial"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Renamed in 1940 for the founder of Abbott Laboratories and his wife."
+   },
+   {
+    "a": "American School Building",
+    "tier": 85,
+    "aliases": [
+     "american school",
+     "american school of correspondence",
+     "american school of correspondence building",
+     "the american school"
+    ],
+    "src": [
+     0,
+     1,
+     9
+    ],
+    "note": "Built for a correspondence school. Andre Agassi and the Everly Brothers enrolled."
+   },
+   {
+    "a": "Knapp Medical Research Center",
+    "tier": 85,
+    "aliases": [
+     "knapp",
+     "knapp research center",
+     "knapp medical research building",
+     "knapp medical research",
+     "kmrc",
+     "knap"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kovler",
+    "tier": 85,
+    "aliases": [
+     "kovler laboratories",
+     "kovler lab",
+     "kovler viral oncology labs",
+     "kovler building",
+     "marjorie b kovler",
+     "kovler labs"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rubloff Intensive Care Tower",
+    "tier": 100,
+    "aliases": [
+     "rubloff",
+     "rubloff tower",
+     "icu tower",
+     "rubloff icu tower",
+     "arthur rubloff intensive care tower",
+     "icu",
+     "intensive care tower",
+     "d tower"
+    ],
+    "src": [
+     0,
+     1,
+     14
+    ]
+   },
+   {
+    "a": "Bobs Roberts Hospital",
+    "tier": 100,
+    "aliases": [
+     "bobs roberts",
+     "bob roberts",
+     "bobs roberts memorial hospital",
+     "bobs robert",
+     "bobs roberts memorial"
+    ],
+    "src": [
+     0,
+     1,
+     15
+    ],
+    "note": "An 80 bed children's hospital in 1930. The hospital map puts Medical Records in its basement."
+   },
+   {
+    "a": "Hicks McElwee",
+    "tier": 100,
+    "aliases": [
+     "hicks",
+     "mcelwee",
+     "mcelwee hicks",
+     "hicks mcelwee hospital",
+     "hicks mcelwee building",
+     "mcelwee and hicks"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Gilman Smith",
+    "tier": 100,
+    "aliases": [
+     "gilman",
+     "gilman smith hospital",
+     "gilman smith building",
+     "gillman smith",
+     "gilman smyth"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Peck Pavilion",
+    "tier": 100,
+    "aliases": [
+     "peck",
+     "peck pavillion",
+     "peck building",
+     "the peck"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Franklin McLean Research Institute",
+    "tier": 100,
+    "aliases": [
+     "fmi",
+     "franklin mclean",
+     "mclean institute",
+     "franklin mclean institute",
+     "argonne cancer research hospital",
+     "mclean",
+     "franklin mclean memorial research institute",
+     "argonne hospital"
+    ],
+    "src": [
+     0,
+     1,
+     10
+    ],
+    "note": "Until 1973 it was the Argonne Cancer Research Hospital, funded by the Atomic Energy Commission."
+   },
+   {
+    "a": "Armour Clinical Research Building",
+    "tier": 100,
+    "aliases": [
+     "armour",
+     "armor",
+     "armour building",
+     "armour clinical research",
+     "armour research building"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Carlson Research Facility",
+    "tier": 100,
+    "aliases": [
+     "carlson",
+     "carlson building",
+     "carlson animal research facility",
+     "carlson research",
+     "carlson research building"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "MRI Building",
+    "tier": 100,
+    "aliases": [
+     "mri",
+     "magnetic resonance imaging",
+     "mri center",
+     "magnetic resonance imaging building",
+     "mri facility"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "The MRI gets its own line on the campus map."
+   },
+   {
+    "a": "MRS Building",
+    "tier": 100,
+    "aliases": [
+     "mrs",
+     "mrs lab",
+     "mrs center",
+     "mrs facility"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Drexel Garage",
+    "tier": 100,
+    "aliases": [
+     "drexel south parking",
+     "drexel parking",
+     "drexel parking garage",
+     "drexel parking structure",
+     "drexel south",
+     "61st and drexel garage",
+     "drexel avenue parking structure"
+    ],
+    "src": [
+     0,
+     13
+    ],
+    "note": "Nine levels, 1,100 cars, built to take the pressure off the hospital garages."
+   }
+  ]
+ },
+ {
+  "id": "campus-frank-lloyd-wright",
+  "category": "campus",
+  "prompt": "Name a Frank Lloyd Wright building in Chicago or Oak Park.",
+  "hint": "It got built. Demolished ones and remodels count.",
+  "rule": "Accept any built work, standing or gone, inside the city of Chicago or the village of Oak Park that the Wikipedia list of works or the Frank Lloyd Wright Trust list credits to Wright in whole or part, including remodels, interiors, garages and his work for Adler and Sullivan. Garages, stables and rebuilt versions count as the same answer as the main house. Reject unbuilt designs such as the mile high tower, and anything in other suburbs, such as the Winslow House (River Forest), Willits House (Highland Park), Coonley House (Riverside) or Hebert House (Evanston per the Trust).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Frank_Lloyd_Wright_works",
+    "title": "List of Frank Lloyd Wright works, Wikipedia"
+   },
+   {
+    "url": "https://flwright.org/researchexplore/wrightbuildings",
+    "title": "The Buildings of Wright's Chicago Years, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://www.architecture.org/online-resources/buildings-of-chicago/robie-house",
+    "title": "Robie House, Chicago Architecture Center"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Midway_Gardens",
+    "title": "Midway Gardens, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Emil_Bach_House",
+    "title": "Emil Bach House, Wikipedia"
+   },
+   {
+    "url": "https://flwright.org/explore/unity-temple-0",
+    "title": "Unity Temple, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/isidore-heller-house",
+    "title": "Isidore Heller House, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/rookery-building-alterations",
+    "title": "The Rookery Building, Alterations, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/auditorium-building",
+    "title": "Auditorium Building, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/brownes-bookstore",
+    "title": "Browne's Bookstore, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/warren-mcarthur-garage",
+    "title": "Warren McArthur Garage, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/nathan-g-moore-house",
+    "title": "Nathan G. Moore House, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/hills-house",
+    "title": "Hills/DeCaro House, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/francisco-terrace",
+    "title": "Francisco Terrace, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/peter-stohr-arcade-building",
+    "title": "Peter C. Stohr Arcade Building, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/cheney-house",
+    "title": "Cheney House, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/rollin-furbeck-house",
+    "title": "Rollin Furbeck House, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/scoville-park-fountain",
+    "title": "Scoville Park Fountain, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/e-z-polish-factory",
+    "title": "E-Z Polish Factory, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/albert-sullivan-house",
+    "title": "Albert Sullivan House, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/emma-martin-garage",
+    "title": "Emma Martin Garage, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/four-houses-robert-roloson",
+    "title": "Four Houses for Robert Roloson, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/george-blossom-house",
+    "title": "George Blossom House, Frank Lloyd Wright Trust"
+   },
+   {
+    "url": "https://flwright.org/explore/william-jesse-adams-house",
+    "title": "William and Jesse Adams House, Frank Lloyd Wright Trust"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Robie House",
+    "tier": 10,
+    "aliases": [
+     "robie",
+     "frederick c robie house",
+     "frederick robie house",
+     "fred robie house",
+     "robi house",
+     "roby house",
+     "robbie house",
+     "robie house on campus"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The seminary next door planned to tear it down in 1957. Wright himself joined the fight to save it."
+   },
+   {
+    "a": "Unity Temple",
+    "tier": 30,
+    "aliases": [
+     "unity",
+     "unity church",
+     "unity temple oak park",
+     "oak park unity temple",
+     "unity chapel",
+     "unitarian church",
+     "unitarian temple"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "A cube of bare concrete. No plaster, brick or stone on top."
+   },
+   {
+    "a": "Frank Lloyd Wright Home and Studio",
+    "tier": 30,
+    "aliases": [
+     "home and studio",
+     "home",
+     "studio",
+     "oak park house",
+     "his house",
+     "his home",
+     "his own house",
+     "his studio",
+     "wright house",
+     "frank lloyd wright house",
+     "frank lloyd wright home",
+     "frank lloyd wright studio",
+     "wright home",
+     "wright studio",
+     "flw house",
+     "flw home and studio",
+     "oak park studio",
+     "oak park home and studio"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Rookery",
+    "tier": 30,
+    "aliases": [
+     "rookery",
+     "rookery building",
+     "rookery lobby",
+     "the rookery building lobby",
+     "rookery light court",
+     "rookry"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "Burnham and Root did the building. Wright redid the lobby in white marble and gold."
+   },
+   {
+    "a": "Midway Gardens",
+    "tier": 60,
+    "aliases": [
+     "midway garden",
+     "midway",
+     "midway beer garden",
+     "edelweiss gardens",
+     "midway dancing gardens"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "At 60th and Cottage Grove, 1914 to 1929. Knocking it down bankrupted the wrecking company."
+   },
+   {
+    "a": "Heller House",
+    "tier": 60,
+    "aliases": [
+     "heller",
+     "isidore heller house",
+     "isidore h heller house",
+     "isadore heller house",
+     "heler house"
+    ],
+    "src": [
+     0,
+     1,
+     6
+    ],
+    "note": "On Woodlawn at 5132, with a frieze of maidens around the third floor."
+   },
+   {
+    "a": "Charnley House",
+    "tier": 60,
+    "aliases": [
+     "charnley",
+     "charnley persky",
+     "charnley persky house",
+     "james charnley house",
+     "charnely house",
+     "charnly house",
+     "charley house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Auditorium Building",
+    "tier": 60,
+    "aliases": [
+     "auditorium",
+     "auditorium theatre",
+     "auditorium theater",
+     "chicago auditorium",
+     "roosevelt auditorium"
+    ],
+    "src": [
+     1,
+     8
+    ],
+    "note": "Louis Sullivan hired young Wright to draw ornament for the inside."
+   },
+   {
+    "a": "Emil Bach House",
+    "tier": 60,
+    "aliases": [
+     "bach house",
+     "bach",
+     "emil bach",
+     "rogers park house"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "In Rogers Park. Its owner gave it to Loyola in 2025."
+   },
+   {
+    "a": "Blossom House",
+    "tier": 85,
+    "aliases": [
+     "blossom",
+     "george blossom house",
+     "george blossom",
+     "blossom garage",
+     "george blossom garage",
+     "blosom house"
+    ],
+    "src": [
+     0,
+     1,
+     22
+    ],
+    "note": "A Kenwood side job that broke his contract with Louis Sullivan."
+   },
+   {
+    "a": "McArthur House",
+    "tier": 85,
+    "aliases": [
+     "mcarthur",
+     "warren mcarthur house",
+     "warren mcarthur",
+     "macarthur house",
+     "macarthur",
+     "mcarthur garage",
+     "warren mcarthur garage"
+    ],
+    "src": [
+     0,
+     1,
+     10
+    ],
+    "note": "The 1900 garage had a turntable to spin the car around."
+   },
+   {
+    "a": "Abraham Lincoln Center",
+    "tier": 85,
+    "aliases": [
+     "lincoln center",
+     "abe lincoln center",
+     "abraham lincoln centre",
+     "the lincoln center"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Another architect, Dwight Perkins, finished the design."
+   },
+   {
+    "a": "Fine Arts Building",
+    "tier": 85,
+    "aliases": [
+     "fine arts",
+     "the fine arts building michigan avenue",
+     "fine arts building interiors",
+     "studebaker building"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Not his building, but he remodeled three spaces in it, starting with a bookstore."
+   },
+   {
+    "a": "Browne's Bookstore",
+    "tier": 100,
+    "aliases": [
+     "brownes",
+     "browne bookstore",
+     "brownes bookshop",
+     "browns bookstore",
+     "browne's bookshop",
+     "brownes book store"
+    ],
+    "src": [
+     0,
+     1,
+     9
+    ],
+    "note": "On the seventh floor of the Fine Arts Building, with a children's corner."
+   },
+   {
+    "a": "Francisco Terrace",
+    "tier": 85,
+    "aliases": [
+     "francisco terrace apartments",
+     "francisco",
+     "francisco apartments",
+     "san francisco terrace",
+     "fransisco terrace"
+    ],
+    "src": [
+     0,
+     1,
+     13
+    ],
+    "note": "Demolished in 1974, but its entrance arch got a second life in Oak Park."
+   },
+   {
+    "a": "Heurtley House",
+    "tier": 85,
+    "aliases": [
+     "heurtley",
+     "arthur heurtley house",
+     "arthur heurtley",
+     "hurtley house",
+     "heurtly house",
+     "huertley house",
+     "hertley house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nathan Moore House",
+    "tier": 85,
+    "aliases": [
+     "moore house",
+     "moore",
+     "nathan g moore house",
+     "moore dugal house",
+     "moore dugal residence",
+     "tudor house"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ],
+    "note": "The Tudor one. The top floors burned in 1922 and Wright came back to rebuild them."
+   },
+   {
+    "a": "Cheney House",
+    "tier": 85,
+    "aliases": [
+     "cheney",
+     "edwin cheney house",
+     "edwin h cheney house",
+     "mamah borthwick house",
+     "mamah cheney house",
+     "borthwick cheney house",
+     "chaney house"
+    ],
+    "src": [
+     0,
+     1,
+     15
+    ],
+    "note": "Looks like a bungalow. A tall brick wall hides the other story."
+   },
+   {
+    "a": "Waller Apartments",
+    "tier": 85,
+    "aliases": [
+     "waller",
+     "edward c waller apartments",
+     "edward waller apartments",
+     "waller apartment building",
+     "waller flats"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "American System-Built Homes in Beverly",
+    "tier": 85,
+    "aliases": [
+     "american system built homes",
+     "american system built houses",
+     "american system built",
+     "american system built home",
+     "asbh",
+     "system built homes",
+     "guy c smith house",
+     "guy smith house",
+     "h howard hyde house",
+     "howard hyde house",
+     "hyde house",
+     "beverly houses",
+     "beverly homes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Horse Show Fountain",
+    "tier": 85,
+    "aliases": [
+     "scoville park fountain",
+     "scoville fountain",
+     "scoville park",
+     "oak park fountain",
+     "fountain",
+     "horse fountain"
+    ],
+    "src": [
+     0,
+     1,
+     17
+    ],
+    "note": "The original is gone. The one in Scoville Park is a 1969 replica."
+   },
+   {
+    "a": "E-Z Polish Factory",
+    "tier": 100,
+    "aliases": [
+     "ez polish factory",
+     "martin building",
+     "e z polish",
+     "ez polish",
+     "polish factory",
+     "shoe polish factory",
+     "martin and martin building",
+     "martin and martin polish factory"
+    ],
+    "src": [
+     0,
+     1,
+     18
+    ],
+    "note": "A factory for shoe polish and stove polish."
+   },
+   {
+    "a": "Francis Apartments",
+    "tier": 100,
+    "aliases": [
+     "francis apartment building",
+     "francis apartment",
+     "frances apartments",
+     "francis flats"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Roloson Houses",
+    "tier": 100,
+    "aliases": [
+     "roloson",
+     "robert roloson houses",
+     "robert w roloson houses",
+     "roloson house",
+     "roloson row houses",
+     "rolson houses",
+     "roloson rowhouses",
+     "roloson townhouses"
+    ],
+    "src": [
+     0,
+     1,
+     21
+    ],
+    "note": "Four row houses on Calumet. The client refused to lose the gables."
+   },
+   {
+    "a": "Albert Sullivan House",
+    "tier": 100,
+    "aliases": [
+     "sullivan house",
+     "sullivan",
+     "albert sullivan",
+     "louis sullivan house",
+     "louis sullivans house"
+    ],
+    "src": [
+     0,
+     1,
+     19
+    ],
+    "note": "Meant for Louis Sullivan's mother. He lived there, then his brother did."
+   },
+   {
+    "a": "MacHarg House",
+    "tier": 100,
+    "aliases": [
+     "macharg",
+     "berry macharg house",
+     "berry house",
+     "mcharg house",
+     "william macharg house",
+     "w s macharg house",
+     "berry mcharg house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harlan House",
+    "tier": 100,
+    "aliases": [
+     "harlan",
+     "allison harlan house",
+     "dr allison harlan house",
+     "allison w harlan house",
+     "harlen house",
+     "dr harlan house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Husser House",
+    "tier": 100,
+    "aliases": [
+     "husser",
+     "joseph husser house",
+     "joseph and helen husser house",
+     "helen husser house",
+     "huser house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "William Adams House",
+    "tier": 100,
+    "aliases": [
+     "william and jessie adams house",
+     "william and jessie m adams house",
+     "jessie adams house",
+     "william and jesse adams house",
+     "adams house chicago",
+     "adams house beverly"
+    ],
+    "src": [
+     0,
+     1,
+     23
+    ],
+    "note": "Scholars suspect the contractor designed this one himself."
+   },
+   {
+    "a": "Foster House",
+    "tier": 100,
+    "aliases": [
+     "foster",
+     "s a foster house",
+     "s a foster house and stable",
+     "stephen foster house",
+     "stephen a foster house",
+     "foster cottage",
+     "foster stable",
+     "foster summer cottage"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Walser House",
+    "tier": 100,
+    "aliases": [
+     "walser",
+     "j j walser house",
+     "joseph walser house",
+     "j j walser jr house",
+     "joseph j walser house",
+     "walzer house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Evans House",
+    "tier": 100,
+    "aliases": [
+     "evans",
+     "raymond evans house",
+     "raymond w evans house",
+     "r w evans house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Horner House",
+    "tier": 100,
+    "aliases": [
+     "horner",
+     "l k horner house",
+     "lena kent horner house",
+     "samuel horner house",
+     "lena and samuel horner house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Steffens House",
+    "tier": 100,
+    "aliases": [
+     "steffens",
+     "oscar steffens house",
+     "oscar m steffens house",
+     "steffen house",
+     "stephens house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stohr Arcade",
+    "tier": 100,
+    "aliases": [
+     "stohr",
+     "stohr arcade building",
+     "peter stohr arcade",
+     "peter c stohr arcade building",
+     "stohr building",
+     "store arcade",
+     "stor arcade"
+    ],
+    "src": [
+     0,
+     1,
+     14
+    ],
+    "note": "Shops tucked under the elevated tracks on Wilson. Gone by 1922."
+   },
+   {
+    "a": "Thurber Art Gallery",
+    "tier": 100,
+    "aliases": [
+     "thurber gallery",
+     "thurber",
+     "w scott thurber art gallery",
+     "thurbers gallery",
+     "scott thurber gallery"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mori Oriental Art Studio",
+    "tier": 100,
+    "aliases": [
+     "mori",
+     "mori studio",
+     "mori art studio",
+     "mori gallery",
+     "mori oriental art",
+     "mori oriental art gallery"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Robert Parker House",
+    "tier": 100,
+    "aliases": [
+     "parker house",
+     "parker",
+     "robert p parker house",
+     "bob parker house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Thomas Gale House",
+    "tier": 100,
+    "aliases": [
+     "thomas h gale house",
+     "thomas and laura gale house",
+     "tom gale house",
+     "thomas gale"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Walter Gale House",
+    "tier": 100,
+    "aliases": [
+     "walter h gale house",
+     "walter gale",
+     "walt gale house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Laura Gale House",
+    "tier": 100,
+    "aliases": [
+     "mrs thomas gale house",
+     "mrs thomas h gale house",
+     "laura robeson gale house",
+     "laura gale",
+     "mrs gale house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Woolley House",
+    "tier": 100,
+    "aliases": [
+     "woolley",
+     "francis woolley house",
+     "francis j woolley house",
+     "wooley house",
+     "wolley house",
+     "wooly house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bassett House",
+    "tier": 100,
+    "aliases": [
+     "bassett",
+     "h w bassett house",
+     "dr bassett house",
+     "dr h w bassett house",
+     "basset house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harrison Young House",
+    "tier": 100,
+    "aliases": [
+     "young house",
+     "young",
+     "harrison p young house",
+     "harrison young"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Smith House",
+    "tier": 100,
+    "aliases": [
+     "george w smith house",
+     "george smith",
+     "smith house oak park",
+     "oak park smith house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Goodrich House",
+    "tier": 100,
+    "aliases": [
+     "goodrich",
+     "harry goodrich house",
+     "harry c goodrich house",
+     "h c goodrich house",
+     "goodridge house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Charles Roberts House",
+    "tier": 100,
+    "aliases": [
+     "roberts house",
+     "roberts",
+     "charles e roberts house",
+     "roberts stable",
+     "charles e roberts stable",
+     "charles roberts stable"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Furbeck House",
+    "tier": 100,
+    "aliases": [
+     "george w furbeck house",
+     "george furbeck",
+     "furbeck house euclid"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rollin Furbeck House",
+    "tier": 100,
+    "aliases": [
+     "rollin furbeck",
+     "rollin and elizabeth furbeck house",
+     "rolling furbeck house",
+     "rollins furbeck house"
+    ],
+    "src": [
+     0,
+     1,
+     16
+    ],
+    "note": "A wedding gift from his father. His brother already had a Wright house."
+   },
+   {
+    "a": "Fricke House",
+    "tier": 100,
+    "aliases": [
+     "fricke",
+     "william fricke house",
+     "william g fricke house",
+     "frick house",
+     "fricke martin house",
+     "emma martin house",
+     "emma martin garage"
+    ],
+    "src": [
+     0,
+     1,
+     20
+    ],
+    "note": "The next owner had Wright add a garage with a fireplace upstairs."
+   },
+   {
+    "a": "Frank Thomas House",
+    "tier": 100,
+    "aliases": [
+     "thomas house",
+     "frank w thomas house",
+     "frank thomas",
+     "the harem"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "William Martin House",
+    "tier": 100,
+    "aliases": [
+     "martin house",
+     "william e martin house",
+     "william martin",
+     "w e martin house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Beachy House",
+    "tier": 100,
+    "aliases": [
+     "beachy",
+     "peter beachy house",
+     "peter a beachy house",
+     "emma beachy house",
+     "beechy house",
+     "beachey house",
+     "peachy house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hills House",
+    "tier": 100,
+    "aliases": [
+     "hills decaro house",
+     "hills",
+     "edward hills house",
+     "edward r hills house",
+     "decaro house",
+     "hill house",
+     "hills de caro house"
+    ],
+    "src": [
+     0,
+     1,
+     12
+    ],
+    "note": "The neighbor, Nathan Moore, bought it as a present for his daughter."
+   },
+   {
+    "a": "Pebbles and Balch Shop",
+    "tier": 100,
+    "aliases": [
+     "pebbles and balch",
+     "pebbles balch",
+     "pebbles & balch store",
+     "pebbles and balch storefront",
+     "balch shop",
+     "pebbles shop",
+     "paint store"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Copeland House",
+    "tier": 100,
+    "aliases": [
+     "copeland",
+     "william copeland house",
+     "william h copeland house",
+     "dr copeland house",
+     "copeland garage",
+     "copland house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Balch House",
+    "tier": 100,
+    "aliases": [
+     "balch",
+     "oscar balch house",
+     "oscar b balch house",
+     "balsch house"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harry Adams House",
+    "tier": 100,
+    "aliases": [
+     "harry s adams house",
+     "harry adams",
+     "adams house oak park",
+     "oak park adams house"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
  }
 ]

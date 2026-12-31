@@ -16615,5 +16615,5716 @@
         ]
       }
     ]
+  },
+  {
+    "id": "people-divergent",
+    "category": "people",
+    "prompt": "Name a character from Divergent.",
+    "hint": "It's set in future Chicago. Any of the books or movies.",
+    "rule": "Accept anyone with a name in the Divergent trilogy (Divergent, Insurgent, Allegiant), the Four story collection, or the three films. First name, last name where unique, birth name and nickname all count, and so do close relations such as Tris's mom. A role renamed or relabelled between book and film is one answer. Reject actors' names, faction names, and unnamed roles such as guards, nurses and trial extras. The factionless man Tris meets after her test is the one exception.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Divergent_characters",
+        "title": "List of Divergent characters, Wikipedia"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/157350-divergent/cast",
+        "title": "Divergent (2014), Cast & Crew, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/262500-insurgent/cast",
+        "title": "Insurgent (2015), Cast & Crew, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/262504-allegiant/cast",
+        "title": "Allegiant (2016), Cast & Crew, TMDB"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/four-divergent/part-2-summary.html",
+        "title": "Four, Part 2 summary, Shmoop"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/four-divergent/part-3-summary.html",
+        "title": "Four, Part 3 summary, Shmoop"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/four-divergent/part-4-summary.html",
+        "title": "Four, Part 4 summary, Shmoop"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/allegiant/chapter-23-summary.html",
+        "title": "Allegiant, Chapter 23 summary, Shmoop"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/allegiant/chapter-25-summary.html",
+        "title": "Allegiant, Chapter 25 summary, Shmoop"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/allegiant/chapter-34-summary.html",
+        "title": "Allegiant, Chapter 34 summary, Shmoop"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/allegiant/chapter-13-summary.html",
+        "title": "Allegiant, Chapter 13 summary, Shmoop"
+      },
+      {
+        "url": "https://www.gradesaver.com/allegiant/study-guide/summary-chapters-10-19",
+        "title": "Allegiant, Chapters 10 to 19 summary, GradeSaver"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/divergent/minor-characters.html",
+        "title": "Minor Characters in Divergent, Shmoop"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/insurgent/minor-characters.html",
+        "title": "All the Rest in Insurgent, Shmoop"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Tris Prior",
+        "tier": 10,
+        "aliases": [
+          "tris",
+          "beatrice",
+          "beatrice prior",
+          "beatrice tris prior",
+          "triss",
+          "trice",
+          "bea prior"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Her tattoo is three ravens, one for each member of her family."
+      },
+      {
+        "a": "Four",
+        "tier": 10,
+        "aliases": [
+          "4",
+          "tobias",
+          "tobias eaton",
+          "tobias four eaton",
+          "four eaton",
+          "number four",
+          "tobius",
+          "tobais"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Named for his fears: heights, tight spaces, shooting innocents and his dad."
+      },
+      {
+        "a": "Caleb Prior",
+        "tier": 30,
+        "aliases": [
+          "caleb",
+          "kaleb",
+          "calub",
+          "tris's brother",
+          "tris brother",
+          "caleb pryor"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Christina",
+        "tier": 30,
+        "aliases": [
+          "cristina",
+          "kristina",
+          "chris",
+          "christna",
+          "tris's best friend"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Joined the bravest faction in Chicago. Afraid of moths."
+      },
+      {
+        "a": "Peter Hayes",
+        "tier": 30,
+        "aliases": [
+          "peter",
+          "peter hays",
+          "pete",
+          "petter"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "By the epilogue he works in an office in Milwaukee."
+      },
+      {
+        "a": "Eric Coulter",
+        "tier": 30,
+        "aliases": [
+          "eric",
+          "erik",
+          "erick",
+          "eric colter",
+          "erik coulter"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Jeanine Matthews",
+        "tier": 30,
+        "aliases": [
+          "jeanine",
+          "janine",
+          "jeannine",
+          "geanine",
+          "jenine",
+          "janine matthews",
+          "jeanine mathews",
+          "jeanine matthew",
+          "erudite leader"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Got the top job at Erudite purely on her IQ score."
+      },
+      {
+        "a": "Will",
+        "tier": 30,
+        "aliases": [
+          "wil",
+          "will erudite",
+          "cara's brother"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "He has memorized a map of the city."
+      },
+      {
+        "a": "Tori Wu",
+        "tier": 60,
+        "aliases": [
+          "tori",
+          "tory",
+          "torri",
+          "tory wu",
+          "tattoo artist",
+          "the tattoo artist",
+          "torrie"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Runs the aptitude tests and also does the tattoos."
+      },
+      {
+        "a": "Al",
+        "tier": 60,
+        "aliases": [
+          "albert",
+          "big al"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Marcus Eaton",
+        "tier": 60,
+        "aliases": [
+          "marcus",
+          "markus",
+          "marcus eton",
+          "four's dad",
+          "four's father",
+          "tobias's father",
+          "tobias dad",
+          "four dad"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Uriah Pedrad",
+        "tier": 60,
+        "aliases": [
+          "uriah",
+          "uria",
+          "yuriah",
+          "uraiah",
+          "urijah",
+          "zeke's brother"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "Shoots a muffin off his friend's head to win a bet."
+      },
+      {
+        "a": "Natalie Prior",
+        "tier": 60,
+        "aliases": [
+          "natalie",
+          "tris's mom",
+          "tris's mother",
+          "tris mom",
+          "natalie wright",
+          "nathalie",
+          "mrs prior",
+          "natalie pryor"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Claimed to be Dauntless born. Really from Milwaukee."
+      },
+      {
+        "a": "Andrew Prior",
+        "tier": 60,
+        "aliases": [
+          "andrew",
+          "tris's dad",
+          "tris's father",
+          "tris dad",
+          "mr prior",
+          "andrew pryor"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Evelyn Johnson-Eaton",
+        "tier": 60,
+        "aliases": [
+          "evelyn",
+          "evelyn eaton",
+          "evelyn johnson",
+          "evelyn johnson eaton",
+          "evelin",
+          "four's mom",
+          "four's mother",
+          "tobias's mother",
+          "tobias mom",
+          "four mom",
+          "factionless leader"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Max",
+        "tier": 60,
+        "aliases": [
+          "max dauntless",
+          "dauntless leader max",
+          "maxx",
+          "maks"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Zeke Pedrad",
+        "tier": 85,
+        "aliases": [
+          "zeke",
+          "ezekiel",
+          "ezekiel pedrad",
+          "zeek",
+          "uriah's brother"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Molly Atwood",
+        "tier": 60,
+        "aliases": [
+          "molly",
+          "mollie",
+          "molly the tank",
+          "the tank",
+          "moly"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Edward",
+        "tier": 60,
+        "aliases": [
+          "ed",
+          "eddie",
+          "edwards",
+          "edward erudite"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Johanna Reyes",
+        "tier": 60,
+        "aliases": [
+          "johanna",
+          "joanna reyes",
+          "joanna",
+          "johana",
+          "johanna reyez",
+          "johana reyes",
+          "amity leader"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "Amity won't have a formal leader, so she is only its representative."
+      },
+      {
+        "a": "David",
+        "tier": 60,
+        "aliases": [
+          "dave",
+          "director david",
+          "bureau leader",
+          "young david"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Runs the whole Chicago experiment."
+      },
+      {
+        "a": "Lynn",
+        "tier": 85,
+        "aliases": [
+          "lyn",
+          "lynne",
+          "shauna's sister",
+          "linn"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Starts out with a shaved head and a ring in her eyebrow."
+      },
+      {
+        "a": "Marlene",
+        "tier": 85,
+        "aliases": [
+          "marlena",
+          "marleen",
+          "marlen",
+          "marline"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Drew",
+        "tier": 85,
+        "aliases": [
+          "dru",
+          "drew candor"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lauren",
+        "tier": 85,
+        "aliases": [
+          "loren",
+          "lauryn",
+          "laurin"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Trains the Dauntless born by running them through her own fears."
+      },
+      {
+        "a": "Shauna",
+        "tier": 85,
+        "aliases": [
+          "shawna",
+          "shana",
+          "shaunna",
+          "lynn's sister"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cara",
+        "tier": 85,
+        "aliases": [
+          "kara",
+          "carra",
+          "will's sister",
+          "cara erudite"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Matthew",
+        "tier": 85,
+        "aliases": [
+          "matt",
+          "mathew"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Works on serums at O'Hare. Bill Skarsgård in the movie."
+      },
+      {
+        "a": "Nita",
+        "tier": 85,
+        "aliases": [
+          "juanita",
+          "neeta",
+          "nitta"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Amar",
+        "tier": 85,
+        "aliases": [
+          "ammar",
+          "amarr",
+          "four's instructor"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "He is the one who came up with the name Four."
+      },
+      {
+        "a": "Jack Kang",
+        "tier": 85,
+        "aliases": [
+          "jack",
+          "kang",
+          "candor leader",
+          "jack cang"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Susan Black",
+        "tier": 85,
+        "aliases": [
+          "susan",
+          "suzan",
+          "susan blake",
+          "suzie black"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Robert Black",
+        "tier": 85,
+        "aliases": [
+          "robert",
+          "rob black",
+          "robbie black",
+          "bobby black",
+          "robert blake"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Tris's old neighbor. Left Abnegation to deliver apples for Amity."
+      },
+      {
+        "a": "Edith Prior",
+        "tier": 85,
+        "aliases": [
+          "edith",
+          "amanda ritter",
+          "amanda marie ritter",
+          "amanda",
+          "edith pryor"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "Born Amanda Ritter, from Peoria."
+      },
+      {
+        "a": "Edgar",
+        "tier": 85,
+        "aliases": [
+          "edgar factionless",
+          "edger",
+          "eddgar"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "Invented for the movies to replace Edward."
+      },
+      {
+        "a": "Hector",
+        "tier": 85,
+        "aliases": [
+          "hecter",
+          "hektor",
+          "lynn's brother"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "George Wu",
+        "tier": 85,
+        "aliases": [
+          "george",
+          "georgie wu",
+          "georgie",
+          "tori's brother"
+        ],
+        "src": [
+          0,
+          12
+        ]
+      },
+      {
+        "a": "Factionless Man",
+        "tier": 85,
+        "aliases": [
+          "the factionless man",
+          "factionless guy",
+          "homeless man",
+          "homeless guy",
+          "the factionless guy"
+        ],
+        "src": [
+          1,
+          12
+        ],
+        "note": "Has no name in the book, just a gap in his teeth and advice about choosing."
+      },
+      {
+        "a": "Myra",
+        "tier": 85,
+        "aliases": [
+          "mira",
+          "mayra",
+          "edward's girlfriend"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fernando",
+        "tier": 100,
+        "aliases": [
+          "nando",
+          "fernado"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "The Erudite gadget guy. Christina calls him Nando."
+      },
+      {
+        "a": "Zoe",
+        "tier": 100,
+        "aliases": [
+          "zoey",
+          "zoe bureau",
+          "zoë"
+        ],
+        "src": [
+          0,
+          3,
+          10
+        ]
+      },
+      {
+        "a": "Harrison",
+        "tier": 100,
+        "aliases": [
+          "harison",
+          "harrisson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hana Pedrad",
+        "tier": 100,
+        "aliases": [
+          "hana",
+          "hannah",
+          "hanna",
+          "hannah pedrad",
+          "uriah's mom",
+          "zeke's mom",
+          "mrs pedrad"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mr. Black",
+        "tier": 100,
+        "aliases": [
+          "mister black",
+          "susan's dad",
+          "susan's father",
+          "robert's dad"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Has a car, and keeps offering the Prior kids rides they politely refuse."
+      },
+      {
+        "a": "James Tucker",
+        "tier": 100,
+        "aliases": [
+          "james",
+          "tucker",
+          "jim tucker"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Nearly falls over on his way to choose a faction."
+      },
+      {
+        "a": "Danielle Pohler",
+        "tier": 100,
+        "aliases": [
+          "danielle",
+          "pohler",
+          "daniele",
+          "danielle poehler"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rose",
+        "tier": 100,
+        "aliases": [
+          "rosie",
+          "christina's sister"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bobby",
+        "tier": 100,
+        "aliases": [
+          "bob",
+          "bobbie"
+        ],
+        "src": [
+          0,
+          13
+        ]
+      },
+      {
+        "a": "Kee",
+        "tier": 100,
+        "aliases": [
+          "key",
+          "kii",
+          "ki"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bud",
+        "tier": 100,
+        "aliases": [
+          "budd",
+          "buddy"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Does tattoos next to Tori. Once inked a lion on a man's arm."
+      },
+      {
+        "a": "Gabe",
+        "tier": 100,
+        "aliases": [
+          "gabriel",
+          "gab"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rita",
+        "tier": 100,
+        "aliases": [
+          "reeta",
+          "ritta"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Erin",
+        "tier": 100,
+        "aliases": [
+          "erinn"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tessa",
+        "tier": 100,
+        "aliases": [
+          "tesa",
+          "tess"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Norton",
+        "tier": 100,
+        "aliases": [
+          "nortan",
+          "norten"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "Ran Erudite before Jeanine did."
+      },
+      {
+        "a": "Mia",
+        "tier": 100,
+        "aliases": [
+          "mya",
+          "miah"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Maria",
+        "tier": 100,
+        "aliases": [
+          "mariah"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Nicole",
+        "tier": 100,
+        "aliases": [
+          "nichole",
+          "nicolle"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Four's half of a double date. She left early."
+      },
+      {
+        "a": "Gus",
+        "tier": 100,
+        "aliases": [
+          "guss",
+          "four's boss"
+        ],
+        "src": [
+          6
+        ],
+        "note": "Four's boss in the camera room. Not pleased with him."
+      },
+      {
+        "a": "Mary",
+        "tier": 100,
+        "aliases": [
+          "marry"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Rafi",
+        "tier": 100,
+        "aliases": [
+          "raffi",
+          "rafe",
+          "rafy"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Reggie",
+        "tier": 100,
+        "aliases": [
+          "reggy",
+          "reginald"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Amy",
+        "tier": 100,
+        "aliases": [
+          "aimee",
+          "amie"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Drea",
+        "tier": 100,
+        "aliases": [
+          "dreah",
+          "dria"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Ezra",
+        "tier": 100,
+        "aliases": [
+          "esra",
+          "ezrah"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Jonathan Ziegler",
+        "tier": 100,
+        "aliases": [
+          "jonathan",
+          "ziegler",
+          "jonathon ziegler",
+          "john ziegler"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Connor",
+        "tier": 100,
+        "aliases": [
+          "conor",
+          "conner"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Odessa",
+        "tier": 100,
+        "aliases": [
+          "odesa",
+          "odessah"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Seth",
+        "tier": 100,
+        "aliases": [
+          "amity seth"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Romit",
+        "tier": 100,
+        "aliases": [
+          "romitt",
+          "romet"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Hollis",
+        "tier": 100,
+        "aliases": [
+          "holis",
+          "holliss"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Phillip",
+        "tier": 100,
+        "aliases": [
+          "philip",
+          "phil",
+          "philipp"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Regina",
+        "tier": 100,
+        "aliases": [
+          "reginna",
+          "regena"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Sarah",
+        "tier": 100,
+        "aliases": [
+          "sara"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Jasper",
+        "tier": 100,
+        "aliases": [
+          "jaspar"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Eulis",
+        "tier": 100,
+        "aliases": [
+          "ulis",
+          "eulice"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Laura",
+        "tier": 100,
+        "aliases": [
+          "lora",
+          "laurah"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Tom",
+        "tier": 100,
+        "aliases": [
+          "thomas",
+          "tommy"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Anna",
+        "tier": 100,
+        "aliases": [
+          "ana",
+          "annah"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Leo",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Allan",
+        "tier": 100,
+        "aliases": [
+          "allen",
+          "alan"
+        ],
+        "src": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people-dark-knight",
+    "category": "people",
+    "prompt": "Name a character from the Dark Knight trilogy.",
+    "hint": "Nolan's three Batman movies. Small parts count too.",
+    "rule": "Accept any person, animal or group in Batman Begins (2005), The Dark Knight (2008) or The Dark Knight Rises (2012) who is credited, seen in a distinct role, or mentioned in the dialogue. Unnamed roles count by job or description. Talking vehicles count. The actor name is accepted for major roles. Reject characters who are only in the comics or other Batman films and shows, such as the Riddler, the Penguin, Harley Quinn, Poison Ivy and Mr. Freeze.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Batman_Begins",
+        "title": "Batman Begins, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+        "title": "The Dark Knight, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises",
+        "title": "The Dark Knight Rises, Wikipedia"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/272-batman-begins/cast",
+        "title": "Batman Begins (2005), Cast & Crew, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/155-the-dark-knight/cast",
+        "title": "The Dark Knight (2008), Cast & Crew, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/49026-the-dark-knight-rises/cast",
+        "title": "The Dark Knight Rises (2012), Cast & Crew, TMDB"
+      },
+      {
+        "url": "https://en.wikiquote.org/wiki/Batman_Begins",
+        "title": "Batman Begins, Wikiquote"
+      },
+      {
+        "url": "https://en.wikiquote.org/wiki/The_Dark_Knight",
+        "title": "The Dark Knight, Wikiquote"
+      },
+      {
+        "url": "https://en.wikiquote.org/wiki/The_Dark_Knight_Rises",
+        "title": "The Dark Knight Rises, Wikiquote"
+      },
+      {
+        "url": "https://www.gradesaver.com/the-dark-knight/study-guide/summary-part-1",
+        "title": "The Dark Knight summary, part 1, GradeSaver"
+      },
+      {
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=batman-begins",
+        "title": "Batman Begins dialogue transcript"
+      },
+      {
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=dark-knight-rises-the-2012",
+        "title": "The Dark Knight Rises dialogue transcript"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Batman",
+        "tier": 10,
+        "aliases": [
+          "bruce wayne",
+          "bruce",
+          "wayne",
+          "the bat",
+          "bat man",
+          "the dark knight",
+          "dark knight",
+          "master wayne",
+          "master bruce",
+          "caped crusader",
+          "young bruce",
+          "young bruce wayne",
+          "christian bale"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "The Joker",
+        "tier": 10,
+        "aliases": [
+          "joker",
+          "jokr",
+          "the clown",
+          "clown",
+          "mr j",
+          "heath ledger",
+          "ledger",
+          "nurse joker",
+          "the jocker"
+        ],
+        "src": [
+          1,
+          4,
+          7
+        ],
+        "note": "Claims two different origins for his scars, one per audience."
+      },
+      {
+        "a": "Bane",
+        "tier": 10,
+        "aliases": [
+          "bain",
+          "bayne",
+          "the masked man",
+          "tom hardy",
+          "baine",
+          "mask guy"
+        ],
+        "src": [
+          2,
+          5
+        ],
+        "note": "The mask feeds him painkilling gas."
+      },
+      {
+        "a": "Alfred Pennyworth",
+        "tier": 10,
+        "aliases": [
+          "alfred",
+          "pennyworth",
+          "the butler",
+          "butler",
+          "alferd",
+          "alfred the butler",
+          "michael caine",
+          "batmans butler"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Two-Face",
+        "tier": 30,
+        "aliases": [
+          "harvey dent",
+          "two face",
+          "twoface",
+          "dent",
+          "harvey",
+          "2 face",
+          "2face",
+          "harvy dent",
+          "aaron eckhart",
+          "the da",
+          "white knight"
+        ],
+        "src": [
+          1,
+          4,
+          7
+        ],
+        "note": "Got the nickname while working in Internal Affairs."
+      },
+      {
+        "a": "Catwoman",
+        "tier": 30,
+        "aliases": [
+          "selina kyle",
+          "selina",
+          "cat woman",
+          "catwomen",
+          "the cat",
+          "cat burglar",
+          "jewel thief",
+          "selena kyle",
+          "salina kyle",
+          "kyle",
+          "anne hathaway"
+        ],
+        "src": [
+          2,
+          5
+        ],
+        "note": "Wants a computer program that erases her criminal record."
+      },
+      {
+        "a": "Commissioner Gordon",
+        "tier": 30,
+        "aliases": [
+          "gordon",
+          "jim gordon",
+          "james gordon",
+          "jim",
+          "jimbo",
+          "comissioner gordon",
+          "commisioner gordon",
+          "lieutenant gordon",
+          "sergeant gordon",
+          "gary oldman"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Scarecrow",
+        "tier": 30,
+        "aliases": [
+          "jonathan crane",
+          "dr crane",
+          "doctor crane",
+          "crane",
+          "johnathan crane",
+          "scare crow",
+          "the scarecrow",
+          "cillian murphy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "In all three movies. By the last one he runs a kangaroo court."
+      },
+      {
+        "a": "Rachel Dawes",
+        "tier": 30,
+        "aliases": [
+          "rachel",
+          "dawes",
+          "rachael",
+          "rachel daws",
+          "rachael dawes",
+          "batmans girlfriend",
+          "maggie gyllenhaal",
+          "katie holmes"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Two actresses, same job as assistant district attorney."
+      },
+      {
+        "a": "Lucius Fox",
+        "tier": 30,
+        "aliases": [
+          "lucius",
+          "lucious",
+          "fox",
+          "mr fox",
+          "lucious fox",
+          "lucias fox",
+          "luscious fox",
+          "morgan freeman"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Demoted to Applied Science, later runs the whole company."
+      },
+      {
+        "a": "Ra's al Ghul",
+        "tier": 30,
+        "aliases": [
+          "henri ducard",
+          "ducard",
+          "ras al ghul",
+          "ras al ghoul",
+          "raz al gul",
+          "raz al ghul",
+          "rhas al ghul",
+          "ra al ghul",
+          "ras",
+          "ras al gul",
+          "rais al ghul",
+          "henry ducard",
+          "liam neeson"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "Spends most of the first movie introducing himself as Ducard."
+      },
+      {
+        "a": "Robin",
+        "tier": 60,
+        "aliases": [
+          "john blake",
+          "blake",
+          "robin blake",
+          "robin john blake",
+          "detective blake",
+          "officer blake",
+          "joseph gordon levitt"
+        ],
+        "src": [
+          2,
+          5,
+          8,
+          11
+        ],
+        "note": "A clerk tells him to use his full first name."
+      },
+      {
+        "a": "Talia al Ghul",
+        "tier": 60,
+        "aliases": [
+          "miranda tate",
+          "talia",
+          "miranda",
+          "tate",
+          "young talia",
+          "child in the pit",
+          "talia al gul",
+          "tallia al ghul",
+          "ras al ghuls daughter",
+          "marion cotillard"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Carmine Falcone",
+        "tier": 60,
+        "aliases": [
+          "falcone",
+          "carmine",
+          "falconi",
+          "falcon",
+          "carmine falconi",
+          "mob boss falcone"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Sal Maroni",
+        "tier": 60,
+        "aliases": [
+          "maroni",
+          "salvatore maroni",
+          "sal",
+          "moroni",
+          "sal moroni",
+          "the italian",
+          "macaroni"
+        ],
+        "src": [
+          1,
+          4,
+          7
+        ],
+        "note": "Told Batman the fall was too short to be scary."
+      },
+      {
+        "a": "Lau",
+        "tier": 60,
+        "aliases": [
+          "mr lau",
+          "chinese guy",
+          "the chinese guy",
+          "the accountant",
+          "chinese accountant",
+          "mob accountant",
+          "law",
+          "the hong kong guy",
+          "lao"
+        ],
+        "src": [
+          1,
+          4,
+          7
+        ],
+        "note": "The mob's banker, last seen on top of the cash."
+      },
+      {
+        "a": "Thomas Wayne",
+        "tier": 60,
+        "aliases": [
+          "batmans dad",
+          "bruces dad",
+          "bruce waynes dad",
+          "batmans father",
+          "dr wayne",
+          "batmans parents",
+          "bruces parents",
+          "the waynes"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Martha Wayne",
+        "tier": 60,
+        "aliases": [
+          "batmans mom",
+          "bruces mom",
+          "martha",
+          "batmans mother",
+          "bruce waynes mom"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Joe Chill",
+        "tier": 60,
+        "aliases": [
+          "chill",
+          "joe chil",
+          "the mugger",
+          "mugger",
+          "the guy who killed batmans parents"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Mayor Anthony Garcia",
+        "tier": 60,
+        "aliases": [
+          "the mayor",
+          "mayor",
+          "mayor garcia",
+          "garcia",
+          "anthony garcia",
+          "gotham mayor"
+        ],
+        "src": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Gordon's Son",
+        "tier": 60,
+        "aliases": [
+          "james gordon jr",
+          "jimmy gordon",
+          "gordons kid",
+          "jim gordon jr",
+          "gordon jr",
+          "commissioner gordons son"
+        ],
+        "src": [
+          1,
+          7
+        ],
+        "note": "Asks why Batman is running."
+      },
+      {
+        "a": "Police Officer",
+        "tier": 60,
+        "aliases": [
+          "police",
+          "cop",
+          "cops",
+          "the police",
+          "gcpd",
+          "officer",
+          "policeman",
+          "gotham police",
+          "detective",
+          "veteran cop",
+          "old cop",
+          "dock cop"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "League of Shadows",
+        "tier": 60,
+        "aliases": [
+          "the league",
+          "league of shadows ninja",
+          "ninja",
+          "ninjas",
+          "league of assassins",
+          "league of shadows warrior"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "The Joker's Goons",
+        "tier": 60,
+        "aliases": [
+          "henchmen",
+          "henchman",
+          "goon",
+          "goons",
+          "thug",
+          "thugs",
+          "jokers henchmen",
+          "jokers thugs",
+          "bank robbers",
+          "clowns",
+          "bank robber",
+          "minion"
+        ],
+        "src": [
+          4,
+          9
+        ],
+        "note": "The bank crew keeps betraying itself for a bigger cut."
+      },
+      {
+        "a": "Gambol",
+        "tier": 60,
+        "aliases": [
+          "gambel",
+          "gamble",
+          "gambal",
+          "the pencil guy",
+          "crime boss gambol"
+        ],
+        "src": [
+          1,
+          4,
+          7
+        ],
+        "note": "Put a $500,000 bounty on the clown."
+      },
+      {
+        "a": "The Chechen",
+        "tier": 60,
+        "aliases": [
+          "chechen",
+          "checen",
+          "chechin",
+          "chechnyan",
+          "chechan",
+          "russian mobster"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Coleman Reese",
+        "tier": 60,
+        "aliases": [
+          "reese",
+          "mr reese",
+          "coleman",
+          "reece",
+          "coleman reece",
+          "the blackmailer",
+          "wayne enterprises accountant"
+        ],
+        "src": [
+          1,
+          4,
+          7
+        ],
+        "note": "Asked for $10 million a year for life. Was wished good luck."
+      },
+      {
+        "a": "Bank Manager",
+        "tier": 60,
+        "aliases": [
+          "the bank manager",
+          "bank guy",
+          "shotgun bank manager",
+          "banker",
+          "the banker"
+        ],
+        "src": [
+          1,
+          4,
+          9
+        ],
+        "note": "Defends the mob's bank with a shotgun."
+      },
+      {
+        "a": "Barbara Gordon",
+        "tier": 60,
+        "aliases": [
+          "gordons wife",
+          "barbara",
+          "mrs gordon",
+          "commissioner gordons wife",
+          "jim gordons wife"
+        ],
+        "src": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Commissioner Loeb",
+        "tier": 85,
+        "aliases": [
+          "loeb",
+          "gillian loeb",
+          "gillian b loeb",
+          "the old commissioner",
+          "commisioner loeb",
+          "lobe"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Detective Flass",
+        "tier": 85,
+        "aliases": [
+          "flass",
+          "arnold flass",
+          "gordons partner",
+          "gordons corrupt partner",
+          "flask",
+          "corrupt cop"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Anna Ramirez",
+        "tier": 85,
+        "aliases": [
+          "ramirez",
+          "detective ramirez",
+          "officer ramirez",
+          "ramires"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Wuertz",
+        "tier": 85,
+        "aliases": [
+          "detective wuertz",
+          "wurtz",
+          "werts",
+          "wertz",
+          "michael wuertz"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Victor Zsasz",
+        "tier": 85,
+        "aliases": [
+          "zsasz",
+          "zsaz",
+          "zasz",
+          "zaz",
+          "victor zaz",
+          "victor szasz",
+          "mr zsasz"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Played by Tim Booth."
+      },
+      {
+        "a": "John Daggett",
+        "tier": 85,
+        "aliases": [
+          "daggett",
+          "dagget",
+          "mr daggett",
+          "roland daggett",
+          "daget"
+        ],
+        "src": [
+          2,
+          5,
+          11
+        ],
+        "note": "Hired Bane and believed he was in charge."
+      },
+      {
+        "a": "William Earle",
+        "tier": 85,
+        "aliases": [
+          "earle",
+          "mr earle",
+          "earl",
+          "bill earle",
+          "william earl",
+          "wayne enterprises ceo"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Took the company public while its heir was missing."
+      },
+      {
+        "a": "Judge Faden",
+        "tier": 85,
+        "aliases": [
+          "faden",
+          "fadden",
+          "judge fadden"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Judge Surrillo",
+        "tier": 85,
+        "aliases": [
+          "surrillo",
+          "surillo",
+          "judge surillo",
+          "janet surrillo",
+          "judge surrilo"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Mike Engel",
+        "tier": 85,
+        "aliases": [
+          "engel",
+          "engle",
+          "mike engle",
+          "news anchor",
+          "the news anchor",
+          "tv host",
+          "gotham tonight host"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Thomas Schiff",
+        "tier": 85,
+        "aliases": [
+          "schiff",
+          "shiff",
+          "jokers schizophrenic henchman",
+          "thomas shiff",
+          "the guy dent interrogates",
+          "rachel dawes name tag guy"
+        ],
+        "src": [
+          1,
+          7
+        ],
+        "note": "Dent flips the coin for him. The coin had two heads."
+      },
+      {
+        "a": "Peter Foley",
+        "tier": 85,
+        "aliases": [
+          "foley",
+          "deputy commissioner foley",
+          "captain foley",
+          "foly",
+          "deputy commissioner",
+          "peter folie"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Barsad",
+        "tier": 85,
+        "aliases": [
+          "bassad",
+          "barsad banes henchman",
+          "banes right hand man",
+          "basad",
+          "barsaad"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Philip Stryver",
+        "tier": 85,
+        "aliases": [
+          "stryver",
+          "striver",
+          "phillip stryver",
+          "daggetts assistant",
+          "mr stryver"
+        ],
+        "src": [
+          2,
+          5
+        ],
+        "note": "Named after a character in A Tale of Two Cities."
+      },
+      {
+        "a": "Dr. Pavel",
+        "tier": 85,
+        "aliases": [
+          "pavel",
+          "leonid pavel",
+          "dr leonid pavel",
+          "nuclear physicist",
+          "the scientist",
+          "doctor pavel",
+          "russian scientist"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "CIA Agent",
+        "tier": 85,
+        "aliases": [
+          "cia",
+          "bill wilson",
+          "cia guy",
+          "cia man",
+          "the plane guy",
+          "cia operative",
+          "wilson",
+          "agent wilson",
+          "aidan gillen"
+        ],
+        "src": [
+          2,
+          8
+        ],
+        "note": "His name, Bill Wilson, appears only in the novelization."
+      },
+      {
+        "a": "The Congressman",
+        "tier": 85,
+        "aliases": [
+          "congressman",
+          "byron gilley",
+          "gilley",
+          "gilly",
+          "congressman gilly",
+          "congressman gilley",
+          "politician"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Father Reilly",
+        "tier": 85,
+        "aliases": [
+          "reilly",
+          "the priest",
+          "priest",
+          "father riley",
+          "riley",
+          "father reily"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Captain Jones",
+        "tier": 85,
+        "aliases": [
+          "mark jones",
+          "jones",
+          "special forces captain",
+          "special forces",
+          "special ops guy"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Jen",
+        "tier": 85,
+        "aliases": [
+          "holly robinson",
+          "selinas friend",
+          "catwomans friend",
+          "catwomans roommate",
+          "selinas roommate",
+          "holly"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "The President",
+        "tier": 85,
+        "aliases": [
+          "president",
+          "us president",
+          "president of the united states",
+          "potus",
+          "the us president"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Brian Douglas",
+        "tier": 85,
+        "aliases": [
+          "fake batman",
+          "batman impostor",
+          "batman imposter",
+          "copycat batman",
+          "the fake batman",
+          "brian",
+          "hockey pads guy",
+          "batman copycat",
+          "fake batmen",
+          "copycats"
+        ],
+        "src": [
+          4,
+          7
+        ],
+        "note": "The real Batman points out that he wears no hockey pads."
+      },
+      {
+        "a": "Natascha",
+        "tier": 85,
+        "aliases": [
+          "natasha",
+          "the ballerina",
+          "ballerina",
+          "russian ballerina",
+          "bruces date",
+          "prima ballerina",
+          "natascha patrenko"
+        ],
+        "src": [
+          4,
+          9
+        ],
+        "note": "Prima ballerina of the Moscow Ballet."
+      },
+      {
+        "a": "Homeless Man",
+        "tier": 85,
+        "aliases": [
+          "the homeless man",
+          "homeless guy",
+          "hobo",
+          "the bum",
+          "homeless"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "First civilian to see Batman, and the last to see Bruce leave."
+      },
+      {
+        "a": "Decoy Ra's al Ghul",
+        "tier": 85,
+        "aliases": [
+          "fake ras al ghul",
+          "decoy ras",
+          "fake ras",
+          "ras al ghul decoy",
+          "ken watanabe"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Carl Finch",
+        "tier": 85,
+        "aliases": [
+          "finch",
+          "da finch",
+          "district attorney finch",
+          "rachels boss",
+          "carl"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Bruce's Prison Caretaker",
+        "tier": 85,
+        "aliases": [
+          "pit prisoner",
+          "the guy in the pit",
+          "prison caretaker",
+          "cellmate",
+          "cell mate",
+          "old prisoner"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Blind Prisoner",
+        "tier": 85,
+        "aliases": [
+          "the blind prisoner",
+          "blind man",
+          "blind guy",
+          "old blind prisoner"
+        ],
+        "src": [
+          2,
+          5,
+          11
+        ],
+        "note": "Tells Bruce to make the climb the way the child did."
+      },
+      {
+        "a": "Gordon's Daughter",
+        "tier": 85,
+        "aliases": [
+          "babs",
+          "gordons little girl",
+          "commissioner gordons daughter",
+          "jim gordons daughter",
+          "batgirl"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Tattooed Prisoner",
+        "tier": 85,
+        "aliases": [
+          "big prisoner on the ferry",
+          "ferry prisoner",
+          "tiny lister",
+          "prisoner on the ferry",
+          "big prisoner",
+          "the ferry prisoner"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Little Boy",
+        "tier": 85,
+        "aliases": [
+          "the little boy",
+          "narrows kid",
+          "joffrey",
+          "jack gleeson",
+          "kid in the narrows",
+          "kid",
+          "boy"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Played by Jack Gleeson."
+      },
+      {
+        "a": "The Chechen's Dogs",
+        "tier": 85,
+        "aliases": [
+          "dogs",
+          "dog",
+          "rottweilers",
+          "rottweiler",
+          "the dogs",
+          "attack dogs",
+          "chechens dog",
+          "guard dogs"
+        ],
+        "src": [
+          7,
+          9
+        ]
+      },
+      {
+        "a": "The Tumbler",
+        "tier": 85,
+        "aliases": [
+          "tumbler",
+          "batmobile",
+          "the batmobile",
+          "bat mobile",
+          "batmans car",
+          "tumbler ai"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Has one line: afterburner disengaged."
+      },
+      {
+        "a": "The Bats",
+        "tier": 85,
+        "aliases": [
+          "bats",
+          "cave bats",
+          "bruces bats",
+          "swarm of bats",
+          "bat swarm"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bane's Mercenaries",
+        "tier": 85,
+        "aliases": [
+          "banes henchmen",
+          "mercenary",
+          "mercenaries",
+          "banes men",
+          "banes goons",
+          "banes thugs",
+          "banes army"
+        ],
+        "src": [
+          5,
+          2
+        ]
+      },
+      {
+        "a": "Prisoner",
+        "tier": 85,
+        "aliases": [
+          "prisoners",
+          "inmate",
+          "inmates",
+          "blackgate prisoner",
+          "convict",
+          "convicts",
+          "ex prisoner",
+          "arkham inmate"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "SWAT Officer",
+        "tier": 85,
+        "aliases": [
+          "swat",
+          "swat team",
+          "swat guy",
+          "swat leader",
+          "swat sniper",
+          "sniper"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Ferry Passenger",
+        "tier": 85,
+        "aliases": [
+          "passenger",
+          "passengers",
+          "ferry passengers",
+          "civilian",
+          "civilians",
+          "people on the ferry",
+          "businessman on the ferry",
+          "mother on the ferry",
+          "mom on the ferry",
+          "ferry mom"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Ferry Captain",
+        "tier": 85,
+        "aliases": [
+          "ferry pilot",
+          "boat captain",
+          "captain of the ferry",
+          "ferry driver",
+          "first mate"
+        ],
+        "src": [
+          4,
+          7
+        ]
+      },
+      {
+        "a": "Reporter",
+        "tier": 85,
+        "aliases": [
+          "reporters",
+          "journalist",
+          "news reporter",
+          "the reporter",
+          "paparazzi"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Gotham Rogues Player",
+        "tier": 85,
+        "aliases": [
+          "gotham rogues",
+          "football player",
+          "rogues player",
+          "football players",
+          "the rogues",
+          "hines ward",
+          "ben roethlisberger",
+          "troy polamalu",
+          "kick returner"
+        ],
+        "src": [
+          2,
+          5
+        ],
+        "note": "Several are real Pittsburgh Steelers."
+      },
+      {
+        "a": "Stock Trader",
+        "tier": 85,
+        "aliases": [
+          "yuppie",
+          "trader",
+          "stockbroker",
+          "stock broker",
+          "glen powell",
+          "wall street guy",
+          "traders",
+          "stock exchange guy"
+        ],
+        "src": [
+          2,
+          5
+        ],
+        "note": "One is Glen Powell, knocked out by Bane."
+      },
+      {
+        "a": "Orphans",
+        "tier": 85,
+        "aliases": [
+          "orphan",
+          "the orphans",
+          "orphan boys",
+          "kids on the bus",
+          "boys home kids",
+          "st swithins kids"
+        ],
+        "src": [
+          5,
+          11
+        ]
+      },
+      {
+        "a": "Doctor",
+        "tier": 85,
+        "aliases": [
+          "the doctor",
+          "prison doctor",
+          "pit doctor",
+          "thomas lennon"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Nurse or Medic",
+        "tier": 85,
+        "aliases": [
+          "nurse",
+          "the nurse",
+          "nurses",
+          "hospital nurse",
+          "medic",
+          "paramedic",
+          "emt",
+          "paramedics"
+        ],
+        "src": [
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Anthem Singer",
+        "tier": 85,
+        "aliases": [
+          "national anthem singer",
+          "the kid singing",
+          "national anthem kid",
+          "boy who sings the national anthem",
+          "star spangled banner kid",
+          "singing kid"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Stephens",
+        "tier": 100,
+        "aliases": [
+          "detective stephens",
+          "stevens",
+          "gerard stephens",
+          "detective stevens"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Murphy",
+        "tier": 100,
+        "aliases": [
+          "officer murphy",
+          "murphey",
+          "murphy the cop"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Grumpy",
+        "tier": 100,
+        "aliases": [
+          "grumpy the clown",
+          "bank robber grumpy",
+          "grumpie"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Happy",
+        "tier": 100,
+        "aliases": [
+          "happy the clown",
+          "bank robber happy",
+          "hapy"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Dopey",
+        "tier": 100,
+        "aliases": [
+          "dopey the clown",
+          "bank robber dopey",
+          "dopy"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Chuckles",
+        "tier": 100,
+        "aliases": [
+          "chuckles the clown",
+          "bank robber chuckles",
+          "chuckels"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "The Bus Driver",
+        "tier": 100,
+        "aliases": [
+          "bus driver",
+          "school bus driver",
+          "jokers bus driver",
+          "the school bus driver"
+        ],
+        "src": [
+          9
+        ],
+        "note": "Robs a bank by school bus, then loses his share."
+      },
+      {
+        "a": "Fredericks",
+        "tier": 100,
+        "aliases": [
+          "douglas fredericks",
+          "frederick",
+          "mr fredericks",
+          "fredricks"
+        ],
+        "src": [
+          2,
+          3,
+          5
+        ],
+        "note": "Played by Christopher Nolan's uncle."
+      },
+      {
+        "a": "Jessica",
+        "tier": 100,
+        "aliases": [
+          "earles secretary",
+          "jessica the secretary",
+          "jesica",
+          "wayne enterprises secretary"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Mrs. Dawes",
+        "tier": 100,
+        "aliases": [
+          "rachels mom",
+          "rachels mother",
+          "rachel dawes mom",
+          "misses dawes"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Assassin Posing as a Reporter",
+        "tier": 100,
+        "aliases": [
+          "fake reporter",
+          "falcones assassin",
+          "the assassin",
+          "assassin",
+          "female assassin"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Captain Simonson",
+        "tier": 100,
+        "aliases": [
+          "simonson",
+          "simonsen",
+          "captain simonsen",
+          "capt simonson"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Water Board Technician",
+        "tier": 100,
+        "aliases": [
+          "water board guy",
+          "gotham water board",
+          "water guy",
+          "water board technicians",
+          "water technician"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Falafel Vendor",
+        "tier": 100,
+        "aliases": [
+          "falafel guy",
+          "falafel stand vendor",
+          "falafel man",
+          "felafel guy"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Arkham Lunatic",
+        "tier": 100,
+        "aliases": [
+          "lunatic",
+          "arkham patient",
+          "mental patient",
+          "asylum patient"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Arkham Orderly",
+        "tier": 100,
+        "aliases": [
+          "orderly",
+          "arkham asylum orderly",
+          "asylum orderly"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Monorail Driver",
+        "tier": 100,
+        "aliases": [
+          "train driver",
+          "train conductor",
+          "monorail conductor",
+          "train operator"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Opera Singers",
+        "tier": 100,
+        "aliases": [
+          "opera singer",
+          "opera performer",
+          "opera performers",
+          "mephistopheles",
+          "mefistofele",
+          "faust",
+          "margaret"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Prison Guard",
+        "tier": 100,
+        "aliases": [
+          "corrections officer",
+          "corrections guard",
+          "ferry guard",
+          "prison guards",
+          "bhutanese prison guard",
+          "bhutan prison guard",
+          "guard",
+          "guards"
+        ],
+        "src": [
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Enormous Prisoner",
+        "tier": 100,
+        "aliases": [
+          "giant prisoner",
+          "huge prisoner",
+          "enormous inmate",
+          "prison bully"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Himalayan Child",
+        "tier": 100,
+        "aliases": [
+          "himalayan kid",
+          "himalayan boy",
+          "mountain child",
+          "old himalayan man"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "The Farmer",
+        "tier": 100,
+        "aliases": [
+          "farmer",
+          "murderer",
+          "the murderer",
+          "the man bruce wont execute",
+          "neighbor"
+        ],
+        "src": [
+          3,
+          10
+        ],
+        "note": "Bruce's League graduation test, declined."
+      },
+      {
+        "a": "Restaurant Guests",
+        "tier": 100,
+        "aliases": [
+          "restaurant guest",
+          "female restaurant guest",
+          "male restaurant guest",
+          "diner",
+          "blonde",
+          "restaurant blonde",
+          "blondes",
+          "the models",
+          "models",
+          "bruces dates",
+          "women in the fountain"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Liquor Store Owner",
+        "tier": 100,
+        "aliases": [
+          "liquor store guy",
+          "store owner",
+          "liquor store man"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Basement Club Manager",
+        "tier": 100,
+        "aliases": [
+          "club manager",
+          "club owner",
+          "falcones club manager"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Dock Workers and Thugs",
+        "tier": 100,
+        "aliases": [
+          "dock thug",
+          "dock thugs",
+          "jumpy thug",
+          "dock worker",
+          "gotham dock employee",
+          "falcones thugs"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Faden's Limo Driver",
+        "tier": 100,
+        "aliases": [
+          "limo driver",
+          "fadens driver",
+          "judge fadens driver",
+          "chauffeur"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Hazmat Technician",
+        "tier": 100,
+        "aliases": [
+          "hazmat guy",
+          "hazmat",
+          "hazmat tech"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Victor Zsasz's Attorney",
+        "tier": 100,
+        "aliases": [
+          "zsasz lawyer",
+          "zsaszs lawyer",
+          "zsasz attorney"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Steiss",
+        "tier": 100,
+        "aliases": [
+          "steis",
+          "steise",
+          "stiess"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Valet",
+        "tier": 100,
+        "aliases": [
+          "the valet",
+          "valet attendant",
+          "parking attendant",
+          "valet guy"
+        ],
+        "src": [
+          3,
+          5,
+          8,
+          11
+        ],
+        "note": "Tells Bruce his wife said he was taking a cab. He has no wife."
+      },
+      {
+        "a": "Caterer",
+        "tier": 100,
+        "aliases": [
+          "caterers",
+          "catering guy",
+          "party staff"
+        ],
+        "src": [
+          3,
+          5
+        ]
+      },
+      {
+        "a": "Judge Freel",
+        "tier": 100,
+        "aliases": [
+          "freel",
+          "freal",
+          "judge freal"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Rossi",
+        "tier": 100,
+        "aliases": [
+          "rosi",
+          "rossie",
+          "rossi the mobster"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Drug Dealer",
+        "tier": 100,
+        "aliases": [
+          "drug dealers",
+          "scarecrows customer",
+          "dealer",
+          "drug buyer"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Junkie",
+        "tier": 100,
+        "aliases": [
+          "drug addict",
+          "addict",
+          "junky"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "LSI Vice President",
+        "tier": 100,
+        "aliases": [
+          "lsi vp",
+          "edison chen",
+          "laus vice president",
+          "laus assistant"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Party Guest",
+        "tier": 100,
+        "aliases": [
+          "rich twit",
+          "patrick leahy",
+          "senator leahy",
+          "gentleman at party",
+          "party guests",
+          "guest",
+          "society dame",
+          "rich lady",
+          "old man at the party",
+          "we are not intimidated by thugs guy"
+        ],
+        "src": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "note": "Played by a US senator and Batman fan."
+      },
+      {
+        "a": "Maroni's Mistress",
+        "tier": 100,
+        "aliases": [
+          "maronis girlfriend",
+          "mistress",
+          "sal maronis girlfriend"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Maroni's Wife",
+        "tier": 100,
+        "aliases": [
+          "mrs maroni",
+          "sal maronis wife",
+          "maronis spouse"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Maroni's Driver",
+        "tier": 100,
+        "aliases": [
+          "maronis chauffeur",
+          "sal maronis driver",
+          "maronis limo driver"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Lost his coin toss right after Maroni won one."
+      },
+      {
+        "a": "Gambol's Bodyguard",
+        "tier": 100,
+        "aliases": [
+          "gambols bodyguards",
+          "bodyguard",
+          "the pencil victim",
+          "bodyguards"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Heckler",
+        "tier": 100,
+        "aliases": [
+          "hecklers",
+          "cop heckler",
+          "press conference heckler"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Acting Commissioner",
+        "tier": 100,
+        "aliases": [
+          "acting comissioner",
+          "the acting commissioner"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Convoy Leader",
+        "tier": 100,
+        "aliases": [
+          "convoy driver",
+          "armored car driver",
+          "convoy guy"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Fat Thug",
+        "tier": 100,
+        "aliases": [
+          "phone bomb guy",
+          "guy with the phone in his stomach",
+          "stomach bomb guy",
+          "bomb guy"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Polk",
+        "tier": 100,
+        "aliases": [
+          "poke",
+          "officer polk",
+          "pollk"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Berg",
+        "tier": 100,
+        "aliases": [
+          "officer berg",
+          "burg",
+          "berg the cop"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Evans",
+        "tier": 100,
+        "aliases": [
+          "evens",
+          "mr evans",
+          "evans the lawyer"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Bartender",
+        "tier": 100,
+        "aliases": [
+          "barkeep",
+          "the bartender",
+          "bar tender",
+          "barman"
+        ],
+        "src": [
+          4,
+          7
+        ]
+      },
+      {
+        "a": "Assistant DA",
+        "tier": 100,
+        "aliases": [
+          "assistant district attorney",
+          "ada",
+          "assistant d a"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Bounty Hunter",
+        "tier": 100,
+        "aliases": [
+          "bounty hunters",
+          "gambols bounty hunters",
+          "bounty huntr"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Fox's Secretary",
+        "tier": 100,
+        "aliases": [
+          "lucius foxs secretary",
+          "secretary",
+          "fox secretary"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Prison Warden",
+        "tier": 100,
+        "aliases": [
+          "warden",
+          "the warden",
+          "blackgate warden",
+          "ferry warden"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "National Guardsman",
+        "tier": 100,
+        "aliases": [
+          "national guardsman",
+          "guardsman",
+          "army captain",
+          "army guy",
+          "military",
+          "soldiers",
+          "national guard",
+          "guard commander",
+          "soldier"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Honor Guard",
+        "tier": 100,
+        "aliases": [
+          "honor guard leader",
+          "honor guard man",
+          "funeral guard",
+          "honour guard"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Hong Kong Detective",
+        "tier": 100,
+        "aliases": [
+          "hong kong police",
+          "hong kong cop",
+          "chinese detective"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "The Bandit in Burma",
+        "tier": 100,
+        "aliases": [
+          "burma bandit",
+          "bandit",
+          "the bandit",
+          "burmese bandit",
+          "jewel bandit",
+          "guy who stole the rubies"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Stole the gems, then threw them away."
+      },
+      {
+        "a": "Child with the Ruby",
+        "tier": 100,
+        "aliases": [
+          "ruby kid",
+          "kid with the ruby",
+          "burma kid",
+          "ruby child"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "The Joker's Father",
+        "tier": 100,
+        "aliases": [
+          "jokers dad",
+          "jokers father",
+          "joker father"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "The Joker's Wife",
+        "tier": 100,
+        "aliases": [
+          "jokers wife",
+          "joker wife",
+          "mrs joker"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Reese's Caller",
+        "tier": 100,
+        "aliases": [
+          "caller",
+          "tv caller",
+          "the caller"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Mark",
+        "tier": 100,
+        "aliases": [
+          "mark the orphan",
+          "orphan mark",
+          "marc"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Jimmy",
+        "tier": 100,
+        "aliases": [
+          "jimmy the orphan",
+          "jimmie",
+          "orphan jimmy"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Ross",
+        "tier": 100,
+        "aliases": [
+          "officer ross",
+          "detective ross",
+          "ros"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Allen",
+        "tier": 100,
+        "aliases": [
+          "officer allen",
+          "allan",
+          "alan"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Simon Jansen",
+        "tier": 100,
+        "aliases": [
+          "jansen",
+          "officer jansen",
+          "officer simon jansen",
+          "jansson",
+          "simon"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Hooded Man",
+        "tier": 100,
+        "aliases": [
+          "hooded men",
+          "hooded prisoner",
+          "guy with the hood"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Maid",
+        "tier": 100,
+        "aliases": [
+          "maids",
+          "wayne manor maid",
+          "the maid"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Security Guard",
+        "tier": 100,
+        "aliases": [
+          "security",
+          "exchange security chief",
+          "security chief",
+          "female security guard",
+          "museum guard",
+          "guard at the stock exchange"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Shoe Shine Man",
+        "tier": 100,
+        "aliases": [
+          "shoe shiner",
+          "shoeshine man",
+          "shoeshine guy",
+          "shoe shine guy",
+          "shoe shine"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Janitor",
+        "tier": 100,
+        "aliases": [
+          "custodian",
+          "stock exchange janitor",
+          "cleaner"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Air Force General",
+        "tier": 100,
+        "aliases": [
+          "general",
+          "the general",
+          "two star general",
+          "2 star general"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "CIA Analyst",
+        "tier": 100,
+        "aliases": [
+          "analyst",
+          "analysts",
+          "government analyst"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Truck Driver",
+        "tier": 100,
+        "aliases": [
+          "cement truck driver",
+          "bomb truck driver",
+          "bomb driver"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Foley's Wife",
+        "tier": 100,
+        "aliases": [
+          "mrs foley",
+          "peter foleys wife",
+          "foleys spouse"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Foley's Kid",
+        "tier": 100,
+        "aliases": [
+          "foleys son",
+          "foleys child",
+          "foleys kids"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Kid with Apple",
+        "tier": 100,
+        "aliases": [
+          "apple kid",
+          "kid with the apple",
+          "apple boy",
+          "apple thief"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Wayne's Lawyer",
+        "tier": 100,
+        "aliases": [
+          "lawyer",
+          "bruce waynes lawyer",
+          "the lawyer",
+          "waynes attorney"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Lawyer's Clerk",
+        "tier": 100,
+        "aliases": [
+          "clerk",
+          "the clerk",
+          "estate clerk",
+          "office clerk"
+        ],
+        "src": [
+          5,
+          8
+        ]
+      },
+      {
+        "a": "Applied Sciences Technician",
+        "tier": 100,
+        "aliases": [
+          "applied sciences tech",
+          "tech guy",
+          "applied sciences guys",
+          "autopilot guy"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Museum Greeter",
+        "tier": 100,
+        "aliases": [
+          "greeter",
+          "greeter at museum",
+          "party greeter"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Waiter",
+        "tier": 100,
+        "aliases": [
+          "maitre d",
+          "matre d",
+          "head waiter",
+          "waiters",
+          "florence waiter",
+          "cafe waiter",
+          "the waiter"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Ra's al Ghul's Wife",
+        "tier": 100,
+        "aliases": [
+          "warlords daughter",
+          "talias mom",
+          "talias mother",
+          "ras al ghuls wife",
+          "bruces mentors wife"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "The Warlord",
+        "tier": 100,
+        "aliases": [
+          "warlord",
+          "talias grandfather",
+          "war lord"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Wayne Enterprises Board Member",
+        "tier": 100,
+        "aliases": [
+          "board member",
+          "board members",
+          "wayne enterprises board",
+          "wayne enterprises executive",
+          "the board"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Rogues Coach",
+        "tier": 100,
+        "aliases": [
+          "football coach",
+          "gotham rogues coach",
+          "bill cowher",
+          "coach"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Opposing Kicker",
+        "tier": 100,
+        "aliases": [
+          "kicker",
+          "the kicker",
+          "rapid city monuments kicker",
+          "luke ravenstahl",
+          "football kicker"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Played by the mayor of Pittsburgh at the time."
+      },
+      {
+        "a": "Rogues Owner",
+        "tier": 100,
+        "aliases": [
+          "football team owner",
+          "gotham rogues owner",
+          "team owner"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Rogues Fan",
+        "tier": 100,
+        "aliases": [
+          "football fan",
+          "gotham rogues fan",
+          "fans",
+          "football fans"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Congressman's Wife",
+        "tier": 100,
+        "aliases": [
+          "gilleys wife",
+          "mrs gilley",
+          "congressman gillys wife",
+          "gillys wife"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Dispatcher",
+        "tier": 100,
+        "aliases": [
+          "police dispatcher",
+          "the dispatcher",
+          "police dispatch"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Wayne Ancestor",
+        "tier": 100,
+        "aliases": [
+          "bruces great grandfather",
+          "great grandfather",
+          "batmans great grandfather",
+          "waynes great grandfather"
+        ],
+        "src": [
+          10
+        ],
+        "note": "Hid people on the Underground Railroad beneath the manor."
+      }
+    ]
+  },
+  {
+    "id": "people-convention-nominees",
+    "category": "people",
+    "prompt": "Name someone a Chicago convention nominated for president or VP.",
+    "hint": "Democrats and Republicans only. Obama was Denver.",
+    "rule": "Accept anyone who became the Democratic or Republican nominee for president or vice president at a national convention held in Chicago, 1860 to 2024 (26 conventions). Kamala Harris and Tim Walz count: the source lists them as the 2024 Chicago ticket, although the formal vote was a virtual roll call. Reject people who sought or were put forward for a nomination there and lost, nominees chosen only in other cities (Obama, Biden, Kennedy, Trump) and third party tickets. A bare Roosevelt needs a first name or initials. A bare Adlai Stevenson scores as the 1950s nominee; his grandfather needs a I, Sr. or first.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Democratic_National_Conventions",
+        "title": "List of Democratic National Conventions, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Republican_National_Conventions",
+        "title": "List of Republican National Conventions, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1860_Republican_National_Convention",
+        "title": "1860 Republican National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1864_Democratic_National_Convention",
+        "title": "1864 Democratic National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1880_Republican_National_Convention",
+        "title": "1880 Republican National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1896_Democratic_National_Convention",
+        "title": "1896 Democratic National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1916_Republican_National_Convention",
+        "title": "1916 Republican National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1920_Republican_National_Convention",
+        "title": "1920 Republican National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1932_Democratic_National_Convention",
+        "title": "1932 Democratic National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1944_Democratic_National_Convention",
+        "title": "1944 Democratic National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1952_Democratic_National_Convention",
+        "title": "1952 Democratic National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1956_Democratic_National_Convention",
+        "title": "1956 Democratic National Convention, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Democratic_National_Convention",
+        "title": "2024 Democratic National Convention, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Kamala Harris",
+        "tier": 10,
+        "aliases": [
+          "harris",
+          "kamala",
+          "kamala d harris",
+          "kamala devi harris",
+          "vice president harris",
+          "camala harris",
+          "kamela harris",
+          "kamala haris",
+          "madam vice president"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "Official on August 5, 2024, by online vote. The United Center roll call was ceremonial."
+      },
+      {
+        "a": "Abraham Lincoln",
+        "tier": 10,
+        "aliases": [
+          "lincoln",
+          "abe lincoln",
+          "abe",
+          "abraham",
+          "honest abe",
+          "president lincoln",
+          "lincon",
+          "abraham lincon",
+          "old abe"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "Started second in 1860 and won on the third ballot, in a wooden hall called the Wigwam."
+      },
+      {
+        "a": "Tim Walz",
+        "tier": 30,
+        "aliases": [
+          "walz",
+          "governor walz",
+          "timothy walz",
+          "waltz",
+          "tim waltz",
+          "tim walls",
+          "coach walz",
+          "gov walz",
+          "tim wals"
+        ],
+        "src": [
+          0,
+          12
+        ]
+      },
+      {
+        "a": "Bill Clinton",
+        "tier": 30,
+        "aliases": [
+          "clinton",
+          "bill",
+          "william clinton",
+          "president clinton",
+          "william jefferson clinton",
+          "william j clinton",
+          "slick willie",
+          "bill clintin"
+        ],
+        "src": [
+          0
+        ],
+        "note": "His 1996 renomination, at the United Center, was by acclamation."
+      },
+      {
+        "a": "Franklin D. Roosevelt",
+        "tier": 30,
+        "aliases": [
+          "fdr",
+          "franklin roosevelt",
+          "franklin delano roosevelt",
+          "f d r",
+          "franklin",
+          "franklin rosevelt",
+          "franklin d",
+          "president franklin roosevelt",
+          "frank roosevelt"
+        ],
+        "src": [
+          0,
+          8,
+          9
+        ],
+        "note": "Nominated in Chicago in 1932, 1940 and 1944. The last was for a fourth term."
+      },
+      {
+        "a": "Theodore Roosevelt",
+        "tier": 30,
+        "aliases": [
+          "teddy roosevelt",
+          "teddy",
+          "tr",
+          "t r",
+          "theodore",
+          "teddy rosevelt",
+          "theodore rosevelt",
+          "president theodore roosevelt",
+          "ted roosevelt"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Richard Nixon",
+        "tier": 30,
+        "aliases": [
+          "nixon",
+          "richard m nixon",
+          "dick nixon",
+          "tricky dick",
+          "president nixon",
+          "richard milhous nixon",
+          "nixen",
+          "richard"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Got both jobs' nominations here: vice president in 1952, president in 1960."
+      },
+      {
+        "a": "Al Gore",
+        "tier": 60,
+        "aliases": [
+          "gore",
+          "albert gore",
+          "vice president gore",
+          "al gore jr",
+          "albert gore jr",
+          "algore"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harry S. Truman",
+        "tier": 60,
+        "aliases": [
+          "truman",
+          "harry truman",
+          "harry s truman",
+          "harry",
+          "president truman",
+          "trueman",
+          "harry trueman",
+          "give em hell harry"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "Picked for vice president in 1944. Henry Wallace, who had the job, got 105 votes."
+      },
+      {
+        "a": "Dwight D. Eisenhower",
+        "tier": 60,
+        "aliases": [
+          "eisenhower",
+          "ike",
+          "dwight eisenhower",
+          "dwight",
+          "dwight d",
+          "general eisenhower",
+          "president eisenhower",
+          "eisenhour",
+          "isenhower",
+          "eisenhauer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Ulysses S. Grant",
+        "tier": 60,
+        "aliases": [
+          "grant",
+          "ulysses grant",
+          "ulysses",
+          "general grant",
+          "president grant",
+          "u s grant",
+          "us grant",
+          "ulyses grant",
+          "ulysees grant"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "Won here in 1868. Came back in 1880 for a third term and lost on the 36th ballot."
+      },
+      {
+        "a": "William Howard Taft",
+        "tier": 60,
+        "aliases": [
+          "taft",
+          "william taft",
+          "howard taft",
+          "president taft",
+          "william h taft",
+          "bill taft",
+          "wh taft",
+          "big bill taft"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Herbert Hoover",
+        "tier": 60,
+        "aliases": [
+          "hoover",
+          "president hoover",
+          "herbert",
+          "herbert c hoover",
+          "herbert clark hoover",
+          "herb hoover",
+          "hebert hoover"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Calvin Coolidge",
+        "tier": 60,
+        "aliases": [
+          "coolidge",
+          "silent cal",
+          "cal coolidge",
+          "calvin",
+          "president coolidge",
+          "cooledge",
+          "calvin cooledge",
+          "coolige"
+        ],
+        "src": [
+          1,
+          7
+        ],
+        "note": "Chicago only made him the 1920 pick for vice president."
+      },
+      {
+        "a": "Grover Cleveland",
+        "tier": 60,
+        "aliases": [
+          "cleveland",
+          "grover",
+          "president cleveland",
+          "stephen grover cleveland",
+          "grover clevland",
+          "clevland"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Nominated in Chicago twice, in 1884 and 1892. The time in between was St. Louis."
+      },
+      {
+        "a": "Hubert Humphrey",
+        "tier": 60,
+        "aliases": [
+          "humphrey",
+          "hubert",
+          "hubert h humphrey",
+          "hhh",
+          "humphry",
+          "hubert humphry",
+          "vice president humphrey",
+          "humphries",
+          "humphreys"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Warren G. Harding",
+        "tier": 85,
+        "aliases": [
+          "harding",
+          "warren harding",
+          "warren",
+          "president harding",
+          "warren gamaliel harding",
+          "warren g"
+        ],
+        "src": [
+          1,
+          7
+        ],
+        "note": "The 1920 deal is blamed on a \"smoke-filled room\" at the Blackstone Hotel."
+      },
+      {
+        "a": "James A. Garfield",
+        "tier": 85,
+        "aliases": [
+          "garfield",
+          "james garfield",
+          "president garfield",
+          "james a garfield",
+          "james abram garfield",
+          "garfeild"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "Never had more than two votes through 33 ballots. Won on the 36th."
+      },
+      {
+        "a": "Chester A. Arthur",
+        "tier": 85,
+        "aliases": [
+          "arthur",
+          "chester arthur",
+          "chester",
+          "president arthur",
+          "chester alan arthur",
+          "chet arthur",
+          "chester a"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Benjamin Harrison",
+        "tier": 85,
+        "aliases": [
+          "harrison",
+          "ben harrison",
+          "benjamin",
+          "president harrison",
+          "benjamin harison",
+          "harison"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Adlai Stevenson II",
+        "tier": 85,
+        "aliases": [
+          "adlai stevenson",
+          "stevenson",
+          "adlai",
+          "adlai e stevenson",
+          "governor stevenson",
+          "adlai stevenson 2",
+          "adlai stevenson the second",
+          "adlai stevenson jr",
+          "adlai ewing stevenson ii",
+          "adlay stevenson",
+          "stevenson ii"
+        ],
+        "src": [
+          0,
+          10,
+          11
+        ],
+        "note": "In 1952 he said he was not a candidate, gave the welcome speech, and got nominated."
+      },
+      {
+        "a": "William Jennings Bryan",
+        "tier": 85,
+        "aliases": [
+          "bryan",
+          "william j bryan",
+          "william bryan",
+          "jennings bryan",
+          "wjb",
+          "william jennings bryant",
+          "william jennings brian",
+          "cross of gold guy",
+          "william jennings"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Gave the \"Cross of Gold\" speech, then became the nominee at 36."
+      },
+      {
+        "a": "Thomas E. Dewey",
+        "tier": 85,
+        "aliases": [
+          "dewey",
+          "thomas dewey",
+          "tom dewey",
+          "governor dewey",
+          "thomas edmund dewey",
+          "dewy",
+          "thomas dewy"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Henry A. Wallace",
+        "tier": 85,
+        "aliases": [
+          "wallace",
+          "henry wallace",
+          "henry agard wallace",
+          "vice president wallace",
+          "walace",
+          "henry walace"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hannibal Hamlin",
+        "tier": 85,
+        "aliases": [
+          "hamlin",
+          "hannibal",
+          "hanibal hamlin",
+          "hannibal hamlen",
+          "vice president hamlin",
+          "hamlin of maine"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Edmund Muskie",
+        "tier": 85,
+        "aliases": [
+          "muskie",
+          "ed muskie",
+          "edmund s muskie",
+          "senator muskie",
+          "musky",
+          "edmund musky",
+          "edward muskie",
+          "muskey"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "George B. McClellan",
+        "tier": 85,
+        "aliases": [
+          "mcclellan",
+          "george mcclellan",
+          "general mcclellan",
+          "mclellan",
+          "mcclelan",
+          "general mclellan",
+          "george b mcclellan",
+          "mcclellen",
+          "mcclelland",
+          "little mac"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "A Union general, 37, handed a platform that called the war a failure."
+      },
+      {
+        "a": "Henry Cabot Lodge Jr.",
+        "tier": 85,
+        "aliases": [
+          "henry cabot lodge",
+          "cabot lodge",
+          "lodge",
+          "henry lodge",
+          "henry cabot lodge ii",
+          "henry cabot lodge junior",
+          "hc lodge"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Estes Kefauver",
+        "tier": 100,
+        "aliases": [
+          "kefauver",
+          "senator kefauver",
+          "estes",
+          "estes kefaver",
+          "kefaver",
+          "kefauver estes",
+          "keefauver",
+          "carey estes kefauver"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "Beat John F. Kennedy for the 1956 vice presidential spot in an open floor vote."
+      },
+      {
+        "a": "John Nance Garner",
+        "tier": 100,
+        "aliases": [
+          "garner",
+          "john garner",
+          "cactus jack",
+          "cactus jack garner",
+          "john n garner",
+          "nance garner",
+          "speaker garner"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Charles Evans Hughes",
+        "tier": 100,
+        "aliases": [
+          "hughes",
+          "charles hughes",
+          "justice hughes",
+          "charles e hughes",
+          "charles evan hughes",
+          "hughs",
+          "chief justice hughes"
+        ],
+        "src": [
+          1,
+          6
+        ],
+        "note": "Was sitting on the Supreme Court when the 1916 convention picked him."
+      },
+      {
+        "a": "Adlai Stevenson I",
+        "tier": 100,
+        "aliases": [
+          "adlai stevenson 1",
+          "adlai stevenson the first",
+          "adlai stevenson sr",
+          "adlai stevenson senior",
+          "adlai ewing stevenson i",
+          "stevenson i",
+          "the first adlai stevenson",
+          "adlai i"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James G. Blaine",
+        "tier": 100,
+        "aliases": [
+          "blaine",
+          "james blaine",
+          "james gillespie blaine",
+          "blain",
+          "james blain",
+          "senator blaine"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "John A. Logan",
+        "tier": 100,
+        "aliases": [
+          "logan",
+          "john logan",
+          "general logan",
+          "john alexander logan",
+          "black jack logan",
+          "logan square guy"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Schuyler Colfax",
+        "tier": 100,
+        "aliases": [
+          "colfax",
+          "schuyler",
+          "skyler colfax",
+          "schuler colfax",
+          "schuyler colfax jr",
+          "speaker colfax"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Levi P. Morton",
+        "tier": 100,
+        "aliases": [
+          "morton",
+          "levi morton",
+          "levi",
+          "levi parsons morton",
+          "vice president morton"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Charles W. Fairbanks",
+        "tier": 100,
+        "aliases": [
+          "fairbanks",
+          "charles fairbanks",
+          "fairbank",
+          "charles warren fairbanks",
+          "vice president fairbanks",
+          "senator fairbanks"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Picked for vice president in Chicago in 1904, then again in 1916."
+      },
+      {
+        "a": "James S. Sherman",
+        "tier": 100,
+        "aliases": [
+          "sherman",
+          "james sherman",
+          "sunny jim",
+          "sunny jim sherman",
+          "james schoolcraft sherman",
+          "vice president sherman"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Charles Curtis",
+        "tier": 100,
+        "aliases": [
+          "curtis",
+          "charlie curtis",
+          "vice president curtis",
+          "curtiss",
+          "charles curtiss",
+          "senator curtis"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "John W. Bricker",
+        "tier": 100,
+        "aliases": [
+          "bricker",
+          "john bricker",
+          "governor bricker",
+          "john william bricker",
+          "briker"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "John Sparkman",
+        "tier": 100,
+        "aliases": [
+          "sparkman",
+          "john j sparkman",
+          "senator sparkman",
+          "john jackson sparkman",
+          "sparkmen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Arthur Sewall",
+        "tier": 100,
+        "aliases": [
+          "sewall",
+          "sewell",
+          "arthur sewell",
+          "sewal",
+          "arthur sewal"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Bryan declined to pick a running mate in 1896, so delegates took five ballots to do it."
+      },
+      {
+        "a": "Thomas A. Hendricks",
+        "tier": 100,
+        "aliases": [
+          "hendricks",
+          "thomas hendricks",
+          "tom hendricks",
+          "hendrix",
+          "thomas hendrix",
+          "thomas andrews hendricks",
+          "hendricks of indiana"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "George H. Pendleton",
+        "tier": 100,
+        "aliases": [
+          "pendleton",
+          "george pendleton",
+          "gentleman george",
+          "george hunt pendleton",
+          "pendelton",
+          "george pendelton"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people-bears-qbs",
+    "category": "people",
+    "prompt": "Name a Bears starting quarterback since 1950.",
+    "hint": "One start is enough. Sid Luckman was just too early.",
+    "rule": "Accept anyone who started at least one regular season or playoff game at quarterback for the Chicago Bears from the 1950 season through December 2026. Reject backups who never started (Jeff Blake, Tyler Bray, Sean Payton) and anyone whose Bears starts all came before 1950 (Sid Luckman, Bobby Layne).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Chicago_Bears_starting_quarterbacks",
+        "title": "List of Chicago Bears starting quarterbacks, Wikipedia"
+      },
+      {
+        "url": "https://beargoggleson.com/posts/chicago-bears-starting-quaterbacks-team-history-full-list",
+        "title": "Every Chicago Bears starting QB in team history, Bear Goggles On"
+      },
+      {
+        "url": "https://www.theringer.com/2021/08/31/nfl/chicago-bears-qb-ranking-jay-cutler-mitch-trubisky-justin-fields",
+        "title": "Bears quarterbacks since 1986, ranked, The Ringer"
+      },
+      {
+        "url": "https://chicago.suntimes.com/bears/2026/09/08/bears-elite-quarterbacks",
+        "title": "Bears have had plenty of elite players, just not at quarterback, Chicago Sun-Times"
+      },
+      {
+        "url": "https://chicago.suntimes.com/bears/2026/10/17/bears-quarterback-caleb-williams-start-sunday-falcons-nfl-hamstring",
+        "title": "Bears QB Caleb Williams in line to start Sunday, Chicago Sun-Times"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Caleb Williams",
+        "tier": 10,
+        "aliases": [
+          "c williams",
+          "calib williams",
+          "kaleb williams",
+          "caleb willams",
+          "caleb william",
+          "iceman"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "His 3,942 yards in 2025 broke a Bears season record that had stood for 30 years."
+      },
+      {
+        "a": "Justin Fields",
+        "tier": 10,
+        "aliases": [
+          "fields",
+          "j fields",
+          "justin feilds",
+          "feilds",
+          "justin field"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Mitchell Trubisky",
+        "tier": 30,
+        "aliases": [
+          "trubisky",
+          "mitch trubisky",
+          "mitch",
+          "tribusky",
+          "mitch tribusky",
+          "trubiski",
+          "trubinsky",
+          "mitch trubinsky"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Drafted second in 2017, ahead of Patrick Mahomes. Later voted \"NVP\" by Nickelodeon viewers."
+      },
+      {
+        "a": "Jay Cutler",
+        "tier": 30,
+        "aliases": [
+          "cutler",
+          "j cutler",
+          "jay cuttler",
+          "cuttler",
+          "smokin jay"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Started 102 games. The Bears went exactly 51 and 51."
+      },
+      {
+        "a": "Jim McMahon",
+        "tier": 30,
+        "aliases": [
+          "mcmahon",
+          "macmahon",
+          "jim mcmahan",
+          "mcmahan",
+          "jim mcmann",
+          "punky qb",
+          "jimmy mcmahon"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "The only Bears quarterback to win a Super Bowl."
+      },
+      {
+        "a": "Nick Foles",
+        "tier": 30,
+        "aliases": [
+          "foles",
+          "n foles",
+          "nick foals",
+          "foals",
+          "nick folds",
+          "saint nick"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Tyson Bagent",
+        "tier": 30,
+        "aliases": [
+          "bagent",
+          "tyson",
+          "tyson badgent",
+          "badgent",
+          "tyson bagget",
+          "tyson baget",
+          "bajent",
+          "tyson bajent"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Case Keenum",
+        "tier": 60,
+        "aliases": [
+          "keenum",
+          "case keenam",
+          "keenam",
+          "case keenan",
+          "keenan",
+          "case kenum"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Stepped in for Week 3 of 2026 and won."
+      },
+      {
+        "a": "Andy Dalton",
+        "tier": 60,
+        "aliases": [
+          "dalton",
+          "a dalton",
+          "red rifle",
+          "andy daulton",
+          "daulton"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rex Grossman",
+        "tier": 60,
+        "aliases": [
+          "grossman",
+          "rex",
+          "sexy rexy",
+          "rex grosman",
+          "rex grossmann",
+          "sexy rex"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "The 2006 team reached the Super Bowl despite his 20 interceptions."
+      },
+      {
+        "a": "Jim Harbaugh",
+        "tier": 60,
+        "aliases": [
+          "harbaugh",
+          "harbough",
+          "jim harbough",
+          "harbaw",
+          "coach harbaugh",
+          "jim harbor"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Went 35 and 30 as a Bear, then took up coaching."
+      },
+      {
+        "a": "Doug Flutie",
+        "tier": 60,
+        "aliases": [
+          "flutie",
+          "d flutie",
+          "doug fluty",
+          "fluty",
+          "doug flute",
+          "douglas flutie"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "One regular season start in 1986, then he was handed the playoff game."
+      },
+      {
+        "a": "Kyle Orton",
+        "tier": 60,
+        "aliases": [
+          "orton",
+          "k orton",
+          "kyle orten",
+          "orten"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Went to Denver in the 2009 trade that brought Jay Cutler to Chicago."
+      },
+      {
+        "a": "Mike Glennon",
+        "tier": 60,
+        "aliases": [
+          "glennon",
+          "mike glennan",
+          "glennan",
+          "mike glenon",
+          "michael glennon"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "A three year, $45 million deal. Four starts."
+      },
+      {
+        "a": "Josh McCown",
+        "tier": 60,
+        "aliases": [
+          "mccown",
+          "j mccown",
+          "josh mcowen",
+          "josh mccowan",
+          "mccowan",
+          "josh mckown"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Chase Daniel",
+        "tier": 85,
+        "aliases": [
+          "daniel",
+          "chase daniels",
+          "daniels",
+          "chase daniell",
+          "c daniel"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Trevor Siemian",
+        "tier": 85,
+        "aliases": [
+          "siemian",
+          "simien",
+          "trevor simien",
+          "siemien",
+          "trevor simian",
+          "simian",
+          "trevor semian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Nathan Peterman",
+        "tier": 85,
+        "aliases": [
+          "peterman",
+          "nate peterman",
+          "nathan petermen",
+          "petermen",
+          "nathan petterman"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brian Hoyer",
+        "tier": 85,
+        "aliases": [
+          "hoyer",
+          "bryan hoyer",
+          "brian hoyar",
+          "brian hoier",
+          "b hoyer"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Matt Barkley",
+        "tier": 85,
+        "aliases": [
+          "barkley",
+          "matthew barkley",
+          "matt barkly",
+          "matt barclay",
+          "barclay"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Also caught a touchdown pass, on a trick play in the 2016 finale."
+      },
+      {
+        "a": "Brian Griese",
+        "tier": 85,
+        "aliases": [
+          "griese",
+          "brian grease",
+          "brian greise",
+          "greise",
+          "brian greasy",
+          "bryan griese"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Kordell Stewart",
+        "tier": 85,
+        "aliases": [
+          "stewart",
+          "kordell",
+          "slash",
+          "cordell stewart",
+          "kordell stuart",
+          "kordel stewart"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Nicknamed Slash in Pittsburgh. Went 2 and 5 in Chicago."
+      },
+      {
+        "a": "Jimmy Clausen",
+        "tier": 85,
+        "aliases": [
+          "clausen",
+          "jimmy clawson",
+          "jimmy claussen",
+          "clawson",
+          "claussen"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Jason Campbell",
+        "tier": 85,
+        "aliases": [
+          "campbell",
+          "jason cambell",
+          "cambell",
+          "j campbell",
+          "jason campbel"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "George Blanda",
+        "tier": 85,
+        "aliases": [
+          "blanda",
+          "george blonda",
+          "blonda",
+          "g blanda",
+          "george blander"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Cade McNown",
+        "tier": 85,
+        "aliases": [
+          "mcnown",
+          "cade",
+          "cade mcknown",
+          "mcknown",
+          "cade macnown",
+          "cade mcnoun"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Picked 12th in 1999. Went 3 and 12."
+      },
+      {
+        "a": "Erik Kramer",
+        "tier": 85,
+        "aliases": [
+          "kramer",
+          "eric kramer",
+          "erik cramer",
+          "eric cramer",
+          "cramer",
+          "erick kramer"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Caleb Hanie",
+        "tier": 85,
+        "aliases": [
+          "hanie",
+          "caleb haney",
+          "haney",
+          "caleb hannie",
+          "caleb haine",
+          "caleb hanny"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Steve Fuller",
+        "tier": 85,
+        "aliases": [
+          "fuller",
+          "steven fuller",
+          "s fuller",
+          "steve fullar",
+          "stephen fuller"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The backup who still got a verse in The Super Bowl Shuffle."
+      },
+      {
+        "a": "Mike Tomczak",
+        "tier": 85,
+        "aliases": [
+          "tomczak",
+          "tomzak",
+          "mike tomzak",
+          "mike tomczack",
+          "tomzack",
+          "mike tomchak",
+          "tomchak"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The Bears won his first 10 starts."
+      },
+      {
+        "a": "Dave Krieg",
+        "tier": 85,
+        "aliases": [
+          "krieg",
+          "david krieg",
+          "dave kreig",
+          "kreig",
+          "dave kreeg"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Todd Collins",
+        "tier": 100,
+        "aliases": [
+          "collins",
+          "tod collins",
+          "t collins",
+          "todd colins"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Threw four interceptions in his one start for the Bears. They won."
+      },
+      {
+        "a": "Johnny Lujack",
+        "tier": 85,
+        "aliases": [
+          "lujack",
+          "john lujack",
+          "johnny lujak",
+          "lujak",
+          "johnny lujacks",
+          "jonny lujack"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Won the Heisman at Notre Dame."
+      },
+      {
+        "a": "Billy Wade",
+        "tier": 85,
+        "aliases": [
+          "wade",
+          "bill wade",
+          "william wade",
+          "billy waid",
+          "b wade"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The first overall pick in the 1952 draft, by the Rams."
+      },
+      {
+        "a": "Bobby Douglass",
+        "tier": 85,
+        "aliases": [
+          "douglass",
+          "bobby douglas",
+          "douglas",
+          "bob douglass",
+          "bob douglas",
+          "robert douglass"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jim Miller",
+        "tier": 85,
+        "aliases": [
+          "miller",
+          "james miller",
+          "j miller",
+          "jimmy miller"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Chris Chandler",
+        "tier": 100,
+        "aliases": [
+          "chandler",
+          "christopher chandler",
+          "chris chandeler",
+          "c chandler"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Craig Krenzel",
+        "tier": 100,
+        "aliases": [
+          "krenzel",
+          "craig krenzle",
+          "krenzle",
+          "craig crenzel",
+          "crenzel",
+          "greg krenzel"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Chad Hutchinson",
+        "tier": 100,
+        "aliases": [
+          "hutchinson",
+          "hutchison",
+          "chad hutchison",
+          "chad hutchenson",
+          "hutch"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The St. Louis Cardinals drafted him as a pitcher first."
+      },
+      {
+        "a": "Jonathan Quinn",
+        "tier": 100,
+        "aliases": [
+          "quinn",
+          "jon quinn",
+          "john quinn",
+          "johnathan quinn",
+          "jonathan quin"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Henry Burris",
+        "tier": 100,
+        "aliases": [
+          "burris",
+          "hank burris",
+          "henry buris",
+          "henry burress",
+          "burress"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "One start in Chicago. Three Grey Cups in Canada."
+      },
+      {
+        "a": "Shane Matthews",
+        "tier": 100,
+        "aliases": [
+          "matthews",
+          "shane mathews",
+          "mathews",
+          "shane mathhews",
+          "s matthews"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Rick Mirer",
+        "tier": 100,
+        "aliases": [
+          "mirer",
+          "rick mire",
+          "rick mirror",
+          "rick meyer",
+          "rick mier",
+          "richard mirer"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Cost a first round pick. Three starts, no touchdowns."
+      },
+      {
+        "a": "Steve Stenstrom",
+        "tier": 100,
+        "aliases": [
+          "stenstrom",
+          "steve stenstrum",
+          "steve stentstrom",
+          "steven stenstrom",
+          "stenstrum"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Moses Moreno",
+        "tier": 100,
+        "aliases": [
+          "moreno",
+          "moses",
+          "moses morano",
+          "moses morreno",
+          "m moreno"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Steve Walsh",
+        "tier": 100,
+        "aliases": [
+          "walsh",
+          "steven walsh",
+          "stephen walsh",
+          "steve walch",
+          "s walsh"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Peter Tom Willis",
+        "tier": 100,
+        "aliases": [
+          "willis",
+          "peter willis",
+          "pt willis",
+          "tom willis",
+          "peter tom"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Will Furrer",
+        "tier": 100,
+        "aliases": [
+          "furrer",
+          "william furrer",
+          "will furer",
+          "will fuhrer",
+          "will furrow"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "One start: 9 for 23, no touchdowns, three interceptions."
+      },
+      {
+        "a": "Steve Bradley",
+        "tier": 100,
+        "aliases": [
+          "bradley",
+          "steven bradley",
+          "stephen bradley",
+          "steve bradly"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Mike Hohensee",
+        "tier": 100,
+        "aliases": [
+          "hohensee",
+          "mike hohensea",
+          "mike hohense",
+          "michael hohensee",
+          "hohensea",
+          "mike honesee"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Went 2 and 0 as a replacement player during the 1987 strike."
+      },
+      {
+        "a": "Greg Landry",
+        "tier": 100,
+        "aliases": [
+          "landry",
+          "gregory landry",
+          "greg laundry",
+          "greg landrey"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rusty Lisch",
+        "tier": 100,
+        "aliases": [
+          "lisch",
+          "rusty",
+          "rusty lish",
+          "lish",
+          "russell lisch",
+          "rusty leash"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Vince Evans",
+        "tier": 100,
+        "aliases": [
+          "evans",
+          "vincent evans",
+          "vince evens",
+          "v evans"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Mike Phipps",
+        "tier": 100,
+        "aliases": [
+          "phipps",
+          "mike phips",
+          "phips",
+          "michael phipps",
+          "mike fipps"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bob Avellini",
+        "tier": 100,
+        "aliases": [
+          "avellini",
+          "bob avelini",
+          "avelini",
+          "bobby avellini",
+          "robert avellini",
+          "bob avalini"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gary Huff",
+        "tier": 100,
+        "aliases": [
+          "huff",
+          "garry huff",
+          "gary huf",
+          "gary hough"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "22 starts, 16 touchdowns, 50 interceptions."
+      },
+      {
+        "a": "Kent Nix",
+        "tier": 100,
+        "aliases": [
+          "nix",
+          "kent nicks",
+          "kent knicks",
+          "k nix"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Virgil Carter",
+        "tier": 100,
+        "aliases": [
+          "carter",
+          "virgil",
+          "virgil cater",
+          "virgel carter"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Larry Rakestraw",
+        "tier": 100,
+        "aliases": [
+          "rakestraw",
+          "larry rakestrow",
+          "lawrence rakestraw",
+          "larry rake straw",
+          "l rakestraw"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jack Concannon",
+        "tier": 100,
+        "aliases": [
+          "concannon",
+          "jack concanon",
+          "concanon",
+          "jack cannon",
+          "john concannon"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "The Bears gave up Mike Ditka to get him."
+      },
+      {
+        "a": "Rudy Bukich",
+        "tier": 100,
+        "aliases": [
+          "bukich",
+          "rudy",
+          "rudy bukitch",
+          "rudy bukick",
+          "rudy buckich",
+          "bukitch"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ed Brown",
+        "tier": 100,
+        "aliases": [
+          "brown",
+          "eddie brown",
+          "edward brown",
+          "e brown"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "66 starts between 1955 and 1961."
+      },
+      {
+        "a": "Zeke Bratkowski",
+        "tier": 100,
+        "aliases": [
+          "bratkowski",
+          "zeke",
+          "zeke bratkowsky",
+          "bratkowsky",
+          "zeke bratkoski",
+          "zeke bratowski"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bob Williams",
+        "tier": 100,
+        "aliases": [
+          "bobby williams",
+          "robert williams",
+          "b williams",
+          "bob willams"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Seven starts in 1952. The other Williams."
+      },
+      {
+        "a": "Steve Romanik",
+        "tier": 100,
+        "aliases": [
+          "romanik",
+          "steve romanick",
+          "romanick",
+          "steven romanik",
+          "steve romanic"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ]
   }
 ]

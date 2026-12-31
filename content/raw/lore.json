@@ -23186,5 +23186,3776 @@
     "note": "Got electricity put in the White House, then would not touch the light switches."
    }
   ]
+ },
+ {
+  "id": "lore-oppenheimer-people",
+  "category": "lore",
+  "prompt": "Name a real person seen or mentioned in Oppenheimer.",
+  "hint": "The movie. The actor's name works too.",
+  "rule": "Accept any real historical person who is a credited character in Oppenheimer (2023), or who is named in its dialogue or shooting script, or whose work is quoted or shown (Donne, Eliot, Jung). An actor's name scores as the character they play. Reject invented or unnamed roles (Senate aide, counsel, weatherman, students, soldiers), gods and exclamations (Vishnu, Jesus Christ), the filmmakers, and Manhattan Project figures who never come up, such as John von Neumann.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+    "title": "Oppenheimer (film), Wikipedia"
+   },
+   {
+    "url": "https://www.themoviedb.org/movie/872585-oppenheimer/cast",
+    "title": "Oppenheimer (2023), Cast & Crew, TMDB"
+   },
+   {
+    "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=oppenheimer",
+    "title": "Oppenheimer (2023) dialogue transcript"
+   },
+   {
+    "url": "https://assets.scriptslug.com/live/pdf/scripts/oppenheimer-2023.pdf",
+    "title": "Oppenheimer final shooting script, Script Slug"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Katherine_Oppenheimer",
+    "title": "Kitty Oppenheimer, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/J._Ernest_Wilkins_Jr.",
+    "title": "J. Ernest Wilkins Jr., Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/David_L._Hill",
+    "title": "David L. Hill, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Leo_Szilard",
+    "title": "Leo Szilard, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Frank_Oppenheimer",
+    "title": "Frank Oppenheimer, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Philip_Morrison",
+    "title": "Philip Morrison, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Haakon_Chevalier",
+    "title": "Haakon Chevalier, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ward_Evans",
+    "title": "Ward Evans, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/George_Kistiakowsky",
+    "title": "George Kistiakowsky, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Joseph_W._Kennedy",
+    "title": "Joseph W. Kennedy, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lilli_Hornig",
+    "title": "Lilli Hornig, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Luis_Walter_Alvarez",
+    "title": "Luis Walter Alvarez, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Edward_Teller",
+    "title": "Edward Teller, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kenneth_Bainbridge",
+    "title": "Kenneth Bainbridge, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gale_W._McGee",
+    "title": "Gale W. McGee, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lewis_Strauss",
+    "title": "Lewis Strauss, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Charlotte_Serber",
+    "title": "Charlotte Serber, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+    "title": "Enrico Fermi, Wikipedia"
+   },
+   {
+    "url": "https://thebulletin.org/2023/08/nolans-oppenheimer-an-artistic-visual-tapestry-of-the-bombs-science-and-power-intricacies/",
+    "title": "Nolan's Oppenheimer: an artistic visual tapestry, Bulletin of the Atomic Scientists"
+   },
+   {
+    "url": "https://frontporchrepublic.com/?p=50387",
+    "title": "Batter My Heart Three-Person'd God, Front Porch Republic"
+   }
+  ],
+  "answers": [
+   {
+    "a": "J. Robert Oppenheimer",
+    "tier": 10,
+    "aliases": [
+     "oppenheimer",
+     "oppie",
+     "robert oppenheimer",
+     "robert",
+     "j robert",
+     "openheimer",
+     "oppenhiemer",
+     "opie",
+     "cillian murphy",
+     "cillian",
+     "killian murphy",
+     "cilian murphy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Albert Einstein",
+    "tier": 10,
+    "aliases": [
+     "einstein",
+     "albert",
+     "einstien",
+     "enstein",
+     "tom conti",
+     "conti"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Leslie Groves",
+    "tier": 30,
+    "aliases": [
+     "groves",
+     "general groves",
+     "colonel groves",
+     "general leslie groves",
+     "matt damon",
+     "damon",
+     "leslie grove"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lewis Strauss",
+    "tier": 30,
+    "aliases": [
+     "strauss",
+     "admiral strauss",
+     "louis strauss",
+     "straws",
+     "straus",
+     "lewis straus",
+     "robert downey jr",
+     "robert downey junior",
+     "rdj",
+     "robert downey"
+    ],
+    "src": [
+     0,
+     1,
+     19
+    ],
+    "note": "He insisted his name be pronounced \"straws\"."
+   },
+   {
+    "a": "Kitty Oppenheimer",
+    "tier": 30,
+    "aliases": [
+     "kitty",
+     "katherine oppenheimer",
+     "oppenheimers wife",
+     "mrs oppenheimer",
+     "katherine puening",
+     "emily blunt",
+     "blunt"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jean Tatlock",
+    "tier": 30,
+    "aliases": [
+     "tatlock",
+     "jean",
+     "jean tatlok",
+     "gene tatlock",
+     "florence pugh",
+     "pugh",
+     "oppenheimers girlfriend",
+     "oppenheimers mistress"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Enrico Fermi",
+    "tier": 30,
+    "aliases": [
+     "fermi",
+     "enrico",
+     "fermy",
+     "danny deferrari",
+     "deferrari"
+    ],
+    "src": [
+     0,
+     1,
+     21
+    ],
+    "note": "His team built Chicago Pile 1, which went critical on December 2, 1942."
+   },
+   {
+    "a": "Harry Truman",
+    "tier": 30,
+    "aliases": [
+     "truman",
+     "president truman",
+     "harry s truman",
+     "trueman",
+     "harry",
+     "gary oldman",
+     "oldman"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Richard Feynman",
+    "tier": 30,
+    "aliases": [
+     "feynman",
+     "feynmann",
+     "feinman",
+     "fineman",
+     "dick feynman",
+     "jack quaid",
+     "quaid"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Niels Bohr",
+    "tier": 30,
+    "aliases": [
+     "bohr",
+     "niels",
+     "neils bohr",
+     "nils bohr",
+     "bore",
+     "kenneth branagh",
+     "branagh",
+     "kenneth brannagh"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Edward Teller",
+    "tier": 60,
+    "aliases": [
+     "teller",
+     "ed teller",
+     "eduard teller",
+     "edward tellar",
+     "benny safdie",
+     "safdie",
+     "father of the hydrogen bomb"
+    ],
+    "src": [
+     0,
+     1,
+     16
+    ],
+    "note": "After Los Alamos he went back to UChicago as a professor."
+   },
+   {
+    "a": "Werner Heisenberg",
+    "tier": 60,
+    "aliases": [
+     "heisenberg",
+     "heisenburg",
+     "verner heisenberg",
+     "matthias schweighofer",
+     "schweighofer",
+     "walter white"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ernest Lawrence",
+    "tier": 60,
+    "aliases": [
+     "lawrence",
+     "ernest o lawrence",
+     "earnest lawrence",
+     "laurence",
+     "josh hartnett",
+     "hartnett"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Isidor Rabi",
+    "tier": 60,
+    "aliases": [
+     "rabi",
+     "isidor isaac rabi",
+     "i i rabi",
+     "izzy",
+     "izzy rabi",
+     "isadore rabi",
+     "david krumholtz",
+     "krumholtz"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Frank Oppenheimer",
+    "tier": 60,
+    "aliases": [
+     "frank",
+     "oppenheimers brother",
+     "oppies brother",
+     "dylan arnold"
+    ],
+    "src": [
+     0,
+     1,
+     8
+    ],
+    "note": "Robert's kid brother went on to found the Exploratorium in San Francisco."
+   },
+   {
+    "a": "Leo Szilard",
+    "tier": 60,
+    "aliases": [
+     "szilard",
+     "leo",
+     "slizard",
+     "szillard",
+     "zilard",
+     "mate haumann",
+     "haumann"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "He and Einstein also worked together on a refrigerator."
+   },
+   {
+    "a": "Hans Bethe",
+    "tier": 60,
+    "aliases": [
+     "bethe",
+     "hans",
+     "beta",
+     "hans beta",
+     "gustaf skarsgard",
+     "skarsgard"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Klaus Fuchs",
+    "tier": 60,
+    "aliases": [
+     "fuchs",
+     "klaus",
+     "fuks",
+     "claus fuchs",
+     "the spy",
+     "soviet spy",
+     "christopher denham",
+     "denham"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "David Hill",
+    "tier": 60,
+    "aliases": [
+     "hill",
+     "david l hill",
+     "dr hill",
+     "rami malek",
+     "malek",
+     "remi malek"
+    ],
+    "src": [
+     0,
+     1,
+     6
+    ],
+    "note": "Met Lab. His lines against Strauss are adapted from his real 1959 Senate testimony."
+   },
+   {
+    "a": "Kurt Gödel",
+    "tier": 60,
+    "aliases": [
+     "godel",
+     "kurt godel",
+     "kurt",
+     "goedel",
+     "kurt goedel",
+     "girdle",
+     "james urbaniak",
+     "urbaniak"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "John F. Kennedy",
+    "tier": 60,
+    "aliases": [
+     "jfk",
+     "kennedy",
+     "john kennedy",
+     "president kennedy",
+     "senator kennedy",
+     "jack kennedy"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Never on screen. He is a name dropped near the end, as one of the no votes on Strauss."
+   },
+   {
+    "a": "Adolf Hitler",
+    "tier": 60,
+    "aliases": [
+     "hitler",
+     "adolph hitler",
+     "adolf",
+     "the fuhrer",
+     "hittler"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Franklin D. Roosevelt",
+    "tier": 60,
+    "aliases": [
+     "fdr",
+     "roosevelt",
+     "president roosevelt",
+     "franklin roosevelt",
+     "franklin delano roosevelt",
+     "rosevelt"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Joseph Stalin",
+    "tier": 60,
+    "aliases": [
+     "stalin",
+     "josef stalin",
+     "uncle joe",
+     "staline"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Boris Pash",
+    "tier": 85,
+    "aliases": [
+     "pash",
+     "boris",
+     "colonel pash",
+     "casey affleck",
+     "affleck",
+     "boris pasch"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Roger Robb",
+    "tier": 85,
+    "aliases": [
+     "robb",
+     "roger",
+     "rob",
+     "jason clarke",
+     "jason clark",
+     "the prosecutor"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Haakon Chevalier",
+    "tier": 85,
+    "aliases": [
+     "haakon",
+     "hoke",
+     "hoke chevalier",
+     "hakon chevalier",
+     "haakon chevallier",
+     "jefferson hall"
+    ],
+    "src": [
+     0,
+     1,
+     10
+    ],
+    "note": "Professor of French literature at Berkeley. In the movie he goes by Hoke."
+   },
+   {
+    "a": "Patrick Blackett",
+    "tier": 85,
+    "aliases": [
+     "blackett",
+     "patrick blacket",
+     "blacket",
+     "professor blackett",
+     "james darcy",
+     "james d arcy",
+     "apple guy",
+     "poisoned apple guy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "William Borden",
+    "tier": 85,
+    "aliases": [
+     "borden",
+     "william l borden",
+     "william liscum borden",
+     "bill borden",
+     "david dastmalchian",
+     "dastmalchian"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kenneth Nichols",
+    "tier": 85,
+    "aliases": [
+     "nichols",
+     "colonel nichols",
+     "ken nichols",
+     "general nichols",
+     "nicholls",
+     "dane dehaan",
+     "dehaan"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gordon Gray",
+    "tier": 85,
+    "aliases": [
+     "gray",
+     "gordon grey",
+     "grey",
+     "tony goldwyn",
+     "goldwyn"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Vannevar Bush",
+    "tier": 85,
+    "aliases": [
+     "bush",
+     "vannevar",
+     "dr bush",
+     "vanevar bush",
+     "matthew modine",
+     "modine"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Luis Alvarez",
+    "tier": 85,
+    "aliases": [
+     "alvarez",
+     "luis walter alvarez",
+     "louis alvarez",
+     "luis",
+     "alex wolff",
+     "alex wolf"
+    ],
+    "src": [
+     0,
+     1,
+     15
+    ],
+    "note": "UChicago BS, MS and PhD."
+   },
+   {
+    "a": "Rossi Lomanitz",
+    "tier": 85,
+    "aliases": [
+     "lomanitz",
+     "giovanni rossi lomanitz",
+     "rossi",
+     "lomonitz",
+     "josh zuckerman"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Robert Serber",
+    "tier": 85,
+    "aliases": [
+     "bob serber",
+     "serber robert",
+     "michael angarano",
+     "angarano"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jackie Oppenheimer",
+    "tier": 85,
+    "aliases": [
+     "jackie",
+     "franks wife",
+     "jacquenette oppenheimer",
+     "jackie quann",
+     "oppenheimers sister in law",
+     "emma dumont"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Kistiakowsky",
+    "tier": 85,
+    "aliases": [
+     "kistiakowsky",
+     "kisty",
+     "kistiakowski",
+     "kistiakovsky",
+     "trond fausa",
+     "trond fausa aurvag"
+    ],
+    "src": [
+     0,
+     1,
+     12
+    ],
+    "note": "He also cleared a Los Alamos ski slope by felling the trees with explosives."
+   },
+   {
+    "a": "Lilli Hornig",
+    "tier": 85,
+    "aliases": [
+     "lilli",
+     "lily hornig",
+     "lili hornig",
+     "lilly hornig",
+     "olivia thirlby",
+     "thirlby"
+    ],
+    "src": [
+     0,
+     1,
+     14
+    ],
+    "note": "In real life too, she was first asked to take a typing test."
+   },
+   {
+    "a": "J. Ernest Wilkins Jr.",
+    "tier": 85,
+    "aliases": [
+     "wilkins",
+     "ernest wilkins",
+     "j ernest wilkins",
+     "j ernest wilkins junior",
+     "jesse ernest wilkins",
+     "ronald auguste"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "Enrolled at UChicago at 13, its youngest student ever."
+   },
+   {
+    "a": "Kenneth Bainbridge",
+    "tier": 85,
+    "aliases": [
+     "bainbridge",
+     "ken bainbridge",
+     "banebridge",
+     "josh peck"
+    ],
+    "src": [
+     0,
+     1,
+     17
+    ]
+   },
+   {
+    "a": "Lyndon B. Johnson",
+    "tier": 85,
+    "aliases": [
+     "lbj",
+     "lyndon johnson",
+     "president johnson",
+     "lyndon",
+     "linden johnson",
+     "hap lawrence"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Henry Stimson",
+    "tier": 85,
+    "aliases": [
+     "stimson",
+     "secretary stimson",
+     "henry l stimson",
+     "stimpson",
+     "james remar",
+     "remar",
+     "secretary of war"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "In the movie, he takes Kyoto off the target list."
+   },
+   {
+    "a": "J. Edgar Hoover",
+    "tier": 85,
+    "aliases": [
+     "hoover",
+     "edgar hoover",
+     "jedgar hoover",
+     "fbi director"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Joseph McCarthy",
+    "tier": 85,
+    "aliases": [
+     "mccarthy",
+     "joe mccarthy",
+     "senator mccarthy",
+     "macarthy",
+     "mcarthy"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Dwight D. Eisenhower",
+    "tier": 85,
+    "aliases": [
+     "eisenhower",
+     "ike",
+     "president eisenhower",
+     "dwight eisenhower",
+     "eisenhauer"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Pablo Picasso",
+    "tier": 85,
+    "aliases": [
+     "picasso",
+     "pablo",
+     "piccaso"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Oppenheimer lists him with Stravinsky, Freud and Marx as proof that revolutions are everywhere."
+   },
+   {
+    "a": "Sigmund Freud",
+    "tier": 85,
+    "aliases": [
+     "freud",
+     "sigmund",
+     "froid"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Karl Marx",
+    "tier": 85,
+    "aliases": [
+     "marx",
+     "carl marx",
+     "karl marks"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Oppenheimer claims to have read all three volumes of Das Kapital."
+   },
+   {
+    "a": "Paul Dirac",
+    "tier": 85,
+    "aliases": [
+     "dirac",
+     "p a m dirac",
+     "paul dirack"
+    ],
+    "src": [
+     3
+    ],
+    "note": "In the shooting script's list of foreign physicists, right after Pauli."
+   },
+   {
+    "a": "Seth Neddermeyer",
+    "tier": 100,
+    "aliases": [
+     "neddermeyer",
+     "seth",
+     "nedermeyer",
+     "niedermeyer",
+     "devon bostick",
+     "bostick"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Philip Morrison",
+    "tier": 100,
+    "aliases": [
+     "morrison",
+     "phil morrison",
+     "phillip morrison",
+     "harrison gilbertson",
+     "gilbertson"
+    ],
+    "src": [
+     0,
+     1,
+     9
+    ],
+    "note": "Worked at the Met Lab first. Decades later he narrated Powers of Ten."
+   },
+   {
+    "a": "Hartland Snyder",
+    "tier": 100,
+    "aliases": [
+     "snyder",
+     "hartland",
+     "hartland snider",
+     "rory keane"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Edward Condon",
+    "tier": 100,
+    "aliases": [
+     "condon",
+     "ed condon",
+     "edward u condon",
+     "olli haaskivi"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Donald Hornig",
+    "tier": 100,
+    "aliases": [
+     "donald",
+     "don hornig",
+     "lillis husband",
+     "david rysdahl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Charlotte Serber",
+    "tier": 100,
+    "aliases": [
+     "charlotte",
+     "serbers wife",
+     "jessica erin martin"
+    ],
+    "src": [
+     0,
+     1,
+     20
+    ],
+    "note": "Los Alamos librarian, and the lab's only female group leader."
+   },
+   {
+    "a": "Richard Tolman",
+    "tier": 100,
+    "aliases": [
+     "richard c tolman",
+     "dr tolman",
+     "richard tollman",
+     "tom jenkins"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ruth Tolman",
+    "tier": 100,
+    "aliases": [
+     "ruth",
+     "ruthie",
+     "ruth tollman",
+     "tolmans wife",
+     "louise lombard"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Barbara Chevalier",
+    "tier": 100,
+    "aliases": [
+     "barbara",
+     "chevaliers wife",
+     "hokes wife",
+     "britt kyle"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "George Eltenton",
+    "tier": 100,
+    "aliases": [
+     "eltenton",
+     "george c eltenton",
+     "eltington",
+     "guy burnet"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mary Washburn",
+    "tier": 100,
+    "aliases": [
+     "washburn",
+     "mary",
+     "mary washburne",
+     "sadie stratton"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Lyall Johnson",
+    "tier": 100,
+    "aliases": [
+     "lieutenant johnson",
+     "lt johnson",
+     "lyle johnson",
+     "lyall",
+     "jack cutmore scott"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Joseph W. Kennedy",
+    "tier": 100,
+    "aliases": [
+     "joseph kennedy",
+     "joe kennedy",
+     "kennedy the chemist",
+     "troy bronson"
+    ],
+    "src": [
+     0,
+     13
+    ],
+    "note": "The other Kennedy: a chemist credited in the discovery of plutonium."
+   },
+   {
+    "a": "George Marshall",
+    "tier": 100,
+    "aliases": [
+     "marshall",
+     "general marshall",
+     "george c marshall",
+     "george marshal",
+     "will roberts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "James Byrnes",
+    "tier": 100,
+    "aliases": [
+     "byrnes",
+     "james f byrnes",
+     "secretary byrnes",
+     "jimmy byrnes",
+     "james burns",
+     "pat skipper"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "James Conant",
+    "tier": 100,
+    "aliases": [
+     "conant",
+     "james b conant",
+     "james bryant conant",
+     "steve coulter"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Lloyd Garrison",
+    "tier": 100,
+    "aliases": [
+     "garrison",
+     "lloyd k garrison",
+     "loyd garrison",
+     "macon blair"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Joe Volpe",
+    "tier": 100,
+    "aliases": [
+     "volpe",
+     "joseph volpe",
+     "michael andrew baker",
+     "michael a baker"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ward Evans",
+    "tier": 100,
+    "aliases": [
+     "evans",
+     "ward v evans",
+     "dr evans",
+     "john gowans"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ],
+    "note": "Taught at Northwestern and Loyola. The only panel vote to keep Oppenheimer's clearance."
+   },
+   {
+    "a": "Thomas Morgan",
+    "tier": 100,
+    "aliases": [
+     "morgan",
+     "thomas a morgan",
+     "tom morgan",
+     "kurt koehler"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Senator Gale McGee",
+    "tier": 100,
+    "aliases": [
+     "mcgee",
+     "senator mcgee",
+     "gale mcgee",
+     "gale w mcgee",
+     "magee",
+     "harry groener"
+    ],
+    "src": [
+     0,
+     1,
+     18
+    ],
+    "note": "Before he was grilling Strauss, he got a PhD at UChicago."
+   },
+   {
+    "a": "Senator Warren Magnuson",
+    "tier": 100,
+    "aliases": [
+     "magnuson",
+     "warren magnuson",
+     "senator magnuson",
+     "chairman magnuson",
+     "magnusson",
+     "gregory jbara"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Senator John Pastore",
+    "tier": 100,
+    "aliases": [
+     "pastore",
+     "john pastore",
+     "senator pastore",
+     "pastor",
+     "tim dekay"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Senator Bob Bartlett",
+    "tier": 100,
+    "aliases": [
+     "bartlett",
+     "bob bartlett",
+     "senator bartlett",
+     "barlett",
+     "ted king"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Senator Hugh Scott",
+    "tier": 100,
+    "aliases": [
+     "scott",
+     "hugh scott",
+     "senator scott",
+     "steven houska"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Strom Thurmond",
+    "tier": 100,
+    "aliases": [
+     "thurmond",
+     "senator thurmond",
+     "strom thurman",
+     "thurman"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Peter Oppenheimer",
+    "tier": 100,
+    "aliases": [
+     "peter",
+     "oppenheimers son",
+     "oppenheimers baby",
+     "baby peter"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "The baby they hand to the Chevaliers for a while."
+   },
+   {
+    "a": "Toni Oppenheimer",
+    "tier": 100,
+    "aliases": [
+     "toni",
+     "tony oppenheimer",
+     "katherine toni oppenheimer",
+     "oppenheimers daughter",
+     "the daughter"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Joe Dallet",
+    "tier": 100,
+    "aliases": [
+     "dallet",
+     "joseph dallet",
+     "joe dallett",
+     "kittys second husband"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Richard Harrison",
+    "tier": 100,
+    "aliases": [
+     "harrison",
+     "dr harrison",
+     "richard stewart harrison",
+     "stewart harrison",
+     "kittys third husband"
+    ],
+    "src": [
+     2,
+     4
+    ],
+    "note": "Kitty's husband when she meets Robert. She describes herself as not very married."
+   },
+   {
+    "a": "Steve Nelson",
+    "tier": 100,
+    "aliases": [
+     "nelson",
+     "steven nelson",
+     "steve nelsen"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Max Born",
+    "tier": 100,
+    "aliases": [
+     "born",
+     "max",
+     "professor born"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Wolfgang Pauli",
+    "tier": 100,
+    "aliases": [
+     "pauli",
+     "wolfgang",
+     "paulie",
+     "pauly"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Otto Hahn",
+    "tier": 100,
+    "aliases": [
+     "hahn",
+     "otto",
+     "otto han",
+     "hann"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Fritz Strassmann",
+    "tier": 100,
+    "aliases": [
+     "strassmann",
+     "strassman",
+     "fritz",
+     "strasman"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Walther Bothe",
+    "tier": 100,
+    "aliases": [
+     "bothe",
+     "walter bothe",
+     "walther"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Kurt Diebner",
+    "tier": 100,
+    "aliases": [
+     "diebner",
+     "deibner",
+     "dibner"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Carl Friedrich von Weizsäcker",
+    "tier": 100,
+    "aliases": [
+     "weizsacker",
+     "von weizsacker",
+     "carl von weizsacker",
+     "weizsaecker",
+     "weizacker",
+     "weiszacker"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Alfred Nobel",
+    "tier": 100,
+    "aliases": [
+     "nobel",
+     "alfred noble",
+     "noble",
+     "mr nobel"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Groves doubts a bomb can win a Nobel. Oppenheimer points out who invented dynamite."
+   },
+   {
+    "a": "Igor Stravinsky",
+    "tier": 100,
+    "aliases": [
+     "stravinsky",
+     "igor",
+     "stravinski"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "T. S. Eliot",
+    "tier": 100,
+    "aliases": [
+     "ts eliot",
+     "eliot",
+     "t s elliot",
+     "elliot",
+     "thomas stearns eliot",
+     "elliott"
+    ],
+    "src": [
+     22,
+     23
+    ],
+    "note": "The Waste Land is on screen for a split second."
+   },
+   {
+    "a": "John Donne",
+    "tier": 100,
+    "aliases": [
+     "donne",
+     "john dunne",
+     "john don",
+     "dunne"
+    ],
+    "src": [
+     2,
+     23
+    ],
+    "note": "Quoted, not named. \"Batter my heart\" is his."
+   },
+   {
+    "a": "Henry Luce",
+    "tier": 100,
+    "aliases": [
+     "luce",
+     "henry r luce",
+     "henry loose",
+     "time magazine guy"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Strauss calls him a friend while explaining a Time cover story."
+   },
+   {
+    "a": "Carl Jung",
+    "tier": 100,
+    "aliases": [
+     "jung",
+     "carl young",
+     "yung",
+     "karl jung"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Only as the adjective Jungian."
+   }
+  ]
+ },
+ {
+  "id": "lore-track-events",
+  "category": "lore",
+  "prompt": "Name an event at a UChicago track meet.",
+  "hint": "One UChicago keeps records for. Give the distance.",
+  "rule": "Accept any track and field event on UChicago's all-time or yearly honor rolls, indoor or outdoor, men's or women's, plus the events of the 1922 and 1936 NCAA championships held at Stagg Field. Yard versions count as the nearest metric race, and 1600 counts as the mile. Races of different lengths are separate answers, as are 100 and 110 meter hurdles. Reject cross country, road races, and events with no UChicago list, such as the 500 meters or shuttle hurdle relay.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2026/12/8/MTRACK-Indoor-Records-12-7-26.pdf",
+    "title": "Men's All-Time Indoor Honor Roll, UChicago Athletics"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2026/6/1/MTRACK-Outdoor-Records-6-1-26.pdf",
+    "title": "Men's All-Time Outdoor Honor Roll, UChicago Athletics"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2026/12/8/WTRACK-Indoor-Records-12-7-26.pdf",
+    "title": "Women's All-Time Indoor Honor Roll, UChicago Athletics"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2026/6/1/WTRACK-Outdoor-Records-6-1-26.pdf",
+    "title": "Women's All-Time Outdoor Honor Roll, UChicago Athletics"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2025/8/12/M_Indoor_2014.pdf",
+    "title": "2014 Men's Indoor Honor Roll"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2025/8/12/M_Indoor_2019.pdf",
+    "title": "2019 Men's Indoor Honor Roll"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2025/8/12/M_Indoor_2021.pdf",
+    "title": "2021 Indoor Honor Roll"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2025/8/12/M_Indoor_2024.pdf",
+    "title": "2024 Men's Indoor Honor Roll"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2025/7/28/MTRACK-2025-Indoor-List.pdf",
+    "title": "2025 Men's Indoor Honor Roll"
+   },
+   {
+    "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/chgo.sidearmsports.com/documents/2025/8/12/M_Indoor_2015.pdf",
+    "title": "2015 Men's Indoor Honor Roll"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1922_NCAA_Track_and_Field_Championships",
+    "title": "1922 NCAA Track and Field Championships (Stagg Field), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1936_NCAA_Track_and_Field_Championships",
+    "title": "1936 NCAA Track and Field Championships (Stagg Field), Wikipedia"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/news/2025/2/17/womens-track-field-womens-distance-medley-relay-team-breaks-ncaa-division-iii-record.aspx",
+    "title": "Women's distance medley relay team breaks NCAA Division III record, UChicago Athletics"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=5021",
+    "title": "Hitting the record books, Chicago Maroon"
+   }
+  ],
+  "answers": [
+   {
+    "a": "100 Meters",
+    "tier": 10,
+    "aliases": [
+     "100m",
+     "100 meter dash",
+     "100 meter",
+     "100 metres",
+     "100",
+     "100 dash",
+     "100m dash",
+     "100 sprint",
+     "100m sprint",
+     "hundred",
+     "hundred meters",
+     "100 yard dash",
+     "100 yards",
+     "hundred yard dash"
+    ],
+    "src": [
+     1,
+     3,
+     10
+    ],
+    "note": "Jay Berwanger's 1934 time is still tenth on the men's all-time list."
+   },
+   {
+    "a": "Long Jump",
+    "tier": 10,
+    "aliases": [
+     "longjump",
+     "broad jump",
+     "running broad jump",
+     "lj",
+     "long jumping"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     11
+    ],
+    "note": "Jesse Owens won it at Stagg Field in 1936, when it was still the broad jump."
+   },
+   {
+    "a": "Mile",
+    "tier": 10,
+    "aliases": [
+     "mile run",
+     "one mile",
+     "1 mile",
+     "the mile",
+     "1 mile run",
+     "one mile run",
+     "1600",
+     "1600m",
+     "1600 meters",
+     "1600 meter run"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The fastest men's time on the indoor list is from 1982."
+   },
+   {
+    "a": "200 Meters",
+    "tier": 30,
+    "aliases": [
+     "200m",
+     "200 meter dash",
+     "200 meter",
+     "200 metres",
+     "200",
+     "200 dash",
+     "200m dash",
+     "200 sprint",
+     "200m sprint",
+     "220 yard dash",
+     "220",
+     "220 yards",
+     "two hundred"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     10
+    ]
+   },
+   {
+    "a": "400 Meters",
+    "tier": 30,
+    "aliases": [
+     "400m",
+     "400 meter dash",
+     "400 meter",
+     "400 metres",
+     "400",
+     "400 dash",
+     "400m dash",
+     "400 sprint",
+     "400m sprint",
+     "440",
+     "440 yard dash",
+     "440 yards",
+     "quarter mile",
+     "four hundred",
+     "400 meter run"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     10
+    ],
+    "note": "The top men's outdoor time on the list was run in 1936."
+   },
+   {
+    "a": "800 Meters",
+    "tier": 30,
+    "aliases": [
+     "800m",
+     "800 meter run",
+     "800 meter",
+     "800 metres",
+     "800",
+     "800m run",
+     "800 run",
+     "880",
+     "880 yard run",
+     "880 yards",
+     "half mile",
+     "eight hundred"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     10
+    ]
+   },
+   {
+    "a": "High Jump",
+    "tier": 30,
+    "aliases": [
+     "highjump",
+     "hj",
+     "high jumping",
+     "hi jump"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Shot Put",
+    "tier": 30,
+    "aliases": [
+     "shotput",
+     "shot",
+     "shot putt",
+     "shot put throw",
+     "sp",
+     "shot throw",
+     "putting the shot"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Pole Vault",
+    "tier": 30,
+    "aliases": [
+     "polevault",
+     "pole vaulting",
+     "vault",
+     "pv",
+     "pole jump",
+     "poll vault"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Javelin",
+    "tier": 30,
+    "aliases": [
+     "javelin throw",
+     "jav",
+     "javelin toss",
+     "javlin",
+     "javalin",
+     "spear",
+     "throwing the javelin"
+    ],
+    "src": [
+     1,
+     3
+    ],
+    "note": "The men's list starts over in 1986 and the women's in 1999, when the javelin itself changed."
+   },
+   {
+    "a": "Discus",
+    "tier": 30,
+    "aliases": [
+     "discus throw",
+     "disc",
+     "disc throw",
+     "disk",
+     "discuss",
+     "diskus",
+     "discus toss"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "4x100 Meter Relay",
+    "tier": 30,
+    "aliases": [
+     "4x100",
+     "4 x 100",
+     "4x100m",
+     "4x100 relay",
+     "4x100m relay",
+     "4 by 100",
+     "4 by 100 relay",
+     "100 relay",
+     "100m relay",
+     "4 x 100 meter relay",
+     "4x1",
+     "4 by 1",
+     "440 yard relay",
+     "sprint relay",
+     "4*100",
+     "4x100 meters"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "4x400 Meter Relay",
+    "tier": 30,
+    "aliases": [
+     "4x400",
+     "4 x 400",
+     "4x400m",
+     "4x400 relay",
+     "4x400m relay",
+     "4 by 400",
+     "4 by 400 relay",
+     "400 relay",
+     "400m relay",
+     "4 x 400 meter relay",
+     "4x4",
+     "4 by 4",
+     "mile relay",
+     "1600 meter relay",
+     "1600 relay",
+     "1600m relay",
+     "4*400",
+     "4x400 meters"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "1500 Meters",
+    "tier": 60,
+    "aliases": [
+     "1500m",
+     "1500 meter run",
+     "1500 meter",
+     "1500 metres",
+     "1500",
+     "1500m run",
+     "1500 run",
+     "1.5k",
+     "metric mile",
+     "fifteen hundred"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "3000 Meters",
+    "tier": 60,
+    "aliases": [
+     "3000m",
+     "3000 meter run",
+     "3000 meter",
+     "3000 metres",
+     "3000",
+     "3000m run",
+     "3000 run",
+     "3k",
+     "3k run",
+     "three thousand"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "5000 Meters",
+    "tier": 60,
+    "aliases": [
+     "5000m",
+     "5000 meter run",
+     "5000 meter",
+     "5000 metres",
+     "5000",
+     "5000m run",
+     "5000 run",
+     "5k",
+     "5k run",
+     "five thousand"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "10,000 Meters",
+    "tier": 60,
+    "aliases": [
+     "10000m",
+     "10000 meter run",
+     "10000 meter",
+     "10000 metres",
+     "10000",
+     "10000m run",
+     "10000 run",
+     "10k",
+     "10k run",
+     "10000 meters",
+     "ten thousand",
+     "10,000"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Triple Jump",
+    "tier": 60,
+    "aliases": [
+     "triplejump",
+     "tj",
+     "hop step and jump",
+     "hop skip and jump",
+     "tripple jump",
+     "triple jumping"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     11
+    ],
+    "note": "The 1936 NCAA meet at Stagg Field billed it as the hop, step and jump."
+   },
+   {
+    "a": "Hammer Throw",
+    "tier": 60,
+    "aliases": [
+     "hammer",
+     "hammer toss",
+     "hammerthrow",
+     "ht",
+     "throwing the hammer"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Steeplechase",
+    "tier": 60,
+    "aliases": [
+     "3000 meter steeplechase",
+     "3000m steeplechase",
+     "3000 steeplechase",
+     "steeple",
+     "3k steeple",
+     "steeple chase",
+     "3k steeplechase",
+     "steeplchase"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "100 Meter Hurdles",
+    "tier": 60,
+    "aliases": [
+     "100m hurdles",
+     "100 hurdles",
+     "100h",
+     "100mh",
+     "100 meter hurdle",
+     "100 hurdle",
+     "100m hurdle"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "110 Meter Hurdles",
+    "tier": 60,
+    "aliases": [
+     "110m hurdles",
+     "110 hurdles",
+     "110h",
+     "110mh",
+     "110 meter hurdle",
+     "110 hurdle",
+     "110m hurdle",
+     "110 high hurdles",
+     "110 meter high hurdles",
+     "120 yard hurdles",
+     "120 yard high hurdles",
+     "high hurdles"
+    ],
+    "src": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": "400 Meter Hurdles",
+    "tier": 60,
+    "aliases": [
+     "400m hurdles",
+     "400 hurdles",
+     "400h",
+     "400mh",
+     "400 meter hurdle",
+     "400 hurdle",
+     "400m hurdle",
+     "400 intermediate hurdles",
+     "intermediate hurdles",
+     "440 yard hurdles",
+     "440 hurdles",
+     "long hurdles"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Decathlon",
+    "tier": 60,
+    "aliases": [
+     "deca",
+     "dec",
+     "decathalon",
+     "10 events",
+     "ten events"
+    ],
+    "src": [
+     1,
+     13
+    ],
+    "note": "Jay Berwanger's record score went untouched for nearly 70 years."
+   },
+   {
+    "a": "Heptathlon",
+    "tier": 60,
+    "aliases": [
+     "hep",
+     "hept",
+     "heptathalon",
+     "7 events",
+     "seven events",
+     "indoor heptathlon"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "60 Meters",
+    "tier": 60,
+    "aliases": [
+     "60m",
+     "60 meter dash",
+     "60 meter",
+     "60 metres",
+     "60",
+     "60 dash",
+     "60m dash",
+     "60 sprint",
+     "60m sprint",
+     "60 yard dash",
+     "60 yards",
+     "sixty"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "60 Meter Hurdles",
+    "tier": 85,
+    "aliases": [
+     "60m hurdles",
+     "60 hurdles",
+     "60h",
+     "60mh",
+     "60 meter hurdle",
+     "60 hurdle",
+     "60m hurdle",
+     "60 high hurdles",
+     "60 meter high hurdles",
+     "60 yard hurdles"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Pentathlon",
+    "tier": 85,
+    "aliases": [
+     "pent",
+     "pentathalon",
+     "5 events",
+     "five events",
+     "indoor pentathlon"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Distance Medley Relay",
+    "tier": 85,
+    "aliases": [
+     "dmr",
+     "distance medley",
+     "the dmr",
+     "distance relay",
+     "distance medly relay"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     12
+    ],
+    "note": "Legs of 1200, 400, 800 and 1600 meters. The women broke the Division III record in 2025."
+   },
+   {
+    "a": "Weight Throw",
+    "tier": 85,
+    "aliases": [
+     "weight",
+     "35 pound weight",
+     "35 pound weight throw",
+     "20 pound weight",
+     "20 pound weight throw",
+     "35 lb weight throw",
+     "20 lb weight throw",
+     "weights",
+     "wt",
+     "weight toss"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The indoor weight is 35 pounds for the men and 20 for the women."
+   },
+   {
+    "a": "4x800 Meter Relay",
+    "tier": 85,
+    "aliases": [
+     "4x800",
+     "4 x 800",
+     "4x800m",
+     "4x800 relay",
+     "4x800m relay",
+     "4 by 800",
+     "4 by 800 relay",
+     "800 relay",
+     "800m relay",
+     "4 x 800 meter relay",
+     "4x8",
+     "4 by 8",
+     "two mile relay",
+     "2 mile relay",
+     "3200 relay",
+     "4*800",
+     "4x800 meters"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "4x200 Meter Relay",
+    "tier": 85,
+    "aliases": [
+     "4x200",
+     "4 x 200",
+     "4x200m",
+     "4x200 relay",
+     "4x200m relay",
+     "4 by 200",
+     "4 by 200 relay",
+     "200 relay",
+     "200m relay",
+     "4 x 200 meter relay",
+     "4x2",
+     "4 by 2",
+     "880 yard relay",
+     "4*200",
+     "4x200 meters"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "The best men's indoor time on the list is from 1957."
+   },
+   {
+    "a": "1000 Meters",
+    "tier": 85,
+    "aliases": [
+     "1000m",
+     "1000 meter run",
+     "1000 meter",
+     "1000 metres",
+     "1000",
+     "1000m run",
+     "1000 run",
+     "1k",
+     "1k run",
+     "one thousand",
+     "kilometer"
+    ],
+    "src": [
+     4,
+     8
+    ]
+   },
+   {
+    "a": "300 Meters",
+    "tier": 85,
+    "aliases": [
+     "300m",
+     "300 meter dash",
+     "300 meter",
+     "300 metres",
+     "300",
+     "300 dash",
+     "300m dash",
+     "300 sprint",
+     "300m sprint",
+     "three hundred",
+     "300 yard dash"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "600 Meters",
+    "tier": 85,
+    "aliases": [
+     "600m",
+     "600 meter run",
+     "600 meter",
+     "600 metres",
+     "600",
+     "600m run",
+     "600 run",
+     "six hundred",
+     "600 yard run"
+    ],
+    "src": [
+     5,
+     8
+    ]
+   },
+   {
+    "a": "Two Mile",
+    "tier": 85,
+    "aliases": [
+     "2 mile",
+     "2 miles",
+     "two miles",
+     "two mile run",
+     "2 mile run",
+     "3200",
+     "3200m",
+     "3200 meters",
+     "3200 meter run"
+    ],
+    "src": [
+     10
+    ],
+    "note": "Run at Stagg Field in 1922, at the NCAA championships."
+   },
+   {
+    "a": "1200 Meters",
+    "tier": 100,
+    "aliases": [
+     "1200m",
+     "1200 meter run",
+     "1200 meter",
+     "1200 metres",
+     "1200",
+     "1200m run",
+     "1200 run",
+     "1.2k",
+     "twelve hundred"
+    ],
+    "src": [
+     5,
+     4,
+     0,
+     12
+    ],
+    "note": "The all-time list counts splits too. It is also a leg of the distance medley."
+   },
+   {
+    "a": "2000 Meters",
+    "tier": 100,
+    "aliases": [
+     "2000m",
+     "2000 meter run",
+     "2000 meter",
+     "2000 metres",
+     "2000",
+     "2000m run",
+     "2000 run",
+     "2k",
+     "2k run",
+     "two thousand"
+    ],
+    "src": [
+     6
+    ],
+    "note": "It gets its own heading on the 2021 indoor honor roll. 5:35.30 led the men."
+   },
+   {
+    "a": "55 Meters",
+    "tier": 100,
+    "aliases": [
+     "55m",
+     "55 meter dash",
+     "55 meter",
+     "55 metres",
+     "55",
+     "55 dash",
+     "55m dash",
+     "55 sprint",
+     "55m sprint",
+     "55 yard dash",
+     "fifty five"
+    ],
+    "src": [
+     4,
+     9
+    ],
+    "note": "UChicago's 2014 indoor list has the 55. By 2015 it had become the 60."
+   },
+   {
+    "a": "55 Meter Hurdles",
+    "tier": 100,
+    "aliases": [
+     "55m hurdles",
+     "55 hurdles",
+     "55h",
+     "55mh",
+     "55 meter hurdle",
+     "55 hurdle",
+     "55m hurdle",
+     "55 high hurdles",
+     "55 meter high hurdles"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "4x1600 Meter Relay",
+    "tier": 100,
+    "aliases": [
+     "4x1600",
+     "4 x 1600",
+     "4x1600m",
+     "4x1600 relay",
+     "4x1600m relay",
+     "4 by 1600",
+     "4 by 1600 relay",
+     "4 x 1600 meter relay",
+     "4x mile",
+     "4x1 mile",
+     "4x mile relay",
+     "4 mile relay",
+     "four mile relay",
+     "4x1 mile relay",
+     "4*1600",
+     "4x1600 meters"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The men's all-time list has only four entries. The fastest is from 1980."
+   },
+   {
+    "a": "Sprint Medley Relay",
+    "tier": 100,
+    "aliases": [
+     "smr",
+     "sprint medley",
+     "sprint medly relay",
+     "short medley relay"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The men's list has one time, from 1955, and says the runners' names are unknown."
+   },
+   {
+    "a": "220 Yard Low Hurdles",
+    "tier": 100,
+    "aliases": [
+     "220 hurdles",
+     "220 low hurdles",
+     "low hurdles",
+     "200 meter hurdles",
+     "200m hurdles",
+     "200 hurdles",
+     "220 yard hurdles",
+     "200 low hurdles"
+    ],
+    "src": [
+     10,
+     11
+    ],
+    "note": "One of four events Jesse Owens won at Stagg Field in June 1936."
+   }
+  ]
+ },
+ {
+  "id": "lore-stagg-inventions",
+  "category": "lore",
+  "prompt": "Name something football got from UChicago's coach Stagg.",
+  "hint": "Plays, gear or habits. Shared or disputed credit counts.",
+  "rule": "Accept any American football play, formation, position, piece of equipment, training method or custom that a cited source credits to Amos Alonzo Stagg as inventor, introducer or contributor, at any point in his career, even if others also claim it. Line and backfield shifts are one answer. Reject his ideas for other sports (batting cage, swimming pool overflow trough, five player basketball), things merely named for him (Stagg Bowl, Stagg Field), and football items no source credits to him (shoulder pads, touchdown, downs).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Amos_Alonzo_Stagg",
+    "title": "Amos Alonzo Stagg, Wikipedia (Innovations list)"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/amos-alonzo-stagg.aspx",
+    "title": "Amos Alonzo Stagg, UChicago Athletics"
+   },
+   {
+    "url": "https://www.ncaa.com/news/football/article/2026-11-04/grand-ol-man-football-amos-alonzo-staggs-most-surprising-innovations",
+    "title": "7 of Amos Alonzo Stagg's most surprising innovations, NCAA.com"
+   },
+   {
+    "url": "https://footballfoundation.org/hof_search.aspx?hof=2097",
+    "title": "Amos Alonzo Stagg, National Football Foundation"
+   },
+   {
+    "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/stagg-amos-alonzo-sr",
+    "title": "Stagg, Amos Alonzo, Sr., Encyclopedia.com"
+   },
+   {
+    "url": "https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/stagg-amos-alonzo-1862-1965",
+    "title": "Stagg, Amos Alonzo (1862-1965), Encyclopedia.com"
+   },
+   {
+    "url": "https://www.avclub.com/a-century-before-bo-jackson-amos-stagg-had-a-lasting-i-1799671664",
+    "title": "Amos Stagg's lasting impact on football, baseball, and basketball, AV Club"
+   },
+   {
+    "url": "https://www.wbez.org/culture/2012/12/14/amos-alonzo-stagg-football-legend",
+    "title": "Amos Alonzo Stagg: Football legend, WBEZ"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/377868-nick-saban-wins-the-award-but-who-is-amos-alonzo-stagg",
+    "title": "Who is Amos Alonzo Stagg?, Bleacher Report"
+   },
+   {
+    "url": "https://www.christianitytoday.com/2005/01/footballs-pious-pioneer-2/",
+    "title": "Football's Pious Pioneer, Christianity Today"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/history-overview.aspx",
+    "title": "History overview, UChicago Athletics"
+   }
+  ],
+  "answers": [
+   {
+    "a": "The huddle",
+    "tier": 10,
+    "aliases": [
+     "huddle",
+     "huddles",
+     "huddling",
+     "huddling up",
+     "huddle up",
+     "hudle",
+     "team huddle"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "NCAA.com traces the original to 1894 and Paul Hubbard, a deaf quarterback at Gallaudet."
+   },
+   {
+    "a": "Jersey numbers",
+    "tier": 10,
+    "aliases": [
+     "numbers",
+     "uniform numbers",
+     "numbers on jerseys",
+     "numbers on uniforms",
+     "numbered jerseys",
+     "player numbers",
+     "jerseys with numbers",
+     "number on jersey",
+     "numbers on backs",
+     "names on jerseys",
+     "names on uniforms",
+     "jersey names"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     8
+    ],
+    "note": "Introduced on his 1913 Chicago team."
+   },
+   {
+    "a": "Forward pass",
+    "tier": 10,
+    "aliases": [
+     "passing",
+     "the pass",
+     "throwing",
+     "throwing the ball",
+     "foward pass",
+     "forward passing",
+     "forward passes",
+     "passing the ball",
+     "throwing the football"
+    ],
+    "src": [
+     0,
+     5,
+     9
+    ],
+    "note": "When it became legal, he reportedly had 64 pass plays ready to go."
+   },
+   {
+    "a": "Tackling dummy",
+    "tier": 30,
+    "aliases": [
+     "dummy",
+     "dummies",
+     "tackling dummies",
+     "tackle dummy",
+     "tackle dummies",
+     "tackling bag",
+     "practice dummy",
+     "training dummy",
+     "football dummy"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "note": "NCAA.com puts it in his Yale days, before there was a UChicago team to tackle."
+   },
+   {
+    "a": "Helmets",
+    "tier": 30,
+    "aliases": [
+     "helmet",
+     "football helmet",
+     "headgear",
+     "head gear",
+     "wearing helmets",
+     "helmits",
+     "leather helmet"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Lateral pass",
+    "tier": 30,
+    "aliases": [
+     "lateral",
+     "laterals",
+     "the lateral",
+     "lateral passes",
+     "lateral passing",
+     "sideways pass",
+     "backward pass",
+     "backwards pass",
+     "latteral"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Varsity letters",
+    "tier": 30,
+    "aliases": [
+     "varsity letter",
+     "letters",
+     "letterman",
+     "athletic letters",
+     "letterman jackets",
+     "letterman jacket",
+     "varsity jacket",
+     "varsity jackets",
+     "varsity",
+     "lettering",
+     "awarding letters"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     9
+    ]
+   },
+   {
+    "a": "Onside kick",
+    "tier": 30,
+    "aliases": [
+     "onside",
+     "onsides kick",
+     "on side kick",
+     "onside kicks",
+     "on sides kick",
+     "offside kick",
+     "onsides"
+    ],
+    "src": [
+     0,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Center snap",
+    "tier": 30,
+    "aliases": [
+     "snap",
+     "the snap",
+     "snapping",
+     "snapping the ball",
+     "hike",
+     "hiking the ball",
+     "the hike",
+     "direct snap",
+     "snap from center",
+     "direct pass from center"
+    ],
+    "src": [
+     0,
+     6,
+     7
+    ],
+    "note": "John Heisman and Walter Camp both claimed it too, a year earlier."
+   },
+   {
+    "a": "Man in motion",
+    "tier": 60,
+    "aliases": [
+     "motion",
+     "men in motion",
+     "man in motion play",
+     "pre snap motion",
+     "presnap motion",
+     "player in motion",
+     "motion play",
+     "putting a man in motion"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Reverse play",
+    "tier": 60,
+    "aliases": [
+     "reverse",
+     "the reverse",
+     "reverses",
+     "reverse run",
+     "reverse handoff"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     6,
+     10
+    ],
+    "note": "Dated to 1890, two years before he had a Chicago team to run it."
+   },
+   {
+    "a": "Statue of Liberty play",
+    "tier": 60,
+    "aliases": [
+     "statue of liberty",
+     "liberty play",
+     "lady liberty",
+     "statue of liberty trick play",
+     "statue of liberty trick"
+    ],
+    "src": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Padded goalposts",
+    "tier": 60,
+    "aliases": [
+     "padded goal posts",
+     "goalpost padding",
+     "goal post padding",
+     "goalpost pads",
+     "goal post pads",
+     "goalposts",
+     "goal posts",
+     "goal post",
+     "padded posts",
+     "padding on goalposts"
+    ],
+    "src": [
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "a": "Placement kick",
+    "tier": 60,
+    "aliases": [
+     "place kick",
+     "placekick",
+     "placekicking",
+     "field goal",
+     "field goals",
+     "field goal kick",
+     "place kicking",
+     "kicking off a hold"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Stagg himself believed Princeton had used it before him."
+   },
+   {
+    "a": "Linebacker",
+    "tier": 60,
+    "aliases": [
+     "linebackers",
+     "line backer",
+     "linebacker position",
+     "lb",
+     "linebacking"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Diagrammed plays",
+    "tier": 60,
+    "aliases": [
+     "playbook",
+     "play book",
+     "play diagrams",
+     "diagramming plays",
+     "drawing plays",
+     "football book",
+     "book with diagrams",
+     "football textbook",
+     "plays diagrammed",
+     "xs and os",
+     "x and o diagrams",
+     "treatise on american football"
+    ],
+    "src": [
+     0,
+     4,
+     6
+    ],
+    "note": "His 1893 book with Henry Williams of Minnesota is billed as the first with diagrams."
+   },
+   {
+    "a": "Scrimmages",
+    "tier": 60,
+    "aliases": [
+     "scrimmage",
+     "scrimmage games",
+     "practice games",
+     "practice game",
+     "scrimmaging",
+     "scrimage"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Hip pads",
+    "tier": 60,
+    "aliases": [
+     "hip pad",
+     "pads",
+     "padding",
+     "hip padding",
+     "hip protection",
+     "football pads"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fake punt",
+    "tier": 60,
+    "aliases": [
+     "fake punts",
+     "punt fake",
+     "fake kick",
+     "faking a punt"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Hidden ball trick",
+    "tier": 60,
+    "aliases": [
+     "hidden ball",
+     "hidden ball play",
+     "hiding the ball",
+     "hidden ball plays",
+     "trick play",
+     "trick plays",
+     "ball under jersey",
+     "hide the ball"
+    ],
+    "src": [
+     3,
+     5
+    ],
+    "note": "His version: runners stuffed the ball under their jerseys."
+   },
+   {
+    "a": "Flea flicker",
+    "tier": 60,
+    "aliases": [
+     "fleaflicker",
+     "flea flicker pass",
+     "flea flickers",
+     "flee flicker",
+     "flea flick"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Quarterback keeper",
+    "tier": 60,
+    "aliases": [
+     "qb keeper",
+     "keeper",
+     "quarterback run",
+     "qb run",
+     "quarterback keep",
+     "qb keep"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "T formation",
+    "tier": 60,
+    "aliases": [
+     "t form",
+     "the t",
+     "t formation offense",
+     "modern t formation",
+     "t shaped formation"
+    ],
+    "src": [
+     0,
+     5,
+     6
+    ]
+   },
+   {
+    "a": "End around",
+    "tier": 85,
+    "aliases": [
+     "end around play",
+     "end arounds",
+     "end around run",
+     "endaround"
+    ],
+    "src": [
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Double reverse",
+    "tier": 85,
+    "aliases": [
+     "double reverses",
+     "double reverse play",
+     "reverse twice"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Wind sprints",
+    "tier": 85,
+    "aliases": [
+     "sprints",
+     "wind sprint",
+     "running sprints",
+     "sprint training",
+     "sprint drills",
+     "windsprints"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Added because he wanted stamina to go along with the strength."
+   },
+   {
+    "a": "Quick kick",
+    "tier": 85,
+    "aliases": [
+     "quick kicks",
+     "quick punt",
+     "surprise kick"
+    ],
+    "src": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "The shift",
+    "tier": 85,
+    "aliases": [
+     "shift",
+     "shifts",
+     "backfield shift",
+     "line shift",
+     "shifting",
+     "pre snap shift",
+     "formation shift"
+    ],
+    "src": [
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Charging sled",
+    "tier": 85,
+    "aliases": [
+     "sled",
+     "blocking sled",
+     "football sled",
+     "tackling sled",
+     "sleds",
+     "pushing sled",
+     "blocking sleds"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Numbered plays",
+    "tier": 85,
+    "aliases": [
+     "play numbers",
+     "numbering plays",
+     "numbers for plays",
+     "play calling numbers",
+     "numerical plays",
+     "play codes",
+     "numerical designation of plays"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Indoor game",
+    "tier": 85,
+    "aliases": [
+     "indoor football",
+     "first indoor game",
+     "playing indoors",
+     "indoor games",
+     "indoor football game"
+    ],
+    "src": [
+     0,
+     10
+    ],
+    "note": "Listed as an 1891 first, the year before UChicago held a class."
+   },
+   {
+    "a": "Cross blocking",
+    "tier": 85,
+    "aliases": [
+     "cross block",
+     "cross blocks",
+     "crossblocking",
+     "cross blocking scheme"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Notre Dame Box",
+    "tier": 85,
+    "aliases": [
+     "notre dame box formation",
+     "box formation",
+     "the box",
+     "notre dame shift",
+     "notre dame formation"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Dated to 1905 in Chicago, whatever the name says."
+   },
+   {
+    "a": "Unbalanced line",
+    "tier": 100,
+    "aliases": [
+     "unbalanced",
+     "unbalanced offensive line",
+     "unbalanced line formation",
+     "uneven line"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Spiral snap",
+    "tier": 100,
+    "aliases": [
+     "spiral",
+     "spiraling snap",
+     "spiral snaps",
+     "spiral long snap"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Credit is split four ways, one share going to a man named Germany Schulz."
+   },
+   {
+    "a": "Sleeper play",
+    "tier": 100,
+    "aliases": [
+     "sleeper",
+     "hideout play",
+     "sleeper plays"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Delayed buck",
+    "tier": 100,
+    "aliases": [
+     "delay buck",
+     "delayed buck play",
+     "buck",
+     "delayed run",
+     "delayed line buck"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Short punt formation",
+    "tier": 100,
+    "aliases": [
+     "short punt",
+     "short punts",
+     "short punt offense"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Ends back formation",
+    "tier": 100,
+    "aliases": [
+     "ends back",
+     "end back formation",
+     "flying wedge",
+     "wedge formation",
+     "the wedge",
+     "wedge",
+     "ends back wedge"
+    ],
+    "src": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "a": "7-2-2 defense",
+    "tier": 100,
+    "aliases": [
+     "7 2 2",
+     "722",
+     "722 defense",
+     "seven two two",
+     "7 2 2 formation",
+     "seven two two defense"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Intersectional game",
+    "tier": 100,
+    "aliases": [
+     "first intersectional game",
+     "intersectional games",
+     "intersectional play",
+     "cross country game",
+     "interregional game",
+     "playing teams from other regions"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-bernie-states",
+  "category": "lore",
+  "prompt": "Name a state Bernie Sanders won in a presidential primary.",
+  "hint": "Class of '64. 2016 or 2020, caucuses count.",
+  "rule": "Accept any state where Bernie Sanders finished first in a delegate-awarding Democratic presidential primary or caucus in 2016 or 2020, by the popular vote or by the reported caucus delegate count. Iowa counts because he won the 2020 popular vote there. Nebraska and Washington count through their 2016 caucuses. Also accept the two contests outside the states that he won, Democrats Abroad and the Northern Mariana Islands. Reject states he narrowly lost, such as Illinois, Missouri, Massachusetts, Kentucky, South Dakota, New York, Texas and Connecticut.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2016_Democratic_Party_presidential_primaries",
+    "title": "2016 Democratic Party presidential primaries, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2020_Democratic_Party_presidential_primaries",
+    "title": "2020 Democratic Party presidential primaries, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Results_of_the_2016_Democratic_Party_presidential_primaries",
+    "title": "Results of the 2016 Democratic primaries, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bernie_Sanders",
+    "title": "Bernie Sanders, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2016_Michigan_Democratic_presidential_primary",
+    "title": "2016 Michigan Democratic primary, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2016_Oklahoma_Democratic_presidential_primary",
+    "title": "2016 Oklahoma Democratic primary, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2016_Alaska_Democratic_presidential_caucuses",
+    "title": "2016 Alaska Democratic caucuses, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2020_North_Dakota_Democratic_presidential_caucuses",
+    "title": "2020 North Dakota Democratic caucuses, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2020_Northern_Mariana_Islands_Democratic_presidential_caucuses",
+    "title": "2020 Northern Mariana Islands Democratic caucuses, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Vermont",
+    "tier": 10,
+    "aliases": [
+     "vt",
+     "vermount",
+     "vermon",
+     "virmont",
+     "vermot",
+     "green mountain state",
+     "burlington"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "He got 85.7 percent here in 2016. Clinton left with zero pledged delegates."
+   },
+   {
+    "a": "New Hampshire",
+    "tier": 10,
+    "aliases": [
+     "nh",
+     "n hampshire",
+     "new hamshire",
+     "new hampsire",
+     "new hampshir",
+     "newhampshire",
+     "hampshire"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "He beat Pete Buttigieg here by fewer than 4,000 votes in 2020."
+   },
+   {
+    "a": "California",
+    "tier": 10,
+    "aliases": [
+     "ca",
+     "cali",
+     "calif",
+     "califronia",
+     "californa",
+     "cally",
+     "golden state"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Michigan",
+    "tier": 30,
+    "aliases": [
+     "mi",
+     "mich",
+     "michagan",
+     "michican",
+     "mitchigan",
+     "michigan state"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ],
+    "note": "Polls had him down about 21 points in 2016. He won by about one and a half."
+   },
+   {
+    "a": "Wisconsin",
+    "tier": 30,
+    "aliases": [
+     "wi",
+     "wis",
+     "wisc",
+     "wisco",
+     "wisconson",
+     "winsconsin",
+     "wisconsion"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Washington",
+    "tier": 30,
+    "aliases": [
+     "wa",
+     "wash",
+     "washington state",
+     "state of washington",
+     "washingtin",
+     "seattle"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "He won the 2016 caucuses, then lost a primary that awarded no delegates."
+   },
+   {
+    "a": "Oregon",
+    "tier": 30,
+    "aliases": [
+     "or",
+     "ore",
+     "oregan",
+     "origon",
+     "oregone",
+     "portland"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Nevada",
+    "tier": 30,
+    "aliases": [
+     "nv",
+     "nev",
+     "navada",
+     "neveda",
+     "nevade",
+     "vegas",
+     "las vegas"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Iowa",
+    "tier": 30,
+    "aliases": [
+     "ia",
+     "iowas",
+     "ioawa",
+     "iwoa",
+     "hawkeye state",
+     "iowa caucus",
+     "iowa caucuses"
+    ],
+    "src": [
+     1
+    ],
+    "note": "He won the popular vote in 2020. Pete Buttigieg got more delegates."
+   },
+   {
+    "a": "Colorado",
+    "tier": 60,
+    "aliases": [
+     "co",
+     "colo",
+     "colordo",
+     "collorado",
+     "colarado",
+     "denver"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Minnesota",
+    "tier": 60,
+    "aliases": [
+     "mn",
+     "minn",
+     "minnesotta",
+     "minisota",
+     "minnasota",
+     "minesota"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Maine",
+    "tier": 60,
+    "aliases": [
+     "me",
+     "main",
+     "mane",
+     "maine state",
+     "pine tree state"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Hawaii",
+    "tier": 60,
+    "aliases": [
+     "hi",
+     "hawai",
+     "hawaii state",
+     "hawii",
+     "hawaai",
+     "hawai i",
+     "aloha state"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Indiana",
+    "tier": 60,
+    "aliases": [
+     "in",
+     "ind",
+     "indianna",
+     "indianana",
+     "hoosier state"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Utah",
+    "tier": 60,
+    "aliases": [
+     "ut",
+     "uta",
+     "utha",
+     "uath",
+     "beehive state",
+     "salt lake city"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Rhode Island",
+    "tier": 60,
+    "aliases": [
+     "ri",
+     "rhode",
+     "road island",
+     "rode island",
+     "rhode islands",
+     "rhodes island",
+     "rhode iland"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Five states voted on April 26, 2016. This was the only one he won."
+   },
+   {
+    "a": "Alaska",
+    "tier": 85,
+    "aliases": [
+     "ak",
+     "alaksa",
+     "alasca",
+     "alska",
+     "allaska",
+     "anchorage"
+    ],
+    "src": [
+     0,
+     2,
+     6
+    ],
+    "note": "His biggest 2016 win in any state but Vermont, at almost 80 percent."
+   },
+   {
+    "a": "Montana",
+    "tier": 85,
+    "aliases": [
+     "mt",
+     "mont",
+     "montanna",
+     "montanta",
+     "big sky country"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "West Virginia",
+    "tier": 85,
+    "aliases": [
+     "wv",
+     "wva",
+     "w virginia",
+     "west virgina",
+     "west va",
+     "w va",
+     "west virgnia"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Oklahoma",
+    "tier": 85,
+    "aliases": [
+     "ok",
+     "okla",
+     "oklahma",
+     "oaklahoma",
+     "oklohoma",
+     "sooner state"
+    ],
+    "src": [
+     0,
+     2,
+     5
+    ],
+    "note": "He won 75 of the 77 counties in 2016."
+   },
+   {
+    "a": "Kansas",
+    "tier": 85,
+    "aliases": [
+     "ks",
+     "kan",
+     "kansass",
+     "kanzas",
+     "kansas state",
+     "kanas"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Idaho",
+    "tier": 85,
+    "aliases": [
+     "id",
+     "ida",
+     "idahoe",
+     "idoho",
+     "idaho state",
+     "boise",
+     "gem state"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "North Dakota",
+    "tier": 100,
+    "aliases": [
+     "nd",
+     "n dakota",
+     "no dakota",
+     "north dakoda",
+     "north dekota",
+     "nodak",
+     "n dak"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     7
+    ],
+    "note": "The last state he won in 2020. He won it in 2016 too."
+   },
+   {
+    "a": "Nebraska",
+    "tier": 100,
+    "aliases": [
+     "ne",
+     "neb",
+     "nebr",
+     "nebraksa",
+     "nabraska",
+     "nebrasca",
+     "omaha"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "He won the caucus in March 2016 and lost the primary in May. Only the caucus gave out delegates."
+   },
+   {
+    "a": "Wyoming",
+    "tier": 100,
+    "aliases": [
+     "wy",
+     "wyo",
+     "wyomming",
+     "wyomin",
+     "wioming",
+     "whyoming"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "He won 55.7 percent in 2016. The pledged delegates still split 7 to 7."
+   },
+   {
+    "a": "Democrats Abroad",
+    "tier": 100,
+    "aliases": [
+     "dems abroad",
+     "abroad",
+     "americans abroad",
+     "democrats overseas",
+     "overseas",
+     "expats",
+     "us citizens abroad"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Not a state, but it sends delegates. He won it in 2016 and in 2020."
+   },
+   {
+    "a": "Northern Mariana Islands",
+    "tier": 100,
+    "aliases": [
+     "northern marianas",
+     "mariana islands",
+     "marianas",
+     "northern mariana",
+     "cnmi",
+     "nmi",
+     "mp",
+     "saipan"
+    ],
+    "src": [
+     1,
+     8
+    ],
+    "note": "A territory. He won it 84 votes to 48 in March 2020, his last win of the season."
+   }
+  ]
  }
 ]
