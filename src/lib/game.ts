@@ -126,12 +126,11 @@ export async function answer(body: Record<string, unknown>) {
     else if (m.kind === "close") return { result: "close" as const, suggestion: prompt.answers[m.index].a };
     else return { result: "miss" as const, many: m.kind === "many" };
   }
-  // Read how others answered while this answer is being stored. Warm-up answers are not counted.
-  const counting = run.mode === "warmup" ? {} : glance((s) => s.tally(tallyKey(run, prompt)), {} as Record<string, number>, 600);
-  if (run.mode === "daily") {
-    const kept = await soft((s) => s.lockPick(runKey(run), run.i, found?.a ?? null, found?.tier ?? 0, t), null);
-    if (kept) found = prompt.answers.find((x) => x.a === kept.answer) ?? null;
-  }
+  // Read how others answered while this answer is being stored. The answer goes first: after a pause, the first call is the one that tries the database.
+  const storing = run.mode === "daily" ? soft((s) => s.lockPick(runKey(run), run.i, found?.a ?? null, found?.tier ?? 0, t), null) : null;
+  const counting = run.mode === "warmup" ? {} : glance((s) => s.tally(tallyKey(run, prompt)), {} as Record<string, number>, 600); // warm-up answers are not counted
+  const kept = await storing;
+  if (kept) found = prompt.answers.find((x) => x.a === kept.answer) ?? null;
   const view = reveal(run, prompt, found, await counting);
   run.p.push({ a: found?.a ?? null, pts: found?.tier ?? 0 });
   run.i++; run.s = null;
@@ -149,7 +148,7 @@ async function recap(run: Run) {
     return { prompt: prompts[i].prompt, answer: p.a, points: p.pts, best: best.length ? best[run.day % best.length].a : null };
   });
   const score = run.p.reduce((s, p) => s + p.pts, 0);
-  const standing = run.mode === "daily" ? await glance((s) => s.rank(boardDay(run), score), null, 1000) : null;
+  const standing = run.mode === "daily" ? await glance((s) => s.rank(boardDay(run), run.player, score), null, 1000) : null;
   return { score, picks, standing };
 }
 
@@ -163,23 +162,18 @@ export async function finish(body: Record<string, unknown>) {
   let saved = true;
   if (run.mode === "daily" && inTime && store()) {
     const house = HOUSES.some((h) => h.name === body.house) || body.house === "Off campus" ? String(body.house) : null;
-    const key = runKey(run), name = cleanName(body.name), at = now();
+    const key = runKey(run), name = cleanName(body.name), at = now(), prompts = promptsFor(run);
+    // Any answer whose write was lost goes along, so that the board shows the score the player saw.
+    const played = run.p.map((p, i) => ({ prompt: tallyKey(run, prompts[i]), answer: p.a, points: p.pts }));
     const save = async (s: Store) => {
-      const old = (await s.peekRun(key)) ?? (await s.openRun(key)), prompts = promptsFor(run);
-      if (old.run.id !== run.id || old.run.finished_at) return true;
-      // Fill in any answer whose write was lost, so that the board shows the score the player saw.
-      const have = new Set(old.picks.filter((p) => p.answered_at).map((p) => p.idx)), whole = run.p.every((_, i) => have.has(i));
-      await Promise.all(run.p.map(async (p, i) => {
-        if (have.has(i)) return;
-        await s.startPick(key, i, tallyKey(run, prompts[i]), at); await s.lockPick(key, i, p.a, p.pts, at);
-      }));
-      await s.finish(key, name, house, at, whole ? old.picks.reduce((n, p) => n + (p.points ?? 0), 0) : undefined);
+      try { await s.finish(key, name, house, at, played); }
+      catch (e) { if ((e as Error).message !== "no such run") throw e; } // the player has another run today, and that one counts
       return true;
     };
     saved = await soft(save, false, 3500);
     // Keep trying after the reply, in case the player has closed the page. A repeat is safe: the first finish wins.
     if (!saved) void later(async () => {
-      for (const wait of [1, 3, 8, 15]) { await sleep(wait * 1000 * (0.7 + Math.random() * 0.6)); if (await soft(save, false, 3500)) return; }
+      for (const wait of [1, 3, 8, 15]) { await sleep(wait * 1000 * (0.7 + Math.random() * 0.6)); if (await soft(save, false, 3500, true)) return; }
     });
   }
   return { ...(await recap(run)), saved };

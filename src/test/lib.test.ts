@@ -159,19 +159,31 @@ describe.each(stores)("%s store", (_, make) => {
     expect(b.top.map((t) => t.name)).toEqual(["A", "B", "C", "Ash"]);
     expect(b.players).toBe(5);
     expect(b.houses).toEqual([{ house: "Snell", players: 3, average: 76.7 }]);
-    expect(await s.rank(day, 60)).toEqual({ above: 2, players: 5 });
+    expect(await s.rank(day, "x4", 60)).toEqual({ above: 2, players: 5 });
+    expect(await s.rank(day, "not saved", 0)).toEqual({ above: 5, players: 6 });
     expect(await s.tally(q)).toEqual({ x: 2, rare: 3 });
     expect(await s.tally(`${q}b`)).toEqual({ "": 1 });
   });
   it("opens the run with its first clock, or with the first clock that lands", async () => {
     const r = { id: "f", day: day + 2, player: "f" }, lost = { ...r, id: "g", player: "g" };
-    expect(await s.peekRun(r)).toBeNull();
-    expect((await s.openRun(r, { prompt: `${q}f`, now: 5000 })).picks).toMatchObject(await s.peekRun(r).then((x) => x!.picks));
+    expect((await s.openRun(r, { prompt: `${q}f`, now: 5000 })).picks).toMatchObject([{ idx: 0, prompt_id: `${q}f`, answered_at: null }]);
     expect((await s.openRun({ ...r, id: "other" }, { prompt: `${q}f`, now: 9000 })).picks.map((p) => p.started_at)).toEqual([new Date(5000).toISOString()]);
     expect(await s.startPick(r, 0, `${q}f`, 9000)).toBe(5000);
     expect(await s.startPick(lost, 0, `${q}f`, 6000)).toBe(6000); // the write that opens the run never landed
     expect((await s.openRun({ ...lost, id: "late" })).run.id).toBe("g");
     await expect(s.startPick({ ...lost, id: "late" }, 1, `${q}f`, 1)).rejects.toThrow("no such run");
+  });
+  it("fills in what was lost when the run ends, and keeps what was not", async () => {
+    const r = { id: "h", day: day + 3, player: "h" }, played = ["a", "b", null].map((answer, i) => ({ prompt: `${q}h${i}`, answer, points: answer ? 30 : 0 }));
+    await s.openRun(r, { prompt: `${q}h0`, now: 1000 }); await s.lockPick(r, 0, "first", 10, 2000); await s.startPick(r, 1, `${q}h1`, 3000);
+    expect(await s.finish(r, "H", null, 9000, played)).toBe(40);
+    const { run, picks } = await s.openRun(r), t = new Date(9000).toISOString();
+    expect(run).toMatchObject({ score: 40, finished_at: t });
+    expect(picks.map((p) => [p.answer, p.points, Date.parse(p.started_at), p.answered_at === t])).toEqual([["first", 10, 1000, false], ["b", 30, 3000, true], [null, 0, 9000, true]]);
+    expect(await s.tally(`${q}h0`)).toEqual({ first: 1 }); expect(await s.tally(`${q}h1`)).toEqual({ b: 1 });
+    expect(await s.finish({ ...r, id: "n", player: "never stored" }, "N", null, 9000, played)).toBe(60);
+    await expect(s.finish({ ...r, id: "other" }, "H", null, 9000, played)).rejects.toThrow("no such run");
+    expect((await s.board(r.day)).top.map((x) => [x.name, x.score])).toEqual([["N", 60], ["H", 40]]);
   });
   it("counts a double click and two tabs once", async () => {
     const r = { id: "d", day: day + 1, player: "d" };
