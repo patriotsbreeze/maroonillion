@@ -31634,5 +31634,4364 @@
         "note": "It had a mosaic called Commuter Carpet until June 2025."
       }
     ]
+  },
+  {
+    "id": "chicago-sister-cities",
+    "category": "chicago",
+    "prompt": "Name one of Chicago's sister cities.",
+    "hint": "All 29 are outside the U.S. Past or present.",
+    "rule": "Accept the 29 cities on the City of Chicago's 2019 list of sister cities, including Moscow, whose status was suspended in 2022. Reject countries, sister cities of other Illinois towns, and cities that only have another kind of partnership with Chicago.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2019/february/SisterCitySydney.html",
+        "title": "Sydney signs as the 29th sister city, with the full dated list, Chicago Mayor's Press Office"
+      },
+      {
+        "url": "https://www.wbez.org/curious-city/2014/07/15/sister-cities-chicagos-international-family",
+        "title": "Sister cities: Chicago's international family, WBEZ Curious City"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2022/march/Statement.html",
+        "title": "Statement on suspending the Moscow relationship, Chicago Mayor's Press Office"
+      },
+      {
+        "url": "https://www.audacy.com/us99/news/local/chicago-marks-50-years-as-sister-city-with-osaka-japan",
+        "title": "Chicago marks 50 years as sister city with Osaka, WBBM Newsradio"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Paris",
+        "tier": 10,
+        "aliases": [
+          "paris france",
+          "pairs",
+          "parris",
+          "city of light"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Warsaw",
+        "tier": 10,
+        "aliases": [
+          "warsaw poland",
+          "warszawa",
+          "warsawa",
+          "warsow",
+          "varsovia"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The first one, signed in 1960."
+      },
+      {
+        "a": "Mexico City",
+        "tier": 10,
+        "aliases": [
+          "mexico city mexico",
+          "cdmx",
+          "ciudad de mexico",
+          "mexico df",
+          "mexico d f",
+          "mexico cty"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Milan",
+        "tier": 30,
+        "aliases": [
+          "milan italy",
+          "milano",
+          "millan",
+          "milann"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Shanghai",
+        "tier": 30,
+        "aliases": [
+          "shanghai china",
+          "shanghi",
+          "shangai",
+          "shang hai"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Toronto",
+        "tier": 30,
+        "aliases": [
+          "toronto canada",
+          "toronto ontario",
+          "tronto",
+          "the 6ix"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Athens",
+        "tier": 30,
+        "aliases": [
+          "athens greece",
+          "athina",
+          "athen",
+          "athenes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Osaka",
+        "tier": 30,
+        "aliases": [
+          "osaka japan",
+          "oosaka",
+          "osaca",
+          "ohsaka"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Signed in 1973, the same year as Milan. Renewed at the 50 year mark."
+      },
+      {
+        "a": "Sydney",
+        "tier": 60,
+        "aliases": [
+          "sydney australia",
+          "sidney",
+          "sydny",
+          "syndey"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The newest on the 2019 list. Chicago's mayor signed the deal in Paris."
+      },
+      {
+        "a": "Moscow",
+        "tier": 60,
+        "aliases": [
+          "moscow russia",
+          "moskva",
+          "mosco",
+          "moskow"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Chicago suspended this one in 2022."
+      },
+      {
+        "a": "Kyiv",
+        "tier": 60,
+        "aliases": [
+          "kiev",
+          "kyiv ukraine",
+          "kiev ukraine",
+          "kyev",
+          "kiyv",
+          "keiv",
+          "kyv",
+          "kviv"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A Chicagoan hand carried the letter asking its mayor to sign up."
+      },
+      {
+        "a": "Delhi",
+        "tier": 60,
+        "aliases": [
+          "new delhi",
+          "delhi india",
+          "new delhi india",
+          "dehli",
+          "new dehli",
+          "dilli",
+          "dheli",
+          "deli"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Prague",
+        "tier": 60,
+        "aliases": [
+          "prague czech republic",
+          "praha",
+          "prauge",
+          "prag",
+          "prague czechia"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hamburg",
+        "tier": 60,
+        "aliases": [
+          "hamburg germany",
+          "hamberg",
+          "hambourg",
+          "hamburgh"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Sullivan High School in Rogers Park has done student exchanges there."
+      },
+      {
+        "a": "Busan",
+        "tier": 85,
+        "aliases": [
+          "busan south korea",
+          "pusan",
+          "busan korea",
+          "pusan korea",
+          "bussan",
+          "busan s korea"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Birmingham",
+        "tier": 85,
+        "aliases": [
+          "birmingham england",
+          "birmingham uk",
+          "birmingham united kingdom",
+          "brum",
+          "birmingam",
+          "bham"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The one in England, not Alabama. Signed in 1993."
+      },
+      {
+        "a": "Bogotá",
+        "tier": 85,
+        "aliases": [
+          "bogota",
+          "bogota colombia",
+          "bogata",
+          "bogotta",
+          "santa fe de bogota"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Casablanca",
+        "tier": 85,
+        "aliases": [
+          "casablanca morocco",
+          "casa blanca",
+          "cassablanca",
+          "dar el beida"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Signed in 1982, three years before Shanghai."
+      },
+      {
+        "a": "Galway",
+        "tier": 85,
+        "aliases": [
+          "galway ireland",
+          "gallway",
+          "galloway",
+          "gaillimh",
+          "galway city"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Chicago's sister in Ireland is this one, not Dublin."
+      },
+      {
+        "a": "Belgrade",
+        "tier": 85,
+        "aliases": [
+          "belgrade serbia",
+          "beograd",
+          "belgrad",
+          "bellgrade"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Accra",
+        "tier": 85,
+        "aliases": [
+          "accra ghana",
+          "acra",
+          "akra",
+          "accra gh",
+          "acrra",
+          "accara"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Vilnius",
+        "tier": 85,
+        "aliases": [
+          "vilnius lithuania",
+          "vilna",
+          "wilno",
+          "vilnus",
+          "vilinius"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lahore",
+        "tier": 100,
+        "aliases": [
+          "lahore pakistan",
+          "lahor",
+          "lahoor",
+          "lahore punjab"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Amman",
+        "tier": 85,
+        "aliases": [
+          "amman jordan",
+          "aman",
+          "ammann",
+          "aman jordan",
+          "amaan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Durban",
+        "tier": 100,
+        "aliases": [
+          "durban south africa",
+          "ethekwini",
+          "durbin"
+        ],
+        "src": [
+          0
+        ],
+        "note": "1997 was busy: Athens, Durban, Galway and Moscow all signed."
+      },
+      {
+        "a": "Lucerne",
+        "tier": 100,
+        "aliases": [
+          "lucerne switzerland",
+          "luzern",
+          "lucern",
+          "luzerne",
+          "lucerna"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gothenburg",
+        "tier": 100,
+        "aliases": [
+          "gothenburg sweden",
+          "goteborg",
+          "gotenburg",
+          "gothenberg",
+          "gothenborg",
+          "goteburg"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shenyang",
+        "tier": 100,
+        "aliases": [
+          "shenyang china",
+          "shen yang",
+          "mukden",
+          "shengyang",
+          "shenyan"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Signed in 1985, the same year as Shanghai."
+      },
+      {
+        "a": "Petach Tikva",
+        "tier": 100,
+        "aliases": [
+          "petah tikva",
+          "petah tikvah",
+          "petach tikvah",
+          "petach tikva israel",
+          "petah tikva israel",
+          "petah tiqwa",
+          "petach tikwa",
+          "petakh tikva",
+          "petah tikvah israel",
+          "petach tikvah israel"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Joined in 1994, two years before Paris."
+      }
+    ]
+  },
+  {
+    "id": "chicago-pro-teams",
+    "category": "chicago",
+    "prompt": "Name a Chicago pro sports team, past or present.",
+    "hint": "Any league, any sport. Suburbs count, colleges don't.",
+    "rule": "Accept any fully professional or minor league team, in any sport and any era, that was based in the Chicago metropolitan area or played under Chicago's name, plus the club, semi-pro and junior A hockey teams on this list. Teams that shared a nickname are one answer. A former nickname may be its own answer or an alias. Reject college and high school teams, other youth teams, national teams and individual athletes.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sports_in_Chicago",
+        "title": "Sports in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://www.statscrew.com/sports/places/m-4106028",
+        "title": "Sports in Chicago, Illinois, Stats Crew"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Black_Hawks_(American_football)",
+        "title": "Chicago Black Hawks (American football), Wikipedia"
+      },
+      {
+        "url": "https://archive.seattletimes.com/archive/19900204/1054141/chicago-sudden-death-for-many-teams",
+        "title": "Chicago: Sudden Death For Many Teams, Seattle Times archive, 1990"
+      },
+      {
+        "url": "https://www.statscrew.com/othersports/l-WTT",
+        "title": "World TeamTennis, Stats Crew"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_professional_sports_teams_in_Illinois",
+        "title": "List of professional sports teams in Illinois, Wikipedia"
+      },
+      {
+        "url": "https://theausl.com/bandits/news/ausl-brings-the-chicago-bandits-back-to-rosemont-windy-city/",
+        "title": "AUSL brings the Chicago Bandits back, AUSL"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Union",
+        "title": "Chicago Union, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Basketball_teams_in_Chicago",
+        "title": "Basketball teams in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Harlem_Globetrotters",
+        "title": "Harlem Globetrotters, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Whales",
+        "title": "Chicago Whales, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Defunct_baseball_teams_in_Chicago",
+        "title": "Defunct baseball teams in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Maroons_(minor_league)",
+        "title": "Chicago Maroons (minor league), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Windy_City_ThunderBolts",
+        "title": "Windy City ThunderBolts, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Schaumburg_Flyers",
+        "title": "Schaumburg Flyers, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Joliet_JackHammers",
+        "title": "Joliet JackHammers, Wikipedia"
+      },
+      {
+        "url": "https://bleacherreport.com/articles/1284826-chicagos-5-infamous-one-and-done-teams",
+        "title": "Chicago's 5 Infamous One and Done Teams, Bleacher Report"
+      },
+      {
+        "url": "https://www.statscrew.com/indoorfootball/l-CIFL",
+        "title": "Continental Indoor Football League, Stats Crew"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Pythons",
+        "title": "Chicago Pythons, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Bliss",
+        "title": "Chicago Bliss, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Template:Chicago_sports",
+        "title": "Sports teams based in the Chicago metropolitan area, Wikipedia template"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Owls",
+        "title": "Chicago Owls, Wikipedia"
+      },
+      {
+        "url": "https://www.retroseasons.com/teams/chicago/",
+        "title": "Chicago Sports franchise history, RetroSeasons"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Crusaders",
+        "title": "Chicago Crusaders, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Jamaco_Saints",
+        "title": "Chicago Jamaco Saints, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Express_(basketball_team)",
+        "title": "Chicago Express (basketball team), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/American_Basketball_Association_(2000%E2%80%93present)",
+        "title": "American Basketball Association (2000 to present), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Inferno",
+        "title": "Chicago Inferno, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Blaze_(basketball)",
+        "title": "Chicago Blaze (basketball), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Cheetahs",
+        "title": "Chicago Cheetahs, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Horizons",
+        "title": "Chicago Horizons, Wikipedia"
+      },
+      {
+        "url": "https://www.statscrew.com/othersports/l-APSOL",
+        "title": "American Professional Slo-Pitch League, Stats Crew"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Sockers",
+        "title": "Chicago Sockers, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Cobras",
+        "title": "Chicago Cobras, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_House_AC",
+        "title": "Chicago House AC, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_City_SC",
+        "title": "Chicago City SC, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Edgewater_Castle_FC",
+        "title": "Edgewater Castle FC, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Sparta",
+        "title": "Chicago Sparta, Wikipedia"
+      },
+      {
+        "url": "https://www.cbsnews.com/chicago/news/chicago-slice-major-league-pickleball",
+        "title": "Chicago Slice and Major League Pickleball, CBS Chicago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Shamrox",
+        "title": "Chicago Shamrox, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Outlaws",
+        "title": "Chicago Outlaws, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Stockyarders",
+        "title": "Chicago Stockyarders, Wikipedia"
+      },
+      {
+        "url": "https://www.statscrew.com/othersports/l-IWPSA",
+        "title": "International Women's Professional Softball Association, Stats Crew"
+      },
+      {
+        "url": "https://www.statscrew.com/othersports/roster/t-MLVCH/y-1989",
+        "title": "1989 Chicago Breeze roster, Stats Crew"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Catchers",
+        "title": "Chicago Catchers, Wikipedia"
+      },
+      {
+        "url": "https://www.statscrew.com/othersports/l-APC",
+        "title": "Pro Cricket, Stats Crew"
+      },
+      {
+        "url": "https://www.statscrew.com/othersports/l-IBXL",
+        "title": "International Boxing League, Stats Crew"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Red_Bears",
+        "title": "Chicago Red Bears, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/OpTic_Chicago",
+        "title": "OpTic Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Colleens",
+        "title": "Chicago Colleens, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Pirates",
+        "title": "Chicago Pirates, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Browns/Pittsburgh_Stogies",
+        "title": "Chicago Browns/Pittsburgh Stogies, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Anson%27s_Colts",
+        "title": "Chicago City League, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Girls_Baseball_League",
+        "title": "National Girls Baseball League, Wikipedia"
+      },
+      {
+        "url": "https://www.cbsnews.com/chicago/news/chicago-snowballs-inaugural-season/",
+        "title": "Chicago Snowballs prepare for their inaugural season, CBS Chicago"
+      },
+      {
+        "url": "https://www.fox32chicago.com/news/savannah-bananas-inspired-baseball-team-coming-chicago-theyre-looking-players",
+        "title": "Savannah Bananas-inspired baseball team coming to Chicago, FOX 32"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Eagles_(CIF)",
+        "title": "Chicago Eagles (CIF), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/A.A.C._Eagles",
+        "title": "A.A.C. Eagles, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Joliet_Chargers",
+        "title": "Joliet Chargers, Wikipedia"
+      },
+      {
+        "url": "https://funwhileitlasted.net/2021/02/10/chicago-chargers-football/",
+        "title": "Chicago Chargers football, Fun While It Lasted"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Newman/Haas_Racing",
+        "title": "Newman/Haas Racing, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dale_Coyne_Racing",
+        "title": "Dale Coyne Racing, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_FC_United",
+        "title": "Chicago FC United, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/RWB_Adria",
+        "title": "RWB Adria, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Croatian",
+        "title": "Chicago Croatian, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bricklayers_and_Masons_F.C.",
+        "title": "Bricklayers and Masons F.C., Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hyde_Park_Blues",
+        "title": "Hyde Park Blues, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pullman_F.C.",
+        "title": "Pullman F.C., Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Windy_City_Bluez",
+        "title": "Windy City Bluez, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Red_Eleven",
+        "title": "Chicago Red Eleven, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Wildcats",
+        "title": "Chicago Wildcats, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_States_Hockey_League",
+        "title": "United States Hockey League, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Soccer_clubs_in_Chicago",
+        "title": "Soccer clubs in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Falcons",
+        "title": "Chicago Falcons, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Wings_SC",
+        "title": "Chicago Wings SC, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Midwest_Professional_Basketball_Association",
+        "title": "Midwest Professional Basketball Association, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Aurora_Blues",
+        "title": "Aurora Blues, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Real_Pro_Wrestling",
+        "title": "Real Pro Wrestling, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Chicago_Fairbanks_players",
+        "title": "Chicago Fairbanks players, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Elgin_Kittens",
+        "title": "Elgin Kittens, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/SlamBall",
+        "title": "SlamBall, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Joliet_Standards",
+        "title": "Joliet minor league baseball, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Chicago Bulls",
+        "tier": 10,
+        "aliases": [
+          "bulls",
+          "da bulls",
+          "the bulls",
+          "chi bulls",
+          "bullz",
+          "bulls basketball",
+          "chicago bulls basketball"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A second Bulls existed first: a 1926 football team in the first AFL."
+      },
+      {
+        "a": "Chicago Bears",
+        "tier": 10,
+        "aliases": [
+          "bears",
+          "da bears",
+          "the bears",
+          "monsters of the midway",
+          "bares",
+          "chi bears",
+          "bears football",
+          "chicago bears football"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Cubs",
+        "tier": 10,
+        "aliases": [
+          "cubs",
+          "cubbies",
+          "the cubs",
+          "north siders",
+          "cubs baseball",
+          "chi cubs",
+          "chicago cubbies"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago White Sox",
+        "tier": 10,
+        "aliases": [
+          "white sox",
+          "sox",
+          "white socks",
+          "whitesox",
+          "chisox",
+          "chi sox",
+          "south siders",
+          "pale hose",
+          "sox baseball",
+          "white sox baseball",
+          "chicago sox"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Blackhawks",
+        "tier": 30,
+        "aliases": [
+          "blackhawks",
+          "hawks",
+          "black hawks",
+          "chicago black hawks",
+          "the hawks",
+          "blackhawk",
+          "chicago hawks",
+          "blackhawks hockey",
+          "chicago blackhawks hockey"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Also a 1928 football team founded by Fritz Pollard, who was its quarterback, coach and owner."
+      },
+      {
+        "a": "Chicago Fire",
+        "tier": 30,
+        "aliases": [
+          "fire",
+          "chicago fire fc",
+          "fire fc",
+          "cf97",
+          "chicago fire soccer",
+          "chicago fire 2",
+          "chicago fire fc ii",
+          "fire ii",
+          "chicago fyre",
+          "fyre",
+          "chicago fire wfl",
+          "fire wfl",
+          "wfl fire",
+          "chicago fire football",
+          "fire soccer"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "note": "The name has also been used for football and team tennis, where it was once spelled Fyre."
+      },
+      {
+        "a": "Chicago Sky",
+        "tier": 30,
+        "aliases": [
+          "sky",
+          "the sky",
+          "chicago sky wnba",
+          "skye",
+          "wnba sky",
+          "sky basketball",
+          "sky wnba"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Stars",
+        "tier": 30,
+        "aliases": [
+          "stars",
+          "red stars",
+          "chicago red stars",
+          "chicago stars fc",
+          "stars fc",
+          "redstars",
+          "chi stars",
+          "red stars soccer",
+          "stars soccer"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Red Stars until 2024. They now play in Evanston, on Northwestern's campus."
+      },
+      {
+        "a": "Chicago Wolves",
+        "tier": 30,
+        "aliases": [
+          "wolves",
+          "the wolves",
+          "wolfs",
+          "wolves hockey",
+          "chicago wolves hockey"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Chicago Cardinals",
+        "tier": 60,
+        "aliases": [
+          "cardinals",
+          "cards",
+          "arizona cardinals",
+          "racine cardinals",
+          "chicago cardinals football",
+          "cardinal",
+          "chicago cards",
+          "card pitt",
+          "chi pitt"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          53
+        ],
+        "note": "The other NFL team, until it left for St. Louis. A 1926 hockey team used the name too."
+      },
+      {
+        "a": "Chicago Dogs",
+        "tier": 60,
+        "aliases": [
+          "dogs",
+          "the dogs",
+          "hot dogs",
+          "rosemont dogs",
+          "chicago hot dogs",
+          "dogs baseball",
+          "chicago dogs baseball"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Windy City Bulls",
+        "tier": 60,
+        "aliases": [
+          "windy bulls",
+          "hoffman estates bulls",
+          "bulls g league",
+          "g league bulls",
+          "wcb"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Chicago Rush",
+        "tier": 60,
+        "aliases": [
+          "rush",
+          "the rush",
+          "arena football rush",
+          "rush arena football",
+          "rush football"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Steel",
+        "tier": 60,
+        "aliases": [
+          "steel",
+          "the steel",
+          "steel hockey",
+          "geneva steel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Bandits",
+        "tier": 60,
+        "aliases": [
+          "bandits",
+          "the bandits",
+          "bandits softball",
+          "rosemont bandits"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Back in 2026, in the only US ballpark used just for pro softball."
+      },
+      {
+        "a": "Chicago Hounds",
+        "tier": 60,
+        "aliases": [
+          "hounds",
+          "the hounds",
+          "hounds rugby"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The rugby team went 10 and 0 in its title season. An older Hounds played minor league hockey."
+      },
+      {
+        "a": "Chicago Union",
+        "tier": 60,
+        "aliases": [
+          "union",
+          "wildfire",
+          "windy city wildfire",
+          "chicago wildfire",
+          "chicago ultimate",
+          "union frisbee"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Pro ultimate frisbee. The team began life as the Windy City Wildfire."
+      },
+      {
+        "a": "Harlem Globetrotters",
+        "tier": 60,
+        "aliases": [
+          "globetrotters",
+          "globe trotters",
+          "harlem globe trotters",
+          "trotters",
+          "globetroters",
+          "harlem"
+        ],
+        "src": [
+          8,
+          9
+        ],
+        "note": "Never mind the name. The original players all grew up on the South Side."
+      },
+      {
+        "a": "Chicago Whales",
+        "tier": 60,
+        "aliases": [
+          "whales",
+          "the whales",
+          "chi-feds",
+          "chifeds",
+          "chicago chi-feds",
+          "chicago federals",
+          "federals",
+          "chicago feds",
+          "feds",
+          "keeleys",
+          "chicago keeleys"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "The first tenants of what is now Wrigley Field."
+      },
+      {
+        "a": "Chicago Sting",
+        "tier": 60,
+        "aliases": [
+          "sting",
+          "the sting",
+          "sting soccer"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Chicago White Stockings",
+        "tier": 60,
+        "aliases": [
+          "white stockings",
+          "white stocking",
+          "white stockings baseball"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Maroons",
+        "tier": 30,
+        "aliases": [
+          "maroons",
+          "maroon",
+          "marroons",
+          "aurora maroons",
+          "chicago maroon"
+        ],
+        "src": [
+          1,
+          11,
+          12
+        ],
+        "note": "Not ours. This was a minor league baseball team that folded in 1888 with money trouble."
+      },
+      {
+        "a": "Chicago Black Sox",
+        "tier": 60,
+        "aliases": [
+          "black sox",
+          "blacksox",
+          "black socks",
+          "the black sox"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A real team name, used in Black baseball in 1915."
+      },
+      {
+        "a": "Chicago Staleys",
+        "tier": 60,
+        "aliases": [
+          "staleys",
+          "decatur staleys",
+          "staleys football",
+          "staley",
+          "stalleys"
+        ],
+        "src": [
+          1,
+          5
+        ],
+        "note": "The Decatur Staleys moved here in 1921 and became the Bears."
+      },
+      {
+        "a": "Chicago American Giants",
+        "tier": 60,
+        "aliases": [
+          "american giants",
+          "american giant",
+          "coles american giants",
+          "coles chicago american giants"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Won the Colored World Series in 1926 and again in 1927."
+      },
+      {
+        "a": "Kane County Cougars",
+        "tier": 60,
+        "aliases": [
+          "kane cougars",
+          "kc cougars",
+          "geneva cougars",
+          "cougars baseball"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Schaumburg Boomers",
+        "tier": 60,
+        "aliases": [
+          "boomers",
+          "schaumberg boomers"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Joliet Slammers",
+        "tier": 60,
+        "aliases": [
+          "slammers",
+          "slammer",
+          "joliet slimers",
+          "slammers baseball",
+          "joliet slammers baseball"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Windy City ThunderBolts",
+        "tier": 85,
+        "aliases": [
+          "thunderbolts",
+          "thunder bolts",
+          "tbolts",
+          "cook county cheetahs",
+          "will county cheetahs",
+          "crestwood thunderbolts",
+          "chicago thunderbolts"
+        ],
+        "src": [
+          0,
+          1,
+          13
+        ]
+      },
+      {
+        "a": "Gary SouthShore RailCats",
+        "tier": 60,
+        "aliases": [
+          "railcats",
+          "rail cats",
+          "gary railcats",
+          "south shore railcats",
+          "southshore railcats"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Schaumburg Flyers",
+        "tier": 85,
+        "aliases": [
+          "flyers",
+          "schaumberg flyers",
+          "fliers"
+        ],
+        "src": [
+          5,
+          14
+        ],
+        "note": "Moved in from Thunder Bay, Ontario, where they were called the Whiskey Jacks."
+      },
+      {
+        "a": "Joliet JackHammers",
+        "tier": 85,
+        "aliases": [
+          "jackhammers",
+          "jack hammers",
+          "jackhammer"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Lake County Fielders",
+        "tier": 85,
+        "aliases": [
+          "fielders"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Chicago Blitz",
+        "tier": 85,
+        "aliases": [
+          "blitz",
+          "the blitz",
+          "blitz football"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "After its first season the coach moved to Arizona and took nearly every good player."
+      },
+      {
+        "a": "Chicago Enforcers",
+        "tier": 85,
+        "aliases": [
+          "enforcers",
+          "enforcer",
+          "xfl enforcers"
+        ],
+        "src": [
+          0,
+          1,
+          16
+        ]
+      },
+      {
+        "a": "Chicago Bruisers",
+        "tier": 85,
+        "aliases": [
+          "bruisers",
+          "bruiser"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Politicians",
+        "tier": 100,
+        "aliases": [
+          "politicians",
+          "politician"
+        ],
+        "src": [
+          16
+        ],
+        "note": "One of four teams in the 1986 arena football test run. It lasted one season."
+      },
+      {
+        "a": "Chicago Slaughter",
+        "tier": 85,
+        "aliases": [
+          "slaughter",
+          "slaughters"
+        ],
+        "src": [
+          0,
+          17
+        ]
+      },
+      {
+        "a": "Chicago Knights",
+        "tier": 100,
+        "aliases": [
+          "knights",
+          "knight"
+        ],
+        "src": [
+          0,
+          17
+        ]
+      },
+      {
+        "a": "Chicago Pythons",
+        "tier": 100,
+        "aliases": [
+          "pythons",
+          "python",
+          "chicago vipers",
+          "vipers"
+        ],
+        "src": [
+          17,
+          18
+        ],
+        "note": "Started the 2012 season as the Vipers. Switched snakes after four weeks."
+      },
+      {
+        "a": "Kane County Dawgs",
+        "tier": 100,
+        "aliases": [
+          "dawgs",
+          "kane county dogs"
+        ],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "Chicago Bliss",
+        "tier": 85,
+        "aliases": [
+          "bliss",
+          "bliss football"
+        ],
+        "src": [
+          0,
+          19
+        ]
+      },
+      {
+        "a": "Chicago Force",
+        "tier": 85,
+        "aliases": [
+          "force",
+          "the force",
+          "force football"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Winds",
+        "tier": 85,
+        "aliases": [
+          "winds",
+          "chicago wind",
+          "wind",
+          "winds football"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          20
+        ],
+        "note": "Folded in midseason in 1975. The name now also belongs to women's football."
+      },
+      {
+        "a": "Chicago Tigers",
+        "tier": 85,
+        "aliases": [
+          "tigers",
+          "tiger",
+          "tigers cricket",
+          "tigers football",
+          "gary tigers",
+          "indiana tigers"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "One year in the league that became the NFL, 1920. A cricket team has the name now."
+      },
+      {
+        "a": "Chicago Rockets",
+        "tier": 85,
+        "aliases": [
+          "rockets",
+          "rocket"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "So short of money that players raced to the bank before their paychecks bounced."
+      },
+      {
+        "a": "Chicago Hornets",
+        "tier": 85,
+        "aliases": [
+          "hornets",
+          "hornet"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Chicago Owls",
+        "tier": 100,
+        "aliases": [
+          "owls",
+          "owl"
+        ],
+        "src": [
+          3,
+          21
+        ],
+        "note": "In 1967 the Chicago Owls played their home games in Niles."
+      },
+      {
+        "a": "Lake County Rifles",
+        "tier": 100,
+        "aliases": [
+          "rifles"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Hammond Pros",
+        "tier": 100,
+        "aliases": [
+          "pros"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Stags",
+        "tier": 85,
+        "aliases": [
+          "stags",
+          "stag"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Chicago Packers",
+        "tier": 85,
+        "aliases": [
+          "packers",
+          "packer",
+          "packers basketball",
+          "packers nba",
+          "nba packers",
+          "packers the nba one"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "An NBA team. It won 18 of 80 games in its first year."
+      },
+      {
+        "a": "Chicago Zephyrs",
+        "tier": 85,
+        "aliases": [
+          "zephyrs",
+          "zephyr",
+          "zephers",
+          "zefyrs"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Chicago Majors",
+        "tier": 100,
+        "aliases": [
+          "majors",
+          "major"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Their league's owner also ran the Globetrotters, and gave basketball the three pointer."
+      },
+      {
+        "a": "Chicago Bruins",
+        "tier": 85,
+        "aliases": [
+          "bruins",
+          "bruin",
+          "bruins basketball"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "A basketball team owned by George Halas. He called it a financial disaster."
+      },
+      {
+        "a": "Chicago American Gears",
+        "tier": 85,
+        "aliases": [
+          "american gears",
+          "gears",
+          "chicago gears",
+          "american gear"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Studebaker Flyers",
+        "tier": 100,
+        "aliases": [
+          "studebaker flyers",
+          "studebakers",
+          "studebaker",
+          "chicago studebakers"
+        ],
+        "src": [
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Chicago Duffy Florals",
+        "tier": 100,
+        "aliases": [
+          "duffy florals",
+          "duffy floral",
+          "florals",
+          "duffys"
+        ],
+        "src": [
+          22
+        ],
+        "note": "A basketball team. It lasted two seasons in the 1930s."
+      },
+      {
+        "a": "Chicago Crusaders",
+        "tier": 100,
+        "aliases": [
+          "crusaders",
+          "crusader"
+        ],
+        "src": [
+          8,
+          23
+        ],
+        "note": "A basketball team that shared players with the Globetrotters."
+      },
+      {
+        "a": "Savoy Big Five",
+        "tier": 100,
+        "aliases": [
+          "big five",
+          "savoy",
+          "savoy big 5"
+        ],
+        "src": [
+          9
+        ],
+        "note": "Played before dances at the Savoy Ballroom. Early version of the Globetrotters."
+      },
+      {
+        "a": "Chicago Jamaco Saints",
+        "tier": 100,
+        "aliases": [
+          "jamaco saints",
+          "jamaco",
+          "saints",
+          "jamaco saint",
+          "chicago saints"
+        ],
+        "src": [
+          8,
+          24
+        ]
+      },
+      {
+        "a": "Chicago Express",
+        "tier": 85,
+        "aliases": [
+          "express",
+          "the express"
+        ],
+        "src": [
+          0,
+          1,
+          25
+        ],
+        "note": "Two teams: basketball in 1988, then hockey in 2011. Neither made a second season here."
+      },
+      {
+        "a": "Chicago Rockers",
+        "tier": 100,
+        "aliases": [
+          "rockers",
+          "rocker"
+        ],
+        "src": [
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Chicago Rockstars",
+        "tier": 100,
+        "aliases": [
+          "rockstars",
+          "rock stars",
+          "rockstar",
+          "chicago rock stars"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Skyliners",
+        "tier": 100,
+        "aliases": [
+          "skyliners",
+          "skyliner",
+          "skylines"
+        ],
+        "src": [
+          0,
+          8,
+          26
+        ]
+      },
+      {
+        "a": "Chicago Soldiers",
+        "tier": 100,
+        "aliases": [
+          "soldiers",
+          "soldier"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Steam",
+        "tier": 100,
+        "aliases": [
+          "steam",
+          "steamers"
+        ],
+        "src": [
+          8,
+          26
+        ]
+      },
+      {
+        "a": "Chicago Throwbacks",
+        "tier": 100,
+        "aliases": [
+          "throwbacks",
+          "throwback",
+          "throw backs"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Chicago Fury",
+        "tier": 100,
+        "aliases": [
+          "fury",
+          "the fury"
+        ],
+        "src": [
+          20,
+          26
+        ],
+        "note": "Went undefeated on the way to the 2025 ABA title."
+      },
+      {
+        "a": "Chicago Rebels",
+        "tier": 100,
+        "aliases": [
+          "rebels",
+          "rebel"
+        ],
+        "src": [
+          26
+        ]
+      },
+      {
+        "a": "Southland Saints",
+        "tier": 100,
+        "aliases": [
+          "southland saint"
+        ],
+        "src": [
+          26
+        ]
+      },
+      {
+        "a": "Chicago Inferno",
+        "tier": 100,
+        "aliases": [
+          "inferno",
+          "windy city inferno",
+          "infernos"
+        ],
+        "src": [
+          26,
+          27
+        ]
+      },
+      {
+        "a": "Chicago Muscle",
+        "tier": 100,
+        "aliases": [
+          "muscle",
+          "muscles"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Chicago Twisters",
+        "tier": 100,
+        "aliases": [
+          "twisters",
+          "twister"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Hustle",
+        "tier": 85,
+        "aliases": [
+          "hustle",
+          "hustlers",
+          "the hustle"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Lost its league's first title game to Iowa, then threw the better party."
+      },
+      {
+        "a": "Chicago Condors",
+        "tier": 85,
+        "aliases": [
+          "condors",
+          "condor"
+        ],
+        "src": [
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Chicago Triplets",
+        "tier": 85,
+        "aliases": [
+          "triplets",
+          "triplet",
+          "tripletts"
+        ],
+        "src": [
+          0,
+          20
+        ]
+      },
+      {
+        "a": "Gary Steelheads",
+        "tier": 100,
+        "aliases": [
+          "steelheads",
+          "steel heads"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Hammond Calumet Buccaneers",
+        "tier": 100,
+        "aliases": [
+          "buccaneers",
+          "calumet buccaneers",
+          "calumet bucs",
+          "hammond buccaneers",
+          "bucs"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Hammond Ciesar All-Americans",
+        "tier": 100,
+        "aliases": [
+          "ciesar all americans",
+          "all americans",
+          "whiting ciesar all americans",
+          "hammond all americans",
+          "whiting all americans"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Cougars",
+        "tier": 85,
+        "aliases": [
+          "cougars",
+          "cougar",
+          "cougars hockey"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chi-Town Shooters",
+        "tier": 100,
+        "aliases": [
+          "shooters",
+          "chitown shooters",
+          "chicago shooters",
+          "chi town"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Blaze",
+        "tier": 85,
+        "aliases": [
+          "blaze",
+          "blazes",
+          "blaze hockey"
+        ],
+        "src": [
+          0,
+          1,
+          28
+        ],
+        "note": "Used twice: women's basketball from 2002 to 2005, then minor league hockey."
+      },
+      {
+        "a": "Chicago Shamrocks",
+        "tier": 85,
+        "aliases": [
+          "shamrocks",
+          "shamrock"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Americans",
+        "tier": 100,
+        "aliases": [
+          "americans",
+          "american",
+          "americans soccer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Freeze",
+        "tier": 100,
+        "aliases": [
+          "freeze",
+          "the freeze"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Hitmen",
+        "tier": 100,
+        "aliases": [
+          "hitmen",
+          "hit men",
+          "hitman"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Young Americans",
+        "tier": 100,
+        "aliases": [
+          "young americans",
+          "cya"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Patriots",
+        "tier": 100,
+        "aliases": [
+          "patriots",
+          "patriot",
+          "patriots gaelic",
+          "chicago patriots gaelic football club"
+        ],
+        "src": [
+          1,
+          0
+        ]
+      },
+      {
+        "a": "Chicago Cheetahs",
+        "tier": 100,
+        "aliases": [
+          "cheetahs",
+          "cheetah",
+          "cheetas"
+        ],
+        "src": [
+          1,
+          29
+        ],
+        "note": "Roller hockey. Basketball great George Mikan was a part owner."
+      },
+      {
+        "a": "Chicago Bluesmen",
+        "tier": 100,
+        "aliases": [
+          "bluesmen",
+          "blues men",
+          "bluesman"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Roller hockey, for one season in 1998."
+      },
+      {
+        "a": "Chicago Mustangs",
+        "tier": 85,
+        "aliases": [
+          "mustangs",
+          "mustang"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "In the 1960s they played soccer at Comiskey Park."
+      },
+      {
+        "a": "Chicago Spurs",
+        "tier": 100,
+        "aliases": [
+          "spurs",
+          "spur"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Lasted one season in 1967, then moved to Kansas City."
+      },
+      {
+        "a": "Chicago Horizons",
+        "tier": 100,
+        "aliases": [
+          "horizons",
+          "horizon",
+          "chicago horizon"
+        ],
+        "src": [
+          0,
+          1,
+          30
+        ],
+        "note": "Named after the arena they played in, the Rosemont Horizon."
+      },
+      {
+        "a": "Chicago Vultures",
+        "tier": 100,
+        "aliases": [
+          "vultures",
+          "vulture"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Chicago Shoccers",
+        "tier": 100,
+        "aliases": [
+          "shoccers",
+          "shockers",
+          "chicago shockers",
+          "shoccer"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Power",
+        "tier": 85,
+        "aliases": [
+          "power",
+          "the power"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Storm",
+        "tier": 85,
+        "aliases": [
+          "storm",
+          "storms",
+          "the storm"
+        ],
+        "src": [
+          0,
+          1,
+          31
+        ],
+        "note": "Shared by an indoor soccer team and a 1970s pro softball team."
+      },
+      {
+        "a": "Chicago Riot",
+        "tier": 100,
+        "aliases": [
+          "riot",
+          "riots"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Soul",
+        "tier": 85,
+        "aliases": [
+          "soul",
+          "soul fc",
+          "chicago soul fc"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Cats",
+        "tier": 100,
+        "aliases": [
+          "cats",
+          "cat"
+        ],
+        "src": [
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Chicago Vikings",
+        "tier": 100,
+        "aliases": [
+          "vikings",
+          "viking"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Stingers",
+        "tier": 100,
+        "aliases": [
+          "stingers",
+          "stinger"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Sockers",
+        "tier": 100,
+        "aliases": [
+          "sockers",
+          "socker"
+        ],
+        "src": [
+          32
+        ]
+      },
+      {
+        "a": "Chicago Cobras",
+        "tier": 100,
+        "aliases": [
+          "cobras",
+          "cobra"
+        ],
+        "src": [
+          33
+        ],
+        "note": "Won their league, then asked to be demoted when their best players left."
+      },
+      {
+        "a": "Chicago House AC",
+        "tier": 85,
+        "aliases": [
+          "house ac",
+          "chicago house",
+          "house",
+          "house fc",
+          "chicago house fc"
+        ],
+        "src": [
+          34
+        ],
+        "note": "Kicked out of its league in January 2022, about five months after it began play."
+      },
+      {
+        "a": "Chicago City SC",
+        "tier": 100,
+        "aliases": [
+          "city sc",
+          "chicago city",
+          "chicago city soccer"
+        ],
+        "src": [
+          20,
+          35
+        ]
+      },
+      {
+        "a": "Edgewater Castle",
+        "tier": 100,
+        "aliases": [
+          "edgewater castle fc",
+          "ecfc",
+          "edgewater"
+        ],
+        "src": [
+          36
+        ]
+      },
+      {
+        "a": "Chicago Sparta",
+        "tier": 100,
+        "aliases": [
+          "sparta",
+          "sparta abaa",
+          "spartans"
+        ],
+        "src": [
+          0,
+          37
+        ],
+        "note": "Founded in 1917 by Czech immigrants."
+      },
+      {
+        "a": "Chicago Falcons",
+        "tier": 100,
+        "aliases": [
+          "falcons",
+          "falcon"
+        ],
+        "src": [
+          0,
+          73
+        ],
+        "note": "A soccer team that won the national cup in 1953."
+      },
+      {
+        "a": "Chicago Slice",
+        "tier": 85,
+        "aliases": [
+          "slice",
+          "the slice",
+          "pickleball slice",
+          "chicago pickleball"
+        ],
+        "src": [
+          38
+        ],
+        "note": "Pro pickleball. Each team is two men and two women."
+      },
+      {
+        "a": "Chicago Shamrox",
+        "tier": 85,
+        "aliases": [
+          "shamrox",
+          "shamroxx",
+          "shamrox lacrosse"
+        ],
+        "src": [
+          0,
+          1,
+          39
+        ],
+        "note": "Pro lacrosse in Hoffman Estates. The X is how they spelled it."
+      },
+      {
+        "a": "Chicago Machine",
+        "tier": 85,
+        "aliases": [
+          "machine",
+          "machines",
+          "machine lacrosse"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Outlaws",
+        "tier": 100,
+        "aliases": [
+          "outlaws",
+          "outlaw"
+        ],
+        "src": [
+          20,
+          40
+        ]
+      },
+      {
+        "a": "Chicago Tempest",
+        "tier": 85,
+        "aliases": [
+          "tempest",
+          "tempests"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Lions",
+        "tier": 100,
+        "aliases": [
+          "lions",
+          "lion",
+          "chicago lions rfc",
+          "ukrainian lions",
+          "chicago lions sc"
+        ],
+        "src": [
+          0,
+          20,
+          72
+        ]
+      },
+      {
+        "a": "Chicago Griffins",
+        "tier": 100,
+        "aliases": [
+          "griffins",
+          "griffin",
+          "chicago griffins rfc",
+          "gryphons",
+          "griffons"
+        ],
+        "src": [
+          0,
+          20
+        ]
+      },
+      {
+        "a": "Chicago Stockyarders",
+        "tier": 100,
+        "aliases": [
+          "stockyarders",
+          "stockyards",
+          "stockyarder",
+          "stock yarders"
+        ],
+        "src": [
+          0,
+          41
+        ]
+      },
+      {
+        "a": "Chicago Nationwide Advertising",
+        "tier": 100,
+        "aliases": [
+          "nationwide advertising",
+          "nationwide"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A pro softball team. Yes, that was its name."
+      },
+      {
+        "a": "Chicago Ravens",
+        "tier": 100,
+        "aliases": [
+          "ravens",
+          "raven"
+        ],
+        "src": [
+          42
+        ],
+        "note": "Women's pro softball, 1976."
+      },
+      {
+        "a": "Chicago Breeze",
+        "tier": 100,
+        "aliases": [
+          "breeze",
+          "the breeze"
+        ],
+        "src": [
+          43
+        ],
+        "note": "Volleyball. Finished its last season 0 and 6."
+      },
+      {
+        "a": "Chicago Thunder",
+        "tier": 100,
+        "aliases": [
+          "thunder",
+          "the thunder"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Chicago Aces",
+        "tier": 100,
+        "aliases": [
+          "aces",
+          "ace"
+        ],
+        "src": [
+          0,
+          4,
+          3
+        ]
+      },
+      {
+        "a": "Chicago Smash",
+        "tier": 85,
+        "aliases": [
+          "smash",
+          "smashers",
+          "the smash"
+        ],
+        "src": [
+          4,
+          20
+        ]
+      },
+      {
+        "a": "Chicago Kingsmen",
+        "tier": 100,
+        "aliases": [
+          "kingsmen",
+          "kingsman",
+          "kings men",
+          "kingsmen cricket"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Catchers",
+        "tier": 100,
+        "aliases": [
+          "catchers",
+          "catcher"
+        ],
+        "src": [
+          44
+        ],
+        "note": "A cricket team, somehow. Its home ground was Washington Park."
+      },
+      {
+        "a": "Chicago Tornadoes",
+        "tier": 100,
+        "aliases": [
+          "tornadoes",
+          "tornados",
+          "tornado"
+        ],
+        "src": [
+          45
+        ],
+        "note": "Pro cricket, 2004."
+      },
+      {
+        "a": "Chicago Clippers",
+        "tier": 100,
+        "aliases": [
+          "clippers",
+          "clipper"
+        ],
+        "src": [
+          46
+        ],
+        "note": "A 1969 team in a boxing league."
+      },
+      {
+        "a": "Chicago Red Bears",
+        "tier": 100,
+        "aliases": [
+          "red bears",
+          "red bear"
+        ],
+        "src": [
+          47
+        ],
+        "note": "A mixed martial arts team, set up in 2007."
+      },
+      {
+        "a": "Chicago Prowl",
+        "tier": 100,
+        "aliases": [
+          "prowl",
+          "prowlers",
+          "chicago quidditch",
+          "chicago quadball"
+        ],
+        "src": [
+          0
+        ],
+        "note": "They play quadball. The team dates to 2023."
+      },
+      {
+        "a": "OpTic Chicago",
+        "tier": 85,
+        "aliases": [
+          "optic",
+          "huntsmen",
+          "chicago huntsmen",
+          "chicago optic",
+          "optic gaming"
+        ],
+        "src": [
+          20,
+          48
+        ],
+        "note": "Pro Call of Duty. Its first name was the Chicago Huntsmen."
+      },
+      {
+        "a": "Chicago Swans",
+        "tier": 100,
+        "aliases": [
+          "swans",
+          "swan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Windy City Rollers",
+        "tier": 85,
+        "aliases": [
+          "rollers",
+          "windy city roller derby",
+          "wcr"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Chicago Outfit",
+        "tier": 100,
+        "aliases": [
+          "outfit",
+          "the outfit",
+          "chicago outfit roller derby",
+          "outfit roller derby"
+        ],
+        "src": [
+          0,
+          20
+        ]
+      },
+      {
+        "a": "Chicago Red Hots",
+        "tier": 100,
+        "aliases": [
+          "red hots",
+          "red hot",
+          "redhots"
+        ],
+        "src": [
+          0,
+          20
+        ]
+      },
+      {
+        "a": "Chicago Colleens",
+        "tier": 85,
+        "aliases": [
+          "colleens",
+          "colleen",
+          "collens"
+        ],
+        "src": [
+          0,
+          1,
+          49
+        ],
+        "note": "From the women's league in the 1940s. They lost 76 games in their first season."
+      },
+      {
+        "a": "Chicago Colts",
+        "tier": 85,
+        "aliases": [
+          "colts",
+          "colt",
+          "ansons colts",
+          "ansons",
+          "cap ansons colts"
+        ],
+        "src": [
+          1,
+          50,
+          52
+        ],
+        "note": "A 19th century name for the team that became the Cubs."
+      },
+      {
+        "a": "Chicago Orphans",
+        "tier": 85,
+        "aliases": [
+          "orphans",
+          "orphan"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Pirates",
+        "tier": 100,
+        "aliases": [
+          "pirates",
+          "pirate"
+        ],
+        "src": [
+          1,
+          50
+        ],
+        "note": "Lasted one season in 1890 and signed away most of the Colts' players."
+      },
+      {
+        "a": "Chicago Browns",
+        "tier": 100,
+        "aliases": [
+          "browns",
+          "brown"
+        ],
+        "src": [
+          1,
+          51
+        ]
+      },
+      {
+        "a": "Chicago Unions",
+        "tier": 100,
+        "aliases": [
+          "unions",
+          "unions baseball"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Union Giants",
+        "tier": 100,
+        "aliases": [
+          "union giants",
+          "peters union giants"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Columbia Giants",
+        "tier": 100,
+        "aliases": [
+          "columbia giants",
+          "columbia american giants"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Leland Giants",
+        "tier": 100,
+        "aliases": [
+          "chicago leland giants",
+          "leland",
+          "lelands"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Giants",
+        "tier": 85,
+        "aliases": [
+          "giants",
+          "giant",
+          "joliet giants"
+        ],
+        "src": [
+          0,
+          1,
+          81
+        ]
+      },
+      {
+        "a": "Chicago Brown Bombers",
+        "tier": 100,
+        "aliases": [
+          "brown bombers",
+          "brown bomber",
+          "bombers",
+          "chicago bombers"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago Green Sox",
+        "tier": 100,
+        "aliases": [
+          "green sox",
+          "greensox",
+          "green socks"
+        ],
+        "src": [
+          1,
+          11
+        ],
+        "note": "Played in 1912, when the city already had a White Sox."
+      },
+      {
+        "a": "Chicago Palmer House",
+        "tier": 100,
+        "aliases": [
+          "palmer house",
+          "palmer house stars",
+          "palmer house all stars"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Logan Squares",
+        "tier": 100,
+        "aliases": [
+          "logan square",
+          "chicago logan squares"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Chicago Brands",
+        "tier": 100,
+        "aliases": [
+          "brands",
+          "brand"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Crystals",
+        "tier": 100,
+        "aliases": [
+          "crystals",
+          "crystal"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Franklins",
+        "tier": 100,
+        "aliases": [
+          "franklins",
+          "franklin"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Garden Citys",
+        "tier": 100,
+        "aliases": [
+          "garden citys",
+          "garden cities",
+          "garden city",
+          "chicago garden city"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Lake Views",
+        "tier": 100,
+        "aliases": [
+          "lake views",
+          "lakeviews",
+          "lake view",
+          "lakeview"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Rivals",
+        "tier": 100,
+        "aliases": [
+          "rivals",
+          "rival"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago West Ends",
+        "tier": 100,
+        "aliases": [
+          "west ends",
+          "west end"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Whitings",
+        "tier": 100,
+        "aliases": [
+          "whitings"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Merrillville Muddogs",
+        "tier": 100,
+        "aliases": [
+          "muddogs",
+          "mud dogs",
+          "merrillville",
+          "merrillville mud dogs"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "East Chicago Conquistadors",
+        "tier": 100,
+        "aliases": [
+          "conquistadors",
+          "conquistador",
+          "east chicago"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Gary Sand Fleas",
+        "tier": 100,
+        "aliases": [
+          "sand fleas",
+          "sandfleas",
+          "fleas"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Snowballs",
+        "tier": 85,
+        "aliases": [
+          "snowballs",
+          "snowball",
+          "snow balls",
+          "chicago snow balls",
+          "chicago snowball"
+        ],
+        "src": [
+          54,
+          55
+        ],
+        "note": "A coed answer to the Savannah Bananas. First season: 2026."
+      },
+      {
+        "a": "Rocket Squirrels",
+        "tier": 100,
+        "aliases": [
+          "squirrels",
+          "chicago rocket squirrels",
+          "rocket squirrel"
+        ],
+        "src": [
+          54
+        ],
+        "note": "They tour with the Chicago Snowballs as the other team."
+      },
+      {
+        "a": "Chicago Eagles",
+        "tier": 100,
+        "aliases": [
+          "eagles",
+          "eagle",
+          "illiana eagles",
+          "aac eagles",
+          "polish eagles"
+        ],
+        "src": [
+          56,
+          57
+        ],
+        "note": "Indoor football at UIC in 2016, and a soccer club that won the 1990 national cup."
+      },
+      {
+        "a": "Bloomer Girls",
+        "tier": 100,
+        "aliases": [
+          "bloomers",
+          "parichy bloomer girls",
+          "chicago bloomer girls",
+          "parichys bloomer girls"
+        ],
+        "src": [
+          53
+        ],
+        "note": "From a women's pro league. Red Grange was its commissioner."
+      },
+      {
+        "a": "Chicago Bluebirds",
+        "tier": 100,
+        "aliases": [
+          "bluebirds",
+          "blue birds",
+          "bluebird"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Music Maids",
+        "tier": 100,
+        "aliases": [
+          "maids",
+          "rock ola music maids",
+          "admiral music maids",
+          "chicago music maids"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Chicago Queens",
+        "tier": 100,
+        "aliases": [
+          "queens",
+          "kandy kids",
+          "brachs kandy kids"
+        ],
+        "src": [
+          53
+        ],
+        "note": "First called the Kandy Kids, with Brach's in front of it."
+      },
+      {
+        "a": "Chicago Chicks",
+        "tier": 100,
+        "aliases": [
+          "chicks",
+          "chick"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Rock-Olas",
+        "tier": 100,
+        "aliases": [
+          "rock olas",
+          "rockolas",
+          "chicago rock olas",
+          "rock ola"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Chicago Sparks",
+        "tier": 100,
+        "aliases": [
+          "sparks",
+          "spark"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Cecashers",
+        "tier": 100,
+        "aliases": [
+          "chicago cecashers"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Chicago Belles",
+        "tier": 100,
+        "aliases": [
+          "belles"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Joliet Explorers",
+        "tier": 100,
+        "aliases": [
+          "explorers",
+          "explorer"
+        ],
+        "src": [
+          58
+        ],
+        "note": "Pro football in Joliet. They lost all 14 games in 1964, then won a title in 1965."
+      },
+      {
+        "a": "Joliet Chargers",
+        "tier": 100,
+        "aliases": [
+          "chargers",
+          "charger",
+          "chicago chargers"
+        ],
+        "src": [
+          58,
+          59
+        ],
+        "note": "In 1967 they were an affiliate of the San Diego Chargers."
+      },
+      {
+        "a": "Newman/Haas Racing",
+        "tier": 100,
+        "aliases": [
+          "newman haas",
+          "newman haas lanigan",
+          "newman haas lanigan racing"
+        ],
+        "src": [
+          60
+        ],
+        "note": "An IndyCar team in Lincolnshire, co-owned by the actor Paul Newman."
+      },
+      {
+        "a": "Dale Coyne Racing",
+        "tier": 100,
+        "aliases": [
+          "dale coyne",
+          "coyne racing",
+          "coyne"
+        ],
+        "src": [
+          61
+        ],
+        "note": "An IndyCar team with its headquarters in Plainfield."
+      },
+      {
+        "a": "Chicago FC United",
+        "tier": 100,
+        "aliases": [
+          "fc united"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "RWB Adria",
+        "tier": 100,
+        "aliases": [
+          "adria",
+          "chicago adria",
+          "red white and blue adria"
+        ],
+        "src": [
+          63
+        ]
+      },
+      {
+        "a": "Chicago Croatian",
+        "tier": 100,
+        "aliases": [
+          "croatian",
+          "croatians",
+          "chicago croatians"
+        ],
+        "src": [
+          64
+        ]
+      },
+      {
+        "a": "Bricklayers and Masons",
+        "tier": 100,
+        "aliases": [
+          "bricklayers",
+          "chicago bricklayers",
+          "bricklayers and masons fc"
+        ],
+        "src": [
+          65
+        ],
+        "note": "A soccer team. Twice the runner up for the national cup."
+      },
+      {
+        "a": "Hyde Park Blues",
+        "tier": 100,
+        "aliases": [
+          "hyde park"
+        ],
+        "src": [
+          66
+        ],
+        "note": "A soccer team, and a charter member of a 1904 city league."
+      },
+      {
+        "a": "Pullman FC",
+        "tier": 100,
+        "aliases": [
+          "pullman",
+          "pullman soccer"
+        ],
+        "src": [
+          67
+        ]
+      },
+      {
+        "a": "Windy City Bluez",
+        "tier": 100,
+        "aliases": [
+          "bluez"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "Chicago Red Eleven",
+        "tier": 100,
+        "aliases": [
+          "red eleven",
+          "chicago gaels",
+          "gaels",
+          "red 11"
+        ],
+        "src": [
+          69
+        ]
+      },
+      {
+        "a": "Chicago Wildcats",
+        "tier": 100,
+        "aliases": [
+          "wildcats",
+          "wildcat"
+        ],
+        "src": [
+          70
+        ],
+        "note": "Semi-pro hockey in Schaumburg in the 1970s. Not Northwestern."
+      },
+      {
+        "a": "Chicago Warriors",
+        "tier": 100,
+        "aliases": [
+          "warriors",
+          "warrior"
+        ],
+        "src": [
+          71
+        ]
+      },
+      {
+        "a": "Chicago Wings",
+        "tier": 100,
+        "aliases": [
+          "wings",
+          "wings sc",
+          "chicago wings sc"
+        ],
+        "src": [
+          74
+        ]
+      },
+      {
+        "a": "Chicago Slovak",
+        "tier": 100,
+        "aliases": [
+          "slovak",
+          "slovaks"
+        ],
+        "src": [
+          72
+        ]
+      },
+      {
+        "a": "Chicago Canadian Club",
+        "tier": 100,
+        "aliases": [
+          "canadian club"
+        ],
+        "src": [
+          72
+        ]
+      },
+      {
+        "a": "Harvey FC",
+        "tier": 100,
+        "aliases": [
+          "harvey"
+        ],
+        "src": [
+          72
+        ]
+      },
+      {
+        "a": "Chicago Blues",
+        "tier": 100,
+        "aliases": [
+          "blues",
+          "chicago blues basketball",
+          "aurora blues"
+        ],
+        "src": [
+          75,
+          76
+        ],
+        "note": "Basketball champions in 2016. An older Aurora Blues had Casey Stengel."
+      },
+      {
+        "a": "Windy City Groove",
+        "tier": 100,
+        "aliases": [
+          "groove",
+          "chicago groove"
+        ],
+        "src": [
+          75,
+          77
+        ]
+      },
+      {
+        "a": "Illinois Giants",
+        "tier": 100,
+        "aliases": [
+          "illinois giants baseball"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chicago Fairbanks",
+        "tier": 100,
+        "aliases": [
+          "fairbanks"
+        ],
+        "src": [
+          78
+        ]
+      },
+      {
+        "a": "Rogers Park",
+        "tier": 100,
+        "aliases": [
+          "rogers parks",
+          "chicago rogers park"
+        ],
+        "src": [
+          52
+        ],
+        "note": "A baseball team. It played a night game under temporary lights in 1910."
+      },
+      {
+        "a": "Gunthers",
+        "tier": 100,
+        "aliases": [
+          "chicago gunthers",
+          "gunther"
+        ],
+        "src": [
+          52
+        ]
+      },
+      {
+        "a": "Aurora Foxes",
+        "tier": 100,
+        "aliases": [
+          "foxes"
+        ],
+        "src": [
+          76
+        ]
+      },
+      {
+        "a": "Aurora Hoodoos",
+        "tier": 100,
+        "aliases": [
+          "hoodoos"
+        ],
+        "src": [
+          76
+        ]
+      },
+      {
+        "a": "Aurora Islanders",
+        "tier": 100,
+        "aliases": [
+          "islanders"
+        ],
+        "src": [
+          76
+        ]
+      },
+      {
+        "a": "Aurora Indians",
+        "tier": 100,
+        "aliases": [
+          "indians"
+        ],
+        "src": [
+          76
+        ]
+      },
+      {
+        "a": "Elgin Kittens",
+        "tier": 100,
+        "aliases": [
+          "kittens"
+        ],
+        "src": [
+          79
+        ],
+        "note": "Named for their manager, Mal Kittridge. They won the 1910 league title."
+      },
+      {
+        "a": "Elgin Watch Makers",
+        "tier": 100,
+        "aliases": [
+          "watch makers",
+          "watchmakers",
+          "elgin watchmakers"
+        ],
+        "src": [
+          79
+        ]
+      },
+      {
+        "a": "Joliet Jolly-ites",
+        "tier": 100,
+        "aliases": [
+          "jolly ites",
+          "jollyites",
+          "joliet jollyites"
+        ],
+        "src": [
+          79
+        ]
+      },
+      {
+        "a": "Chicago Mob",
+        "tier": 100,
+        "aliases": [
+          "mob",
+          "the mob",
+          "slamball mob"
+        ],
+        "src": [
+          80
+        ],
+        "note": "SlamBall, the sport with trampolines. One of its first two teams."
+      },
+      {
+        "a": "Joliet Convicts",
+        "tier": 100,
+        "aliases": [
+          "convicts",
+          "joliet convict"
+        ],
+        "src": [
+          81
+        ],
+        "note": "A minor league baseball team. They won their league in 1892."
+      },
+      {
+        "a": "Joliet Standards",
+        "tier": 100,
+        "aliases": [
+          "standards"
+        ],
+        "src": [
+          81
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicago-ohare-countries",
+    "category": "chicago",
+    "prompt": "Name a country you can fly to nonstop from O'Hare.",
+    "hint": "Seasonal or recently paused is fine. Territories count.",
+    "rule": "Any country, or territory commonly listed like one, with a scheduled nonstop passenger flight from O'Hare at some point in 2026, or announced with tickets on sale for 2027. Seasonal routes and routes paused during 2026 (India) count. The United States counts, and so do Puerto Rico and the US Virgin Islands. England and Scotland count as the United Kingdom; China is accepted for Hong Kong. Reject countries with no O'Hare nonstop since before 2026, cargo or connecting flights, Midway flights, and Romania (HiSky's 2026 route never started).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/O%27Hare_International_Airport",
+        "title": "O'Hare International Airport: airlines and destinations (Wikipedia)"
+      },
+      {
+        "url": "https://www.flychicago.com/SiteCollectionDocuments/O'Hare/ArchivedPDFs/MyFlight/INTLnonstops.pdf",
+        "title": "O'Hare nonstop international destinations, Dec. 1, 2026 (Chicago Department of Aviation)"
+      },
+      {
+        "url": "https://airlinegeeks.com/2026/10/29/united-adds-new-route-to-bermuda/",
+        "title": "United Adds New Route to Bermuda (AirlineGeeks)"
+      },
+      {
+        "url": "https://airlinegeeks.com/2026/11/12/philippine-airlines-launches-new-u-s-route/",
+        "title": "Philippine Airlines Launches New U.S. Route (AirlineGeeks)"
+      },
+      {
+        "url": "https://www.cbsnews.com/chicago/news/first-direct-flight-cairo-egypt-departs-chicago-ohare/",
+        "title": "First direct flight to Cairo departs from O'Hare (CBS Chicago)"
+      },
+      {
+        "url": "https://airlinegeeks.com/2026/05/13/air-india-temporarily-suspends-three-u-s-routes/",
+        "title": "Air India Temporarily Suspends Three U.S. Routes (AirlineGeeks)"
+      },
+      {
+        "url": "https://thebulkheadseat.com/avianca-expands-us-network-with-new-routes-and-increased-frequencies-this-summer/",
+        "title": "Avianca Expands US Network With New Routes, Summer 2026 (The Bulkhead Seat)"
+      },
+      {
+        "url": "https://www.finnair.com/us-en/flights/city-to-city/chi/hel/flights-from-Chicago-to-Helsinki",
+        "title": "Chicago to Helsinki flights (Finnair)"
+      },
+      {
+        "url": "https://www.aeroroutes.com/eng/260515-h4ns26ord",
+        "title": "HiSky Cancels Bucharest to Chicago Launch (AeroRoutes)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Mexico",
+        "tier": 10,
+        "aliases": [
+          "mex",
+          "méjico",
+          "mexcio",
+          "united mexican states",
+          "estados unidos mexicanos"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Twelve different cities on the airport's December 2026 list, Puebla and Morelia included."
+      },
+      {
+        "a": "Canada",
+        "tier": 10,
+        "aliases": [
+          "canda",
+          "cananda",
+          "cnada",
+          "o canada"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Toronto gets two of its airports on the list. Winnipeg gets one."
+      },
+      {
+        "a": "United Kingdom",
+        "tier": 10,
+        "aliases": [
+          "uk",
+          "u k",
+          "england",
+          "britain",
+          "great britain",
+          "gb",
+          "scotland",
+          "united kingdom of great britain"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Heathrow is the busiest international route here. Edinburgh is a seasonal one."
+      },
+      {
+        "a": "United States",
+        "tier": 10,
+        "aliases": [
+          "usa",
+          "us",
+          "u s a",
+          "america",
+          "united states of america",
+          "the states",
+          "the us",
+          "murica"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Nobody said international. The busiest domestic route is LaGuardia."
+      },
+      {
+        "a": "Japan",
+        "tier": 30,
+        "aliases": [
+          "jpn",
+          "japon",
+          "nippon",
+          "jappan"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Both Tokyo airports, Haneda and Narita."
+      },
+      {
+        "a": "France",
+        "tier": 30,
+        "aliases": [
+          "fr",
+          "frace",
+          "la france"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Germany",
+        "tier": 30,
+        "aliases": [
+          "deutschland",
+          "german",
+          "gemany",
+          "germnay"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Frankfurt and Munich, both on Lufthansa and United."
+      },
+      {
+        "a": "Italy",
+        "tier": 30,
+        "aliases": [
+          "italia",
+          "itlay",
+          "italian republic"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ireland",
+        "tier": 30,
+        "aliases": [
+          "republic of ireland",
+          "eire",
+          "irland",
+          "ierland"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Dublin all year, plus a seasonal flight to Shannon."
+      },
+      {
+        "a": "Spain",
+        "tier": 30,
+        "aliases": [
+          "espana",
+          "españa",
+          "spian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Poland",
+        "tier": 30,
+        "aliases": [
+          "polska",
+          "polland",
+          "pl"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "LOT flies to both Warsaw and Kraków."
+      },
+      {
+        "a": "India",
+        "tier": 30,
+        "aliases": [
+          "bharat",
+          "inda",
+          "republic of india"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Air India paused its Delhi flight in June 2026, blaming airspace closures and fuel prices."
+      },
+      {
+        "a": "United Arab Emirates",
+        "tier": 30,
+        "aliases": [
+          "uae",
+          "u a e",
+          "emirates",
+          "the emirates",
+          "dubai",
+          "abu dhabi",
+          "arab emirates",
+          "united arab emirate"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Dubai on Emirates, Abu Dhabi on Etihad."
+      },
+      {
+        "a": "South Korea",
+        "tier": 30,
+        "aliases": [
+          "korea",
+          "s korea",
+          "republic of korea",
+          "rok",
+          "south corea",
+          "skorea"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hong Kong",
+        "tier": 30,
+        "aliases": [
+          "hk",
+          "hongkong",
+          "china",
+          "hong kong china",
+          "hong kong sar",
+          "prc"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Cathay Pacific flies it. No mainland Chinese city is on the airport's list."
+      },
+      {
+        "a": "Netherlands",
+        "tier": 60,
+        "aliases": [
+          "holland",
+          "the netherlands",
+          "netherland",
+          "neatherlands",
+          "nederland",
+          "the dutch",
+          "nethrlands"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Turkey",
+        "tier": 60,
+        "aliases": [
+          "turkiye",
+          "türkiye",
+          "turky",
+          "republic of turkey",
+          "turkie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Qatar",
+        "tier": 60,
+        "aliases": [
+          "quatar",
+          "katar",
+          "qutar",
+          "state of qatar"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Switzerland",
+        "tier": 60,
+        "aliases": [
+          "swiss",
+          "swizerland",
+          "suisse",
+          "switz",
+          "schweiz",
+          "swisserland"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Greece",
+        "tier": 60,
+        "aliases": [
+          "greek",
+          "hellas",
+          "grece",
+          "hellenic republic"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Portugal",
+        "tier": 60,
+        "aliases": [
+          "portgual",
+          "portugul",
+          "portuguese republic"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brazil",
+        "tier": 60,
+        "aliases": [
+          "brasil",
+          "brazl"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "São Paulo and Bogotá are the only two South American cities on the map."
+      },
+      {
+        "a": "Jamaica",
+        "tier": 60,
+        "aliases": [
+          "jamacia",
+          "jamaca",
+          "ja"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bahamas",
+        "tier": 60,
+        "aliases": [
+          "the bahamas",
+          "bahama",
+          "bahamas islands",
+          "bahammas",
+          "nassau"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dominican Republic",
+        "tier": 60,
+        "aliases": [
+          "dr",
+          "d r",
+          "the dr",
+          "dominican",
+          "republica dominicana",
+          "domincan republic",
+          "dom rep",
+          "dominican rep"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Puerto Rico",
+        "tier": 60,
+        "aliases": [
+          "pr",
+          "p r",
+          "porto rico",
+          "puerto rica",
+          "puertorico"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Iceland",
+        "tier": 60,
+        "aliases": [
+          "icland",
+          "icelend",
+          "republic of iceland"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Israel",
+        "tier": 60,
+        "aliases": [
+          "isreal",
+          "isral",
+          "state of israel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Taiwan",
+        "tier": 60,
+        "aliases": [
+          "tawain",
+          "republic of china",
+          "roc",
+          "chinese taipei",
+          "tiawan",
+          "formosa",
+          "taipei"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Philippines",
+        "tier": 60,
+        "aliases": [
+          "the philippines",
+          "phillipines",
+          "philipines",
+          "philippine",
+          "phillippines",
+          "filipines",
+          "pilipinas",
+          "ph"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Its November 2026 debut was the first nonstop ever between the Philippines and the Midwest."
+      },
+      {
+        "a": "Egypt",
+        "tier": 60,
+        "aliases": [
+          "egpyt",
+          "eygpt",
+          "misr",
+          "arab republic of egypt"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "The first flight to Cairo left on a Sunday morning in June 2026."
+      },
+      {
+        "a": "Costa Rica",
+        "tier": 60,
+        "aliases": [
+          "costarica",
+          "costa rico",
+          "cr",
+          "coasta rica"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Denmark",
+        "tier": 60,
+        "aliases": [
+          "danmark",
+          "denmak",
+          "kingdom of denmark",
+          "dk"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Belgium",
+        "tier": 60,
+        "aliases": [
+          "belguim",
+          "belgum",
+          "belgique",
+          "belgie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Austria",
+        "tier": 85,
+        "aliases": [
+          "osterreich",
+          "österreich",
+          "austira",
+          "republic of austria"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Finland",
+        "tier": 85,
+        "aliases": [
+          "suomi",
+          "finnland",
+          "findland"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "A seasonal one. Finnair flies to Helsinki."
+      },
+      {
+        "a": "Ethiopia",
+        "tier": 85,
+        "aliases": [
+          "etheopia",
+          "ethopia",
+          "ethiopa",
+          "ethiopian"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Ethiopian Airlines flies to Addis Ababa."
+      },
+      {
+        "a": "Jordan",
+        "tier": 85,
+        "aliases": [
+          "hashemite kingdom of jordan",
+          "jordon",
+          "kingdom of jordan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Colombia",
+        "tier": 85,
+        "aliases": [
+          "columbia",
+          "colmbia",
+          "columbia country",
+          "republic of colombia"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Panama",
+        "tier": 85,
+        "aliases": [
+          "panamá",
+          "panma",
+          "republic of panama"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Guatemala",
+        "tier": 85,
+        "aliases": [
+          "guatamala",
+          "guatemela",
+          "guat",
+          "gautemala"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "El Salvador",
+        "tier": 85,
+        "aliases": [
+          "salvador",
+          "elsalvador",
+          "el savador",
+          "el salvadore"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Belize",
+        "tier": 85,
+        "aliases": [
+          "beleize",
+          "belieze",
+          "beliz",
+          "british honduras"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Serbia",
+        "tier": 85,
+        "aliases": [
+          "srbija",
+          "servia",
+          "republic of serbia"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Belgrade, on Air Serbia."
+      },
+      {
+        "a": "Aruba",
+        "tier": 85,
+        "aliases": [
+          "arruba",
+          "aruba island"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cayman Islands",
+        "tier": 85,
+        "aliases": [
+          "cayman",
+          "caymans",
+          "the caymans",
+          "grand cayman",
+          "cayman island",
+          "the cayman islands",
+          "caiman islands"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bermuda",
+        "tier": 85,
+        "aliases": [
+          "burmuda",
+          "bermudas",
+          "bermuda islands",
+          "bermudia"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Starts April 3, 2027. Saturdays only."
+      },
+      {
+        "a": "US Virgin Islands",
+        "tier": 85,
+        "aliases": [
+          "usvi",
+          "virgin islands",
+          "us virgin island",
+          "united states virgin islands",
+          "st thomas",
+          "saint thomas",
+          "st croix",
+          "american virgin islands",
+          "saint croix"
+        ],
+        "src": [
+          0
+        ],
+        "note": "St. Thomas and St. Croix each get a seasonal flight."
+      },
+      {
+        "a": "Curaçao",
+        "tier": 100,
+        "aliases": [
+          "curacao",
+          "curacoa",
+          "curaco",
+          "curacau",
+          "curasao"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "American is the only airline that goes."
+      },
+      {
+        "a": "Sint Maarten",
+        "tier": 100,
+        "aliases": [
+          "st maarten",
+          "saint maarten",
+          "st martin",
+          "saint martin",
+          "sint marten",
+          "st marten",
+          "sxm"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Turks and Caicos",
+        "tier": 100,
+        "aliases": [
+          "turks and caicos islands",
+          "turks",
+          "caicos",
+          "turks and cacos",
+          "turks caicos",
+          "tci",
+          "providenciales",
+          "turks and cocos"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The airport is Providenciales. American and United both go."
+      },
+      {
+        "a": "Saint Lucia",
+        "tier": 100,
+        "aliases": [
+          "st lucia",
+          "santa lucia",
+          "saint lucea",
+          "st lucea",
+          "st lucia island"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "United is the only airline that goes."
+      }
+    ]
   }
 ]

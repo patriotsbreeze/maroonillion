@@ -27979,5 +27979,6078 @@
         ]
       }
     ]
+  },
+  {
+    "id": "campus-in-your-dorm",
+    "category": "campus",
+    "prompt": "Name something already in your dorm room when you move in.",
+    "hint": "Furniture or fixtures, not lounge stuff. Apartments count.",
+    "rule": "Accept any furniture, fixture, appliance or part of the room that UChicago Housing lists for its rooms, that is visible in a bedroom, suite or apartment on its official 360 tour or in its Vue53 apartment photos, that the Vue53 building listing puts in its apartments, or that a cited UChicago or Chicago Maroon page puts inside a student room. One hall having it is enough. Synonyms score with the item. Reject things residents bring (sheets, hangers, mini fridge), staging in the Vue53 photos (TV, plants, art), people, room keys, and things found only in shared house or building spaces such as vending machines, pianos and pool tables.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/5/3883/files/2025/08/What-to-Bring-and-Not-Bring.pdf",
+        "title": "What Should I Bring and What's Included in My Room, UChicago Housing"
+      },
+      {
+        "url": "https://viewer.tourbuilder.com/?tour=62a8be0dd7ec2c79c38693ee",
+        "title": "UChicago Residence Halls Tour, official 360 view of every room type"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/campus-north/",
+        "title": "Campus North Residential Commons, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/woodlawn-commons/",
+        "title": "Woodlawn Residential Commons, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/snell-hitchcock/",
+        "title": "Snell-Hitchcock Hall, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/international-house/",
+        "title": "International House, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/max-palevsky/",
+        "title": "Max Palevsky Residential Commons, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/burton-judson-courts/",
+        "title": "Burton Judson Courts, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/reneee-granville-grossman/",
+        "title": "Renee Granville-Grossman Residential Commons, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/heating-and-cooling/",
+        "title": "Heating and Cooling, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/resources/",
+        "title": "Resources, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/frequently-asked-questions/",
+        "title": "Frequently Asked Questions, UChicago Housing"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/university-chicago-opens-campus-north-residential-commons",
+        "title": "University of Chicago opens Campus North, UChicago News"
+      },
+      {
+        "url": "https://chicagomaroon.com/13119/news/snell-hitchcock-hall/",
+        "title": "Snell-Hitchcock Hall, Chicago Maroon"
+      },
+      {
+        "url": "https://chicagomaroon.com/13114/news/burton-judson-courts/",
+        "title": "Burton-Judson Courts, Chicago Maroon"
+      },
+      {
+        "url": "https://housing.uchicago.edu/services/",
+        "title": "Services, UChicago Housing"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/vue53/",
+        "title": "Vue53, UChicago Housing"
+      },
+      {
+        "url": "https://www.macapartments.com/apartments/il/chicago/vue-53",
+        "title": "Vue 53 apartment amenities, Mac Properties"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Bed",
+        "tier": 10,
+        "aliases": [
+          "beds",
+          "bed frame",
+          "bedframe",
+          "twin bed",
+          "twin xl",
+          "twin xl bed",
+          "xl twin bed",
+          "twin extra long bed",
+          "single bed",
+          "headboard",
+          "full size bed",
+          "full bed",
+          "double bed",
+          "lofted bed",
+          "loft bed",
+          "footboard",
+          "bed post",
+          "bedposts",
+          "bed slats",
+          "bed springs",
+          "box spring",
+          "twin bed xl"
+        ],
+        "src": [
+          0,
+          2,
+          1,
+          16
+        ],
+        "note": "Every one is a twin extra long, except at Vue53, which gets full size beds."
+      },
+      {
+        "a": "Desk",
+        "tier": 10,
+        "aliases": [
+          "desks",
+          "study desk",
+          "work desk",
+          "writing desk",
+          "desk table",
+          "student desk"
+        ],
+        "src": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "a": "Chair",
+        "tier": 10,
+        "aliases": [
+          "chairs",
+          "desk chair",
+          "desk chairs",
+          "office chair",
+          "study chair",
+          "wooden chair",
+          "rolling chair",
+          "swivel chair",
+          "rocking chair",
+          "seat",
+          "dining chair",
+          "dining chairs",
+          "kitchen chair",
+          "spinny chair",
+          "rolly chair"
+        ],
+        "src": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "a": "Dresser",
+        "tier": 30,
+        "aliases": [
+          "dressers",
+          "drawers",
+          "drawer",
+          "chest of drawers",
+          "dresser drawers",
+          "set of drawers",
+          "clothes drawers",
+          "bureau"
+        ],
+        "src": [
+          0,
+          2,
+          1,
+          11
+        ],
+        "note": "If the bed is raised to its 36 inch maximum, this fits underneath it."
+      },
+      {
+        "a": "Closet",
+        "tier": 30,
+        "aliases": [
+          "closets",
+          "built in closet",
+          "closet door",
+          "closet space",
+          "walk in closet",
+          "clothes closet",
+          "closet doors"
+        ],
+        "src": [
+          0,
+          2,
+          6
+        ],
+        "note": "Campus North ones are built in and have no door."
+      },
+      {
+        "a": "Mattress",
+        "tier": 30,
+        "aliases": [
+          "mattresses",
+          "matress",
+          "mattres",
+          "twin xl mattress",
+          "twin mattress",
+          "plastic mattress",
+          "blue mattress"
+        ],
+        "src": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "a": "Lights",
+        "tier": 30,
+        "aliases": [
+          "light",
+          "ceiling light",
+          "ceiling lights",
+          "overhead light",
+          "overhead lighting",
+          "lighting",
+          "light fixture",
+          "light bulb",
+          "light bulbs",
+          "lightbulb",
+          "fluorescent light",
+          "big light",
+          "the big light",
+          "wall light",
+          "sconce",
+          "recessed lights",
+          "vanity light"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Window",
+        "tier": 30,
+        "aliases": [
+          "windows",
+          "a window",
+          "window pane",
+          "glass window",
+          "bay window",
+          "window frame",
+          "window lock",
+          "window latch",
+          "window crank",
+          "window handle"
+        ],
+        "src": [
+          1,
+          3,
+          14
+        ]
+      },
+      {
+        "a": "Trash can",
+        "tier": 30,
+        "aliases": [
+          "trash",
+          "trashcan",
+          "garbage can",
+          "garbage bin",
+          "garbage",
+          "trash bin",
+          "wastebasket",
+          "waste bin",
+          "waste basket",
+          "bin",
+          "rubbish bin"
+        ],
+        "src": [
+          0,
+          2,
+          6
+        ]
+      },
+      {
+        "a": "Wardrobe",
+        "tier": 60,
+        "aliases": [
+          "armoire",
+          "armoir",
+          "armoires",
+          "wardrobes",
+          "amoire",
+          "armoire with mirror",
+          "free standing wardrobe",
+          "freestanding closet"
+        ],
+        "src": [
+          0,
+          3,
+          5
+        ],
+        "note": "Woodlawn and International House use these in place of closets."
+      },
+      {
+        "a": "Shelves",
+        "tier": 30,
+        "aliases": [
+          "shelf",
+          "bookshelf",
+          "bookshelves",
+          "bookcase",
+          "book case",
+          "bookcases",
+          "book shelf",
+          "wall shelves",
+          "shelving",
+          "wall shelf",
+          "closet shelf",
+          "hutch",
+          "desk hutch",
+          "shelving unit",
+          "cubby",
+          "cubbies"
+        ],
+        "src": [
+          0,
+          2,
+          5,
+          8
+        ],
+        "note": "The 2009 dorm, Granville-Grossman, promises exactly four adjustable ones."
+      },
+      {
+        "a": "Blinds",
+        "tier": 60,
+        "aliases": [
+          "window blinds",
+          "blind",
+          "blackout blinds",
+          "shades",
+          "window shade",
+          "shade",
+          "roller shade",
+          "window covering",
+          "venetian blinds"
+        ],
+        "src": [
+          0,
+          4,
+          2
+        ],
+        "note": "Snell-Hitchcock is the one hall listed with blackout blinds."
+      },
+      {
+        "a": "Curtains",
+        "tier": 60,
+        "aliases": [
+          "curtain",
+          "drapes",
+          "drape",
+          "window curtains",
+          "drapery",
+          "window curtain"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Door",
+        "tier": 60,
+        "aliases": [
+          "doors",
+          "front door",
+          "room door",
+          "bedroom door",
+          "wooden door",
+          "door frame",
+          "doorframe",
+          "doorway",
+          "bathroom door"
+        ],
+        "src": [
+          1,
+          10
+        ]
+      },
+      {
+        "a": "Outlets",
+        "tier": 60,
+        "aliases": [
+          "outlet",
+          "power outlet",
+          "power outlets",
+          "electrical outlet",
+          "electrical outlets",
+          "wall outlet",
+          "wall outlets",
+          "plug",
+          "plugs",
+          "socket",
+          "sockets",
+          "power socket",
+          "electrical socket",
+          "electric outlet",
+          "electric outlets"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Radiator",
+        "tier": 60,
+        "aliases": [
+          "radiators",
+          "heater",
+          "heat",
+          "heating",
+          "heating unit",
+          "steam radiator",
+          "radiater",
+          "steam heat",
+          "radiator cover",
+          "radiator knob"
+        ],
+        "src": [
+          9,
+          4,
+          1
+        ],
+        "note": "Steam fed, and only at International House, Burton-Judson and Snell-Hitchcock."
+      },
+      {
+        "a": "Air conditioning",
+        "tier": 60,
+        "aliases": [
+          "ac",
+          "a/c",
+          "air conditioner",
+          "air con",
+          "aircon",
+          "ac unit",
+          "air conditioning unit",
+          "hvac",
+          "cooling",
+          "central air",
+          "window ac"
+        ],
+        "src": [
+          9,
+          2,
+          3
+        ],
+        "note": "Three halls go without: International House, Burton-Judson and Snell-Hitchcock."
+      },
+      {
+        "a": "Carpet",
+        "tier": 60,
+        "aliases": [
+          "carpets",
+          "carpeting",
+          "carpeted floor",
+          "rug",
+          "carpet floor",
+          "wall to wall carpet"
+        ],
+        "src": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "a": "Floor",
+        "tier": 60,
+        "aliases": [
+          "floors",
+          "flooring",
+          "wood floor",
+          "hardwood floor",
+          "tile floor",
+          "linoleum",
+          "linoleum floor",
+          "tiles",
+          "tile",
+          "concrete floor",
+          "vinyl floor"
+        ],
+        "src": [
+          1,
+          5
+        ],
+        "note": "International House is the hall with linoleum."
+      },
+      {
+        "a": "Walls",
+        "tier": 60,
+        "aliases": [
+          "wall",
+          "four walls",
+          "white walls",
+          "bare walls",
+          "wall paint",
+          "white wall",
+          "painted walls"
+        ],
+        "src": [
+          1,
+          10
+        ],
+        "note": "Repainting one costs a resident at least $100."
+      },
+      {
+        "a": "Ceiling",
+        "tier": 85,
+        "aliases": [
+          "ceilings",
+          "roof",
+          "concrete ceiling",
+          "the ceiling"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Mirror",
+        "tier": 60,
+        "aliases": [
+          "mirrors",
+          "wall mirror",
+          "full length mirror",
+          "door mirror",
+          "bathroom mirror",
+          "closet mirror",
+          "vanity mirror"
+        ],
+        "src": [
+          3,
+          1
+        ],
+        "note": "Woodlawn puts one on the armoire."
+      },
+      {
+        "a": "Recycling bin",
+        "tier": 60,
+        "aliases": [
+          "recycling",
+          "recycle bin",
+          "recycling can",
+          "recycling container",
+          "recycle container",
+          "blue bin",
+          "recycle"
+        ],
+        "src": [
+          2,
+          6,
+          8
+        ]
+      },
+      {
+        "a": "Smoke detector",
+        "tier": 60,
+        "aliases": [
+          "smoke alarm",
+          "smoke detectors",
+          "smoke alarms",
+          "fire detector",
+          "smoke sensor",
+          "detector"
+        ],
+        "src": [
+          1,
+          10
+        ],
+        "note": "Damage to one is billed at $90."
+      },
+      {
+        "a": "Sprinkler",
+        "tier": 85,
+        "aliases": [
+          "sprinklers",
+          "fire sprinkler",
+          "sprinkler head",
+          "sprinkler system",
+          "ceiling sprinkler"
+        ],
+        "src": [
+          1,
+          10
+        ],
+        "note": "Housing warns against hanging coat hangers on it. It can pour 55 gallons a minute."
+      },
+      {
+        "a": "Fire alarm",
+        "tier": 85,
+        "aliases": [
+          "fire alarms",
+          "fire alarm strobe",
+          "alarm",
+          "strobe light",
+          "strobe",
+          "alarm speaker",
+          "fire strobe"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Light switch",
+        "tier": 60,
+        "aliases": [
+          "light switches",
+          "lightswitch",
+          "switch",
+          "wall switch",
+          "dimmer",
+          "switches"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Lock",
+        "tier": 85,
+        "aliases": [
+          "door lock",
+          "locks",
+          "deadbolt",
+          "dead bolt",
+          "room lock",
+          "door latch",
+          "keyhole"
+        ],
+        "src": [
+          15,
+          1
+        ],
+        "note": "Every room still runs on a metal key."
+      },
+      {
+        "a": "Door handle",
+        "tier": 85,
+        "aliases": [
+          "doorknob",
+          "door knob",
+          "knob",
+          "handle",
+          "doorhandle",
+          "door handles"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Peephole",
+        "tier": 100,
+        "aliases": [
+          "peep hole",
+          "door peephole",
+          "door viewer",
+          "spyhole"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Door closer",
+        "tier": 100,
+        "aliases": [
+          "door arm",
+          "automatic door closer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Window screen",
+        "tier": 85,
+        "aliases": [
+          "window screens",
+          "screen",
+          "bug screen",
+          "screens",
+          "mesh screen",
+          "screen window",
+          "fly screen"
+        ],
+        "src": [
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "a": "Window sill",
+        "tier": 85,
+        "aliases": [
+          "windowsill",
+          "windowsills",
+          "window ledge",
+          "sill"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Window grille",
+        "tier": 100,
+        "aliases": [
+          "window grill",
+          "grille",
+          "metal grille",
+          "window grate",
+          "window bars",
+          "window guard"
+        ],
+        "src": [
+          12,
+          1
+        ],
+        "note": "Custom made for Campus North so that residents can safely open the windows all the way."
+      },
+      {
+        "a": "Thermostat",
+        "tier": 60,
+        "aliases": [
+          "thermostats",
+          "temperature control",
+          "temperature dial",
+          "temp control",
+          "thermastat",
+          "heat dial"
+        ],
+        "src": [
+          9,
+          1
+        ]
+      },
+      {
+        "a": "Air vent",
+        "tier": 85,
+        "aliases": [
+          "vent",
+          "vents",
+          "air vents",
+          "ac vent",
+          "ceiling vent",
+          "heating vent",
+          "air duct",
+          "duct",
+          "ducts"
+        ],
+        "src": [
+          9,
+          1
+        ],
+        "note": "Even Campus North, heated through its floors and ceilings, has them for humidity."
+      },
+      {
+        "a": "Pipes",
+        "tier": 100,
+        "aliases": [
+          "pipe",
+          "exposed pipes",
+          "exposed pipe",
+          "steam pipe",
+          "water pipes",
+          "plumbing"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Armchair",
+        "tier": 85,
+        "aliases": [
+          "arm chair",
+          "side chair",
+          "upholstered chair",
+          "lounge chair",
+          "comfy chair",
+          "easy chair",
+          "upholstered side chair",
+          "cushioned chair"
+        ],
+        "src": [
+          7,
+          8,
+          4
+        ],
+        "note": "Burton-Judson and Granville-Grossman both promise one per room."
+      },
+      {
+        "a": "Table",
+        "tier": 60,
+        "aliases": [
+          "tables",
+          "narrow table",
+          "dining table",
+          "kitchen table",
+          "dinner table",
+          "small table",
+          "dining room table"
+        ],
+        "src": [
+          2,
+          7,
+          1
+        ],
+        "note": "A narrow one is standard at Campus North and Burton-Judson."
+      },
+      {
+        "a": "Nightstand",
+        "tier": 60,
+        "aliases": [
+          "night stand",
+          "bedside table",
+          "night table",
+          "nightstands",
+          "bedside drawer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Bunk bed",
+        "tier": 85,
+        "aliases": [
+          "bunk beds",
+          "bunkbed",
+          "bunkbeds",
+          "bunks",
+          "bunk",
+          "top bunk",
+          "bottom bunk"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Closet rod",
+        "tier": 85,
+        "aliases": [
+          "clothes rod",
+          "hanging rod",
+          "closet bar",
+          "clothes rail",
+          "clothing rack",
+          "clothes rack",
+          "garment rack",
+          "hanger rod",
+          "closet pole"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hooks",
+        "tier": 85,
+        "aliases": [
+          "hook",
+          "wall hooks",
+          "coat hook",
+          "coat hooks",
+          "towel hook",
+          "door hook",
+          "robe hook",
+          "door hooks",
+          "towel hooks"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Curtain rod",
+        "tier": 100,
+        "aliases": [
+          "curtain rods",
+          "curtain rail",
+          "curtain pole",
+          "drapery rod"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Ceiling fan",
+        "tier": 85,
+        "aliases": [
+          "fan",
+          "ceiling fans",
+          "fans",
+          "overhead fan"
+        ],
+        "src": [
+          5,
+          1
+        ],
+        "note": "Among the traditional halls, only International House has these."
+      },
+      {
+        "a": "Fireplace",
+        "tier": 85,
+        "aliases": [
+          "fireplaces",
+          "fire place",
+          "non working fireplace",
+          "mantel",
+          "mantle",
+          "chimney",
+          "fake fireplace",
+          "hearth"
+        ],
+        "src": [
+          13,
+          14
+        ],
+        "note": "Some Snell-Hitchcock rooms have one. A 2010 Maroon guide said no fires, but great bookshelves."
+      },
+      {
+        "a": "Ethernet port",
+        "tier": 85,
+        "aliases": [
+          "ethernet",
+          "ethernet jack",
+          "internet port",
+          "data port",
+          "ethernet outlet",
+          "lan port",
+          "internet jack",
+          "network port",
+          "wired internet",
+          "phone jack"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Wi-Fi router",
+        "tier": 60,
+        "aliases": [
+          "wifi",
+          "wi fi",
+          "router",
+          "wifi router",
+          "internet",
+          "access point",
+          "wireless",
+          "wireless router",
+          "eduroam",
+          "wifi box"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The official tour shows an Aruba access point on a Snell-Hitchcock bedroom wall."
+      },
+      {
+        "a": "Cable jack",
+        "tier": 100,
+        "aliases": [
+          "cable outlet",
+          "tv jack",
+          "coax",
+          "coax outlet",
+          "coaxial outlet",
+          "coaxial cable",
+          "tv outlet",
+          "cable tv",
+          "tv port"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Corkboard",
+        "tier": 85,
+        "aliases": [
+          "cork board",
+          "bulletin board",
+          "pin board",
+          "pinboard",
+          "tack board",
+          "notice board",
+          "push pin board"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Whiteboard",
+        "tier": 85,
+        "aliases": [
+          "white board",
+          "dry erase board",
+          "whiteboards",
+          "dry erase"
+        ],
+        "src": [
+          1
+        ],
+        "note": "One hangs outside the kitchen in a Granville-Grossman apartment."
+      },
+      {
+        "a": "Breaker box",
+        "tier": 100,
+        "aliases": [
+          "circuit breaker",
+          "breaker",
+          "fuse box",
+          "electrical panel",
+          "electric panel",
+          "breaker panel",
+          "circuit box",
+          "electrical box"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Baseboard",
+        "tier": 100,
+        "aliases": [
+          "baseboards",
+          "molding",
+          "moulding",
+          "crown molding",
+          "wood trim",
+          "trim",
+          "wood molding",
+          "skirting board",
+          "chair rail",
+          "picture rail",
+          "wainscoting"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Bathroom",
+        "tier": 60,
+        "aliases": [
+          "private bathroom",
+          "bath",
+          "restroom",
+          "semi private bathroom",
+          "suite bathroom",
+          "washroom",
+          "shared bathroom",
+          "ensuite"
+        ],
+        "src": [
+          11,
+          12
+        ],
+        "note": "Standard inside the room only in apartments and Max Palevsky."
+      },
+      {
+        "a": "Toilet",
+        "tier": 60,
+        "aliases": [
+          "toilets",
+          "toilet seat",
+          "potty",
+          "commode",
+          "toilet bowl"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Shower",
+        "tier": 60,
+        "aliases": [
+          "showers",
+          "shower head",
+          "showerhead",
+          "shower stall"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Sink",
+        "tier": 60,
+        "aliases": [
+          "sinks",
+          "bathroom sink",
+          "kitchen sink",
+          "faucet",
+          "tap",
+          "wash basin",
+          "vanity",
+          "water faucet"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Shower curtain",
+        "tier": 85,
+        "aliases": [
+          "shower curtains",
+          "shower liner",
+          "shower curtain rod",
+          "shower rod"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Towel rack",
+        "tier": 85,
+        "aliases": [
+          "towel bar",
+          "towel rod",
+          "towel racks",
+          "towel rail",
+          "towel holder",
+          "grab bar",
+          "towel bars"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Toilet paper holder",
+        "tier": 100,
+        "aliases": [
+          "tp holder",
+          "toilet roll holder",
+          "toilet paper dispenser",
+          "toilet paper roll holder"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Kitchen",
+        "tier": 85,
+        "aliases": [
+          "full kitchen",
+          "private kitchen",
+          "kitchenette",
+          "apartment kitchen"
+        ],
+        "src": [
+          12,
+          1
+        ]
+      },
+      {
+        "a": "Desk drawer",
+        "tier": 85,
+        "aliases": [
+          "desk drawers",
+          "filing cabinet",
+          "file cabinet",
+          "drawer unit",
+          "rolling drawers",
+          "under desk drawers"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Fridge",
+        "tier": 60,
+        "aliases": [
+          "refrigerator",
+          "freezer",
+          "full size fridge",
+          "fridges",
+          "frige",
+          "refridgerator",
+          "full size refrigerator",
+          "fridge freezer"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Apartments come with a full size one. Everyone else can rent or bring a small one."
+      },
+      {
+        "a": "Stove",
+        "tier": 85,
+        "aliases": [
+          "stovetop",
+          "stove top",
+          "cooktop",
+          "burners",
+          "electric stove",
+          "range",
+          "burner"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Oven",
+        "tier": 85,
+        "aliases": [
+          "ovens",
+          "electric oven",
+          "kitchen oven"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Microwave",
+        "tier": 85,
+        "aliases": [
+          "microwaves",
+          "micro wave",
+          "microwave oven",
+          "built in microwave"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Stand-alone ones are banned, but a Woodlawn apartment has one over the stove."
+      },
+      {
+        "a": "Dishwasher",
+        "tier": 100,
+        "aliases": [
+          "dish washer",
+          "dishwashers"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Range hood",
+        "tier": 100,
+        "aliases": [
+          "hood",
+          "stove hood",
+          "oven hood",
+          "vent hood",
+          "kitchen hood",
+          "exhaust fan",
+          "exhaust hood"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Cabinets",
+        "tier": 85,
+        "aliases": [
+          "cabinet",
+          "kitchen cabinets",
+          "cupboard",
+          "cupboards",
+          "kitchen cabinet",
+          "bathroom cabinet",
+          "kitchen drawers",
+          "bathroom vanity cabinet",
+          "medicine cabinet"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Countertop",
+        "tier": 100,
+        "aliases": [
+          "counter",
+          "kitchen counter",
+          "counters",
+          "countertops",
+          "counter top",
+          "kitchen island",
+          "bathroom counter"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Couch",
+        "tier": 60,
+        "aliases": [
+          "sofa",
+          "couches",
+          "sofas",
+          "loveseat",
+          "love seat",
+          "settee"
+        ],
+        "src": [
+          1,
+          0
+        ],
+        "note": "You may not bring your own, but the tour shows them waiting in the apartments."
+      },
+      {
+        "a": "Coffee table",
+        "tier": 85,
+        "aliases": [
+          "coffee tables",
+          "living room table",
+          "low table",
+          "center table"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Side table",
+        "tier": 85,
+        "aliases": [
+          "end table",
+          "side tables",
+          "end tables",
+          "sofa table"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Lamp",
+        "tier": 60,
+        "aliases": [
+          "floor lamp",
+          "lamps",
+          "standing lamp",
+          "living room lamp"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The tour spots a floor lamp in a Campus North apartment."
+      },
+      {
+        "a": "Bar stool",
+        "tier": 85,
+        "aliases": [
+          "stool",
+          "stools",
+          "barstool",
+          "barstools",
+          "bar stools",
+          "counter stool",
+          "counter stools",
+          "kitchen stool"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Door hinge",
+        "tier": 100,
+        "aliases": [
+          "hinge",
+          "hinges",
+          "door hinges"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Door stop",
+        "tier": 100,
+        "aliases": [
+          "doorstop",
+          "door stopper",
+          "doorstopper",
+          "door bumper"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Drain",
+        "tier": 100,
+        "aliases": [
+          "shower drain",
+          "sink drain",
+          "drains"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Soap dish",
+        "tier": 100,
+        "aliases": [
+          "soap holder",
+          "soap tray"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Backsplash",
+        "tier": 100,
+        "aliases": [
+          "back splash",
+          "kitchen tile",
+          "subway tile"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Column",
+        "tier": 100,
+        "aliases": [
+          "pillar",
+          "concrete column",
+          "concrete pillar",
+          "columns"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "TV stand",
+        "tier": 100,
+        "aliases": [
+          "tv console",
+          "media console",
+          "tv table",
+          "entertainment center"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Washing machine",
+        "tier": 85,
+        "aliases": [
+          "washer",
+          "washers",
+          "washing machines",
+          "laundry machine",
+          "laundry machines",
+          "laundry",
+          "clothes washer",
+          "in unit laundry",
+          "washer and dryer",
+          "washer dryer"
+        ],
+        "src": [
+          16,
+          17
+        ],
+        "note": "Housing's photos of a Vue53 apartment show one in a closet, with a dryer stacked on top."
+      },
+      {
+        "a": "Dryer",
+        "tier": 85,
+        "aliases": [
+          "dryers",
+          "drier",
+          "clothes dryer",
+          "tumble dryer",
+          "drying machine",
+          "laundry dryer"
+        ],
+        "src": [
+          16,
+          17
+        ]
+      },
+      {
+        "a": "Living room",
+        "tier": 85,
+        "aliases": [
+          "livingroom",
+          "living rooms",
+          "living area",
+          "suite living room"
+        ],
+        "src": [
+          1,
+          16
+        ]
+      },
+      {
+        "a": "Garbage disposal",
+        "tier": 100,
+        "aliases": [
+          "disposal",
+          "garbage disposer",
+          "sink disposal",
+          "garburator"
+        ],
+        "src": [
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-far-away",
+    "category": "campus",
+    "prompt": "Name a UChicago place that isn't on the South Side.",
+    "hint": "Its own campuses, centers, labs and clinics. Open or closed.",
+    "rule": "Accept any physical site outside Chicago's South Side that UChicago owns, runs, co-runs, staffs or has an institutional partner share in, now or in the past: campuses, centers, offices, national labs, joint and affiliated research institutes, observatories, field stations, archaeological bases with a house or fixed headquarters, hospitals and clinics, University Extension teaching centers named in the sources, formally affiliated schools shown in the University's own photo archive, and offices of NORC at the University of Chicago. The city, state or country counts as its site. South suburbs, the South Loop and Printers Row count as outside. Reject anything on the South Side (Hyde Park, Woodlawn, Kenwood, Morgan Park, Beverly, South Shore), study abroad cities where UChicago has no site of its own, and digs with no permanent base.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://study-abroad.uchicago.edu/international-centers-campuses",
+        "title": "International Centers & Campuses, UChicago Study Abroad"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/why-booth/global-footprint",
+        "title": "Global campuses, Chicago Booth"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/media-relations-and-communications/press-releases/executive-mba-key-facts",
+        "title": "Executive MBA key facts, Chicago Booth"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/magazine/pioneering-program",
+        "title": "Pioneering program, Chicago Booth Magazine"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/why-booth/stories/global-expansion",
+        "title": "Global expansion, Chicago Booth"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/about/locations/gleacher",
+        "title": "Gleacher Center, Chicago Booth"
+      },
+      {
+        "url": "https://rejournals.com/earles-architects-designs-space-for-u-of-c-in-nbc-tower/",
+        "title": "University of Chicago space in NBC Tower, REJournals"
+      },
+      {
+        "url": "https://graham.uchicago.edu/article/a-brief-history-of-the-graham-school-president-harpers-vision/",
+        "title": "A brief history of the Graham School"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/uchicago-celebrates-opening-john-w-boyer-center-paris",
+        "title": "UChicago opens John W. Boyer Center in Paris"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/university-chicago-celebrates-opening-center-beijing",
+        "title": "UChicago opens Center in Beijing"
+      },
+      {
+        "url": "https://www.uchicago.in/about-us/",
+        "title": "About, UChicago Center in Delhi"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Institute_for_the_Study_of_Ancient_Cultures",
+        "title": "Institute for the Study of Ancient Cultures, Wikipedia"
+      },
+      {
+        "url": "https://mag.uchicago.edu/node/7145",
+        "title": "The OI at 100, University of Chicago Magazine"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chogha_Mish",
+        "title": "Chogha Mish, Wikipedia"
+      },
+      {
+        "url": "https://www.urb-bd.org/",
+        "title": "UChicago Research Bangladesh"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Marine_Biological_Laboratory",
+        "title": "Marine Biological Laboratory, Wikipedia"
+      },
+      {
+        "url": "https://www.mbl.edu/about",
+        "title": "About, Marine Biological Laboratory"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Argonne_National_Laboratory",
+        "title": "Argonne National Laboratory, Wikipedia"
+      },
+      {
+        "url": "https://www.fnal.gov/pub/about/index.html",
+        "title": "About Fermilab"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Site_A",
+        "title": "Site A, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/X-10_Graphite_Reactor",
+        "title": "X-10 Graphite Reactor, Wikipedia"
+      },
+      {
+        "url": "https://warrenwoods.bsd.uchicago.edu/about",
+        "title": "Warren Woods Ecological Field Station"
+      },
+      {
+        "url": "https://chronicle.uchicago.edu/970320/yerkes.shtml",
+        "title": "Yerkes at 100, University of Chicago Chronicle"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Yerkes_Observatory",
+        "title": "Yerkes Observatory, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+        "title": "McDonald Observatory, Wikipedia"
+      },
+      {
+        "url": "https://astrophysics.uchicago.edu/research/facilities/",
+        "title": "Facilities, UChicago Astronomy and Astrophysics"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/atop-chilean-mountain-undergraduate-students-make-cutting-edge-astronomical-observations",
+        "title": "Undergraduates observe atop a Chilean mountain, UChicago News"
+      },
+      {
+        "url": "https://voices.uchicago.edu/stoneedgeobservatory/home",
+        "title": "Stone Edge Observatory, UChicago"
+      },
+      {
+        "url": "https://voices.uchicago.edu/stoneedgeobservatory/faq",
+        "title": "Stone Edge Observatory FAQ, UChicago"
+      },
+      {
+        "url": "https://ngdc.noaa.gov/stp/solar/cosmicrays.html",
+        "title": "Cosmic rays, NOAA"
+      },
+      {
+        "url": "https://www.ngdc.noaa.gov/stp/solar/cosmic.html",
+        "title": "Cosmic ray data, NOAA"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse2.xml%7C108",
+        "title": "High Altitude Cosmic Ray Observatory, UChicago Photographic Archive"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse2.xml%7C59",
+        "title": "Clinton National Laboratory, UChicago Photographic Archive"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse2.xml%7C164",
+        "title": "Mill Road Farm, UChicago Photographic Archive"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse2.xml%7C201",
+        "title": "Rush Medical College, UChicago Photographic Archive"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse2.xml%7C208",
+        "title": "Shimer College, UChicago Photographic Archive"
+      },
+      {
+        "url": "https://exhibits.lflbhistory.org/topics/4/9/115",
+        "title": "Mill Road Farm Golf Club, History Center of Lake Forest-Lake Bluff"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shimer_College",
+        "title": "Shimer College, Wikipedia"
+      },
+      {
+        "url": "https://crimelab.uchicago.edu/contact/",
+        "title": "Contact, UChicago Crime Lab"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/crime-lab-new-york-will-help-promote-evidence-based-policies-prevent-crime-violence",
+        "title": "Crime Lab New York, UChicago News"
+      },
+      {
+        "url": "https://www.norc.org/contact.html",
+        "title": "Locations, NORC at the University of Chicago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Louis_A._Weiss_Memorial_Hospital",
+        "title": "Louis A. Weiss Memorial Hospital, Wikipedia"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/forefront/news/2002/april/weiss-memorial-hospital-to-enter-joint-venture-with-vanguard-health-systems",
+        "title": "Weiss joint venture, UChicago Medicine"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/about-us/overview-and-facts-at-a-glance",
+        "title": "UChicago Medicine at a glance"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/about-us/our-history",
+        "title": "Our history, UChicago Medicine"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/forefront/news/2024/february/crown-point-opening-soon",
+        "title": "Crown Point opening, UChicago Medicine"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/forefront/womens-health-articles/womens-health-clinic-location-northern-suburbs",
+        "title": "Women's health clinic in the northern suburbs, UChicago Medicine"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-at-ingalls-harvey",
+        "title": "UChicago Medicine Ingalls Memorial, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-orland-park",
+        "title": "UChicago Medicine Orland Park, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-river-east",
+        "title": "UChicago Medicine River East, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-south-loop",
+        "title": "UChicago Medicine South Loop, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-crown-point",
+        "title": "UChicago Medicine Crown Point, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-at-ingalls-tinley-park",
+        "title": "UChicago Medicine Tinley Park, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-at-ingalls-flossmoor",
+        "title": "UChicago Medicine Flossmoor, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-medical-group-homewood",
+        "title": "UChicago Medicine Homewood, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-adventhealth-hinsdale",
+        "title": "UChicago Medicine Hinsdale, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-hinsdale",
+        "title": "UChicago Medicine Hinsdale, outpatient location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-dearborn-station",
+        "title": "UChicago Medicine Dearborn Station, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-primary-care-at-ingalls-calumet-city",
+        "title": "UChicago Medicine Calumet City, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-adventhealth-la-grange",
+        "title": "UChicago Medicine AdventHealth La Grange, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-adventhealth-bolingbrook",
+        "title": "UChicago Medicine AdventHealth Bolingbrook, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-adventhealth-glenoaks",
+        "title": "UChicago Medicine AdventHealth GlenOaks, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-at-silver-cross-hospital-new-lenox",
+        "title": "UChicago Medicine at Silver Cross, New Lenox, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-northbrook",
+        "title": "UChicago Medicine Northbrook, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/comer/find-a-location/uchicago-medicine-comer-childrens-at-edward-hospital-naperville",
+        "title": "Comer Children's at Edward Hospital, Naperville, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/comer/find-a-location/uchicago-medicine-comer-childrens-at-st-anthony-hospital",
+        "title": "Comer Children's at Saint Anthony Hospital, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/comprehensive-cancer-center-at-saint-joseph-hospital--chicago",
+        "title": "Cancer Center at Saint Joseph Hospital, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-at-northshore-university-healthsystem-evanston",
+        "title": "UChicago Medicine Evanston, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-rehabilitation-and-sports-medicine-at-west-suburban-medical-center-river-forest",
+        "title": "UChicago Medicine River Forest, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-medical-group-south-holland",
+        "title": "UChicago Medicine South Holland, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-medical-group-lansing",
+        "title": "UChicago Medicine Lansing, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-valparaiso-cumberland",
+        "title": "UChicago Medicine Valparaiso, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-cancer-care-center-at-chesterton",
+        "title": "UChicago Medicine Chesterton, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-urology-munster",
+        "title": "UChicago Medicine Munster, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-at-methodist-hospital-merrillville",
+        "title": "UChicago Medicine at Methodist, Merrillville, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-transplant-evaluation-peoria",
+        "title": "UChicago Medicine Peoria, location page"
+      },
+      {
+        "url": "https://www.uchicagomedicine.org/find-a-location/uchicago-medicine-at-prairie-heart-institute",
+        "title": "UChicago Medicine at Prairie Heart, Springfield, location page"
+      },
+      {
+        "url": "https://civicengagement.uchicago.edu/about/federal-relations",
+        "title": "Federal Relations, UChicago Civic Engagement"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/ceremony-marks-opening-two-science-research-institutes-chicago",
+        "title": "Two science research institutes open, UChicago News"
+      },
+      {
+        "url": "https://www.nitmb.org/about/",
+        "title": "About, NITMB"
+      },
+      {
+        "url": "https://skai-institute.org/",
+        "title": "SkAI Institute"
+      },
+      {
+        "url": "https://www.igb.illinois.edu/node/4136",
+        "title": "Chan Zuckerberg Biohub Chicago launch, University of Illinois"
+      },
+      {
+        "url": "https://harris.uchicago.edu/research-impact/centers-institutes/affiliated-centers",
+        "title": "Affiliated centers, Harris School of Public Policy"
+      },
+      {
+        "url": "https://www.chapinhall.org/contact-us/",
+        "title": "Contact, Chapin Hall"
+      },
+      {
+        "url": "https://atthelakemagazine.com/wychwood/",
+        "title": "Wychwood, At the Lake Magazine"
+      },
+      {
+        "url": "https://www.soest.hawaii.edu/MET/history.pdf",
+        "title": "Meteorology department history, University of Hawaii"
+      },
+      {
+        "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oic21.pdf",
+        "title": "The Treasury of Persepolis, Oriental Institute"
+      },
+      {
+        "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oic4.pdf",
+        "title": "The Excavation of Armageddon, Oriental Institute"
+      },
+      {
+        "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oic17.pdf",
+        "title": "Iraq Excavations of the Oriental Institute"
+      },
+      {
+        "url": "https://isaw.nyu.edu/exhibitions/aesthetics/highlights/interior-of-the-iraq-expedition-house-tell-asmar",
+        "title": "Interior of the Iraq Expedition House, ISAW"
+      },
+      {
+        "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oip38.pdf",
+        "title": "Khorsabad, Part 1, Oriental Institute"
+      },
+      {
+        "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oic8.pdf",
+        "title": "Explorations in Hittite Asia Minor, 1929, Oriental Institute"
+      },
+      {
+        "url": "https://isac-assets.s3.amazonaws.com/isac-publications/isacmp2.pdf",
+        "title": "Chicago on the Nile, ISAC Museum Publications"
+      },
+      {
+        "url": "https://urbanlabs.uchicago.edu/labs/inclusiveeconomy",
+        "title": "Inclusive Economy Lab, UChicago Urban Labs"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Center in Paris",
+        "tier": 10,
+        "aliases": [
+          "paris",
+          "paris center",
+          "the paris center",
+          "uchicago paris",
+          "uchicago center in paris",
+          "john w boyer center",
+          "boyer center",
+          "john w boyer center in paris",
+          "france",
+          "cip",
+          "paris campus",
+          "booth paris",
+          "study abroad paris",
+          "uchicago in paris",
+          "paris study abroad"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "The new building is by Studio Gang and nearly triples the old one."
+      },
+      {
+        "a": "Gleacher Center",
+        "tier": 10,
+        "aliases": [
+          "gleacher",
+          "gleecher",
+          "gleacher centre",
+          "glacier center",
+          "downtown campus",
+          "downtown",
+          "booth downtown",
+          "downtown booth",
+          "gleacher building",
+          "mag mile",
+          "the loop",
+          "magnificent mile",
+          "downtown chicago",
+          "gleacher downtown",
+          "downtown gleacher"
+        ],
+        "src": [
+          5,
+          1
+        ]
+      },
+      {
+        "a": "Hong Kong campus",
+        "tier": 30,
+        "aliases": [
+          "hong kong",
+          "hk",
+          "hongkong",
+          "yuen campus",
+          "francis and rose yuen campus",
+          "yuen",
+          "booth hong kong",
+          "hong kong center",
+          "uchicago hong kong",
+          "hong kong jockey club",
+          "mount davis",
+          "hk campus",
+          "hong kong campus uchicago",
+          "booth in hong kong"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "It took over from Singapore as Booth's base in Asia."
+      },
+      {
+        "a": "Booth London campus",
+        "tier": 30,
+        "aliases": [
+          "london",
+          "booth london",
+          "london campus",
+          "rothman campus",
+          "uchicago london",
+          "london center",
+          "england",
+          "uk",
+          "united kingdom",
+          "london booth",
+          "chicago booth london"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Argonne National Laboratory",
+        "tier": 30,
+        "aliases": [
+          "argonne",
+          "argon",
+          "argonne lab",
+          "argonne national lab",
+          "argone",
+          "anl",
+          "argonne labs",
+          "lemont",
+          "argonne national",
+          "argonne natl lab"
+        ],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "Fermilab",
+        "tier": 30,
+        "aliases": [
+          "fermi",
+          "fermi lab",
+          "fermi national accelerator laboratory",
+          "fnal",
+          "national accelerator laboratory",
+          "batavia",
+          "fermilabs"
+        ],
+        "src": [
+          18
+        ],
+        "note": "Run by a partnership of UChicago and a research universities association."
+      },
+      {
+        "a": "Yerkes Observatory",
+        "tier": 30,
+        "aliases": [
+          "yerkes",
+          "yerks",
+          "yerkees",
+          "yerkies",
+          "williams bay",
+          "lake geneva",
+          "wisconsin",
+          "yerkes telescope",
+          "lake geneva observatory",
+          "yerkes in wisconsin",
+          "yerkes in lake geneva",
+          "yerkes lake geneva"
+        ],
+        "src": [
+          22,
+          23
+        ],
+        "note": "UChicago closed it in 2018 and gave it to a nonprofit in 2020."
+      },
+      {
+        "a": "Center in Beijing",
+        "tier": 30,
+        "aliases": [
+          "beijing",
+          "beijing center",
+          "uchicago beijing",
+          "bejing",
+          "peking",
+          "china",
+          "uchicago center in beijing",
+          "beijing campus"
+        ],
+        "src": [
+          0,
+          9
+        ]
+      },
+      {
+        "a": "Center in Delhi",
+        "tier": 30,
+        "aliases": [
+          "delhi",
+          "new delhi",
+          "center in new delhi",
+          "delhi center",
+          "uchicago delhi",
+          "india",
+          "uchicago center in delhi",
+          "dehli",
+          "delhi campus",
+          "university of chicago delhi"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "It sits in Connaught Place, in a building called DLF Capitol Point."
+      },
+      {
+        "a": "Marine Biological Laboratory",
+        "tier": 60,
+        "aliases": [
+          "mbl",
+          "woods hole",
+          "woods hole ma",
+          "marine bio lab",
+          "marine biology lab",
+          "marine biological lab",
+          "marine lab",
+          "massachusetts",
+          "cape cod",
+          "marine biology laboratory",
+          "mbl woods hole",
+          "woods hole marine lab"
+        ],
+        "src": [
+          16,
+          15
+        ],
+        "note": "UChicago faculty led it for its first four decades, long before the affiliation."
+      },
+      {
+        "a": "South Pole Telescope",
+        "tier": 60,
+        "aliases": [
+          "spt",
+          "south pole",
+          "antarctica",
+          "south pole station",
+          "antarctic telescope",
+          "spt 3g"
+        ],
+        "src": [
+          25
+        ],
+        "note": "Its current camera has more than 16,000 superconducting detectors."
+      },
+      {
+        "a": "Booth Singapore campus",
+        "tier": 60,
+        "aliases": [
+          "singapore",
+          "booth singapore",
+          "singapore campus",
+          "booth asia",
+          "singapore center"
+        ],
+        "src": [
+          2,
+          4
+        ],
+        "note": "Booth's Asia base from 1999 until it moved to Hong Kong in 2014."
+      },
+      {
+        "a": "Booth Barcelona campus",
+        "tier": 60,
+        "aliases": [
+          "barcelona",
+          "booth barcelona",
+          "barcelona campus",
+          "spain",
+          "barcelona center",
+          "booth spain"
+        ],
+        "src": [
+          2,
+          3,
+          4
+        ],
+        "note": "Booth's first campus abroad. It moved to London in 2005."
+      },
+      {
+        "a": "UChicago Medicine Ingalls Memorial",
+        "tier": 60,
+        "aliases": [
+          "ingalls",
+          "ingalls memorial",
+          "ingalls hospital",
+          "ingalls memorial hospital",
+          "harvey",
+          "harvey hospital",
+          "ingals",
+          "uchicago medicine harvey",
+          "ingalls harvey",
+          "ingalls in harvey"
+        ],
+        "src": [
+          47,
+          44,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Orland Park",
+        "tier": 60,
+        "aliases": [
+          "orland park",
+          "orland",
+          "orland park hospital",
+          "orland park clinic",
+          "silver cross orland park",
+          "orland park med center",
+          "orland park medical center",
+          "uchicago medicine orland"
+        ],
+        "src": [
+          48,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine River East",
+        "tier": 60,
+        "aliases": [
+          "river east",
+          "streeterville",
+          "355 e grand",
+          "river east clinic",
+          "grand avenue"
+        ],
+        "src": [
+          49
+        ]
+      },
+      {
+        "a": "UChicago Medicine South Loop",
+        "tier": 60,
+        "aliases": [
+          "south loop",
+          "south loop clinic",
+          "canal street"
+        ],
+        "src": [
+          50,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Crown Point",
+        "tier": 60,
+        "aliases": [
+          "crown point",
+          "indiana",
+          "northwest indiana",
+          "crown point indiana",
+          "nwi"
+        ],
+        "src": [
+          51,
+          45,
+          43
+        ],
+        "note": "At 130,000 square feet, it is the health system's largest offsite location."
+      },
+      {
+        "a": "Washington DC office",
+        "tier": 60,
+        "aliases": [
+          "washington",
+          "washington dc",
+          "dc",
+          "washington d c",
+          "d c",
+          "dc office",
+          "district of columbia",
+          "federal relations",
+          "office of federal relations",
+          "pennsylvania avenue"
+        ],
+        "src": [
+          77
+        ],
+        "note": "It is on Pennsylvania Avenue, in Suite 275."
+      },
+      {
+        "a": "Chicago House, Luxor",
+        "tier": 85,
+        "aliases": [
+          "chicago house",
+          "luxor",
+          "egypt",
+          "luxor egypt",
+          "luxor house",
+          "epigraphic survey",
+          "oriental institute egypt",
+          "chicago house luxor",
+          "isac luxor",
+          "luxor chicago house",
+          "chicago house in egypt",
+          "chicago house egypt"
+        ],
+        "src": [
+          11,
+          12
+        ],
+        "note": "Epigraphers here have been copying temple walls since 1924."
+      },
+      {
+        "a": "McDonald Observatory",
+        "tier": 85,
+        "aliases": [
+          "mcdonald",
+          "mcdonalds observatory",
+          "macdonald observatory",
+          "texas",
+          "fort davis",
+          "mcdonald observatory texas"
+        ],
+        "src": [
+          24,
+          22
+        ],
+        "note": "Yerkes staff built it and ran it for Texas until 1962."
+      },
+      {
+        "a": "Magellan Telescopes, Las Campanas",
+        "tier": 85,
+        "aliases": [
+          "magellan",
+          "magellan telescope",
+          "magellan telescopes",
+          "las campanas",
+          "las campanas observatory",
+          "chile",
+          "telescope in chile"
+        ],
+        "src": [
+          25,
+          26
+        ],
+        "note": "Undergrads in a field course have spent spring break observing here."
+      },
+      {
+        "a": "Giant Magellan Telescope",
+        "tier": 85,
+        "aliases": [
+          "gmt",
+          "giant magellan",
+          "giant telescope"
+        ],
+        "src": [
+          25
+        ],
+        "note": "UChicago is a founding partner. It is still under construction in the Andes."
+      },
+      {
+        "a": "Warren Woods Ecological Field Station",
+        "tier": 85,
+        "aliases": [
+          "warren woods",
+          "warren woods field station",
+          "michigan",
+          "three oaks",
+          "ecology field station",
+          "field station",
+          "warren wood"
+        ],
+        "src": [
+          21
+        ],
+        "note": "It has 42 acres, three cabins and a freezer kept at 80 below."
+      },
+      {
+        "a": "NBC Tower",
+        "tier": 85,
+        "aliases": [
+          "nbc",
+          "nbc building",
+          "graham school downtown",
+          "graham school",
+          "nbc tower classrooms"
+        ],
+        "src": [
+          6
+        ],
+        "note": "The Graham School added 18,452 square feet on the 28th floor."
+      },
+      {
+        "a": "Crime Lab, LaSalle Street",
+        "tier": 85,
+        "aliases": [
+          "crime lab",
+          "uchicago crime lab",
+          "crime lab downtown",
+          "education lab",
+          "190 south lasalle",
+          "190 s lasalle",
+          "lasalle street",
+          "urban labs",
+          "uchicago urban labs"
+        ],
+        "src": [
+          38
+        ]
+      },
+      {
+        "a": "Inclusive Economy Lab",
+        "tier": 85,
+        "aliases": [
+          "inclusive economy",
+          "uchicago inclusive economy lab",
+          "poverty lab",
+          "uchicago poverty lab",
+          "111 w washington",
+          "111 west washington"
+        ],
+        "src": [
+          93
+        ]
+      },
+      {
+        "a": "Crime Lab New York",
+        "tier": 85,
+        "aliases": [
+          "new york",
+          "nyc",
+          "crime lab nyc",
+          "new york crime lab",
+          "new york city",
+          "new york office"
+        ],
+        "src": [
+          39
+        ],
+        "note": "It opened in 2014 in an office shared with a mayoral agency."
+      },
+      {
+        "a": "Clinton Laboratories, Oak Ridge",
+        "tier": 85,
+        "aliases": [
+          "oak ridge",
+          "clinton labs",
+          "clinton laboratory",
+          "clinton national laboratory",
+          "oak ridge national lab",
+          "oak ridge national laboratory",
+          "tennessee",
+          "x 10",
+          "x 10 graphite reactor",
+          "ornl"
+        ],
+        "src": [
+          20,
+          32
+        ],
+        "note": "UChicago ran a reactor site in Tennessee, 500 miles from the main campus."
+      },
+      {
+        "a": "Site A",
+        "tier": 85,
+        "aliases": [
+          "red gate woods",
+          "argonne forest",
+          "palos",
+          "palos park",
+          "palos hills",
+          "site a reactor",
+          "chicago pile 2",
+          "cp 2",
+          "cp2",
+          "red gate",
+          "site a red gate woods"
+        ],
+        "src": [
+          19
+        ],
+        "note": "The first reactor was rebuilt here, in a forest preserve."
+      },
+      {
+        "a": "Rush Medical College",
+        "tier": 85,
+        "aliases": [
+          "rush",
+          "rush medical",
+          "rush medical school",
+          "rush hospital",
+          "rush university"
+        ],
+        "src": [
+          34
+        ]
+      },
+      {
+        "a": "Weiss Memorial Hospital",
+        "tier": 85,
+        "aliases": [
+          "weiss",
+          "weiss hospital",
+          "louis a weiss",
+          "louis a weiss memorial hospital",
+          "uptown hospital",
+          "uptown"
+        ],
+        "src": [
+          41,
+          42
+        ],
+        "note": "Part of the UChicago hospital system until the early 2000s, on the site of an old beach."
+      },
+      {
+        "a": "NORC downtown office",
+        "tier": 85,
+        "aliases": [
+          "norc",
+          "norc downtown",
+          "national opinion research center",
+          "norc at the university of chicago",
+          "norc chicago",
+          "300 e randolph"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "UChicago Medicine Tinley Park",
+        "tier": 85,
+        "aliases": [
+          "tinley park",
+          "tinley",
+          "ingalls tinley park"
+        ],
+        "src": [
+          52,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Flossmoor",
+        "tier": 85,
+        "aliases": [
+          "flossmoor",
+          "flossmore",
+          "ingalls flossmoor"
+        ],
+        "src": [
+          53,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Homewood",
+        "tier": 85,
+        "aliases": [
+          "homewood",
+          "homewood clinic"
+        ],
+        "src": [
+          54
+        ]
+      },
+      {
+        "a": "UChicago Medicine Hinsdale",
+        "tier": 85,
+        "aliases": [
+          "hinsdale",
+          "adventhealth hinsdale",
+          "hinsdale hospital",
+          "adventhealth",
+          "advent health",
+          "advent",
+          "salt creek"
+        ],
+        "src": [
+          55,
+          56
+        ]
+      },
+      {
+        "a": "UChicago Medicine Dearborn Station",
+        "tier": 85,
+        "aliases": [
+          "dearborn station",
+          "printers row",
+          "dearborn",
+          "polk street",
+          "dearborn station clinic"
+        ],
+        "src": [
+          57,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Calumet City",
+        "tier": 85,
+        "aliases": [
+          "calumet city",
+          "cal city",
+          "ingalls calumet city",
+          "calumet"
+        ],
+        "src": [
+          58,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine AdventHealth La Grange",
+        "tier": 85,
+        "aliases": [
+          "la grange",
+          "lagrange",
+          "adventhealth la grange",
+          "la grange hospital"
+        ],
+        "src": [
+          59
+        ]
+      },
+      {
+        "a": "UChicago Medicine AdventHealth Bolingbrook",
+        "tier": 85,
+        "aliases": [
+          "bolingbrook",
+          "adventhealth bolingbrook",
+          "bolingbrook hospital",
+          "bolling brook"
+        ],
+        "src": [
+          60
+        ]
+      },
+      {
+        "a": "UChicago Medicine at Silver Cross, New Lenox",
+        "tier": 85,
+        "aliases": [
+          "silver cross",
+          "new lenox",
+          "silver cross hospital",
+          "new lennox",
+          "silver cross cancer center"
+        ],
+        "src": [
+          62,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Northbrook",
+        "tier": 85,
+        "aliases": [
+          "northbrook",
+          "north brook",
+          "northbrook clinic",
+          "northern suburbs clinic",
+          "northern suburbs",
+          "north suburbs",
+          "north shore"
+        ],
+        "src": [
+          63,
+          46
+        ]
+      },
+      {
+        "a": "Comer Children's at Edward Hospital, Naperville",
+        "tier": 85,
+        "aliases": [
+          "naperville",
+          "edward hospital",
+          "comer naperville",
+          "comer children s naperville"
+        ],
+        "src": [
+          64,
+          43
+        ]
+      },
+      {
+        "a": "NITMB and SkAI, John Hancock Center",
+        "tier": 85,
+        "aliases": [
+          "nitmb",
+          "skai",
+          "skai institute",
+          "hancock",
+          "john hancock",
+          "john hancock center",
+          "hancock center",
+          "hancock building",
+          "john hancock building",
+          "hancock tower",
+          "875 n michigan",
+          "875 north michigan",
+          "national institute for theory and mathematics in biology",
+          "ai institute for the sky"
+        ],
+        "src": [
+          78,
+          79,
+          80
+        ],
+        "note": "Two research institutes, one for math in biology and one for AI in astronomy."
+      },
+      {
+        "a": "CZ Biohub Chicago",
+        "tier": 85,
+        "aliases": [
+          "biohub",
+          "cz biohub",
+          "chan zuckerberg biohub",
+          "zuckerberg biohub",
+          "chan zuckerberg",
+          "fulton market",
+          "west loop"
+        ],
+        "src": [
+          81
+        ]
+      },
+      {
+        "a": "Chapin Hall",
+        "tier": 85,
+        "aliases": [
+          "chapin",
+          "chapin hall center for children",
+          "200 w madison"
+        ],
+        "src": [
+          82,
+          83
+        ]
+      },
+      {
+        "a": "NORC Washington office",
+        "tier": 100,
+        "aliases": [
+          "norc dc",
+          "norc washington"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "NORC Atlanta office",
+        "tier": 100,
+        "aliases": [
+          "atlanta",
+          "norc atlanta",
+          "georgia"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "NORC Cambridge office",
+        "tier": 100,
+        "aliases": [
+          "cambridge",
+          "norc cambridge",
+          "boston",
+          "norc boston",
+          "cambridge massachusetts"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "NORC Albuquerque office",
+        "tier": 100,
+        "aliases": [
+          "albuquerque",
+          "norc albuquerque",
+          "albequerque",
+          "alburquerque"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "NORC Sacramento office",
+        "tier": 100,
+        "aliases": [
+          "sacramento",
+          "norc sacramento"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "NORC Guam office",
+        "tier": 100,
+        "aliases": [
+          "guam",
+          "norc guam",
+          "barrigada"
+        ],
+        "src": [
+          40
+        ],
+        "note": "NORC lists it as room 241 of Tiyan Building B."
+      },
+      {
+        "a": "NORC Palau office",
+        "tier": 100,
+        "aliases": [
+          "palau",
+          "norc palau",
+          "koror"
+        ],
+        "src": [
+          40
+        ],
+        "note": "The address is 1802 Main Street, Koror."
+      },
+      {
+        "a": "Apache Point Observatory",
+        "tier": 100,
+        "aliases": [
+          "apache point",
+          "apo",
+          "apache",
+          "arc telescope",
+          "sloan telescope",
+          "sdss",
+          "sloan digital sky survey"
+        ],
+        "src": [
+          22
+        ],
+        "note": "In 1997 Chicago was one of five academic partners running it."
+      },
+      {
+        "a": "Gemini North",
+        "tier": 100,
+        "aliases": [
+          "gemini",
+          "gemini observatory",
+          "gemini telescope",
+          "maroon x",
+          "maroonx"
+        ],
+        "src": [
+          25
+        ],
+        "note": "UChicago built and runs its planet hunting instrument, called MAROON-X."
+      },
+      {
+        "a": "Pierre Auger Observatory",
+        "tier": 100,
+        "aliases": [
+          "auger",
+          "auger observatory",
+          "pierre auger",
+          "argentina"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Stone Edge Observatory",
+        "tier": 100,
+        "aliases": [
+          "stone edge",
+          "sonoma",
+          "seo",
+          "california",
+          "stone edge telescope"
+        ],
+        "src": [
+          27,
+          28
+        ]
+      },
+      {
+        "a": "High Altitude Cosmic Ray Observatory",
+        "tier": 100,
+        "aliases": [
+          "cosmic ray observatory",
+          "cosmic ray lab",
+          "cosmic ray laboratory",
+          "high altitude cosmic ray lab",
+          "new mexico",
+          "sacramento peak",
+          "sunspot"
+        ],
+        "src": [
+          31
+        ],
+        "note": "The University's photo archive has exactly one picture of it."
+      },
+      {
+        "a": "Climax cosmic ray station",
+        "tier": 100,
+        "aliases": [
+          "climax",
+          "colorado",
+          "climax colorado",
+          "climax neutron monitor",
+          "neutron monitor"
+        ],
+        "src": [
+          29,
+          30
+        ],
+        "note": "A UChicago neutron monitor in Climax, Colorado."
+      },
+      {
+        "a": "Haleakala cosmic ray station",
+        "tier": 100,
+        "aliases": [
+          "haleakala",
+          "hawaii",
+          "maui",
+          "haleakala neutron monitor"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Huancayo cosmic ray station",
+        "tier": 100,
+        "aliases": [
+          "huancayo",
+          "peru",
+          "huancayo neutron monitor"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Nippur expedition compound",
+        "tier": 100,
+        "aliases": [
+          "nippur",
+          "iraq",
+          "nippur dig house",
+          "nippur expedition house"
+        ],
+        "src": [
+          12
+        ],
+        "note": "The compound was restored so that digging could start up again."
+      },
+      {
+        "a": "Chogha Mish dig house",
+        "tier": 100,
+        "aliases": [
+          "chogha mish",
+          "choga mish",
+          "qaleh khalil"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "UChicago Research Bangladesh",
+        "tier": 100,
+        "aliases": [
+          "bangladesh",
+          "dhaka",
+          "urb",
+          "dacca",
+          "uttara"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Shimer College",
+        "tier": 100,
+        "aliases": [
+          "shimer",
+          "frances shimer academy",
+          "mount carroll",
+          "shimer academy",
+          "mt carroll"
+        ],
+        "src": [
+          35,
+          37
+        ],
+        "note": "Once called the Frances Shimer Academy of the University of Chicago."
+      },
+      {
+        "a": "Mill Road Farm",
+        "tier": 100,
+        "aliases": [
+          "mill road",
+          "lasker estate",
+          "lasker farm",
+          "lake forest",
+          "mill road farm golf club",
+          "golf course"
+        ],
+        "src": [
+          33,
+          36
+        ],
+        "note": "A Lake Forest estate with a golf course, which UChicago tried to run in 1940."
+      },
+      {
+        "a": "Fine Arts Building",
+        "tier": 100,
+        "aliases": [
+          "fine arts",
+          "fine arts building downtown",
+          "michigan avenue"
+        ],
+        "src": [
+          7
+        ],
+        "note": "The first downtown classes met here in 1898. Many of the students were teachers."
+      },
+      {
+        "a": "Hull House extension center",
+        "tier": 100,
+        "aliases": [
+          "hull house",
+          "jane addams hull house",
+          "hull house museum"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Scoville Institute, Oak Park",
+        "tier": 100,
+        "aliases": [
+          "scoville institute",
+          "oak park",
+          "scoville"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "UChicago Medicine AdventHealth GlenOaks",
+        "tier": 100,
+        "aliases": [
+          "glenoaks",
+          "glen oaks",
+          "glendale heights",
+          "adventhealth glenoaks",
+          "glen oaks hospital"
+        ],
+        "src": [
+          61
+        ]
+      },
+      {
+        "a": "UChicago Medicine Glenview",
+        "tier": 100,
+        "aliases": [
+          "glenview",
+          "glen view",
+          "glenview clinic"
+        ],
+        "src": [
+          46
+        ],
+        "note": "A temporary stop before the clinic moved to Northbrook."
+      },
+      {
+        "a": "Comer Children's at Saint Anthony Hospital",
+        "tier": 100,
+        "aliases": [
+          "saint anthony",
+          "st anthony",
+          "st anthony hospital",
+          "saint anthony hospital",
+          "little village"
+        ],
+        "src": [
+          65
+        ]
+      },
+      {
+        "a": "Cancer Center at Saint Joseph Hospital",
+        "tier": 100,
+        "aliases": [
+          "saint joseph",
+          "st joseph",
+          "st joseph hospital",
+          "saint joseph hospital",
+          "lakeview"
+        ],
+        "src": [
+          66
+        ]
+      },
+      {
+        "a": "UChicago Medicine Evanston",
+        "tier": 100,
+        "aliases": [
+          "evanston",
+          "northshore evanston",
+          "evanston hospital",
+          "northshore"
+        ],
+        "src": [
+          67
+        ]
+      },
+      {
+        "a": "UChicago Medicine River Forest",
+        "tier": 100,
+        "aliases": [
+          "river forest",
+          "west suburban",
+          "west suburban medical center"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "UChicago Medicine South Holland",
+        "tier": 100,
+        "aliases": [
+          "south holland",
+          "s holland",
+          "south holland clinic"
+        ],
+        "src": [
+          69,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Lansing",
+        "tier": 100,
+        "aliases": [
+          "lansing",
+          "lansing illinois",
+          "lansing clinic"
+        ],
+        "src": [
+          70
+        ]
+      },
+      {
+        "a": "UChicago Medicine Valparaiso",
+        "tier": 100,
+        "aliases": [
+          "valparaiso",
+          "valpo",
+          "valparaiso indiana",
+          "valporaiso"
+        ],
+        "src": [
+          71,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Chesterton",
+        "tier": 100,
+        "aliases": [
+          "chesterton",
+          "chesterton indiana"
+        ],
+        "src": [
+          72,
+          43
+        ]
+      },
+      {
+        "a": "UChicago Medicine Munster",
+        "tier": 100,
+        "aliases": [
+          "munster",
+          "munster indiana",
+          "muenster"
+        ],
+        "src": [
+          73
+        ]
+      },
+      {
+        "a": "UChicago Medicine at Methodist, Merrillville",
+        "tier": 100,
+        "aliases": [
+          "merrillville",
+          "methodist hospital",
+          "merrillville indiana",
+          "merillville",
+          "methodist"
+        ],
+        "src": [
+          74
+        ]
+      },
+      {
+        "a": "UChicago Medicine Peoria",
+        "tier": 100,
+        "aliases": [
+          "peoria",
+          "peoria illinois",
+          "peoria transplant clinic"
+        ],
+        "src": [
+          75
+        ],
+        "note": "Transplant evaluations, for people who would rather not drive to Chicago."
+      },
+      {
+        "a": "UChicago Medicine at Prairie Heart, Springfield",
+        "tier": 100,
+        "aliases": [
+          "springfield",
+          "prairie heart",
+          "prairie heart institute",
+          "springfield illinois"
+        ],
+        "src": [
+          76
+        ]
+      },
+      {
+        "a": "Riverside Medical Center, Kankakee",
+        "tier": 100,
+        "aliases": [
+          "kankakee",
+          "riverside",
+          "riverside medical center",
+          "riverside kankakee"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "NORC Silicon Valley office",
+        "tier": 100,
+        "aliases": [
+          "silicon valley",
+          "sunnyvale",
+          "norc sunnyvale",
+          "norc silicon valley",
+          "bay area"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "NORC Wichita office",
+        "tier": 100,
+        "aliases": [
+          "wichita",
+          "kansas",
+          "norc wichita"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Argonne West, Idaho",
+        "tier": 100,
+        "aliases": [
+          "argonne west",
+          "idaho",
+          "anl west",
+          "idaho falls",
+          "argonne idaho"
+        ],
+        "src": [
+          17
+        ],
+        "note": "It merged into Idaho National Laboratory in 2005."
+      },
+      {
+        "a": "Wychwood",
+        "tier": 100,
+        "aliases": [
+          "wychwood estate",
+          "hutchinson estate",
+          "wichwood",
+          "witchwood"
+        ],
+        "src": [
+          84
+        ],
+        "note": "A Lake Geneva estate given to UChicago, where botanists bred chrysanthemums and lilies."
+      },
+      {
+        "a": "Institute of Tropical Meteorology, Puerto Rico",
+        "tier": 100,
+        "aliases": [
+          "puerto rico",
+          "san juan",
+          "rio piedras",
+          "tropical meteorology",
+          "institute of tropical meteorology"
+        ],
+        "src": [
+          85
+        ]
+      },
+      {
+        "a": "Persepolis expedition quarters",
+        "tier": 100,
+        "aliases": [
+          "persepolis",
+          "harem of xerxes",
+          "shiraz",
+          "iran"
+        ],
+        "src": [
+          86
+        ],
+        "note": "The dig team restored a big part of the Harem of Xerxes to use as its quarters."
+      },
+      {
+        "a": "Megiddo expedition house",
+        "tier": 100,
+        "aliases": [
+          "megiddo",
+          "tel megiddo",
+          "armageddon",
+          "israel",
+          "palestine"
+        ],
+        "src": [
+          87
+        ]
+      },
+      {
+        "a": "Iraq Expedition House, Tell Asmar",
+        "tier": 100,
+        "aliases": [
+          "tell asmar",
+          "tel asmar",
+          "eshnunna",
+          "iraq expedition house"
+        ],
+        "src": [
+          88,
+          89
+        ]
+      },
+      {
+        "a": "Khorsabad expedition house",
+        "tier": 100,
+        "aliases": [
+          "khorsabad",
+          "khorsabad dig house",
+          "dur sharrukin"
+        ],
+        "src": [
+          90
+        ],
+        "note": "The team rented part of the local agha's house and fixed it up."
+      },
+      {
+        "a": "Alishar expedition headquarters",
+        "tier": 100,
+        "aliases": [
+          "alishar",
+          "alishar huyuk",
+          "turkey",
+          "anatolia"
+        ],
+        "src": [
+          91
+        ]
+      },
+      {
+        "a": "Memphis House, Egypt",
+        "tier": 100,
+        "aliases": [
+          "memphis",
+          "memphis house",
+          "saqqara",
+          "sakkara",
+          "sakkarah"
+        ],
+        "src": [
+          92
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-divvy",
+    "category": "campus",
+    "prompt": "Name a Divvy station near campus, past or present.",
+    "hint": "Cross streets. 51st to 63rd, King Drive to the lake.",
+    "rule": "Accept any Divvy station or Divvy public rack, current or removed, from 51st Street (Hyde Park Blvd) south to 63rd Street (Hayes Drive) and from King Drive east to the lake, both edges included. Same corner counts once. Reject stations on 47th, 49th, 64th or farther out, stations west of King Drive, and corners that never had a station.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://gbfs.divvybikes.com/gbfs/en/station_information.json",
+        "title": "Divvy live station feed"
+      },
+      {
+        "url": "https://divvy-tripdata.s3.amazonaws.com/202610-divvy-tripdata.zip",
+        "title": "Divvy trip data, 2026-10"
+      },
+      {
+        "url": "https://divvy-tripdata.s3.amazonaws.com/202604-divvy-tripdata.zip",
+        "title": "Divvy trip data, 2026-04"
+      },
+      {
+        "url": "https://divvy-tripdata.s3.amazonaws.com/202210-divvy-tripdata.zip",
+        "title": "Divvy trip data, 2022-10"
+      },
+      {
+        "url": "https://divvy-tripdata.s3.amazonaws.com/202207-divvy-tripdata.zip",
+        "title": "Divvy trip data, 2022-07"
+      },
+      {
+        "url": "https://chicagomaroon.com/?p=21141",
+        "title": "Divvy data: Hyde Park users stay in neighborhood, Chicago Maroon"
+      },
+      {
+        "url": "https://chicagomaroon.com/?p=17671",
+        "title": "Divvy arrives in Hyde Park, Chicago Maroon"
+      },
+      {
+        "url": "https://divvy-tripdata.s3.amazonaws.com/202607-divvy-tripdata.zip",
+        "title": "Divvy trip data, 2026-07"
+      },
+      {
+        "url": "https://divvy-tripdata.s3.amazonaws.com/202606-divvy-tripdata.zip",
+        "title": "Divvy trip data, 2026-06"
+      }
+    ],
+    "answers": [
+      {
+        "a": "University Ave & 57th St",
+        "tier": 10,
+        "aliases": [
+          "university and 57th",
+          "57th and university",
+          "university 57th",
+          "57th university",
+          "university and 57",
+          "57 and university",
+          "university 57",
+          "57 university",
+          "the reg",
+          "reg",
+          "regenstein",
+          "regenstein library",
+          "uni and 57th",
+          "57th and uni",
+          "university 57th st",
+          "university and 57th st",
+          "57th st and university",
+          "university and 57th street",
+          "57th street and university",
+          "university ave and 57th",
+          "57th and university ave",
+          "university ave 57th",
+          "57th university ave",
+          "university ave and 57th st",
+          "57th st and university ave",
+          "university ave and 57th street",
+          "57th street and university ave",
+          "uni 57th",
+          "57th uni",
+          "uni and 57",
+          "57 and uni",
+          "uni 57",
+          "57 uni",
+          "uni and 57th st",
+          "57th st and uni",
+          "uni and 57th street",
+          "57th street and uni",
+          "univ and 57th",
+          "57th and univ",
+          "univ 57th",
+          "57th univ",
+          "univ and 57",
+          "57 and univ",
+          "univ 57",
+          "57 univ",
+          "univ and 57th st",
+          "57th st and univ",
+          "univ and 57th street",
+          "57th street and univ",
+          "university avenue and 57th street",
+          "57th street and university avenue",
+          "university avenue and 57th"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "In October 2026 it started 4,520 rides. In all of Chicago, only Navy Pier had more."
+      },
+      {
+        "a": "Ellis Ave & 55th St",
+        "tier": 10,
+        "aliases": [
+          "ellis and 55th",
+          "55th and ellis",
+          "ellis 55th",
+          "55th ellis",
+          "ellis and 55",
+          "55 and ellis",
+          "ellis 55",
+          "55 ellis",
+          "ratner",
+          "ratner gym",
+          "outside ratner",
+          "ellis 55th st",
+          "ellis and 55th st",
+          "55th st and ellis",
+          "ellis and 55th street",
+          "55th street and ellis",
+          "ellis ave and 55th",
+          "55th and ellis ave",
+          "ellis ave 55th",
+          "55th ellis ave",
+          "ellis ave and 55th st",
+          "55th st and ellis ave",
+          "ellis ave and 55th street",
+          "55th street and ellis ave",
+          "ellis avenue and 55th street",
+          "55th street and ellis avenue",
+          "ellis avenue and 55th"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Fifth busiest station in the whole city in October 2026."
+      },
+      {
+        "a": "Ellis Ave & 60th St",
+        "tier": 10,
+        "aliases": [
+          "ellis and 60th",
+          "60th and ellis",
+          "ellis 60th",
+          "60th ellis",
+          "ellis and 60",
+          "60 and ellis",
+          "ellis 60",
+          "60 ellis",
+          "elis and 60th",
+          "ellis 60th st",
+          "ellis and 60th st",
+          "60th st and ellis",
+          "ellis and 60th street",
+          "60th street and ellis",
+          "ellis ave and 60th",
+          "60th and ellis ave",
+          "ellis ave 60th",
+          "60th ellis ave",
+          "ellis ave and 60th st",
+          "60th st and ellis ave",
+          "ellis ave and 60th street",
+          "60th street and ellis ave",
+          "ellis avenue and 60th street",
+          "60th street and ellis avenue",
+          "ellis avenue and 60th",
+          "burton judson",
+          "burton judson courts",
+          "bj"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Third busiest in Chicago in October 2026, ahead of everything in the Loop."
+      },
+      {
+        "a": "Ellis Ave & 58th St",
+        "tier": 30,
+        "aliases": [
+          "ellis and 58th",
+          "58th and ellis",
+          "ellis 58th",
+          "58th ellis",
+          "ellis and 58",
+          "58 and ellis",
+          "ellis 58",
+          "58 ellis",
+          "bookstore",
+          "campus bookstore",
+          "the bookstore",
+          "ellis 58th st",
+          "ellis and 58th st",
+          "58th st and ellis",
+          "ellis and 58th street",
+          "58th street and ellis",
+          "ellis ave and 58th",
+          "58th and ellis ave",
+          "ellis ave 58th",
+          "58th ellis ave",
+          "ellis ave and 58th st",
+          "58th st and ellis ave",
+          "ellis ave and 58th street",
+          "58th street and ellis ave",
+          "ellis avenue and 58th street",
+          "58th street and ellis avenue",
+          "ellis avenue and 58th"
+        ],
+        "src": [
+          0,
+          5,
+          6
+        ],
+        "note": "One of the first five in Hyde Park, back when a day pass cost $7."
+      },
+      {
+        "a": "Woodlawn Ave & 55th St",
+        "tier": 30,
+        "aliases": [
+          "woodlawn and 55th",
+          "55th and woodlawn",
+          "woodlawn 55th",
+          "55th woodlawn",
+          "woodlawn and 55",
+          "55 and woodlawn",
+          "woodlawn 55",
+          "55 woodlawn",
+          "woodlawn 55th st",
+          "woodlawn and 55th st",
+          "55th st and woodlawn",
+          "woodlawn and 55th street",
+          "55th street and woodlawn",
+          "woodlawn ave and 55th",
+          "55th and woodlawn ave",
+          "woodlawn ave 55th",
+          "55th woodlawn ave",
+          "woodlawn ave and 55th st",
+          "55th st and woodlawn ave",
+          "woodlawn ave and 55th street",
+          "55th street and woodlawn ave",
+          "woodlawn avenue and 55th street",
+          "55th street and woodlawn avenue",
+          "woodlawn avenue and 55th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Woodlawn Ave & 58th St",
+        "tier": 30,
+        "aliases": [
+          "woodlawn and 58th",
+          "58th and woodlawn",
+          "woodlawn 58th",
+          "58th woodlawn",
+          "woodlawn and 58",
+          "58 and woodlawn",
+          "woodlawn 58",
+          "58 woodlawn",
+          "booth",
+          "harper center",
+          "woodlawn 58th st",
+          "woodlawn and 58th st",
+          "58th st and woodlawn",
+          "woodlawn and 58th street",
+          "58th street and woodlawn",
+          "woodlawn ave and 58th",
+          "58th and woodlawn ave",
+          "woodlawn ave 58th",
+          "58th woodlawn ave",
+          "woodlawn ave and 58th st",
+          "58th st and woodlawn ave",
+          "woodlawn ave and 58th street",
+          "58th street and woodlawn ave",
+          "woodlawn avenue and 58th street",
+          "58th street and woodlawn avenue",
+          "woodlawn avenue and 58th"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kimbark Ave & 53rd St",
+        "tier": 30,
+        "aliases": [
+          "kimbark and 53rd",
+          "53rd and kimbark",
+          "kimbark 53rd",
+          "53rd kimbark",
+          "kimbark and 53",
+          "53 and kimbark",
+          "kimbark 53",
+          "53 kimbark",
+          "kimbark plaza",
+          "kimbark 53rd st",
+          "kimbark and 53rd st",
+          "53rd st and kimbark",
+          "kimbark and 53rd street",
+          "53rd street and kimbark",
+          "kimbark ave and 53rd",
+          "53rd and kimbark ave",
+          "kimbark ave 53rd",
+          "53rd kimbark ave",
+          "kimbark ave and 53rd st",
+          "53rd st and kimbark ave",
+          "kimbark ave and 53rd street",
+          "53rd street and kimbark ave",
+          "kimbark avenue and 53rd street",
+          "53rd street and kimbark avenue",
+          "kimbark avenue and 53rd"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "One of the original Hyde Park stations, by Kimbark Plaza."
+      },
+      {
+        "a": "University Ave & 59th St",
+        "tier": 30,
+        "aliases": [
+          "university and 59th",
+          "59th and university",
+          "university 59th",
+          "59th university",
+          "university and 59",
+          "59 and university",
+          "university 59",
+          "59 university",
+          "uni and 59th",
+          "harper library",
+          "university 59th st",
+          "university and 59th st",
+          "59th st and university",
+          "university and 59th street",
+          "59th street and university",
+          "university ave and 59th",
+          "59th and university ave",
+          "university ave 59th",
+          "59th university ave",
+          "university ave and 59th st",
+          "59th st and university ave",
+          "university ave and 59th street",
+          "59th street and university ave",
+          "59th and uni",
+          "uni 59th",
+          "59th uni",
+          "uni and 59",
+          "59 and uni",
+          "uni 59",
+          "59 uni",
+          "uni and 59th st",
+          "59th st and uni",
+          "uni and 59th street",
+          "59th street and uni",
+          "univ and 59th",
+          "59th and univ",
+          "univ 59th",
+          "59th univ",
+          "univ and 59",
+          "59 and univ",
+          "univ 59",
+          "59 univ",
+          "univ and 59th st",
+          "59th st and univ",
+          "univ and 59th street",
+          "59th street and univ",
+          "university avenue and 59th street",
+          "59th street and university avenue",
+          "university avenue and 59th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Griffin Museum of Science and Industry",
+        "tier": 30,
+        "aliases": [
+          "msi",
+          "museum of science and industry",
+          "griffin msi",
+          "griffin museum",
+          "science museum",
+          "science and industry",
+          "museum of science",
+          "msi chicago",
+          "hyde park blvd 57th st",
+          "hyde park blvd and 57th",
+          "57th and hyde park blvd",
+          "hyde park blvd 57th",
+          "57th hyde park blvd",
+          "hyde park blvd and 57",
+          "57 and hyde park blvd",
+          "hyde park blvd 57",
+          "57 hyde park blvd",
+          "hyde park blvd and 57th st",
+          "57th st and hyde park blvd",
+          "hyde park blvd and 57th street",
+          "57th street and hyde park blvd",
+          "hyde park and 57th",
+          "57th and hyde park",
+          "hyde park 57th",
+          "57th hyde park",
+          "hyde park and 57",
+          "57 and hyde park",
+          "hyde park 57",
+          "57 hyde park",
+          "hyde park and 57th st",
+          "57th st and hyde park",
+          "hyde park and 57th street",
+          "57th street and hyde park",
+          "hyde park boulevard and 57th",
+          "57th and hyde park boulevard",
+          "hyde park boulevard 57th",
+          "57th hyde park boulevard",
+          "hyde park boulevard and 57",
+          "57 and hyde park boulevard",
+          "hyde park boulevard 57",
+          "57 hyde park boulevard",
+          "hyde park boulevard and 57th st",
+          "57th st and hyde park boulevard",
+          "hyde park boulevard and 57th street",
+          "57th street and hyde park boulevard"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Shore Dr & 55th St",
+        "tier": 30,
+        "aliases": [
+          "shore and 55th",
+          "55th and shore",
+          "shore 55th",
+          "55th shore",
+          "shore and 55",
+          "55 and shore",
+          "shore 55",
+          "55 shore",
+          "south shore and 55th",
+          "55th and south shore",
+          "south shore 55th",
+          "55th south shore",
+          "south shore and 55",
+          "55 and south shore",
+          "south shore 55",
+          "55 south shore",
+          "lake shore and 55th",
+          "55th and lake shore",
+          "lake shore 55th",
+          "55th lake shore",
+          "lake shore and 55",
+          "55 and lake shore",
+          "lake shore 55",
+          "55 lake shore",
+          "promontory point",
+          "the point",
+          "point",
+          "lsd and 55th",
+          "55th and lsd",
+          "shore drive and 55th",
+          "55th and shore drive",
+          "south shore drive and 55th",
+          "55th and south shore drive",
+          "lake shore drive and 55th",
+          "55th and lake shore drive",
+          "shore 55th st",
+          "shore and 55th st",
+          "55th st and shore",
+          "shore and 55th street",
+          "55th street and shore",
+          "shore dr and 55th",
+          "55th and shore dr",
+          "shore dr 55th",
+          "55th shore dr",
+          "shore dr and 55",
+          "55 and shore dr",
+          "shore dr 55",
+          "55 shore dr",
+          "shore dr and 55th st",
+          "55th st and shore dr",
+          "shore dr and 55th street",
+          "55th street and shore dr",
+          "shore drive 55th",
+          "55th shore drive",
+          "shore drive and 55",
+          "55 and shore drive",
+          "shore drive 55",
+          "55 shore drive",
+          "shore drive and 55th st",
+          "55th st and shore drive",
+          "shore drive and 55th street",
+          "55th street and shore drive",
+          "south shore and 55th st",
+          "55th st and south shore",
+          "south shore and 55th street",
+          "55th street and south shore",
+          "south shore dr and 55th",
+          "55th and south shore dr",
+          "south shore dr 55th",
+          "55th south shore dr",
+          "south shore dr and 55",
+          "55 and south shore dr",
+          "south shore dr 55",
+          "55 south shore dr",
+          "south shore dr and 55th st",
+          "55th st and south shore dr",
+          "south shore dr and 55th street",
+          "55th street and south shore dr",
+          "south shore drive 55th",
+          "55th south shore drive",
+          "south shore drive and 55",
+          "55 and south shore drive",
+          "south shore drive 55",
+          "55 south shore drive",
+          "south shore drive and 55th st",
+          "55th st and south shore drive",
+          "south shore drive and 55th street",
+          "55th street and south shore drive",
+          "s shore dr and 55th",
+          "55th and s shore dr",
+          "s shore dr 55th",
+          "55th s shore dr",
+          "s shore dr and 55",
+          "55 and s shore dr",
+          "s shore dr 55",
+          "55 s shore dr",
+          "s shore dr and 55th st",
+          "55th st and s shore dr",
+          "s shore dr and 55th street",
+          "55th street and s shore dr",
+          "s shore and 55th",
+          "55th and s shore",
+          "s shore 55th",
+          "55th s shore",
+          "s shore and 55",
+          "55 and s shore",
+          "s shore 55",
+          "55 s shore",
+          "s shore and 55th st",
+          "55th st and s shore",
+          "s shore and 55th street",
+          "55th street and s shore",
+          "lake shore dr and 55th",
+          "55th and lake shore dr",
+          "lake shore dr 55th",
+          "55th lake shore dr",
+          "lake shore dr and 55",
+          "55 and lake shore dr",
+          "lake shore dr 55",
+          "55 lake shore dr",
+          "lake shore dr and 55th st",
+          "55th st and lake shore dr",
+          "lake shore dr and 55th street",
+          "55th street and lake shore dr",
+          "lake shore drive 55th",
+          "55th lake shore drive",
+          "lake shore drive and 55",
+          "55 and lake shore drive",
+          "lake shore drive 55",
+          "55 lake shore drive",
+          "lake shore drive and 55th st",
+          "55th st and lake shore drive",
+          "lake shore drive and 55th street",
+          "55th street and lake shore drive",
+          "lake shore and 55th st",
+          "55th st and lake shore",
+          "lake shore and 55th street",
+          "55th street and lake shore",
+          "lsd 55th",
+          "55th lsd",
+          "lsd and 55",
+          "55 and lsd",
+          "lsd 55",
+          "55 lsd",
+          "lsd and 55th st",
+          "55th st and lsd",
+          "lsd and 55th street",
+          "55th street and lsd",
+          "promontory"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "In 2015 most riders starting here headed north, and only 21 percent stayed in the neighborhood."
+      },
+      {
+        "a": "Lake Park Ave & 53rd St",
+        "tier": 30,
+        "aliases": [
+          "lake park and 53rd",
+          "53rd and lake park",
+          "lake park 53rd",
+          "53rd lake park",
+          "lake park and 53",
+          "53 and lake park",
+          "lake park 53",
+          "53 lake park",
+          "harper court",
+          "lake park 53rd st",
+          "lake park and 53rd st",
+          "53rd st and lake park",
+          "lake park and 53rd street",
+          "53rd street and lake park",
+          "lake park ave and 53rd",
+          "53rd and lake park ave",
+          "lake park ave 53rd",
+          "53rd lake park ave",
+          "lake park ave and 53rd st",
+          "53rd st and lake park ave",
+          "lake park ave and 53rd street",
+          "53rd street and lake park ave",
+          "lake park avenue and 53rd street",
+          "53rd street and lake park avenue",
+          "lake park avenue and 53rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harper Ave & 55th St",
+        "tier": 60,
+        "aliases": [
+          "harper and 55th",
+          "55th and harper",
+          "harper 55th",
+          "55th harper",
+          "harper and 55",
+          "55 and harper",
+          "harper 55",
+          "55 harper",
+          "harper 55th st",
+          "harper and 55th st",
+          "55th st and harper",
+          "harper and 55th street",
+          "55th street and harper",
+          "harper ave and 55th",
+          "55th and harper ave",
+          "harper ave 55th",
+          "55th harper ave",
+          "harper ave and 55th st",
+          "55th st and harper ave",
+          "harper ave and 55th street",
+          "55th street and harper ave",
+          "harper avenue and 55th street",
+          "55th street and harper avenue",
+          "harper avenue and 55th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harper Ave & 59th St",
+        "tier": 60,
+        "aliases": [
+          "harper and 59th",
+          "59th and harper",
+          "harper 59th",
+          "59th harper",
+          "harper and 59",
+          "59 and harper",
+          "harper 59",
+          "59 harper",
+          "59th st metra",
+          "59th street metra",
+          "59th metra",
+          "harper 59th st",
+          "harper and 59th st",
+          "59th st and harper",
+          "harper and 59th street",
+          "59th street and harper",
+          "harper ave and 59th",
+          "59th and harper ave",
+          "harper ave 59th",
+          "59th harper ave",
+          "harper ave and 59th st",
+          "59th st and harper ave",
+          "harper ave and 59th street",
+          "59th street and harper ave",
+          "harper avenue and 59th street",
+          "59th street and harper avenue",
+          "harper avenue and 59th",
+          "harper 59th metra"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Blackstone Ave & 59th St",
+        "tier": 60,
+        "aliases": [
+          "blackstone and 59th",
+          "59th and blackstone",
+          "blackstone 59th",
+          "59th blackstone",
+          "blackstone and 59",
+          "59 and blackstone",
+          "blackstone 59",
+          "59 blackstone",
+          "blackstone 59th st",
+          "blackstone and 59th st",
+          "59th st and blackstone",
+          "blackstone and 59th street",
+          "59th street and blackstone",
+          "blackstone ave and 59th",
+          "59th and blackstone ave",
+          "blackstone ave 59th",
+          "59th blackstone ave",
+          "blackstone ave and 59th st",
+          "59th st and blackstone ave",
+          "blackstone ave and 59th street",
+          "59th street and blackstone ave",
+          "blackstone avenue and 59th street",
+          "59th street and blackstone avenue",
+          "blackstone avenue and 59th",
+          "i house",
+          "ihouse",
+          "international house"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ],
+        "note": "527 rides began here in July 2026 and 1,664 in October."
+      },
+      {
+        "a": "Blackstone Ave & 53rd St",
+        "tier": 60,
+        "aliases": [
+          "blackstone and 53rd",
+          "53rd and blackstone",
+          "blackstone 53rd",
+          "53rd blackstone",
+          "blackstone and 53",
+          "53 and blackstone",
+          "blackstone 53",
+          "53 blackstone",
+          "blackstone 53rd st",
+          "blackstone and 53rd st",
+          "53rd st and blackstone",
+          "blackstone and 53rd street",
+          "53rd street and blackstone",
+          "blackstone ave and 53rd",
+          "53rd and blackstone ave",
+          "blackstone ave 53rd",
+          "53rd blackstone ave",
+          "blackstone ave and 53rd st",
+          "53rd st and blackstone ave",
+          "blackstone ave and 53rd street",
+          "53rd street and blackstone ave",
+          "blackstone avenue and 53rd street",
+          "53rd street and blackstone avenue",
+          "blackstone avenue and 53rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dorchester Ave & 53rd St",
+        "tier": 60,
+        "aliases": [
+          "dorchester and 53rd",
+          "53rd and dorchester",
+          "dorchester 53rd",
+          "53rd dorchester",
+          "dorchester and 53",
+          "53 and dorchester",
+          "dorchester 53",
+          "53 dorchester",
+          "dorchester 53rd st",
+          "dorchester and 53rd st",
+          "53rd st and dorchester",
+          "dorchester and 53rd street",
+          "53rd street and dorchester",
+          "dorchester ave and 53rd",
+          "53rd and dorchester ave",
+          "dorchester ave 53rd",
+          "53rd dorchester ave",
+          "dorchester ave and 53rd st",
+          "53rd st and dorchester ave",
+          "dorchester ave and 53rd street",
+          "53rd street and dorchester ave",
+          "dorchester avenue and 53rd street",
+          "53rd street and dorchester avenue",
+          "dorchester avenue and 53rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ellis Ave & 53rd St",
+        "tier": 60,
+        "aliases": [
+          "ellis and 53rd",
+          "53rd and ellis",
+          "ellis 53rd",
+          "53rd ellis",
+          "ellis and 53",
+          "53 and ellis",
+          "ellis 53",
+          "53 ellis",
+          "elis and 53rd",
+          "ellis 53rd st",
+          "ellis and 53rd st",
+          "53rd st and ellis",
+          "ellis and 53rd street",
+          "53rd street and ellis",
+          "ellis ave and 53rd",
+          "53rd and ellis ave",
+          "ellis ave 53rd",
+          "53rd ellis ave",
+          "ellis ave and 53rd st",
+          "53rd st and ellis ave",
+          "ellis ave and 53rd street",
+          "53rd street and ellis ave",
+          "ellis avenue and 53rd street",
+          "53rd street and ellis avenue",
+          "ellis avenue and 53rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kenwood Ave & 57th St",
+        "tier": 60,
+        "aliases": [
+          "kenwood and 57th",
+          "57th and kenwood",
+          "kenwood 57th",
+          "57th kenwood",
+          "kenwood and 57",
+          "57 and kenwood",
+          "kenwood 57",
+          "57 kenwood",
+          "medici",
+          "the med",
+          "kenwood 57th st",
+          "kenwood and 57th st",
+          "57th st and kenwood",
+          "kenwood and 57th street",
+          "57th street and kenwood",
+          "kenwood ave and 57th",
+          "57th and kenwood ave",
+          "kenwood ave 57th",
+          "57th kenwood ave",
+          "kenwood ave and 57th st",
+          "57th st and kenwood ave",
+          "kenwood ave and 57th street",
+          "57th street and kenwood ave",
+          "kenwood avenue and 57th street",
+          "57th street and kenwood avenue",
+          "kenwood avenue and 57th"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "note": "It logged no rides from June 6 to July 19, 2026, then 932 in October."
+      },
+      {
+        "a": "Stony Island Ave & 57th St",
+        "tier": 60,
+        "aliases": [
+          "stony island and 57th",
+          "57th and stony island",
+          "stony island 57th",
+          "57th stony island",
+          "stony island and 57",
+          "57 and stony island",
+          "stony island 57",
+          "57 stony island",
+          "stony and 57th",
+          "57th and stony",
+          "stoney island and 57th",
+          "57th and stoney island",
+          "stony island 57th st",
+          "stony island and 57th st",
+          "57th st and stony island",
+          "stony island and 57th street",
+          "57th street and stony island",
+          "stony island ave and 57th",
+          "57th and stony island ave",
+          "stony island ave 57th",
+          "57th stony island ave",
+          "stony island ave and 57th st",
+          "57th st and stony island ave",
+          "stony island ave and 57th street",
+          "57th street and stony island ave",
+          "stony 57th",
+          "57th stony",
+          "stony and 57",
+          "57 and stony",
+          "stony 57",
+          "57 stony",
+          "stony and 57th st",
+          "57th st and stony",
+          "stony and 57th street",
+          "57th street and stony",
+          "stoney island 57th",
+          "57th stoney island",
+          "stoney island and 57",
+          "57 and stoney island",
+          "stoney island 57",
+          "57 stoney island",
+          "stoney island and 57th st",
+          "57th st and stoney island",
+          "stoney island and 57th street",
+          "57th street and stoney island",
+          "stoney and 57th",
+          "57th and stoney",
+          "stoney 57th",
+          "57th stoney",
+          "stoney and 57",
+          "57 and stoney",
+          "stoney 57",
+          "57 stoney",
+          "stoney and 57th st",
+          "57th st and stoney",
+          "stoney and 57th street",
+          "57th street and stoney",
+          "stony island avenue and 57th street",
+          "57th street and stony island avenue",
+          "stony island avenue and 57th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Drexel Ave & 60th St",
+        "tier": 60,
+        "aliases": [
+          "drexel and 60th",
+          "60th and drexel",
+          "drexel 60th",
+          "60th drexel",
+          "drexel and 60",
+          "60 and drexel",
+          "drexel 60",
+          "60 drexel",
+          "logan center",
+          "logan",
+          "the logan center",
+          "drexel 60th st",
+          "drexel and 60th st",
+          "60th st and drexel",
+          "drexel and 60th street",
+          "60th street and drexel",
+          "drexel ave and 60th",
+          "60th and drexel ave",
+          "drexel ave 60th",
+          "60th drexel ave",
+          "drexel ave and 60th st",
+          "60th st and drexel ave",
+          "drexel ave and 60th street",
+          "60th street and drexel ave",
+          "drexel avenue and 60th street",
+          "60th street and drexel avenue",
+          "drexel avenue and 60th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Blackstone Ave & Hyde Park Blvd",
+        "tier": 60,
+        "aliases": [
+          "blackstone and hyde park",
+          "hyde park and blackstone",
+          "blackstone hyde park",
+          "hyde park blackstone",
+          "blackstone and hyde park blvd",
+          "hyde park blvd and blackstone",
+          "blackstone hyde park blvd",
+          "hyde park blvd blackstone",
+          "blackstone and 51st",
+          "51st and blackstone",
+          "blackstone 51st",
+          "51st blackstone",
+          "blackstone and 51",
+          "51 and blackstone",
+          "blackstone 51",
+          "51 blackstone",
+          "blackstone and hpb",
+          "blackstone 51st st",
+          "blackstone and 51st st",
+          "51st st and blackstone",
+          "blackstone and 51st street",
+          "51st street and blackstone",
+          "blackstone ave and 51st",
+          "51st and blackstone ave",
+          "blackstone ave 51st",
+          "51st blackstone ave",
+          "blackstone ave and 51st st",
+          "51st st and blackstone ave",
+          "blackstone ave and 51st street",
+          "51st street and blackstone ave",
+          "blackstone and hyde park boulevard",
+          "hyde park boulevard and blackstone",
+          "blackstone hyde park boulevard",
+          "blackstone ave and hyde park boulevard",
+          "hyde park boulevard and blackstone ave",
+          "blackstone ave hyde park boulevard",
+          "blackstone ave and hyde park blvd",
+          "hyde park blvd and blackstone ave",
+          "blackstone ave hyde park blvd",
+          "hpb and blackstone",
+          "blackstone hpb",
+          "blackstone ave and hpb",
+          "hpb and blackstone ave",
+          "blackstone ave hpb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Obama Presidential Center",
+        "tier": 60,
+        "aliases": [
+          "obama center",
+          "obama library",
+          "obama",
+          "obama presidential library",
+          "opc",
+          "obama museum",
+          "the obama center",
+          "stony island 60th st",
+          "stony island and 60th",
+          "60th and stony island",
+          "stony island 60th",
+          "60th stony island",
+          "stony island and 60",
+          "60 and stony island",
+          "stony island 60",
+          "60 stony island",
+          "stony island and 60th st",
+          "60th st and stony island",
+          "stony island and 60th street",
+          "60th street and stony island",
+          "stony and 60th",
+          "60th and stony",
+          "stony 60th",
+          "60th stony",
+          "stony and 60",
+          "60 and stony",
+          "stony 60",
+          "60 stony",
+          "stony and 60th st",
+          "60th st and stony",
+          "stony and 60th street",
+          "60th street and stony",
+          "stoney island and 60th",
+          "60th and stoney island",
+          "stoney island 60th",
+          "60th stoney island",
+          "stoney island and 60",
+          "60 and stoney island",
+          "stoney island 60",
+          "60 stoney island",
+          "stoney island and 60th st",
+          "60th st and stoney island",
+          "stoney island and 60th street",
+          "60th street and stoney island",
+          "stony island ave and 60th",
+          "60th and stony island ave",
+          "stony island ave 60th",
+          "60th stony island ave",
+          "stony island ave and 60th st",
+          "60th st and stony island ave",
+          "stony island ave and 60th street",
+          "60th street and stony island ave"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lake Park Ave & 56th St",
+        "tier": 60,
+        "aliases": [
+          "lake park and 56th",
+          "56th and lake park",
+          "lake park 56th",
+          "56th lake park",
+          "lake park and 56",
+          "56 and lake park",
+          "lake park 56",
+          "56 lake park",
+          "lake park 56th st",
+          "lake park and 56th st",
+          "56th st and lake park",
+          "lake park and 56th street",
+          "56th street and lake park",
+          "lake park ave and 56th",
+          "56th and lake park ave",
+          "lake park ave 56th",
+          "56th lake park ave",
+          "lake park ave and 56th st",
+          "56th st and lake park ave",
+          "lake park ave and 56th street",
+          "56th street and lake park ave",
+          "lake park avenue and 56th street",
+          "56th street and lake park avenue",
+          "lake park avenue and 56th"
+        ],
+        "src": [
+          1,
+          2,
+          7
+        ],
+        "note": "Moved to a temporary spot on July 10, 2026. The last ride there was July 20."
+      },
+      {
+        "a": "Cornell Ave & Hyde Park Blvd",
+        "tier": 85,
+        "aliases": [
+          "cornell and hyde park",
+          "hyde park and cornell",
+          "cornell hyde park",
+          "hyde park cornell",
+          "cornell and hyde park blvd",
+          "hyde park blvd and cornell",
+          "cornell hyde park blvd",
+          "hyde park blvd cornell",
+          "cornell and 51st",
+          "51st and cornell",
+          "cornell 51st",
+          "51st cornell",
+          "cornell and 51",
+          "51 and cornell",
+          "cornell 51",
+          "51 cornell",
+          "cornell and hpb",
+          "cornell 51st st",
+          "cornell and 51st st",
+          "51st st and cornell",
+          "cornell and 51st street",
+          "51st street and cornell",
+          "cornell ave and 51st",
+          "51st and cornell ave",
+          "cornell ave 51st",
+          "51st cornell ave",
+          "cornell ave and 51st st",
+          "51st st and cornell ave",
+          "cornell ave and 51st street",
+          "51st street and cornell ave",
+          "cornell and hyde park boulevard",
+          "hyde park boulevard and cornell",
+          "cornell hyde park boulevard",
+          "cornell ave and hyde park boulevard",
+          "hyde park boulevard and cornell ave",
+          "cornell ave hyde park boulevard",
+          "cornell ave and hyde park blvd",
+          "hyde park blvd and cornell ave",
+          "cornell ave hyde park blvd",
+          "hpb and cornell",
+          "cornell hpb",
+          "cornell ave and hpb",
+          "hpb and cornell ave",
+          "cornell ave hpb"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Started 739 rides in October 2026. By the end of December it was off the live feed."
+      },
+      {
+        "a": "Cottage Grove Ave & 60th St",
+        "tier": 85,
+        "aliases": [
+          "cottage grove and 60th",
+          "60th and cottage grove",
+          "cottage grove 60th",
+          "60th cottage grove",
+          "cottage grove and 60",
+          "60 and cottage grove",
+          "cottage grove 60",
+          "60 cottage grove",
+          "cottage and 60th",
+          "60th and cottage",
+          "cottage grove 60th st",
+          "cottage grove and 60th st",
+          "60th st and cottage grove",
+          "cottage grove and 60th street",
+          "60th street and cottage grove",
+          "cottage grove ave and 60th",
+          "60th and cottage grove ave",
+          "cottage grove ave 60th",
+          "60th cottage grove ave",
+          "cottage grove ave and 60th st",
+          "60th st and cottage grove ave",
+          "cottage grove ave and 60th street",
+          "60th street and cottage grove ave",
+          "cottage 60th",
+          "60th cottage",
+          "cottage and 60",
+          "60 and cottage",
+          "cottage 60",
+          "60 cottage",
+          "cottage and 60th st",
+          "60th st and cottage",
+          "cottage and 60th street",
+          "60th street and cottage",
+          "cottage grove avenue and 60th street",
+          "60th street and cottage grove avenue",
+          "cottage grove avenue and 60th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cottage Grove Ave & 63rd St",
+        "tier": 85,
+        "aliases": [
+          "cottage grove and 63rd",
+          "63rd and cottage grove",
+          "cottage grove 63rd",
+          "63rd cottage grove",
+          "cottage grove and 63",
+          "63 and cottage grove",
+          "cottage grove 63",
+          "63 cottage grove",
+          "cottage and 63rd",
+          "63rd and cottage",
+          "cottage grove 63rd st",
+          "cottage grove and 63rd st",
+          "63rd st and cottage grove",
+          "cottage grove and 63rd street",
+          "63rd street and cottage grove",
+          "cottage grove ave and 63rd",
+          "63rd and cottage grove ave",
+          "cottage grove ave 63rd",
+          "63rd cottage grove ave",
+          "cottage grove ave and 63rd st",
+          "63rd st and cottage grove ave",
+          "cottage grove ave and 63rd street",
+          "63rd street and cottage grove ave",
+          "cottage 63rd",
+          "63rd cottage",
+          "cottage and 63",
+          "63 and cottage",
+          "cottage 63",
+          "63 cottage",
+          "cottage and 63rd st",
+          "63rd st and cottage",
+          "cottage and 63rd street",
+          "63rd street and cottage",
+          "cottage grove avenue and 63rd street",
+          "63rd street and cottage grove avenue",
+          "cottage grove avenue and 63rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cottage Grove Ave & 51st St",
+        "tier": 85,
+        "aliases": [
+          "cottage grove and 51st",
+          "51st and cottage grove",
+          "cottage grove 51st",
+          "51st cottage grove",
+          "cottage grove and 51",
+          "51 and cottage grove",
+          "cottage grove 51",
+          "51 cottage grove",
+          "cottage and 51st",
+          "51st and cottage",
+          "cottage 51st",
+          "51st cottage",
+          "cottage and 51",
+          "51 and cottage",
+          "cottage 51",
+          "51 cottage",
+          "cottage grove and hyde park blvd",
+          "hyde park blvd and cottage grove",
+          "cottage grove hyde park blvd",
+          "hyde park blvd cottage grove",
+          "cottage grove 51st st",
+          "cottage grove and 51st st",
+          "51st st and cottage grove",
+          "cottage grove and 51st street",
+          "51st street and cottage grove",
+          "cottage grove ave and 51st",
+          "51st and cottage grove ave",
+          "cottage grove ave 51st",
+          "51st cottage grove ave",
+          "cottage grove ave and 51st st",
+          "51st st and cottage grove ave",
+          "cottage grove ave and 51st street",
+          "51st street and cottage grove ave",
+          "cottage and 51st st",
+          "51st st and cottage",
+          "cottage and 51st street",
+          "51st street and cottage",
+          "cottage grove avenue and 51st street",
+          "51st street and cottage grove avenue",
+          "cottage grove avenue and 51st",
+          "cottage grove and hyde park boulevard",
+          "cottage and hyde park blvd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shore Dr & 53rd St",
+        "tier": 85,
+        "aliases": [
+          "shore and 53rd",
+          "53rd and shore",
+          "shore 53rd",
+          "53rd shore",
+          "shore and 53",
+          "53 and shore",
+          "shore 53",
+          "53 shore",
+          "south shore and 53rd",
+          "53rd and south shore",
+          "south shore 53rd",
+          "53rd south shore",
+          "south shore and 53",
+          "53 and south shore",
+          "south shore 53",
+          "53 south shore",
+          "lake shore and 53rd",
+          "53rd and lake shore",
+          "lake shore 53rd",
+          "53rd lake shore",
+          "lake shore and 53",
+          "53 and lake shore",
+          "lake shore 53",
+          "53 lake shore",
+          "shore drive and 53rd",
+          "53rd and shore drive",
+          "south shore drive and 53rd",
+          "53rd and south shore drive",
+          "lake shore drive and 53rd",
+          "lsd and 53rd",
+          "53rd and lsd",
+          "shore 53rd st",
+          "shore and 53rd st",
+          "53rd st and shore",
+          "shore and 53rd street",
+          "53rd street and shore",
+          "shore dr and 53rd",
+          "53rd and shore dr",
+          "shore dr 53rd",
+          "53rd shore dr",
+          "shore dr and 53",
+          "53 and shore dr",
+          "shore dr 53",
+          "53 shore dr",
+          "shore dr and 53rd st",
+          "53rd st and shore dr",
+          "shore dr and 53rd street",
+          "53rd street and shore dr",
+          "shore drive 53rd",
+          "53rd shore drive",
+          "shore drive and 53",
+          "53 and shore drive",
+          "shore drive 53",
+          "53 shore drive",
+          "shore drive and 53rd st",
+          "53rd st and shore drive",
+          "shore drive and 53rd street",
+          "53rd street and shore drive",
+          "south shore and 53rd st",
+          "53rd st and south shore",
+          "south shore and 53rd street",
+          "53rd street and south shore",
+          "south shore dr and 53rd",
+          "53rd and south shore dr",
+          "south shore dr 53rd",
+          "53rd south shore dr",
+          "south shore dr and 53",
+          "53 and south shore dr",
+          "south shore dr 53",
+          "53 south shore dr",
+          "south shore dr and 53rd st",
+          "53rd st and south shore dr",
+          "south shore dr and 53rd street",
+          "53rd street and south shore dr",
+          "south shore drive 53rd",
+          "53rd south shore drive",
+          "south shore drive and 53",
+          "53 and south shore drive",
+          "south shore drive 53",
+          "53 south shore drive",
+          "south shore drive and 53rd st",
+          "53rd st and south shore drive",
+          "south shore drive and 53rd street",
+          "53rd street and south shore drive",
+          "s shore dr and 53rd",
+          "53rd and s shore dr",
+          "s shore dr 53rd",
+          "53rd s shore dr",
+          "s shore dr and 53",
+          "53 and s shore dr",
+          "s shore dr 53",
+          "53 s shore dr",
+          "s shore dr and 53rd st",
+          "53rd st and s shore dr",
+          "s shore dr and 53rd street",
+          "53rd street and s shore dr",
+          "s shore and 53rd",
+          "53rd and s shore",
+          "s shore 53rd",
+          "53rd s shore",
+          "s shore and 53",
+          "53 and s shore",
+          "s shore 53",
+          "53 s shore",
+          "s shore and 53rd st",
+          "53rd st and s shore",
+          "s shore and 53rd street",
+          "53rd street and s shore",
+          "lake shore dr and 53rd",
+          "53rd and lake shore dr",
+          "lake shore dr 53rd",
+          "53rd lake shore dr",
+          "lake shore dr and 53",
+          "53 and lake shore dr",
+          "lake shore dr 53",
+          "53 lake shore dr",
+          "lake shore dr and 53rd st",
+          "53rd st and lake shore dr",
+          "lake shore dr and 53rd street",
+          "53rd street and lake shore dr",
+          "53rd and lake shore drive",
+          "lake shore drive 53rd",
+          "53rd lake shore drive",
+          "lake shore drive and 53",
+          "53 and lake shore drive",
+          "lake shore drive 53",
+          "53 lake shore drive",
+          "lake shore drive and 53rd st",
+          "53rd st and lake shore drive",
+          "lake shore drive and 53rd street",
+          "53rd street and lake shore drive",
+          "lake shore and 53rd st",
+          "53rd st and lake shore",
+          "lake shore and 53rd street",
+          "53rd street and lake shore",
+          "lsd 53rd",
+          "53rd lsd",
+          "lsd and 53",
+          "53 and lsd",
+          "lsd 53",
+          "53 lsd",
+          "lsd and 53rd st",
+          "53rd st and lsd",
+          "lsd and 53rd street",
+          "53rd street and lsd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "DuSable Museum",
+        "tier": 85,
+        "aliases": [
+          "dusable",
+          "du sable museum",
+          "dusable black history museum",
+          "du sable",
+          "dusable museum of african american history",
+          "dusable black history museum and education center",
+          "cottage grove 57th st",
+          "cottage grove and 57th",
+          "57th and cottage grove",
+          "cottage grove 57th",
+          "57th cottage grove",
+          "cottage grove and 57",
+          "57 and cottage grove",
+          "cottage grove 57",
+          "57 cottage grove",
+          "cottage grove and 57th st",
+          "57th st and cottage grove",
+          "cottage grove and 57th street",
+          "57th street and cottage grove",
+          "cottage and 57th",
+          "57th and cottage",
+          "cottage 57th",
+          "57th cottage",
+          "cottage and 57",
+          "57 and cottage",
+          "cottage 57",
+          "57 cottage",
+          "cottage and 57th st",
+          "57th st and cottage",
+          "cottage and 57th street",
+          "57th street and cottage",
+          "cottage grove ave and 57th",
+          "57th and cottage grove ave",
+          "cottage grove ave 57th",
+          "57th cottage grove ave",
+          "cottage grove ave and 57th st",
+          "57th st and cottage grove ave",
+          "cottage grove ave and 57th street",
+          "57th street and cottage grove ave"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "63rd St Beach",
+        "tier": 85,
+        "aliases": [
+          "63rd street beach",
+          "63rd beach",
+          "63 beach",
+          "63rd st beach house",
+          "beach at 63rd",
+          "63rd street beach house"
+        ],
+        "src": [
+          0,
+          3,
+          4
+        ],
+        "note": "171 rides began here in July 2022. By October it was 31."
+      },
+      {
+        "a": "Stony Island Ave & 63rd St",
+        "tier": 85,
+        "aliases": [
+          "stony island and 63rd",
+          "63rd and stony island",
+          "stony island 63rd",
+          "63rd stony island",
+          "stony island and 63",
+          "63 and stony island",
+          "stony island 63",
+          "63 stony island",
+          "stony and 63rd",
+          "63rd and stony",
+          "stoney island and 63rd",
+          "63rd and stoney island",
+          "stony island 63rd st",
+          "stony island and 63rd st",
+          "63rd st and stony island",
+          "stony island and 63rd street",
+          "63rd street and stony island",
+          "stony island ave and 63rd",
+          "63rd and stony island ave",
+          "stony island ave 63rd",
+          "63rd stony island ave",
+          "stony island ave and 63rd st",
+          "63rd st and stony island ave",
+          "stony island ave and 63rd street",
+          "63rd street and stony island ave",
+          "stony 63rd",
+          "63rd stony",
+          "stony and 63",
+          "63 and stony",
+          "stony 63",
+          "63 stony",
+          "stony and 63rd st",
+          "63rd st and stony",
+          "stony and 63rd street",
+          "63rd street and stony",
+          "stoney island 63rd",
+          "63rd stoney island",
+          "stoney island and 63",
+          "63 and stoney island",
+          "stoney island 63",
+          "63 stoney island",
+          "stoney island and 63rd st",
+          "63rd st and stoney island",
+          "stoney island and 63rd street",
+          "63rd street and stoney island",
+          "stoney and 63rd",
+          "63rd and stoney",
+          "stoney 63rd",
+          "63rd stoney",
+          "stoney and 63",
+          "63 and stoney",
+          "stoney 63",
+          "63 stoney",
+          "stoney and 63rd st",
+          "63rd st and stoney",
+          "stoney and 63rd street",
+          "63rd street and stoney",
+          "stony island avenue and 63rd street",
+          "63rd street and stony island avenue",
+          "stony island avenue and 63rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dorchester Ave & 63rd St",
+        "tier": 85,
+        "aliases": [
+          "dorchester and 63rd",
+          "63rd and dorchester",
+          "dorchester 63rd",
+          "63rd dorchester",
+          "dorchester and 63",
+          "63 and dorchester",
+          "dorchester 63",
+          "63 dorchester",
+          "dorchester 63rd st",
+          "dorchester and 63rd st",
+          "63rd st and dorchester",
+          "dorchester and 63rd street",
+          "63rd street and dorchester",
+          "dorchester ave and 63rd",
+          "63rd and dorchester ave",
+          "dorchester ave 63rd",
+          "63rd dorchester ave",
+          "dorchester ave and 63rd st",
+          "63rd st and dorchester ave",
+          "dorchester ave and 63rd street",
+          "63rd street and dorchester ave",
+          "dorchester avenue and 63rd street",
+          "63rd street and dorchester avenue",
+          "dorchester avenue and 63rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Greenwood Ave & 63rd St",
+        "tier": 85,
+        "aliases": [
+          "greenwood and 63rd",
+          "63rd and greenwood",
+          "greenwood 63rd",
+          "63rd greenwood",
+          "greenwood and 63",
+          "63 and greenwood",
+          "greenwood 63",
+          "63 greenwood",
+          "greenwood 63rd st",
+          "greenwood and 63rd st",
+          "63rd st and greenwood",
+          "greenwood and 63rd street",
+          "63rd street and greenwood",
+          "greenwood ave and 63rd",
+          "63rd and greenwood ave",
+          "greenwood ave 63rd",
+          "63rd greenwood ave",
+          "greenwood ave and 63rd st",
+          "63rd st and greenwood ave",
+          "greenwood ave and 63rd street",
+          "63rd street and greenwood ave",
+          "greenwood avenue and 63rd street",
+          "63rd street and greenwood avenue",
+          "greenwood avenue and 63rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "MLK Jr Dr & 51st St",
+        "tier": 85,
+        "aliases": [
+          "mlk and 51st",
+          "51st and mlk",
+          "mlk 51st",
+          "51st mlk",
+          "mlk and 51",
+          "51 and mlk",
+          "mlk 51",
+          "51 mlk",
+          "king and 51st",
+          "51st and king",
+          "king 51st",
+          "51st king",
+          "king and 51",
+          "51 and king",
+          "king 51",
+          "51 king",
+          "martin luther king and 51st",
+          "51st and martin luther king",
+          "martin luther king 51st",
+          "51st martin luther king",
+          "martin luther king and 51",
+          "51 and martin luther king",
+          "martin luther king 51",
+          "51 martin luther king",
+          "king drive and 51st",
+          "51st and king drive",
+          "mlk drive and 51st",
+          "51st and mlk drive",
+          "martin luther king drive and 51st",
+          "51st and martin luther king drive",
+          "mlk jr 51st st",
+          "mlk jr and 51st",
+          "51st and mlk jr",
+          "mlk jr 51st",
+          "51st mlk jr",
+          "mlk jr and 51",
+          "51 and mlk jr",
+          "mlk jr 51",
+          "51 mlk jr",
+          "mlk jr and 51st st",
+          "51st st and mlk jr",
+          "mlk jr and 51st street",
+          "51st street and mlk jr",
+          "mlk and 51st st",
+          "51st st and mlk",
+          "mlk and 51st street",
+          "51st street and mlk",
+          "mlk dr and 51st",
+          "51st and mlk dr",
+          "mlk dr 51st",
+          "51st mlk dr",
+          "mlk dr and 51",
+          "51 and mlk dr",
+          "mlk dr 51",
+          "51 mlk dr",
+          "mlk dr and 51st st",
+          "51st st and mlk dr",
+          "mlk dr and 51st street",
+          "51st street and mlk dr",
+          "mlk drive 51st",
+          "51st mlk drive",
+          "mlk drive and 51",
+          "51 and mlk drive",
+          "mlk drive 51",
+          "51 mlk drive",
+          "mlk drive and 51st st",
+          "51st st and mlk drive",
+          "mlk drive and 51st street",
+          "51st street and mlk drive",
+          "king dr and 51st",
+          "51st and king dr",
+          "king dr 51st",
+          "51st king dr",
+          "king dr and 51",
+          "51 and king dr",
+          "king dr 51",
+          "51 king dr",
+          "king dr and 51st st",
+          "51st st and king dr",
+          "king dr and 51st street",
+          "51st street and king dr",
+          "king drive 51st",
+          "51st king drive",
+          "king drive and 51",
+          "51 and king drive",
+          "king drive 51",
+          "51 king drive",
+          "king drive and 51st st",
+          "51st st and king drive",
+          "king drive and 51st street",
+          "51st street and king drive",
+          "king and 51st st",
+          "51st st and king",
+          "king and 51st street",
+          "51st street and king",
+          "martin luther king and 51st st",
+          "51st st and martin luther king",
+          "martin luther king and 51st street",
+          "51st street and martin luther king",
+          "martin luther king dr and 51st",
+          "51st and martin luther king dr",
+          "martin luther king dr 51st",
+          "51st martin luther king dr",
+          "martin luther king dr and 51",
+          "51 and martin luther king dr",
+          "martin luther king dr 51",
+          "51 martin luther king dr",
+          "martin luther king dr and 51st st",
+          "51st st and martin luther king dr",
+          "martin luther king dr and 51st street",
+          "51st street and martin luther king dr",
+          "mlk jr dr and 51st",
+          "51st and mlk jr dr",
+          "mlk jr dr 51st",
+          "51st mlk jr dr",
+          "mlk jr dr and 51",
+          "51 and mlk jr dr",
+          "mlk jr dr 51",
+          "51 mlk jr dr",
+          "mlk jr dr and 51st st",
+          "51st st and mlk jr dr",
+          "mlk jr dr and 51st street",
+          "51st street and mlk jr dr"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "MLK Jr Dr & 56th St",
+        "tier": 100,
+        "aliases": [
+          "mlk and 56th",
+          "56th and mlk",
+          "mlk 56th",
+          "56th mlk",
+          "mlk and 56",
+          "56 and mlk",
+          "mlk 56",
+          "56 mlk",
+          "king and 56th",
+          "56th and king",
+          "king 56th",
+          "56th king",
+          "king and 56",
+          "56 and king",
+          "king 56",
+          "56 king",
+          "martin luther king and 56th",
+          "56th and martin luther king",
+          "martin luther king 56th",
+          "56th martin luther king",
+          "martin luther king and 56",
+          "56 and martin luther king",
+          "martin luther king 56",
+          "56 martin luther king",
+          "king drive and 56th",
+          "56th and king drive",
+          "mlk drive and 56th",
+          "56th and mlk drive",
+          "martin luther king drive and 56th",
+          "56th and martin luther king drive",
+          "mlk jr 56th st",
+          "mlk jr and 56th",
+          "56th and mlk jr",
+          "mlk jr 56th",
+          "56th mlk jr",
+          "mlk jr and 56",
+          "56 and mlk jr",
+          "mlk jr 56",
+          "56 mlk jr",
+          "mlk jr and 56th st",
+          "56th st and mlk jr",
+          "mlk jr and 56th street",
+          "56th street and mlk jr",
+          "mlk and 56th st",
+          "56th st and mlk",
+          "mlk and 56th street",
+          "56th street and mlk",
+          "mlk dr and 56th",
+          "56th and mlk dr",
+          "mlk dr 56th",
+          "56th mlk dr",
+          "mlk dr and 56",
+          "56 and mlk dr",
+          "mlk dr 56",
+          "56 mlk dr",
+          "mlk dr and 56th st",
+          "56th st and mlk dr",
+          "mlk dr and 56th street",
+          "56th street and mlk dr",
+          "mlk drive 56th",
+          "56th mlk drive",
+          "mlk drive and 56",
+          "56 and mlk drive",
+          "mlk drive 56",
+          "56 mlk drive",
+          "mlk drive and 56th st",
+          "56th st and mlk drive",
+          "mlk drive and 56th street",
+          "56th street and mlk drive",
+          "king dr and 56th",
+          "56th and king dr",
+          "king dr 56th",
+          "56th king dr",
+          "king dr and 56",
+          "56 and king dr",
+          "king dr 56",
+          "56 king dr",
+          "king dr and 56th st",
+          "56th st and king dr",
+          "king dr and 56th street",
+          "56th street and king dr",
+          "king drive 56th",
+          "56th king drive",
+          "king drive and 56",
+          "56 and king drive",
+          "king drive 56",
+          "56 king drive",
+          "king drive and 56th st",
+          "56th st and king drive",
+          "king drive and 56th street",
+          "56th street and king drive",
+          "king and 56th st",
+          "56th st and king",
+          "king and 56th street",
+          "56th street and king",
+          "martin luther king and 56th st",
+          "56th st and martin luther king",
+          "martin luther king and 56th street",
+          "56th street and martin luther king",
+          "martin luther king dr and 56th",
+          "56th and martin luther king dr",
+          "martin luther king dr 56th",
+          "56th martin luther king dr",
+          "martin luther king dr and 56",
+          "56 and martin luther king dr",
+          "martin luther king dr 56",
+          "56 martin luther king dr",
+          "martin luther king dr and 56th st",
+          "56th st and martin luther king dr",
+          "martin luther king dr and 56th street",
+          "56th street and martin luther king dr",
+          "mlk jr dr and 56th",
+          "56th and mlk jr dr",
+          "mlk jr dr 56th",
+          "56th mlk jr dr",
+          "mlk jr dr and 56",
+          "56 and mlk jr dr",
+          "mlk jr dr 56",
+          "56 mlk jr dr",
+          "mlk jr dr and 56th st",
+          "56th st and mlk jr dr",
+          "mlk jr dr and 56th street",
+          "56th street and mlk jr dr"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Averaged one ride a day in October 2026."
+      },
+      {
+        "a": "MLK Jr Dr & 63rd St",
+        "tier": 85,
+        "aliases": [
+          "mlk and 63rd",
+          "63rd and mlk",
+          "mlk 63rd",
+          "63rd mlk",
+          "mlk and 63",
+          "63 and mlk",
+          "mlk 63",
+          "63 mlk",
+          "king and 63rd",
+          "63rd and king",
+          "king 63rd",
+          "63rd king",
+          "king and 63",
+          "63 and king",
+          "king 63",
+          "63 king",
+          "martin luther king and 63rd",
+          "63rd and martin luther king",
+          "martin luther king 63rd",
+          "63rd martin luther king",
+          "martin luther king and 63",
+          "63 and martin luther king",
+          "martin luther king 63",
+          "63 martin luther king",
+          "king drive and 63rd",
+          "63rd and king drive",
+          "mlk drive and 63rd",
+          "63rd and mlk drive",
+          "martin luther king drive and 63rd",
+          "63rd and martin luther king drive",
+          "mlk jr 63rd st",
+          "mlk jr and 63rd",
+          "63rd and mlk jr",
+          "mlk jr 63rd",
+          "63rd mlk jr",
+          "mlk jr and 63",
+          "63 and mlk jr",
+          "mlk jr 63",
+          "63 mlk jr",
+          "mlk jr and 63rd st",
+          "63rd st and mlk jr",
+          "mlk jr and 63rd street",
+          "63rd street and mlk jr",
+          "mlk and 63rd st",
+          "63rd st and mlk",
+          "mlk and 63rd street",
+          "63rd street and mlk",
+          "mlk dr and 63rd",
+          "63rd and mlk dr",
+          "mlk dr 63rd",
+          "63rd mlk dr",
+          "mlk dr and 63",
+          "63 and mlk dr",
+          "mlk dr 63",
+          "63 mlk dr",
+          "mlk dr and 63rd st",
+          "63rd st and mlk dr",
+          "mlk dr and 63rd street",
+          "63rd street and mlk dr",
+          "mlk drive 63rd",
+          "63rd mlk drive",
+          "mlk drive and 63",
+          "63 and mlk drive",
+          "mlk drive 63",
+          "63 mlk drive",
+          "mlk drive and 63rd st",
+          "63rd st and mlk drive",
+          "mlk drive and 63rd street",
+          "63rd street and mlk drive",
+          "king dr and 63rd",
+          "63rd and king dr",
+          "king dr 63rd",
+          "63rd king dr",
+          "king dr and 63",
+          "63 and king dr",
+          "king dr 63",
+          "63 king dr",
+          "king dr and 63rd st",
+          "63rd st and king dr",
+          "king dr and 63rd street",
+          "63rd street and king dr",
+          "king drive 63rd",
+          "63rd king drive",
+          "king drive and 63",
+          "63 and king drive",
+          "king drive 63",
+          "63 king drive",
+          "king drive and 63rd st",
+          "63rd st and king drive",
+          "king drive and 63rd street",
+          "63rd street and king drive",
+          "king and 63rd st",
+          "63rd st and king",
+          "king and 63rd street",
+          "63rd street and king",
+          "martin luther king and 63rd st",
+          "63rd st and martin luther king",
+          "martin luther king and 63rd street",
+          "63rd street and martin luther king",
+          "martin luther king dr and 63rd",
+          "63rd and martin luther king dr",
+          "martin luther king dr 63rd",
+          "63rd martin luther king dr",
+          "martin luther king dr and 63",
+          "63 and martin luther king dr",
+          "martin luther king dr 63",
+          "63 martin luther king dr",
+          "martin luther king dr and 63rd st",
+          "63rd st and martin luther king dr",
+          "martin luther king dr and 63rd street",
+          "63rd street and martin luther king dr",
+          "mlk jr dr and 63rd",
+          "63rd and mlk jr dr",
+          "mlk jr dr 63rd",
+          "63rd mlk jr dr",
+          "mlk jr dr and 63",
+          "63 and mlk jr dr",
+          "mlk jr dr 63",
+          "63 mlk jr dr",
+          "mlk jr dr and 63rd st",
+          "63rd st and mlk jr dr",
+          "mlk jr dr and 63rd street",
+          "63rd street and mlk jr dr"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eberhart Ave & 61st St",
+        "tier": 100,
+        "aliases": [
+          "eberhart and 61st",
+          "61st and eberhart",
+          "eberhart 61st",
+          "61st eberhart",
+          "eberhart and 61",
+          "61 and eberhart",
+          "eberhart 61",
+          "61 eberhart",
+          "eberhart 61st st",
+          "eberhart and 61st st",
+          "61st st and eberhart",
+          "eberhart and 61st street",
+          "61st street and eberhart",
+          "eberhart ave and 61st",
+          "61st and eberhart ave",
+          "eberhart ave 61st",
+          "61st eberhart ave",
+          "eberhart ave and 61st st",
+          "61st st and eberhart ave",
+          "eberhart ave and 61st street",
+          "61st street and eberhart ave",
+          "eberhart avenue and 61st street",
+          "61st street and eberhart avenue",
+          "eberhart avenue and 61st"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Woodlawn Ave & 61st St",
+        "tier": 85,
+        "aliases": [
+          "woodlawn and 61st",
+          "61st and woodlawn",
+          "woodlawn 61st",
+          "61st woodlawn",
+          "woodlawn and 61",
+          "61 and woodlawn",
+          "woodlawn 61",
+          "61 woodlawn",
+          "woodlawn 61st st",
+          "woodlawn and 61st st",
+          "61st st and woodlawn",
+          "woodlawn and 61st street",
+          "61st street and woodlawn",
+          "woodlawn ave and 61st",
+          "61st and woodlawn ave",
+          "woodlawn ave 61st",
+          "61st woodlawn ave",
+          "woodlawn ave and 61st st",
+          "61st st and woodlawn ave",
+          "woodlawn ave and 61st street",
+          "61st street and woodlawn ave",
+          "woodlawn avenue and 61st street",
+          "61st street and woodlawn avenue",
+          "woodlawn avenue and 61st",
+          "woodlawn and 60th",
+          "60th and woodlawn",
+          "woodlawn 60th",
+          "60th woodlawn",
+          "woodlawn and 60",
+          "60 and woodlawn",
+          "woodlawn 60",
+          "60 woodlawn"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "St Lawrence Ave & 63rd St",
+        "tier": 100,
+        "aliases": [
+          "st lawrence and 63rd",
+          "63rd and st lawrence",
+          "st lawrence 63rd",
+          "63rd st lawrence",
+          "st lawrence and 63",
+          "63 and st lawrence",
+          "st lawrence 63",
+          "63 st lawrence",
+          "saint lawrence and 63rd",
+          "63rd and saint lawrence",
+          "saint lawrence 63rd",
+          "63rd saint lawrence",
+          "saint lawrence and 63",
+          "63 and saint lawrence",
+          "saint lawrence 63",
+          "63 saint lawrence",
+          "st lawrence 63rd st",
+          "st lawrence and 63rd st",
+          "63rd st and st lawrence",
+          "st lawrence and 63rd street",
+          "63rd street and st lawrence",
+          "st lawrence ave and 63rd",
+          "63rd and st lawrence ave",
+          "st lawrence ave 63rd",
+          "63rd st lawrence ave",
+          "st lawrence ave and 63rd st",
+          "63rd st and st lawrence ave",
+          "st lawrence ave and 63rd street",
+          "63rd street and st lawrence ave",
+          "saint lawrence and 63rd st",
+          "63rd st and saint lawrence",
+          "saint lawrence and 63rd street",
+          "63rd street and saint lawrence",
+          "st lawrence avenue and 63rd street",
+          "63rd street and st lawrence avenue",
+          "st lawrence avenue and 63rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hyde Park Blvd & 53rd St",
+        "tier": 85,
+        "aliases": [
+          "hyde park and 53rd",
+          "53rd and hyde park",
+          "hyde park 53rd",
+          "53rd hyde park",
+          "hyde park and 53",
+          "53 and hyde park",
+          "hyde park 53",
+          "53 hyde park",
+          "hyde park blvd and 53rd",
+          "53rd and hyde park blvd",
+          "hyde park blvd 53rd",
+          "53rd hyde park blvd",
+          "hyde park blvd and 53",
+          "53 and hyde park blvd",
+          "hyde park blvd 53",
+          "53 hyde park blvd",
+          "hpb and 53rd",
+          "53rd and hpb",
+          "hyde park 53rd st",
+          "hyde park and 53rd st",
+          "53rd st and hyde park",
+          "hyde park and 53rd street",
+          "53rd street and hyde park",
+          "hyde park blvd and 53rd st",
+          "53rd st and hyde park blvd",
+          "hyde park blvd and 53rd street",
+          "53rd street and hyde park blvd",
+          "hyde park boulevard and 53rd",
+          "53rd and hyde park boulevard",
+          "hyde park boulevard 53rd",
+          "53rd hyde park boulevard",
+          "hyde park boulevard and 53",
+          "53 and hyde park boulevard",
+          "hyde park boulevard 53",
+          "53 hyde park boulevard",
+          "hyde park boulevard and 53rd st",
+          "53rd st and hyde park boulevard",
+          "hyde park boulevard and 53rd street",
+          "53rd street and hyde park boulevard",
+          "hpb 53rd",
+          "53rd hpb",
+          "hpb and 53",
+          "53 and hpb",
+          "hpb 53",
+          "53 hpb",
+          "hpb and 53rd st",
+          "53rd st and hpb",
+          "hpb and 53rd street",
+          "53rd street and hpb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hyde Park Blvd & 55th St",
+        "tier": 85,
+        "aliases": [
+          "hyde park and 55th",
+          "55th and hyde park",
+          "hyde park 55th",
+          "55th hyde park",
+          "hyde park and 55",
+          "55 and hyde park",
+          "hyde park 55",
+          "55 hyde park",
+          "hyde park blvd and 55th",
+          "55th and hyde park blvd",
+          "hyde park blvd 55th",
+          "55th hyde park blvd",
+          "hyde park blvd and 55",
+          "55 and hyde park blvd",
+          "hyde park blvd 55",
+          "55 hyde park blvd",
+          "hpb and 55th",
+          "55th and hpb",
+          "hyde park 55th st",
+          "hyde park and 55th st",
+          "55th st and hyde park",
+          "hyde park and 55th street",
+          "55th street and hyde park",
+          "hyde park blvd and 55th st",
+          "55th st and hyde park blvd",
+          "hyde park blvd and 55th street",
+          "55th street and hyde park blvd",
+          "hyde park boulevard and 55th",
+          "55th and hyde park boulevard",
+          "hyde park boulevard 55th",
+          "55th hyde park boulevard",
+          "hyde park boulevard and 55",
+          "55 and hyde park boulevard",
+          "hyde park boulevard 55",
+          "55 hyde park boulevard",
+          "hyde park boulevard and 55th st",
+          "55th st and hyde park boulevard",
+          "hyde park boulevard and 55th street",
+          "55th street and hyde park boulevard",
+          "hpb 55th",
+          "55th hpb",
+          "hpb and 55",
+          "55 and hpb",
+          "hpb 55",
+          "55 hpb",
+          "hpb and 55th st",
+          "55th st and hpb",
+          "hpb and 55th street",
+          "55th street and hpb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harold Washington Park",
+        "tier": 100,
+        "aliases": [
+          "harold washington",
+          "harold washington park rack"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A public rack with three spaces, not a full dock."
+      },
+      {
+        "a": "Woodlawn Ave & 63rd St",
+        "tier": 85,
+        "aliases": [
+          "woodlawn and 63rd",
+          "63rd and woodlawn",
+          "woodlawn 63rd",
+          "63rd woodlawn",
+          "woodlawn and 63",
+          "63 and woodlawn",
+          "woodlawn 63",
+          "63 woodlawn",
+          "woodlawn and 63rd north",
+          "woodlawn and 63rd south",
+          "woodlawn 63rd st",
+          "woodlawn and 63rd st",
+          "63rd st and woodlawn",
+          "woodlawn and 63rd street",
+          "63rd street and woodlawn",
+          "woodlawn ave and 63rd",
+          "63rd and woodlawn ave",
+          "woodlawn ave 63rd",
+          "63rd woodlawn ave",
+          "woodlawn ave and 63rd st",
+          "63rd st and woodlawn ave",
+          "woodlawn ave and 63rd street",
+          "63rd street and woodlawn ave",
+          "woodlawn avenue and 63rd street",
+          "63rd street and woodlawn avenue",
+          "woodlawn avenue and 63rd"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Two public racks, north and south, with one space each."
+      },
+      {
+        "a": "Harper Ave & 63rd St",
+        "tier": 100,
+        "aliases": [
+          "harper and 63rd",
+          "63rd and harper",
+          "harper 63rd",
+          "63rd harper",
+          "harper and 63",
+          "63 and harper",
+          "harper 63",
+          "63 harper",
+          "harper 63rd st",
+          "harper and 63rd st",
+          "63rd st and harper",
+          "harper and 63rd street",
+          "63rd street and harper",
+          "harper ave and 63rd",
+          "63rd and harper ave",
+          "harper ave 63rd",
+          "63rd harper ave",
+          "harper ave and 63rd st",
+          "63rd st and harper ave",
+          "harper ave and 63rd street",
+          "63rd street and harper ave",
+          "harper avenue and 63rd street",
+          "63rd street and harper avenue",
+          "harper avenue and 63rd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Evans Ave & 63rd St",
+        "tier": 100,
+        "aliases": [
+          "evans and 63rd",
+          "63rd and evans",
+          "evans 63rd",
+          "63rd evans",
+          "evans and 63",
+          "63 and evans",
+          "evans 63",
+          "63 evans",
+          "evans 63rd st",
+          "evans and 63rd st",
+          "63rd st and evans",
+          "evans and 63rd street",
+          "63rd street and evans",
+          "evans ave and 63rd",
+          "63rd and evans ave",
+          "evans ave 63rd",
+          "63rd evans ave",
+          "evans ave and 63rd st",
+          "63rd st and evans ave",
+          "evans ave and 63rd street",
+          "63rd street and evans ave",
+          "evans avenue and 63rd street",
+          "63rd street and evans avenue",
+          "evans avenue and 63rd"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A public rack with two spaces."
+      },
+      {
+        "a": "Kimbark Ave & 63rd St",
+        "tier": 100,
+        "aliases": [
+          "kimbark and 63rd",
+          "63rd and kimbark",
+          "kimbark 63rd",
+          "63rd kimbark",
+          "kimbark and 63",
+          "63 and kimbark",
+          "kimbark 63",
+          "63 kimbark",
+          "kimbark 63rd st",
+          "kimbark and 63rd st",
+          "63rd st and kimbark",
+          "kimbark and 63rd street",
+          "63rd street and kimbark",
+          "kimbark ave and 63rd",
+          "63rd and kimbark ave",
+          "kimbark ave 63rd",
+          "63rd kimbark ave",
+          "kimbark ave and 63rd st",
+          "63rd st and kimbark ave",
+          "kimbark ave and 63rd street",
+          "63rd street and kimbark ave",
+          "kimbark avenue and 63rd street",
+          "63rd street and kimbark avenue",
+          "kimbark avenue and 63rd"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Washington Park Ct & 51st St",
+        "tier": 100,
+        "aliases": [
+          "washington park and 51st",
+          "51st and washington park",
+          "washington park 51st",
+          "51st washington park",
+          "washington park and 51",
+          "51 and washington park",
+          "washington park 51",
+          "51 washington park",
+          "washington park ct and 51st",
+          "51st and washington park ct",
+          "washington park ct 51st",
+          "51st washington park ct",
+          "washington park ct and 51",
+          "51 and washington park ct",
+          "washington park ct 51",
+          "51 washington park ct",
+          "washington park court and 51st",
+          "51st and washington park court",
+          "washington park court 51st",
+          "51st washington park court",
+          "washington park court and 51",
+          "51 and washington park court",
+          "washington park court 51",
+          "51 washington park court",
+          "washington park 51st st",
+          "washington park and 51st st",
+          "51st st and washington park",
+          "washington park and 51st street",
+          "51st street and washington park",
+          "washington park ct and 51st st",
+          "51st st and washington park ct",
+          "washington park ct and 51st street",
+          "51st street and washington park ct",
+          "washington park court and 51st st",
+          "51st st and washington park court",
+          "washington park court and 51st street",
+          "51st street and washington park court"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lake Shore Dr & Hayes Dr",
+        "tier": 100,
+        "aliases": [
+          "lake shore and hayes",
+          "hayes and lake shore",
+          "lake shore hayes",
+          "hayes lake shore",
+          "lake shore drive and hayes",
+          "hayes and lake shore drive",
+          "lake shore drive hayes",
+          "hayes lake shore drive",
+          "lsd and hayes",
+          "hayes and lsd",
+          "lsd hayes",
+          "hayes lsd",
+          "lake shore drive and hayes drive",
+          "hayes drive and lake shore drive",
+          "lake shore drive hayes drive",
+          "hayes drive lake shore drive",
+          "lake shore 63rd st",
+          "lake shore and 63rd",
+          "63rd and lake shore",
+          "lake shore 63rd",
+          "63rd lake shore",
+          "lake shore and 63",
+          "63 and lake shore",
+          "lake shore 63",
+          "63 lake shore",
+          "lake shore and 63rd st",
+          "63rd st and lake shore",
+          "lake shore and 63rd street",
+          "63rd street and lake shore",
+          "lake shore dr and 63rd",
+          "63rd and lake shore dr",
+          "lake shore dr 63rd",
+          "63rd lake shore dr",
+          "lake shore dr and 63",
+          "63 and lake shore dr",
+          "lake shore dr 63",
+          "63 lake shore dr",
+          "lake shore dr and 63rd st",
+          "63rd st and lake shore dr",
+          "lake shore dr and 63rd street",
+          "63rd street and lake shore dr",
+          "lake shore drive and 63rd",
+          "63rd and lake shore drive",
+          "lake shore drive 63rd",
+          "63rd lake shore drive",
+          "lake shore drive and 63",
+          "63 and lake shore drive",
+          "lake shore drive 63",
+          "63 lake shore drive",
+          "lake shore drive and 63rd st",
+          "63rd st and lake shore drive",
+          "lake shore drive and 63rd street",
+          "63rd street and lake shore drive",
+          "lsd and 63rd",
+          "63rd and lsd",
+          "lsd 63rd",
+          "63rd lsd",
+          "lsd and 63",
+          "63 and lsd",
+          "lsd 63",
+          "63 lsd",
+          "lsd and 63rd st",
+          "63rd st and lsd",
+          "lsd and 63rd street",
+          "63rd street and lsd",
+          "lsd and hayes drive"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cornell Dr & Hayes Dr",
+        "tier": 100,
+        "aliases": [
+          "cornell and hayes",
+          "hayes and cornell",
+          "cornell hayes",
+          "hayes cornell",
+          "cornell drive and hayes drive",
+          "hayes drive and cornell drive",
+          "cornell drive hayes drive",
+          "hayes drive cornell drive",
+          "cornell 63rd st",
+          "cornell and 63rd",
+          "63rd and cornell",
+          "cornell 63rd",
+          "63rd cornell",
+          "cornell and 63",
+          "63 and cornell",
+          "cornell 63",
+          "63 cornell",
+          "cornell and 63rd st",
+          "63rd st and cornell",
+          "cornell and 63rd street",
+          "63rd street and cornell",
+          "cornell dr and 63rd",
+          "63rd and cornell dr",
+          "cornell dr 63rd",
+          "63rd cornell dr",
+          "cornell dr and 63",
+          "63 and cornell dr",
+          "cornell dr 63",
+          "63 cornell dr",
+          "cornell dr and 63rd st",
+          "63rd st and cornell dr",
+          "cornell dr and 63rd street",
+          "63rd street and cornell dr",
+          "cornell drive and 63rd",
+          "63rd and cornell drive",
+          "cornell drive 63rd",
+          "63rd cornell drive",
+          "cornell drive and 63",
+          "63 and cornell drive",
+          "cornell drive 63",
+          "63 cornell drive",
+          "cornell drive and 63rd st",
+          "63rd st and cornell drive",
+          "cornell drive and 63rd street",
+          "63rd street and cornell drive",
+          "cornell dr and hayes",
+          "hayes dr and cornell"
+        ],
+        "src": [
+          0,
+          3,
+          4
+        ],
+        "note": "Five rides began here in July 2022 and two that October. No longer on the map."
+      }
+    ]
   }
 ]

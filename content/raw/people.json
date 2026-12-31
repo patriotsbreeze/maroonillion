@@ -27358,5 +27358,6349 @@
         "note": "Only as a portrait on a wall. He starred in the first Looney Tunes cartoon."
       }
     ]
+  },
+  {
+    "id": "people-chicago-sky",
+    "category": "people",
+    "prompt": "Name someone who has played for the Chicago Sky.",
+    "hint": "The WNBA team. Any season, at least one game.",
+    "rule": "Any player who appeared in at least one official WNBA game for the Chicago Sky, 2006 through the 2026 season. Reject coaches, preseason only players, and draft picks or signings who never got into a game (such as Ajša Sivka).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.basketball-reference.com/wnba/teams/CHI/players.html",
+        "title": "Chicago Sky players, Basketball Reference"
+      },
+      {
+        "url": "https://cdn.wnba.com/sites/1611661329/2026/05/2026-Chicago-Sky-Media-Guide.pdf",
+        "title": "2026 Chicago Sky Media Guide, all-time roster and draft history"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Chicago_Sky_season",
+        "title": "2026 Chicago Sky season, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kahleah_Copper",
+        "title": "Kahleah Copper, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gabriela_Jaquez",
+        "title": "Gabriela Jaquez, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Epiphanny_Prince",
+        "title": "Epiphanny Prince, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stacey_Dales",
+        "title": "Stacey Dales, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Abi_Olajuwon",
+        "title": "Abi Olajuwon, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shyla_Heal",
+        "title": "Shyla Heal, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ticha_Penicheiro",
+        "title": "Ticha Penicheiro, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Brooke_Wyckoff",
+        "title": "Brooke Wyckoff, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Swin_Cash",
+        "title": "Swin Cash, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Candace Parker",
+        "tier": 10,
+        "aliases": [
+          "candace",
+          "candice parker",
+          "candance parker"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two seasons, 55 regular season games."
+      },
+      {
+        "a": "Angel Reese",
+        "tier": 10,
+        "aliases": [
+          "reese",
+          "angel",
+          "reece",
+          "angel reece",
+          "angel rese",
+          "bayou barbie",
+          "chi barbie",
+          "chi town barbie"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Drafted seventh in 2024, traded to Atlanta in April 2026 for two first round picks."
+      },
+      {
+        "a": "Kamilla Cardoso",
+        "tier": 30,
+        "aliases": [
+          "cardoso",
+          "kamilla",
+          "camila cardoso",
+          "kamila cardoso",
+          "camilla cardoso",
+          "cardozo",
+          "kamilla cardozo"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Drafted third in 2024, four picks ahead of Angel Reese."
+      },
+      {
+        "a": "Elena Delle Donne",
+        "tier": 30,
+        "aliases": [
+          "donne",
+          "delle donne",
+          "edd",
+          "elena",
+          "della donne",
+          "elena della donne",
+          "dela donne",
+          "elena deladonne",
+          "deledonne"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Second overall pick in 2013. Averaged 20.5 points over four Sky seasons."
+      },
+      {
+        "a": "Skylar Diggins",
+        "tier": 30,
+        "aliases": [
+          "diggins",
+          "skylar",
+          "skylar diggins smith",
+          "diggins smith",
+          "skyler diggins",
+          "sky diggins",
+          "skydigg"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Has an ESPY and a regional Emmy."
+      },
+      {
+        "a": "Courtney Vandersloot",
+        "tier": 30,
+        "aliases": [
+          "vandersloot",
+          "sloot",
+          "vander sloot",
+          "courtney vandersloot quigley",
+          "vandersloat",
+          "courtney sloot",
+          "vandersloop"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Franchise leader in games, points, assists and steals. Married to Allie Quigley, who is second in games."
+      },
+      {
+        "a": "Hailey Van Lith",
+        "tier": 30,
+        "aliases": [
+          "lith",
+          "van lith",
+          "hvl",
+          "hailey",
+          "haley van lith",
+          "vanlith",
+          "hayley van lith",
+          "hailey vanlith"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Drafted 11th in 2025, one pick after the Sky took Ajša Sivka."
+      },
+      {
+        "a": "DiJonai Carrington",
+        "tier": 60,
+        "aliases": [
+          "carrington",
+          "dijonai",
+          "nai carrington",
+          "dijonay carrington",
+          "dejonai carrington",
+          "carington"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Her father Darren spent eight years in the NFL."
+      },
+      {
+        "a": "Chennedy Carter",
+        "tier": 60,
+        "aliases": [
+          "chennedy",
+          "kennedy carter",
+          "chenedy carter",
+          "hollywood carter"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Natasha Cloud",
+        "tier": 60,
+        "aliases": [
+          "cloud",
+          "tash cloud",
+          "natasha clouds",
+          "tasha cloud"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kahleah Copper",
+        "tier": 60,
+        "aliases": [
+          "copper",
+          "kahleah",
+          "kah copper",
+          "kalea copper",
+          "kaleah copper",
+          "khalea copper",
+          "cooper",
+          "kahleah cooper"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Finals MVP when the Sky won their first title in 2021."
+      },
+      {
+        "a": "Diamond DeShields",
+        "tier": 60,
+        "aliases": [
+          "deshields",
+          "diamond",
+          "de shields",
+          "diamond de shields",
+          "deshield"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dana Evans",
+        "tier": 60,
+        "aliases": [
+          "evans",
+          "dana evens",
+          "danna evans"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sylvia Fowles",
+        "tier": 60,
+        "aliases": [
+          "fowles",
+          "syl fowles",
+          "sylvia fowls",
+          "fowls",
+          "sylvia fowler",
+          "big syl",
+          "sweet syl"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Second overall pick in 2008. Third on the Sky scoring list."
+      },
+      {
+        "a": "Rickea Jackson",
+        "tier": 60,
+        "aliases": [
+          "rickea",
+          "rikea jackson",
+          "rickia jackson",
+          "ricki jackson"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Four games in 2026, averaging 18 points."
+      },
+      {
+        "a": "Gabriela Jaquez",
+        "tier": 60,
+        "aliases": [
+          "jaquez",
+          "gabby jaquez",
+          "gabi jaquez",
+          "jacquez",
+          "gabriela jacquez",
+          "gabriella jaquez",
+          "jaime jaquez sister"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Fifth pick in 2026. Her older brother Jaime plays in the NBA."
+      },
+      {
+        "a": "Marina Mabrey",
+        "tier": 60,
+        "aliases": [
+          "mabrey",
+          "marina",
+          "mabry",
+          "marina mabry",
+          "mabery"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kate Martin",
+        "tier": 60,
+        "aliases": [
+          "martin",
+          "money martin",
+          "kate marten",
+          "kate money martin"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Two games and 26 minutes in a Sky uniform."
+      },
+      {
+        "a": "Allie Quigley",
+        "tier": 60,
+        "aliases": [
+          "quigley",
+          "ally quigley",
+          "quigly",
+          "allie quigly",
+          "alli quigley",
+          "alexandria quigley"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Went to DePaul, then played 313 games for the Sky."
+      },
+      {
+        "a": "Azura Stevens",
+        "tier": 60,
+        "aliases": [
+          "stevens",
+          "azura",
+          "z stevens",
+          "azura stephens",
+          "stephens",
+          "azurae stevens"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lindsay Allen",
+        "tier": 85,
+        "aliases": [
+          "lindsey allen",
+          "linds allen",
+          "lyndsay allen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rebecca Allen",
+        "tier": 85,
+        "aliases": [
+          "bec allen",
+          "becca allen",
+          "beck allen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ariel Atkins",
+        "tier": 85,
+        "aliases": [
+          "atkins",
+          "ariel adkins",
+          "adkins",
+          "arielle atkins"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rachel Banham",
+        "tier": 85,
+        "aliases": [
+          "banham",
+          "rachel bannam",
+          "bannam",
+          "banam",
+          "rachel bantham"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Scored 60 in a college game at Minnesota, which tied the NCAA record."
+      },
+      {
+        "a": "Imani McGee-Stafford",
+        "tier": 85,
+        "aliases": [
+          "stafford",
+          "imani boyette",
+          "boyette",
+          "mcgee stafford",
+          "imani mcgee",
+          "imani stafford",
+          "imani"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lexie Brown",
+        "tier": 85,
+        "aliases": [
+          "lexi brown",
+          "alexis brown",
+          "lexy brown"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Swin Cash",
+        "tier": 85,
+        "aliases": [
+          "cash",
+          "swin",
+          "swintayla cash",
+          "swin cash canal"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ],
+        "note": "Won three WNBA titles, none of them with the Sky."
+      },
+      {
+        "a": "Sydney Colson",
+        "tier": 85,
+        "aliases": [
+          "colson",
+          "syd colson",
+          "sidney colson",
+          "colsen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Aicha Coulibaly",
+        "tier": 85,
+        "aliases": [
+          "coulibaly",
+          "aicha",
+          "aisha coulibaly",
+          "coulibali",
+          "colibaly"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Stacey Dales",
+        "tier": 85,
+        "aliases": [
+          "dales",
+          "stacy dales",
+          "stacey dales schuman",
+          "stacy dale"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Now a reporter on NFL Network."
+      },
+      {
+        "a": "Kaela Davis",
+        "tier": 85,
+        "aliases": [
+          "kayla davis",
+          "kaela",
+          "kaila davis"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Marquesha Davis",
+        "tier": 85,
+        "aliases": [
+          "marquesha",
+          "markesha davis",
+          "marquisha davis"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two games, two points."
+      },
+      {
+        "a": "Erika de Souza",
+        "tier": 85,
+        "aliases": [
+          "souza",
+          "de souza",
+          "desouza",
+          "erica de souza",
+          "erika desouza",
+          "de sousa"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stefanie Dolson",
+        "tier": 85,
+        "aliases": [
+          "dolson",
+          "stef dolson",
+          "stephanie dolson",
+          "big mama stef",
+          "dolsen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Candice Dupree",
+        "tier": 85,
+        "aliases": [
+          "dupree",
+          "candace dupree",
+          "du pree",
+          "candice dupre"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The first college draft pick in Sky history, fourth overall in 2006."
+      },
+      {
+        "a": "Rebekah Gardner",
+        "tier": 85,
+        "aliases": [
+          "gardner",
+          "rebecca gardner",
+          "bekah gardner",
+          "gardener"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kysre Gondrezick",
+        "tier": 85,
+        "aliases": [
+          "gondrezick",
+          "kysre",
+          "kysre gondrezik",
+          "gondrezik",
+          "gondreznick"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Five games in 2024 for 16 minutes in total."
+      },
+      {
+        "a": "Isabelle Harrison",
+        "tier": 85,
+        "aliases": [
+          "harrison",
+          "izzy harrison",
+          "isabel harrison",
+          "isabella harrison"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ruthy Hebard",
+        "tier": 85,
+        "aliases": [
+          "hebard",
+          "ruthie hebard",
+          "ruthy",
+          "hebbard",
+          "ruth hebard"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Moriah Jefferson",
+        "tier": 85,
+        "aliases": [
+          "jefferson",
+          "mo jefferson",
+          "mariah jefferson",
+          "moriah jeferson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Betnijah Laney-Hamilton",
+        "tier": 85,
+        "aliases": [
+          "hamilton",
+          "betnijah laney",
+          "laney",
+          "laney hamilton",
+          "betnijah",
+          "benijah laney",
+          "betnijah hamilton"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jantel Lavender",
+        "tier": 85,
+        "aliases": [
+          "lavender",
+          "jantel",
+          "chantel lavender",
+          "lavendar",
+          "jantel lavendar"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Emma Meesseman",
+        "tier": 85,
+        "aliases": [
+          "meesseman",
+          "meeseman",
+          "emma meeseman",
+          "messeman",
+          "emma messeman",
+          "meesemann"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Astou Ndour-Fall",
+        "tier": 85,
+        "aliases": [
+          "fall",
+          "astou ndour",
+          "ndour",
+          "ndour fall",
+          "astou",
+          "n dour"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kia Nurse",
+        "tier": 85,
+        "aliases": [
+          "nurse",
+          "kia",
+          "kia nurce"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Michaela Onyenwere",
+        "tier": 85,
+        "aliases": [
+          "onyenwere",
+          "mic onyenwere",
+          "michaela o",
+          "onyewere",
+          "onyenwhere",
+          "mikayla onyenwere"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cheyenne Parker-Tyus",
+        "tier": 85,
+        "aliases": [
+          "tyus",
+          "cheyenne parker",
+          "parker tyus",
+          "cheyanne parker",
+          "cheyenne"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ticha Penicheiro",
+        "tier": 85,
+        "aliases": [
+          "penicheiro",
+          "ticha",
+          "penichero",
+          "ticha penichero",
+          "patricia penicheiro"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "Portuguese point guard who finished her WNBA career here in 2012. Now a sports agent."
+      },
+      {
+        "a": "Jia Perkins",
+        "tier": 85,
+        "aliases": [
+          "perkins",
+          "gia perkins",
+          "jia",
+          "jia perkin"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The first player the Sky picked in their 2006 expansion draft."
+      },
+      {
+        "a": "Cappie Pondexter",
+        "tier": 85,
+        "aliases": [
+          "pondexter",
+          "cappie",
+          "poindexter",
+          "cappie poindexter"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Epiphanny Prince",
+        "tier": 85,
+        "aliases": [
+          "epiphany prince",
+          "epiphanny",
+          "epiphany",
+          "piph prince"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "Once scored 113 points in a high school game."
+      },
+      {
+        "a": "Katie Lou Samuelson",
+        "tier": 85,
+        "aliases": [
+          "samuelson",
+          "katie lou",
+          "katie samuelson",
+          "kls",
+          "samuelsen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jacy Sheldon",
+        "tier": 85,
+        "aliases": [
+          "sheldon",
+          "jacy",
+          "jacey sheldon",
+          "jaycee sheldon",
+          "jacy shelton",
+          "shelton"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Alanna Smith",
+        "tier": 85,
+        "aliases": [
+          "smith",
+          "alana smith",
+          "lani smith",
+          "allana smith"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sydney Taylor",
+        "tier": 85,
+        "aliases": [
+          "syd taylor",
+          "sidney taylor"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kristi Toliver",
+        "tier": 85,
+        "aliases": [
+          "toliver",
+          "kristy toliver",
+          "kristie toliver",
+          "tolliver",
+          "kristi tolliver"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brianna Turner",
+        "tier": 85,
+        "aliases": [
+          "turner",
+          "bri turner",
+          "briana turner",
+          "breanna turner"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Maddy Westbeld",
+        "tier": 85,
+        "aliases": [
+          "westbeld",
+          "maddie westbeld",
+          "westfeld",
+          "maddy westfeld",
+          "madelyn westbeld"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Courtney Williams",
+        "tier": 85,
+        "aliases": [
+          "court williams",
+          "courtney willams"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Elizabeth Williams",
+        "tier": 85,
+        "aliases": [
+          "liz williams",
+          "e williams",
+          "ewill"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gabby Williams",
+        "tier": 85,
+        "aliases": [
+          "gabi williams",
+          "gabrielle williams",
+          "gaby williams"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tamera Young",
+        "tier": 85,
+        "aliases": [
+          "young",
+          "tamara young",
+          "tamera yung",
+          "t young"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Nine Sky seasons and 250 games, third most in team history."
+      },
+      {
+        "a": "Li Yueru",
+        "tier": 85,
+        "aliases": [
+          "yueru",
+          "yueru li",
+          "li yue ru",
+          "li yuru"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kayla Alexander",
+        "tier": 100,
+        "aliases": [
+          "alexander",
+          "kala alexander",
+          "kaila alexander"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Three games, nine points."
+      },
+      {
+        "a": "Julie Allemand",
+        "tier": 100,
+        "aliases": [
+          "allemand",
+          "julie alemand",
+          "juli allemand"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kristine Anigwe",
+        "tier": 100,
+        "aliases": [
+          "anigwe",
+          "christine anigwe",
+          "kristin anigwe"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Mistie Bass",
+        "tier": 100,
+        "aliases": [
+          "bass",
+          "misty bass",
+          "mistie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Morgan Bertsch",
+        "tier": 100,
+        "aliases": [
+          "bertsch",
+          "morgan bertch",
+          "bertch"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chloe Bibby",
+        "tier": 100,
+        "aliases": [
+          "bibby",
+          "chloe bibbie",
+          "cloe bibby"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Angie Bjorklund",
+        "tier": 100,
+        "aliases": [
+          "bjorklund",
+          "bjorkland",
+          "angela bjorklund",
+          "angie bjorkland"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brittany Boyd",
+        "tier": 100,
+        "aliases": [
+          "boyd",
+          "brit boyd",
+          "brittney boyd",
+          "brittany boyd jones"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gennifer Brandon",
+        "tier": 100,
+        "aliases": [
+          "brandon",
+          "jennifer brandon",
+          "gennifer"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jessica Breland",
+        "tier": 100,
+        "aliases": [
+          "breland",
+          "jess breland",
+          "breeland",
+          "jessica breeland"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Coretta Brown",
+        "tier": 100,
+        "aliases": [
+          "corretta brown",
+          "coreta brown"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Adut Bulgak",
+        "tier": 100,
+        "aliases": [
+          "bulgak",
+          "adut",
+          "bulgac"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Michelle Campbell",
+        "tier": 100,
+        "aliases": [
+          "campbell",
+          "michele campbell",
+          "michelle cambell"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dominique Canty",
+        "tier": 100,
+        "aliases": [
+          "canty",
+          "dominique cantey",
+          "canti"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sydney Carter",
+        "tier": 100,
+        "aliases": [
+          "sidney carter",
+          "syd carter"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "One game, nine minutes, four points."
+      },
+      {
+        "a": "Quianna Chaney",
+        "tier": 100,
+        "aliases": [
+          "chaney",
+          "quiana chaney",
+          "quianna cheney"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kayte Christensen",
+        "tier": 100,
+        "aliases": [
+          "christensen",
+          "kate christensen",
+          "kayte christenson",
+          "kayte",
+          "christiansen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Shameka Christon",
+        "tier": 100,
+        "aliases": [
+          "christon",
+          "shamika christon",
+          "shameka christian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Courtney Clements",
+        "tier": 100,
+        "aliases": [
+          "clements",
+          "courtney clemens",
+          "clemmons"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Alaina Coates",
+        "tier": 100,
+        "aliases": [
+          "coates",
+          "elaina coates",
+          "alana coates",
+          "coats"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Claire Coggins",
+        "tier": 100,
+        "aliases": [
+          "coggins",
+          "clare coggins",
+          "claire cogins"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Katie Cronin",
+        "tier": 100,
+        "aliases": [
+          "cronin",
+          "kate cronin",
+          "katie cronan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Monique Currie",
+        "tier": 100,
+        "aliases": [
+          "currie",
+          "monique curry",
+          "mo currie"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Played two games for the Sky, both in 2007."
+      },
+      {
+        "a": "Clarissa Dos Santos",
+        "tier": 100,
+        "aliases": [
+          "santos",
+          "dos santos",
+          "clarissa",
+          "clarissa santos",
+          "clarrisa dos santos"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Aaryn Ellenberg",
+        "tier": 100,
+        "aliases": [
+          "ellenberg",
+          "erin ellenberg",
+          "aaryn ellenberg wiley",
+          "aryn ellenberg"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two games, one minute in total."
+      },
+      {
+        "a": "Shyra Ely-Gash",
+        "tier": 100,
+        "aliases": [
+          "gash",
+          "shyra ely",
+          "ely",
+          "ely gash",
+          "shyra"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Makayla Epps",
+        "tier": 100,
+        "aliases": [
+          "epps",
+          "mikayla epps",
+          "michaela epps"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jamierra Faulkner",
+        "tier": 100,
+        "aliases": [
+          "faulkner",
+          "jamiera faulkner",
+          "jamierra",
+          "falkner"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tye'sha Fluker",
+        "tier": 100,
+        "aliases": [
+          "fluker",
+          "tiesha fluker",
+          "flucker"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Markeisha Gatling",
+        "tier": 100,
+        "aliases": [
+          "gatling",
+          "markesha gatling",
+          "gattling",
+          "markeisha"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jacki Gemelos",
+        "tier": 100,
+        "aliases": [
+          "gemelos",
+          "jackie gemelos",
+          "gemellos"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sasha Goodlett",
+        "tier": 100,
+        "aliases": [
+          "goodlett",
+          "sascha goodlett",
+          "goodlet"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bashaara Graves",
+        "tier": 100,
+        "aliases": [
+          "graves",
+          "bashara graves",
+          "bashaara"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Keisha Hampton",
+        "tier": 100,
+        "aliases": [
+          "hampton",
+          "kesha hampton",
+          "keesha hampton"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Linnae Harper",
+        "tier": 100,
+        "aliases": [
+          "harper",
+          "linae harper",
+          "lynae harper"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Amber Harris",
+        "tier": 100,
+        "aliases": [
+          "harris",
+          "amber haris",
+          "ambar harris"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Shyla Heal",
+        "tier": 100,
+        "aliases": [
+          "heal",
+          "shayla heal",
+          "shyla heel",
+          "shyla"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ],
+        "note": "First round pick in 2021. Four games later she was traded to Dallas."
+      },
+      {
+        "a": "Khaalia Hillsman",
+        "tier": 100,
+        "aliases": [
+          "hillsman",
+          "khalia hillsman",
+          "kalia hillsman",
+          "hilsman"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "One game, one minute."
+      },
+      {
+        "a": "Jordan Hooper",
+        "tier": 100,
+        "aliases": [
+          "hooper",
+          "jordyn hooper",
+          "jordan hoper"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chelsea Hopkins",
+        "tier": 100,
+        "aliases": [
+          "hopkins",
+          "chelsey hopkins",
+          "chelsea hopkin"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sandora Irvin",
+        "tier": 100,
+        "aliases": [
+          "irvin",
+          "sandra irvin",
+          "irvine",
+          "sandora"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chloe Jackson",
+        "tier": 100,
+        "aliases": [
+          "cloe jackson",
+          "khloe jackson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Deanna Jackson",
+        "tier": 100,
+        "aliases": [
+          "deana jackson",
+          "diana jackson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Alisia Jenkins",
+        "tier": 100,
+        "aliases": [
+          "jenkins",
+          "alicia jenkins",
+          "alisha jenkins"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two games, three minutes, no points."
+      },
+      {
+        "a": "Cathy Joens",
+        "tier": 100,
+        "aliases": [
+          "joens",
+          "kathy joens",
+          "cathy jones"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stella Johnson",
+        "tier": 100,
+        "aliases": [
+          "johnson",
+          "stela johnson",
+          "stella johnston"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Four games, six minutes, no points."
+      },
+      {
+        "a": "Sika Koné",
+        "tier": 100,
+        "aliases": [
+          "kone",
+          "sika",
+          "sika koney"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cathrine Kraayeveld",
+        "tier": 100,
+        "aliases": [
+          "kraayeveld",
+          "catherine kraayeveld",
+          "kraayveld",
+          "krayeveld",
+          "kraayenveld"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tina Krajisnik",
+        "tier": 100,
+        "aliases": [
+          "krajisnik",
+          "krajsnik",
+          "tina krajishnik",
+          "krajisnick"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two games and five minutes in 2022."
+      },
+      {
+        "a": "Amanda Lassiter",
+        "tier": 100,
+        "aliases": [
+          "lassiter",
+          "amanda lasiter",
+          "amanda lassister"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stacey Lovelace",
+        "tier": 100,
+        "aliases": [
+          "lovelace",
+          "stacy lovelace",
+          "stacey lovelace tolbert",
+          "loveless"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Victoria Macaulay",
+        "tier": 100,
+        "aliases": [
+          "macaulay",
+          "vicky macaulay",
+          "mccauley",
+          "macauley",
+          "victoria mccauley"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Natasha Mack",
+        "tier": 100,
+        "aliases": [
+          "mack",
+          "tasha mack",
+          "natasha mac"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Three games in 2021, 16 minutes in total."
+      },
+      {
+        "a": "Anneli Maley",
+        "tier": 100,
+        "aliases": [
+          "maley",
+          "annelie maley",
+          "annelli maley",
+          "malley"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Morgan Maly",
+        "tier": 100,
+        "aliases": [
+          "maly",
+          "morgan mally",
+          "morgan malley"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Katie Mattera",
+        "tier": 100,
+        "aliases": [
+          "mattera",
+          "katy mattera",
+          "matera"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stephanie Mavunga",
+        "tier": 100,
+        "aliases": [
+          "mavunga",
+          "steph mavunga",
+          "mavungo"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Nikki McCray",
+        "tier": 100,
+        "aliases": [
+          "mccray",
+          "nikki mccray penson",
+          "niki mccray",
+          "mccrae",
+          "mccray penson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chasity Melvin",
+        "tier": 100,
+        "aliases": [
+          "melvin",
+          "chastity melvin",
+          "chasity"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Liz Moeggenberg",
+        "tier": 100,
+        "aliases": [
+          "moeggenberg",
+          "moegenberg",
+          "elizabeth moeggenberg",
+          "mogenberg"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Alex Montgomery",
+        "tier": 100,
+        "aliases": [
+          "montgomery",
+          "alexandria montgomery",
+          "alex montgomry"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Shay Murphy",
+        "tier": 100,
+        "aliases": [
+          "murphy",
+          "shea murphy",
+          "shae murphy",
+          "shay murphey"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chen Nan",
+        "tier": 100,
+        "aliases": [
+          "nan",
+          "nan chen",
+          "chen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chelsea Newton",
+        "tier": 100,
+        "aliases": [
+          "newton",
+          "chelsey newton",
+          "chelsea newtown"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bernadette Ngoyisa",
+        "tier": 100,
+        "aliases": [
+          "ngoyisa",
+          "ngoisa",
+          "bernadette ngoisa",
+          "ngoyissa"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Picked in the 2006 expansion draft, listed as from DR of the Congo."
+      },
+      {
+        "a": "Abi Olajuwon",
+        "tier": 100,
+        "aliases": [
+          "olajuwon",
+          "abby olajuwon",
+          "olajuwan",
+          "hakeem olajuwon daughter",
+          "abisola olajuwon",
+          "olajawon"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ],
+        "note": "Daughter of Hakeem Olajuwon. Played six games for the Sky."
+      },
+      {
+        "a": "Robyn Parks",
+        "tier": 100,
+        "aliases": [
+          "parks",
+          "robin parks",
+          "robyn park"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sonja Petrovic",
+        "tier": 100,
+        "aliases": [
+          "petrovic",
+          "sonia petrovic",
+          "sonya petrovic",
+          "petrovich"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Saylor Poffenbarger",
+        "tier": 100,
+        "aliases": [
+          "poffenbarger",
+          "sailor poffenbarger",
+          "poffenberger",
+          "saylor",
+          "saylor poffenberger"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Five games in 2026 without scoring a point."
+      },
+      {
+        "a": "Elaine Powell",
+        "tier": 100,
+        "aliases": [
+          "powell",
+          "elane powell",
+          "elaine powel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Armintie Herrington",
+        "tier": 100,
+        "aliases": [
+          "herrington",
+          "armintie price",
+          "armintie price herrington",
+          "armintie",
+          "arminty herrington",
+          "price"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Drafted third in 2007 as Armintie Price."
+      },
+      {
+        "a": "Alexis Prince",
+        "tier": 100,
+        "aliases": [
+          "alexus prince",
+          "lex prince"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brooke Queenan",
+        "tier": 100,
+        "aliases": [
+          "queenan",
+          "brook queenan",
+          "queenen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stephanie Raymond",
+        "tier": 100,
+        "aliases": [
+          "raymond",
+          "steph raymond",
+          "stefanie raymond"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ruth Riley",
+        "tier": 100,
+        "aliases": [
+          "riley",
+          "ruth riley hunter",
+          "ruth reilly",
+          "reilly"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ashley Robinson",
+        "tier": 100,
+        "aliases": [
+          "robinson",
+          "ashlee robinson",
+          "ashley robison"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Leah Rush",
+        "tier": 100,
+        "aliases": [
+          "rush",
+          "lea rush",
+          "leah rusch"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two games, 12 minutes, three points."
+      },
+      {
+        "a": "K.B. Sharp",
+        "tier": 100,
+        "aliases": [
+          "sharp",
+          "kb sharpe",
+          "sharpe",
+          "kb"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Michelle Snow",
+        "tier": 100,
+        "aliases": [
+          "snow",
+          "michele snow",
+          "michelle snowe"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Taylor Soule",
+        "tier": 100,
+        "aliases": [
+          "soule",
+          "tay soule",
+          "taylor soul",
+          "soul"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Carolyn Swords",
+        "tier": 100,
+        "aliases": [
+          "swords",
+          "caroline swords",
+          "carolyn sword",
+          "sword"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sparkle Taylor",
+        "tier": 100,
+        "aliases": [
+          "sparkle",
+          "sparkel taylor"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Carla Thomas",
+        "tier": 100,
+        "aliases": [
+          "karla thomas",
+          "carla tomas"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Christi Thomas",
+        "tier": 100,
+        "aliases": [
+          "christy thomas",
+          "kristi thomas",
+          "christie thomas"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Erin Thorn",
+        "tier": 100,
+        "aliases": [
+          "thorn",
+          "erin thorne",
+          "thorne",
+          "aaron thorn"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sevgi Uzun",
+        "tier": 100,
+        "aliases": [
+          "uzun",
+          "sevgi",
+          "uzum"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Avery Warley-Talbert",
+        "tier": 100,
+        "aliases": [
+          "talbert",
+          "avery warley",
+          "warley",
+          "warley talbert"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stephanie Watts",
+        "tier": 100,
+        "aliases": [
+          "watts",
+          "steph watts",
+          "stephanie watt"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Le'coe Willingham",
+        "tier": 100,
+        "aliases": [
+          "willingham",
+          "lecoe",
+          "willingam"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lindsay Wisdom-Hylton",
+        "tier": 100,
+        "aliases": [
+          "hylton",
+          "lindsay wisdom",
+          "wisdom hylton",
+          "lindsey wisdom hylton",
+          "wisdom"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brooke Wyckoff",
+        "tier": 100,
+        "aliases": [
+          "wyckoff",
+          "brook wyckoff",
+          "wycoff",
+          "brooke wycoff",
+          "wykoff"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "On the first Sky team in 2006. Now head coach at Florida State."
+      },
+      {
+        "a": "Sharnee Zoll",
+        "tier": 100,
+        "aliases": [
+          "zoll",
+          "sharnee zoll norman",
+          "zoll norman",
+          "sharnee",
+          "zol"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people-chicago-broadway-stars",
+    "category": "people",
+    "prompt": "Name a celebrity who's been in Chicago on Broadway.",
+    "hint": "The stage musical in New York, any year. Not the movie.",
+    "rule": "Accept anyone Playbill lists as a regular or replacement Roxie, Velma, Billy Flynn, Amos or Mama Morton in the 1975 or 1996 Broadway productions, plus the better known Mary Sunshines, and guest stars that Playbill or New York Theatre Guide count among the Broadway replacements. Reject the 2002 film cast (Zellweger, Zeta-Jones, Gere, Latifah, Reilly), people seen only in London, on tour or at the Hollywood Bowl (Hasselhoff, Lynda Carter, Kelly Osbourne, America Ferrera, Lucy Lawless), understudies, ensemble and creative team.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://playbill.com/personlistpage/person-list?production=00000150-aea2-d936-a7fd-eef6db350002&type=op",
+        "title": "Chicago (Broadway, 1996 to now), full cast and replacements, Playbill"
+      },
+      {
+        "url": "https://playbill.com/personlistpage/person-list?production=00000150-aea2-d936-a7fd-eef6cadc0000&type=op",
+        "title": "Chicago (Broadway, 1975 to 1977), full cast and replacements, Playbill"
+      },
+      {
+        "url": "https://www.broadway.com/buzz/207366/summer-blockbusters-chicago-by-the-numbersand-all-that-jazz/",
+        "title": "Chicago by the numbers, Broadway.com"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_(musical)",
+        "title": "Chicago (musical), Wikipedia"
+      },
+      {
+        "url": "https://playbill.com/article/from-melanie-griffith-to-wayne-brady-chicagos-coolest-casting-coups-com-337722",
+        "title": "Chicago's coolest casting coups, Playbill"
+      },
+      {
+        "url": "https://www.newyorktheatreguide.com/theatre-news/news/everything-you-need-to-know-about-the-musical-chicago-on-broadway",
+        "title": "Guide to Chicago on Broadway, New York Theatre Guide"
+      },
+      {
+        "url": "https://playbill.com/article/photo-call-world-champion-figure-skater-elvis-stojko-takes-first-bow-in-broadways-chicago-com-216147",
+        "title": "Elvis Stojko takes first bow in Chicago, Playbill"
+      },
+      {
+        "url": "https://playbill.com/article/pics-first-look-at-heisman-trophy-winner-eddie-george-in-chicago-com-377655",
+        "title": "First look at Eddie George in Chicago, Playbill"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Pamela Anderson",
+        "tier": 10,
+        "aliases": [
+          "pamela",
+          "pam anderson",
+          "pam",
+          "pamela andersen",
+          "pamela lee"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie from April 12 to June 5, 2022."
+      },
+      {
+        "a": "Ariana Madix",
+        "tier": 10,
+        "aliases": [
+          "ariana",
+          "ariana maddix",
+          "madix",
+          "maddox",
+          "ariana from vanderpump rules",
+          "arianna madix"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Two runs as Roxie in 2024, January to April and then all of August."
+      },
+      {
+        "a": "Whitney Leavitt",
+        "tier": 10,
+        "aliases": [
+          "whitney",
+          "whitney levitt",
+          "whitney leavit",
+          "leavitt",
+          "levitt",
+          "whitney from mormon wives"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Roxie to Mark Ballas's Billy Flynn. They were partners on Dancing with the Stars first."
+      },
+      {
+        "a": "Usher",
+        "tier": 30,
+        "aliases": [
+          "usher raymond",
+          "usher raymond iv",
+          "ushers",
+          "ursher"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn for under seven weeks, August 21 to October 6, 2006."
+      },
+      {
+        "a": "Brooke Shields",
+        "tier": 30,
+        "aliases": [
+          "brooke",
+          "brook shields",
+          "shields",
+          "brooke sheilds"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mel B",
+        "tier": 30,
+        "aliases": [
+          "melanie brown",
+          "scary spice",
+          "melanie b",
+          "spice girl",
+          "mel b spice girls",
+          "mel b from the spice girls"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Started as Roxie on December 26, 2016."
+      },
+      {
+        "a": "Jinkx Monsoon",
+        "tier": 30,
+        "aliases": [
+          "jinkx",
+          "jinx monsoon",
+          "jinx",
+          "monsoon",
+          "jinks monsoon"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton twice, in early 2023 and for just over two weeks in summer 2024."
+      },
+      {
+        "a": "Mark Ballas",
+        "tier": 30,
+        "aliases": [
+          "ballas",
+          "mark balas",
+          "mark from dancing with the stars"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn twice in 2026, April to May and July to August."
+      },
+      {
+        "a": "Alyssa Milano",
+        "tier": 30,
+        "aliases": [
+          "alyssa",
+          "milano",
+          "alissa milano",
+          "alyssa milano charmed"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Erika Jayne",
+        "tier": 30,
+        "aliases": [
+          "erika girardi",
+          "erica jayne",
+          "erika jane",
+          "erika",
+          "erica jane"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Her first run as Roxie ended March 11, 2020. She came back in January 2025."
+      },
+      {
+        "a": "Ashley Graham",
+        "tier": 30,
+        "aliases": [
+          "ashley graham model",
+          "ashly graham",
+          "ashleigh graham",
+          "graham"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sofia Vergara",
+        "tier": 30,
+        "aliases": [
+          "sofia",
+          "vergara",
+          "sophia vergara",
+          "gloria from modern family",
+          "sofia vergera"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton in 2009, for most of April 27 to June 7."
+      },
+      {
+        "a": "Brandy",
+        "tier": 30,
+        "aliases": [
+          "brandy norwood",
+          "norwood",
+          "brandi",
+          "moesha",
+          "brandy the singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michelle Williams",
+        "tier": 30,
+        "aliases": [
+          "michelle williams destinys child",
+          "michelle from destinys child",
+          "tenitra williams",
+          "michele williams"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Roxie from February 8 to April 13, 2010. The singer, not the actress."
+      },
+      {
+        "a": "Billy Ray Cyrus",
+        "tier": 30,
+        "aliases": [
+          "billy ray",
+          "cyrus",
+          "miley cyrus dad",
+          "miley cyruss dad",
+          "billy cyrus"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy played Billy, November 5 to December 23, 2012."
+      },
+      {
+        "a": "Bebe Neuwirth",
+        "tier": 30,
+        "aliases": [
+          "bebe",
+          "neuwirth",
+          "bb neuwirth",
+          "bebe newirth",
+          "lilith from cheers",
+          "bebe neuworth"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The only performer to play three principal parts: Velma, Roxie and Mama."
+      },
+      {
+        "a": "Chita Rivera",
+        "tier": 30,
+        "aliases": [
+          "chita",
+          "rivera",
+          "cheeta rivera",
+          "chita riviera"
+        ],
+        "src": [
+          1,
+          4
+        ],
+        "note": "The first Velma, in 1975. Decades later she took on Roxie."
+      },
+      {
+        "a": "Liza Minnelli",
+        "tier": 30,
+        "aliases": [
+          "liza",
+          "minnelli",
+          "liza minelli",
+          "minelli",
+          "liza minneli",
+          "liza with a z"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A replacement Roxie in the original 1970s run."
+      },
+      {
+        "a": "Wendy Williams",
+        "tier": 60,
+        "aliases": [
+          "wendy",
+          "wendy williams talk show",
+          "wendy wiliams"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton from June 28 to August 11, 2013."
+      },
+      {
+        "a": "Patrick Swayze",
+        "tier": 60,
+        "aliases": [
+          "swayze",
+          "patrick swayzee",
+          "patrick swazy",
+          "swayzee"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lisa Rinna",
+        "tier": 60,
+        "aliases": [
+          "rinna",
+          "lisa rina",
+          "lisa rinna housewives"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Roxie, with her real husband Harry Hamlin as Billy Flynn."
+      },
+      {
+        "a": "NeNe Leakes",
+        "tier": 60,
+        "aliases": [
+          "nene",
+          "leakes",
+          "nene leaks",
+          "ne ne leakes",
+          "linnethia leakes"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton for four weeks, November 23 to December 20, 2015."
+      },
+      {
+        "a": "Kandi Burruss",
+        "tier": 60,
+        "aliases": [
+          "kandi",
+          "burruss",
+          "kandi burress",
+          "candy burruss",
+          "kandi buruss"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cuba Gooding Jr.",
+        "tier": 60,
+        "aliases": [
+          "cuba gooding jr",
+          "cuba gooding",
+          "cuba",
+          "cuba gooding junior",
+          "gooding"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wayne Brady",
+        "tier": 60,
+        "aliases": [
+          "brady",
+          "wayne bradey",
+          "wayne brady whose line"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Taye Diggs",
+        "tier": 60,
+        "aliases": [
+          "taye",
+          "diggs",
+          "tay diggs",
+          "tae diggs",
+          "taye digs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Christie Brinkley",
+        "tier": 60,
+        "aliases": [
+          "brinkley",
+          "christy brinkley",
+          "christie brinkly",
+          "kristie brinkley",
+          "christie"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Three separate Broadway runs as Roxie: 2011, 2012 and 2019."
+      },
+      {
+        "a": "Rumer Willis",
+        "tier": 60,
+        "aliases": [
+          "rumer",
+          "rumor willis",
+          "willis",
+          "bruce willis daughter",
+          "roomer willis"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie from September 21 to November 1, 2015."
+      },
+      {
+        "a": "Melanie Griffith",
+        "tier": 60,
+        "aliases": [
+          "griffith",
+          "melanie griffeth",
+          "melanie griffiths",
+          "griffiths"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Olivia Holt",
+        "tier": 60,
+        "aliases": [
+          "olivia",
+          "holt",
+          "olivia holt disney"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie for eight weeks in spring 2023."
+      },
+      {
+        "a": "Todrick Hall",
+        "tier": 60,
+        "aliases": [
+          "todrick",
+          "tod rick hall",
+          "todric hall",
+          "toddrick hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michael C. Hall",
+        "tier": 60,
+        "aliases": [
+          "michael c hall",
+          "michael hall",
+          "dexter",
+          "dexter actor",
+          "michael see hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Colman Domingo",
+        "tier": 60,
+        "aliases": [
+          "domingo",
+          "coleman domingo",
+          "colman",
+          "coleman"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn twice, in summer 2010 and for two weeks in early 2011."
+      },
+      {
+        "a": "Alex Newell",
+        "tier": 60,
+        "aliases": [
+          "newell",
+          "alex newel",
+          "alex from glee",
+          "unique from glee"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton from November 17, 2025 to January 25, 2026."
+      },
+      {
+        "a": "Ashlee Simpson",
+        "tier": 60,
+        "aliases": [
+          "ashley simpson",
+          "ashlee",
+          "jessica simpsons sister",
+          "ashlee simpson ross"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jerry Springer",
+        "tier": 60,
+        "aliases": [
+          "springer",
+          "jerry springer show",
+          "gerry springer"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn for three weeks, August 17 to September 7, 2009."
+      },
+      {
+        "a": "Matteo Lane",
+        "tier": 60,
+        "aliases": [
+          "matteo",
+          "mateo lane",
+          "matteo lane comedian",
+          "matteo laine"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Four weeks as Billy Flynn, starting June 22, 2026."
+      },
+      {
+        "a": "Mira Sorvino",
+        "tier": 60,
+        "aliases": [
+          "mira",
+          "sorvino",
+          "myra sorvino",
+          "meera sorvino"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "One of four Oscar winners to be in the revival."
+      },
+      {
+        "a": "Rita Wilson",
+        "tier": 60,
+        "aliases": [
+          "rita",
+          "tom hanks wife",
+          "tom hankss wife",
+          "reeta wilson"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie from June 12 to August 6, 2006."
+      },
+      {
+        "a": "Gwen Verdon",
+        "tier": 60,
+        "aliases": [
+          "gwen",
+          "verdon",
+          "gwen verdun",
+          "gwenn verdon"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "The first Roxie. She and Bob Fosse got the rights to the play in 1969."
+      },
+      {
+        "a": "Ann Reinking",
+        "tier": 60,
+        "aliases": [
+          "reinking",
+          "anne reinking",
+          "ann rainking",
+          "ann reinkin"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Roxie in the first run and again in 1996, when she also did the choreography."
+      },
+      {
+        "a": "Jerry Orbach",
+        "tier": 60,
+        "aliases": [
+          "jerry orback",
+          "lumiere",
+          "lennie briscoe",
+          "law and order guy"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The first Billy Flynn, in 1975."
+      },
+      {
+        "a": "Joel Grey",
+        "tier": 60,
+        "aliases": [
+          "grey",
+          "joel gray",
+          "joel grey cabaret",
+          "jennifer greys dad"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Monroe Iglehart",
+        "tier": 60,
+        "aliases": [
+          "iglehart",
+          "james iglehart",
+          "james monroe inglehart",
+          "genie from aladdin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Norm Lewis",
+        "tier": 60,
+        "aliases": [
+          "norm",
+          "norman lewis",
+          "norm louis"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Krysta Rodriguez",
+        "tier": 60,
+        "aliases": [
+          "krysta",
+          "krista rodriguez",
+          "rodriguez",
+          "christa rodriguez"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charlotte d'Amboise",
+        "tier": 60,
+        "aliases": [
+          "charlotte damboise",
+          "damboise",
+          "d amboise",
+          "charlotte de amboise"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Over 3,600 performances as Roxie, counting the tour. That is the record."
+      },
+      {
+        "a": "Jennifer Holliday",
+        "tier": 60,
+        "aliases": [
+          "holliday",
+          "jennifer holiday",
+          "jennifer hollyday",
+          "effie from dreamgirls"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton in summer 2001, then again in summer 2022."
+      },
+      {
+        "a": "Sebastián Yatra",
+        "tier": 60,
+        "aliases": [
+          "sebastian yatra",
+          "yatra",
+          "sebastian",
+          "sebastien yatra"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn for four weeks, November 25 to December 22, 2024."
+      },
+      {
+        "a": "Harry Hamlin",
+        "tier": 60,
+        "aliases": [
+          "hamlin",
+          "harry hamlyn",
+          "lisa rinnas husband",
+          "lisa rinna husband"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Huey Lewis",
+        "tier": 60,
+        "aliases": [
+          "huey",
+          "huey lewis and the news",
+          "hughie lewis",
+          "huey louis"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn from November 20, 2006 to January 15, 2007."
+      },
+      {
+        "a": "Jennifer Nettles",
+        "tier": 60,
+        "aliases": [
+          "nettles",
+          "jennifer nettles sugarland",
+          "jen nettles",
+          "sugarland singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mýa",
+        "tier": 60,
+        "aliases": [
+          "mya",
+          "mya harrison",
+          "maya harrison",
+          "mya marie harrison",
+          "mya singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eddie George",
+        "tier": 60,
+        "aliases": [
+          "eddy george",
+          "eddie george nfl",
+          "titans running back"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "The Heisman winner was Billy Flynn from January 11 to February 28, 2016."
+      },
+      {
+        "a": "Patti LaBelle",
+        "tier": 60,
+        "aliases": [
+          "labelle",
+          "patty labelle",
+          "patti la belle",
+          "patti"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Robyn Hurder",
+        "tier": 85,
+        "aliases": [
+          "hurder",
+          "robin hurder",
+          "robyn herder"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gretchen Mol",
+        "tier": 85,
+        "aliases": [
+          "mol",
+          "gretchen moll",
+          "gretchin mol"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie for eight weeks at the start of 2004."
+      },
+      {
+        "a": "Isaac Mizrahi",
+        "tier": 85,
+        "aliases": [
+          "mizrahi",
+          "isaac mizrahi designer",
+          "issac mizrahi",
+          "isaac mizrahy"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Amos for under three weeks in November 2022."
+      },
+      {
+        "a": "Elvis Stojko",
+        "tier": 85,
+        "aliases": [
+          "stojko",
+          "elvis stoiko",
+          "elvis stoyko",
+          "elvis stojko figure skater",
+          "elvis the figure skater"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "The champion figure skater was Billy Flynn for exactly one week in 2014."
+      },
+      {
+        "a": "Kara DioGuardi",
+        "tier": 85,
+        "aliases": [
+          "dioguardi",
+          "kara diaguardi",
+          "kara dio guardi",
+          "american idol judge"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Robin Givens",
+        "tier": 85,
+        "aliases": [
+          "givens",
+          "robyn givens",
+          "robin given"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie for six weeks in spring 2006."
+      },
+      {
+        "a": "Marilu Henner",
+        "tier": 85,
+        "aliases": [
+          "henner",
+          "mary lou henner",
+          "marilu",
+          "marylou henner"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "George Hamilton",
+        "tier": 85,
+        "aliases": [
+          "hamilton",
+          "george hamilton actor",
+          "george hamelton"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Louis Gossett Jr.",
+        "tier": 85,
+        "aliases": [
+          "louis gossett jr",
+          "louis gossett",
+          "lou gossett",
+          "lou gossett jr",
+          "louis gosset"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Alan Thicke",
+        "tier": 85,
+        "aliases": [
+          "thicke",
+          "alan thick",
+          "robin thickes dad",
+          "allan thicke"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Billy Zane",
+        "tier": 85,
+        "aliases": [
+          "zane",
+          "billy zain",
+          "bill zane",
+          "titanic villain"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Joey Lawrence",
+        "tier": 85,
+        "aliases": [
+          "joe lawrence",
+          "joey laurence",
+          "whoa guy from blossom"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kevin Richardson",
+        "tier": 85,
+        "aliases": [
+          "richardson",
+          "kevin from the backstreet boys",
+          "backstreet boys kevin",
+          "backstreet boy",
+          "kevin richardson bsb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Brian McKnight",
+        "tier": 85,
+        "aliases": [
+          "mcknight",
+          "brian mcnight",
+          "bryan mcknight"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John O'Hurley",
+        "tier": 85,
+        "aliases": [
+          "john ohurley",
+          "ohurley",
+          "o hurley",
+          "j peterman",
+          "john o hurly"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn in 2006, 2010, 2011, 2014 and 2018."
+      },
+      {
+        "a": "John Schneider",
+        "tier": 85,
+        "aliases": [
+          "schneider",
+          "john snyder",
+          "bo duke",
+          "john shneider"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tom Wopat",
+        "tier": 85,
+        "aliases": [
+          "wopat",
+          "tom wopatt",
+          "luke duke",
+          "tom wopet"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Robert Urich",
+        "tier": 85,
+        "aliases": [
+          "urich",
+          "robert urick",
+          "bob urich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chandra Wilson",
+        "tier": 85,
+        "aliases": [
+          "chandra",
+          "bailey from greys anatomy",
+          "dr bailey",
+          "shandra wilson"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton for four weeks, June 8 to July 6, 2009."
+      },
+      {
+        "a": "Melora Hardin",
+        "tier": 85,
+        "aliases": [
+          "hardin",
+          "melora",
+          "jan from the office",
+          "melora harden",
+          "jan levinson"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie from December 29, 2008 to February 12, 2009."
+      },
+      {
+        "a": "Samantha Harris",
+        "tier": 85,
+        "aliases": [
+          "harris",
+          "sam harris",
+          "samantha haris",
+          "dancing with the stars host"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nana Visitor",
+        "tier": 85,
+        "aliases": [
+          "visitor",
+          "nana",
+          "kira nerys",
+          "major kira"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Paige Davis",
+        "tier": 85,
+        "aliases": [
+          "davis",
+          "paige davis trading spaces",
+          "page davis"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie in 2004, 2013, 2015 and 2016."
+      },
+      {
+        "a": "Aida Turturro",
+        "tier": 85,
+        "aliases": [
+          "turturro",
+          "janice soprano",
+          "aida tuturro",
+          "ada turturro"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vincent Pastore",
+        "tier": 85,
+        "aliases": [
+          "pastore",
+          "big pussy",
+          "vincent pastori",
+          "vinny pastore"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jasmine Guy",
+        "tier": 85,
+        "aliases": [
+          "jasmin guy",
+          "whitley gilbert",
+          "whitley from a different world",
+          "jasmine guy a different world"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ute Lemper",
+        "tier": 85,
+        "aliases": [
+          "lemper",
+          "uta lemper",
+          "ute",
+          "ute lempur"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ruthie Henshall",
+        "tier": 85,
+        "aliases": [
+          "henshall",
+          "ruthie henshaw",
+          "ruthy henshall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Adam Pascal",
+        "tier": 85,
+        "aliases": [
+          "pascal",
+          "adam paschal",
+          "adam pascall",
+          "roger from rent"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Christopher Sieber",
+        "tier": 85,
+        "aliases": [
+          "sieber",
+          "chris sieber",
+          "christopher seiber",
+          "seiber"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Naughton",
+        "tier": 85,
+        "aliases": [
+          "naughton",
+          "jim naughton",
+          "james naughten"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sandy Duncan",
+        "tier": 85,
+        "aliases": [
+          "sandy duncan peter pan",
+          "sandi duncan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Angelica Ross",
+        "tier": 85,
+        "aliases": [
+          "ross",
+          "angelica ross pose",
+          "anjelica ross"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie from September 12 to November 6, 2022."
+      },
+      {
+        "a": "Ivy",
+        "tier": 85,
+        "aliases": [
+          "ivy kpop",
+          "ivy k pop",
+          "ivy korean singer",
+          "ivy south korean singer",
+          "park eun hye"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "The South Korean singer had three weeks as Roxie, starting August 17, 2026."
+      },
+      {
+        "a": "Max von Essen",
+        "tier": 85,
+        "aliases": [
+          "von essen",
+          "max van essen",
+          "von essen max"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tony Yazbeck",
+        "tier": 85,
+        "aliases": [
+          "yazbeck",
+          "tony yazbek",
+          "tony yasbeck"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Orfeh",
+        "tier": 85,
+        "aliases": [
+          "orpheh",
+          "orfe",
+          "orpheus orfeh",
+          "orfey"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lillias White",
+        "tier": 85,
+        "aliases": [
+          "lillias",
+          "lilias white",
+          "lillian white",
+          "lilius white"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton in 2006 and again when the show reopened in September 2021."
+      },
+      {
+        "a": "Karen Ziemba",
+        "tier": 85,
+        "aliases": [
+          "ziemba",
+          "karen zimba",
+          "karen ziembah"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Veronica Dunne",
+        "tier": 85,
+        "aliases": [
+          "dunne",
+          "veronica dunn",
+          "veronica dunne kc undercover"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jaime Camil",
+        "tier": 85,
+        "aliases": [
+          "camil",
+          "jaime camille",
+          "rogelio",
+          "rogelio de la vega",
+          "jamie camil"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn from May 30 to July 31, 2016."
+      },
+      {
+        "a": "Kevin Chamberlin",
+        "tier": 85,
+        "aliases": [
+          "chamberlin",
+          "kevin chamberlain",
+          "bertram from jessie",
+          "bertram"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ernie Sabella",
+        "tier": 85,
+        "aliases": [
+          "pumbaa",
+          "voice of pumbaa",
+          "ernie sabela"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Amra-Faye Wright",
+        "tier": 85,
+        "aliases": [
+          "amra faye wright",
+          "amra faye",
+          "amra wright",
+          "wright",
+          "amra fay wright"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bianca Marroquín",
+        "tier": 85,
+        "aliases": [
+          "bianca marroquin",
+          "marroquin",
+          "bianca maroquin"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Her first run as Roxie was two weeks in 2003. She was back in the part in November 2026."
+      },
+      {
+        "a": "Brandon Victor Dixon",
+        "tier": 85,
+        "aliases": [
+          "brandon dixon",
+          "dixon",
+          "brandon victor dickson",
+          "bvd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Debra Monk",
+        "tier": 85,
+        "aliases": [
+          "monk",
+          "deborah monk",
+          "debra monks"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Paulo Szot",
+        "tier": 85,
+        "aliases": [
+          "szot",
+          "paolo szot",
+          "paulo zot"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Christopher McDonald",
+        "tier": 85,
+        "aliases": [
+          "chris mcdonald",
+          "mcdonald",
+          "shooter mcgavin",
+          "christopher macdonald"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Clarke Peters",
+        "tier": 85,
+        "aliases": [
+          "clark peters",
+          "peters",
+          "lester freamon",
+          "clarke peter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kate Baldwin",
+        "tier": 85,
+        "aliases": [
+          "baldwin",
+          "kate baldwyn",
+          "cate baldwin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Matthew Settle",
+        "tier": 85,
+        "aliases": [
+          "settle",
+          "rufus humphrey",
+          "matt settle",
+          "matthew settles"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn from April 19 to June 7, 2010."
+      },
+      {
+        "a": "Tam Mutu",
+        "tier": 85,
+        "aliases": [
+          "mutu",
+          "tam mutoo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nik Walker",
+        "tier": 85,
+        "aliases": [
+          "walker",
+          "nick walker",
+          "nic walker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chris Sullivan",
+        "tier": 85,
+        "aliases": [
+          "sullivan",
+          "toby from this is us",
+          "christopher sullivan",
+          "chris sulivan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Christopher Fitzgerald",
+        "tier": 85,
+        "aliases": [
+          "chris fitzgerald",
+          "fitzgerald",
+          "christopher fitz gerald"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Went from playing Amos to playing Billy Flynn, both in 2014."
+      },
+      {
+        "a": "Erich Bergen",
+        "tier": 85,
+        "aliases": [
+          "bergen",
+          "eric bergen",
+          "erick bergen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ana Villafañe",
+        "tier": 85,
+        "aliases": [
+          "ana villafane",
+          "villafane",
+          "anna villafane",
+          "ana villafana"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "The Roxie on the night the show reopened after the shutdown, September 14, 2021."
+      },
+      {
+        "a": "Gregory Harrison",
+        "tier": 85,
+        "aliases": [
+          "greg harrison",
+          "gregory harison",
+          "trapper john"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gregory Jbara",
+        "tier": 85,
+        "aliases": [
+          "jbara",
+          "greg jbara",
+          "gregory jabara"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hinton Battle",
+        "tier": 85,
+        "aliases": [
+          "battle",
+          "hinton",
+          "hinten battle"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Obba Babatundé",
+        "tier": 85,
+        "aliases": [
+          "obba babatunde",
+          "babatunde",
+          "obba",
+          "oba babatunde"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Maxwell Caulfield",
+        "tier": 85,
+        "aliases": [
+          "caulfield",
+          "michael from grease 2",
+          "maxwell caufield",
+          "max caulfield"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Valerie Simpson",
+        "tier": 85,
+        "aliases": [
+          "ashford and simpson",
+          "valery simpson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Roz Ryan",
+        "tier": 85,
+        "aliases": [
+          "roz",
+          "thalia",
+          "thalia from hercules",
+          "ros ryan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Angie Stone",
+        "tier": 85,
+        "aliases": [
+          "stone",
+          "angie stone singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Barney Martin",
+        "tier": 85,
+        "aliases": [
+          "jerrys dad on seinfeld",
+          "morty seinfeld",
+          "seinfelds dad"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The first Amos, in 1975."
+      },
+      {
+        "a": "Ben Vereen",
+        "tier": 85,
+        "aliases": [
+          "vereen",
+          "ben verene",
+          "ben varene"
+        ],
+        "src": [
+          4,
+          5
+        ]
+      },
+      {
+        "a": "Ryoko Yonekura",
+        "tier": 100,
+        "aliases": [
+          "yonekura",
+          "ryoko",
+          "rioko yonekura"
+        ],
+        "src": [
+          0
+        ],
+        "note": "One week as Roxie in 2012, two weeks in 2017, two weeks in 2019."
+      },
+      {
+        "a": "Shiri Maimon",
+        "tier": 100,
+        "aliases": [
+          "maimon",
+          "shiri",
+          "shiri maymon",
+          "shiri mimon"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charlotte Kate Fox",
+        "tier": 100,
+        "aliases": [
+          "fox",
+          "charlotte fox",
+          "kate fox",
+          "massan"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Two weeks as Roxie, November 2 to 15, 2015."
+      },
+      {
+        "a": "Bonnie Langford",
+        "tier": 100,
+        "aliases": [
+          "langford",
+          "bonny langford",
+          "mel from doctor who"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Petra Nielsen",
+        "tier": 100,
+        "aliases": [
+          "petra nielson",
+          "petra nilsen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Denise van Outen",
+        "tier": 100,
+        "aliases": [
+          "van outen",
+          "denise vanouten",
+          "denise van houten"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Reece Weaver",
+        "tier": 100,
+        "aliases": [
+          "weaver",
+          "reese weaver"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Roxie from September 7 to November 15, 2026."
+      },
+      {
+        "a": "Emma Pittman",
+        "tier": 100,
+        "aliases": [
+          "pittman",
+          "emma pitman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rachel Schur",
+        "tier": 100,
+        "aliases": [
+          "schur",
+          "rachel shur",
+          "rachel sure"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Desi Oakley",
+        "tier": 100,
+        "aliases": [
+          "oakley",
+          "desi",
+          "dezi oakley"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lindsay Roginski",
+        "tier": 100,
+        "aliases": [
+          "roginski",
+          "lindsey roginski",
+          "lindsay roginsky"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dylis Croman",
+        "tier": 100,
+        "aliases": [
+          "croman",
+          "dylis",
+          "dilys croman",
+          "dylis kroman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anne Horak",
+        "tier": 100,
+        "aliases": [
+          "horak",
+          "ann horak",
+          "anne horack"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tracy Shayne",
+        "tier": 100,
+        "aliases": [
+          "shayne",
+          "tracy shane",
+          "tracey shayne"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bryn Dowling",
+        "tier": 100,
+        "aliases": [
+          "dowling",
+          "brynn dowling"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michelle DeJean",
+        "tier": 100,
+        "aliases": [
+          "dejean",
+          "michelle de jean",
+          "michele dejean"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Amy Spanger",
+        "tier": 100,
+        "aliases": [
+          "spanger",
+          "aimee spanger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Belle Calaway",
+        "tier": 100,
+        "aliases": [
+          "calaway",
+          "belle callaway"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lissa deGuzman",
+        "tier": 100,
+        "aliases": [
+          "deguzman",
+          "lissa de guzman",
+          "lisa deguzman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sophie Carmen-Jones",
+        "tier": 100,
+        "aliases": [
+          "sophie carmen jones",
+          "carmen jones",
+          "sophie jones"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kimberly Marable",
+        "tier": 100,
+        "aliases": [
+          "marable",
+          "kim marable",
+          "kimberley marable"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Naomi C. Walley",
+        "tier": 100,
+        "aliases": [
+          "naomi c walley",
+          "naomi walley",
+          "walley",
+          "naomi c wally"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lana Gordon",
+        "tier": 100,
+        "aliases": [
+          "gordon",
+          "lanna gordon"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lara Seibert Young",
+        "tier": 100,
+        "aliases": [
+          "lara young",
+          "lara seibert",
+          "seibert young"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Carly Hughes",
+        "tier": 100,
+        "aliases": [
+          "hughes",
+          "carlie hughes",
+          "angela from american housewife"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Donna Marie Asbury",
+        "tier": 100,
+        "aliases": [
+          "asbury",
+          "donna asbury",
+          "donna marie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bahiyah Hibah",
+        "tier": 100,
+        "aliases": [
+          "hibah",
+          "bahiyah",
+          "bahiya hiba"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nikka Graff Lanzarone",
+        "tier": 100,
+        "aliases": [
+          "nikka lanzarone",
+          "lanzarone",
+          "nikka",
+          "nika graff lanzarone"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Leigh Zimmerman",
+        "tier": 100,
+        "aliases": [
+          "zimmerman",
+          "lee zimmerman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Terra C. MacLeod",
+        "tier": 100,
+        "aliases": [
+          "terra c macleod",
+          "terra macleod",
+          "macleod",
+          "terra mcleod"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Brenda Braxton",
+        "tier": 100,
+        "aliases": [
+          "braxton",
+          "brenda braxten"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Velma more than once, then Mama Morton in 2022."
+      },
+      {
+        "a": "Deidre Goodwin",
+        "tier": 100,
+        "aliases": [
+          "goodwin",
+          "deirdre goodwin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nancy Lemenager",
+        "tier": 100,
+        "aliases": [
+          "lemenager",
+          "nancy lemanager",
+          "nancy lemenger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Roxane Carrasco",
+        "tier": 100,
+        "aliases": [
+          "carrasco",
+          "roxanne carrasco"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sharon Lawrence",
+        "tier": 100,
+        "aliases": [
+          "sharon laurence",
+          "nypd blue sharon lawrence"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Reva Rice",
+        "tier": 100,
+        "aliases": [
+          "rice",
+          "riva rice"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pia Douwes",
+        "tier": 100,
+        "aliases": [
+          "douwes",
+          "pia douwe"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mamie Duncan-Gibbs",
+        "tier": 100,
+        "aliases": [
+          "mamie duncan gibbs",
+          "duncan gibbs",
+          "mamie gibbs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Luba Mason",
+        "tier": 100,
+        "aliases": [
+          "mason",
+          "luba",
+          "louba mason"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Caroline O'Connor",
+        "tier": 100,
+        "aliases": [
+          "caroline oconnor",
+          "oconnor",
+          "o connor",
+          "caroline connor"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vicki Lewis",
+        "tier": 100,
+        "aliases": [
+          "vicky lewis",
+          "beth from newsradio",
+          "vickie lewis"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nancy Hess",
+        "tier": 100,
+        "aliases": [
+          "hess",
+          "nancy hesse",
+          "nanci hess"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Stephanie Pope",
+        "tier": 100,
+        "aliases": [
+          "pope",
+          "stefanie pope"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anna Montanaro",
+        "tier": 100,
+        "aliases": [
+          "montanaro",
+          "anna montenaro",
+          "ana montanaro"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Red Concepción",
+        "tier": 100,
+        "aliases": [
+          "red concepcion",
+          "concepcion",
+          "red conception"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eddie Cooper",
+        "tier": 100,
+        "aliases": [
+          "eddy cooper",
+          "ed cooper",
+          "edward cooper"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Greg Hildreth",
+        "tier": 100,
+        "aliases": [
+          "hildreth",
+          "greg hildreath",
+          "gregory hildreth"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Liam Fennecken",
+        "tier": 100,
+        "aliases": [
+          "fennecken",
+          "liam fenneken"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Evan Harrington",
+        "tier": 100,
+        "aliases": [
+          "harrington",
+          "evan harington"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Paul C. Vogt",
+        "tier": 100,
+        "aliases": [
+          "paul c vogt",
+          "paul vogt",
+          "vogt",
+          "paul vogt madtv",
+          "paul voght"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cory English",
+        "tier": 100,
+        "aliases": [
+          "english",
+          "corey english"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jason Patrick Sands",
+        "tier": 100,
+        "aliases": [
+          "jason sands",
+          "sands",
+          "jayson patrick sands"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Robert Creighton",
+        "tier": 100,
+        "aliases": [
+          "bobby creighton",
+          "rob creighton",
+          "robert crayton"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tom Riis Farrell",
+        "tier": 100,
+        "aliases": [
+          "tom farrell",
+          "farrell",
+          "riis farrell"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Raymond Bokhour",
+        "tier": 100,
+        "aliases": [
+          "bokhour",
+          "ray bokhour",
+          "raymond bokour"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James T. Lane",
+        "tier": 100,
+        "aliases": [
+          "james t lane",
+          "james lane",
+          "james t laine",
+          "jt lane"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Has done both Amos and Billy Flynn in this revival."
+      },
+      {
+        "a": "Rob Bartlett",
+        "tier": 100,
+        "aliases": [
+          "bartlett",
+          "robert bartlett",
+          "rob bartlet"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "P.J. Benjamin",
+        "tier": 100,
+        "aliases": [
+          "p j benjamin",
+          "pj benjamin",
+          "benjamin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bruce Winant",
+        "tier": 100,
+        "aliases": [
+          "winant",
+          "bruce wynant"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Todd Buonopane",
+        "tier": 100,
+        "aliases": [
+          "buonopane",
+          "todd bonopane"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tom McGowan",
+        "tier": 100,
+        "aliases": [
+          "mcgowan",
+          "kenny from frasier",
+          "tom mcgowen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ron Orbach",
+        "tier": 100,
+        "aliases": [
+          "ron orback",
+          "ronald orbach",
+          "ronnie orbach"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Max Clayton",
+        "tier": 100,
+        "aliases": [
+          "clayton",
+          "max claton",
+          "maxwell clayton"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billy Flynn for one week, November 11 to 17, 2024."
+      },
+      {
+        "a": "Peter Lockyer",
+        "tier": 100,
+        "aliases": [
+          "lockyer",
+          "peter lockyear",
+          "pete lockyer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chaz Lamar Shepherd",
+        "tier": 100,
+        "aliases": [
+          "chaz shepherd",
+          "shepherd",
+          "chaz lamar shepard"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Paul Alexander Nolan",
+        "tier": 100,
+        "aliases": [
+          "paul nolan",
+          "nolan",
+          "alexander nolan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jason Danieley",
+        "tier": 100,
+        "aliases": [
+          "danieley",
+          "jason danely",
+          "jason danielly"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ivan Hernandez",
+        "tier": 100,
+        "aliases": [
+          "hernandez",
+          "ivan hernandes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Dossett",
+        "tier": 100,
+        "aliases": [
+          "dossett",
+          "john dosset",
+          "john dawsett"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pasquale Aleardi",
+        "tier": 100,
+        "aliases": [
+          "aleardi",
+          "pasquale aliardi"
+        ],
+        "src": [
+          0
+        ],
+        "note": "One week as Billy Flynn, December 1 to 7, 2014."
+      },
+      {
+        "a": "Ryan Silverman",
+        "tier": 100,
+        "aliases": [
+          "silverman",
+          "ryan silvermann"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Alexander Gemignani",
+        "tier": 100,
+        "aliases": [
+          "gemignani",
+          "alex gemignani",
+          "alexander geminiani"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Brian O'Brien",
+        "tier": 100,
+        "aliases": [
+          "brian obrien",
+          "obrien",
+          "o brien",
+          "bryan obrien"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marco Zunino",
+        "tier": 100,
+        "aliases": [
+          "zunino",
+          "marco zunino peru"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jeff McCarthy",
+        "tier": 100,
+        "aliases": [
+          "mccarthy",
+          "jeff mcarthy",
+          "jeffrey mccarthy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Greg Reuter",
+        "tier": 100,
+        "aliases": [
+          "reuter",
+          "greg router",
+          "gregory reuter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Brent Barrett",
+        "tier": 100,
+        "aliases": [
+          "barrett",
+          "brent barret"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tom Hewitt",
+        "tier": 100,
+        "aliases": [
+          "hewitt",
+          "tom hewit",
+          "thomas hewitt"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bernard Dotson",
+        "tier": 100,
+        "aliases": [
+          "dotson",
+          "bernard dodson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Philip Casnoff",
+        "tier": 100,
+        "aliases": [
+          "casnoff",
+          "phil casnoff",
+          "phillip casnoff"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ron Raines",
+        "tier": 100,
+        "aliases": [
+          "raines",
+          "ron rains",
+          "ron raynes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chuck Cooper",
+        "tier": 100,
+        "aliases": [
+          "charles cooper"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marti Pellow",
+        "tier": 100,
+        "aliases": [
+          "pellow",
+          "marty pellow",
+          "wet wet wet singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michael Kubala",
+        "tier": 100,
+        "aliases": [
+          "kubala",
+          "mike kubala",
+          "michael kubalah"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eric Jordan Young",
+        "tier": 100,
+        "aliases": [
+          "eric young",
+          "eric jordan",
+          "jordan young"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michael Berresse",
+        "tier": 100,
+        "aliases": [
+          "berresse",
+          "michael berress",
+          "michael beresse"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marcia Lewis",
+        "tier": 100,
+        "aliases": [
+          "marsha lewis",
+          "marcia louis"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jacqueline B. Arnold",
+        "tier": 100,
+        "aliases": [
+          "jacqueline b arnold",
+          "jacqueline arnold",
+          "arnold",
+          "jackie arnold"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Angela Grovey",
+        "tier": 100,
+        "aliases": [
+          "grovey",
+          "angela grovy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rema Webb",
+        "tier": 100,
+        "aliases": [
+          "webb",
+          "rema",
+          "rima webb"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nakiya Peterkin",
+        "tier": 100,
+        "aliases": [
+          "peterkin",
+          "nakiya",
+          "nakia peterkin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lili Thomas",
+        "tier": 100,
+        "aliases": [
+          "lily thomas",
+          "thomas",
+          "lilli thomas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charity Angél Dawson",
+        "tier": 100,
+        "aliases": [
+          "charity angel dawson",
+          "charity dawson",
+          "dawson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jennifer Fouché",
+        "tier": 100,
+        "aliases": [
+          "jennifer fouche",
+          "fouche",
+          "jen fouche"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Haley Swindal",
+        "tier": 100,
+        "aliases": [
+          "swindal",
+          "hayley swindal",
+          "haley swindel"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Raena White",
+        "tier": 100,
+        "aliases": [
+          "raena",
+          "raina white",
+          "reyna white"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cady Huffman",
+        "tier": 100,
+        "aliases": [
+          "huffman",
+          "katie huffman",
+          "ulla from the producers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "NaTasha Yvette Williams",
+        "tier": 100,
+        "aliases": [
+          "natasha williams",
+          "yvette williams"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Carmen Ruby Floyd",
+        "tier": 100,
+        "aliases": [
+          "carmen floyd",
+          "floyd",
+          "ruby floyd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Larisa Dolina",
+        "tier": 100,
+        "aliases": [
+          "dolina",
+          "larissa dolina"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mama Morton for six days, August 13 to 18, 2013."
+      },
+      {
+        "a": "Christine Pedi",
+        "tier": 100,
+        "aliases": [
+          "pedi",
+          "christine peddy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nicole Bridgewater",
+        "tier": 100,
+        "aliases": [
+          "bridgewater",
+          "nicole bridgwater"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "LaVon Fisher-Wilson",
+        "tier": 100,
+        "aliases": [
+          "lavon fisher wilson",
+          "fisher wilson",
+          "lavon wilson",
+          "lavon"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Carol Woods",
+        "tier": 100,
+        "aliases": [
+          "woods",
+          "carole woods",
+          "carol wood"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Terri White",
+        "tier": 100,
+        "aliases": [
+          "terry white",
+          "teri white"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kecia Lewis",
+        "tier": 100,
+        "aliases": [
+          "kecia",
+          "keisha lewis",
+          "kecia lewis evans",
+          "kesha lewis"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Debbie Gravitte",
+        "tier": 100,
+        "aliases": [
+          "gravitte",
+          "debbie shapiro gravitte",
+          "debbie gravite"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "B.J. Crosby",
+        "tier": 100,
+        "aliases": [
+          "b j crosby",
+          "bj crosby",
+          "crosby"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Camille Saviola",
+        "tier": 100,
+        "aliases": [
+          "saviola",
+          "camille savolia"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anne L. Nathan",
+        "tier": 100,
+        "aliases": [
+          "anne l nathan",
+          "anne nathan",
+          "nathan",
+          "ann nathan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mary Testa",
+        "tier": 100,
+        "aliases": [
+          "testa",
+          "marie testa",
+          "mary tesla"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Alix Korey",
+        "tier": 100,
+        "aliases": [
+          "korey",
+          "alex korey",
+          "alix corey"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Adriane Lenox",
+        "tier": 100,
+        "aliases": [
+          "lenox",
+          "adrienne lenox",
+          "adriane lennox"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Michele Pawk",
+        "tier": 100,
+        "aliases": [
+          "pawk",
+          "michelle pawk",
+          "michele pauk"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lenora Nemetz",
+        "tier": 100,
+        "aliases": [
+          "nemetz",
+          "leonora nemetz"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Played both Roxie and Velma in the 1970s run."
+      },
+      {
+        "a": "Rex Everhart",
+        "tier": 100,
+        "aliases": [
+          "everhart",
+          "rex everheart"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Richard Korthaze",
+        "tier": 100,
+        "aliases": [
+          "korthaze",
+          "dick korthaze"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Mary McCarty",
+        "tier": 100,
+        "aliases": [
+          "mccarty",
+          "mary mcarty",
+          "mary mccartey"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Georgia Creighton",
+        "tier": 100,
+        "aliases": [
+          "georgia crayton",
+          "georgia creyton"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Alaina Reed Hall",
+        "tier": 100,
+        "aliases": [
+          "alaina reed",
+          "reed hall",
+          "alaina hall",
+          "olivia from sesame street"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "M. O'Haughey",
+        "tier": 100,
+        "aliases": [
+          "m ohaughey",
+          "michael ohaughey",
+          "ohaughey",
+          "michael o haughey"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Peter Marinos",
+        "tier": 100,
+        "aliases": [
+          "marinos",
+          "peter marino",
+          "pete marinos"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "David Sabella",
+        "tier": 100,
+        "aliases": [
+          "david sabella mills",
+          "sabella mills",
+          "dave sabella"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Daniel C. Levine",
+        "tier": 100,
+        "aliases": [
+          "daniel c levine",
+          "daniel levine",
+          "levine",
+          "dan levine"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jeff Roberson",
+        "tier": 100,
+        "aliases": [
+          "varla jean merman",
+          "roberson",
+          "jeff robertson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mykal Kilgore",
+        "tier": 100,
+        "aliases": [
+          "kilgore",
+          "mykal",
+          "michael kilgore"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people-illinois-senators",
+    "category": "people",
+    "prompt": "Name a U.S. senator from Illinois, past or present.",
+    "hint": "Washington, not Springfield. Lincoln lost his race.",
+    "rule": "Accept everyone on the U.S. Senate's own list of Illinois senators since 1818, appointed or elected, including Frank L. Smith, who is listed but was never seated, plus Juliana Stratton, elected in November 2026 to the term starting January 2027. Two term stints count once (Logan, Lewis, McLean). Reject Illinois state senators, U.S. representatives, losing candidates such as Lincoln, and senators from Illinois who represented only another state. A bare Douglas or Smith needs a first name.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.senate.gov/states/IL/senators.htm",
+        "title": "All Illinois Senators, U.S. Senate"
+      },
+      {
+        "url": "https://www.senate.gov/states/IL/timeline.htm",
+        "title": "Illinois Timeline, U.S. Senate"
+      },
+      {
+        "url": "https://www.stlpr.org/government-politics-issues/2026-11-03/democrat-juliana-stratton-takes-reins-dick-durbin-decisive-senate-victory",
+        "title": "Juliana Stratton wins U.S. Senate seat, St. Louis Public Radio"
+      },
+      {
+        "url": "https://www.senate.gov/artandhistory/history/minute/Senator_for_three_states.htm",
+        "title": "Senator for Three States, U.S. Senate"
+      },
+      {
+        "url": "https://thecore.uchicago.edu/Winter2017/departments/fervently-moderate.shtml",
+        "title": "Fervently Moderate, The Core, UChicago"
+      },
+      {
+        "url": "https://history.house.gov/People/detail/18611",
+        "title": "Carol Moseley Braun, U.S. House History"
+      },
+      {
+        "url": "https://history.house.gov/People/detail/12396",
+        "title": "Emily Taft Douglas, U.S. House History"
+      },
+      {
+        "url": "https://www.grammy.com/artists/everett-m-dirksen/1858/",
+        "title": "Everett M. Dirksen, Grammy Awards"
+      },
+      {
+        "url": "https://will.illinois.edu/illinoishistory/story/november-29-illinois-history-minute",
+        "title": "November 29 Illinois History Minute, Illinois Public Media"
+      },
+      {
+        "url": "https://chicago.suntimes.com/metro-state/2020/7/7/21316257/university-chicago-stephen-douglas-plaque-stone-slavery",
+        "title": "UChicago removes two tributes to Stephen Douglas, Sun-Times"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Barack Obama",
+        "tier": 10,
+        "aliases": [
+          "obama",
+          "barack",
+          "barrack obama",
+          "barak obama",
+          "barack hussein obama",
+          "president obama",
+          "senator obama",
+          "barry obama"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dick Durbin",
+        "tier": 10,
+        "aliases": [
+          "durbin",
+          "richard durbin",
+          "richard j durbin",
+          "senator durbin",
+          "dick durban",
+          "durban",
+          "dick derbin",
+          "rich durbin"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Interned for Senator Paul Douglas in the 1960s, then won an Illinois seat himself."
+      },
+      {
+        "a": "Tammy Duckworth",
+        "tier": 10,
+        "aliases": [
+          "duckworth",
+          "tammy",
+          "ladda tammy duckworth",
+          "senator duckworth",
+          "tammy duckworthy",
+          "tami duckworth"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Illinois's first Asian American senator."
+      },
+      {
+        "a": "Juliana Stratton",
+        "tier": 30,
+        "aliases": [
+          "stratton",
+          "juliana",
+          "julianna stratton",
+          "julia stratton",
+          "senator stratton",
+          "lt gov stratton",
+          "juliana straton",
+          "juliana stratten"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Second Black woman to win an Illinois Senate seat. The first is also on this list."
+      },
+      {
+        "a": "Stephen A. Douglas",
+        "tier": 30,
+        "aliases": [
+          "stephen douglas",
+          "steven douglas",
+          "stephen douglass",
+          "steven a douglas",
+          "the little giant",
+          "little giant",
+          "stephen arnold douglas",
+          "senator stephen douglas"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "Helped found the first University of Chicago. The current one took his plaque down in 2020."
+      },
+      {
+        "a": "Carol Moseley Braun",
+        "tier": 60,
+        "aliases": [
+          "moseley braun",
+          "braun",
+          "carol braun",
+          "carol mosley braun",
+          "mosley braun",
+          "carol moseley",
+          "moseley",
+          "carole moseley braun"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "First African American woman elected to the Senate. Her law degree is from UChicago."
+      },
+      {
+        "a": "Mark Kirk",
+        "tier": 60,
+        "aliases": [
+          "kirk",
+          "mark s kirk",
+          "mark steven kirk",
+          "senator kirk",
+          "marc kirk",
+          "mark kirke"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Roland Burris",
+        "tier": 60,
+        "aliases": [
+          "burris",
+          "roland w burris",
+          "rolland burris",
+          "roland buris",
+          "roland burriss",
+          "senator burris"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Won a Golden Gavel in 2009 for presiding over the Senate for 100 hours."
+      },
+      {
+        "a": "Paul Simon",
+        "tier": 60,
+        "aliases": [
+          "simon",
+          "paul m simon",
+          "paul martin simon",
+          "senator simon",
+          "bow tie guy",
+          "paul simon the senator"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "Appeared on Saturday Night Live with the other Paul Simon. No relation."
+      },
+      {
+        "a": "Everett Dirksen",
+        "tier": 60,
+        "aliases": [
+          "dirksen",
+          "everett m dirksen",
+          "everett mckinley dirksen",
+          "everett dirkson",
+          "dirkson",
+          "everet dirksen",
+          "ev dirksen",
+          "dirksen building"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Won a Grammy for a spoken word record called Gallant Men."
+      },
+      {
+        "a": "Adlai Stevenson III",
+        "tier": 85,
+        "aliases": [
+          "stevenson",
+          "adlai stevenson",
+          "adlai e stevenson iii",
+          "adlai stevenson 3",
+          "adlai stevenson the third",
+          "adlai",
+          "adlai stephenson",
+          "stephenson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charles Percy",
+        "tier": 85,
+        "aliases": [
+          "percy",
+          "charles h percy",
+          "chuck percy",
+          "charles harting percy",
+          "senator percy",
+          "charlie percy",
+          "chuck percey"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "UChicago AB 1941. He unseated Paul Douglas, his old economics professor."
+      },
+      {
+        "a": "Paul Douglas",
+        "tier": 85,
+        "aliases": [
+          "paul h douglas",
+          "paul howard douglas",
+          "senator paul douglas",
+          "professor douglas",
+          "paul douglass",
+          "paul h douglass"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "A UChicago economics professor who enlisted in the Marines as a 50 year old private."
+      },
+      {
+        "a": "Peter Fitzgerald",
+        "tier": 85,
+        "aliases": [
+          "fitzgerald",
+          "peter g fitzgerald",
+          "pete fitzgerald",
+          "peter fitzgerld",
+          "peter gosselin fitzgerald",
+          "senator fitzgerald"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John A. Logan",
+        "tier": 85,
+        "aliases": [
+          "logan",
+          "john logan",
+          "general logan",
+          "john alexander logan",
+          "black jack logan",
+          "general john logan",
+          "jon logan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lyman Trumbull",
+        "tier": 85,
+        "aliases": [
+          "trumbull",
+          "trumbell",
+          "lyman trumbell",
+          "limon trumbull",
+          "senator trumbull",
+          "lyman turnbull"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Medill McCormick",
+        "tier": 85,
+        "aliases": [
+          "mccormick",
+          "joseph medill mccormick",
+          "j medill mccormick",
+          "joseph mccormick",
+          "mccormack",
+          "medill mccormack",
+          "medill"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Richard Oglesby",
+        "tier": 85,
+        "aliases": [
+          "oglesby",
+          "richard j oglesby",
+          "richard james oglesby",
+          "dick oglesby",
+          "ogelsby",
+          "richard ogelsby",
+          "governor oglesby"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Began a second run as governor in 1873, then quit after 10 days for the Senate."
+      },
+      {
+        "a": "David Davis",
+        "tier": 100,
+        "aliases": [
+          "davis",
+          "dave davis",
+          "justice david davis",
+          "justice davis",
+          "judge david davis"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Resigned from the Supreme Court to become a senator."
+      },
+      {
+        "a": "Alan Dixon",
+        "tier": 100,
+        "aliases": [
+          "dixon",
+          "alan j dixon",
+          "al dixon",
+          "allen dixon",
+          "alan john dixon",
+          "allan dixon",
+          "al the pal"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Shields",
+        "tier": 100,
+        "aliases": [
+          "shields",
+          "james shield",
+          "jim shields",
+          "general shields",
+          "james sheilds",
+          "sheilds"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Also a senator for Minnesota and Missouri. Nobody else has represented three states."
+      },
+      {
+        "a": "Shelby Cullom",
+        "tier": 100,
+        "aliases": [
+          "cullom",
+          "shelby m cullom",
+          "shelby moore cullom",
+          "shelby cullum",
+          "cullum",
+          "shelby collum"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Served 30 years, from 1883 to 1913."
+      },
+      {
+        "a": "Scott Lucas",
+        "tier": 100,
+        "aliases": [
+          "lucas",
+          "scott w lucas",
+          "scott wike lucas",
+          "scot lucas",
+          "senator lucas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Richard Yates",
+        "tier": 100,
+        "aliases": [
+          "yates",
+          "richard yates sr",
+          "dick yates",
+          "richard yeats",
+          "governor yates"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "J. Hamilton Lewis",
+        "tier": 100,
+        "aliases": [
+          "lewis",
+          "james hamilton lewis",
+          "james h lewis",
+          "james lewis",
+          "hamilton lewis",
+          "ham lewis",
+          "j h lewis"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The Senate Democrats' first party whip. He held the job twice, 14 years apart."
+      },
+      {
+        "a": "Ninian Edwards",
+        "tier": 100,
+        "aliases": [
+          "edwards",
+          "ninian edward",
+          "ninian",
+          "governor edwards",
+          "ninien edwards"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "One of the first two senators from Illinois. Later the third governor."
+      },
+      {
+        "a": "Jesse B. Thomas",
+        "tier": 100,
+        "aliases": [
+          "thomas",
+          "jesse thomas",
+          "jesse burgess thomas",
+          "jessie thomas",
+          "jessie b thomas",
+          "jess thomas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John McLean",
+        "tier": 100,
+        "aliases": [
+          "mclean",
+          "john maclean",
+          "maclean",
+          "john mcclean",
+          "mcclean",
+          "john mclane"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "David J. Baker",
+        "tier": 100,
+        "aliases": [
+          "baker",
+          "david baker",
+          "david jewett baker",
+          "dave baker"
+        ],
+        "src": [
+          0
+        ],
+        "note": "In office from November 12 to December 11, 1830. That was all of it."
+      },
+      {
+        "a": "John M. Robinson",
+        "tier": 100,
+        "aliases": [
+          "robinson",
+          "john robinson",
+          "john mccracken robinson",
+          "jon robinson",
+          "john robertson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Samuel McRoberts",
+        "tier": 100,
+        "aliases": [
+          "mcroberts",
+          "sam mcroberts",
+          "samuel mcrobert",
+          "samuel macroberts",
+          "macroberts"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Semple",
+        "tier": 100,
+        "aliases": [
+          "semple",
+          "jim semple",
+          "james sempel",
+          "general semple",
+          "james semple sr"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Orville Browning",
+        "tier": 100,
+        "aliases": [
+          "browning",
+          "orville h browning",
+          "orville hickman browning",
+          "orvil browning",
+          "orville brown"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Left the Senate, then came back to Washington as secretary of the interior."
+      },
+      {
+        "a": "William A. Richardson",
+        "tier": 100,
+        "aliases": [
+          "richardson",
+          "william richardson",
+          "bill richardson",
+          "william alexander richardson",
+          "will richardson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charles Deneen",
+        "tier": 100,
+        "aliases": [
+          "deneen",
+          "charles s deneen",
+          "charles samuel deneen",
+          "charles dineen",
+          "dineen",
+          "governor deneen",
+          "charlie deneen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Slattery",
+        "tier": 100,
+        "aliases": [
+          "slattery",
+          "james m slattery",
+          "jim slattery",
+          "james slatery",
+          "james michael slattery"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "C. Wayland Brooks",
+        "tier": 100,
+        "aliases": [
+          "brooks",
+          "charles w brooks",
+          "charles brooks",
+          "wayland brooks",
+          "charles wayland brooks",
+          "curly brooks",
+          "wayland brook"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Elias Kane",
+        "tier": 100,
+        "aliases": [
+          "kane",
+          "elias k kane",
+          "elias kent kane",
+          "elias cane",
+          "elias kain"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "William L. D. Ewing",
+        "tier": 100,
+        "aliases": [
+          "ewing",
+          "william ewing",
+          "wld ewing",
+          "w l d ewing",
+          "william lee d ewing",
+          "bill ewing"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Richard M. Young",
+        "tier": 100,
+        "aliases": [
+          "young",
+          "richard young",
+          "richard montgomery young",
+          "dick young",
+          "rich young"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sidney Breese",
+        "tier": 100,
+        "aliases": [
+          "breese",
+          "sydney breese",
+          "sidney breeze",
+          "breeze",
+          "sidney brees",
+          "sydney breeze"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charles B. Farwell",
+        "tier": 100,
+        "aliases": [
+          "farwell",
+          "charles farwell",
+          "charles benjamin farwell",
+          "charles farewell",
+          "farewell",
+          "charlie farwell"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John M. Palmer",
+        "tier": 100,
+        "aliases": [
+          "palmer",
+          "john palmer",
+          "john mcauley palmer",
+          "general palmer",
+          "governor palmer",
+          "jon palmer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "William E. Mason",
+        "tier": 100,
+        "aliases": [
+          "mason",
+          "william mason",
+          "william ernest mason",
+          "billy mason",
+          "bill mason"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Albert Hopkins",
+        "tier": 100,
+        "aliases": [
+          "hopkins",
+          "albert j hopkins",
+          "albert jarvis hopkins",
+          "al hopkins",
+          "albert hopkin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "William Lorimer",
+        "tier": 100,
+        "aliases": [
+          "lorimer",
+          "bill lorimer",
+          "billy lorimer",
+          "william larimer",
+          "william lorrimer",
+          "the blond boss"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lawrence Y. Sherman",
+        "tier": 100,
+        "aliases": [
+          "sherman",
+          "lawrence sherman",
+          "lawrence yates sherman",
+          "laurence sherman",
+          "larry sherman"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Illinois's first senator chosen by popular vote, in 1914."
+      },
+      {
+        "a": "William B. McKinley",
+        "tier": 100,
+        "aliases": [
+          "mckinley",
+          "william mckinley",
+          "william brown mckinley",
+          "bill mckinley",
+          "william mckinly",
+          "senator mckinley"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Frank L. Smith",
+        "tier": 100,
+        "aliases": [
+          "frank smith",
+          "frank leslie smith",
+          "senator frank smith",
+          "franklin smith",
+          "frank smyth"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Appointed in December 1926. The Senate never let him take the seat."
+      },
+      {
+        "a": "Otis Glenn",
+        "tier": 100,
+        "aliases": [
+          "glenn",
+          "otis f glenn",
+          "otis ferguson glenn",
+          "otis glen",
+          "glen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "William Dieterich",
+        "tier": 100,
+        "aliases": [
+          "dieterich",
+          "william h dieterich",
+          "william henry dieterich",
+          "william dietrich",
+          "dietrich",
+          "bill dieterich",
+          "william deiterich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ralph Tyler Smith",
+        "tier": 100,
+        "aliases": [
+          "ralph smith",
+          "ralph t smith",
+          "senator ralph smith",
+          "ralf smith",
+          "ralph tyler"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
   }
 ]

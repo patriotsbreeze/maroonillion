@@ -3,7 +3,7 @@
 The seven prompts for each day, without the answers. Day 0 is the set for testers; day 1 is Tuesday, January 5, 2027.
 The order inside a day is by category here. From day 2 on, the game shuffles it.
 
-The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 27 they start to repeat.
+The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 30 they start to repeat.
 
 ## Day 0: for testers, before launch
 
@@ -284,3 +284,33 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 - **Hyde Park:** Name a statue, mural or fountain in a park near campus.
 - **Chicago:** Name a Brown Line stop.
 - **Wild card:** Name a Shel Silverstein book.
+
+## Day 28: Monday, February 1, 2027
+
+- **Campus:** Name something already in your dorm room when you move in.
+- **Academics:** Name a university abroad that UChicago will send you to.
+- **Lore:** Name a movie directed by UChicago's Mike Nichols.
+- **People:** Name someone who has played for the Chicago Sky.
+- **Hyde Park:** Name a country that has run a nuclear power plant.
+- **Chicago:** Name one of Chicago's sister cities.
+- **Wild card:** Name a yearly Chicago festival or parade.
+
+## Day 29: Tuesday, February 2, 2027
+
+- **Campus:** Name a UChicago place that isn't on the South Side.
+- **Academics:** Name a visual arts class at UChicago.
+- **Lore:** Name a Heisman Trophy winner.
+- **People:** Name a celebrity who's been in Chicago on Broadway.
+- **Hyde Park:** Name someone famous who went to Hyde Park or Kenwood High.
+- **Chicago:** Name a Chicago pro sports team, past or present.
+- **Wild card:** Name something on the Portillo's menu.
+
+## Day 30: Wednesday, February 3, 2027
+
+- **Campus:** Name a Divvy station near campus, past or present.
+- **Academics:** Name a city in a UChicago class title.
+- **Lore:** Name a prehistoric beast UChicago's Paul Sereno dug up or named.
+- **People:** Name a U.S. senator from Illinois, past or present.
+- **Hyde Park:** Name a South Shore Line stop.
+- **Chicago:** Name a country you can fly to nonstop from O'Hare.
+- **Wild card:** Name a book Oprah picked for her book club.

@@ -37153,5 +37153,3941 @@
         ]
       }
     ]
+  },
+  {
+    "id": "hydepark-nuclear-countries",
+    "category": "hydepark",
+    "prompt": "Name a country that has run a nuclear power plant.",
+    "hint": "It all started under Stagg Field. Shut down ones count.",
+    "rule": "Accept any country or self-governing island where a nuclear reactor has generated electricity at any time up to January 2027, plus Croatia as half owner of the Krsko plant and North Korea for its experimental power reactor. Puerto Rico (BONUS) and Greenland (Camp Century) count. Defunct states map to one successor: Czechoslovakia to the Czech Republic, Yugoslavia to Slovenia. Hong Kong maps to China. Reject countries whose plants are only planned, under construction or finished but never started (Turkey, Egypt, Poland, Austria, Philippines), countries with research reactors only (Israel), Panama (a US Army barge in the US-run Canal Zone) and Antarctica (not a country).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today",
+        "title": "Nuclear Power in the World Today, World Nuclear Association"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nuclear_power_by_country",
+        "title": "Nuclear power by country, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1",
+        "title": "Chicago Pile-1, Wikipedia"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/germany",
+        "title": "Nuclear Power in Germany, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/italy",
+        "title": "Nuclear Power in Italy, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/lithuania",
+        "title": "Nuclear Power in Lithuania, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/kazakhstan",
+        "title": "Nuclear Power in Kazakhstan, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/others/nuclear-power-in-taiwan",
+        "title": "Nuclear Power in Taiwan, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-o-s/slovenia",
+        "title": "Nuclear Power in Slovenia, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/netherlands",
+        "title": "Nuclear Power in the Netherlands, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/finland",
+        "title": "Nuclear Power in Finland, World Nuclear Association"
+      },
+      {
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-t-z/united-arab-emirates",
+        "title": "Nuclear Power in the United Arab Emirates, World Nuclear Association"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kr%C5%A1ko_Nuclear_Power_Plant",
+        "title": "Krško Nuclear Power Plant, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Yongbyon_Nuclear_Scientific_Research_Center",
+        "title": "Nyongbyon Nuclear Scientific Research Center, Wikipedia"
+      },
+      {
+        "url": "https://world-nuclear.org/nuclear-reactor-database/details/Bonus",
+        "title": "Bonus reactor details, World Nuclear Association"
+      },
+      {
+        "url": "https://www.energy.gov/sites/default/files/2022-08/BONUSFactSheet.pdf",
+        "title": "BONUS, Puerto Rico, Decommissioned Reactor Site fact sheet, US Department of Energy"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Camp_Century",
+        "title": "Camp Century, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "United States",
+        "tier": 10,
+        "aliases": [
+          "usa",
+          "us",
+          "america",
+          "united states of america",
+          "the states",
+          "u s a",
+          "american",
+          "merica"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Has 94 working reactors. The first ever was built in a rackets court under Stagg Field."
+      },
+      {
+        "a": "France",
+        "tier": 10,
+        "aliases": [
+          "french",
+          "frence",
+          "la france",
+          "republic of france"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Gets around 70% of its electricity this way, a bigger share than anyone else."
+      },
+      {
+        "a": "Russia",
+        "tier": 10,
+        "aliases": [
+          "russian federation",
+          "ussr",
+          "soviet union",
+          "soviet russia",
+          "the soviets",
+          "russian",
+          "rusia",
+          "russa"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Runs a floating nuclear plant in the Arctic, on reactors adapted from icebreakers."
+      },
+      {
+        "a": "China",
+        "tier": 30,
+        "aliases": [
+          "prc",
+          "peoples republic of china",
+          "mainland china",
+          "chinese",
+          "chna",
+          "hong kong"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Had 41 more reactors under construction in December 2026. The US had none."
+      },
+      {
+        "a": "Japan",
+        "tier": 30,
+        "aliases": [
+          "japanese",
+          "nippon",
+          "japn",
+          "fukushima"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Germany",
+        "tier": 30,
+        "aliases": [
+          "german",
+          "deutschland",
+          "west germany",
+          "east germany",
+          "germnay",
+          "federal republic of germany"
+        ],
+        "src": [
+          3,
+          1
+        ],
+        "note": "Ran 36 power reactors over the years. The last three went off in April 2023."
+      },
+      {
+        "a": "Ukraine",
+        "tier": 30,
+        "aliases": [
+          "the ukraine",
+          "ukrainian",
+          "ukrane",
+          "ukrain",
+          "chernobyl",
+          "chornobyl"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "United Kingdom",
+        "tier": 30,
+        "aliases": [
+          "uk",
+          "england",
+          "britain",
+          "great britain",
+          "gb",
+          "scotland",
+          "wales",
+          "british"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "India",
+        "tier": 30,
+        "aliases": [
+          "indian",
+          "bharat",
+          "republic of india",
+          "inda"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "South Korea",
+        "tier": 30,
+        "aliases": [
+          "korea",
+          "s korea",
+          "republic of korea",
+          "rok",
+          "sk",
+          "skorea",
+          "south korean",
+          "korea south"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "North Korea",
+        "tier": 30,
+        "aliases": [
+          "n korea",
+          "dprk",
+          "nk",
+          "nkorea",
+          "democratic peoples republic of korea",
+          "north korean",
+          "korea north"
+        ],
+        "src": [
+          13
+        ],
+        "note": "Its small experimental reactor also does district heating."
+      },
+      {
+        "a": "Canada",
+        "tier": 30,
+        "aliases": [
+          "canadian",
+          "cananda",
+          "ontario",
+          "canda"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Iran",
+        "tier": 30,
+        "aliases": [
+          "islamic republic of iran",
+          "persia",
+          "iranian",
+          "irann"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Italy",
+        "tier": 60,
+        "aliases": [
+          "italian",
+          "italia",
+          "itlay",
+          "republic of italy"
+        ],
+        "src": [
+          4,
+          1
+        ],
+        "note": "Had closed all four of its reactors by 1990. Still imports nuclear power."
+      },
+      {
+        "a": "Spain",
+        "tier": 60,
+        "aliases": [
+          "spanish",
+          "espana",
+          "spian",
+          "kingdom of spain"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sweden",
+        "tier": 60,
+        "aliases": [
+          "swedish",
+          "sverige",
+          "sweeden",
+          "kingdom of sweden"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Switzerland",
+        "tier": 60,
+        "aliases": [
+          "swiss",
+          "switz",
+          "switserland",
+          "swizterland",
+          "suisse"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Belgium",
+        "tier": 60,
+        "aliases": [
+          "belgian",
+          "belguim",
+          "belgique",
+          "belgum"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Finland",
+        "tier": 60,
+        "aliases": [
+          "finnish",
+          "suomi",
+          "finnland",
+          "finlnd"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "First in the world to license a permanent disposal site for used fuel, in October 2026."
+      },
+      {
+        "a": "Pakistan",
+        "tier": 60,
+        "aliases": [
+          "pakistani",
+          "pakstan",
+          "pakisthan",
+          "islamic republic of pakistan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brazil",
+        "tier": 60,
+        "aliases": [
+          "brasil",
+          "brazilian",
+          "brzil",
+          "federative republic of brazil"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Mexico",
+        "tier": 60,
+        "aliases": [
+          "mexican",
+          "mexcio",
+          "estados unidos mexicanos",
+          "united mexican states"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Netherlands",
+        "tier": 60,
+        "aliases": [
+          "holland",
+          "dutch",
+          "the netherlands",
+          "netherland",
+          "neatherlands",
+          "nederland"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "One power reactor. A separate one makes about two thirds of Europe's medical isotopes."
+      },
+      {
+        "a": "Taiwan",
+        "tier": 60,
+        "aliases": [
+          "republic of china",
+          "roc",
+          "taiwanese",
+          "chinese taipei",
+          "tawain",
+          "formosa"
+        ],
+        "src": [
+          7,
+          1
+        ],
+        "note": "Shut its last reactor in May 2025. By 2026 the utility was asking to restart two plants."
+      },
+      {
+        "a": "South Africa",
+        "tier": 60,
+        "aliases": [
+          "s africa",
+          "rsa",
+          "south african",
+          "republic of south africa",
+          "south afrika"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Czech Republic",
+        "tier": 85,
+        "aliases": [
+          "czechia",
+          "czech",
+          "the czech republic",
+          "chech republic",
+          "czech rep",
+          "czechoslovakia",
+          "check republic",
+          "czek",
+          "chekia",
+          "checkia"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hungary",
+        "tier": 85,
+        "aliases": [
+          "hungarian",
+          "magyarorszag",
+          "hungry",
+          "hungery"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "United Arab Emirates",
+        "tier": 85,
+        "aliases": [
+          "uae",
+          "emirates",
+          "abu dhabi",
+          "dubai",
+          "the emirates",
+          "u a e",
+          "emirati"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ],
+        "note": "Went from no reactors to four on the grid between August 2020 and March 2024."
+      },
+      {
+        "a": "Argentina",
+        "tier": 85,
+        "aliases": [
+          "argentine",
+          "argentinian",
+          "argentine republic",
+          "argintina"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Belarus",
+        "tier": 85,
+        "aliases": [
+          "belarusian",
+          "byelorussia",
+          "belorussia",
+          "bielorussia",
+          "white russia"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Romania",
+        "tier": 85,
+        "aliases": [
+          "romanian",
+          "rumania",
+          "roumania",
+          "romainia"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bulgaria",
+        "tier": 85,
+        "aliases": [
+          "bulgarian",
+          "bulgeria",
+          "bulgaira",
+          "republic of bulgaria"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kazakhstan",
+        "tier": 85,
+        "aliases": [
+          "kazakstan",
+          "kazakh",
+          "khazakstan",
+          "kazahkstan",
+          "qazaqstan"
+        ],
+        "src": [
+          6,
+          1
+        ],
+        "note": "Its one power reactor ran from 1972 to 1999 and also desalinated water."
+      },
+      {
+        "a": "Lithuania",
+        "tier": 85,
+        "aliases": [
+          "lithuanian",
+          "lietuva",
+          "lithuana",
+          "lituania"
+        ],
+        "src": [
+          5,
+          1
+        ],
+        "note": "Its last reactor made 70% of its electricity. It closed at the end of 2009."
+      },
+      {
+        "a": "Slovakia",
+        "tier": 85,
+        "aliases": [
+          "slovak republic",
+          "slovak",
+          "slovakian",
+          "slovokia",
+          "slovekia"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Gets about two thirds of its electricity from six reactors."
+      },
+      {
+        "a": "Bangladesh",
+        "tier": 100,
+        "aliases": [
+          "bangladeshi",
+          "bangledesh",
+          "bangla desh",
+          "bengladesh"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The newest member. Its first reactor joined the grid in November 2026."
+      },
+      {
+        "a": "Armenia",
+        "tier": 100,
+        "aliases": [
+          "armenian",
+          "hayastan",
+          "republic of armenia",
+          "armeina"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Slovenia",
+        "tier": 100,
+        "aliases": [
+          "slovenian",
+          "slovene",
+          "slovenija",
+          "yugoslavia",
+          "slovania",
+          "sloviana",
+          "slovinia"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ],
+        "note": "Has one reactor and shares it with Croatia."
+      },
+      {
+        "a": "Croatia",
+        "tier": 100,
+        "aliases": [
+          "croatian",
+          "hrvatska",
+          "croacia",
+          "republic of croatia"
+        ],
+        "src": [
+          8,
+          12
+        ],
+        "note": "Co-owns a reactor that sits in Slovenia."
+      },
+      {
+        "a": "Puerto Rico",
+        "tier": 100,
+        "aliases": [
+          "pr",
+          "puerto rican",
+          "porto rico",
+          "peurto rico",
+          "borinquen"
+        ],
+        "src": [
+          14,
+          15
+        ],
+        "note": "Its BONUS plant joined the grid in 1964, the first nuclear plant in Latin America."
+      },
+      {
+        "a": "Greenland",
+        "tier": 100,
+        "aliases": [
+          "kalaallit nunaat",
+          "camp century",
+          "greenlandic",
+          "green land"
+        ],
+        "src": [
+          16
+        ],
+        "note": "A US Army camp dug into the ice sheet ran on a small nuclear reactor in the 1960s."
+      }
+    ]
+  },
+  {
+    "id": "hydepark-high-school-alumni",
+    "category": "hydepark",
+    "prompt": "Name someone famous who went to Hyde Park or Kenwood High.",
+    "hint": "Public schools. Think jazz, soul, drill and a famous pilot.",
+    "rule": "Any public figure in the arts, media, sports, science, business, public service or activism who attended Hyde Park High School (now Hyde Park Academy) or Kenwood High School (now Kenwood Academy) in Chicago, graduated or not. Staff and visiting performers do not count. People known only for crime do not count.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hyde_Park_Academy_High_School",
+        "title": "Hyde Park Academy High School"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kenwood_Academy",
+        "title": "Kenwood Academy"
+      },
+      {
+        "url": "https://chicagojewishhistory.org/wp-content/uploads/2025/04/cjhs_2007_4.pdf",
+        "title": "Chicago Jewish History, Fall 2007: The Jews of Hyde Park High School"
+      },
+      {
+        "url": "https://superwestsports.com/nfl-players-from-hyde-park-academy-hs-chicago-il",
+        "title": "NFL players from Hyde Park Academy HS"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Hyde_Park_Academy_High_School_alumni",
+        "title": "Category: Hyde Park Academy High School alumni"
+      },
+      {
+        "url": "https://www.basketball-reference.com/friv/high_schools.cgi?state=IL",
+        "title": "NBA and ABA players who attended high school in Illinois"
+      },
+      {
+        "url": "https://www.hydeparkhistory.org/marcellas-reynolds-1969-present",
+        "title": "Hyde Park Historical Society: Marcellas Reynolds"
+      },
+      {
+        "url": "https://www.hpherald.com/evening_digest/450-graduate-from-kenwood-academy/article_13f93496-960b-4766-828d-cb6ad3de8412.html",
+        "title": "450 graduate from Kenwood Academy"
+      },
+      {
+        "url": "https://www.revolt.tv/article/rappers-who-went-to-the-same-high-school-together",
+        "title": "Rappers who went to the same high school together"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gwendolyn_Brooks",
+        "title": "Gwendolyn Brooks"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Seymour_Hersh",
+        "title": "Seymour Hersh"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+        "title": "Lynn Margulis"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Simone_Leigh",
+        "title": "Simone Leigh"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Marshall_Thompson_(singer)",
+        "title": "Marshall Thompson (singer)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Robert_Conrad",
+        "title": "Robert Conrad"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Charles_Parnell_(actor)",
+        "title": "Charles Parnell (actor)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gary_Comer",
+        "title": "Gary Comer"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Keiyaa",
+        "title": "Keiyaa"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Leon_Forrest",
+        "title": "Leon Forrest"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/William_Upski_Wimsatt",
+        "title": "William Upski Wimsatt"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chip_E.",
+        "title": "Chip E."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dan_Seals_(politician)",
+        "title": "Dan Seals (politician)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dai_Dai_Ames",
+        "title": "Dai Dai Ames"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mike_Bellamy",
+        "title": "Mike Bellamy"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Deitra_Farr",
+        "title": "Deitra Farr"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jonita_Lattimore",
+        "title": "Jonita Lattimore"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nicole_Heaston",
+        "title": "Nicole Heaston"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Iqua_Colson",
+        "title": "Iqua Colson"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bonnie_Glick",
+        "title": "Bonnie Glick"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Raina_Merchant",
+        "title": "Raina Merchant"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Robin_Chazdon",
+        "title": "Robin Chazdon"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sergio_Mims",
+        "title": "Sergio Mims"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Suzanne_Wasserman",
+        "title": "Suzanne Wasserman"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Billy_DeBeck",
+        "title": "Billy DeBeck"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Herb_Kent",
+        "title": "Herb Kent"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Paul_Soglin",
+        "title": "Paul Soglin"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Takayo_Fischer",
+        "title": "Takayo Fischer"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ellen_Lanyon",
+        "title": "Ellen Lanyon"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Geraldine_McCullough",
+        "title": "Geraldine McCullough"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Regina_M._Anderson",
+        "title": "Regina M. Anderson"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/May_Hill_Arbuthnot",
+        "title": "May Hill Arbuthnot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bernard_Epton",
+        "title": "Bernard Epton"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Quentin_Young",
+        "title": "Quentin Young"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Samuel_King_Allison",
+        "title": "Samuel King Allison"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/John_F._White",
+        "title": "John F. White"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Al_Melgard",
+        "title": "Al Melgard"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Carolyn_Craven",
+        "title": "Carolyn Craven"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gordon_Davis",
+        "title": "Gordon Davis"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Catherine_Stokes",
+        "title": "Catherine Stokes"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/William_Sylvester_White",
+        "title": "William Sylvester White"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bill_Campbell_(illustrator)",
+        "title": "Bill Campbell (illustrator)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Michael_Price_(sculptor)",
+        "title": "Michael Price (sculptor)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ralf_Henricksen",
+        "title": "Ralf Henricksen"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ralph_Works_Chaney",
+        "title": "Ralph Works Chaney"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Myron_Rush",
+        "title": "Myron Rush"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Frank_Tachau",
+        "title": "Frank Tachau"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jordan_Howard_Sobel",
+        "title": "Jordan Howard Sobel"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/David_Green_(political_adviser)",
+        "title": "David Green (political adviser)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chalmers_Marquis",
+        "title": "Chalmers Marquis"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stretch_Miller",
+        "title": "Stretch Miller"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Elsie_F._Weil",
+        "title": "Elsie F. Weil"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/James_D._Cunningham",
+        "title": "James D. Cunningham"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dick_Howell",
+        "title": "Dick Howell"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Roy_Simmons_Sr.",
+        "title": "Roy Simmons Sr."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Samuel_Ransom",
+        "title": "Samuel Ransom"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tommy_Brookins",
+        "title": "Tommy Brookins"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Horace_Jenkins_(baseball)",
+        "title": "Horace Jenkins (baseball)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Robert_Harris_(basketball)",
+        "title": "Robert Harris (basketball)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Campbell_Dickson",
+        "title": "Campbell Dickson"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/John_Hibbard",
+        "title": "John Hibbard"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Damond_Williams",
+        "title": "Damond Williams"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stefhon_Hannah",
+        "title": "Stefhon Hannah"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Malcolm_Griffin_(basketball)",
+        "title": "Malcolm Griffin (basketball)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tajuan_Agee",
+        "title": "Tajuan Agee"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ruby_Andrews",
+        "title": "Ruby Andrews"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fred_Beebe",
+        "title": "Fred Beebe"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Carl_Bell_(physician)",
+        "title": "Carl Bell (physician)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Death_Halladay",
+        "title": "Death Halladay"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dunc_Annan",
+        "title": "Dunc Annan"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Barton_Fitzpatrick",
+        "title": "Barton Fitzpatrick"
+      },
+      {
+        "url": "https://www.cbsnews.com/chicago/personality/jim-williams",
+        "title": "CBS Chicago: Jim Williams"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jim_Williams_(news_anchor)",
+        "title": "Jim Williams (news anchor)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ray_Charles_(conductor)",
+        "title": "Ray Charles (conductor)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walter_V._Schaefer",
+        "title": "Walter V. Schaefer"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Leslie_Waller",
+        "title": "Leslie Waller"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Frances_Hugle",
+        "title": "Frances Hugle"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Valeria_H._Parker",
+        "title": "Valeria H. Parker"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wallace_Craig",
+        "title": "Wallace Craig"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Herbie Hancock",
+        "tier": 10,
+        "aliases": [
+          "herbie hancock",
+          "herbie",
+          "hancok"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Class of 1958. The jazz pianist went on to win Grammys."
+      },
+      {
+        "a": "Chaka Khan",
+        "tier": 10,
+        "aliases": [
+          "chaka khan",
+          "chaka",
+          "chaka kahn",
+          "chaka con",
+          "shaka khan",
+          "yvette stevens",
+          "khan",
+          "chaka kan"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "Kenwood knew her as Yvette Stevens."
+      },
+      {
+        "a": "Mandy Patinkin",
+        "tier": 30,
+        "aliases": [
+          "mandy patinkin",
+          "patinkin",
+          "mandy patankin",
+          "inigo montoya",
+          "mandy"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1970."
+      },
+      {
+        "a": "Amelia Earhart",
+        "tier": 30,
+        "aliases": [
+          "amelia earhart",
+          "earhart",
+          "amelia airheart",
+          "amelia earheart",
+          "amelia erhart",
+          "amelia",
+          "earheart",
+          "airheart"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1915."
+      },
+      {
+        "a": "R. Kelly",
+        "tier": 30,
+        "aliases": [
+          "r. kelly",
+          "r kelly",
+          "rkelly",
+          "robert kelly",
+          "kelly"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Da Brat",
+        "tier": 30,
+        "aliases": [
+          "da brat",
+          "dabrat",
+          "shawntae harris",
+          "da brat rapper",
+          "brat"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "King Von",
+        "tier": 30,
+        "aliases": [
+          "king von",
+          "von",
+          "kingvon",
+          "dayvon bennett"
+        ],
+        "src": [
+          0,
+          4,
+          8
+        ]
+      },
+      {
+        "a": "G Herbo",
+        "tier": 30,
+        "aliases": [
+          "g herbo",
+          "herbo",
+          "gherbo",
+          "lil herb",
+          "herb g",
+          "g herb"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Gwendolyn Brooks",
+        "tier": 30,
+        "aliases": [
+          "gwendolyn brooks",
+          "brooks",
+          "gwen brooks",
+          "gwendolin brooks",
+          "gwendolyn"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "She attended Hyde Park High, then transferred."
+      },
+      {
+        "a": "Minnie Riperton",
+        "tier": 60,
+        "aliases": [
+          "minnie riperton",
+          "minnie ripperton",
+          "riperton",
+          "ripperton",
+          "minnie ripperten",
+          "minnie"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1964, and mother of Maya Rudolph."
+      },
+      {
+        "a": "Mel Tormé",
+        "tier": 60,
+        "aliases": [
+          "mel tormé",
+          "mel torme",
+          "torme",
+          "mel tormey",
+          "the velvet fog"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Class of 1944."
+      },
+      {
+        "a": "Donny Hathaway",
+        "tier": 60,
+        "aliases": [
+          "donny hathaway",
+          "hathaway",
+          "donnie hathaway",
+          "donny hathoway",
+          "donny"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Juliana Stratton",
+        "tier": 30,
+        "aliases": [
+          "juliana stratton",
+          "stratton",
+          "julianna stratton",
+          "juliana straton",
+          "lt gov stratton",
+          "senator stratton",
+          "juliana"
+        ],
+        "src": [
+          1,
+          7
+        ],
+        "note": "Class of 1983."
+      },
+      {
+        "a": "Steve Allen",
+        "tier": 60,
+        "aliases": [
+          "steve allen",
+          "steven allen",
+          "steve allen tonight show",
+          "stephen allen",
+          "allen"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The original host of The Tonight Show."
+      },
+      {
+        "a": "Paul Samuelson",
+        "tier": 60,
+        "aliases": [
+          "paul samuelson",
+          "samuelson",
+          "paul samuelsen"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The economist won a Nobel."
+      },
+      {
+        "a": "Seymour Hersh",
+        "tier": 60,
+        "aliases": [
+          "seymour hersh",
+          "hersh",
+          "sy hersh",
+          "seymour hirsch",
+          "seymore hersh"
+        ],
+        "src": [
+          10
+        ],
+        "note": "Class of 1954, then a history degree from UChicago."
+      },
+      {
+        "a": "Lynn Margulis",
+        "tier": 85,
+        "aliases": [
+          "lynn margulis",
+          "margulis",
+          "lynn margolis",
+          "lynn alexander",
+          "lynn sagan"
+        ],
+        "src": [
+          11
+        ],
+        "note": "She called herself a bad student who often had to stand in the corner."
+      },
+      {
+        "a": "Simone Leigh",
+        "tier": 85,
+        "aliases": [
+          "simone leigh",
+          "leigh",
+          "simone lee",
+          "simone leigh artist"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "LisaRaye McCoy",
+        "tier": 60,
+        "aliases": [
+          "lisaraye mccoy",
+          "lisaraye",
+          "lisa raye",
+          "lisa ray",
+          "lisa raye mccoy",
+          "lisa ray mccoy"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Diane Nash",
+        "tier": 60,
+        "aliases": [
+          "diane nash",
+          "nash",
+          "dianne nash",
+          "diana nash"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The civil rights activist was a Freedom Rider."
+      },
+      {
+        "a": "King Louie",
+        "tier": 85,
+        "aliases": [
+          "king louie",
+          "king louis",
+          "king l",
+          "louie rapper"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "FBG Duck",
+        "tier": 85,
+        "aliases": [
+          "fbg duck",
+          "fbgduck",
+          "fbg",
+          "duck"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Nazr Mohammed",
+        "tier": 60,
+        "aliases": [
+          "nazr mohammed",
+          "nazr",
+          "nazr muhammad",
+          "nazr mohamed",
+          "naz mohammed"
+        ],
+        "src": [
+          1,
+          5
+        ],
+        "note": "Class of 1995, then 18 NBA seasons."
+      },
+      {
+        "a": "Karen Lewis",
+        "tier": 85,
+        "aliases": [
+          "karen lewis",
+          "karen lewis ctu",
+          "karen louis"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1971, later president of the Chicago Teachers Union."
+      },
+      {
+        "a": "The Chi-Lites",
+        "tier": 85,
+        "aliases": [
+          "the chi-lites",
+          "chi lites",
+          "chilites",
+          "shy lights",
+          "chi lights",
+          "marshall thompson",
+          "robert squirrel lester",
+          "squirrel lester",
+          "robert lester"
+        ],
+        "src": [
+          0,
+          4,
+          13
+        ]
+      },
+      {
+        "a": "Paul Butterfield",
+        "tier": 85,
+        "aliases": [
+          "paul butterfield",
+          "butterfield",
+          "paul butterfeild",
+          "paul butterfield blues band"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1959, now in the Rock and Roll Hall of Fame."
+      },
+      {
+        "a": "Melinda Dillon",
+        "tier": 85,
+        "aliases": [
+          "melinda dillon",
+          "dillon",
+          "malinda dillon",
+          "melinda dillion"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1957. She is in A Christmas Story."
+      },
+      {
+        "a": "Robert Conrad",
+        "tier": 85,
+        "aliases": [
+          "robert conrad",
+          "conrad",
+          "bob conrad",
+          "robert conrad actor"
+        ],
+        "src": [
+          14
+        ],
+        "note": "Hyde Park was one of four schools he tried before quitting at 15."
+      },
+      {
+        "a": "Barbara Bain",
+        "tier": 85,
+        "aliases": [
+          "barbara bain",
+          "bain",
+          "millie fogel",
+          "mildred fogel",
+          "barbra bain"
+        ],
+        "src": [
+          2
+        ],
+        "note": "A classmate remembered her as the lovely Millie Fogel."
+      },
+      {
+        "a": "Charles Parnell",
+        "tier": 85,
+        "aliases": [
+          "charles parnell",
+          "parnell",
+          "charlie parnell",
+          "charles parnel"
+        ],
+        "src": [
+          15
+        ],
+        "note": "He plays Rear Admiral Warlock Bates in Top Gun: Maverick."
+      },
+      {
+        "a": "Jacqueline Stewart",
+        "tier": 85,
+        "aliases": [
+          "jacqueline stewart",
+          "jackie stewart",
+          "jacqueline najuma stewart",
+          "jaqueline stewart",
+          "stewart"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1987. She is a film scholar."
+      },
+      {
+        "a": "Jesse Saunders",
+        "tier": 85,
+        "aliases": [
+          "jesse saunders",
+          "saunders",
+          "jessie saunders",
+          "dj jesse saunders"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1980."
+      },
+      {
+        "a": "Gary Comer",
+        "tier": 85,
+        "aliases": [
+          "gary comer",
+          "comer",
+          "garry comer",
+          "gary comer lands end",
+          "lands end"
+        ],
+        "src": [
+          16
+        ],
+        "note": "Class of 1946. He founded Lands' End."
+      },
+      {
+        "a": "Khalil Gibran Muhammad",
+        "tier": 85,
+        "aliases": [
+          "khalil gibran muhammad",
+          "khalil muhammad",
+          "kahlil gibran muhammad",
+          "khalil gibran mohammed"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1989."
+      },
+      {
+        "a": "Keiyaa",
+        "tier": 85,
+        "aliases": [
+          "keiyaa",
+          "keiya",
+          "kei ya",
+          "keiyaa singer"
+        ],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "Carole Simpson",
+        "tier": 85,
+        "aliases": [
+          "carole simpson",
+          "simpson",
+          "carol simpson"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1958. She became an ABC newscaster."
+      },
+      {
+        "a": "Janice Jackson",
+        "tier": 85,
+        "aliases": [
+          "janice jackson",
+          "janice k jackson",
+          "dr janice jackson",
+          "janis jackson"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1995, later CEO of Chicago Public Schools."
+      },
+      {
+        "a": "Cindy Pritzker",
+        "tier": 85,
+        "aliases": [
+          "cindy pritzker",
+          "pritzker",
+          "cindy pritzker philanthropist",
+          "cindy pritsker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Arnie Morton",
+        "tier": 85,
+        "aliases": [
+          "arnie morton",
+          "morton",
+          "arnold morton",
+          "mortons steakhouse",
+          "mortons"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Erica Watson",
+        "tier": 100,
+        "aliases": [
+          "erica watson",
+          "watson",
+          "erika watson"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Kim English",
+        "tier": 100,
+        "aliases": [
+          "kim english",
+          "english",
+          "kim english singer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Jay Yuenger",
+        "tier": 100,
+        "aliases": [
+          "jay yuenger",
+          "yuenger",
+          "j yuenger",
+          "white zombie guitarist",
+          "jay younger"
+        ],
+        "src": [
+          1
+        ],
+        "note": "He played guitar in White Zombie."
+      },
+      {
+        "a": "Marcellas Reynolds",
+        "tier": 100,
+        "aliases": [
+          "marcellas reynolds",
+          "reynolds",
+          "marcellus reynolds",
+          "marcelas reynolds"
+        ],
+        "src": [
+          6
+        ],
+        "note": "He was cast on Big Brother in 2002."
+      },
+      {
+        "a": "Leon Forrest",
+        "tier": 100,
+        "aliases": [
+          "leon forrest",
+          "forrest",
+          "leon forest"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "William Upski Wimsatt",
+        "tier": 100,
+        "aliases": [
+          "william upski wimsatt",
+          "wimsatt",
+          "billy wimsatt",
+          "upski",
+          "william wimsatt"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Chip E.",
+        "tier": 100,
+        "aliases": [
+          "chip e.",
+          "chip e",
+          "dj chip e",
+          "chipe"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Andrew Patner",
+        "tier": 100,
+        "aliases": [
+          "andrew patner",
+          "patner",
+          "andy patner"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1977."
+      },
+      {
+        "a": "Dan Seals",
+        "tier": 100,
+        "aliases": [
+          "dan seals",
+          "seals",
+          "daniel seals"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "Dara Norman",
+        "tier": 100,
+        "aliases": [
+          "dara norman",
+          "norman",
+          "dara j norman"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1984, later president of the American Astronomical Society."
+      },
+      {
+        "a": "Kerrie Holley",
+        "tier": 100,
+        "aliases": [
+          "kerrie holley",
+          "holley",
+          "kerrie l holley",
+          "kerry holley"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1972. He became an IBM Fellow."
+      },
+      {
+        "a": "Derrius Quarles",
+        "tier": 100,
+        "aliases": [
+          "derrius quarles",
+          "quarles",
+          "darius quarles"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Latasha Thomas",
+        "tier": 100,
+        "aliases": [
+          "latasha thomas",
+          "alderman thomas",
+          "latasha r thomas"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Prashant Bhargava",
+        "tier": 100,
+        "aliases": [
+          "prashant bhargava",
+          "bhargava",
+          "prashant bargava"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Quincy Black",
+        "tier": 100,
+        "aliases": [
+          "quincy black",
+          "black",
+          "quincy black nfl"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Lewis Bond",
+        "tier": 100,
+        "aliases": [
+          "lewis bond",
+          "bond",
+          "louis bond"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Marquise Lightfoot",
+        "tier": 100,
+        "aliases": [
+          "marquise lightfoot",
+          "marquis lightfoot"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Dai Dai Ames",
+        "tier": 100,
+        "aliases": [
+          "dai dai ames",
+          "ames",
+          "darrin ames",
+          "dai dai"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Leah Borromeo",
+        "tier": 100,
+        "aliases": [
+          "leah borromeo",
+          "borromeo",
+          "lea borromeo"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Marc Canter",
+        "tier": 100,
+        "aliases": [
+          "marc canter",
+          "canter",
+          "mark canter"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Eva Lewis",
+        "tier": 100,
+        "aliases": [
+          "eva lewis",
+          "eva lewis activist",
+          "ava lewis"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Walter Arnold",
+        "tier": 100,
+        "aliases": [
+          "walter arnold",
+          "arnold",
+          "walter s arnold"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Class of 1971. He carves stone."
+      },
+      {
+        "a": "Mike Bellamy",
+        "tier": 100,
+        "aliases": [
+          "mike bellamy",
+          "bellamy",
+          "michael bellamy"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Deitra Farr",
+        "tier": 100,
+        "aliases": [
+          "deitra farr",
+          "farr",
+          "dietra farr"
+        ],
+        "src": [
+          24
+        ]
+      },
+      {
+        "a": "Jonita Lattimore",
+        "tier": 100,
+        "aliases": [
+          "jonita lattimore",
+          "lattimore",
+          "jonita latimore"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Nicole Heaston",
+        "tier": 100,
+        "aliases": [
+          "nicole heaston",
+          "heaston",
+          "nicole heston"
+        ],
+        "src": [
+          26
+        ],
+        "note": "Her Kenwood choir teacher pushed her toward opera."
+      },
+      {
+        "a": "Iqua Colson",
+        "tier": 100,
+        "aliases": [
+          "iqua colson",
+          "colson",
+          "iqua"
+        ],
+        "src": [
+          27
+        ]
+      },
+      {
+        "a": "Bonnie Glick",
+        "tier": 100,
+        "aliases": [
+          "bonnie glick",
+          "glick",
+          "bonny glick"
+        ],
+        "src": [
+          28
+        ]
+      },
+      {
+        "a": "Raina Merchant",
+        "tier": 100,
+        "aliases": [
+          "raina merchant",
+          "merchant",
+          "raina m merchant"
+        ],
+        "src": [
+          29
+        ]
+      },
+      {
+        "a": "Robin Chazdon",
+        "tier": 100,
+        "aliases": [
+          "robin chazdon",
+          "chazdon",
+          "robin chasdon"
+        ],
+        "src": [
+          30
+        ],
+        "note": "She was on Kenwood's swim team before rain forests took over."
+      },
+      {
+        "a": "Sergio Mims",
+        "tier": 100,
+        "aliases": [
+          "sergio mims",
+          "mims",
+          "sergio mimms"
+        ],
+        "src": [
+          31
+        ]
+      },
+      {
+        "a": "Suzanne Wasserman",
+        "tier": 100,
+        "aliases": [
+          "suzanne wasserman",
+          "wasserman",
+          "susanne wasserman"
+        ],
+        "src": [
+          32
+        ]
+      },
+      {
+        "a": "Billy DeBeck",
+        "tier": 100,
+        "aliases": [
+          "billy debeck",
+          "debeck",
+          "billy de beck",
+          "william debeck"
+        ],
+        "src": [
+          33
+        ],
+        "note": "Class of 1908. He created Barney Google."
+      },
+      {
+        "a": "Herb Kent",
+        "tier": 100,
+        "aliases": [
+          "herb kent",
+          "kent",
+          "herb kent the cool gent",
+          "cool gent"
+        ],
+        "src": [
+          34
+        ]
+      },
+      {
+        "a": "Paul Soglin",
+        "tier": 100,
+        "aliases": [
+          "paul soglin",
+          "soglin",
+          "mayor soglin"
+        ],
+        "src": [
+          35
+        ],
+        "note": "He was mayor of Madison, Wisconsin for 22 years."
+      },
+      {
+        "a": "Takayo Fischer",
+        "tier": 100,
+        "aliases": [
+          "takayo fischer",
+          "fischer",
+          "takayo fisher",
+          "takayo tsubouchi"
+        ],
+        "src": [
+          36
+        ]
+      },
+      {
+        "a": "Ellen Lanyon",
+        "tier": 100,
+        "aliases": [
+          "ellen lanyon",
+          "lanyon",
+          "elen lanyon"
+        ],
+        "src": [
+          37
+        ]
+      },
+      {
+        "a": "Geraldine McCullough",
+        "tier": 100,
+        "aliases": [
+          "geraldine mccullough",
+          "mccullough",
+          "geraldine mccullogh"
+        ],
+        "src": [
+          38
+        ]
+      },
+      {
+        "a": "Regina Anderson",
+        "tier": 100,
+        "aliases": [
+          "regina anderson",
+          "anderson",
+          "regina m anderson",
+          "regina andrews"
+        ],
+        "src": [
+          39
+        ]
+      },
+      {
+        "a": "May Hill Arbuthnot",
+        "tier": 100,
+        "aliases": [
+          "may hill arbuthnot",
+          "arbuthnot",
+          "may arbuthnot",
+          "may hill"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Bernard Epton",
+        "tier": 100,
+        "aliases": [
+          "bernard epton",
+          "epton",
+          "bernie epton"
+        ],
+        "src": [
+          41
+        ]
+      },
+      {
+        "a": "Quentin Young",
+        "tier": 100,
+        "aliases": [
+          "quentin young",
+          "young",
+          "dr quentin young",
+          "quinton young"
+        ],
+        "src": [
+          42
+        ]
+      },
+      {
+        "a": "Samuel Allison",
+        "tier": 100,
+        "aliases": [
+          "samuel allison",
+          "allison",
+          "samuel king allison",
+          "sam allison"
+        ],
+        "src": [
+          43
+        ],
+        "note": "He directed the Metallurgical Laboratory in 1943 and 1944."
+      },
+      {
+        "a": "John F. White",
+        "tier": 100,
+        "aliases": [
+          "john f. white",
+          "john white",
+          "jack white pbs"
+        ],
+        "src": [
+          44
+        ]
+      },
+      {
+        "a": "Al Melgard",
+        "tier": 100,
+        "aliases": [
+          "al melgard",
+          "melgard",
+          "al melgaard"
+        ],
+        "src": [
+          45
+        ],
+        "note": "He was the Chicago Stadium organist from 1930 to 1974."
+      },
+      {
+        "a": "Carolyn Craven",
+        "tier": 100,
+        "aliases": [
+          "carolyn craven",
+          "craven",
+          "caroline craven"
+        ],
+        "src": [
+          46
+        ]
+      },
+      {
+        "a": "Gordon Davis",
+        "tier": 100,
+        "aliases": [
+          "gordon davis",
+          "gordon j davis",
+          "gordon jamison davis"
+        ],
+        "src": [
+          47
+        ]
+      },
+      {
+        "a": "Catherine Stokes",
+        "tier": 100,
+        "aliases": [
+          "catherine stokes",
+          "stokes",
+          "cathy stokes"
+        ],
+        "src": [
+          48
+        ]
+      },
+      {
+        "a": "William Sylvester White",
+        "tier": 100,
+        "aliases": [
+          "william sylvester white",
+          "judge white",
+          "w sylvester white",
+          "sylvester white"
+        ],
+        "src": [
+          49
+        ]
+      },
+      {
+        "a": "Bill Campbell",
+        "tier": 100,
+        "aliases": [
+          "bill campbell",
+          "campbell",
+          "william campbell"
+        ],
+        "src": [
+          50
+        ],
+        "note": "He created the Weird-ohs model kits."
+      },
+      {
+        "a": "Michael Price",
+        "tier": 100,
+        "aliases": [
+          "michael price",
+          "price",
+          "mike price"
+        ],
+        "src": [
+          51
+        ]
+      },
+      {
+        "a": "Ralf Henricksen",
+        "tier": 100,
+        "aliases": [
+          "ralf henricksen",
+          "henricksen",
+          "ralph henricksen",
+          "ralf henrickson"
+        ],
+        "src": [
+          52
+        ]
+      },
+      {
+        "a": "Ralph Chaney",
+        "tier": 100,
+        "aliases": [
+          "ralph chaney",
+          "chaney",
+          "ralph works chaney"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "Myron Rush",
+        "tier": 100,
+        "aliases": [
+          "myron rush",
+          "rush",
+          "myron rush kremlinologist"
+        ],
+        "src": [
+          54
+        ]
+      },
+      {
+        "a": "Frank Tachau",
+        "tier": 100,
+        "aliases": [
+          "frank tachau",
+          "tachau",
+          "frank tachow"
+        ],
+        "src": [
+          55
+        ]
+      },
+      {
+        "a": "Jordan Howard Sobel",
+        "tier": 100,
+        "aliases": [
+          "jordan howard sobel",
+          "sobel",
+          "howard sobel",
+          "jordan sobel"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "David Green",
+        "tier": 100,
+        "aliases": [
+          "david green",
+          "green",
+          "dave green"
+        ],
+        "src": [
+          57
+        ]
+      },
+      {
+        "a": "Chalmers Marquis",
+        "tier": 100,
+        "aliases": [
+          "chalmers marquis",
+          "marquis",
+          "chuck marquis"
+        ],
+        "src": [
+          58
+        ]
+      },
+      {
+        "a": "Stretch Miller",
+        "tier": 100,
+        "aliases": [
+          "stretch miller",
+          "miller",
+          "campbell miller"
+        ],
+        "src": [
+          59
+        ],
+        "note": "A sportswriter named him Stretch in high school. He was 6 foot 6."
+      },
+      {
+        "a": "Elsie Weil",
+        "tier": 100,
+        "aliases": [
+          "elsie weil",
+          "elsie f weil",
+          "elsie frances weil"
+        ],
+        "src": [
+          60
+        ]
+      },
+      {
+        "a": "James D. Cunningham",
+        "tier": 100,
+        "aliases": [
+          "james d. cunningham",
+          "james cunningham",
+          "cunningham"
+        ],
+        "src": [
+          61
+        ]
+      },
+      {
+        "a": "Dick Howell",
+        "tier": 100,
+        "aliases": [
+          "dick howell",
+          "howell",
+          "richard howell"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Roy Simmons Sr.",
+        "tier": 100,
+        "aliases": [
+          "roy simmons sr.",
+          "roy simmons",
+          "simmons",
+          "roy simmons senior"
+        ],
+        "src": [
+          63
+        ]
+      },
+      {
+        "a": "Samuel Ransom",
+        "tier": 100,
+        "aliases": [
+          "samuel ransom",
+          "ransom",
+          "sam ransom"
+        ],
+        "src": [
+          64
+        ]
+      },
+      {
+        "a": "Tommy Brookins",
+        "tier": 100,
+        "aliases": [
+          "tommy brookins",
+          "brookins",
+          "tom brookins"
+        ],
+        "src": [
+          65
+        ]
+      },
+      {
+        "a": "Horace Jenkins",
+        "tier": 100,
+        "aliases": [
+          "horace jenkins",
+          "jenkins",
+          "horatius jenkins"
+        ],
+        "src": [
+          66
+        ]
+      },
+      {
+        "a": "Robert Harris",
+        "tier": 100,
+        "aliases": [
+          "robert harris",
+          "harris",
+          "bob harris"
+        ],
+        "src": [
+          67
+        ]
+      },
+      {
+        "a": "Campbell Dickson",
+        "tier": 100,
+        "aliases": [
+          "campbell dickson",
+          "dickson",
+          "campbell dixon"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "John Hibbard",
+        "tier": 100,
+        "aliases": [
+          "john hibbard",
+          "hibbard",
+          "john denison hibbard"
+        ],
+        "src": [
+          69
+        ],
+        "note": "He pitched for the Chicago White Stockings in 1884."
+      },
+      {
+        "a": "Damond Williams",
+        "tier": 100,
+        "aliases": [
+          "damond williams",
+          "damon williams",
+          "damond l williams"
+        ],
+        "src": [
+          70
+        ]
+      },
+      {
+        "a": "Stefhon Hannah",
+        "tier": 100,
+        "aliases": [
+          "stefhon hannah",
+          "hannah",
+          "stephon hannah",
+          "stefon hannah"
+        ],
+        "src": [
+          71
+        ]
+      },
+      {
+        "a": "Malcolm Griffin",
+        "tier": 100,
+        "aliases": [
+          "malcolm griffin",
+          "griffin",
+          "malcom griffin"
+        ],
+        "src": [
+          72
+        ]
+      },
+      {
+        "a": "Tajuan Agee",
+        "tier": 100,
+        "aliases": [
+          "tajuan agee",
+          "agee",
+          "tajuan"
+        ],
+        "src": [
+          73
+        ]
+      },
+      {
+        "a": "Bill Davis",
+        "tier": 100,
+        "aliases": [
+          "bill davis",
+          "william davis",
+          "bill davis nba"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Ruby Andrews",
+        "tier": 100,
+        "aliases": [
+          "ruby andrews",
+          "andrews",
+          "ruby stackhouse"
+        ],
+        "src": [
+          0,
+          74
+        ]
+      },
+      {
+        "a": "Carolyn Rodgers",
+        "tier": 100,
+        "aliases": [
+          "carolyn rodgers",
+          "rodgers",
+          "carolyn m rodgers",
+          "carolyn rogers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Boyd Bartley",
+        "tier": 100,
+        "aliases": [
+          "boyd bartley",
+          "bartley",
+          "boyd bartly"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fred Beebe",
+        "tier": 100,
+        "aliases": [
+          "fred beebe",
+          "beebe",
+          "fred beebee"
+        ],
+        "src": [
+          0,
+          75
+        ]
+      },
+      {
+        "a": "Carl Bell",
+        "tier": 100,
+        "aliases": [
+          "carl bell",
+          "bell",
+          "carl c bell",
+          "dr carl bell"
+        ],
+        "src": [
+          0,
+          76
+        ]
+      },
+      {
+        "a": "L. Scott Caldwell",
+        "tier": 85,
+        "aliases": [
+          "l. scott caldwell",
+          "caldwell",
+          "scott caldwell",
+          "rose from lost"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Amanda Crowe",
+        "tier": 100,
+        "aliases": [
+          "amanda crowe",
+          "crowe",
+          "amanda crow"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shawn Dean",
+        "tier": 100,
+        "aliases": [
+          "shawn dean",
+          "dean",
+          "sean dean",
+          "shawn dean wrestler"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Frances Dee",
+        "tier": 100,
+        "aliases": [
+          "frances dee",
+          "dee",
+          "francis dee"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Richard Durham",
+        "tier": 100,
+        "aliases": [
+          "richard durham",
+          "durham",
+          "dick durham"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Walter Eckersall",
+        "tier": 100,
+        "aliases": [
+          "walter eckersall",
+          "eckersall",
+          "eckie",
+          "walter eckersal"
+        ],
+        "src": [
+          0
+        ],
+        "note": "He is in the College Football Hall of Fame."
+      },
+      {
+        "a": "Jane Fauntz",
+        "tier": 100,
+        "aliases": [
+          "jane fauntz",
+          "fauntz",
+          "jane fauntz manske",
+          "jane faunts"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Leon Finney Jr.",
+        "tier": 100,
+        "aliases": [
+          "leon finney jr.",
+          "leon finney",
+          "finney",
+          "reverend finney"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jerome Frank",
+        "tier": 100,
+        "aliases": [
+          "jerome frank",
+          "frank",
+          "judge frank"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "James Ingo Freed",
+        "tier": 85,
+        "aliases": [
+          "james ingo freed",
+          "freed",
+          "ingo freed",
+          "james freed",
+          "jim freed",
+          "jim ingo freed"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Jim Fuchs",
+        "tier": 100,
+        "aliases": [
+          "jim fuchs",
+          "fuchs",
+          "james fuchs"
+        ],
+        "src": [
+          0
+        ],
+        "note": "He won two Olympic bronze medals in the shot put."
+      },
+      {
+        "a": "Joseph Glickauf",
+        "tier": 100,
+        "aliases": [
+          "joseph glickauf",
+          "glickauf",
+          "joe glickauf"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Known as the father of computer consulting."
+      },
+      {
+        "a": "Thomas Hammond",
+        "tier": 100,
+        "aliases": [
+          "thomas hammond",
+          "thomas s hammond",
+          "hammond",
+          "tom hammond"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Will Harridge",
+        "tier": 100,
+        "aliases": [
+          "will harridge",
+          "harridge",
+          "william harridge"
+        ],
+        "src": [
+          0
+        ],
+        "note": "He ran the American League from 1931 to 1959."
+      },
+      {
+        "a": "Christian Hopkins",
+        "tier": 100,
+        "aliases": [
+          "christian hopkins",
+          "hopkins",
+          "chris hopkins"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Geraldine Hunt",
+        "tier": 100,
+        "aliases": [
+          "geraldine hunt",
+          "hunt",
+          "geraldine hunt singer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ina Ray Hutton",
+        "tier": 100,
+        "aliases": [
+          "ina ray hutton",
+          "ina hutton",
+          "ina rae hutton"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "June Hutton",
+        "tier": 100,
+        "aliases": [
+          "june hutton",
+          "june hutton singer",
+          "june huton"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mel Jackson",
+        "tier": 100,
+        "aliases": [
+          "mel jackson",
+          "melvin jackson",
+          "mel jackson actor"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1988. He is known for Soul Food."
+      },
+      {
+        "a": "Louis Kahnweiler",
+        "tier": 100,
+        "aliases": [
+          "louis kahnweiler",
+          "kahnweiler",
+          "louis s kahnweiler",
+          "lou kahnweiler"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anna Langford",
+        "tier": 100,
+        "aliases": [
+          "anna langford",
+          "langford",
+          "anna riggs langford",
+          "ana langford"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Class of 1935, and the first Black woman elected to City Council."
+      },
+      {
+        "a": "Frederick Leonard",
+        "tier": 100,
+        "aliases": [
+          "frederick leonard",
+          "leonard",
+          "frederick c leonard",
+          "fred leonard"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The astronomer specialized in meteorites."
+      },
+      {
+        "a": "Joe Mays",
+        "tier": 100,
+        "aliases": [
+          "joe mays",
+          "mays",
+          "joseph mays"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Maxine Powell",
+        "tier": 85,
+        "aliases": [
+          "maxine powell",
+          "powell",
+          "maxine powell motown"
+        ],
+        "src": [
+          0
+        ],
+        "note": "She taught etiquette to Motown's stars."
+      },
+      {
+        "a": "Renault Robinson",
+        "tier": 100,
+        "aliases": [
+          "renault robinson",
+          "robinson",
+          "renault robison"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Robert Sengstacke",
+        "tier": 100,
+        "aliases": [
+          "robert sengstacke",
+          "sengstacke",
+          "bobby sengstacke",
+          "robert a sengstacke"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Roger Sherman",
+        "tier": 100,
+        "aliases": [
+          "roger sherman",
+          "sherman",
+          "roger sherman football"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vera Brady Shipman",
+        "tier": 100,
+        "aliases": [
+          "vera brady shipman",
+          "shipman",
+          "vera shipman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lester Telser",
+        "tier": 85,
+        "aliases": [
+          "lester telser",
+          "telser",
+          "lester g telser",
+          "les telser"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Miriam Higgins Thomas",
+        "tier": 100,
+        "aliases": [
+          "miriam higgins thomas",
+          "miriam thomas",
+          "miriam higgins"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dick Anthony Williams",
+        "tier": 85,
+        "aliases": [
+          "dick anthony williams",
+          "dick williams",
+          "dick a williams"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Conrad Worrill",
+        "tier": 100,
+        "aliases": [
+          "conrad worrill",
+          "worrill",
+          "conrad worrell"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marion Leighton",
+        "tier": 100,
+        "aliases": [
+          "marion leighton",
+          "leighton"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Laura Hibbard Loomis",
+        "tier": 100,
+        "aliases": [
+          "laura hibbard loomis",
+          "loomis",
+          "laura loomis",
+          "laura hibbard"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Janice Spofford",
+        "tier": 100,
+        "aliases": [
+          "janice spofford",
+          "spofford",
+          "janis spofford"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Death Halladay",
+        "tier": 100,
+        "aliases": [
+          "death halladay",
+          "halladay",
+          "death holladay",
+          "death halliday"
+        ],
+        "src": [
+          3,
+          77
+        ],
+        "note": "His nickname really was Death. He played end for Racine."
+      },
+      {
+        "a": "Dunc Annan",
+        "tier": 100,
+        "aliases": [
+          "dunc annan",
+          "annan",
+          "duncan annan"
+        ],
+        "src": [
+          3,
+          78
+        ]
+      },
+      {
+        "a": "Lou Usher",
+        "tier": 100,
+        "aliases": [
+          "lou usher",
+          "louis usher"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Kevin Gray",
+        "tier": 100,
+        "aliases": [
+          "kevin gray",
+          "gray",
+          "kevin grey"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Harold Cherne",
+        "tier": 100,
+        "aliases": [
+          "harold cherne",
+          "cherne",
+          "hal cherne"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Phil Brennan",
+        "tier": 100,
+        "aliases": [
+          "phil brennan",
+          "brennan",
+          "philip brennan"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Fred Hobscheid",
+        "tier": 100,
+        "aliases": [
+          "fred hobscheid",
+          "hobscheid",
+          "frederick hobscheid"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Bernie Halstrom",
+        "tier": 100,
+        "aliases": [
+          "bernie halstrom",
+          "halstrom",
+          "bernard halstrom"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Neil Mathews",
+        "tier": 100,
+        "aliases": [
+          "neil mathews",
+          "mathews",
+          "neil matthews"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Henry Shank",
+        "tier": 100,
+        "aliases": [
+          "henry shank",
+          "shank",
+          "hank shank"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Judith Barnard",
+        "tier": 100,
+        "aliases": [
+          "judith barnard",
+          "judith michael",
+          "barnard",
+          "judith bernard"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Robert Natkin",
+        "tier": 100,
+        "aliases": [
+          "robert natkin",
+          "natkin",
+          "bob natkin"
+        ],
+        "src": [
+          2
+        ],
+        "note": "His mural is in a Rockefeller Center lobby."
+      },
+      {
+        "a": "Renée Matthews",
+        "tier": 100,
+        "aliases": [
+          "renée matthews",
+          "renee matthews",
+          "matthews",
+          "renee mathews"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Gunther Stent",
+        "tier": 100,
+        "aliases": [
+          "gunther stent",
+          "stent",
+          "gunter stent"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Norman Davidson",
+        "tier": 100,
+        "aliases": [
+          "norman davidson",
+          "davidson",
+          "norm davidson"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Rolf Weil",
+        "tier": 100,
+        "aliases": [
+          "rolf weil",
+          "rolf a weil",
+          "rolf weill"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Allan Frumkin",
+        "tier": 100,
+        "aliases": [
+          "allan frumkin",
+          "frumkin",
+          "alan frumkin"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Howard Hirsch",
+        "tier": 100,
+        "aliases": [
+          "howard hirsch",
+          "howard hirsh",
+          "howard hirsch designer"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Manfred Steinfeld",
+        "tier": 100,
+        "aliases": [
+          "manfred steinfeld",
+          "steinfeld",
+          "manny steinfeld"
+        ],
+        "src": [
+          2
+        ],
+        "note": "The chair magnate arrived alone from Germany in 1938."
+      },
+      {
+        "a": "Gerd Grombacher",
+        "tier": 100,
+        "aliases": [
+          "gerd grombacher",
+          "grombacher",
+          "general grombacher"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Barton Fitzpatrick",
+        "tier": 85,
+        "aliases": [
+          "barton fitzpatrick",
+          "fitzpatrick",
+          "reg from the chi"
+        ],
+        "src": [
+          79
+        ]
+      },
+      {
+        "a": "Jim Williams",
+        "tier": 100,
+        "aliases": [
+          "jim williams",
+          "jim williams cbs",
+          "jim williams news"
+        ],
+        "src": [
+          80,
+          81
+        ]
+      },
+      {
+        "a": "Ray Charles (conductor)",
+        "tier": 100,
+        "aliases": [
+          "ray charles conductor",
+          "ray charles singers"
+        ],
+        "src": [
+          82
+        ],
+        "note": "Not that one. He had his own radio show while still at Hyde Park High."
+      },
+      {
+        "a": "Walter V. Schaefer",
+        "tier": 100,
+        "aliases": [
+          "walter schaefer",
+          "schaefer",
+          "justice schaefer"
+        ],
+        "src": [
+          83
+        ]
+      },
+      {
+        "a": "Leslie Waller",
+        "tier": 100,
+        "aliases": [
+          "leslie waller",
+          "waller"
+        ],
+        "src": [
+          84
+        ]
+      },
+      {
+        "a": "Frances Hugle",
+        "tier": 100,
+        "aliases": [
+          "frances hugle",
+          "hugle",
+          "frances sarnat"
+        ],
+        "src": [
+          85
+        ]
+      },
+      {
+        "a": "Valeria Parker",
+        "tier": 100,
+        "aliases": [
+          "valeria parker",
+          "valeria h parker"
+        ],
+        "src": [
+          86
+        ]
+      },
+      {
+        "a": "Wallace Craig",
+        "tier": 100,
+        "aliases": [
+          "wallace craig",
+          "craig"
+        ],
+        "src": [
+          87
+        ]
+      },
+      {
+        "a": "Joseph Sanders",
+        "tier": 100,
+        "aliases": [
+          "joseph sanders",
+          "joe sanders",
+          "sanders"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Howard Haas",
+        "tier": 100,
+        "aliases": [
+          "howard haas",
+          "haas"
+        ],
+        "src": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hydepark-south-shore-stations",
+    "category": "hydepark",
+    "prompt": "Name a South Shore Line stop.",
+    "hint": "The train to Indiana. Stops just for events count too.",
+    "rule": "Any station on the South Shore Line's own station list as of January 2027, on the main line or the new Monon Corridor branch, plus the two event stops, 18th Street and McCormick Place. Former and planned stations do not count. A town name with several stops goes to its main stop: Gary is Gary Metro Center, Hammond is Hammond Gateway, Michigan City is 11th Street and Munster is Munster/Dyer. A bare 11th Street counts as Museum Campus.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://mysouthshoreline.com/plan-your-trip/stations-map/",
+        "title": "Stations & Map (South Shore Line)"
+      },
+      {
+        "url": "https://mysouthshoreline.com/wp-content/uploads/2026/12/SSL.112426.C.January2027TimetablePoster-D2-PRINT-1.pdf",
+        "title": "Timetable effective January 5, 2027 (South Shore Line)"
+      },
+      {
+        "url": "https://mysouthshoreline.com/riders/monon-corridor-101/",
+        "title": "Monon Corridor 101 (South Shore Line)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hudson_Lake_station_(Indiana)",
+        "title": "Hudson Lake station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Beverly_Shores_station",
+        "title": "Beverly Shores station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/South_Bend_International_Airport_station",
+        "title": "South Bend International Airport station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gary_Metro_Center",
+        "title": "Gary Metro Center (Wikipedia)"
+      },
+      {
+        "url": "https://mysouthshoreline.com/chicago-bears-2026/",
+        "title": "Chicago Bears 2026 18th Street Service (South Shore Line)"
+      },
+      {
+        "url": "https://mysouthshoreline.com/chicago-auto-show-feb-7-16-2026/",
+        "title": "Chicago Auto Show Feb. 7-16, 2026 (South Shore Line)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "57th Street",
+        "tier": 10,
+        "aliases": [
+          "57th",
+          "57",
+          "57th st",
+          "57 street",
+          "57 st",
+          "55th",
+          "56th",
+          "55th street",
+          "56th street",
+          "55th 56th 57th",
+          "hyde park",
+          "57th street hyde park",
+          "hyde park 57th",
+          "university of chicago",
+          "uchicago",
+          "msi",
+          "museum of science and industry",
+          "57th street station",
+          "57th st station"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Millennium Station",
+        "tier": 10,
+        "aliases": [
+          "millennium",
+          "millenium",
+          "millenium station",
+          "milennium",
+          "millennium park",
+          "randolph",
+          "randolph street",
+          "randolph st"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "South Bend Airport",
+        "tier": 30,
+        "aliases": [
+          "south bend",
+          "southbend",
+          "south bend international airport",
+          "south bend international",
+          "sbn",
+          "notre dame",
+          "south bend indiana",
+          "south bend station",
+          "south bend airport station",
+          "south bend intl airport"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "Trains have come to the airport terminal since 1992. Before that, they used the Amtrak station."
+      },
+      {
+        "a": "Van Buren Street",
+        "tier": 30,
+        "aliases": [
+          "van buren",
+          "van buren st",
+          "vanburen",
+          "art institute",
+          "van buren street station",
+          "van buren station"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "63rd Street",
+        "tier": 30,
+        "aliases": [
+          "63rd",
+          "63",
+          "63rd st",
+          "63 street",
+          "63 st",
+          "woodlawn",
+          "63rd street station"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Two trains a day stop here in the January 2027 timetable, weekdays only."
+      },
+      {
+        "a": "Gary Metro Center",
+        "tier": 30,
+        "aliases": [
+          "gary",
+          "gary indiana",
+          "downtown gary",
+          "gary metro",
+          "gary station",
+          "adam benjamin metro center",
+          "adam benjamin",
+          "metro center",
+          "gary ind"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Museum Campus/11th Street",
+        "tier": 60,
+        "aliases": [
+          "museum campus",
+          "museum campus 11th",
+          "11th",
+          "11th street",
+          "11th st",
+          "11 street",
+          "11th street chicago",
+          "roosevelt",
+          "soldier field",
+          "field museum",
+          "shedd aquarium",
+          "11",
+          "roosevelt road",
+          "adler planetarium",
+          "planetarium",
+          "shedd",
+          "museum campus station"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dune Park",
+        "tier": 60,
+        "aliases": [
+          "dunes",
+          "the dunes",
+          "indiana dunes",
+          "indiana dunes national park",
+          "dunes park",
+          "dune",
+          "chesterton",
+          "dune state park",
+          "indiana dunes state park",
+          "dune park station",
+          "indiana dunes station"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hammond Gateway",
+        "tier": 60,
+        "aliases": [
+          "hammond",
+          "hammond indiana",
+          "gateway",
+          "hammond gateway station",
+          "hamond",
+          "hammond station",
+          "hammond in"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Michigan City 11th Street",
+        "tier": 60,
+        "aliases": [
+          "michigan city",
+          "michigan city 11th",
+          "11th street michigan city",
+          "11th st michigan city",
+          "mich city",
+          "michigan city 11th st",
+          "michigan city indiana",
+          "michigan city station"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The official station list calls it just 11th Street, the same number as the Museum Campus stop."
+      },
+      {
+        "a": "East Chicago",
+        "tier": 60,
+        "aliases": [
+          "east chicago indiana",
+          "e chicago",
+          "east chi",
+          "east chicago station"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Gary/Chicago Airport",
+        "tier": 85,
+        "aliases": [
+          "gary airport",
+          "gary chicago airport",
+          "gary chicago international airport",
+          "clark road",
+          "clark rd",
+          "clark",
+          "gary chicago intl airport"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "About a mile from the terminal. You push a button to make the train stop."
+      },
+      {
+        "a": "Hegewisch",
+        "tier": 85,
+        "aliases": [
+          "hegwisch",
+          "hegewish",
+          "hegwish",
+          "hegewich",
+          "hegawisch",
+          "hegewitch",
+          "hegewisch station"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Miller",
+        "tier": 85,
+        "aliases": [
+          "miller beach",
+          "miller gary",
+          "gary miller",
+          "miller station",
+          "miller indiana"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Beverly Shores",
+        "tier": 85,
+        "aliases": [
+          "beverly shore",
+          "beverley shores",
+          "beverly",
+          "beverly shores indiana",
+          "beverly shores station"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Its 1929 station house is Mediterranean Revival. You push a button to stop the train."
+      },
+      {
+        "a": "Portage/Ogden Dunes",
+        "tier": 85,
+        "aliases": [
+          "portage",
+          "ogden dunes",
+          "ogden",
+          "portage ogden",
+          "ogden dune",
+          "portage indiana"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Munster/Dyer",
+        "tier": 85,
+        "aliases": [
+          "munster",
+          "dyer",
+          "munster dyer",
+          "dyer indiana",
+          "munster indiana",
+          "munster dyer main street",
+          "muenster",
+          "munster station",
+          "dyer station"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The south end of the Monon Corridor branch."
+      },
+      {
+        "a": "McCormick Place",
+        "tier": 85,
+        "aliases": [
+          "mccormick",
+          "mc cormick place",
+          "mccormick center",
+          "mccormick place station",
+          "23rd street"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Not a regular stop. Select trains stopped here for the 2026 Auto Show."
+      },
+      {
+        "a": "Munster Ridge",
+        "tier": 100,
+        "aliases": [
+          "munster ridge road",
+          "ridge road",
+          "ridge",
+          "munster ridge rd",
+          "muenster ridge"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "South Hammond",
+        "tier": 100,
+        "aliases": [
+          "south hamond",
+          "s hammond",
+          "173rd street",
+          "173rd",
+          "south hammond 173rd",
+          "hammond south",
+          "south hammond station"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Carroll Avenue",
+        "tier": 100,
+        "aliases": [
+          "carroll",
+          "carroll ave",
+          "carol avenue",
+          "carol",
+          "caroll",
+          "carrol",
+          "carrol ave",
+          "caroll ave",
+          "michigan city carroll ave",
+          "michigan city carroll",
+          "carroll avenue michigan city",
+          "carroll ave station"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hudson Lake",
+        "tier": 100,
+        "aliases": [
+          "hudson",
+          "hudson lake indiana",
+          "lake hudson",
+          "hudson lake station"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "The shortest platform on the line. It fits one train car."
+      },
+      {
+        "a": "18th Street",
+        "tier": 100,
+        "aliases": [
+          "18th",
+          "18",
+          "18th st",
+          "18 street",
+          "18th street station"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Not a regular stop. Select trains stop here for Bears home games."
+      }
+    ]
   }
 ]

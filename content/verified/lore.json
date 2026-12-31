@@ -62542,5 +62542,3408 @@
         ]
       }
     ]
+  },
+  {
+    "id": "lore-mike-nichols-movies",
+    "category": "lore",
+    "prompt": "Name a movie directed by UChicago's Mike Nichols.",
+    "hint": "Think The Birdcage. TV and shorts count, plays don't.",
+    "rule": "Accept any film, TV movie, miniseries, short or filmed concert that Mike Nichols directed. Either half of Angels in America counts as Angels in America. Reject stage work (Spamalot, The Odd Couple, Barefoot in the Park, Death of a Salesman, The Gin Game), including archive or TV tapings of it by other directors, and films he only produced or acted in (The Remains of the Day, The Designated Mourner).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mike_Nichols_on_screen_and_stage",
+        "title": "Mike Nichols on screen and stage, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Films_directed_by_Mike_Nichols",
+        "title": "Films directed by Mike Nichols, Wikipedia category"
+      },
+      {
+        "url": "https://www.pbs.org/wnet/americanmasters/mike-nichols-mike-nichols-biography-and-career-timeline/6155",
+        "title": "Mike Nichols timeline by Mark Harris, American Masters, PBS"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/mike-nichols-x53-director-and-improv-comedy-pioneer-1931-2014",
+        "title": "Mike Nichols, X'53, UChicago News"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Birdcage",
+        "title": "The Birdcage, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F_(film)",
+        "title": "Who's Afraid of Virginia Woolf? (film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Primary_Colors_(film)",
+        "title": "Primary Colors (film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Day_of_the_Dolphin",
+        "title": "The Day of the Dolphin, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gilda_Live",
+        "title": "Gilda Live, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/What_Planet_Are_You_From%3F",
+        "title": "What Planet Are You From?, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Teach_Me!",
+        "title": "Teach Me!, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wit_(film)",
+        "title": "Wit (film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Angels_in_America_(miniseries)",
+        "title": "Angels in America (miniseries), Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "The Graduate",
+        "tier": 10,
+        "aliases": [
+          "graduate",
+          "graduate 1967",
+          "mrs robinson",
+          "the gradute",
+          "the grad",
+          "graduate movie",
+          "teh graduate",
+          "the graduate dustin hoffman"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "His second film. It won him the Oscar for Best Director."
+      },
+      {
+        "a": "The Birdcage",
+        "tier": 10,
+        "aliases": [
+          "birdcage",
+          "bird cage",
+          "the bird cage",
+          "birdcage 1996",
+          "the birdcage movie",
+          "the birdcage robin williams",
+          "birdcage robin williams"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Script by Elaine May, who crashed UChicago classes and never enrolled."
+      },
+      {
+        "a": "Who's Afraid of Virginia Woolf?",
+        "tier": 30,
+        "aliases": [
+          "virginia woolf",
+          "virginia wolf",
+          "whos afraid of virginia wolf",
+          "who is afraid of virginia woolf",
+          "afraid of virginia woolf",
+          "whos afraid",
+          "virginia wolfe",
+          "woolf",
+          "whose afraid of virginia woolf",
+          "whose afraid of virginia wolf",
+          "whos afraid of virginia wolfe",
+          "who is afraid of virginia wolf",
+          "who afraid of virginia woolf",
+          "afraid of virginia wolf",
+          "whos afraid of virgina woolf",
+          "virgina woolf"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "note": "His first film. It got 13 Oscar nominations."
+      },
+      {
+        "a": "Closer",
+        "tier": 30,
+        "aliases": [
+          "closer 2004",
+          "closer movie",
+          "the closer",
+          "closer natalie portman"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Catch-22",
+        "tier": 30,
+        "aliases": [
+          "catch 22",
+          "catch22",
+          "catch twenty two",
+          "catch 22 movie"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Angels in America",
+        "tier": 30,
+        "aliases": [
+          "angels in america hbo",
+          "angels in america miniseries",
+          "angel in america",
+          "angels of america",
+          "angels america",
+          "millennium approaches",
+          "perestroika",
+          "millenium approaches",
+          "angels in america perestroika",
+          "angels in america millennium approaches"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          12
+        ],
+        "note": "Six hours long. It won him his second directing Emmy in a row."
+      },
+      {
+        "a": "Working Girl",
+        "tier": 60,
+        "aliases": [
+          "working girls",
+          "the working girl",
+          "working girl 1988",
+          "workin girl"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Charlie Wilson's War",
+        "tier": 60,
+        "aliases": [
+          "charlie wilson",
+          "charlie wilsons war",
+          "charley wilsons war",
+          "charles wilsons war",
+          "wilsons war",
+          "charlie wilson war"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "His last film. Tom Hanks and Julia Roberts are in it."
+      },
+      {
+        "a": "Primary Colors",
+        "tier": 60,
+        "aliases": [
+          "primary colours",
+          "primary color",
+          "primary colors 1998",
+          "the primary colors"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "note": "From a novel about Bill Clinton's 1992 campaign, first published anonymously."
+      },
+      {
+        "a": "Silkwood",
+        "tier": 60,
+        "aliases": [
+          "silk wood",
+          "karen silkwood",
+          "silkwood 1983",
+          "silkwoods"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Postcards from the Edge",
+        "tier": 85,
+        "aliases": [
+          "postcards",
+          "postcard from the edge",
+          "post cards from the edge",
+          "postcards from edge",
+          "postcards on the edge"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Carnal Knowledge",
+        "tier": 85,
+        "aliases": [
+          "carnal",
+          "carnal knowlege",
+          "carnel knowledge",
+          "carnal knowledge 1971"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Heartburn",
+        "tier": 85,
+        "aliases": [
+          "heart burn",
+          "heartburn 1986",
+          "heartburn movie"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Wit",
+        "tier": 85,
+        "aliases": [
+          "wit hbo",
+          "wit 2001",
+          "wit movie",
+          "wit emma thompson"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          11
+        ],
+        "note": "The lead is an English professor who specializes in John Donne."
+      },
+      {
+        "a": "Biloxi Blues",
+        "tier": 85,
+        "aliases": [
+          "biloxi",
+          "the biloxi blues",
+          "biloxy blues",
+          "buloxi blues"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The only Neil Simon play he ever put on film."
+      },
+      {
+        "a": "Wolf",
+        "tier": 85,
+        "aliases": [
+          "wolf 1994",
+          "the wolf",
+          "wolf movie"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Regarding Henry",
+        "tier": 100,
+        "aliases": [
+          "henry",
+          "regarding henry 1991",
+          "reguarding henry"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "The Day of the Dolphin",
+        "tier": 100,
+        "aliases": [
+          "day of the dolphin",
+          "day of dolphin",
+          "the dolphin",
+          "dolphin",
+          "day of the dolphins",
+          "dolphins"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "note": "George C. Scott's character teaches a dolphin to speak simple English."
+      },
+      {
+        "a": "The Fortune",
+        "tier": 100,
+        "aliases": [
+          "fortune",
+          "fortune 1975",
+          "the fortunes"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Gilda Live",
+        "tier": 100,
+        "aliases": [
+          "gilda",
+          "gilda radner live",
+          "gilda radner",
+          "gilda radner live from new york"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "note": "A Broadway show filmed in Boston because of union problems in New York."
+      },
+      {
+        "a": "What Planet Are You From?",
+        "tier": 100,
+        "aliases": [
+          "what planet",
+          "what planet are you on",
+          "which planet are you from",
+          "what planet r u from",
+          "what planet you from",
+          "what planet are u from"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "An alien moves to Phoenix and gets a job at a bank."
+      },
+      {
+        "a": "Teach Me!",
+        "tier": 100,
+        "aliases": [
+          "teach me",
+          "teach me 1968",
+          "teach me short"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "A 20 minute short about a new teacher at a big city high school."
+      }
+    ]
+  },
+  {
+    "id": "lore-heisman-winners",
+    "category": "lore",
+    "prompt": "Name a Heisman Trophy winner.",
+    "hint": "College football. The first, in 1935, was a Maroon.",
+    "rule": "Accept any player awarded the Heisman Trophy from 1935 through the December 2026 ceremony, 91 people in all (Archie Griffin won twice). The 1935 award, then called the Downtown Athletic Club Trophy, counts, and so does Reggie Bush, reinstated in 2024. Reject finalists, runners up, John Heisman himself, and the National Football Foundation's retroactive picks for 1889 to 1934.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Heisman_Trophy_winners",
+        "title": "List of Heisman Trophy winners, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Heisman_Trophy",
+        "title": "Heisman Trophy, Wikipedia"
+      },
+      {
+        "url": "https://www.opb.org/article/2026/12/12/ohio-state-s-jeremiah-smith-is-the-fifth-true-wide-receiver-to-win-the-heisman-trophy/",
+        "title": "Jeremiah Smith wins the 2026 Heisman Trophy, AP via OPB"
+      },
+      {
+        "url": "https://krdo.com/news/2026/12/14/heisman-trophy-fast-facts-3/",
+        "title": "Heisman Trophy Fast Facts, CNN via KRDO"
+      },
+      {
+        "url": "https://mag.uchicago.edu/university-news/trophy-life",
+        "title": "Trophy life, University of Chicago Magazine"
+      },
+      {
+        "url": "https://athletics.uchicago.edu/sports/2023/6/12/about-history-jay-berwanger.aspx",
+        "title": "Jay Berwanger, UChicago Athletics"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Alan_Ameche",
+        "title": "Alan Ameche, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Charlie_Ward",
+        "title": "Charlie Ward, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Terry_Baker",
+        "title": "Terry Baker, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Vic_Janowicz",
+        "title": "Vic Janowicz, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nile_Kinnick",
+        "title": "Nile Kinnick, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/John_Huarte",
+        "title": "John Huarte, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Doc_Blanchard",
+        "title": "Doc Blanchard, Wikipedia"
+      },
+      {
+        "url": "https://www.nbcsports.com/college-football/news/ricky-williams-1998-heisman-trophy-fetches-record-504000",
+        "title": "Ricky Williams 1998 Heisman Trophy sale, NBC Sports"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Joe Burrow",
+        "tier": 10,
+        "aliases": [
+          "burrow",
+          "joey burrow",
+          "burrows",
+          "joe burrows",
+          "joe burow",
+          "joe shiesty",
+          "joe brrr",
+          "joe burrow lsu"
+        ],
+        "src": [
+          0
+        ],
+        "note": "LSU, 2019. First pick of the draft the next spring."
+      },
+      {
+        "a": "Caleb Williams",
+        "tier": 10,
+        "aliases": [
+          "caleb",
+          "calib williams",
+          "kaleb williams",
+          "iceman"
+        ],
+        "src": [
+          0
+        ],
+        "note": "USC, 2022. The Bears took him first overall in 2024."
+      },
+      {
+        "a": "Lamar Jackson",
+        "tier": 10,
+        "aliases": [
+          "lamar",
+          "lamar jackson jr",
+          "lamarr jackson",
+          "lamar jaxon",
+          "action jackson",
+          "lamar j"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Louisville, 2016. The youngest winner ever, at 19 years and 338 days."
+      },
+      {
+        "a": "Tim Tebow",
+        "tier": 10,
+        "aliases": [
+          "tebow",
+          "timothy tebow",
+          "tim tebo",
+          "tebo",
+          "tim teabow",
+          "timmy tebow",
+          "tebow florida"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Florida, 2007. The first sophomore to win it."
+      },
+      {
+        "a": "Fernando Mendoza",
+        "tier": 30,
+        "aliases": [
+          "mendoza",
+          "fernando",
+          "fernando mendosa",
+          "mendosa",
+          "mendoza indiana"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Indiana's first winner, in 2025."
+      },
+      {
+        "a": "Jeremiah Smith",
+        "tier": 30,
+        "aliases": [
+          "jeremiah",
+          "jj smith",
+          "jeremiah smith ohio state",
+          "jeremia smith",
+          "jerimiah smith",
+          "jeremy smith",
+          "jeremiah smith osu"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "Ohio State, 2026. The newest name on the list."
+      },
+      {
+        "a": "Travis Hunter",
+        "tier": 30,
+        "aliases": [
+          "hunter",
+          "travis hunter jr",
+          "travis",
+          "travis huntter"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Colorado, 2024. Listed at both cornerback and receiver."
+      },
+      {
+        "a": "Baker Mayfield",
+        "tier": 30,
+        "aliases": [
+          "mayfield",
+          "baker mayfeild",
+          "baker reagan mayfield",
+          "mayfeild",
+          "bake mayfield"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jayden Daniels",
+        "tier": 30,
+        "aliases": [
+          "daniels",
+          "jayden",
+          "jaden daniels",
+          "jaydon daniels",
+          "jayden daniel",
+          "jd5"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kyler Murray",
+        "tier": 30,
+        "aliases": [
+          "kyler",
+          "murray",
+          "kyler murry",
+          "tyler murray",
+          "kylor murray",
+          "k1"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cam Newton",
+        "tier": 30,
+        "aliases": [
+          "cam",
+          "newton",
+          "cameron newton",
+          "cam newtown",
+          "super cam",
+          "superman cam newton",
+          "cam newton auburn"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "O. J. Simpson",
+        "tier": 30,
+        "aliases": [
+          "oj",
+          "oj simpson",
+          "simpson",
+          "o j",
+          "orenthal james simpson",
+          "o j simpson",
+          "the juice",
+          "orenthal simpson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Johnny Manziel",
+        "tier": 30,
+        "aliases": [
+          "manziel",
+          "johnny football",
+          "jonny manziel",
+          "johnny manzell",
+          "manzel",
+          "johnny manzel",
+          "jonathan manziel"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Texas A&M, 2012. The first freshman to win."
+      },
+      {
+        "a": "Derrick Henry",
+        "tier": 30,
+        "aliases": [
+          "henry",
+          "derrick",
+          "derek henry",
+          "king henry",
+          "derick henry",
+          "derrik henry"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Reggie Bush",
+        "tier": 30,
+        "aliases": [
+          "bush",
+          "reggie",
+          "reginald bush",
+          "reggy bush",
+          "reggie busch",
+          "reggie bush usc"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "USC, 2005. The trophy was formally reinstated in 2024."
+      },
+      {
+        "a": "Jay Berwanger",
+        "tier": 30,
+        "aliases": [
+          "berwanger",
+          "john jacob berwanger",
+          "jay burwanger",
+          "burwanger",
+          "berwinger",
+          "jay berwinger",
+          "burwinger",
+          "jay"
+        ],
+        "src": [
+          0,
+          4,
+          5
+        ],
+        "note": "His Aunt Gussie used the first Heisman as a doorstop. It is at Ratner now."
+      },
+      {
+        "a": "Bryce Young",
+        "tier": 60,
+        "aliases": [
+          "bryce",
+          "young",
+          "brice young",
+          "bryce yung"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "DeVonta Smith",
+        "tier": 60,
+        "aliases": [
+          "devonta",
+          "devante smith",
+          "devonte smith",
+          "slim reaper",
+          "davonta smith",
+          "devanta smith"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marcus Mariota",
+        "tier": 60,
+        "aliases": [
+          "mariota",
+          "marcus mariotta",
+          "mariotta",
+          "marcus mariata",
+          "super mariota"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jameis Winston",
+        "tier": 60,
+        "aliases": [
+          "jameis",
+          "winston",
+          "james winston",
+          "famous jameis",
+          "jamies winston",
+          "jamis winston",
+          "jamarcus winston"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Robert Griffin III",
+        "tier": 60,
+        "aliases": [
+          "rg3",
+          "rgiii",
+          "robert griffin",
+          "robert griffin the third",
+          "robert griffin 3",
+          "rg 3",
+          "rg iii",
+          "rob griffin",
+          "robert griffin 3rd",
+          "rob griffin iii"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bo Jackson",
+        "tier": 60,
+        "aliases": [
+          "bo",
+          "vincent bo jackson",
+          "bo jackson auburn",
+          "beau jackson"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Auburn, 1985. Also played professional baseball."
+      },
+      {
+        "a": "Barry Sanders",
+        "tier": 60,
+        "aliases": [
+          "barry",
+          "sanders",
+          "berry sanders",
+          "barry saunders",
+          "barry sanders sr"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Herschel Walker",
+        "tier": 60,
+        "aliases": [
+          "herschel",
+          "hershel walker",
+          "hershel",
+          "hershal walker",
+          "herschell walker",
+          "herschal walker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doug Flutie",
+        "tier": 60,
+        "aliases": [
+          "flutie",
+          "doug flutey",
+          "flutey",
+          "douglas flutie",
+          "doug flutee",
+          "flutee"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charles Woodson",
+        "tier": 60,
+        "aliases": [
+          "woodson",
+          "charlie woodson",
+          "chuck woodson",
+          "charles woodsen",
+          "c wood"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Michigan, 1997. The first defensive player to win."
+      },
+      {
+        "a": "Roger Staubach",
+        "tier": 60,
+        "aliases": [
+          "staubach",
+          "roger staubauch",
+          "rodger staubach",
+          "staubauch",
+          "stauback",
+          "roger stauback",
+          "roger the dodger",
+          "captain america",
+          "captain comeback"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mark Ingram",
+        "tier": 60,
+        "aliases": [
+          "ingram",
+          "mark ingram ii",
+          "mark ingram jr",
+          "mark ingram 2",
+          "mark ingrim",
+          "mark ingraham"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Carson Palmer",
+        "tier": 60,
+        "aliases": [
+          "palmer",
+          "carson",
+          "carson palmar",
+          "carsen palmer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Matt Leinart",
+        "tier": 60,
+        "aliases": [
+          "leinart",
+          "matt lineart",
+          "matt leinert",
+          "matthew leinart",
+          "leinert",
+          "lineart",
+          "matt linehart"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sam Bradford",
+        "tier": 60,
+        "aliases": [
+          "bradford",
+          "samuel bradford",
+          "sam bradfrod",
+          "sammy bradford"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eddie George",
+        "tier": 85,
+        "aliases": [
+          "eddie",
+          "ed george",
+          "eddy george",
+          "edward george"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Archie Griffin",
+        "tier": 85,
+        "aliases": [
+          "archie",
+          "archy griffin",
+          "archie griffen",
+          "archie griffith"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Ohio State, 1974 and 1975. The only person to win twice."
+      },
+      {
+        "a": "Tony Dorsett",
+        "tier": 85,
+        "aliases": [
+          "dorsett",
+          "dorset",
+          "tony dorset",
+          "anthony dorsett",
+          "tony d",
+          "tony dorsette"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Earl Campbell",
+        "tier": 85,
+        "aliases": [
+          "campbell",
+          "earl cambell",
+          "the tyler rose",
+          "earl",
+          "cambell"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marcus Allen",
+        "tier": 85,
+        "aliases": [
+          "allen",
+          "markus allen",
+          "marcus allan",
+          "marcus alan",
+          "marcus allen usc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ricky Williams",
+        "tier": 85,
+        "aliases": [
+          "ricky",
+          "rickey williams",
+          "ricki williams",
+          "rick williams",
+          "rickie williams"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "Texas, 1998. His trophy sold at auction for $504,000 in 2019."
+      },
+      {
+        "a": "Tim Brown",
+        "tier": 85,
+        "aliases": [
+          "brown",
+          "timothy brown",
+          "touchdown timmy",
+          "timmy brown",
+          "tim browne"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Desmond Howard",
+        "tier": 85,
+        "aliases": [
+          "desmond",
+          "desmund howard",
+          "dezmond howard",
+          "desmond howerd"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vinny Testaverde",
+        "tier": 85,
+        "aliases": [
+          "testaverde",
+          "vinny",
+          "vinnie testaverde",
+          "vinny testeverde",
+          "testeverde",
+          "vincent testaverde",
+          "vinny testaverdi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jim Plunkett",
+        "tier": 85,
+        "aliases": [
+          "plunkett",
+          "plunket",
+          "jim plunket",
+          "james plunkett",
+          "jimmy plunkett"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Steve Spurrier",
+        "tier": 85,
+        "aliases": [
+          "spurrier",
+          "head ball coach",
+          "steve spurier",
+          "steven spurrier",
+          "the ol ball coach",
+          "spurier"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Florida, 1966. Gave his trophy to the university president."
+      },
+      {
+        "a": "Paul Hornung",
+        "tier": 85,
+        "aliases": [
+          "hornung",
+          "golden boy",
+          "the golden boy",
+          "paul horning",
+          "horning",
+          "paul hornug"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Sold his trophy to endow scholarships for Notre Dame students from Louisville."
+      },
+      {
+        "a": "Ernie Davis",
+        "tier": 85,
+        "aliases": [
+          "ernie",
+          "the elmira express",
+          "elmira express",
+          "ernest davis",
+          "erny davis",
+          "the express"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Syracuse, 1961. The first Black player to win."
+      },
+      {
+        "a": "Ron Dayne",
+        "tier": 85,
+        "aliases": [
+          "dayne",
+          "ron dane",
+          "the great dayne",
+          "ron daine",
+          "ronald dayne"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Troy Smith",
+        "tier": 85,
+        "aliases": [
+          "troy",
+          "troy smith ohio state",
+          "troy smyth",
+          "troi smith"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nile Kinnick",
+        "tier": 85,
+        "aliases": [
+          "kinnick",
+          "nile kinnik",
+          "kinick",
+          "kinnik",
+          "nile kinick",
+          "niles kinnick"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "Iowa, 1939. Iowa's football stadium carries his name."
+      },
+      {
+        "a": "Charlie Ward",
+        "tier": 85,
+        "aliases": [
+          "ward",
+          "charles ward",
+          "charley ward",
+          "charlie ward jr",
+          "charly ward"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Florida State, 1993. Skipped the NFL and played for the Knicks."
+      },
+      {
+        "a": "Billy Sims",
+        "tier": 85,
+        "aliases": [
+          "sims",
+          "bill sims",
+          "billy simms"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doak Walker",
+        "tier": 85,
+        "aliases": [
+          "doak",
+          "doke walker",
+          "doc walker",
+          "doug walker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chris Weinke",
+        "tier": 85,
+        "aliases": [
+          "weinke",
+          "chris winke",
+          "weinkie",
+          "chris wienke",
+          "chris weinkie",
+          "wienke",
+          "winke"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Won at 28 in 2000, after six years in minor league baseball."
+      },
+      {
+        "a": "Tom Harmon",
+        "tier": 100,
+        "aliases": [
+          "harmon",
+          "old 98",
+          "thomas harmon",
+          "tommy harmon",
+          "tom harman",
+          "harman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Danny Wuerffel",
+        "tier": 100,
+        "aliases": [
+          "wuerffel",
+          "danny werfel",
+          "danny wurfel",
+          "danny werffel",
+          "werfel",
+          "wurfel",
+          "danny wuerfel",
+          "daniel wuerffel"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eric Crouch",
+        "tier": 100,
+        "aliases": [
+          "crouch",
+          "erik crouch",
+          "eric krouch",
+          "eric couch"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jason White",
+        "tier": 100,
+        "aliases": [
+          "jason",
+          "jayson white",
+          "jason whyte",
+          "jason white oklahoma"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rashaan Salaam",
+        "tier": 100,
+        "aliases": [
+          "salaam",
+          "rashaan",
+          "rashan salaam",
+          "rashaan salam",
+          "salam",
+          "rashaan saalam",
+          "rashad salaam"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gino Torretta",
+        "tier": 100,
+        "aliases": [
+          "torretta",
+          "gino",
+          "gino toretta",
+          "toretta",
+          "geno torretta",
+          "gino torreta",
+          "geno toretta"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ty Detmer",
+        "tier": 100,
+        "aliases": [
+          "detmer",
+          "ty",
+          "ty detmar",
+          "ty dettmer",
+          "dettmer",
+          "detmar"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Andre Ware",
+        "tier": 100,
+        "aliases": [
+          "ware",
+          "andre",
+          "andre wear",
+          "andre where"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mike Rozier",
+        "tier": 100,
+        "aliases": [
+          "rozier",
+          "michael rozier",
+          "mike rozer",
+          "mike rosier",
+          "rosier"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "George Rogers",
+        "tier": 100,
+        "aliases": [
+          "rogers",
+          "george rogers south carolina",
+          "george roger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Charles White",
+        "tier": 100,
+        "aliases": [
+          "charlie white",
+          "chuck white",
+          "charles whyte",
+          "charles white usc"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Cappelletti",
+        "tier": 100,
+        "aliases": [
+          "cappelletti",
+          "john capaletti",
+          "capaletti",
+          "john cappeletti",
+          "capeletti",
+          "cappelleti",
+          "john capeletti"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Johnny Rodgers",
+        "tier": 100,
+        "aliases": [
+          "rodgers",
+          "johnny the jet",
+          "johnny the jet rodgers",
+          "john rodgers",
+          "johnny rogers",
+          "jet rodgers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pat Sullivan",
+        "tier": 100,
+        "aliases": [
+          "sullivan",
+          "patrick sullivan",
+          "pat sulivan",
+          "pat sulliven"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Steve Owens",
+        "tier": 100,
+        "aliases": [
+          "owens",
+          "steven owens",
+          "steve owen",
+          "stephen owens"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gary Beban",
+        "tier": 100,
+        "aliases": [
+          "beban",
+          "gary bebin",
+          "bebin",
+          "gary bebban",
+          "the great one"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mike Garrett",
+        "tier": 100,
+        "aliases": [
+          "garrett",
+          "michael garrett",
+          "mike garret",
+          "mike garett"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "John Huarte",
+        "tier": 100,
+        "aliases": [
+          "huarte",
+          "john huerte",
+          "john hwarte",
+          "john huarty",
+          "john uarte"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "Notre Dame, 1964. The surname is said HYOO ert."
+      },
+      {
+        "a": "Terry Baker",
+        "tier": 100,
+        "aliases": [
+          "terry",
+          "terrence baker",
+          "terry baker oregon state",
+          "terri baker"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "Oregon State, 1962. Also played in the basketball Final Four."
+      },
+      {
+        "a": "Joe Bellino",
+        "tier": 100,
+        "aliases": [
+          "bellino",
+          "joseph bellino",
+          "joe belino",
+          "belino",
+          "joey bellino"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Billy Cannon",
+        "tier": 100,
+        "aliases": [
+          "cannon",
+          "william cannon",
+          "billy canon",
+          "bill cannon"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pete Dawkins",
+        "tier": 100,
+        "aliases": [
+          "dawkins",
+          "peter dawkins",
+          "general dawkins",
+          "pete dawkens"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Army, 1958. Rose to brigadier general."
+      },
+      {
+        "a": "John David Crow",
+        "tier": 100,
+        "aliases": [
+          "crow",
+          "john crow",
+          "jd crow",
+          "john david crowe",
+          "john d crow"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Howard \"Hopalong\" Cassady",
+        "tier": 100,
+        "aliases": [
+          "cassady",
+          "howard cassady",
+          "hopalong cassady",
+          "hopalong",
+          "hopalong cassidy",
+          "howard cassidy",
+          "cassidy",
+          "hop cassady"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Alan Ameche",
+        "tier": 100,
+        "aliases": [
+          "ameche",
+          "alan amechi",
+          "the horse",
+          "the iron horse",
+          "allen ameche",
+          "alan amiche",
+          "amechi"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Wisconsin, 1954. Later co-founded the Gino's Hamburgers chain."
+      },
+      {
+        "a": "Johnny Lattner",
+        "tier": 100,
+        "aliases": [
+          "lattner",
+          "john lattner",
+          "johnny latner",
+          "latner",
+          "jonny lattner"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Billy Vessels",
+        "tier": 100,
+        "aliases": [
+          "vessels",
+          "bill vessels",
+          "billy vessel",
+          "billy vessells"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dick Kazmaier",
+        "tier": 100,
+        "aliases": [
+          "kazmaier",
+          "richard kazmaier",
+          "dick kazmier",
+          "kazmier",
+          "dick kasmaier",
+          "dick kazmeyer"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Princeton, 1951. Never went pro and picked Harvard Business School instead."
+      },
+      {
+        "a": "Vic Janowicz",
+        "tier": 100,
+        "aliases": [
+          "janowicz",
+          "victor janowicz",
+          "vic janowitz",
+          "janowitz",
+          "vic yanowicz",
+          "vic janowic",
+          "crash janowicz"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "First Heisman winner to play major league baseball. He was a catcher."
+      },
+      {
+        "a": "Leon Hart",
+        "tier": 100,
+        "aliases": [
+          "hart",
+          "leon",
+          "leon heart",
+          "leon hart notre dame"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Notre Dame, 1949. One of only two ends to win."
+      },
+      {
+        "a": "Johnny Lujack",
+        "tier": 100,
+        "aliases": [
+          "lujack",
+          "john lujack",
+          "johnny lujak",
+          "lujak",
+          "johnny lujac"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Glenn Davis",
+        "tier": 100,
+        "aliases": [
+          "mr outside",
+          "glen davis",
+          "glenn",
+          "glen",
+          "mister outside"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Doc Blanchard",
+        "tier": 100,
+        "aliases": [
+          "blanchard",
+          "felix blanchard",
+          "mr inside",
+          "mister inside",
+          "felix doc blanchard",
+          "doc blanchart"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "Army, 1945. The first junior to win."
+      },
+      {
+        "a": "Les Horvath",
+        "tier": 100,
+        "aliases": [
+          "horvath",
+          "leslie horvath",
+          "les horvat",
+          "les horwath",
+          "horvat"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Angelo Bertelli",
+        "tier": 100,
+        "aliases": [
+          "bertelli",
+          "angelo",
+          "angelo bertoli",
+          "angelo berteli",
+          "angelo bertolli"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Frank Sinkwich",
+        "tier": 100,
+        "aliases": [
+          "sinkwich",
+          "frankie sinkwich",
+          "frank sinkovich",
+          "frank sinkwitz",
+          "frank sinkwick",
+          "sinkovich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bruce Smith",
+        "tier": 100,
+        "aliases": [
+          "bruce",
+          "bruce smith minnesota",
+          "boo smith",
+          "bruce smyth",
+          "boo"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Minnesota, 1941. His trophy later sold for $395,240."
+      },
+      {
+        "a": "Davey O'Brien",
+        "tier": 100,
+        "aliases": [
+          "obrien",
+          "davey obrien",
+          "o brien",
+          "davy obrien",
+          "david obrien",
+          "dave obrien"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Clint Frank",
+        "tier": 100,
+        "aliases": [
+          "clint",
+          "clinton frank",
+          "clint franks",
+          "clint frank yale"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Larry Kelley",
+        "tier": 100,
+        "aliases": [
+          "kelley",
+          "larry kelly",
+          "kelly",
+          "lawrence kelley",
+          "larry kelley yale"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Yale, 1936. The first to win it under the Heisman name."
+      }
+    ]
+  },
+  {
+    "id": "lore-sereno-beasts",
+    "category": "lore",
+    "prompt": "Name a prehistoric beast UChicago's Paul Sereno dug up or named.",
+    "hint": "Dinosaurs, giant crocs, odd critters. Nicknames count.",
+    "rule": "Accept any extinct or ancient animal that Paul Sereno or his expeditions found (including Kem Kem and Gobero), or that he named or helped name. As a generous extra, also accept the listed animals he only wrote a paper about. Genus, species and press nickname are one answer. Reject humans, animals he only mentions for comparison (Velociraptor, Deinonychus, Diplodocus), and beasts found by other people (Tiktaalik, Stegosaurus, Megalodon).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Paul_Sereno",
+        "title": "Paul Sereno, Wikipedia (taxa list)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Taxa_named_by_Paul_Sereno",
+        "title": "Taxa named by Paul Sereno, Wikipedia"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/",
+        "title": "Discoveries, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/research",
+        "title": "Research interests, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/research/publications",
+        "title": "Publications, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/news/duck_billed_dinosaur_mummies/",
+        "title": "Duck-billed dinosaur mummies, Paul Sereno site"
+      },
+      {
+        "url": "https://www.nationalgeographic.com/science/article/sahara-desert-dinosaurs-cretaceous-paleontology",
+        "title": "Inside Paul Sereno's dinosaur hunt, National Geographic"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002995",
+        "title": "Lakeside Cemeteries in the Sahara, PLOS ONE"
+      },
+      {
+        "url": "https://zookeys.pensoft.net/article/47517/",
+        "title": "Geology and paleontology of the Kem Kem Group, ZooKeys"
+      },
+      {
+        "url": "https://mag.uchicago.edu/science-medicine/maroon-menagerie",
+        "title": "Maroon menagerie, UChicago Magazine"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara",
+        "title": "Hell-heron dinosaur, UChicago News"
+      },
+      {
+        "url": "https://www.nature.com/articles/nature03393",
+        "title": "Permian tetrapods from the Sahara, Nature"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Afromimus",
+        "title": "Afromimus, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Serenoichthys",
+        "title": "Serenoichthys, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sinornis",
+        "title": "Sinornis, Wikipedia"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/news/unearthing_africas_giants_and_an_ancient_calamity/",
+        "title": "Unearthing Africa's giants, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/journal/update_on_dinosaur_discoveries_from_paul_sereno_october_3_2000",
+        "title": "Update on dinosaur discoveries, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/nigersaurus",
+        "title": "Nigersaurus, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/the_african_pterosaur",
+        "title": "The African Pterosaur, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/anatosuchus_minor",
+        "title": "Anatosuchus, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/araripesuchus_wegeneri",
+        "title": "Araripesuchus wegeneri, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/laganosuchus-thaumastos",
+        "title": "Laganosuchus, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/kaprosuchus_saharicus",
+        "title": "Kaprosuchus, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/deltadromeus",
+        "title": "Deltadromeus, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/discoveries/jobaria_tiguidensis",
+        "title": "Jobaria, Paul Sereno site"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lagosuchus",
+        "title": "Lagosuchus, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Raptorex",
+        "title": "Raptorex, Wikipedia"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/uchicago-paleontologists-unveil-duck-billed-dinosaur-mummies",
+        "title": "Duck-billed dinosaur mummies, UChicago News"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/",
+        "title": "Paul Sereno site, home page"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/expeditions/niger_1990",
+        "title": "Niger 1990 expedition, Paul Sereno site"
+      },
+      {
+        "url": "https://paulsereno.uchicago.edu/news/2024_expedition_to_niger_in_planning",
+        "title": "2024 expedition and news archive, Paul Sereno site"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Anchisaurus",
+        "title": "Anchisaurus, Wikipedia"
+      },
+      {
+        "url": "https://api.crossref.org/works?query.bibliographic=Allometry+paleoecology+medial+Miocene+dwarf+rhinoceroses+Texas&rows=1",
+        "title": "Dwarf rhinoceroses paper abstract, Crossref"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Spinosaurus",
+        "tier": 10,
+        "aliases": [
+          "spinosaur",
+          "spino",
+          "spinosaurus mirabilis",
+          "spinosaurus aegyptiacus",
+          "hell heron",
+          "spinasaurus",
+          "spinosauros",
+          "spinosorus",
+          "unicorn spinosaurus",
+          "unicorn dinosaur",
+          "superjaws",
+          "super jaws",
+          "scimitar crested spinosaurus"
+        ],
+        "src": [
+          0,
+          2,
+          10,
+          30
+        ],
+        "note": "He described the new crested species as a kind of hell heron."
+      },
+      {
+        "a": "Tyrannosaurus rex",
+        "tier": 10,
+        "aliases": [
+          "t rex",
+          "trex",
+          "t-rex",
+          "tyrannosaurus",
+          "tyranosaurus",
+          "tyrannosaur",
+          "tyranosaurus rex"
+        ],
+        "src": [
+          0,
+          3,
+          5
+        ],
+        "note": "Turned up in Wyoming, on field trips with his Dinosaur Science class."
+      },
+      {
+        "a": "Sarcosuchus (SuperCroc)",
+        "tier": 10,
+        "aliases": [
+          "supercroc",
+          "super croc",
+          "sarcosuchus",
+          "sarcosuchus imperator",
+          "giant croc",
+          "giant crocodile",
+          "super crocodile",
+          "sarcosucus",
+          "giant alligator",
+          "big croc",
+          "huge croc",
+          "big crocodile"
+        ],
+        "src": [
+          0,
+          2,
+          3,
+          28
+        ],
+        "note": "Forty feet long, which the lab compares to a city bus."
+      },
+      {
+        "a": "Triceratops",
+        "tier": 30,
+        "aliases": [
+          "triceratop",
+          "tricerotops",
+          "triceritops",
+          "trike",
+          "triceratopses",
+          "triceratops horridus"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "African pterosaur",
+        "tier": 30,
+        "aliases": [
+          "pterosaur",
+          "pterosaurs",
+          "pterodactyl",
+          "pterodactyls",
+          "terodactyl",
+          "pterodactyle",
+          "flying reptile",
+          "the african pterosaur",
+          "pteradactyl",
+          "flying dinosaur",
+          "flying dino"
+        ],
+        "src": [
+          2,
+          3,
+          18
+        ],
+        "note": "Still unnamed on his own site. Wingspan: 16 feet."
+      },
+      {
+        "a": "Edmontosaurus",
+        "tier": 30,
+        "aliases": [
+          "duckbill",
+          "duck bill",
+          "duck billed dinosaur",
+          "duckbilled dinosaur",
+          "duck bill dinosaur",
+          "dinosaur mummy",
+          "hadrosaur",
+          "edmontosaurus annectens",
+          "edmontosaur",
+          "dino mummy",
+          "duck billed dino",
+          "duckbill dino",
+          "duck bill dino"
+        ],
+        "src": [
+          3,
+          5,
+          27
+        ],
+        "note": "His Wyoming mummies kept their scales, spikes and hooves."
+      },
+      {
+        "a": "Crocodile (at Gobero)",
+        "tier": 60,
+        "aliases": [
+          "crocodile",
+          "crocodiles",
+          "croc",
+          "crocs",
+          "nile crocodile"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Digging raptor (unnamed)",
+        "tier": 60,
+        "aliases": [
+          "raptor",
+          "raptors",
+          "digging raptor",
+          "dromaeosaur",
+          "small raptor"
+        ],
+        "src": [
+          3,
+          6
+        ],
+        "note": "A small one that used its forelimbs to dig up prey."
+      },
+      {
+        "a": "Nigersaurus",
+        "tier": 60,
+        "aliases": [
+          "nigersaur",
+          "nigersaurus taqueti",
+          "niger reptile",
+          "nigeria saurus",
+          "nigerosaurus",
+          "nigeriasaurus",
+          "mesozoic cow"
+        ],
+        "src": [
+          0,
+          2,
+          17,
+          30
+        ],
+        "note": "Its muzzle held more than 500 replaceable teeth."
+      },
+      {
+        "a": "Eoraptor",
+        "tier": 60,
+        "aliases": [
+          "eoraptor lunensis",
+          "dawn raptor",
+          "eoraptors",
+          "eo raptor",
+          "eroraptor"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Suchomimus",
+        "tier": 60,
+        "aliases": [
+          "suchomimus tenerensis",
+          "crocodile mimic",
+          "croc mimic",
+          "suchomimous",
+          "sucomimus",
+          "suchamimus"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Kaprosuchus (BoarCroc)",
+        "tier": 60,
+        "aliases": [
+          "boarcroc",
+          "boar croc",
+          "kaprosuchus",
+          "kaprosuchus saharicus",
+          "boar crocodile",
+          "caprosuchus",
+          "croc with tusks"
+        ],
+        "src": [
+          0,
+          2,
+          22
+        ],
+        "note": "Had an armored snout for ramming and three sets of tusks."
+      },
+      {
+        "a": "Carcharodontosaurus",
+        "tier": 60,
+        "aliases": [
+          "carcharodontosaurus saharicus",
+          "carcharodontosaurus iguidensis",
+          "carcaradontosaurus",
+          "carcharadontosaurus",
+          "carcharodontosaur",
+          "shark toothed reptile",
+          "shark tooth dinosaur",
+          "carchar",
+          "carcharo"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Long necked dinosaur nicknamed Ipod",
+        "tier": 60,
+        "aliases": [
+          "ipod",
+          "sauropod",
+          "sauropods",
+          "long neck",
+          "longneck",
+          "long neck dinosaur",
+          "long necked dinosaur",
+          "long neck dino",
+          "longneck dino"
+        ],
+        "src": [
+          15,
+          6
+        ]
+      },
+      {
+        "a": "Nile perch (at Gobero)",
+        "tier": 60,
+        "aliases": [
+          "nile perch",
+          "perch",
+          "fish",
+          "giant perch",
+          "fishes",
+          "giant fish",
+          "big fish"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Sinornis",
+        "tier": 60,
+        "aliases": [
+          "sinornis santensis",
+          "cathayornis",
+          "prehistoric bird",
+          "fossil bird",
+          "bird",
+          "early bird"
+        ],
+        "src": [
+          1,
+          4,
+          14
+        ]
+      },
+      {
+        "a": "Armored dinosaur (unnamed)",
+        "tier": 60,
+        "aliases": [
+          "armored dinosaur",
+          "armoured dinosaur",
+          "armor dinosaur",
+          "tank dinosaur",
+          "ankylosaur"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Shark",
+        "tier": 60,
+        "aliases": [
+          "sharks",
+          "fossil shark",
+          "prehistoric shark"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Raptorex",
+        "tier": 85,
+        "aliases": [
+          "raptorex kriegsteini",
+          "raptor rex",
+          "raptorrex",
+          "raptor x"
+        ],
+        "src": [
+          0,
+          26
+        ],
+        "note": "Critics say it is just a young Tarbosaurus. He stood by it."
+      },
+      {
+        "a": "Herrerasaurus",
+        "tier": 85,
+        "aliases": [
+          "herrerasaurus ischigualastensis",
+          "herrerasaur",
+          "hererasaurus",
+          "herrera saurus",
+          "herreresaurus",
+          "dawn the dinosaur"
+        ],
+        "src": [
+          0,
+          2,
+          30
+        ]
+      },
+      {
+        "a": "Rajasaurus",
+        "tier": 85,
+        "aliases": [
+          "rajasaurus narmadensis",
+          "raja",
+          "rajasaur",
+          "princely reptile",
+          "raja saurus",
+          "rajahsaurus"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Psittacosaurus",
+        "tier": 85,
+        "aliases": [
+          "parrot dinosaur",
+          "parrot beaked dinosaur",
+          "psittacosaur",
+          "sitacosaurus",
+          "psitacosaurus",
+          "sittacosaurus",
+          "psittacosaurus gobiensis",
+          "psittacosaurus xinjiangensis",
+          "psittacosaurus meileyingensis"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "The subject of his dissertation. He later named three species."
+      },
+      {
+        "a": "Anatosuchus (DuckCroc)",
+        "tier": 85,
+        "aliases": [
+          "duckcroc",
+          "duck croc",
+          "anatosuchus",
+          "anatosuchus minor",
+          "duck crocodile",
+          "duck billed croc"
+        ],
+        "src": [
+          0,
+          2,
+          19
+        ],
+        "note": "Long sensitive nose, hooked teeth, a diet of frogs and grubs."
+      },
+      {
+        "a": "Laganosuchus (PancakeCroc)",
+        "tier": 85,
+        "aliases": [
+          "pancakecroc",
+          "pancake croc",
+          "laganosuchus",
+          "laganosuchus thaumastos",
+          "laganosuchus maghrebensis",
+          "pancake crocodile",
+          "flat croc"
+        ],
+        "src": [
+          0,
+          2,
+          21
+        ],
+        "note": "He said it waited for something stupid to swim into its jaws."
+      },
+      {
+        "a": "Araripesuchus (DogCroc and RatCroc)",
+        "tier": 85,
+        "aliases": [
+          "dogcroc",
+          "dog croc",
+          "ratcroc",
+          "rat croc",
+          "araripesuchus",
+          "araripesuchus wegeneri",
+          "araripesuchus rattoides",
+          "dog crocodile",
+          "rat crocodile"
+        ],
+        "src": [
+          0,
+          2,
+          20
+        ]
+      },
+      {
+        "a": "Ouranosaurus",
+        "tier": 85,
+        "aliases": [
+          "ouranosaurus nigeriensis",
+          "uranosaurus",
+          "oranosaurus",
+          "ouranosaur",
+          "sail backed ouranosaurus"
+        ],
+        "src": [
+          6,
+          16
+        ],
+        "note": "His team packed out two tons of it in three days."
+      },
+      {
+        "a": "Hippopotamus (at Gobero)",
+        "tier": 85,
+        "aliases": [
+          "hippo",
+          "hippos",
+          "hippopotamus",
+          "hippopotamuses",
+          "hippopotomus"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Turtle (Laganemys)",
+        "tier": 85,
+        "aliases": [
+          "turtle",
+          "turtles",
+          "laganemys",
+          "laganemys tenerensis",
+          "long necked turtle",
+          "softshell turtle",
+          "mud turtle",
+          "tortoise",
+          "giant turtle"
+        ],
+        "src": [
+          4,
+          16,
+          7
+        ]
+      },
+      {
+        "a": "Afrovenator",
+        "tier": 85,
+        "aliases": [
+          "afrovenator abakensis",
+          "african hunter",
+          "afro venator",
+          "afrovenater",
+          "afrovenator dinosaur"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Rugops",
+        "tier": 85,
+        "aliases": [
+          "rugops primus",
+          "rough face",
+          "wrinkle face",
+          "rugop",
+          "rugopps"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Deltadromeus",
+        "tier": 85,
+        "aliases": [
+          "deltadromeus agilis",
+          "delta dromeus",
+          "delta runner",
+          "deltadromius",
+          "river runner"
+        ],
+        "src": [
+          0,
+          2,
+          23
+        ]
+      },
+      {
+        "a": "Jobaria",
+        "tier": 85,
+        "aliases": [
+          "jobaria tiguidensis",
+          "jobarea",
+          "joberia",
+          "jobariah"
+        ],
+        "src": [
+          0,
+          2,
+          24
+        ],
+        "note": "Starred in a dinosaur exhibit at Navy Pier in early 2000."
+      },
+      {
+        "a": "Multituberculate",
+        "tier": 85,
+        "aliases": [
+          "mammal",
+          "cretaceous mammal",
+          "multituberculate mammal",
+          "multi",
+          "early mammal",
+          "rodent like mammal"
+        ],
+        "src": [
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Dwarf rhinoceros",
+        "tier": 85,
+        "aliases": [
+          "rhino",
+          "rhinoceros",
+          "dwarf rhino",
+          "rhinos",
+          "mini rhino",
+          "tiny rhino",
+          "teleoceras",
+          "peraceras",
+          "aphelops"
+        ],
+        "src": [
+          4,
+          32
+        ]
+      },
+      {
+        "a": "Scarab beetle",
+        "tier": 85,
+        "aliases": [
+          "beetle",
+          "scarab",
+          "beetles",
+          "dung beetle",
+          "bug",
+          "insect"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Cattle (at Gobero)",
+        "tier": 85,
+        "aliases": [
+          "cattle",
+          "cow",
+          "cows",
+          "bull",
+          "ox"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Coelacanth (Mawsonia)",
+        "tier": 85,
+        "aliases": [
+          "coelacanth",
+          "coelocanth",
+          "celacanth",
+          "selacanth",
+          "mawsonia",
+          "axelrodichthys"
+        ],
+        "src": [
+          29,
+          8
+        ]
+      },
+      {
+        "a": "Frog",
+        "tier": 85,
+        "aliases": [
+          "frogs",
+          "fossil frog",
+          "prehistoric frog",
+          "oumtkoutia",
+          "toad"
+        ],
+        "src": [
+          8,
+          7
+        ]
+      },
+      {
+        "a": "Elephant (at Gobero)",
+        "tier": 85,
+        "aliases": [
+          "elephant",
+          "elephants",
+          "african elephant"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Lion (at Gobero)",
+        "tier": 85,
+        "aliases": [
+          "lion",
+          "lions"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Lizard (at Gobero)",
+        "tier": 85,
+        "aliases": [
+          "lizard",
+          "lizards",
+          "monitor lizard",
+          "varanus"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Eodromaeus",
+        "tier": 100,
+        "aliases": [
+          "eodromaeus murphi",
+          "dawn runner",
+          "eodromeus",
+          "eo dromaeus"
+        ],
+        "src": [
+          0,
+          3,
+          9
+        ]
+      },
+      {
+        "a": "Eocarcharia",
+        "tier": 100,
+        "aliases": [
+          "eocarcharia dinops",
+          "dawn shark",
+          "fierce eyed dawn shark",
+          "eocarcaria",
+          "eocharcaria"
+        ],
+        "src": [
+          0,
+          2,
+          9
+        ]
+      },
+      {
+        "a": "Kryptops",
+        "tier": 100,
+        "aliases": [
+          "kryptops palaios",
+          "old hidden face",
+          "cryptops",
+          "kriptops"
+        ],
+        "src": [
+          0,
+          9
+        ]
+      },
+      {
+        "a": "Pegomastax",
+        "tier": 100,
+        "aliases": [
+          "pegomastax africanus",
+          "pegomastix",
+          "thick jaw"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "Sat in a Harvard drawer until he spotted it. He called it a porcupine."
+      },
+      {
+        "a": "Spinostropheus",
+        "tier": 100,
+        "aliases": [
+          "spinostropheus gautieri",
+          "spinostrofeus",
+          "spinostropheous"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Aerosteon",
+        "tier": 100,
+        "aliases": [
+          "aerosteon riocoloradensis",
+          "aerostean",
+          "airosteon",
+          "aerostion"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sinornithomimus",
+        "tier": 100,
+        "aliases": [
+          "sinornithomimus dongi",
+          "sinornithosaurus",
+          "chinese bird mimic",
+          "ostrich mimic dinosaur",
+          "ornithomimid"
+        ],
+        "src": [
+          0,
+          3,
+          4
+        ],
+        "note": "The young herd died together, stuck in mud."
+      },
+      {
+        "a": "Graciliceratops",
+        "tier": 100,
+        "aliases": [
+          "graciliceratops mongoliensis",
+          "gracilliceratops",
+          "graciloceratops"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Neimongosaurus",
+        "tier": 100,
+        "aliases": [
+          "neimongosaurus yangi",
+          "nei mongosaurus",
+          "neimongolsaurus",
+          "therizinosaur",
+          "therizinosauroid"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Erliansaurus",
+        "tier": 100,
+        "aliases": [
+          "erliansaurus bellamanus",
+          "erlian saurus",
+          "erlianosaurus"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Afromimus",
+        "tier": 100,
+        "aliases": [
+          "afromimus tenerensis",
+          "africa mimic",
+          "afro mimus",
+          "african mimic"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Ignotosaurus",
+        "tier": 100,
+        "aliases": [
+          "ignotosaurus fragilis",
+          "ignatosaurus",
+          "ignotasaurus"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Marasuchus",
+        "tier": 100,
+        "aliases": [
+          "marasuchus lilloensis",
+          "lagosuchus",
+          "mara suchus",
+          "marrasuchus"
+        ],
+        "src": [
+          0,
+          1,
+          25
+        ]
+      },
+      {
+        "a": "Lagerpeton",
+        "tier": 100,
+        "aliases": [
+          "lagerpeton chanarensis",
+          "lagerpetid",
+          "lagerpiton"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Iberomesornis",
+        "tier": 100,
+        "aliases": [
+          "iberomesornis romerali",
+          "iberomesornus",
+          "iberomesornithid"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Huayangosaurus",
+        "tier": 100,
+        "aliases": [
+          "huayangosaurus taibaii",
+          "huayangasaurus",
+          "basal stegosaur",
+          "huayangosaur"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Chasmosaurus",
+        "tier": 100,
+        "aliases": [
+          "chasmosaurus mariscalensis",
+          "agujaceratops",
+          "chasmosaur",
+          "casmosaurus"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Lesothosaurus",
+        "tier": 100,
+        "aliases": [
+          "lesothosaur",
+          "lesotho saurus",
+          "lesothasaurus"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Procompsognathus",
+        "tier": 100,
+        "aliases": [
+          "procompsognathus triassicus",
+          "procompsagnathus",
+          "procompy",
+          "pro compsognathus"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Ammosaurus",
+        "tier": 100,
+        "aliases": [
+          "ammosaurus major",
+          "amosaurus",
+          "ammosaur",
+          "anchisaurus",
+          "anchisaur"
+        ],
+        "src": [
+          4,
+          31
+        ]
+      },
+      {
+        "a": "Rebbachisaurus",
+        "tier": 100,
+        "aliases": [
+          "rebbachisaurus garasbae",
+          "rebachisaurus",
+          "rebbachisaur"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Onchopristis",
+        "tier": 100,
+        "aliases": [
+          "onchopristis numidus",
+          "sawfish",
+          "giant sawfish",
+          "sawskate",
+          "oncopristis"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Elosuchus",
+        "tier": 100,
+        "aliases": [
+          "elosuchus cherifiensis",
+          "ellosuchus",
+          "elosucus"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Lungfish",
+        "tier": 100,
+        "aliases": [
+          "lung fish",
+          "lungfishes",
+          "neoceratodus",
+          "neoceratodus africanus"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Snake",
+        "tier": 100,
+        "aliases": [
+          "snakes",
+          "fossil snake",
+          "prehistoric snake",
+          "simoliophis",
+          "norisophis",
+          "python"
+        ],
+        "src": [
+          8,
+          7
+        ]
+      },
+      {
+        "a": "Serenoichthys",
+        "tier": 100,
+        "aliases": [
+          "serenoichthys kemkemensis",
+          "serenos fish",
+          "serenoichthis",
+          "sereno fish"
+        ],
+        "src": [
+          13
+        ],
+        "note": "A small bichir named after him as leader of the team that found it."
+      },
+      {
+        "a": "SuperFish (giant bichir)",
+        "tier": 100,
+        "aliases": [
+          "superfish",
+          "super fish",
+          "bichir",
+          "giant bichir",
+          "polypterid",
+          "giant polypterid"
+        ],
+        "src": [
+          3,
+          6
+        ]
+      },
+      {
+        "a": "Nigerpeton",
+        "tier": 100,
+        "aliases": [
+          "nigerpeton ricqlesi",
+          "niger peton",
+          "nigerpiton"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Saharastega",
+        "tier": 100,
+        "aliases": [
+          "saharastega moradiensis",
+          "sahara stega",
+          "saharastegga"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Sea cow (sirenian)",
+        "tier": 100,
+        "aliases": [
+          "sea cow",
+          "sirenian",
+          "manatee",
+          "dugong",
+          "sea cows"
+        ],
+        "src": [
+          4
+        ],
+        "note": "An early Eocene one from Patagonia, published in 1982."
+      },
+      {
+        "a": "Swimming crab",
+        "tier": 100,
+        "aliases": [
+          "crab",
+          "crabs",
+          "fossil crab",
+          "prehistoric crab"
+        ],
+        "src": [
+          3,
+          16
+        ]
+      },
+      {
+        "a": "Catfish (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "catfish",
+          "cat fish",
+          "clarias"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Tilapia (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "tilapia",
+          "tilapias"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Antelope (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "antelope",
+          "antelopes",
+          "small antelope",
+          "gazelle",
+          "kudu",
+          "oryx",
+          "eland",
+          "reedbuck",
+          "waterbuck"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Heterodontosaurus",
+        "tier": 100,
+        "aliases": [
+          "heterodontosaurid",
+          "heterodontosaur",
+          "heterodontasaurus",
+          "heterodontosaurus tucki"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Armorless croc (unnamed)",
+        "tier": 100,
+        "aliases": [
+          "armorless croc",
+          "armorless crocodile",
+          "armor free croc",
+          "naked croc",
+          "upright croc"
+        ],
+        "src": [
+          3,
+          6
+        ]
+      },
+      {
+        "a": "Clam (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "clam",
+          "clams",
+          "mutela",
+          "mussel",
+          "mollusk",
+          "shellfish",
+          "bivalve"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Salamander",
+        "tier": 100,
+        "aliases": [
+          "salamanders",
+          "fossil salamander",
+          "kababisha"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Giraffe (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "giraffe",
+          "giraffes"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Hyena (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "hyena",
+          "hyenas",
+          "hyaena",
+          "striped hyena"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Warthog (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "warthog",
+          "warthogs",
+          "wart hog",
+          "pig",
+          "wild pig",
+          "boar"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Ostrich (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "ostrich",
+          "ostriches"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Found as beads made from eggshell."
+      },
+      {
+        "a": "Buffalo (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "buffalo",
+          "african buffalo",
+          "cape buffalo"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Wildcat (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "wildcat",
+          "wild cat",
+          "cat",
+          "cats"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Jackal (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "jackal",
+          "jackals",
+          "golden jackal"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "African wild dog (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "wild dog",
+          "dog",
+          "dogs",
+          "painted dog"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Otter (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "otter",
+          "otters"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Mongoose (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "mongoose"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Cane rat (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "cane rat",
+          "rat",
+          "rodent",
+          "rodents"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Snail (at Gobero)",
+        "tier": 100,
+        "aliases": [
+          "snail",
+          "snails"
+        ],
+        "src": [
+          7
+        ]
+      }
+    ]
   }
 ]

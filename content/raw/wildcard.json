@@ -33009,5 +33009,10302 @@
     "note": "A screenplay he wrote with David Mamet."
    }
   ]
+ },
+ {
+  "id": "wildcard-chicago-festivals",
+  "category": "wildcard",
+  "prompt": "Name a yearly Chicago festival or parade.",
+  "hint": "Past or present. UChicago's own don't count.",
+  "rule": "Accept any named festival, parade, street fest, fair, market, film or theater festival, fan convention, race, series or other named public event that is or was meant to recur in Chicago and that a cited events guide or article lists, including ones that have ended, moved or changed names. Suburban events count only when a Chicago guide lists them as Chicago festivals or the event bills itself as Chicago's (Ravinia, Summer Smash, North Coast, Anime Central, Lightscape). Oktoberfests count as one answer, and so do church Greek fests. Reject events run by UChicago (Folk Festival, Summer Breeze, Kuvia), one time concerts, sports teams' opening days, and trade shows closed to the public.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.choosechicago.com/articles/festivals-special-events/chicago-festival-event-guide/",
+    "title": "Chicago festival and event guide 2026/2027, Choose Chicago"
+   },
+   {
+    "url": "https://www.choosechicago.com/blog/festivals/chicago-summer-festivals-the-ultimate-guide/",
+    "title": "Chicago street festivals: summer guide, Choose Chicago"
+   },
+   {
+    "url": "https://www.choosechicago.com/articles/bucket-list/fall-in-chicago-things-to-do/",
+    "title": "Things to do in Chicago in the fall, Choose Chicago"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/things-to-do/chicago-summer-festivals",
+    "title": "The best festivals in Chicago for 2026, Time Out"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_festivals_in_Chicago",
+    "title": "List of festivals in Chicago, Wikipedia"
+   },
+   {
+    "url": "https://www.nbcchicago.com/news/local/complete-guide-to-chicagos-2026-street-festivals-and-summer-events/3921357/",
+    "title": "Guide to Chicago's 2026 street festivals, NBC Chicago"
+   },
+   {
+    "url": "https://www.choosechicago.com/explore/chicago-year-round/",
+    "title": "Chicago year round, Choose Chicago"
+   },
+   {
+    "url": "https://www.chicago.gov/city/en/depts/dca/provdrs/chicago_festivals.html",
+    "title": "Chicago Festivals, City of Chicago"
+   },
+   {
+    "url": "https://www.choosechicago.com/articles/food-drink/your-guide-to-chicagos-food-festivals/",
+    "title": "Guide to Chicago's food festivals, Choose Chicago"
+   },
+   {
+    "url": "https://www.choosechicago.com/articles/festivals-special-events/chicago-beer-festivals-and-events/",
+    "title": "Chicago beer festivals and events, Choose Chicago"
+   },
+   {
+    "url": "https://chicago.suntimes.com/summer-festivals/2025/06/20/chicago-street-festivals-2025",
+    "title": "Guide to Chicago's street festivals 2025, Sun-Times"
+   },
+   {
+    "url": "https://abc7chicago.com/post/chicago-festivals-2024-music-food-street-festivals-fairs/14668901/",
+    "title": "Chicago summer festivals 2024, ABC7"
+   },
+   {
+    "url": "https://www.nbcchicago.com/news/local/a-complete-list-of-summer-festivals-in-chicago-for-2024/3459624/",
+    "title": "A complete list of summer festivals in Chicago for 2024, NBC Chicago"
+   },
+   {
+    "url": "https://thelocaltourist.com/chicago-festivals/",
+    "title": "Guide to the best Chicago summer festivals 2024, The Local Tourist"
+   },
+   {
+    "url": "https://secretchicago.com/festivals-in-chicago/",
+    "title": "The Chicago festival guide, Secret Chicago"
+   },
+   {
+    "url": "https://chicago.suntimes.com/entertainment-and-culture/2020/5/12/21251063/summer-chicago-festivals-events-canceled-postponed",
+    "title": "Status of Summer 2020, Sun-Times"
+   },
+   {
+    "url": "https://chicago.suntimes.com/2018/5/26/18348218/summer-celebrations-2018-our-guide-to-the-chicago-area-s-festivals",
+    "title": "Summer Celebrations 2018, Sun-Times"
+   },
+   {
+    "url": "https://southsideweekly.com/summer-guide-2018/",
+    "title": "Summer Festival Guide 2018, South Side Weekly"
+   },
+   {
+    "url": "https://southsideweekly.com/south-side-summer-festivals/",
+    "title": "South Side Summer Festivals, South Side Weekly"
+   },
+   {
+    "url": "https://secretchicago.com/essential-annual-events-chicago/",
+    "title": "Essential annual events in Chicago, Secret Chicago"
+   },
+   {
+    "url": "https://blog.cirquedusoleil.com/chicago-parade",
+    "title": "10 Most Notable Chicago Parades, Cirque du Soleil blog"
+   },
+   {
+    "url": "https://www.bizbash.com/event-production-planning/chicago-s-top-100-events-2014-parades-holiday-events",
+    "title": "Chicago's top parades and holiday events 2014, BizBash"
+   },
+   {
+    "url": "https://www.bizbash.com/sporting-events/chicago-s-top-100-events-2017-sports-events",
+    "title": "Chicago's top sports events 2017, BizBash"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/sports-and-fitness/the-best-fun-runs-in-chicago",
+    "title": "The best fun runs in Chicago, Time Out"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/best-music-festivals-ranked",
+    "title": "Chicago's best summer music festivals ranked, Time Out"
+   },
+   {
+    "url": "https://www.wbez.org/culture-the-arts/summer-guide/2024/06/04/chicago-street-festivals-neighborhood-fest-summer",
+    "title": "10 Chicago street fests to not miss, WBEZ"
+   },
+   {
+    "url": "https://chicago.citycast.fm/food-drink/chicago-food-festivals-summer-2025",
+    "title": "Chicago food festivals, City Cast Chicago"
+   },
+   {
+    "url": "https://mommypoppins.com/chicago-kids/fairs-festivals/fall-festivals-in-chicago",
+    "title": "Fall festivals in Chicago 2026, Mommy Poppins"
+   },
+   {
+    "url": "https://www.choosechicago.com/articles/holidays/top-chicago-winter-holiday-traditions/",
+    "title": "Top Chicago holiday traditions, Choose Chicago"
+   },
+   {
+    "url": "https://voices.uchicago.edu/fiftythird/?p=2014",
+    "title": "4th on 53rd Parade and Free Festival 2025"
+   },
+   {
+    "url": "https://abc7chicago.com/post/juneteenth-parade-2025-chicago-commemorates-african-american-community-annual-event-west-side/16751125/",
+    "title": "Annual Juneteenth parade on the West Side, ABC7"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20170817/west-ridge/western-california-india-independence-day-parade-devon-avenue/",
+    "title": "India Independence Day parade on Devon, DNAinfo"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/things-to-do/greek-heritage-parade",
+    "title": "Greek Heritage Parade, Time Out"
+   },
+   {
+    "url": "https://abc7chicago.com/post/argyle-night-market-returns-thursday-nights-things-do/15051930/",
+    "title": "Argyle Night Market returns, ABC7"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/news/pitchfork-music-festival-wont-return-to-chicago-in-2025-111124",
+    "title": "Pitchfork Music Festival won't return in 2025, Time Out"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/blog/hideout-block-party-is-making-a-triumphant-return-this-fall-072517",
+    "title": "Hideout Block Party returns, Time Out"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/news/the-world-naked-bike-ride-returns-to-chicago-this-weekend-date-route-and-how-to-join-070626",
+    "title": "World Naked Bike Ride 2026, Time Out"
+   },
+   {
+    "url": "https://abc7chicago.com/post/venetian-nights-boat-parade-chicago-river-lake-michigan/10741341/",
+    "title": "Venetian Night boat parade returns, ABC7"
+   },
+   {
+    "url": "https://www.lawfirm4immigrants.com/ethnic-festivals-chicago/",
+    "title": "Chicago's ethnic festivals"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/things-to-do/chicago-korean-festival",
+    "title": "Chicago Korean Festival, Time Out"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/things-to-do/chicago-zine-fest",
+    "title": "Chicago Zine Fest, Time Out"
+   },
+   {
+    "url": "https://www.chicagoist.com/2015/04/08/april_event_guide.php",
+    "title": "April event guide 2015, Chicagoist"
+   },
+   {
+    "url": "https://www.acen.org/",
+    "title": "Anime Central"
+   },
+   {
+    "url": "https://www.advocate.com/news/culture/chicago-santa-speedo-run-2025",
+    "title": "Chicago Santa Speedo Run 2025, The Advocate"
+   },
+   {
+    "url": "https://www.soldierfield.com/events/detail/santa-hustle-chicago",
+    "title": "Santa Hustle Chicago, Soldier Field"
+   },
+   {
+    "url": "https://secretchicago.com/summer-street-festivals-in-chicago-2026/",
+    "title": "Chicago 2026 street festival schedule, Secret Chicago"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Lollapalooza",
+    "tier": 10,
+    "aliases": [
+     "lolla",
+     "lollapaloza",
+     "lolapalooza",
+     "lollapallooza",
+     "lalapalooza",
+     "lala palooza",
+     "lala"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Taste of Chicago",
+    "tier": 10,
+    "aliases": [
+     "taste",
+     "taste of chi",
+     "chicago taste",
+     "chicago food festival",
+     "taste of"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "St. Patrick's Day Parade",
+    "tier": 10,
+    "aliases": [
+     "st pattys",
+     "st pattys day",
+     "st paddys",
+     "st paddys day",
+     "st pats",
+     "st patricks",
+     "st patricks day",
+     "saint patricks day",
+     "st pattys parade",
+     "st paddys parade",
+     "st pats parade",
+     "st patrick parade",
+     "st pattys day parade",
+     "st paddys day parade",
+     "saint patricks day parade",
+     "river dyeing",
+     "green river",
+     "dyeing the river",
+     "dying the river green",
+     "green river dyeing",
+     "chicago river dyeing"
+    ],
+    "note": "The river dyeing joined in 1962, on a tip from the local plumbers union.",
+    "src": [
+     0,
+     4,
+     20
+    ]
+   },
+   {
+    "a": "Chicago Pride Parade",
+    "tier": 30,
+    "aliases": [
+     "pride",
+     "chicago pride",
+     "gay pride",
+     "gay pride parade",
+     "pride march",
+     "lgbtq pride parade",
+     "gay parade",
+     "pride month parade",
+     "pride parade"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chicago Pride Fest",
+    "tier": 60,
+    "aliases": [
+     "pridefest",
+     "northalsted pride fest",
+     "pride street fest",
+     "boystown pride fest",
+     "pride fest",
+     "pride festival"
+    ],
+    "note": "Includes a Proud Pet Parade.",
+    "src": [
+     0,
+     1,
+     10
+    ]
+   },
+   {
+    "a": "Chicago Marathon",
+    "tier": 30,
+    "aliases": [
+     "marathon",
+     "bank of america marathon",
+     "bank of america chicago marathon",
+     "boa marathon"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chicago Thanksgiving Parade",
+    "tier": 30,
+    "aliases": [
+     "thanksgiving day parade",
+     "thanksgiving",
+     "mcdonalds thanksgiving parade",
+     "mcdonalds parade",
+     "state street parade",
+     "turkey day parade",
+     "uncle dans thanksgiving parade",
+     "thanksgiving parade"
+    ],
+    "note": "Began in 1934 as the Christmas Caravan.",
+    "src": [
+     0,
+     4,
+     20
+    ]
+   },
+   {
+    "a": "Christkindlmarket",
+    "tier": 30,
+    "aliases": [
+     "christkindl market",
+     "christkindelmarket",
+     "christkindl",
+     "christmas market",
+     "german christmas market",
+     "kris kringle market",
+     "kristkindlmarket",
+     "christkindlemarket",
+     "chriskindlmarket",
+     "chris kindle market",
+     "daley plaza christmas market",
+     "xmas market"
+    ],
+    "note": "Wooden huts, roasted nuts, a Santa house and a giant Advent calendar.",
+    "src": [
+     0,
+     4,
+     21
+    ]
+   },
+   {
+    "a": "Riot Fest",
+    "tier": 30,
+    "aliases": [
+     "riotfest",
+     "riot",
+     "riot fest and carnival",
+     "riot festival"
+    ],
+    "note": "Takes over Douglass Park, with a carnival attached.",
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Pitchfork Music Festival",
+    "tier": 30,
+    "aliases": [
+     "pitchfork",
+     "pitchfork fest",
+     "p4k",
+     "p4k fest",
+     "pitch fork",
+     "pitchfork music fest"
+    ],
+    "note": "Nineteen summers of indie in Union Park, then no more after 2024.",
+    "src": [
+     4,
+     11,
+     34
+    ]
+   },
+   {
+    "a": "Chicago Blues Festival",
+    "tier": 30,
+    "aliases": [
+     "blues fest",
+     "blues",
+     "bluesfest",
+     "chicago blues",
+     "blues festival",
+     "chicago blues fest"
+    ],
+    "note": "The city calls it the largest free blues festival in the world.",
+    "src": [
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Chicago Jazz Festival",
+    "tier": 30,
+    "aliases": [
+     "jazz fest",
+     "jazz",
+     "jazzfest",
+     "chicago jazz",
+     "millennium park jazz festival",
+     "jazz festival",
+     "chicago jazz fest"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Air and Water Show",
+    "tier": 30,
+    "aliases": [
+     "air show",
+     "airshow",
+     "air and water",
+     "blue angels",
+     "chicago airshow",
+     "air and water show"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chinatown Lunar New Year Parade",
+    "tier": 30,
+    "aliases": [
+     "lunar new year",
+     "chinese new year",
+     "chinese new year parade",
+     "cny parade",
+     "lunar new year parade",
+     "lny parade",
+     "chinatown new year parade",
+     "lunar new year celebration",
+     "chinatown parade",
+     "chinatown lunar new year"
+    ],
+    "src": [
+     4,
+     20
+    ]
+   },
+   {
+    "a": "Sueños Music Festival",
+    "tier": 30,
+    "aliases": [
+     "suenos",
+     "suenos fest",
+     "suenos festival",
+     "reggaeton festival",
+     "suenos music fest"
+    ],
+    "note": "Reggaeton in Grant Park over Memorial Day weekend. Started in 2022.",
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Hyde Park Jazz Festival",
+    "tier": 30,
+    "aliases": [
+     "hpjf",
+     "hyde park jazz",
+     "hp jazz fest",
+     "hp jazz festival",
+     "jazz fest on the midway",
+     "hyde park jazz fest"
+    ],
+    "note": "Uses everything from churches to banks to the Midway as venues.",
+    "src": [
+     0,
+     1,
+     17
+    ]
+   },
+   {
+    "a": "57th Street Art Fair",
+    "tier": 30,
+    "aliases": [
+     "57th street art festival",
+     "57th st art fair",
+     "57th art fair",
+     "hyde park art fair",
+     "art fair on 57th",
+     "fifty seventh street art fair"
+    ],
+    "note": "The oldest juried art fair in the city. 2026 was number 79.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "4th on 53rd Parade",
+    "tier": 60,
+    "aliases": [
+     "4th of july",
+     "fourth of july",
+     "july 4th",
+     "4th of july parade",
+     "fourth of july parade",
+     "fourth on 53rd",
+     "4th on 53rd",
+     "july 4th parade",
+     "independence day parade",
+     "hyde park 4th of july parade",
+     "hyde park parade",
+     "hyde park fourth of july parade",
+     "hyde park july 4th parade"
+    ],
+    "note": "Billed as the parade where everyone marches.",
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Bud Billiken Parade",
+    "tier": 30,
+    "aliases": [
+     "bud billiken",
+     "billiken",
+     "billikin",
+     "bud billikin",
+     "bud billikens",
+     "bud billiken day parade",
+     "bud billican",
+     "back to school parade",
+     "bud billiken parade and picnic"
+    ],
+    "note": "Held since 1929. The largest African American parade in the country.",
+    "src": [
+     0,
+     4,
+     19
+    ]
+   },
+   {
+    "a": "Northalsted Market Days",
+    "tier": 30,
+    "aliases": [
+     "market days",
+     "halsted market days",
+     "boystown market days",
+     "north halsted market days",
+     "marketdays"
+    ],
+    "note": "Called the largest street festival in the Midwest.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chicago Auto Show",
+    "tier": 30,
+    "aliases": [
+     "auto show",
+     "car show",
+     "autoshow",
+     "chicago car show"
+    ],
+    "note": "Billed as the largest and longest running auto show in America.",
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "C2E2",
+    "tier": 30,
+    "aliases": [
+     "chicago comic con",
+     "comic con",
+     "comicon",
+     "chicago comic and entertainment expo",
+     "c 2 e 2",
+     "chicago comic and entertainment exposition"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Magnificent Mile Lights Festival",
+    "tier": 30,
+    "aliases": [
+     "mag mile lights",
+     "mag mile lights festival",
+     "magnificent mile lights",
+     "festival of lights",
+     "lights festival",
+     "mag mile parade",
+     "christmas parade",
+     "michigan avenue lights",
+     "magnificent mile parade",
+     "holiday parade",
+     "wintrust magnificent mile lights festival",
+     "disney parade",
+     "magnificent mile lights fest"
+    ],
+    "note": "Mickey and Minnie get their own float. Over a million lights get switched on.",
+    "src": [
+     0,
+     4,
+     20
+    ]
+   },
+   {
+    "a": "ZooLights",
+    "tier": 30,
+    "aliases": [
+     "zoo lights",
+     "lincoln park zoo lights",
+     "lincoln park zoolights",
+     "zoo light",
+     "zoolight"
+    ],
+    "note": "Over a million lights on a zoo that is otherwise free.",
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Wicker Park Fest",
+    "tier": 30,
+    "aliases": [
+     "wicker park",
+     "wicker fest",
+     "wickerpark fest",
+     "wicker park festival"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "North Coast Music Festival",
+    "tier": 60,
+    "aliases": [
+     "north coast",
+     "ncmf",
+     "northcoast",
+     "north coast fest",
+     "north coast music fest"
+    ],
+    "note": "Now at SeatGeek Stadium in Bridgeview.",
+    "src": [
+     0,
+     3,
+     11
+    ]
+   },
+   {
+    "a": "ARC Music Festival",
+    "tier": 60,
+    "aliases": [
+     "arc",
+     "arc fest",
+     "arc festival",
+     "arc music fest"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Summer Smash",
+    "tier": 30,
+    "aliases": [
+     "lyrical lemonade",
+     "lyrical lemonade summer smash",
+     "lyrical lemonade festival",
+     "smash",
+     "lyrical lemonade fest"
+    ],
+    "note": "A hip hop blog's festival, held out at SeatGeek Stadium in Bridgeview.",
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Taste of Randolph",
+    "tier": 60,
+    "aliases": [
+     "taste of randolph street",
+     "randolph fest",
+     "randolph street fest",
+     "west loop fest",
+     "taste of west loop"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ravinia Festival",
+    "tier": 60,
+    "aliases": [
+     "ravinia",
+     "ravinia music festival",
+     "ravina",
+     "ravinia fest"
+    ],
+    "note": "Billed as the oldest music festival in North America. Over 100 shows a summer.",
+    "src": [
+     3,
+     11
+    ]
+   },
+   {
+    "a": "Grant Park Music Festival",
+    "tier": 60,
+    "aliases": [
+     "grant park orchestra",
+     "grant park symphony",
+     "grant park concerts",
+     "grant park classical",
+     "grant park music fest",
+     "grant park fest"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Chicago International Film Festival",
+    "tier": 60,
+    "aliases": [
+     "film festival",
+     "ciff",
+     "international film festival",
+     "chicago film festival",
+     "film fest",
+     "chicago film fest",
+     "international film fest",
+     "chicago international film fest"
+    ],
+    "note": "Turned 62 in 2026.",
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Chicago Gospel Music Festival",
+    "tier": 60,
+    "aliases": [
+     "gospel fest",
+     "gospel",
+     "gospel festival",
+     "chicago gospel festival",
+     "gospelfest",
+     "gospel music festival",
+     "gospel music fest",
+     "chicago gospel music fest"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chicago House Music Festival",
+    "tier": 60,
+    "aliases": [
+     "house fest",
+     "house music fest",
+     "house music",
+     "house music festival and conference",
+     "chicago house fest",
+     "house music conference",
+     "house music festival",
+     "chicago house music fest"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "World Music Festival Chicago",
+    "tier": 60,
+    "aliases": [
+     "world music",
+     "world music fest",
+     "chicago world music festival",
+     "world fest",
+     "world music festival",
+     "world music fest chicago"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chicago Restaurant Week",
+    "tier": 60,
+    "aliases": [
+     "restaurant week",
+     "resturant week"
+    ],
+    "note": "A week that lasts 17 days.",
+    "src": [
+     0,
+     6,
+     19
+    ]
+   },
+   {
+    "a": "Printers Row Lit Fest",
+    "tier": 60,
+    "aliases": [
+     "printers row",
+     "lit fest",
+     "printers row book fair",
+     "printers row literary festival",
+     "book fair",
+     "literature fest",
+     "printers row book fest",
+     "printers row lit festival"
+    ],
+    "note": "The Midwest's largest outdoor literary event.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mexican Independence Day Parade",
+    "tier": 60,
+    "aliases": [
+     "mexican parade",
+     "26th street parade",
+     "little village parade",
+     "26th street mexican independence day parade",
+     "mexican independence",
+     "mexican independence day",
+     "la villita parade"
+    ],
+    "note": "Draws more than 150,000 people to 26th Street.",
+    "src": [
+     4,
+     17,
+     21
+    ]
+   },
+   {
+    "a": "Fiesta del Sol",
+    "tier": 60,
+    "aliases": [
+     "fiesta de sol",
+     "fiesta sol",
+     "pilsen fiesta",
+     "festival del sol",
+     "fiestas del sol"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "South Side Irish Parade",
+    "tier": 60,
+    "aliases": [
+     "southside irish",
+     "south side irish",
+     "southside irish parade",
+     "irish parade",
+     "beverly parade",
+     "beverly irish parade",
+     "western avenue parade"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Puerto Rican Parade",
+    "tier": 60,
+    "aliases": [
+     "puerto rican day parade",
+     "puerto rican peoples parade",
+     "puerto rican day",
+     "puerto rican peoples day parade",
+     "humboldt park parade",
+     "pr parade",
+     "puerto rican festival",
+     "puerto rican fest",
+     "fiestas puertorriquenas",
+     "fiestas patronales puertorriquenas",
+     "puerto rican"
+    ],
+    "src": [
+     4,
+     13
+    ]
+   },
+   {
+    "a": "Andersonville Midsommarfest",
+    "tier": 60,
+    "aliases": [
+     "midsommar",
+     "midsommarfest",
+     "midsommar fest",
+     "midsummer fest",
+     "andersonville fest",
+     "swedish festival",
+     "midsummerfest",
+     "andersonville midsummer",
+     "swedish midsummer",
+     "midsommer fest",
+     "andersonville midsommarfestival"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Do Division Street Fest",
+    "tier": 60,
+    "aliases": [
+     "do division",
+     "division street fest",
+     "do division fest",
+     "do division street festival",
+     "division fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Square Roots Festival",
+    "tier": 60,
+    "aliases": [
+     "square roots",
+     "squareroots",
+     "square root fest",
+     "square root festival",
+     "square roots fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Oktoberfest",
+    "tier": 30,
+    "aliases": [
+     "octoberfest",
+     "october fest",
+     "german american oktoberfest",
+     "german american festival",
+     "lincoln square oktoberfest",
+     "st als oktoberfest",
+     "st alphonsus oktoberfest",
+     "old town oktoberfest",
+     "oktoberfest chicago",
+     "chicago oktoberfest",
+     "revolution oktoberfest",
+     "oktoberfest on the riverwalk",
+     "oktober fest",
+     "oktoberfestival"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maifest",
+    "tier": 85,
+    "aliases": [
+     "mai fest",
+     "maifest chicago",
+     "lincoln square maifest",
+     "german maifest",
+     "may pole festival",
+     "maifestival"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lincoln Park Mayfest",
+    "tier": 85,
+    "aliases": [
+     "mayfest",
+     "may fest",
+     "chicago mayfest",
+     "lincoln park mayfestival"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ribfest Chicago",
+    "tier": 60,
+    "aliases": [
+     "ribfest",
+     "rib fest",
+     "north center ribfest",
+     "chicago rib fest",
+     "ribs fest",
+     "bbq fest",
+     "ribfestival"
+    ],
+    "note": "Twenty six years of ribs in North Center as of 2026.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Windy City Smokeout",
+    "tier": 60,
+    "aliases": [
+     "smokeout",
+     "windy city smoke out",
+     "smoke out",
+     "country music festival",
+     "bbq and country festival"
+    ],
+    "note": "Country music and barbecue outside the United Center.",
+    "src": [
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Taste of Polonia",
+    "tier": 85,
+    "aliases": [
+     "polish fest",
+     "polish festival",
+     "taste of poland",
+     "polonia",
+     "polish food festival",
+     "copernicus center festival"
+    ],
+    "note": "The largest Polish festival in the country. Labor Day weekend, Jefferson Park.",
+    "src": [
+     0,
+     1,
+     27,
+     25
+    ]
+   },
+   {
+    "a": "Taste of Greektown",
+    "tier": 85,
+    "aliases": [
+     "greektown",
+     "taste of greek town",
+     "greektown fest",
+     "greek town festival"
+    ],
+    "note": "Thirty six years old in 2026.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Greek Fest",
+    "tier": 85,
+    "aliases": [
+     "greek festival",
+     "greekfest",
+     "lincoln park greek fest",
+     "lincoln square greek fest",
+     "edgewater greek fest",
+     "st george greek fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Greek Heritage Parade",
+    "tier": 100,
+    "aliases": [
+     "greek independence day parade",
+     "greek parade",
+     "greek independence parade",
+     "greek day parade",
+     "greektown parade",
+     "greek heritage"
+    ],
+    "note": "Marches down Halsted Street through Greektown.",
+    "src": [
+     32
+    ]
+   },
+   {
+    "a": "Little Italy Festa",
+    "tier": 85,
+    "aliases": [
+     "taylor street fest",
+     "festa italiana",
+     "taylor street festa italiana",
+     "italian fest",
+     "italian festival",
+     "little italy fest",
+     "taylor street little italy festival",
+     "taylor street festival",
+     "little italy festival",
+     "taste of italy",
+     "little italy"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Italian Beef Festival",
+    "tier": 85,
+    "aliases": [
+     "italian beef fest",
+     "italian beef",
+     "beef fest",
+     "italian beef festival",
+     "chicago italian beef fest"
+    ],
+    "note": "New in 2026, in Jefferson Park, for the sandwich.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Windy City Hot Dog Fest",
+    "tier": 85,
+    "aliases": [
+     "hot dog fest",
+     "chicago hot dog fest",
+     "hotdog fest",
+     "hot dog festival",
+     "hot dog",
+     "windy city hotdog fest",
+     "windy city hot dog festival"
+    ],
+    "note": "In Portage Park. You vote for your favorite frank.",
+    "src": [
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "a": "Roscoe Village Burger Fest",
+    "tier": 85,
+    "aliases": [
+     "burger fest",
+     "burgerfest",
+     "roscoe burger fest",
+     "roscoe village burger festival",
+     "hamburger fest"
+    ],
+    "note": "Chefs compete for the title of Chicago's best burger.",
+    "src": [
+     0,
+     1,
+     10
+    ]
+   },
+   {
+    "a": "Retro on Roscoe",
+    "tier": 85,
+    "aliases": [
+     "roscoe fest",
+     "retro roscoe",
+     "roscoe village fest",
+     "roscoe street fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lakeview Taco Fest",
+    "tier": 85,
+    "aliases": [
+     "taco fest",
+     "taco festival",
+     "tacofest",
+     "southport taco fest",
+     "lakeview taco festival"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chicago Taco and Tequila Fest",
+    "tier": 85,
+    "aliases": [
+     "taco and tequila",
+     "tacos and tequila",
+     "tequila fest",
+     "taco tequila fest",
+     "taco and tequila fest",
+     "taco and tequila festival"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tacos y Tamales Festival",
+    "tier": 85,
+    "aliases": [
+     "tacos and tamales",
+     "tamale fest",
+     "tacos y tamales",
+     "tacos and tamales fest",
+     "pilsen taco fest",
+     "tacos tamales",
+     "tacos y tamales fest"
+    ],
+    "note": "Modeled on a tianguis, the Mexican open air market.",
+    "src": [
+     0,
+     1,
+     10
+    ]
+   },
+   {
+    "a": "Mole de Mayo",
+    "tier": 60,
+    "aliases": [
+     "mole fest",
+     "mole de mayo festival",
+     "mole festival",
+     "pilsen mole fest",
+     "moledemayo"
+    ],
+    "src": [
+     13,
+     14
+    ]
+   },
+   {
+    "a": "Pilsen Fest",
+    "tier": 60,
+    "aliases": [
+     "pilsenfest",
+     "pilsen festival",
+     "pilsen street fest",
+     "festival de pilsen"
+    ],
+    "src": [
+     4,
+     15
+    ]
+   },
+   {
+    "a": "Chinatown Summer Fair",
+    "tier": 60,
+    "aliases": [
+     "chinatown fair",
+     "chinatown festival",
+     "chinatown fest",
+     "chinatown summer festival",
+     "chinatown street fair",
+     "chinatown summer fest"
+    ],
+    "note": "Opens with dragon and lion dances. The 2026 fair was number 46.",
+    "src": [
+     0,
+     1,
+     17
+    ]
+   },
+   {
+    "a": "Dragon Boat Race for Literacy",
+    "tier": 85,
+    "aliases": [
+     "dragon boat",
+     "dragon boat race",
+     "dragon boat races",
+     "dragon boat festival",
+     "chinatown dragon boat race",
+     "ping tom dragon boat"
+    ],
+    "src": [
+     13,
+     15
+    ]
+   },
+   {
+    "a": "Argyle Night Market",
+    "tier": 85,
+    "aliases": [
+     "argyle",
+     "night market",
+     "uptown night market",
+     "asia on argyle night market",
+     "argyle street night market"
+    ],
+    "note": "About 5,000 people show up every Thursday.",
+    "src": [
+     10,
+     33
+    ]
+   },
+   {
+    "a": "Old Town Art Fair",
+    "tier": 60,
+    "aliases": [
+     "old town",
+     "old town art festival",
+     "oldtown art fair",
+     "old town fair"
+    ],
+    "note": "More than 200 artists and a garden walk.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Wells Street Art Festival",
+    "tier": 85,
+    "aliases": [
+     "wells street",
+     "wells street art fair",
+     "wells st art fest",
+     "wells art fest",
+     "wells street fest",
+     "wells street art fest"
+    ],
+    "note": "The 2026 one was number 51.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gold Coast Art Fair",
+    "tier": 85,
+    "aliases": [
+     "gold coast",
+     "gold coast art festival",
+     "goldcoast art fair",
+     "gold coast art fest"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Logan Square Arts Festival",
+    "tier": 60,
+    "aliases": [
+     "logan square fest",
+     "logan square",
+     "logan square art fest",
+     "logan fest",
+     "logan square festival",
+     "logan square arts fest"
+    ],
+    "note": "Going since 2009. Took a year off and came back in 2026.",
+    "src": [
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "a": "Taste of Lincoln Avenue",
+    "tier": 85,
+    "aliases": [
+     "taste of lincoln",
+     "lincoln avenue fest",
+     "taste of lincoln park",
+     "lincoln ave fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Taste of River North",
+    "tier": 85,
+    "aliases": [
+     "river north fest",
+     "river north festival",
+     "taste of rivernorth",
+     "river north"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Belmont Sheffield Music Fest",
+    "tier": 85,
+    "aliases": [
+     "belmont sheffield",
+     "belmont fest",
+     "belmont sheffield music festival",
+     "belmont street fest",
+     "belmont sheffield fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sheffield Music Festival and Garden Walk",
+    "tier": 85,
+    "aliases": [
+     "sheffield garden walk",
+     "garden walk",
+     "sheffield music fest",
+     "sheffield street fest",
+     "sheffield fest",
+     "sheffield music fest and garden walk"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Southport Art Fest",
+    "tier": 85,
+    "aliases": [
+     "southport",
+     "southport art festival",
+     "southport fest",
+     "southport art fair",
+     "southport art and music fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "West Fest",
+    "tier": 85,
+    "aliases": [
+     "westfest",
+     "west town fest",
+     "west fest chicago",
+     "chicago avenue fest",
+     "west town west fest",
+     "west festival"
+    ],
+    "src": [
+     14,
+     15
+    ]
+   },
+   {
+    "a": "Edgewater Music Fest",
+    "tier": 100,
+    "aliases": [
+     "edgewater",
+     "edgewater fest",
+     "edgewater music festival",
+     "edgewater street fest"
+    ],
+    "note": "New. 2026 was only its second year.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Edgewater Arts Festival",
+    "tier": 100,
+    "aliases": [
+     "edgewater art fest",
+     "edgewater arts fest",
+     "edgewater art fair",
+     "granville art fest"
+    ],
+    "src": [
+     12,
+     14
+    ]
+   },
+   {
+    "a": "Edison Park Fest",
+    "tier": 100,
+    "aliases": [
+     "edison park",
+     "edison fest",
+     "edison park festival",
+     "edgefest"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Jeff Fest",
+    "tier": 85,
+    "aliases": [
+     "jefferson park fest",
+     "jefffest",
+     "jefferson park arts and music festival",
+     "jefferson fest",
+     "jefferson park festival",
+     "jeff festival"
+    ],
+    "src": [
+     10,
+     12
+    ]
+   },
+   {
+    "a": "Fiesta Back of the Yards",
+    "tier": 85,
+    "aliases": [
+     "back of the yards",
+     "back of the yards fest",
+     "back of the yards festival",
+     "fiesta back of yards",
+     "botyfest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Flavors of Albany Park",
+    "tier": 85,
+    "aliases": [
+     "taste of albany park",
+     "albany park",
+     "flavor of albany park",
+     "albany park food fest"
+    ],
+    "note": "One day, more than 50 restaurants.",
+    "src": [
+     0,
+     5,
+     45
+    ]
+   },
+   {
+    "a": "Millennium Art Festival",
+    "tier": 100,
+    "aliases": [
+     "millennium art fair",
+     "millenium art fest",
+     "millennium park art fair",
+     "millennium park art festival",
+     "millenium art festival",
+     "millennium art fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Magnificent Mile Art Festival",
+    "tier": 100,
+    "aliases": [
+     "mag mile art fest",
+     "mag mile art fair",
+     "magnificent mile arts festival",
+     "michigan avenue art fair",
+     "mag mile arts festival",
+     "artfest michigan avenue",
+     "magnificent mile art fest"
+    ],
+    "src": [
+     1,
+     15
+    ]
+   },
+   {
+    "a": "International Festival of Life",
+    "tier": 85,
+    "aliases": [
+     "festival of life",
+     "african caribbean festival",
+     "african caribbean international festival of life",
+     "ifol",
+     "caribbean festival",
+     "caribbean fest",
+     "festival life",
+     "international fest of life"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "African Festival of the Arts",
+    "tier": 60,
+    "aliases": [
+     "african festival",
+     "african fest",
+     "african arts festival",
+     "african arts fest",
+     "african art festival",
+     "african fest of the arts"
+    ],
+    "note": "Turns Washington Park into a simulated African village each Labor Day.",
+    "src": [
+     3,
+     4,
+     17
+    ]
+   },
+   {
+    "a": "Chosen Few Picnic",
+    "tier": 60,
+    "aliases": [
+     "chosen few",
+     "chosen few djs",
+     "chosen few djs picnic",
+     "house picnic",
+     "chosen few festival",
+     "chosen few picnic and festival",
+     "chosen few old school reunion picnic"
+    ],
+    "note": "A house music fest in Jackson Park that began as a family picnic.",
+    "src": [
+     0,
+     6,
+     13
+    ]
+   },
+   {
+    "a": "Silver Room Block Party",
+    "tier": 60,
+    "aliases": [
+     "silver room",
+     "silver room sound system",
+     "silver room fest",
+     "silver room festival",
+     "silver room sound system block party",
+     "53rd street block party"
+    ],
+    "note": "A Hyde Park gallery's party, big enough to shut down 53rd Street.",
+    "src": [
+     15,
+     17
+    ]
+   },
+   {
+    "a": "Hyde Park Summer Fest",
+    "tier": 60,
+    "aliases": [
+     "hyde park fest",
+     "hyde park summerfest",
+     "hp summer fest",
+     "hyde park brew fest",
+     "hyde park festival",
+     "brew fest",
+     "midway fest",
+     "hyde park summer festival"
+    ],
+    "note": "Started in 2014 as the Hyde Park Brew Fest.",
+    "src": [
+     13,
+     14
+    ]
+   },
+   {
+    "a": "Juneteenth Parade",
+    "tier": 60,
+    "aliases": [
+     "juneteenth",
+     "juneteenth festival",
+     "juneteenth fest",
+     "juneteenth celebration",
+     "juneteenth village fest",
+     "juneteenth freedom parade",
+     "juneteenth march"
+    ],
+    "src": [
+     30,
+     14
+    ]
+   },
+   {
+    "a": "Memorial Day Parade",
+    "tier": 60,
+    "aliases": [
+     "memorial day",
+     "memorial parade",
+     "chicago memorial day parade",
+     "memorial day wreath laying"
+    ],
+    "note": "One of the largest in the country since 1870.",
+    "src": [
+     0,
+     15,
+     20
+    ]
+   },
+   {
+    "a": "Labor Day Parade",
+    "tier": 85,
+    "aliases": [
+     "labor day",
+     "pullman labor day parade",
+     "eddie fest",
+     "labor day parade and eddie fest",
+     "labor parade"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Columbus Day Parade",
+    "tier": 60,
+    "aliases": [
+     "columbus day",
+     "italian parade",
+     "italian american parade",
+     "columbus parade",
+     "italian heritage parade"
+    ],
+    "note": "First held in October 1952.",
+    "src": [
+     4,
+     20
+    ]
+   },
+   {
+    "a": "Polish Constitution Day Parade",
+    "tier": 85,
+    "aliases": [
+     "polish parade",
+     "polish day parade",
+     "polish constitution day",
+     "polish constitution parade",
+     "polish independence day parade",
+     "polish may 3rd parade",
+     "may 3rd parade"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "India Independence Day Parade",
+    "tier": 85,
+    "aliases": [
+     "india day parade",
+     "indian parade",
+     "devon parade",
+     "devon avenue parade",
+     "indian independence day parade",
+     "india parade",
+     "desi parade",
+     "indian independence day",
+     "india independence day"
+    ],
+    "note": "Goes down Devon Avenue in West Ridge.",
+    "src": [
+     31
+    ]
+   },
+   {
+    "a": "Von Steuben Day Parade",
+    "tier": 60,
+    "aliases": [
+     "von steuben",
+     "von steuben day",
+     "german parade",
+     "steuben parade",
+     "german american parade",
+     "ferris bueller parade",
+     "ferris buellers parade",
+     "steuben day parade"
+    ],
+    "note": "The one in Ferris Bueller's Day Off.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Northwest Side Irish Parade",
+    "tier": 100,
+    "aliases": [
+     "northwest irish parade",
+     "north side irish parade",
+     "northside irish parade",
+     "northwest side irish"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Arts in the Dark",
+    "tier": 60,
+    "aliases": [
+     "arts in the dark parade",
+     "halloween parade",
+     "art in the dark",
+     "downtown halloween parade",
+     "state street halloween parade",
+     "halloween arts parade"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Haunted Halsted Halloween Parade",
+    "tier": 60,
+    "aliases": [
+     "haunted halsted",
+     "northalsted halloween parade",
+     "boystown halloween parade",
+     "boystown halloween",
+     "halsted halloween parade",
+     "gay halloween parade",
+     "northalsted halloween",
+     "haunted halsted halloween"
+    ],
+    "src": [
+     2,
+     0
+    ]
+   },
+   {
+    "a": "Upside Down Halloween Parade",
+    "tier": 100,
+    "aliases": [
+     "upside down parade",
+     "upside down halloween",
+     "washington park halloween parade",
+     "upsidedown parade"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Disability Pride Parade",
+    "tier": 100,
+    "aliases": [
+     "disability pride",
+     "disabled pride parade",
+     "disability parade"
+    ],
+    "note": "Marked its 21st anniversary in 2024.",
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Dyke March",
+    "tier": 85,
+    "aliases": [
+     "chicago dyke march",
+     "dyke march chicago",
+     "dyke parade"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Toys for Tots Motorcycle Parade",
+    "tier": 100,
+    "aliases": [
+     "toys for tots",
+     "motorcycle parade",
+     "toys for tots parade",
+     "chicagoland toys for tots motorcycle parade",
+     "biker parade",
+     "toys for tots motorcycle"
+    ],
+    "note": "Around 70,000 motorcyclists, all carrying toys.",
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Venetian Night",
+    "tier": 85,
+    "aliases": [
+     "venetian nights",
+     "boat parade",
+     "venetian boat parade",
+     "venetian",
+     "lighted boat parade",
+     "venetian festival"
+    ],
+    "note": "A lighted boat parade that moved from the lake to the river.",
+    "src": [
+     4,
+     37
+    ]
+   },
+   {
+    "a": "Howard Street Carnaval",
+    "tier": 100,
+    "aliases": [
+     "howard street carnival",
+     "carnaval",
+     "howard carnaval",
+     "rogers park carnaval",
+     "howard street festival"
+    ],
+    "note": "Rogers Park in May, with a parade in costume.",
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Englewood Back to School Parade",
+    "tier": 100,
+    "aliases": [
+     "englewood parade",
+     "englewood back 2 school parade",
+     "englewood school parade",
+     "englewood back to school"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Chicago Caribbean Carnival",
+    "tier": 100,
+    "aliases": [
+     "caribbean carnival",
+     "caribbean parade",
+     "windy city carnival",
+     "caribbean carnival parade"
+    ],
+    "src": [
+     15,
+     17
+    ]
+   },
+   {
+    "a": "Bike the Drive",
+    "tier": 60,
+    "aliases": [
+     "bike lsd",
+     "bike lake shore drive",
+     "bike dusable lake shore drive",
+     "fifth third bike the drive",
+     "bike drive",
+     "bike lakeshore drive"
+    ],
+    "note": "Lake Shore Drive with no cars on it. About 30 miles.",
+    "src": [
+     0,
+     4,
+     6
+    ]
+   },
+   {
+    "a": "World Naked Bike Ride",
+    "tier": 60,
+    "aliases": [
+     "naked bike ride",
+     "naked bike",
+     "nude bike ride",
+     "naked ride",
+     "chicago naked bike ride",
+     "wnbr"
+    ],
+    "note": "The 2026 ride was the 22nd annual.",
+    "src": [
+     15,
+     36
+    ]
+   },
+   {
+    "a": "Shamrock Shuffle",
+    "tier": 60,
+    "aliases": [
+     "shamrock shuffle 8k",
+     "shamrock run",
+     "shamrock 8k",
+     "st patricks day run",
+     "bank of america shamrock shuffle"
+    ],
+    "src": [
+     22,
+     23
+    ]
+   },
+   {
+    "a": "Hot Chocolate Run",
+    "tier": 85,
+    "aliases": [
+     "hot chocolate 15k",
+     "hot chocolate 5k",
+     "hot chocolate race",
+     "hot cocoa run",
+     "hot chocolate"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Turkey Day Run",
+    "tier": 85,
+    "aliases": [
+     "turkey trot",
+     "thanksgiving run",
+     "turkey run",
+     "thanksgiving 5k",
+     "chicago turkey trot",
+     "lincoln park turkey trot",
+     "thanksgiving day run"
+    ],
+    "note": "A 5K and 8K in Lincoln Park on Thanksgiving Day.",
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Chicago Triathlon",
+    "tier": 85,
+    "aliases": [
+     "triathlon",
+     "tri",
+     "chicago tri"
+    ],
+    "note": "Billed as the largest triathlon in the country. It turned 35 in 2017.",
+    "src": [
+     0,
+     15,
+     22
+    ]
+   },
+   {
+    "a": "Race to Mackinac",
+    "tier": 85,
+    "aliases": [
+     "mackinac",
+     "mac race",
+     "mac",
+     "mackinac race",
+     "chicago to mackinac",
+     "yacht race",
+     "race to mackinaw",
+     "chicago yacht club race to mackinac",
+     "mackinaw race",
+     "sailing race"
+    ],
+    "note": "Almost 300 boats sailed the 109th one in 2017.",
+    "src": [
+     4,
+     15,
+     22
+    ]
+   },
+   {
+    "a": "Boulevard Lakefront Tour",
+    "tier": 100,
+    "aliases": [
+     "boulevard tour",
+     "boulevard bike tour",
+     "blt bike ride",
+     "lakefront tour"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Polar Plunge",
+    "tier": 85,
+    "aliases": [
+     "polar plunge",
+     "polar bear plunge",
+     "lake michigan plunge",
+     "special olympics polar plunge"
+    ],
+    "note": "A fundraiser for Special Olympics Chicago. It cleared $1.53 million in 2017.",
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "NASCAR Chicago Street Race",
+    "tier": 60,
+    "aliases": [
+     "nascar",
+     "chicago street race",
+     "nascar street race",
+     "street race",
+     "nascar race",
+     "grant park 165",
+     "nascar chicago"
+    ],
+    "note": "Bumped Taste of Chicago from its July slot for a few years.",
+    "src": [
+     11,
+     12,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Ducky Derby",
+    "tier": 85,
+    "aliases": [
+     "ducky derby",
+     "rubber duck race",
+     "duck derby",
+     "rubber ducky race",
+     "duck race",
+     "rubber ducky derby",
+     "windy city rubber ducky derby",
+     "rubber duck derby"
+    ],
+    "note": "Over 60,000 yellow ducks race down the river. Adopting one is $5.",
+    "src": [
+     14,
+     15,
+     19
+    ]
+   },
+   {
+    "a": "Mamby on the Beach",
+    "tier": 60,
+    "aliases": [
+     "mamby",
+     "mamby fest",
+     "mamby festival",
+     "mambo on the beach",
+     "beach festival"
+    ],
+    "note": "Ran at Oakwood Beach, 41st Street and the lake.",
+    "src": [
+     4,
+     16,
+     17
+    ]
+   },
+   {
+    "a": "Spring Awakening Music Festival",
+    "tier": 60,
+    "aliases": [
+     "spring awakening",
+     "samf",
+     "spring awakening fest",
+     "spring awakenings",
+     "spring awakening music fest"
+    ],
+    "src": [
+     4,
+     15
+    ]
+   },
+   {
+    "a": "Ruido Fest",
+    "tier": 60,
+    "aliases": [
+     "ruido",
+     "ruidofest",
+     "ruido festival",
+     "latin alternative festival"
+    ],
+    "note": "Called itself the only three day Latin music festival in the country.",
+    "src": [
+     4,
+     15,
+     17
+    ]
+   },
+   {
+    "a": "Miche Fest",
+    "tier": 85,
+    "aliases": [
+     "michefest",
+     "michelada fest",
+     "miche",
+     "michelada festival",
+     "miche festival"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "LakeShake",
+    "tier": 85,
+    "aliases": [
+     "lake shake",
+     "country lakeshake",
+     "country lake shake",
+     "lakeshake festival",
+     "lake shake country music festival",
+     "lakeshake country music festival"
+    ],
+    "src": [
+     4,
+     15
+    ]
+   },
+   {
+    "a": "Beyond Wonderland Chicago",
+    "tier": 85,
+    "aliases": [
+     "beyond wonderland",
+     "wonderland",
+     "beyond wonderland festival",
+     "alice in wonderland festival",
+     "edm wonderland"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Pride in the Park",
+    "tier": 85,
+    "aliases": [
+     "pride in grant park",
+     "pride park",
+     "pride in the park chicago",
+     "pride music festival"
+    ],
+    "src": [
+     13,
+     15
+    ]
+   },
+   {
+    "a": "Hideout Block Party",
+    "tier": 85,
+    "aliases": [
+     "hideout",
+     "hideout fest",
+     "hideout festival",
+     "hideout av fest"
+    ],
+    "note": "Once teamed up with the Onion's A.V. Fest in a parking lot.",
+    "src": [
+     35
+    ]
+   },
+   {
+    "a": "Old St. Pat's World's Largest Block Party",
+    "tier": 85,
+    "aliases": [
+     "worlds largest block party",
+     "old st pats",
+     "old st pats block party",
+     "old saint pats block party",
+     "largest block party",
+     "old st patricks block party"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "312 Block Party",
+    "tier": 100,
+    "aliases": [
+     "goose island block party",
+     "goose island 312 block party",
+     "goose island",
+     "three one two block party",
+     "goose island fest"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Green Music Fest",
+    "tier": 100,
+    "aliases": [
+     "green fest",
+     "greenfest",
+     "green music festival",
+     "eco fest"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Back Lot Bash",
+    "tier": 100,
+    "aliases": [
+     "backlot bash",
+     "back lot",
+     "lesbian pride fest",
+     "back lot party"
+    ],
+    "note": "Founded to make more room for women in LGBTQ spaces.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "All of Us Festival",
+    "tier": 100,
+    "aliases": [
+     "all of us",
+     "all of us fest",
+     "all of us music festival"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Rose on the River",
+    "tier": 100,
+    "aliases": [
+     "rose river",
+     "salt shed rose festival",
+     "rose on river"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Volleywood",
+    "tier": 100,
+    "aliases": [
+     "volleywood festival",
+     "volleyball festival",
+     "beach volleyball festival",
+     "volleywood fest"
+    ],
+    "note": "Billed as the city's biggest beachfront music fest.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "LatiNxt",
+    "tier": 100,
+    "aliases": [
+     "latinxt festival",
+     "latinxt music festival",
+     "latin next",
+     "navy pier latin festival",
+     "latinext"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "My House Music Festival",
+    "tier": 100,
+    "aliases": [
+     "my house",
+     "my house music",
+     "my house fest",
+     "my house music fest"
+    ],
+    "src": [
+     14,
+     15
+    ]
+   },
+   {
+    "a": "Estrojam",
+    "tier": 100,
+    "aliases": [
+     "decibelle",
+     "estrojams decibelle music and culture festival",
+     "estrojam festival",
+     "decibelle festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Tomorrow Never Knows",
+    "tier": 85,
+    "aliases": [
+     "tnk",
+     "tnk fest",
+     "tomorrow never knows festival",
+     "tomorrow never knows fest"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music Frozen Dancing",
+    "tier": 85,
+    "aliases": [
+     "empty bottle winter block party",
+     "empty bottle festival",
+     "music frozen dance",
+     "frozen dancing",
+     "empty bottle block party"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "CIVL Fest",
+    "tier": 100,
+    "aliases": [
+     "civl",
+     "civil fest",
+     "chicago independent venue league festival",
+     "independent venue fest",
+     "civl festival"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Logan Square Social",
+    "tier": 100,
+    "aliases": [
+     "logan square food truck social",
+     "pilsen food truck social",
+     "food truck social",
+     "near north food truck social"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Chicago Food Truck Festival",
+    "tier": 85,
+    "aliases": [
+     "food truck fest",
+     "food truck festival",
+     "chi food truck fest",
+     "food trucks",
+     "food truck rally",
+     "daley plaza food trucks",
+     "chicago food truck fest"
+    ],
+    "note": "Not to be confused with the Chi Food Truck Fest, though we take both.",
+    "src": [
+     4,
+     8,
+     26
+    ]
+   },
+   {
+    "a": "Chicago Latin Jazz Festival",
+    "tier": 100,
+    "aliases": [
+     "latin jazz",
+     "latin jazz fest",
+     "humboldt park jazz festival",
+     "latin jazz festival",
+     "chicago latin jazz fest"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Englewood Jazz Festival",
+    "tier": 100,
+    "aliases": [
+     "englewood jazz",
+     "englewood jazz fest",
+     "jazz in englewood"
+    ],
+    "note": "Twenty seven years in, over three days.",
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Englewood Music Festival",
+    "tier": 100,
+    "aliases": [
+     "englewood fest",
+     "englewood music fest",
+     "englewood festival"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bronzeville Jazz Festival",
+    "tier": 100,
+    "aliases": [
+     "bronzeville jazz",
+     "bronzeville smooth jazz fest",
+     "bronzeville neighborhood jazz festival",
+     "bronzeville fest",
+     "bronzeville festival",
+     "bronzeville jazz fest"
+    ],
+    "src": [
+     1,
+     14
+    ]
+   },
+   {
+    "a": "Bronzeville Summer Nights",
+    "tier": 100,
+    "aliases": [
+     "bronzeville nights",
+     "bronzeville summer night",
+     "bronzeville summer"
+    ],
+    "src": [
+     17,
+     18
+    ]
+   },
+   {
+    "a": "Villapalooza",
+    "tier": 85,
+    "aliases": [
+     "villa palooza",
+     "little village fest",
+     "little village music festival",
+     "villapaloza",
+     "little village festival"
+    ],
+    "src": [
+     0,
+     17
+    ]
+   },
+   {
+    "a": "El Grito Chicago",
+    "tier": 85,
+    "aliases": [
+     "el grito",
+     "grito fest",
+     "el grito fest",
+     "el grito festival",
+     "grito",
+     "grito de dolores",
+     "grito chicago"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Festival de la Villita",
+    "tier": 100,
+    "aliases": [
+     "la villita fest",
+     "fiestas patrias",
+     "festival la villita",
+     "fiestas patrias little village",
+     "fest de la villita"
+    ],
+    "src": [
+     16,
+     17
+    ]
+   },
+   {
+    "a": "Taste of Mexico",
+    "tier": 100,
+    "aliases": [
+     "taste of mexico in little village",
+     "mexican food festival",
+     "taste of little village"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Festival Cubano",
+    "tier": 85,
+    "aliases": [
+     "cuban fest",
+     "cuban festival",
+     "cubano fest",
+     "festival cubana",
+     "cuba fest",
+     "fest cubano"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Colombian Fest",
+    "tier": 85,
+    "aliases": [
+     "colombia fest",
+     "colombian festival",
+     "colombian fest chicago",
+     "columbian fest",
+     "colombia festival"
+    ],
+    "src": [
+     14,
+     16
+    ]
+   },
+   {
+    "a": "Chicago Mexican Folk Festival",
+    "tier": 100,
+    "aliases": [
+     "mexican folk festival",
+     "mexican folk fest",
+     "folklorico festival",
+     "mexican folklore festival",
+     "chicago mexican folk fest"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Barrio Arts Festival",
+    "tier": 100,
+    "aliases": [
+     "barrio arts fest",
+     "barrio art fest",
+     "barrio fest",
+     "barrio festival"
+    ],
+    "note": "Humboldt Park. The 2025 edition was the 25th.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Noche Caribeña",
+    "tier": 100,
+    "aliases": [
+     "noche caribena navy pier",
+     "navy pier caribbean night",
+     "caribbean night",
+     "noche caribe"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Sangria Festival",
+    "tier": 85,
+    "aliases": [
+     "sangria fest",
+     "sangria",
+     "humboldt park sangria festival",
+     "sangria festival chicago"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "Day of the Dead Xicágo",
+    "tier": 60,
+    "aliases": [
+     "day of the dead",
+     "dia de los muertos",
+     "dia de muertos",
+     "dia de los muertos xicago",
+     "day of the dead festival",
+     "day of the dead parade",
+     "dia de los muertos parade"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Bantu Fest",
+    "tier": 100,
+    "aliases": [
+     "bantu",
+     "bantu festival",
+     "bantufest"
+    ],
+    "note": "Held on the Midway, at 60th and Ellis.",
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Jollof Festival Chicago",
+    "tier": 100,
+    "aliases": [
+     "jollof fest",
+     "jollof",
+     "jollof rice festival",
+     "nigerian food festival",
+     "jolloff fest",
+     "jollof festival",
+     "jollof fest chicago"
+    ],
+    "note": "Built around a rice competition.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Mandala Makers Festival",
+    "tier": 100,
+    "aliases": [
+     "mandala",
+     "mandala fest",
+     "mandala makers",
+     "south asian arts festival",
+     "mandala makers fest"
+    ],
+    "src": [
+     3,
+     15
+    ]
+   },
+   {
+    "a": "Holi at Navy Pier",
+    "tier": 100,
+    "aliases": [
+     "holi",
+     "holi festival",
+     "navy pier holi",
+     "holi fest",
+     "festival of colors"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ginza Holiday Festival",
+    "tier": 85,
+    "aliases": [
+     "ginza",
+     "ginza festival",
+     "japanese festival",
+     "ginza holiday",
+     "midwest buddhist temple festival",
+     "ginza fest",
+     "buddhist temple festival",
+     "ginza holiday fest"
+    ],
+    "src": [
+     4,
+     8
+    ]
+   },
+   {
+    "a": "Japan Festival Chicago",
+    "tier": 100,
+    "aliases": [
+     "japan fest",
+     "japan festival",
+     "japanfest",
+     "japanese culture festival",
+     "japan fest chicago"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Chicago Korean Festival",
+    "tier": 85,
+    "aliases": [
+     "korean festival",
+     "korean fest",
+     "k fest",
+     "k festival",
+     "korea fest",
+     "koreatown festival",
+     "chicago korean fest"
+    ],
+    "note": "Korean food, K pop and a hanbok fashion show.",
+    "src": [
+     39
+    ]
+   },
+   {
+    "a": "Chicago Thai Food Festival",
+    "tier": 100,
+    "aliases": [
+     "thai festival",
+     "thai fest",
+     "thai food fest",
+     "thai food festival",
+     "thai food",
+     "chicago thai food fest"
+    ],
+    "src": [
+     38
+    ]
+   },
+   {
+    "a": "Panda Fest",
+    "tier": 85,
+    "aliases": [
+     "pandafest",
+     "panda festival",
+     "asian food festival",
+     "panda"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "World Dumpling Fest",
+    "tier": 85,
+    "aliases": [
+     "dumpling fest",
+     "dumpling festival",
+     "world dumpling festival",
+     "dumplings"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "Bastille Day Chicago",
+    "tier": 100,
+    "aliases": [
+     "bastille day",
+     "french festival",
+     "bastille day festival",
+     "french fest"
+    ],
+    "src": [
+     15,
+     38
+    ]
+   },
+   {
+    "a": "Celtic Fest Chicago",
+    "tier": 100,
+    "aliases": [
+     "celtic fest",
+     "celtic festival",
+     "celticfest",
+     "celtic"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Irish American Heritage Festival",
+    "tier": 100,
+    "aliases": [
+     "irish fest",
+     "irish festival",
+     "irish heritage festival",
+     "irishfest",
+     "st patricks fest",
+     "irish american festival",
+     "irish american heritage center festival",
+     "irish american heritage fest"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Lebanese Food Festival",
+    "tier": 100,
+    "aliases": [
+     "lebanese festival",
+     "lebanese fest",
+     "lebanese food fest",
+     "lebanon fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Ukrainian Days Festival",
+    "tier": 100,
+    "aliases": [
+     "ukrainian fest",
+     "ukrainian festival",
+     "ukrainian days",
+     "ukranian festival",
+     "ukrainian village festival",
+     "ukrainian village fest",
+     "ukrainian days fest"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Indigenous Peoples Day Festival",
+    "tier": 100,
+    "aliases": [
+     "indigenous peoples day",
+     "indigenous peoples day chicago",
+     "native american festival",
+     "indigenous peoples day arts and music festival",
+     "indigenous festival",
+     "indigenous peoples day fest"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Vegandale",
+    "tier": 85,
+    "aliases": [
+     "vegan fest",
+     "vegan food festival",
+     "vegan festival",
+     "vegandale chicago",
+     "vegan food fest"
+    ],
+    "src": [
+     11,
+     15
+    ]
+   },
+   {
+    "a": "Chicago Gourmet",
+    "tier": 85,
+    "aliases": [
+     "gourmet",
+     "chicago gourmet festival",
+     "bon appetit festival",
+     "gourmet fest"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "WingOut Chicago",
+    "tier": 85,
+    "aliases": [
+     "wing fest",
+     "wingout",
+     "wingfest",
+     "wing out",
+     "chicken wing festival",
+     "wings fest"
+    ],
+    "src": [
+     8,
+     14
+    ]
+   },
+   {
+    "a": "Great American Lobster Fest",
+    "tier": 85,
+    "aliases": [
+     "lobster fest",
+     "lobsterfest",
+     "lobster festival",
+     "navy pier lobster fest",
+     "great american lobster festival"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "Pizza City Fest",
+    "tier": 85,
+    "aliases": [
+     "pizza fest",
+     "pizza festival",
+     "pizzafest",
+     "pizza city",
+     "pizza city festival",
+     "pizza city usa"
+    ],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Baconfest Chicago",
+    "tier": 85,
+    "aliases": [
+     "bacon fest",
+     "baconfest",
+     "bacon festival",
+     "bacon",
+     "baconfestival"
+    ],
+    "note": "Held at the UIC Forum in 2015.",
+    "src": [
+     41
+    ]
+   },
+   {
+    "a": "Chicago Pickle Fest",
+    "tier": 100,
+    "aliases": [
+     "pickle fest",
+     "pickle festival",
+     "picklefest",
+     "pickles"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Taste of Black Chicago",
+    "tier": 100,
+    "aliases": [
+     "taste black chicago",
+     "black food festival",
+     "taste of grand crossing",
+     "taste of black"
+    ],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Taste of Ravenswood",
+    "tier": 100,
+    "aliases": [
+     "ravenswood taste",
+     "ravenswood food fest",
+     "taste of ravenswood avenue"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "JSV Fest",
+    "tier": 100,
+    "aliases": [
+     "jerk seafood and vegan festival",
+     "jerk fest",
+     "jerk festival",
+     "seafood fest",
+     "jsv",
+     "jerk seafood vegan festival",
+     "jsv festival"
+    ],
+    "note": "Short for Jerk, Seafood and Vegan.",
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Six Corners BBQ Fest",
+    "tier": 100,
+    "aliases": [
+     "six corners",
+     "six corners fest",
+     "six corners barbecue fest",
+     "portage park bbq fest",
+     "six corners bbq festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Cider and Sliders Festival",
+    "tier": 100,
+    "aliases": [
+     "cider and sliders",
+     "cider fest",
+     "sliders fest",
+     "cider festival",
+     "cider sliders",
+     "cider and sliders fest"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Bourbon and Barbecue Festival",
+    "tier": 100,
+    "aliases": [
+     "bourbon and bbq",
+     "bourbon fest",
+     "chicago bourbon and barbecue festival",
+     "bourbon and bbq fest",
+     "bourbon barbecue fest",
+     "bourbon and barbecue fest"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Good Food Festival",
+    "tier": 100,
+    "aliases": [
+     "good food fest",
+     "good food expo",
+     "good food festival and conference"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Margarita Festival",
+    "tier": 100,
+    "aliases": [
+     "margarita fest",
+     "margarita festival",
+     "margaritas",
+     "marg fest",
+     "chicago margarita fest"
+    ],
+    "src": [
+     15,
+     26
+    ]
+   },
+   {
+    "a": "Lincoln Park Wine Festival",
+    "tier": 85,
+    "aliases": [
+     "wine fest",
+     "wine festival",
+     "lincoln park wine fest",
+     "chicago wine fest",
+     "wine tasting festival"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Chicago Beer Festival",
+    "tier": 85,
+    "aliases": [
+     "beer fest",
+     "beer festival",
+     "beerfest",
+     "field museum beer fest",
+     "beer",
+     "chicago beer fest"
+    ],
+    "note": "Held at the Field Museum, near the dinosaurs.",
+    "src": [
+     9,
+     14
+    ]
+   },
+   {
+    "a": "Chicago Craft Beer Fest",
+    "tier": 85,
+    "aliases": [
+     "craft beer fest",
+     "craft beer festival",
+     "chicago craft beer festival",
+     "craft beer"
+    ],
+    "src": [
+     12,
+     16
+    ]
+   },
+   {
+    "a": "Illinois Craft Beer Week",
+    "tier": 85,
+    "aliases": [
+     "craft beer week",
+     "chicago craft beer week",
+     "beer week",
+     "beer under glass"
+    ],
+    "src": [
+     9,
+     15
+    ]
+   },
+   {
+    "a": "FoBAB",
+    "tier": 85,
+    "aliases": [
+     "festival of wood and barrel aged beer",
+     "festival of barrel aged beer",
+     "barrel aged beer festival",
+     "barrel aged beer fest",
+     "festival of barrel aged beers",
+     "fobab beer fest"
+    ],
+    "note": "Short for Festival of Wood and Barrel Aged Beer.",
+    "src": [
+     0,
+     2,
+     9
+    ]
+   },
+   {
+    "a": "Mayfestiversary",
+    "tier": 100,
+    "aliases": [
+     "may festiversary",
+     "mayfestaversary",
+     "dovetail and begyle festival",
+     "begyle and dovetail party"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ravenswood on Tap",
+    "tier": 100,
+    "aliases": [
+     "ravenswood beer fest",
+     "ravenswood tap",
+     "ravenswood brewery fest",
+     "malt row fest"
+    ],
+    "src": [
+     9,
+     12
+    ]
+   },
+   {
+    "a": "Craft Brews at the Zoo",
+    "tier": 85,
+    "aliases": [
+     "craft brews",
+     "zoo brews",
+     "craft brews at lincoln park zoo",
+     "zoo beer fest",
+     "beer at the zoo",
+     "zoo brew"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "Lincoln Square Apple Fest",
+    "tier": 60,
+    "aliases": [
+     "apple fest",
+     "applefest",
+     "apple festival",
+     "lincoln square ravenswood apple fest",
+     "ravenswood apple fest",
+     "lincoln square fest",
+     "lincoln square apple festival"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Jack's Pumpkin Pop Up",
+    "tier": 60,
+    "aliases": [
+     "jacks pumpkin",
+     "pumpkin pop up",
+     "jacks pumpkin popup",
+     "jacks",
+     "pumpkin patch pop up",
+     "goose island pumpkin patch"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Fall Fest at Lincoln Park Zoo",
+    "tier": 85,
+    "aliases": [
+     "fall fest",
+     "lincoln park zoo fall fest",
+     "zoo fall fest",
+     "fallfest",
+     "zoo pumpkin fest"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Spooky Zoo",
+    "tier": 85,
+    "aliases": [
+     "spooky zoo spectacular",
+     "halloween at the zoo",
+     "zoo halloween",
+     "lincoln park zoo halloween"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Clark Street Spooktacular",
+    "tier": 100,
+    "aliases": [
+     "spooktacular",
+     "clark street halloween",
+     "clark spooktacular"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Open House Chicago",
+    "tier": 60,
+    "aliases": [
+     "open house",
+     "ohc",
+     "chicago open house",
+     "doors open chicago",
+     "architecture open house"
+    ],
+    "note": "Gets you into more than 250 buildings for free.",
+    "src": [
+     0,
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Chicago Architecture Biennial",
+    "tier": 85,
+    "aliases": [
+     "architecture biennial",
+     "biennial",
+     "biennale",
+     "cab",
+     "architecture biennale",
+     "chicago biennial"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "EXPO Chicago",
+    "tier": 60,
+    "aliases": [
+     "expo",
+     "art expo",
+     "expo art fair",
+     "expo chicago art fair",
+     "navy pier art fair",
+     "contemporary art fair",
+     "expo art week"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Art Chicago",
+    "tier": 100,
+    "aliases": [
+     "art chicago fair",
+     "artchicago",
+     "merchandise mart art fair",
+     "art"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "SOFA Chicago",
+    "tier": 100,
+    "aliases": [
+     "sofa",
+     "sculpture objects functional art",
+     "sofa expo",
+     "sofa fair"
+    ],
+    "note": "Navy Pier. Last held in 2022.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "The Other Art Fair",
+    "tier": 100,
+    "aliases": [
+     "saatchi art fair",
+     "other art fair chicago"
+    ],
+    "src": [
+     0,
+     14
+    ]
+   },
+   {
+    "a": "One of a Kind Show",
+    "tier": 85,
+    "aliases": [
+     "one of a kind",
+     "one of a kind show and sale",
+     "one of a kind holiday show",
+     "merchandise mart craft show",
+     "one of a kind market"
+    ],
+    "src": [
+     0,
+     14
+    ]
+   },
+   {
+    "a": "Renegade Craft Fair",
+    "tier": 85,
+    "aliases": [
+     "renegade",
+     "renegade craft",
+     "craft fair",
+     "renegade craft chicago",
+     "renegade fair"
+    ],
+    "src": [
+     14,
+     15
+    ]
+   },
+   {
+    "a": "Randolph Street Market",
+    "tier": 85,
+    "aliases": [
+     "randolph market",
+     "randolph street market festival",
+     "antique market",
+     "randolph street holiday market",
+     "vintage market"
+    ],
+    "note": "A European style market with more than 200 antique dealers.",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maxwell Street Market",
+    "tier": 60,
+    "aliases": [
+     "maxwell street",
+     "maxwell market",
+     "maxwell st market",
+     "maxwell flea market"
+    ],
+    "note": "Goes back to the late 1800s.",
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Art Book Fair",
+    "tier": 100,
+    "aliases": [
+     "art book fair",
+     "art book fest",
+     "art books fair"
+    ],
+    "note": "The first one was in November 2017.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Zine Fest",
+    "tier": 85,
+    "aliases": [
+     "zine fest",
+     "zinefest",
+     "zine festival",
+     "zines",
+     "chicago zine festival"
+    ],
+    "src": [
+     15,
+     40
+    ]
+   },
+   {
+    "a": "Soulful Chicago Book Fair",
+    "tier": 100,
+    "aliases": [
+     "soulful book fair",
+     "soulful chicago",
+     "black book fair",
+     "woodlawn book fair",
+     "soulful book fest"
+    ],
+    "note": "Takes over a stretch of 61st Street in Woodlawn for Black authors.",
+    "src": [
+     17,
+     18
+    ]
+   },
+   {
+    "a": "Chicago Humanities Festival",
+    "tier": 60,
+    "aliases": [
+     "humanities fest",
+     "humanities festival",
+     "chicago humanities",
+     "chicago humanities fest",
+     "chf"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chicago Artists Month",
+    "tier": 100,
+    "aliases": [
+     "artists month",
+     "artist month",
+     "chicago artist month"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Manifest",
+    "tier": 100,
+    "aliases": [
+     "manifest urban arts festival",
+     "columbia college manifest",
+     "manifest columbia",
+     "manifest festival",
+     "manifestival"
+    ],
+    "src": [
+     4,
+     15
+    ]
+   },
+   {
+    "a": "Bucktown Arts Fest",
+    "tier": 85,
+    "aliases": [
+     "bucktown fest",
+     "bucktown",
+     "bucktown art fest",
+     "bucktown arts festival",
+     "bucktown art fair"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Bucktown Garden Walk",
+    "tier": 100,
+    "aliases": [
+     "bucktown neighborhood and garden walk",
+     "bucktown walk",
+     "bucktown gardens"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Glenwood Avenue Arts Fest",
+    "tier": 85,
+    "aliases": [
+     "glenwood arts fest",
+     "glenwood",
+     "glenwood ave arts fest",
+     "rogers park art fest",
+     "glenwood avenue arts festival",
+     "rogers park arts fest",
+     "rogers park fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lakeview East Festival of the Arts",
+    "tier": 100,
+    "aliases": [
+     "lakeview east",
+     "lakeview arts festival",
+     "lakeview art fest",
+     "lakeview festival of the arts",
+     "lakeview east art fest",
+     "lakeview fest",
+     "lakeview east fest of the arts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "West Loop Art Fest",
+    "tier": 85,
+    "aliases": [
+     "west loop art fair",
+     "west loop art festival",
+     "west loop arts festival",
+     "fulton market art fest",
+     "fulton market fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fulton Fest",
+    "tier": 100,
+    "aliases": [
+     "fultonfest",
+     "fulton festival",
+     "fulton street fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Ravenswood ArtWalk",
+    "tier": 100,
+    "aliases": [
+     "ravenswood art walk",
+     "art walk",
+     "raw artwalk",
+     "ravenswood art fest",
+     "ravenswood fest"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Beverly Art Walk",
+    "tier": 100,
+    "aliases": [
+     "beverly artwalk",
+     "beverly arts walk",
+     "beverly art fest",
+     "beverly fest"
+    ],
+    "src": [
+     17,
+     27
+    ]
+   },
+   {
+    "a": "Lake Meadows Art Fair",
+    "tier": 100,
+    "aliases": [
+     "lake meadows",
+     "lake meadows art fest",
+     "bronzeville art fair"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "DuSable Arts and Crafts Festival",
+    "tier": 100,
+    "aliases": [
+     "dusable festival",
+     "dusable art fair",
+     "dusable museum festival",
+     "arts and crafts festival",
+     "dusable museum arts and crafts festival",
+     "dusable arts and crafts fest"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Chalk Howard Street",
+    "tier": 100,
+    "aliases": [
+     "chalk howard",
+     "chalk festival",
+     "chalk fest",
+     "chalk art festival"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Andersonville City Made Fest",
+    "tier": 100,
+    "aliases": [
+     "city made",
+     "city made fest",
+     "citymade fest",
+     "andersonville city made",
+     "andersonville city made festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "79th Street Renaissance Festival",
+    "tier": 100,
+    "aliases": [
+     "79th street fest",
+     "renaissance fair",
+     "renaissance fest",
+     "79th street festival",
+     "auburn gresham festival",
+     "79th street renaissance",
+     "79th street renaissance fest"
+    ],
+    "src": [
+     17,
+     18
+    ]
+   },
+   {
+    "a": "South Shore Summer Fest",
+    "tier": 85,
+    "aliases": [
+     "south shore fest",
+     "south shore festival",
+     "south shore summer festival",
+     "southshore fest",
+     "south shore cultural center festival"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "Pullman Railroad Days",
+    "tier": 100,
+    "aliases": [
+     "railroad days",
+     "pullman days",
+     "pullman train festival",
+     "pullman railroad day",
+     "pullman fest"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "Slow and Low Lowrider Festival",
+    "tier": 85,
+    "aliases": [
+     "lowrider festival",
+     "slow and low",
+     "lowrider fest",
+     "chicago lowrider festival",
+     "low rider festival",
+     "lowrider show",
+     "slow and low lowrider fest"
+    ],
+    "src": [
+     14,
+     17
+    ]
+   },
+   {
+    "a": "Real Men Cook",
+    "tier": 100,
+    "aliases": [
+     "real men cook fathers day",
+     "fathers day cookout",
+     "real men cook chicago",
+     "real men charities cookout"
+    ],
+    "note": "A Father's Day cookout.",
+    "src": [
+     17,
+     18
+    ]
+   },
+   {
+    "a": "Chicago Poetry Block Party",
+    "tier": 100,
+    "aliases": [
+     "poetry block party",
+     "poetry fest",
+     "poetry foundation block party",
+     "poetry festival"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Black and Brown Punk Show Festival",
+    "tier": 100,
+    "aliases": [
+     "black and brown punk fest",
+     "or does it explode",
+     "punk fest",
+     "black and brown punk festival",
+     "brown punk fest",
+     "black and brown punk show fest"
+    ],
+    "note": "Full title: Or Does It Explode.",
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Fed Up Fest",
+    "tier": 100,
+    "aliases": [
+     "fed up",
+     "fedup fest",
+     "queer punk fest",
+     "fed up festival"
+    ],
+    "note": "Queer and trans punk, with workshops in the afternoon.",
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Back Alley Jazz",
+    "tier": 100,
+    "aliases": [
+     "alley jazz",
+     "back alley jazz fest",
+     "south shore jazz festival"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Morgan Park Roots Festival",
+    "tier": 100,
+    "aliases": [
+     "morgan park fest",
+     "morgan park roots",
+     "morgan park roots house and soul festival",
+     "roots festival",
+     "morgan park roots fest"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Sundays on State",
+    "tier": 60,
+    "aliases": [
+     "sunday on state",
+     "state street sundays",
+     "sundays on state street",
+     "state street block party"
+    ],
+    "src": [
+     11,
+     12
+    ]
+   },
+   {
+    "a": "Dancing in the Streets",
+    "tier": 100,
+    "aliases": [
+     "dancing in the street",
+     "west town brewing festival",
+     "dancing in the streets fest"
+    ],
+    "src": [
+     14,
+     15
+    ]
+   },
+   {
+    "a": "Clark After Dark",
+    "tier": 100,
+    "aliases": [
+     "clark street after dark",
+     "clark street fest",
+     "river north after dark"
+    ],
+    "src": [
+     14,
+     15
+    ]
+   },
+   {
+    "a": "Thirsty Ears Festival",
+    "tier": 100,
+    "aliases": [
+     "thirsty ears",
+     "thirsty ears fest",
+     "classical street fest",
+     "classical music street festival"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "90s Throwback Festival",
+    "tier": 100,
+    "aliases": [
+     "90s fest",
+     "throwback festival",
+     "throwback fest",
+     "90s festival",
+     "throwback music festival",
+     "nineties fest",
+     "90s throwback fest"
+    ],
+    "src": [
+     10,
+     16
+    ]
+   },
+   {
+    "a": "Porchfest",
+    "tier": 85,
+    "aliases": [
+     "porch fest",
+     "lakeview porchfest",
+     "porch concert festival",
+     "porch festival",
+     "porchfestival"
+    ],
+    "note": "Bands play on front porches while you stroll by.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "BenFest",
+    "tier": 100,
+    "aliases": [
+     "ben fest",
+     "benfest st benedict",
+     "st benedict fest",
+     "st bens fest",
+     "benfestival"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Chi Soul Fest",
+    "tier": 100,
+    "aliases": [
+     "soul fest",
+     "chi soul",
+     "soulfest",
+     "navy pier soul fest",
+     "chi soul festival"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Windy City Ribfest",
+    "tier": 100,
+    "aliases": [
+     "uptown ribfest",
+     "windy city rib fest",
+     "uptown rib fest",
+     "windy city ribfestival"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Burgers Brews and Blues Festival",
+    "tier": 100,
+    "aliases": [
+     "burgers and blues",
+     "burgers brews and blues",
+     "blues and burgers",
+     "burgers brews and blues fest"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Horner Brew Fest",
+    "tier": 100,
+    "aliases": [
+     "horner park beer fest",
+     "horner park brew fest",
+     "horner fest",
+     "horner park fest",
+     "horner brew festival"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "South Loop Beer and Cider Fest",
+    "tier": 100,
+    "aliases": [
+     "south loop beer fest",
+     "south loop cider fest",
+     "beer and cider fest",
+     "south loop fest",
+     "south loop beer and cider festival"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Faces of Fitness",
+    "tier": 100,
+    "aliases": [
+     "fitness festival",
+     "fitness fest",
+     "faces of fitness chicago"
+    ],
+    "note": "Bills itself as the Lollapalooza of Fitness.",
+    "src": [
+     3,
+     14
+    ]
+   },
+   {
+    "a": "Chicago Drum Festival",
+    "tier": 100,
+    "aliases": [
+     "drum fest",
+     "drum festival",
+     "drums festival",
+     "taiko festival",
+     "chicago drum fest"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Navy Pier Fireworks",
+    "tier": 60,
+    "aliases": [
+     "fireworks",
+     "summer fireworks",
+     "navy pier summer fireworks",
+     "fireworks at navy pier",
+     "4th of july fireworks",
+     "july 4th fireworks"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "New Year's Eve Fireworks",
+    "tier": 60,
+    "aliases": [
+     "nye fireworks",
+     "new years fireworks",
+     "new years eve",
+     "nye",
+     "new years",
+     "new years eve at navy pier"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Winter WonderFest",
+    "tier": 60,
+    "aliases": [
+     "winterfest",
+     "winter wonderfest navy pier",
+     "winter wonderland",
+     "navy pier winter fest",
+     "light up the lake",
+     "navy pier winter wonderfest",
+     "winter wonderfestival"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Winterland at Gallagher Way",
+    "tier": 85,
+    "aliases": [
+     "winterland",
+     "gallagher way",
+     "wrigley winterland",
+     "gallagher way winterland",
+     "wrigleyville winterland",
+     "wrigley christmas"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Chicago Christmas Tree Lighting",
+    "tier": 60,
+    "aliases": [
+     "christmas tree lighting",
+     "tree lighting",
+     "tree lighting ceremony",
+     "millennium park tree lighting",
+     "city tree lighting",
+     "city christmas tree lighting",
+     "xmas tree lighting"
+    ],
+    "note": "The 2026 tree was the city's 113th.",
+    "src": [
+     0,
+     6,
+     28
+    ]
+   },
+   {
+    "a": "CTA Holiday Train",
+    "tier": 60,
+    "aliases": [
+     "holiday train",
+     "christmas train",
+     "santa train",
+     "cta christmas train",
+     "cta santa train"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Lightscape",
+    "tier": 85,
+    "aliases": [
+     "botanic garden lights",
+     "chicago botanic garden lights",
+     "light scape",
+     "botanic gardens christmas lights"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Night of 1,000 Jack o' Lanterns",
+    "tier": 85,
+    "aliases": [
+     "night of 1000 jack o lanterns",
+     "1000 jack o lanterns",
+     "night of 1000 pumpkins",
+     "botanic garden pumpkins",
+     "night of a thousand jack o lanterns"
+    ],
+    "src": [
+     2,
+     27
+    ]
+   },
+   {
+    "a": "St. Lucia Festival of Lights",
+    "tier": 100,
+    "aliases": [
+     "st lucia",
+     "santa lucia",
+     "st lucia day",
+     "saint lucia festival",
+     "santa lucia festival",
+     "st lucia procession",
+     "st lucia fest of lights"
+    ],
+    "note": "A candlelit evening procession through Andersonville.",
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "La Villita Navideña",
+    "tier": 100,
+    "aliases": [
+     "villita navidena",
+     "little village christmas",
+     "navidena",
+     "little village navidad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Way of the Cross",
+    "tier": 100,
+    "aliases": [
+     "way of the cross downtown chicago",
+     "stations of the cross",
+     "via crucis",
+     "good friday procession"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Eve of the Eve",
+    "tier": 100,
+    "aliases": [
+     "eve of eve",
+     "union station new years party"
+    ],
+    "note": "A Union Station party held the night before New Year's Eve.",
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "World of Chocolate",
+    "tier": 100,
+    "aliases": [
+     "chocolate festival",
+     "chocolate fest",
+     "aids foundation world of chocolate",
+     "chocolate"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Chicago SummerDance",
+    "tier": 85,
+    "aliases": [
+     "summerdance",
+     "summer dance",
+     "dancing in grant park",
+     "summer dance chicago"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Chicago Dance Month",
+    "tier": 100,
+    "aliases": [
+     "dance month",
+     "dance festival",
+     "dance fest"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Chicago Theatre Week",
+    "tier": 85,
+    "aliases": [
+     "theater week",
+     "theatre week",
+     "chicago theater week"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Chicago Cabaret Week",
+    "tier": 100,
+    "aliases": [
+     "cabaret week",
+     "cabaret fest",
+     "cabaret"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Chicago Fashion Week",
+    "tier": 85,
+    "aliases": [
+     "fashion week",
+     "chi fashion week"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Millennium Park Summer Film Series",
+    "tier": 85,
+    "aliases": [
+     "movies in the park",
+     "millennium park movies",
+     "movies in millennium park",
+     "summer film series",
+     "millennium park films",
+     "summer movies"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Millennium Park Summer Music Series",
+    "tier": 85,
+    "aliases": [
+     "millennium park concerts",
+     "summer music series",
+     "millennium park music series",
+     "pritzker pavilion concerts"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Jazzin' at the Shedd",
+    "tier": 85,
+    "aliases": [
+     "jazz at the shedd",
+     "jazzin at shedd",
+     "shedd jazz",
+     "shedd aquarium jazz"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Tuesdays on the Terrace",
+    "tier": 100,
+    "aliases": [
+     "mca tuesdays",
+     "mca jazz",
+     "tuesday on the terrace",
+     "terrace tuesdays"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "Chicago Latino Film Festival",
+    "tier": 85,
+    "aliases": [
+     "latino film festival",
+     "latino film fest",
+     "latin film festival",
+     "latinx film festival",
+     "chicago latino film fest"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chicago Underground Film Festival",
+    "tier": 85,
+    "aliases": [
+     "underground film fest",
+     "underground film festival",
+     "cuff",
+     "chicago underground film fest"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Reeling Film Festival",
+    "tier": 85,
+    "aliases": [
+     "reeling",
+     "lgbt film festival",
+     "gay film festival",
+     "queer film festival",
+     "lgbtq film festival",
+     "reeling lgbtq film festival",
+     "reeling film fest"
+    ],
+    "note": "The second oldest LGBTQ film festival in the country.",
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Black Harvest Film Festival",
+    "tier": 85,
+    "aliases": [
+     "black harvest",
+     "black film festival",
+     "black film fest",
+     "black harvest film fest"
+    ],
+    "src": [
+     2,
+     16
+    ]
+   },
+   {
+    "a": "Music Box of Horrors",
+    "tier": 85,
+    "aliases": [
+     "music box horror",
+     "horror movie marathon",
+     "music box horrors",
+     "horror film festival",
+     "horror fest"
+    ],
+    "note": "Twenty four straight hours of horror movies.",
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Doc10 Film Festival",
+    "tier": 100,
+    "aliases": [
+     "doc10",
+     "doc 10",
+     "documentary film festival",
+     "documentary festival",
+     "docfest",
+     "doc fest",
+     "doc10 film fest"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chicago International Children's Film Festival",
+    "tier": 100,
+    "aliases": [
+     "childrens film festival",
+     "kids film festival",
+     "cicff",
+     "childrens film fest",
+     "kids film fest",
+     "international childrens film festival",
+     "international childrens film fest",
+     "chicago international childrens film fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Palestine Film Festival",
+    "tier": 100,
+    "aliases": [
+     "palestine film festival",
+     "palestinian film festival",
+     "palestine film fest",
+     "palestinian film fest",
+     "chicago palestine film fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Polish Film Festival in America",
+    "tier": 100,
+    "aliases": [
+     "polish film festival",
+     "polish film fest",
+     "polish movie festival",
+     "polish film fest in america"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Irish Film Festival",
+    "tier": 100,
+    "aliases": [
+     "irish film festival",
+     "irish film fest",
+     "irish movie festival",
+     "chicago irish film fest"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chicago Feminist Film Festival",
+    "tier": 100,
+    "aliases": [
+     "feminist film festival",
+     "feminist film fest",
+     "womens film festival",
+     "chicago feminist film fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago International REEL Shorts Festival",
+    "tier": 100,
+    "aliases": [
+     "reel shorts",
+     "short film festival",
+     "shorts festival",
+     "short film fest",
+     "reel shorts festival",
+     "international reel shorts festival",
+     "international reel shorts fest",
+     "chicago international reel shorts fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Juggernaut Film Festival",
+    "tier": 100,
+    "aliases": [
+     "juggernaut",
+     "sci fi film festival",
+     "scifi film festival",
+     "juggernaut sci fi and fantasy film festival",
+     "juggernaut film fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Midwest Independent Film Festival",
+    "tier": 100,
+    "aliases": [
+     "midwest film festival",
+     "indie film festival",
+     "midwest indie film fest",
+     "independent film festival",
+     "midwest independent film fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Outdoor Film Festival",
+    "tier": 100,
+    "aliases": [
+     "outdoor film festival",
+     "outdoor movies",
+     "grant park movies",
+     "movies in grant park",
+     "outdoor film fest",
+     "chicago outdoor film fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "CIMMfest",
+    "tier": 100,
+    "aliases": [
+     "cimm fest",
+     "chicago international movies and music festival",
+     "movies and music festival",
+     "cimm",
+     "cimmfestival"
+    ],
+    "note": "Films by day, live music by night.",
+    "src": [
+     41
+    ]
+   },
+   {
+    "a": "Cinepocalypse",
+    "tier": 100,
+    "aliases": [
+     "cinepocalypse film festival",
+     "cinepocalypse fest",
+     "cinapocalypse"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Chicago International Latino Theater Festival",
+    "tier": 100,
+    "aliases": [
+     "destinos",
+     "latino theater festival",
+     "destinos festival",
+     "latino theatre festival",
+     "latino theater fest",
+     "international latino theater festival",
+     "international latino theater fest",
+     "chicago international latino theater fest"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Chicago Improv Festival",
+    "tier": 85,
+    "aliases": [
+     "improv fest",
+     "improv festival",
+     "improv",
+     "chicago improv fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Sketch Fest",
+    "tier": 85,
+    "aliases": [
+     "sketchfest",
+     "sketch fest",
+     "sketch comedy festival",
+     "chicago sketch comedy festival",
+     "sketch",
+     "sketch festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Fringe Festival",
+    "tier": 85,
+    "aliases": [
+     "fringe",
+     "fringe fest",
+     "fringe festival",
+     "theater fringe festival",
+     "chicago fringe fest"
+    ],
+    "src": [
+     4,
+     16
+    ]
+   },
+   {
+    "a": "Chicago Women's Funny Festival",
+    "tier": 100,
+    "aliases": [
+     "womens funny festival",
+     "womens comedy festival",
+     "funny women festival",
+     "womens funny fest",
+     "chicago womens funny fest"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "312 Comedy Festival",
+    "tier": 100,
+    "aliases": [
+     "comedy festival",
+     "comedy fest",
+     "312 comedy fest",
+     "stand up festival",
+     "312 comedy",
+     "chicago comedy festival"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pivot Arts Festival",
+    "tier": 100,
+    "aliases": [
+     "pivot arts",
+     "pivot",
+     "pivot festival",
+     "pivot arts fest"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Physical Festival Chicago",
+    "tier": 100,
+    "aliases": [
+     "physical festival",
+     "physical theater festival",
+     "physical theatre festival",
+     "physical fest",
+     "physical fest chicago"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Rhythm World",
+    "tier": 100,
+    "aliases": [
+     "tap dance festival",
+     "tap festival",
+     "human rhythm project",
+     "rhythmworld",
+     "tap fest"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Windy City Burlesque Festival",
+    "tier": 100,
+    "aliases": [
+     "burlesque festival",
+     "burlesque fest",
+     "burlesque",
+     "windy city burlesque",
+     "windy city burlesque fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Flamenco Festival",
+    "tier": 100,
+    "aliases": [
+     "flamenco fest",
+     "flamenco festival",
+     "flamenco",
+     "american spanish dance festival",
+     "american spanish dance and music festival",
+     "spanish dance festival",
+     "chicago flamenco fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Opera Festival of Chicago",
+    "tier": 100,
+    "aliases": [
+     "opera fest",
+     "opera festival",
+     "chicago opera festival",
+     "italian opera festival",
+     "opera festival of",
+     "opera fest of chicago"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Latino Music Festival",
+    "tier": 100,
+    "aliases": [
+     "latino music fest",
+     "latin music festival",
+     "latin music fest",
+     "chicago latino music festival",
+     "latino fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Drag Festival",
+    "tier": 100,
+    "aliases": [
+     "drag festival",
+     "chicago is a drag",
+     "drag fest",
+     "chicago is a drag festival",
+     "drag show festival",
+     "chicago drag fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Maritime Festival",
+    "tier": 100,
+    "aliases": [
+     "maritime festival",
+     "maritime fest",
+     "boat festival",
+     "sea shanty festival",
+     "chicago maritime fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Fest for Beatles Fans",
+    "tier": 100,
+    "aliases": [
+     "beatles fest",
+     "beatlefest",
+     "beatles festival",
+     "beatles convention",
+     "beatles fans"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Midwest Clinic",
+    "tier": 100,
+    "aliases": [
+     "band clinic",
+     "midwest band clinic",
+     "midwest band and orchestra clinic",
+     "band director convention"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Windycon",
+    "tier": 100,
+    "aliases": [
+     "windy con",
+     "windicon",
+     "sci fi convention",
+     "scifi convention",
+     "science fiction convention"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Capricon",
+    "tier": 100,
+    "aliases": [
+     "capri con",
+     "capricorn con",
+     "capricorn convention"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Fan Expo Chicago",
+    "tier": 85,
+    "aliases": [
+     "wizard world",
+     "wizard world chicago",
+     "fan expo",
+     "wizard world comic con",
+     "wizard world comic con chicago",
+     "rosemont comic con"
+    ],
+    "src": [
+     4,
+     16
+    ]
+   },
+   {
+    "a": "Chicago Flower and Garden Show",
+    "tier": 85,
+    "aliases": [
+     "flower show",
+     "garden show",
+     "flower and garden show",
+     "chicago flower show",
+     "navy pier flower show",
+     "winter flower show",
+     "spring flower show"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Kids and Kites Festival",
+    "tier": 85,
+    "aliases": [
+     "kite fest",
+     "kite festival",
+     "kids and kites",
+     "kites",
+     "kids and kites fest",
+     "kids and kites festival",
+     "chicago kids and kites fest"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Chicago Science Festival",
+    "tier": 100,
+    "aliases": [
+     "science fest",
+     "science festival",
+     "chicago science fest",
+     "stem festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Triennial Pier Walk",
+    "tier": 100,
+    "aliases": [
+     "pier walk",
+     "pierwalk",
+     "navy pier sculpture walk",
+     "sculpture walk",
+     "triennial pier walk"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Around the Coyote",
+    "tier": 100,
+    "aliases": [
+     "coyote",
+     "around the coyote festival",
+     "around coyote",
+     "wicker park coyote arts festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Version Fest",
+    "tier": 100,
+    "aliases": [
+     "version",
+     "versionfest",
+     "version festival",
+     "bridgeport arts festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Viva Chicago",
+    "tier": 100,
+    "aliases": [
+     "viva chicago latin music festival",
+     "viva fest",
+     "viva chicago festival",
+     "viva"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "ChicagoFest",
+    "tier": 85,
+    "aliases": [
+     "chicago fest",
+     "chicago festival",
+     "chicagofest navy pier",
+     "chicagofestival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Looptopia",
+    "tier": 100,
+    "aliases": [
+     "loop topia",
+     "loop all night festival",
+     "looptopia festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Intonation Music Festival",
+    "tier": 100,
+    "aliases": [
+     "intonation",
+     "intonation fest",
+     "intonation festival",
+     "intonation music fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Railroad Fair",
+    "tier": 100,
+    "aliases": [
+     "railroad fair",
+     "train fair",
+     "rail fair",
+     "railroad fair 1948"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Country Fest",
+    "tier": 100,
+    "aliases": [
+     "country fest",
+     "country festival",
+     "countryfest",
+     "country music fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Alehorn of Power",
+    "tier": 100,
+    "aliases": [
+     "alehorn",
+     "metal festival",
+     "alehorn metal fest",
+     "heavy metal fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Midwest Wonderland",
+    "tier": 100,
+    "aliases": [
+     "midwest wonderland music festival",
+     "midwest wonderland fest",
+     "midwest wonderland festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Chicago Reggae Festival",
+    "tier": 100,
+    "aliases": [
+     "reggae fest",
+     "reggae festival",
+     "reggae",
+     "chicago reggae fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Million Tongues Festival",
+    "tier": 100,
+    "aliases": [
+     "million tongues",
+     "million tongues fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Green Apple Festival",
+    "tier": 100,
+    "aliases": [
+     "green apple",
+     "green apple music and arts festival",
+     "green apple fest",
+     "earth day festival"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Paragon Festival",
+    "tier": 100,
+    "aliases": [
+     "paragon",
+     "sci fi theater festival",
+     "paragon theater festival",
+     "paragon fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Asian Animation Film Festival",
+    "tier": 100,
+    "aliases": [
+     "asian animation",
+     "anime film festival",
+     "asian animation fest",
+     "asian animation film fest"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "MDW Fair",
+    "tier": 100,
+    "aliases": [
+     "mdw",
+     "midway fair",
+     "mdw art fair"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Crosstown Classic",
+    "tier": 85,
+    "aliases": [
+     "crosstown",
+     "cubs sox",
+     "cubs vs sox",
+     "cubs white sox",
+     "crosstown series",
+     "cubs sox game"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "The Orchid Show",
+    "tier": 100,
+    "aliases": [
+     "orchids",
+     "botanic garden orchid show",
+     "orchid festival"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Illumination",
+    "tier": 100,
+    "aliases": [
+     "illumination tree lights",
+     "morton arboretum lights",
+     "arboretum lights",
+     "morton arboretum illumination"
+    ],
+    "src": [
+     0,
+     28
+    ]
+   },
+   {
+    "a": "Cider Summit Chicago",
+    "tier": 100,
+    "aliases": [
+     "cider summit",
+     "hard cider festival",
+     "cider tasting"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Historic Pullman House Tour",
+    "tier": 100,
+    "aliases": [
+     "pullman house tour",
+     "pullman tour",
+     "house tour",
+     "pullman candlelight house tours",
+     "pullman house walk"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Chicago Exhibition Week",
+    "tier": 100,
+    "aliases": [
+     "exhibition week",
+     "gallery week",
+     "art week",
+     "exhibition weekend"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chicago Live",
+    "tier": 100,
+    "aliases": [
+     "chicago live navy pier",
+     "navy pier performing arts festival",
+     "chicago live festival",
+     "live"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "James Beard Awards",
+    "tier": 85,
+    "aliases": [
+     "james beard",
+     "james beard foundation awards",
+     "beard awards"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Polar Adventure Days",
+    "tier": 100,
+    "aliases": [
+     "polar adventure",
+     "polar adventure day",
+     "northerly island winter festival",
+     "husky day"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Glow Wild",
+    "tier": 100,
+    "aliases": [
+     "glow wild brookfield zoo",
+     "brookfield zoo lanterns",
+     "lantern festival",
+     "zoo lantern festival"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "AIDS Run and Walk Chicago",
+    "tier": 100,
+    "aliases": [
+     "aids walk",
+     "aids run",
+     "aids run and walk",
+     "aids foundation run"
+    ],
+    "src": [
+     22,
+     23
+    ]
+   },
+   {
+    "a": "Race for the Cure",
+    "tier": 85,
+    "aliases": [
+     "susan g komen",
+     "komen race",
+     "breast cancer walk",
+     "mothers day race",
+     "komen race for the cure",
+     "mothers day 5k"
+    ],
+    "src": [
+     22,
+     23
+    ]
+   },
+   {
+    "a": "Soldier Field 10 Mile",
+    "tier": 85,
+    "aliases": [
+     "soldier field 10",
+     "soldier field run",
+     "soldier field ten mile",
+     "soldier field race"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Race to Wrigley",
+    "tier": 85,
+    "aliases": [
+     "wrigley run",
+     "wrigley 5k",
+     "cubs race",
+     "race to wrigley 5k"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Rock 'n' Roll Half Marathon",
+    "tier": 85,
+    "aliases": [
+     "rock n roll half",
+     "half marathon",
+     "rock and roll half marathon",
+     "chicago half marathon",
+     "rock n roll marathon"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Cupid's Undie Run",
+    "tier": 100,
+    "aliases": [
+     "undie run",
+     "underwear run",
+     "cupids undie",
+     "cupid run"
+    ],
+    "note": "A mile or so through Wrigleyville in your underwear, in February.",
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Hustle Up the Hancock",
+    "tier": 100,
+    "aliases": [
+     "hustle the hancock",
+     "hancock stair climb",
+     "hustle up hancock",
+     "stair climb"
+    ],
+    "note": "More than 4,000 people race up the stairs.",
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Ditka Dash",
+    "tier": 100,
+    "aliases": [
+     "ditka run",
+     "ditka 5k",
+     "mike ditka run"
+    ],
+    "note": "A 5K for people who still miss the last Super Bowl.",
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Ugly Sweater Run",
+    "tier": 100,
+    "aliases": [
+     "ugly sweater 5k",
+     "christmas sweater run",
+     "ugly christmas sweater run"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Run for the Zoo",
+    "tier": 100,
+    "aliases": [
+     "zoo run",
+     "zoo 5k",
+     "lincoln park zoo run",
+     "united run for the zoo"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Proud to Run",
+    "tier": 100,
+    "aliases": [
+     "pride run",
+     "pride 5k",
+     "proud run"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "PAWS Chicago 5K",
+    "tier": 100,
+    "aliases": [
+     "paws run",
+     "paws 5k",
+     "dog run",
+     "run for their lives",
+     "paws walk"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Anime Central",
+    "tier": 60,
+    "aliases": [
+     "acen",
+     "anime convention",
+     "anime con",
+     "animecon",
+     "anime expo",
+     "chicago anime convention",
+     "anime festival"
+    ],
+    "note": "In Rosemont. The largest anime convention in the Midwest.",
+    "src": [
+     42
+    ]
+   },
+   {
+    "a": "Santa Speedo Run",
+    "tier": 85,
+    "aliases": [
+     "speedo run",
+     "santa run speedo",
+     "chicago santa speedo run",
+     "boystown speedo run"
+    ],
+    "src": [
+     43
+    ]
+   },
+   {
+    "a": "Santa Hustle",
+    "tier": 100,
+    "aliases": [
+     "santa hustle 5k",
+     "santa run",
+     "santa 5k",
+     "santa hustle chicago"
+    ],
+    "src": [
+     44
+    ]
+   },
+   {
+    "a": "CineYouth Festival",
+    "tier": 100,
+    "aliases": [
+     "cineyouth",
+     "cine youth",
+     "youth film festival",
+     "student film festival",
+     "cineyouth fest"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-portillos-menu",
+  "category": "wildcard",
+  "prompt": "Name something on the Portillo's menu.",
+  "hint": "Past or present. Food, sweets, sauces, toppings, drinks.",
+  "rule": "Accept any food, topping, sauce, dessert or drink that Portillo's or its Barnelli's counter sells or has sold at any location, including limited time, breakfast and secret menu items. Plain words for a listed item count (burger, soup, pop). Sizes and piece counts are one answer. Close flavors of soda, smoothie, wrap and malt are grouped. Reject food no source shows there, such as pizza, wings, tacos, corn dogs or mac and cheese.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://menupages.com/portillos-hot-dogs/100-w-ontario-chicago",
+    "title": "Portillo's menu, 100 W Ontario St, MenuPages"
+   },
+   {
+    "url": "https://fastfoodnutrition.org/portillos",
+    "title": "Portillo's nutrition list, FastFoodNutrition.org, 2022"
+   },
+   {
+    "url": "https://fastfoodnutrition.org/portillos/discontinued",
+    "title": "Portillo's discontinued items, FastFoodNutrition.org"
+   },
+   {
+    "url": "https://mobile.fatsecret.com/calories-nutrition/portillos",
+    "title": "Portillo's products, fatsecret"
+   },
+   {
+    "url": "https://abc7chicago.com/post/portillos-breakfast-menu-added-locations-chicago-summit-skokie-glendale-heights-harwood-south-loop-niles/16772810/",
+    "title": "Portillo's adds breakfast menu to more locations, ABC7 Chicago, 2025"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/portillos-secret-menu-perks-members",
+    "title": "Portillo's launches new secret menu, CBS Chicago, 2025"
+   },
+   {
+    "url": "https://finviz.com/news/428422/the-most-wonderful-shake-of-the-year-returns-as-portillos-unwraps-its-season-of-surprises",
+    "title": "Candy Cane Shake returns, Portillo's press release, December 2026"
+   },
+   {
+    "url": "https://finviz.com/news/381833/portillos-and-dr-pepper-shake-things-up-launching-limited-time-shake-and-cake-shake",
+    "title": "Dr Pepper Shake and Cake Shake, Portillo's press release, August 2026"
+   },
+   {
+    "url": "https://finviz.com/news/349848/portillos-turns-up-the-heat-this-may-with-new-hot-saucy-italian-beef-sandwich",
+    "title": "Hot and Saucy Italian Beef, Portillo's press release, May 2026"
+   },
+   {
+    "url": "https://finviz.com/news/364661/portillos-and-vienna-beef-celebrate-americas-250th-anniversary-with-the-debut-of-a-new-hot-dog-that-turns-up-the-heat-on-an-american-classic",
+    "title": "Char'diniera Dog, Portillo's press release, June 2026"
+   },
+   {
+    "url": "https://sporked.com/article/portillos-new-dipping-sauces-news/",
+    "title": "Portillo's Is Launching 5 New Sauces, Sporked, 2026"
+   },
+   {
+    "url": "https://sporked.com/article/portillos-just-put-oreos-in-its-famous-cake-shake/",
+    "title": "Portillo's Just Put Oreos In Its Famous Cake Shake, Sporked, 2026"
+   },
+   {
+    "url": "https://sporked.com/article/portillos-birthday-cake-shake-review/",
+    "title": "Portillo's Birthday Cake Shake review, Sporked, 2026"
+   },
+   {
+    "url": "https://nbcchicago.com/news/local/portillos-new-fall-menu-items-caramel-spice-cake-shake/3533773/",
+    "title": "Portillo's fall menu items, NBC Chicago, 2024"
+   },
+   {
+    "url": "https://nbcchicago.com/news/local/portillos-brings-back-fan-favorite-item-to-menus-this-fall/3222174",
+    "title": "Portillo's brings back fan favorite, NBC Chicago"
+   },
+   {
+    "url": "https://www.fox6now.com/news/portillos-brings-back-pumpkin-pie-shakes",
+    "title": "Portillo's brings back Pumpkin Pie Shakes, FOX6, 2016"
+   },
+   {
+    "url": "https://www.cbs58.com/news/portillos-unveils-new-fall-items",
+    "title": "Portillo's unveils new fall items, CBS 58, 2017"
+   },
+   {
+    "url": "https://www.nbcchicago.com/news/local/portillos-adds-new-sauce-for-diners-seeking-a-bit-of-heat-with-their-meals/3598245/",
+    "title": "Portillo's adds new sauce, NBC Chicago, 2024"
+   },
+   {
+    "url": "https://patch.com/illinois/chicago/portillos-lemon-cake-returns-thanks-one-mans-weakness-sweetness",
+    "title": "Portillo's Lemon Cake Returns, Patch, 2017"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/7936013/portillos-allen",
+    "title": "Portillo's Allen, Wanderlog"
+   },
+   {
+    "url": "https://abc7chicago.com/post/portillos-ends-breakfast-menu-pilot-program-chicago-area-locations/17799761/",
+    "title": "Portillo's ends breakfast pilot, ABC7 Chicago, 2025"
+   },
+   {
+    "url": "https://abc7chicago.com/post/portillos-restaurant-chain-launching-new-sauce-honor-chicago-bears-dj-moore-meal-italian-beef-cheese-fries/18312587/",
+    "title": "Portillo's DJ Moore Meal, ABC7 Chicago, 2025"
+   },
+   {
+    "url": "https://www.foodrepublic.com/1985324/chicago-fast-casual-restaurant-invented-cake-shakes-portillos",
+    "title": "The Reason We Have Cake Shakes, Food Republic"
+   },
+   {
+    "url": "https://www.fox32chicago.com/news/portillos-breakfast-menu-chicago",
+    "title": "Portillo's breakfast menu, FOX 32 Chicago, 2025"
+   },
+   {
+    "url": "https://nbcchicago.com/news/local/portillo-chicago-suburbs-new-locations-new-menu-items-burger-drive-thru/3133977",
+    "title": "New menu items at Portillo's, NBC Chicago, 2023"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Italian beef",
+    "tier": 10,
+    "aliases": [
+     "beef",
+     "italian beef sandwich",
+     "beef sandwich",
+     "big beef",
+     "big beef sandwich",
+     "big italian beef",
+     "italian beef dipped",
+     "dipped beef",
+     "dipped italian beef",
+     "beef dipped",
+     "italian beef with hot peppers",
+     "italian beef with giardiniera",
+     "beef with peppers",
+     "hot beef",
+     "beef sando",
+     "itallian beef",
+     "french dip",
+     "cheesy beef",
+     "beef with cheese",
+     "italian beef with cheese",
+     "wet beef",
+     "side of beef",
+     "portillos beef",
+     "famous meal 1"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The menu says the beef is slow roasted for four hours."
+   },
+   {
+    "a": "Hot dog",
+    "tier": 10,
+    "aliases": [
+     "hotdog",
+     "hot dogs",
+     "chicago dog",
+     "chicago hot dog",
+     "chicago style hot dog",
+     "chicago style dog",
+     "hot dog with everything",
+     "dog",
+     "plain hot dog",
+     "vienna beef hot dog",
+     "regular hot dog",
+     "weiner",
+     "wiener",
+     "glizzy",
+     "two hot dogs",
+     "famous meal 2"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chocolate cake",
+    "tier": 10,
+    "aliases": [
+     "cake",
+     "choc cake",
+     "chocolate cake slice",
+     "slice of chocolate cake",
+     "slice of cake",
+     "whole chocolate cake",
+     "choco cake",
+     "portillos cake",
+     "famous chocolate cake"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Each cake is iced with two pounds of chocolate frosting."
+   },
+   {
+    "a": "Chocolate cake shake",
+    "tier": 10,
+    "aliases": [
+     "cake shake",
+     "cakeshake",
+     "cake milkshake",
+     "chocolate cake milkshake",
+     "chocolate cakeshake",
+     "cake shakes",
+     "choc cake shake"
+    ],
+    "src": [
+     0,
+     1,
+     22
+    ],
+    "note": "A manager invented it to use up leftover slices of cake."
+   },
+   {
+    "a": "French fries",
+    "tier": 30,
+    "aliases": [
+     "fries",
+     "fry",
+     "crinkle fries",
+     "crinkle cut fries",
+     "french fry",
+     "large fry",
+     "small fry",
+     "large fries",
+     "frys",
+     "jumbo fries"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cheese fries",
+    "tier": 30,
+    "aliases": [
+     "cheesy fries",
+     "cheese fry",
+     "fries with cheese",
+     "fries with cheese sauce",
+     "fries and cheese",
+     "cheddar fries"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Onion rings",
+    "tier": 30,
+    "aliases": [
+     "onion ring",
+     "rings",
+     "o rings",
+     "oinion rings",
+     "jumbo onion rings"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Milkshake",
+    "tier": 30,
+    "aliases": [
+     "shake",
+     "shakes",
+     "milk shake",
+     "milkshakes",
+     "ice cream shake"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cheeseburger",
+    "tier": 30,
+    "aliases": [
+     "cheese burger",
+     "double cheeseburger",
+     "single cheeseburger",
+     "burger with cheese",
+     "cheeseburgers",
+     "famous meal 3"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hamburger",
+    "tier": 30,
+    "aliases": [
+     "burger",
+     "burgers",
+     "double burger",
+     "double hamburger",
+     "char broiled burger",
+     "charbroiled burger",
+     "char grilled burger",
+     "plain burger"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Each patty weighs a third of a pound before cooking."
+   },
+   {
+    "a": "Chopped salad",
+    "tier": 30,
+    "aliases": [
+     "chop salad",
+     "famous chopped salad",
+     "chopped",
+     "portillos chopped salad",
+     "choped salad",
+     "chopped chicken salad",
+     "famous meal 5"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It has ditalini pasta and bacon in it."
+   },
+   {
+    "a": "Chili cheese dog",
+    "tier": 30,
+    "aliases": [
+     "chilli cheese dog",
+     "chili dog",
+     "chilli dog",
+     "jumbo chili cheese dog",
+     "chili cheese hot dog",
+     "cheese dog"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Beef and sausage combo",
+    "tier": 30,
+    "aliases": [
+     "combo",
+     "combo sandwich",
+     "italian beef and sausage",
+     "italian beef and sausage combo",
+     "beef and sausage",
+     "combo beef and sausage",
+     "italian combo",
+     "beef sausage combo",
+     "beef combo",
+     "big combo",
+     "combo beef"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "One whole sausage with a layer of Italian beef on top."
+   },
+   {
+    "a": "Italian sausage",
+    "tier": 30,
+    "aliases": [
+     "sausage",
+     "italian sausage sandwich",
+     "sausage sandwich",
+     "char grilled italian sausage",
+     "chargrilled sausage",
+     "sausage and peppers"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chicken tenders",
+    "tier": 30,
+    "aliases": [
+     "tenders",
+     "chicken fingers",
+     "chicken strips",
+     "tendies",
+     "chicken tender",
+     "strips",
+     "chicken nuggets",
+     "nuggets",
+     "chicken tendies"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Crispy chicken sandwich",
+    "tier": 30,
+    "aliases": [
+     "chicken sandwich",
+     "breaded chicken sandwich",
+     "fried chicken sandwich",
+     "crispy chicken",
+     "breaded chicken",
+     "chicken sando",
+     "chicken"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maxwell Street Polish",
+    "tier": 60,
+    "aliases": [
+     "maxwell street",
+     "maxwell st polish",
+     "maxwell street polish sausage",
+     "maxwell polish",
+     "maxwell st",
+     "maxwell",
+     "maxwell street dog"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It comes with yellow mustard and grilled onions."
+   },
+   {
+    "a": "Polish sausage",
+    "tier": 60,
+    "aliases": [
+     "polish",
+     "polish dog",
+     "polish sausage sandwich",
+     "char grilled polish",
+     "kielbasa",
+     "polish hot dog"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jumbo hot dog",
+    "tier": 60,
+    "aliases": [
+     "jumbo dog",
+     "jumbo",
+     "big hot dog",
+     "large hot dog",
+     "jumbo hotdog"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Garden Dog",
+    "tier": 60,
+    "aliases": [
+     "plant based hot dog",
+     "veggie dog",
+     "vegan hot dog",
+     "vegetarian hot dog",
+     "plant based garden dog",
+     "veggie hot dog",
+     "vegan dog",
+     "plant based dog"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Field Roast makes it for Portillo's out of plant protein."
+   },
+   {
+    "a": "Char'diniera Dog",
+    "tier": 100,
+    "aliases": [
+     "chardiniera",
+     "char diniera dog",
+     "chardinera dog",
+     "giardiniera dog",
+     "giardiniera hot dog",
+     "chardiniera hot dog",
+     "spicy hot dog"
+    ],
+    "src": [
+     9
+    ],
+    "note": "A 2026 hot dog with giardiniera and provolone inside the dog itself."
+   },
+   {
+    "a": "Hot and Saucy Italian Beef",
+    "tier": 100,
+    "aliases": [
+     "hot and saucy",
+     "hot and saucy beef",
+     "spicy italian beef",
+     "hot saucy beef",
+     "saucy beef",
+     "saucy italian beef"
+    ],
+    "src": [
+     8
+    ],
+    "note": "It ran for May 2026 with peppers and creamy giardiniera sauce."
+   },
+   {
+    "a": "Beef and cheddar croissant",
+    "tier": 60,
+    "aliases": [
+     "beef croissant",
+     "beef n cheddar",
+     "beef and cheddar",
+     "beef n cheddar croissant",
+     "beef cheddar croissant",
+     "croissant sandwich",
+     "cheddar beef",
+     "italian beef croissant"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Beef bowl",
+    "tier": 60,
+    "aliases": [
+     "classic beef bowl",
+     "italian beef bowl",
+     "bowl",
+     "bowl of beef",
+     "keto bowl",
+     "beef in a bowl",
+     "cup of italian beef",
+     "cup of beef",
+     "naked beef"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chicago Combo Bowl",
+    "tier": 85,
+    "aliases": [
+     "combo bowl",
+     "beef and sausage bowl",
+     "chicago bowl",
+     "sausage bowl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Italiano Bowl",
+    "tier": 100,
+    "aliases": [
+     "italiano",
+     "italian bowl",
+     "meatball bowl",
+     "beef and meatball bowl"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Italian beef and a meatball, in a bowl, under marinara."
+   },
+   {
+    "a": "Gravy bread",
+    "tier": 60,
+    "aliases": [
+     "dipped bread",
+     "bread and gravy",
+     "bread dipped in gravy",
+     "bread in gravy",
+     "gravy dipped bread",
+     "wet bread"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It is toasted French bread dunked in beef gravy. That is the whole item."
+   },
+   {
+    "a": "Meatball sandwich",
+    "tier": 60,
+    "aliases": [
+     "meatball sub",
+     "meatball",
+     "meatballs",
+     "side of meatballs",
+     "one meatball",
+     "meat ball sandwich"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hot giardiniera peppers",
+    "tier": 30,
+    "aliases": [
+     "giardiniera",
+     "hot peppers",
+     "giardinera",
+     "hot giardiniera",
+     "peppers",
+     "jardiniera",
+     "hot pepper",
+     "gardenera",
+     "gardiniera",
+     "spicy peppers"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sweet peppers",
+    "tier": 60,
+    "aliases": [
+     "sweet pepper",
+     "side of sweet peppers",
+     "roasted peppers",
+     "bell peppers",
+     "green peppers"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bacon cheeseburger",
+    "tier": 30,
+    "aliases": [
+     "bacon burger",
+     "bacon hamburger",
+     "double bacon burger",
+     "double bacon cheeseburger",
+     "bacon double cheeseburger",
+     "burger with bacon"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rodeo Burger",
+    "tier": 60,
+    "aliases": [
+     "rodeo",
+     "double rodeo burger",
+     "bbq burger",
+     "onion ring burger",
+     "barbecue burger",
+     "western burger"
+    ],
+    "src": [
+     0,
+     24
+    ],
+    "note": "Portillo's held its taste test in Bacon, Indiana."
+   },
+   {
+    "a": "Triple cheeseburger",
+    "tier": 85,
+    "aliases": [
+     "triple burger",
+     "triple",
+     "triple hamburger",
+     "secret menu burger"
+    ],
+    "src": [
+     5
+    ],
+    "note": "A secret menu item. You had to find it on the ordering kiosk."
+   },
+   {
+    "a": "Spicy chicken sandwich",
+    "tier": 60,
+    "aliases": [
+     "spicy chicken",
+     "hot chicken sandwich",
+     "spicy chicken sando",
+     "famous meal 4"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Grilled chicken sandwich",
+    "tier": 60,
+    "aliases": [
+     "grilled chicken",
+     "char broiled chicken sandwich",
+     "char broiled chicken",
+     "chicken breast",
+     "charbroiled chicken sandwich",
+     "broiled chicken sandwich",
+     "side of grilled chicken",
+     "char grilled chicken sandwich"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chicken croissant",
+    "tier": 85,
+    "aliases": [
+     "breaded chicken croissant",
+     "char broiled chicken croissant",
+     "grilled chicken croissant"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken club",
+    "tier": 85,
+    "aliases": [
+     "chicken club sandwich",
+     "breaded chicken club",
+     "char broiled chicken club",
+     "club sandwich",
+     "club",
+     "grilled chicken club"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Fish sandwich",
+    "tier": 60,
+    "aliases": [
+     "fish",
+     "whitefish sandwich",
+     "breaded whitefish sandwich",
+     "breaded fish sandwich",
+     "fried fish sandwich",
+     "flounder",
+     "flounder sandwich",
+     "filet o fish",
+     "white fish",
+     "fish filet"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Grilled tuna sandwich",
+    "tier": 85,
+    "aliases": [
+     "tuna",
+     "tuna sandwich",
+     "char grilled tuna sandwich",
+     "grilled tuna",
+     "ahi tuna sandwich",
+     "tuna steak",
+     "tuna steak sandwich"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Tuna salad",
+    "tier": 100,
+    "aliases": [
+     "tuna salad sandwich",
+     "tuna salad croissant",
+     "tuna salad bowl",
+     "tuna croissant",
+     "tuna bowl"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Pepper and egg sandwich",
+    "tier": 85,
+    "aliases": [
+     "pepper and egg",
+     "peppers and eggs",
+     "egg and pepper sandwich",
+     "pepper and egg croissant",
+     "pepper egg and cheese",
+     "pepper egg and cheese sandwich",
+     "big pepper and egg"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Portobello sandwich",
+    "tier": 100,
+    "aliases": [
+     "grilled portobello sandwich",
+     "portobello",
+     "portabella",
+     "mushroom sandwich",
+     "portobello mushroom sandwich",
+     "portabella sandwich"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Vegetable croissant",
+    "tier": 100,
+    "aliases": [
+     "veggie croissant",
+     "veggie sandwich",
+     "vegetable sandwich",
+     "vegetarian sandwich"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken parmesan sandwich",
+    "tier": 85,
+    "aliases": [
+     "chicken parm sandwich",
+     "chicken parm sub",
+     "chicken parmesan sub"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Panini",
+    "tier": 85,
+    "aliases": [
+     "paninis",
+     "chicken caprese panini",
+     "turkey florentine panini",
+     "turkey panini",
+     "chicken panini",
+     "caprese panini",
+     "turkey sandwich",
+     "caprese",
+     "turkey"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken focaccia sandwich",
+    "tier": 100,
+    "aliases": [
+     "focaccia sandwich",
+     "chicken focaccia",
+     "focaccia",
+     "foccacia",
+     "focacia"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken portabella ciabatta",
+    "tier": 100,
+    "aliases": [
+     "ciabatta",
+     "ciabatta sandwich",
+     "chicken ciabatta",
+     "chicken mushroom ciabatta"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken wrap",
+    "tier": 85,
+    "aliases": [
+     "wrap",
+     "wraps",
+     "chicken caesar wrap",
+     "buffalo chicken wrap",
+     "chicken cobb wrap",
+     "caesar wrap",
+     "cobb wrap",
+     "buffalo wrap",
+     "buffalo chicken"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken Caesar pita",
+    "tier": 100,
+    "aliases": [
+     "pita",
+     "caesar pita",
+     "cajun chicken caesar pita",
+     "cajun chicken pita",
+     "chicken pita"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Bratwurst",
+    "tier": 85,
+    "aliases": [
+     "brat",
+     "brats",
+     "badger brat",
+     "usingers bratwurst",
+     "brat sandwich",
+     "beer brat",
+     "wisconsin brat"
+    ],
+    "src": [
+     1,
+     16
+    ],
+    "note": "The nutrition list calls the sandwich the Badger Brat."
+   },
+   {
+    "a": "Tamale",
+    "tier": 60,
+    "aliases": [
+     "tamales",
+     "tamle",
+     "hot tamale",
+     "corn roll tamale"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It was on the original 1963 menu, back when the place was The Dog House."
+   },
+   {
+    "a": "Tamale in chili",
+    "tier": 100,
+    "aliases": [
+     "tamale in a bowl of chili",
+     "tamale in bowl of chili",
+     "chili tamale",
+     "tamale with chili",
+     "tamale and chili"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chili",
+    "tier": 60,
+    "aliases": [
+     "cup of chili",
+     "bowl of chili",
+     "chilli",
+     "chili with cheese and onions",
+     "chili soup"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chili cheese fries",
+    "tier": 60,
+    "aliases": [
+     "chili fries",
+     "chilli cheese fries",
+     "chilli fries",
+     "loaded fries",
+     "secret menu fries"
+    ],
+    "src": [
+     1,
+     5
+    ],
+    "note": "In 2025 it was a secret menu item for rewards members."
+   },
+   {
+    "a": "Chicken noodle soup",
+    "tier": 60,
+    "aliases": [
+     "soup",
+     "chicken soup",
+     "noodle soup",
+     "cup of soup",
+     "chicken noodle"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Minestrone",
+    "tier": 85,
+    "aliases": [
+     "minestrone soup",
+     "vegetable soup",
+     "ministrone"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Clam chowder",
+    "tier": 85,
+    "aliases": [
+     "chowder",
+     "new england clam chowder",
+     "clam chowder soup"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Broccoli cheddar soup",
+    "tier": 85,
+    "aliases": [
+     "broccoli cheddar",
+     "broccoli cheese soup",
+     "broccoli soup",
+     "broccoli and cheese soup"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Tomato bisque",
+    "tier": 85,
+    "aliases": [
+     "tomato soup",
+     "bisque",
+     "tomato basil soup"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Corn chowder",
+    "tier": 100,
+    "aliases": [
+     "corn soup",
+     "corn chowder soup"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Stuffed green pepper soup",
+    "tier": 100,
+    "aliases": [
+     "stuffed pepper soup",
+     "green pepper soup"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Beef barley soup",
+    "tier": 100,
+    "aliases": [
+     "beef vegetable with barley soup",
+     "barley soup",
+     "beef soup",
+     "beef and barley soup",
+     "beef vegetable soup"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken and wild rice soup",
+    "tier": 100,
+    "aliases": [
+     "cream of chicken with wild rice soup",
+     "wild rice soup",
+     "cream of chicken",
+     "chicken and rice soup",
+     "cream of chicken soup",
+     "chicken rice soup"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Coleslaw",
+    "tier": 60,
+    "aliases": [
+     "cole slaw",
+     "slaw",
+     "coldslaw",
+     "cold slaw"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Baked potato",
+    "tier": 60,
+    "aliases": [
+     "potato",
+     "potatoes",
+     "loaded potato",
+     "loaded baked potato"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Garlic bread",
+    "tier": 60,
+    "aliases": [
+     "garlic bread with cheese",
+     "cheesy garlic bread",
+     "garlic bread with mozzarella"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "House bread",
+    "tier": 85,
+    "aliases": [
+     "bread",
+     "loaf of bread",
+     "fresh baked bread",
+     "house loaf",
+     "dinner roll",
+     "roll",
+     "french bread",
+     "bun",
+     "poppy seed bun",
+     "hot dog bun",
+     "brioche bun"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Croissant",
+    "tier": 85,
+    "aliases": [
+     "plain croissant",
+     "crossaint",
+     "croissants",
+     "crescent roll"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fruit cup",
+    "tier": 60,
+    "aliases": [
+     "fruit",
+     "fresh fruit",
+     "fresh fruit cup",
+     "fruit salad"
+    ],
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Lemon poppyseed muffin",
+    "tier": 100,
+    "aliases": [
+     "muffin",
+     "lemon muffin",
+     "poppyseed muffin",
+     "poppy seed muffin",
+     "lemon poppy seed muffin",
+     "muffins"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Greek pasta salad",
+    "tier": 85,
+    "aliases": [
+     "pasta salad",
+     "side greek pasta salad",
+     "cold pasta salad"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Garden salad",
+    "tier": 60,
+    "aliases": [
+     "side salad",
+     "salad",
+     "garden side salad",
+     "house salad",
+     "side garden salad",
+     "green salad",
+     "salads"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Caesar salad",
+    "tier": 60,
+    "aliases": [
+     "ceasar salad",
+     "caesar",
+     "chicken caesar salad",
+     "chicken caesar",
+     "chicken ceasar salad",
+     "grilled chicken caesar salad",
+     "classic caesar salad",
+     "hot grilled chicken caesar salad",
+     "barnellis chicken caesar salad"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Greek salad",
+    "tier": 60,
+    "aliases": [
+     "greek chicken salad",
+     "greek salad with chicken",
+     "greek",
+     "greek salad with grilled chicken"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Garbage salad",
+    "tier": 85,
+    "aliases": [
+     "garbage",
+     "the garbage salad",
+     "garbage can salad"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Its dressing was listed as Garbage Vinaigrette."
+   },
+   {
+    "a": "Spicy chicken chopped salad",
+    "tier": 85,
+    "aliases": [
+     "spicy chopped salad",
+     "spicy chicken salad",
+     "spicy salad",
+     "crispy chicken chopped salad"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Tuna Caesar salad",
+    "tier": 100,
+    "aliases": [
+     "hot grilled tuna caesar salad",
+     "grilled tuna caesar",
+     "tuna caesar",
+     "grilled tuna salad"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Apple walnut salad",
+    "tier": 100,
+    "aliases": [
+     "apple walnut harvest salad",
+     "harvest salad",
+     "apple salad",
+     "walnut salad",
+     "apple walnut",
+     "fall salad"
+    ],
+    "src": [
+     1,
+     16
+    ]
+   },
+   {
+    "a": "BBQ chicken salad",
+    "tier": 100,
+    "aliases": [
+     "chipotle bbq salad",
+     "chipotle bbq salad with chicken",
+     "bbq salad",
+     "chipotle salad",
+     "barbecue chicken salad",
+     "southwest salad"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Berry almond salad",
+    "tier": 100,
+    "aliases": [
+     "fresh berry and toasted almond salad",
+     "berry salad",
+     "almond salad",
+     "strawberry salad",
+     "berry and almond salad"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Tuscan chicken and bacon salad",
+    "tier": 100,
+    "aliases": [
+     "tuscan salad",
+     "tuscan chicken salad",
+     "chicken bacon salad",
+     "tuscan chicken"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Meatball salad",
+    "tier": 100,
+    "aliases": [
+     "meat ball salad",
+     "salad with meatballs"
+    ],
+    "src": [
+     16
+    ],
+    "note": "A real salad from fall 2017, with bacon, gorgonzola and marinara."
+   },
+   {
+    "a": "Ribs",
+    "tier": 60,
+    "aliases": [
+     "rib",
+     "rib dinner",
+     "slab of ribs",
+     "full slab",
+     "half slab",
+     "bbq ribs",
+     "baby back ribs",
+     "full slab of ribs",
+     "half slab of ribs",
+     "barbecue ribs",
+     "rack of ribs"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Spaghetti",
+    "tier": 60,
+    "aliases": [
+     "pasta",
+     "spaghetti with meat sauce",
+     "spaghetti and meatballs",
+     "spaghetti with marinara",
+     "spagetti",
+     "oven baked spaghetti",
+     "baked spaghetti",
+     "spaghetti with marinara sauce",
+     "noodles"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mostaccioli",
+    "tier": 60,
+    "aliases": [
+     "mostacolli",
+     "baked mostaccioli",
+     "mostacioli",
+     "mostaccoli",
+     "mostaccioli with meat sauce",
+     "mostaccioli side",
+     "mostacholi",
+     "penne",
+     "baked ziti",
+     "ziti"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fettuccine Alfredo",
+    "tier": 60,
+    "aliases": [
+     "alfredo",
+     "fettucine alfredo",
+     "fettuccine",
+     "chicken alfredo",
+     "fettucini alfredo",
+     "fettuccini alfredo",
+     "alfredo pasta",
+     "pasta alfredo"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The 2022 nutrition list put it above 2,400 calories."
+   },
+   {
+    "a": "Fettuccine carbonara",
+    "tier": 100,
+    "aliases": [
+     "carbonara",
+     "pasta carbonara",
+     "chicken carbonara"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Rigatoni alla vodka",
+    "tier": 85,
+    "aliases": [
+     "rigatoni",
+     "vodka pasta",
+     "rigatoni ala vodka",
+     "rigatoni a la vodka",
+     "penne alla vodka",
+     "penne vodka",
+     "pasta alla vodka",
+     "rigatoni vodka",
+     "vodka sauce pasta"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Penne arrabbiata",
+    "tier": 100,
+    "aliases": [
+     "arrabbiata",
+     "penne all arrabbiata",
+     "penne al arrabbiata",
+     "arrabiata",
+     "penne arrabiata",
+     "arrabbiata pasta"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Penne diavolo",
+    "tier": 100,
+    "aliases": [
+     "diavolo",
+     "chicken al diavolo",
+     "chicken diavolo",
+     "fra diavolo",
+     "pasta diavolo"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lasagna",
+    "tier": 60,
+    "aliases": [
+     "lasagne",
+     "lazagna",
+     "lasangna"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ravioli",
+    "tier": 60,
+    "aliases": [
+     "cheese ravioli",
+     "double stuffed cheese ravioli",
+     "stuffed ravioli",
+     "raviolis",
+     "meat ravioli"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken parmesan",
+    "tier": 85,
+    "aliases": [
+     "chicken parm",
+     "chicken parmigiana",
+     "chicken parmesan pasta",
+     "chicken parm pasta"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicken Siciliano",
+    "tier": 100,
+    "aliases": [
+     "siciliano",
+     "chicken sicilian",
+     "sicilian chicken"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Peasant pasta",
+    "tier": 100,
+    "aliases": [
+     "peasant",
+     "pasta peasant",
+     "peasants pasta"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Pesto chicken and mushrooms",
+    "tier": 100,
+    "aliases": [
+     "pesto chicken",
+     "pesto pasta",
+     "chicken pesto",
+     "chicken pesto pasta",
+     "pesto",
+     "pesto chicken pasta"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Cheese sauce",
+    "tier": 30,
+    "aliases": [
+     "cheese",
+     "side of cheese",
+     "cup of cheese",
+     "cheese cup",
+     "nacho cheese",
+     "cheddar cheese sauce",
+     "cup of cheese sauce",
+     "jumbo cheese sauce",
+     "side of cheese sauce",
+     "cheese dip"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It also comes in jumbo."
+   },
+   {
+    "a": "Gravy",
+    "tier": 60,
+    "aliases": [
+     "side of gravy",
+     "extra gravy",
+     "au jus",
+     "beef gravy",
+     "jus",
+     "italian beef gravy",
+     "cup of gravy",
+     "beef juice"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Giardiniera sauce",
+    "tier": 60,
+    "aliases": [
+     "hot giardiniera sauce",
+     "creamy giardiniera sauce",
+     "creamy giardiniera",
+     "giardinera sauce",
+     "giardiniera dip"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "Comeback Sauce",
+    "tier": 85,
+    "aliases": [
+     "comeback",
+     "come back sauce",
+     "bears sauce",
+     "dj moore sauce"
+    ],
+    "src": [
+     0,
+     21
+    ],
+    "note": "The name is a nod to the 2025 Bears and their fourth quarter comebacks."
+   },
+   {
+    "a": "BBQ sauce",
+    "tier": 60,
+    "aliases": [
+     "bbq",
+     "barbecue sauce",
+     "barbeque sauce",
+     "bbq dip"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "Honey mustard",
+    "tier": 60,
+    "aliases": [
+     "honey mustard sauce",
+     "honey mustard dressing",
+     "honey dijon",
+     "lite honey dijon dressing",
+     "honey dijon dressing"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ranch",
+    "tier": 60,
+    "aliases": [
+     "ranch dressing",
+     "buttermilk ranch",
+     "side of ranch",
+     "ranch sauce",
+     "lite ranch",
+     "chipotle ranch",
+     "chipotle ranch dressing",
+     "buttermilk ranch dressing"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Buffalo sauce",
+    "tier": 85,
+    "aliases": [
+     "buffalo",
+     "buffalo wing sauce",
+     "sweet baby rays buffalo sauce",
+     "wing sauce",
+     "sweet baby rays"
+    ],
+    "src": [
+     3,
+     17
+    ]
+   },
+   {
+    "a": "Hot sauce",
+    "tier": 85,
+    "aliases": [
+     "hot sause"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sauce flight",
+    "tier": 100,
+    "aliases": [
+     "flight of sauces",
+     "sauce sampler",
+     "flight",
+     "all the sauces"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Hot oil",
+    "tier": 100,
+    "aliases": [
+     "giardiniera oil",
+     "side of hot oil",
+     "pepper oil",
+     "side of oil",
+     "chili oil"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A side of only the oil from the giardiniera."
+   },
+   {
+    "a": "Pasta sauce",
+    "tier": 85,
+    "aliases": [
+     "marinara",
+     "marinara sauce",
+     "meat sauce",
+     "side of pasta sauce",
+     "tomato sauce",
+     "red sauce",
+     "side of marinara",
+     "vodka sauce",
+     "alfredo sauce",
+     "bolognese"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "House dressing",
+    "tier": 85,
+    "aliases": [
+     "house vinaigrette",
+     "dressing",
+     "salad dressing",
+     "garbage vinaigrette",
+     "house salad dressing"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Caesar dressing",
+    "tier": 85,
+    "aliases": [
+     "ceasar dressing",
+     "side of caesar dressing",
+     "caesar sauce"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Garlic vinaigrette",
+    "tier": 100,
+    "aliases": [
+     "roasted garlic vinaigrette",
+     "roasted garlic dressing",
+     "garlic dressing",
+     "greek vinaigrette",
+     "greek dressing",
+     "vinaigrette"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Italian dressing",
+    "tier": 85,
+    "aliases": [
+     "lite italian dressing",
+     "light italian dressing",
+     "light italian"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Raspberry vinaigrette",
+    "tier": 100,
+    "aliases": [
+     "raspberry dressing",
+     "raspberry",
+     "rasberry vinaigrette"
+    ],
+    "src": [
+     1,
+     16
+    ]
+   },
+   {
+    "a": "French dressing",
+    "tier": 100,
+    "aliases": [
+     "lite french dressing",
+     "light french dressing",
+     "lite french"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Ketchup",
+    "tier": 60,
+    "aliases": [
+     "catsup",
+     "ketchup packet",
+     "ketsup",
+     "ketchup packets"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Listed at zero dollars, and offered as a hot dog topping."
+   },
+   {
+    "a": "Mustard",
+    "tier": 60,
+    "aliases": [
+     "yellow mustard",
+     "mustard packet",
+     "mustard packets"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mayo",
+    "tier": 85,
+    "aliases": [
+     "mayonnaise",
+     "mayonaise"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sport peppers",
+    "tier": 60,
+    "aliases": [
+     "sport pepper",
+     "sports peppers",
+     "extra sport peppers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pickle",
+    "tier": 60,
+    "aliases": [
+     "pickles",
+     "pickle spear",
+     "dill pickle",
+     "kosher pickle",
+     "extra pickles"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Relish",
+    "tier": 85,
+    "aliases": [
+     "green relish",
+     "neon relish",
+     "neon green relish",
+     "sweet relish"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Onions",
+    "tier": 85,
+    "aliases": [
+     "grilled onions",
+     "onion",
+     "raw onions",
+     "red onion",
+     "chopped onions",
+     "diced onions",
+     "green onion"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Celery salt",
+    "tier": 85,
+    "aliases": [
+     "celery",
+     "celery salt on the side"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tomato and lettuce",
+    "tier": 85,
+    "aliases": [
+     "tomato",
+     "tomatoes",
+     "lettuce",
+     "sliced tomatoes",
+     "lettuce and tomato"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bacon",
+    "tier": 60,
+    "aliases": [
+     "side of bacon",
+     "bacon strips",
+     "extra bacon",
+     "bacon slices"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Slice of cheese",
+    "tier": 85,
+    "aliases": [
+     "american cheese",
+     "mozzarella",
+     "mozzarella cheese",
+     "cheddar",
+     "cheddar cheese",
+     "gorgonzola",
+     "extra cheese",
+     "slice of american cheese",
+     "sliced cheese",
+     "feta",
+     "shredded cheese",
+     "parmesan",
+     "add cheese"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Strawberry shortcake",
+    "tier": 60,
+    "aliases": [
+     "shortcake",
+     "strawberry cake",
+     "strawberry short cake",
+     "strawberry shortcakes"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It is angel food cake with whipped mascarpone."
+   },
+   {
+    "a": "Chocolate eclair cake",
+    "tier": 60,
+    "aliases": [
+     "eclair cake",
+     "eclair",
+     "chocolate eclair",
+     "eclaire cake",
+     "chocolate eclaire"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The menu gives it eight layers."
+   },
+   {
+    "a": "Lemon cake",
+    "tier": 60,
+    "aliases": [
+     "slice of lemon cake",
+     "lemon cakes",
+     "lemon layer cake"
+    ],
+    "src": [
+     1,
+     18
+    ],
+    "note": "It came back in 2017 after a Redditor offered 300 dollars for the recipe."
+   },
+   {
+    "a": "Salted caramel spice cake",
+    "tier": 85,
+    "aliases": [
+     "caramel spice cake",
+     "salted caramel cake",
+     "spice cake",
+     "caramel cake",
+     "salted carmel spice cake"
+    ],
+    "src": [
+     3,
+     13
+    ],
+    "note": "Billed in 2024 as the first new cake flavor in 20 years."
+   },
+   {
+    "a": "Birthday cake",
+    "tier": 85,
+    "aliases": [
+     "funfetti cake",
+     "confetti cake",
+     "bday cake",
+     "vanilla cake",
+     "sprinkle cake"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Oreo cake",
+    "tier": 85,
+    "aliases": [
+     "oreo",
+     "cookies and cream cake",
+     "oreos",
+     "slice of oreo cake"
+    ],
+    "src": [
+     11
+    ],
+    "note": "A white cake with Oreo pieces inside and Oreo frosting outside."
+   },
+   {
+    "a": "Chocolate shake",
+    "tier": 30,
+    "aliases": [
+     "chocolate milkshake",
+     "choc shake",
+     "chocolate milk shake"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Vanilla shake",
+    "tier": 30,
+    "aliases": [
+     "vanilla milkshake",
+     "vanilla milk shake",
+     "vanilla"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Strawberry shake",
+    "tier": 30,
+    "aliases": [
+     "strawberry milkshake",
+     "strawberry milk shake",
+     "strawberry"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Malt",
+    "tier": 60,
+    "aliases": [
+     "malts",
+     "chocolate malt",
+     "vanilla malt",
+     "strawberry malt",
+     "malted",
+     "malted milkshake",
+     "malted shake"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Candy cane shake",
+    "tier": 60,
+    "aliases": [
+     "peppermint shake",
+     "candy cane milkshake",
+     "mint shake",
+     "peppermint milkshake",
+     "christmas shake",
+     "holiday shake"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Candy cane cake shake",
+    "tier": 85,
+    "aliases": [
+     "peppermint cake shake",
+     "candycane cake shake",
+     "christmas cake shake"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Dr Pepper shake",
+    "tier": 85,
+    "aliases": [
+     "doctor pepper shake",
+     "dr pepper milkshake",
+     "dr pepper cake shake",
+     "dr pepper cakeshake",
+     "doctor pepper cake shake"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A summer 2026 special. There was a cake shake version too."
+   },
+   {
+    "a": "Oreo shake",
+    "tier": 85,
+    "aliases": [
+     "oreo milkshake",
+     "oreo cake shake",
+     "cookies and cream shake",
+     "cookies and cream milkshake"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Birthday cake shake",
+    "tier": 85,
+    "aliases": [
+     "birthday shake",
+     "funfetti shake",
+     "birthday cake milkshake",
+     "confetti cake shake"
+    ],
+    "src": [
+     12
+    ],
+    "note": "It was topped with sprinkles and gone by April 6, 2026."
+   },
+   {
+    "a": "Pumpkin pie shake",
+    "tier": 100,
+    "aliases": [
+     "pumpkin shake",
+     "pumpkin milkshake",
+     "pumpkin spice shake",
+     "pumpkin pie milkshake"
+    ],
+    "src": [
+     15
+    ],
+    "note": "It came with graham cracker crumbs on top."
+   },
+   {
+    "a": "Salted caramel shake",
+    "tier": 85,
+    "aliases": [
+     "caramel shake",
+     "caramel milkshake",
+     "salted carmel shake",
+     "salted caramel milkshake"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Salted caramel spice cake shake",
+    "tier": 100,
+    "aliases": [
+     "caramel cake shake",
+     "salted caramel cake shake",
+     "spice cake shake",
+     "caramel spice cake shake"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Strawberry lemon cake shake",
+    "tier": 100,
+    "aliases": [
+     "lemon cake shake",
+     "strawberry lemon shake",
+     "lemon shake",
+     "strawberry lemonade shake",
+     "strawberry cake shake"
+    ],
+    "src": [
+     14,
+     22
+    ]
+   },
+   {
+    "a": "Chocolate covered strawberry shake",
+    "tier": 100,
+    "aliases": [
+     "chocolate strawberry shake",
+     "choc covered strawberry shake",
+     "chocolate covered strawberry milkshake",
+     "valentines shake"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Soft drink",
+    "tier": 60,
+    "aliases": [
+     "soda",
+     "pop",
+     "fountain drink",
+     "drink",
+     "drinks",
+     "soft drinks",
+     "soda pop",
+     "fountain soda",
+     "bottled drink"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Coke",
+    "tier": 30,
+    "aliases": [
+     "coca cola",
+     "cocacola",
+     "cola",
+     "diet coke",
+     "coke zero",
+     "cherry coke",
+     "large coke",
+     "small coke",
+     "diet"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sprite",
+    "tier": 60,
+    "aliases": [
+     "lemon lime soda",
+     "sprite soda",
+     "large sprite"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Root beer",
+    "tier": 60,
+    "aliases": [
+     "rootbeer",
+     "barqs",
+     "barqs root beer"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dr Pepper",
+    "tier": 60,
+    "aliases": [
+     "doctor pepper",
+     "drpepper",
+     "dr peper"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Fanta",
+    "tier": 60,
+    "aliases": [
+     "orange fanta",
+     "fanta orange",
+     "orange soda",
+     "orange pop"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Fruit punch",
+    "tier": 85,
+    "aliases": [
+     "hi c",
+     "hi c fruit punch",
+     "hic",
+     "hi c flashin fruit punch",
+     "punch"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lemonade",
+    "tier": 60,
+    "aliases": [
+     "minute maid lemonade",
+     "minute maid",
+     "lemonaid"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Frozen strawberry lemonade",
+    "tier": 85,
+    "aliases": [
+     "strawberry lemonade",
+     "frozen lemonade",
+     "slushie",
+     "slush"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Pomegranate limeade",
+    "tier": 100,
+    "aliases": [
+     "limeade",
+     "pomegranate",
+     "pomegranate lime"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Iced tea",
+    "tier": 60,
+    "aliases": [
+     "tea",
+     "sweet tea",
+     "ice tea",
+     "unsweetened tea",
+     "unsweet tea",
+     "iced tea with lemon",
+     "sweetened tea"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Coffee",
+    "tier": 60,
+    "aliases": [
+     "hot coffee",
+     "black coffee",
+     "iced coffee",
+     "vanilla iced coffee",
+     "metropolis coffee",
+     "cold brew",
+     "cup of coffee"
+    ],
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Chocolate cake iced coffee",
+    "tier": 100,
+    "aliases": [
+     "chocolate cake coffee",
+     "chocolate iced coffee",
+     "cake coffee",
+     "chocolate coffee"
+    ],
+    "src": [
+     4,
+     23,
+     20
+    ],
+    "note": "From the 2025 breakfast test, which ended that September."
+   },
+   {
+    "a": "Hot chocolate",
+    "tier": 85,
+    "aliases": [
+     "hot cocoa",
+     "cocoa",
+     "hot choc"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Milk",
+    "tier": 60,
+    "aliases": [
+     "white milk",
+     "chocolate milk",
+     "carton of milk",
+     "milk carton",
+     "lowfat milk",
+     "1% milk"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Juice",
+    "tier": 60,
+    "aliases": [
+     "apple juice",
+     "orange juice",
+     "honest apple juice",
+     "honest kids",
+     "oj",
+     "juice box"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Water",
+    "tier": 60,
+    "aliases": [
+     "bottled water",
+     "bottle of water",
+     "water bottle",
+     "ice water"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "San Pellegrino",
+    "tier": 85,
+    "aliases": [
+     "pellegrino",
+     "sparkling water",
+     "san pelligrino",
+     "s pellegrino",
+     "mineral water",
+     "pelligrino"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Monster Energy",
+    "tier": 85,
+    "aliases": [
+     "monster",
+     "energy drink",
+     "monster energy drink"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Vitaminwater",
+    "tier": 100,
+    "aliases": [
+     "vitamin water",
+     "vitaminwater xxx",
+     "vitamin water xxx"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Smoothie",
+    "tier": 85,
+    "aliases": [
+     "smoothies",
+     "strawberry smoothie",
+     "strawberry banana smoothie",
+     "banana smoothie",
+     "mango smoothie",
+     "pomegranate berry smoothie",
+     "fruit smoothie",
+     "berry smoothie"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Beer",
+    "tier": 60,
+    "aliases": [
+     "beers",
+     "leinenkugel",
+     "leinenkugels",
+     "draft beer",
+     "light beer"
+    ],
+    "src": [
+     16,
+     19
+    ],
+    "note": "For fall 2017 there was a dollar off beer, Leinenkugel included."
+   },
+   {
+    "a": "Wine",
+    "tier": 85,
+    "aliases": [
+     "red wine",
+     "white wine",
+     "glass of wine"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Breakfast sandwich",
+    "tier": 60,
+    "aliases": [
+     "egg sandwich",
+     "breakfast",
+     "bacon egg and cheese",
+     "bacon egg and cheese croissant",
+     "polish sausage egg and cheese",
+     "sausage egg and cheese",
+     "polish egg and cheese",
+     "egg and cheese",
+     "breakfast croissant",
+     "maple sausage and egg croissant",
+     "maple sausage croissant",
+     "sausage and egg croissant"
+    ],
+    "src": [
+     4,
+     20
+    ],
+    "note": "Breakfast was tested at a few restaurants in 2025, then dropped."
+   },
+   {
+    "a": "Hash brown bites",
+    "tier": 85,
+    "aliases": [
+     "hash browns",
+     "hashbrowns",
+     "hash brown",
+     "hashbrown bites",
+     "tater tots",
+     "tots"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Breakfast scramble",
+    "tier": 100,
+    "aliases": [
+     "loaded breakfast scramble",
+     "scramble",
+     "scrambled eggs",
+     "egg scramble",
+     "eggs",
+     "loaded egg scramble"
+    ],
+    "src": [
+     4,
+     23
+    ]
+   },
+   {
+    "a": "Chocolate cake donut",
+    "tier": 85,
+    "aliases": [
+     "donut",
+     "doughnut",
+     "donuts",
+     "chocolate donut",
+     "chocolate cake doughnut",
+     "chocolate doughnut",
+     "stans donut",
+     "stans donuts",
+     "doughnuts"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Stan's Donuts made it, with Portillo's cake frosting drizzled on top."
+   },
+   {
+    "a": "Kids' Favorites",
+    "tier": 85,
+    "aliases": [
+     "kids meal",
+     "kids menu",
+     "kids hot dog",
+     "kids chicken tenders",
+     "kid meal"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The kids' section is two items: a hot dog and chicken tenders."
+   },
+   {
+    "a": "DJ Moore Meal",
+    "tier": 85,
+    "aliases": [
+     "dj moore",
+     "dj moore combo",
+     "bears meal",
+     "moore meal"
+    ],
+    "src": [
+     21
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-oprah-books",
+  "category": "wildcard",
+  "prompt": "Name a book Oprah picked for her book club.",
+  "hint": "Any pick from 1996 through 2026. Old classics count.",
+  "rule": "Accept any title chosen for Oprah's Book Club or its 2.0 relaunch from September 1996 through December 2026, picks 1 to 126. Each book in a multi book pick (Gibbons, Cosby, Faulkner, Dickens, Robinson) counts by its own title. My Dark Vanessa counts because it was selected before it was dropped. Reject author names alone, books Oprah wrote, and books she only featured, recommended, filmed or produced, such as The Color Purple, Beloved or Enough.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Oprah%27s_Book_Club",
+    "title": "Oprah's Book Club, Wikipedia"
+   },
+   {
+    "url": "https://theliterarylifestyle.com/oprahs-book-club-list/",
+    "title": "Full Oprah's Book Club List, The Literary Lifestyle"
+   },
+   {
+    "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+    "title": "Oprah's Book Club list, Oprah Daily"
+   },
+   {
+    "url": "https://lithub.com/on-its-25th-anniversary-heres-a-look-at-oprahs-book-club-by-the-numbers",
+    "title": "Oprah's Book Club by the numbers, Literary Hub"
+   },
+   {
+    "url": "https://bookriot.com/oprahs-book-club-by-the-numbers",
+    "title": "Oprah's Book Club by the Numbers, Book Riot"
+   },
+   {
+    "url": "https://bookriot.com/oprahs-book-club-125th-selection/",
+    "title": "Oprah's Book Club Announces Its 125th Reading Selection, Book Riot"
+   }
+  ],
+  "answers": [
+   {
+    "a": "The Deep End of the Ocean",
+    "tier": 60,
+    "aliases": [
+     "deep end of the ocean",
+     "deep end",
+     "deep end of ocean",
+     "the deep end",
+     "deep end of the ocean mitchard"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The very first pick, September 1996."
+   },
+   {
+    "a": "Song of Solomon",
+    "tier": 30,
+    "aliases": [
+     "song of soloman",
+     "songs of solomon",
+     "song of solomon morrison",
+     "song of solomon toni morrison",
+     "solomon"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "The second pick ever, and the first of four by Toni Morrison."
+   },
+   {
+    "a": "The Book of Ruth",
+    "tier": 85,
+    "aliases": [
+     "book of ruth",
+     "book of ruth hamilton",
+     "the book of ruth jane hamilton"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "She's Come Undone",
+    "tier": 60,
+    "aliases": [
+     "shes come undone",
+     "come undone",
+     "she came undone",
+     "she has come undone",
+     "shes come undone wally lamb"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stones from the River",
+    "tier": 100,
+    "aliases": [
+     "stones from river",
+     "stones from a river",
+     "stones in the river",
+     "stones of the river"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Rapture of Canaan",
+    "tier": 100,
+    "aliases": [
+     "rapture of canaan",
+     "rapture of cannan",
+     "rapture of caanan",
+     "the rapture"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Heart of a Woman",
+    "tier": 85,
+    "aliases": [
+     "heart of a woman",
+     "heart of woman",
+     "the heart of a woman maya angelou",
+     "hearts of a woman"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "The first nonfiction pick, after a run of novels."
+   },
+   {
+    "a": "Songs in Ordinary Time",
+    "tier": 100,
+    "aliases": [
+     "song in ordinary time",
+     "songs in ordinary times",
+     "songs of ordinary time",
+     "ordinary time"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "A Lesson Before Dying",
+    "tier": 60,
+    "aliases": [
+     "lesson before dying",
+     "a lesson before death",
+     "lessons before dying",
+     "lesson before dying gaines"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "A Virtuous Woman",
+    "tier": 100,
+    "aliases": [
+     "virtuous woman",
+     "the virtuous woman",
+     "virtous woman",
+     "a virtuous woman gibbons"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Shared October 1997 with another Kaye Gibbons novel, Ellen Foster."
+   },
+   {
+    "a": "Ellen Foster",
+    "tier": 85,
+    "aliases": [
+     "elen foster",
+     "ellen foster gibbons",
+     "ellen forster",
+     "ellen foster kaye gibbons"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Meanest Thing to Say",
+    "tier": 100,
+    "aliases": [
+     "meanest thing to say",
+     "meanest thing",
+     "the meanest thing",
+     "little bill the meanest thing to say"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Treasure Hunt",
+    "tier": 100,
+    "aliases": [
+     "treasure hunt",
+     "little bill treasure hunt",
+     "little bill the treasure hunt"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Best Way to Play",
+    "tier": 100,
+    "aliases": [
+     "best way to play",
+     "best way to play little bill",
+     "the best way to play little bill"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Paradise",
+    "tier": 60,
+    "aliases": [
+     "paradise morrison",
+     "paradise toni morrison",
+     "paradice",
+     "paradise by toni morrison"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Here on Earth",
+    "tier": 85,
+    "aliases": [
+     "here on earth hoffman",
+     "here on earth alice hoffman",
+     "here on this earth"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Black and Blue",
+    "tier": 85,
+    "aliases": [
+     "black & blue",
+     "black and blue quindlen",
+     "black and blue anna quindlen",
+     "black n blue"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Breath, Eyes, Memory",
+    "tier": 60,
+    "aliases": [
+     "breath eyes memory",
+     "breath eyes and memory",
+     "breathe eyes memory",
+     "eyes breath memory",
+     "breath eyes memory danticat"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "I Know This Much Is True",
+    "tier": 60,
+    "aliases": [
+     "this much is true",
+     "i know this much",
+     "i know this much to be true",
+     "i know this much is true wally lamb",
+     "know this much is true"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "What Looks Like Crazy on an Ordinary Day",
+    "tier": 100,
+    "aliases": [
+     "what looks like crazy",
+     "looks like crazy on an ordinary day",
+     "what looks like crazy on ordinary day",
+     "looks like crazy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Midwives",
+    "tier": 85,
+    "aliases": [
+     "midwife",
+     "the midwives",
+     "mid wives",
+     "midwives bohjalian",
+     "the midwife"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Where the Heart Is",
+    "tier": 60,
+    "aliases": [
+     "where the heart is billie letts",
+     "where heart is",
+     "where the hearts are",
+     "where the heart lies"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jewel",
+    "tier": 100,
+    "aliases": [
+     "jewel bret lott",
+     "the jewel",
+     "jewell",
+     "jewel lott"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Reader",
+    "tier": 60,
+    "aliases": [
+     "reader",
+     "the reader schlink",
+     "the reader bernhard schlink",
+     "der vorleser"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Later adapted into a film, as was the club's first pick."
+   },
+   {
+    "a": "The Pilot's Wife",
+    "tier": 85,
+    "aliases": [
+     "pilots wife",
+     "pilot wife",
+     "the pilots wife shreve",
+     "pilots wives"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "White Oleander",
+    "tier": 60,
+    "aliases": [
+     "oleander",
+     "white oliander",
+     "white oleandor",
+     "white oleander fitch",
+     "the white oleander"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mother of Pearl",
+    "tier": 100,
+    "aliases": [
+     "mothers of pearl",
+     "mother pearl",
+     "mother of pearls",
+     "mother of pearl haynes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tara Road",
+    "tier": 100,
+    "aliases": [
+     "tara rd",
+     "tara road binchy",
+     "tara road maeve binchy",
+     "terra road"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "River, Cross My Heart",
+    "tier": 100,
+    "aliases": [
+     "river cross my heart",
+     "cross my heart",
+     "river cross my heart clarke",
+     "river cross heart"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Vinegar Hill",
+    "tier": 100,
+    "aliases": [
+     "vinager hill",
+     "vinegar hills",
+     "vinegar hill ansay",
+     "vineger hill"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "As of 2023, the lowest rated pick on Goodreads: 3.39 stars."
+   },
+   {
+    "a": "A Map of the World",
+    "tier": 85,
+    "aliases": [
+     "map of the world",
+     "the map of the world",
+     "map of the world hamilton",
+     "maps of the world"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gap Creek",
+    "tier": 100,
+    "aliases": [
+     "gap creak",
+     "gap crick",
+     "gap creek morgan",
+     "gap creek robert morgan"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Daughter of Fortune",
+    "tier": 60,
+    "aliases": [
+     "daughters of fortune",
+     "daughter of fortune allende",
+     "fortunes daughter",
+     "hija de la fortuna"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Back Roads",
+    "tier": 100,
+    "aliases": [
+     "back road",
+     "backroads",
+     "the back roads",
+     "back roads odell"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Bluest Eye",
+    "tier": 30,
+    "aliases": [
+     "bluest eye",
+     "the bluest eyes",
+     "bluest eyes",
+     "blue eye",
+     "the bluest eye morrison",
+     "the bluest eye toni morrison"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Toni Morrison's third of four picks, April 2000."
+   },
+   {
+    "a": "While I Was Gone",
+    "tier": 100,
+    "aliases": [
+     "when i was gone",
+     "while i was away",
+     "while i was gone sue miller",
+     "while i was gone miller"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Poisonwood Bible",
+    "tier": 30,
+    "aliases": [
+     "poisonwood bible",
+     "poison wood bible",
+     "poisonwood",
+     "the poison bible",
+     "poisonwood bible kingsolver"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Barbara Kingsolver's next pick came 22 years later."
+   },
+   {
+    "a": "Open House",
+    "tier": 100,
+    "aliases": [
+     "openhouse",
+     "the open house",
+     "open house berg",
+     "open house elizabeth berg"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Drowning Ruth",
+    "tier": 100,
+    "aliases": [
+     "drowning of ruth",
+     "the drowning of ruth",
+     "drowned ruth",
+     "drowning ruth schwarz"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "House of Sand and Fog",
+    "tier": 60,
+    "aliases": [
+     "house of sand & fog",
+     "the house of sand and fog",
+     "sand and fog",
+     "house of sand",
+     "house of fog and sand"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "We Were the Mulvaneys",
+    "tier": 85,
+    "aliases": [
+     "mulvaneys",
+     "the mulvaneys",
+     "we are the mulvaneys",
+     "we were the mulvanies",
+     "we were mulvaneys"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Icy Sparks",
+    "tier": 100,
+    "aliases": [
+     "icey sparks",
+     "icy spark",
+     "icy sparks rubio",
+     "ice sparks"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stolen Lives: Twenty Years in a Desert Jail",
+    "tier": 100,
+    "aliases": [
+     "stolen lives",
+     "twenty years in a desert jail",
+     "20 years in a desert jail",
+     "stolen lives oufkir"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cane River",
+    "tier": 85,
+    "aliases": [
+     "cane rivers",
+     "cain river",
+     "cane river tademy",
+     "the cane river"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Corrections",
+    "tier": 30,
+    "aliases": [
+     "corrections",
+     "the correction",
+     "corrections franzen",
+     "the corrections franzen",
+     "the corrections jonathan franzen"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Franzen griped about the company his book was keeping. His dinner invitation was pulled."
+   },
+   {
+    "a": "A Fine Balance",
+    "tier": 60,
+    "aliases": [
+     "fine balance",
+     "the fine balance",
+     "a fine balance mistry"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fall on Your Knees",
+    "tier": 100,
+    "aliases": [
+     "fall to your knees",
+     "fall on your knee",
+     "fall on knees",
+     "falling on your knees",
+     "on your knees"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sula",
+    "tier": 30,
+    "aliases": [
+     "sulla",
+     "sula morrison",
+     "sula toni morrison",
+     "soola"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "After this one, April 2002, the club took a year off."
+   },
+   {
+    "a": "East of Eden",
+    "tier": 10,
+    "aliases": [
+     "east of edan",
+     "east eden",
+     "east of eden steinbeck",
+     "east of eaden",
+     "east of eden john steinbeck"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The June 2003 pick that brought the club back from its year off."
+   },
+   {
+    "a": "Cry, the Beloved Country",
+    "tier": 60,
+    "aliases": [
+     "cry the beloved country",
+     "cry beloved country",
+     "cry the beloved",
+     "cry my beloved country",
+     "the beloved country"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "One Hundred Years of Solitude",
+    "tier": 30,
+    "aliases": [
+     "100 years of solitude",
+     "hundred years of solitude",
+     "a hundred years of solitude",
+     "cien anos de soledad",
+     "100 yrs of solitude",
+     "years of solitude",
+     "100 years solitude"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Heart Is a Lonely Hunter",
+    "tier": 60,
+    "aliases": [
+     "heart is a lonely hunter",
+     "lonely hunter",
+     "the heart is a lonely hunter mccullers",
+     "heart is lonely hunter",
+     "the lonely hunter"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Anna Karenina",
+    "tier": 30,
+    "aliases": [
+     "anna karenin",
+     "ana karenina",
+     "anna karenena",
+     "karenina",
+     "anna kerenina",
+     "anna karinina",
+     "anna karenina tolstoy"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "One of only three picks written in the 1800s. The other two are by Dickens."
+   },
+   {
+    "a": "The Good Earth",
+    "tier": 60,
+    "aliases": [
+     "good earth",
+     "the good earth buck",
+     "good earth pearl buck",
+     "the good earth pearl s buck"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Sound and the Fury",
+    "tier": 30,
+    "aliases": [
+     "sound and the fury",
+     "sound and fury",
+     "the sound & the fury",
+     "the sound and fury",
+     "sound and the fury faulkner"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "June 2005 assigned three Faulkner novels at once. This was one."
+   },
+   {
+    "a": "As I Lay Dying",
+    "tier": 30,
+    "aliases": [
+     "as i lie dying",
+     "while i lay dying",
+     "as i lay dieing",
+     "as i lay dying faulkner",
+     "i lay dying"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Light in August",
+    "tier": 60,
+    "aliases": [
+     "light of august",
+     "lights in august",
+     "the light in august",
+     "august light",
+     "light in august faulkner"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "A Million Little Pieces",
+    "tier": 30,
+    "aliases": [
+     "million little pieces",
+     "a million pieces",
+     "million pieces",
+     "a million tiny pieces",
+     "1000000 little pieces",
+     "a million little pieces frey"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Sold as a memoir. Oprah had the author back on air to explain what he made up."
+   },
+   {
+    "a": "Night",
+    "tier": 10,
+    "aliases": [
+     "la nuit",
+     "night elie wiesel",
+     "night wiesel",
+     "night by elie wiesel",
+     "the night"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "At 116 pages, the shortest pick that is not a children's book."
+   },
+   {
+    "a": "The Measure of a Man",
+    "tier": 85,
+    "aliases": [
+     "measure of a man",
+     "measure of man",
+     "the measure of man",
+     "measure of a man poitier",
+     "the measure of a man a spiritual autobiography"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Road",
+    "tier": 10,
+    "aliases": [
+     "road",
+     "the road mccarthy",
+     "the road cormac mccarthy",
+     "cormac mccarthy the road",
+     "the rode"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Cormac McCarthy, famously reclusive, gave Oprah his first television interview."
+   },
+   {
+    "a": "Middlesex",
+    "tier": 60,
+    "aliases": [
+     "middle sex",
+     "middlesex eugenides",
+     "middlesex jeffrey eugenides",
+     "midlesex"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Love in the Time of Cholera",
+    "tier": 30,
+    "aliases": [
+     "love in the time of colera",
+     "love in time of cholera",
+     "love in the times of cholera",
+     "love during cholera",
+     "time of cholera",
+     "el amor en los tiempos del colera"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Pillars of the Earth",
+    "tier": 60,
+    "aliases": [
+     "pillars of the earth",
+     "pillars of earth",
+     "pillar of the earth",
+     "pillars of the earth follett"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "The longest pick as of 2023, at 976 pages."
+   },
+   {
+    "a": "A New Earth",
+    "tier": 60,
+    "aliases": [
+     "new earth",
+     "the new earth",
+     "a new earth tolle",
+     "eckhart tolle a new earth",
+     "a new earth awakening to your lifes purpose",
+     "awakening to your lifes purpose"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Picked twice, in 2008 and again in January 2025."
+   },
+   {
+    "a": "The Story of Edgar Sawtelle",
+    "tier": 85,
+    "aliases": [
+     "story of edgar sawtelle",
+     "edgar sawtelle",
+     "edgar sawtell",
+     "edgar sawtele",
+     "the story of edgar sawtell"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Say You're One of Them",
+    "tier": 100,
+    "aliases": [
+     "say youre one of them",
+     "say you are one of them",
+     "one of them",
+     "say your one of them"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "A short story collection. Nearly 800,000 copies sold after Oprah chose it."
+   },
+   {
+    "a": "Freedom",
+    "tier": 60,
+    "aliases": [
+     "freedom franzen",
+     "freedom jonathan franzen",
+     "freedom by jonathan franzen",
+     "fredom"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Franzen again, nine years after the first fight. Oprah called it a masterpiece."
+   },
+   {
+    "a": "Great Expectations",
+    "tier": 30,
+    "aliases": [
+     "great expectation",
+     "grate expectations",
+     "great expectations dickens",
+     "great expectations charles dickens"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "A Tale of Two Cities",
+    "tier": 30,
+    "aliases": [
+     "tale of two cities",
+     "tale of 2 cities",
+     "a tale of 2 cities",
+     "the tale of two cities",
+     "tale of two cities dickens"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "Published in 1859, the oldest book on the list as of 2023."
+   },
+   {
+    "a": "Wild",
+    "tier": 30,
+    "aliases": [
+     "wild strayed",
+     "wild cheryl strayed",
+     "wild from lost to found on the pacific crest trail",
+     "from lost to found on the pacific crest trail",
+     "wild by cheryl strayed"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Launched Oprah's Book Club 2.0 in June 2012."
+   },
+   {
+    "a": "The Twelve Tribes of Hattie",
+    "tier": 85,
+    "aliases": [
+     "twelve tribes of hattie",
+     "12 tribes of hattie",
+     "the 12 tribes of hattie",
+     "tribes of hattie",
+     "twelve tribes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Invention of Wings",
+    "tier": 85,
+    "aliases": [
+     "invention of wings",
+     "the invention of wing",
+     "inventing wings",
+     "invention of wings kidd"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ruby",
+    "tier": 100,
+    "aliases": [
+     "rubi",
+     "ruby bond",
+     "ruby cynthia bond",
+     "ruby by cynthia bond"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Underground Railroad",
+    "tier": 30,
+    "aliases": [
+     "underground railroad",
+     "underground rail road",
+     "the underground railway",
+     "underground railroad whitehead",
+     "colson whitehead underground railroad"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Love Warrior",
+    "tier": 85,
+    "aliases": [
+     "love warriors",
+     "the love warrior",
+     "love warrior doyle",
+     "love warrior glennon doyle",
+     "love warrior a memoir"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Behold the Dreamers",
+    "tier": 85,
+    "aliases": [
+     "behold the dreamer",
+     "behold dreamers",
+     "behold the dream",
+     "behold the dreamers mbue"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "An American Marriage",
+    "tier": 60,
+    "aliases": [
+     "american marriage",
+     "the american marriage",
+     "american mariage",
+     "an american marriage jones"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Sun Does Shine",
+    "tier": 60,
+    "aliases": [
+     "sun does shine",
+     "the sun still shines",
+     "the sun does shine hinton",
+     "the sun does shine how i found life and freedom on death row"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "As of 2023, the highest rated pick on Goodreads: 4.64 stars."
+   },
+   {
+    "a": "Becoming",
+    "tier": 10,
+    "aliases": [
+     "becoming michelle obama",
+     "michelle obama becoming",
+     "becoming obama",
+     "becomming",
+     "michelle obamas book",
+     "michelle obama memoir"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Water Dancer",
+    "tier": 60,
+    "aliases": [
+     "water dancer",
+     "water dancers",
+     "the water dancer coates",
+     "the water dancers",
+     "waterdancer"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Episode one of the club's Apple TV+ series, November 2019."
+   },
+   {
+    "a": "Olive, Again",
+    "tier": 85,
+    "aliases": [
+     "olive again",
+     "olive strout",
+     "olive again strout",
+     "olive again elizabeth strout"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "American Dirt",
+    "tier": 30,
+    "aliases": [
+     "american dirt cummins",
+     "american dirt jeanine cummins",
+     "the american dirt",
+     "americandirt"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "142 authors signed an open letter asking Oprah to take it back."
+   },
+   {
+    "a": "My Dark Vanessa",
+    "tier": 85,
+    "aliases": [
+     "dark vanessa",
+     "my dark vanesa",
+     "my dark vannessa",
+     "my dark vanessa russell",
+     "vanessa"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Selected for March 2020, then dropped by the club."
+   },
+   {
+    "a": "Hidden Valley Road",
+    "tier": 60,
+    "aliases": [
+     "hidden valley",
+     "hidden valley rd",
+     "hidden valley road inside the mind of an american family",
+     "hidden valley road kolker",
+     "hidden valley ranch"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Deacon King Kong",
+    "tier": 85,
+    "aliases": [
+     "deacon king",
+     "deacon kingkong",
+     "king kong",
+     "deacon king kong mcbride"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Caste",
+    "tier": 60,
+    "aliases": [
+     "caste the origins of our discontents",
+     "the origins of our discontents",
+     "caste wilkerson",
+     "caste isabel wilkerson",
+     "cast",
+     "castes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gilead",
+    "tier": 60,
+    "aliases": [
+     "giliad",
+     "gilliad",
+     "gilead robinson",
+     "gilead marilynne robinson",
+     "gillead"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "March 2021 was a set of four Marilynne Robinson novels. This is the first."
+   },
+   {
+    "a": "Home",
+    "tier": 85,
+    "aliases": [
+     "home robinson",
+     "home marilynne robinson",
+     "home by marilynne robinson",
+     "home gilead"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lila",
+    "tier": 100,
+    "aliases": [
+     "lyla",
+     "leila",
+     "lila robinson",
+     "lila marilynne robinson",
+     "lilah"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jack",
+    "tier": 100,
+    "aliases": [
+     "jack robinson",
+     "jack marilynne robinson",
+     "jack by marilynne robinson",
+     "jack gilead"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Sweetness of Water",
+    "tier": 85,
+    "aliases": [
+     "sweetness of water",
+     "sweetness of the water",
+     "the sweetness of the water",
+     "sweet water",
+     "sweetness of water harris"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Love Songs of W.E.B. Du Bois",
+    "tier": 85,
+    "aliases": [
+     "love songs of web du bois",
+     "love songs of web dubois",
+     "the love songs of web dubois",
+     "love songs of w e b du bois",
+     "the love song of web du bois",
+     "love songs of dubois",
+     "love songs of du bois"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bewilderment",
+    "tier": 85,
+    "aliases": [
+     "bewildered",
+     "bewilderment powers",
+     "bewilderment richard powers",
+     "bewilderness"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Way of Integrity",
+    "tier": 100,
+    "aliases": [
+     "way of integrity",
+     "the way to integrity",
+     "way of integrity beck",
+     "the way of integrity finding the path to your true self"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Finding Me",
+    "tier": 60,
+    "aliases": [
+     "finding me viola davis",
+     "viola davis finding me",
+     "finding me davis",
+     "finding myself",
+     "viola davis memoir"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nightcrawling",
+    "tier": 85,
+    "aliases": [
+     "night crawling",
+     "nightcrawler",
+     "nightcrawlers",
+     "nightcrawling mottley",
+     "night crawler"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "That Bird Has My Wings",
+    "tier": 100,
+    "aliases": [
+     "the bird has my wings",
+     "that bird has my wing",
+     "bird has my wings",
+     "that bird took my wings"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Demon Copperhead",
+    "tier": 30,
+    "aliases": [
+     "demon copper head",
+     "copperhead",
+     "damon copperhead",
+     "demon cooperhead",
+     "demon copperhead kingsolver"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bittersweet",
+    "tier": 85,
+    "aliases": [
+     "bitter sweet",
+     "bittersweet cain",
+     "bittersweet susan cain",
+     "bittersweet how sorrow and longing make us whole"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hello Beautiful",
+    "tier": 60,
+    "aliases": [
+     "hello beautiful napolitano",
+     "hi beautiful",
+     "hello beatiful",
+     "hello gorgeous",
+     "hello beautiful ann napolitano"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "The 100th pick, March 2023."
+   },
+   {
+    "a": "The Covenant of Water",
+    "tier": 60,
+    "aliases": [
+     "covenant of water",
+     "the covenant of the water",
+     "covenent of water",
+     "covenant of water verghese",
+     "water covenant"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Wellness",
+    "tier": 100,
+    "aliases": [
+     "welness",
+     "wellness hill",
+     "wellness nathan hill",
+     "wellness by nathan hill"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Let Us Descend",
+    "tier": 85,
+    "aliases": [
+     "let us decend",
+     "let us descend ward",
+     "let us descend jesmyn ward",
+     "we descend"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Many Lives of Mama Love",
+    "tier": 100,
+    "aliases": [
+     "many lives of mama love",
+     "mama love",
+     "many lives of momma love",
+     "the many lives of mamma love"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Long Island",
+    "tier": 85,
+    "aliases": [
+     "longisland",
+     "long island toibin",
+     "long island colm toibin",
+     "long island by colm toibin"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Familiaris",
+    "tier": 100,
+    "aliases": [
+     "familiaris wroblewski",
+     "canis familiaris",
+     "familiares",
+     "familiarus"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Its author's only other pick was The Story of Edgar Sawtelle, 16 years earlier."
+   },
+   {
+    "a": "Tell Me Everything",
+    "tier": 85,
+    "aliases": [
+     "tell me everything strout",
+     "tell me everything elizabeth strout",
+     "tell everything",
+     "tell me every thing"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "From Here to the Great Unknown",
+    "tier": 60,
+    "aliases": [
+     "here to the great unknown",
+     "the great unknown",
+     "great unknown",
+     "lisa marie presley memoir",
+     "from here to the unknown",
+     "from here to great unknown"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Small Things Like These",
+    "tier": 60,
+    "aliases": [
+     "small things like this",
+     "small things",
+     "little things like these",
+     "small things like these keegan",
+     "small things such as these"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Dream State",
+    "tier": 100,
+    "aliases": [
+     "dreamstate",
+     "dream states",
+     "the dream state",
+     "dream state puchner"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Tell",
+    "tier": 85,
+    "aliases": [
+     "tell",
+     "the tell griffin",
+     "the tell amy griffin",
+     "the tell by amy griffin"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Matriarch",
+    "tier": 60,
+    "aliases": [
+     "matriarch tina knowles",
+     "tina knowles memoir",
+     "the matriarch",
+     "matriarch knowles",
+     "matriarc"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Emperor of Gladness",
+    "tier": 60,
+    "aliases": [
+     "emperor of gladness",
+     "the emporer of gladness",
+     "emporer of gladness",
+     "emperor of gladness vuong",
+     "emperor of happiness"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The River Is Waiting",
+    "tier": 85,
+    "aliases": [
+     "river is waiting",
+     "the river waits",
+     "the river is waiting lamb",
+     "the river is waiting wally lamb"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Wally Lamb's third pick. His first was in December 1996."
+   },
+   {
+    "a": "Culpability",
+    "tier": 85,
+    "aliases": [
+     "culpable",
+     "culpability holsinger",
+     "culpibility",
+     "culpability bruce holsinger"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Bridge of Sighs",
+    "tier": 100,
+    "aliases": [
+     "the bridge of sighs",
+     "bridge of sigh",
+     "bridge of sighs russo",
+     "bridge of size"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "All the Way to the River",
+    "tier": 85,
+    "aliases": [
+     "all the way to river",
+     "way to the river",
+     "all the way to the river gilbert",
+     "all the way to the river love loss and liberation"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "A Guardian and a Thief",
+    "tier": 85,
+    "aliases": [
+     "guardian and a thief",
+     "guardian and thief",
+     "the guardian and the thief",
+     "a guardian and a theif",
+     "guardian & a thief"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Some Bright Nowhere",
+    "tier": 100,
+    "aliases": [
+     "bright nowhere",
+     "some bright no where",
+     "some bright nowhere packer",
+     "somewhere bright"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Kin",
+    "tier": 60,
+    "aliases": [
+     "kin jones",
+     "kin tayari jones",
+     "kin by tayari jones",
+     "the kin"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The 121st pick, and the second Tayari Jones novel chosen."
+   },
+   {
+    "a": "Go Gentle",
+    "tier": 85,
+    "aliases": [
+     "go gently",
+     "go gentle semple",
+     "go gentle maria semple",
+     "do not go gentle"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "John of John",
+    "tier": 85,
+    "aliases": [
+     "john of john stuart",
+     "john of john douglas stuart",
+     "john and john",
+     "jon of jon"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Little Wonder",
+    "tier": 100,
+    "aliases": [
+     "little wonders",
+     "a little wonder",
+     "little wonder keller"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Hungered",
+    "tier": 100,
+    "aliases": [
+     "hungered rizkalla",
+     "hungerd",
+     "hungered amanda rizkalla",
+     "hungred"
+    ],
+    "src": [
+     0,
+     2,
+     5
+    ],
+    "note": "A debut novel, and the 125th pick."
+   },
+   {
+    "a": "Solace in Winter",
+    "tier": 85,
+    "aliases": [
+     "solace of winter",
+     "solace in the winter",
+     "winter solace",
+     "solace in winter lawson",
+     "solace"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The 126th pick, announced in November 2026. It is set in 1969."
+   }
+  ]
  }
 ]

@@ -40558,5 +40558,3821 @@
         ]
       }
     ]
+  },
+  {
+    "id": "academics-abroad-university",
+    "category": "academics",
+    "prompt": "Name a university abroad that UChicago will send you to.",
+    "hint": "Study Abroad host schools, mostly direct enrollment.",
+    "rule": "Accept any university listed as a direct enrollment partner in the 2026-2027 College Catalog or on the Study Abroad site, by the university name or the college students join, plus the Kyoto consortium and the other Berlin universities whose courses the Berlin program opens to students, the University of Vienna (base of the Vienna civ program) and the Hebrew University of Jerusalem (campus of the Jerusalem civ program, even though the Spring 2027 group goes to Rome). Reject cities whose faculty-led programs have no host university, UChicago's own centers abroad, summer grants and language schools, and exchanges run by Booth, Law or other graduate schools.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/offcampusstudyprograms/",
+        "title": "Study Abroad, College Catalog 2026-2027"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/programs",
+        "title": "Programs, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-st-catherines-college-oxford",
+        "title": "St. Catherine's College Oxford, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-trinity-college-cambridge",
+        "title": "Trinity College Cambridge, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-london-school-economics",
+        "title": "London School of Economics, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-kings-college-london",
+        "title": "King's College London, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-university-college-london",
+        "title": "University College London, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-university-edinburgh",
+        "title": "University of Edinburgh, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/paris-exchange-program",
+        "title": "Paris Exchange Program, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-trinity-college-dublin",
+        "title": "Trinity College Dublin, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-university-bristol",
+        "title": "University of Bristol, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/britishirish-program-cardiff-university-prifysgol-caerdydd",
+        "title": "Cardiff University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/beijing-peking-university-exchange-program",
+        "title": "Peking University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/beijing-renmin-university-exchange-program",
+        "title": "Renmin University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/shanghai-fudan-university-exchange-program",
+        "title": "Fudan University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/tokyo-waseda-university",
+        "title": "Waseda University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/kyoto-consortium-japanese-studies",
+        "title": "Kyoto Consortium for Japanese Studies, UChicago Study Abroad"
+      },
+      {
+        "url": "https://www.kcjs.jp/",
+        "title": "Kyoto Consortium for Japanese Studies"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/seoul-yonsei-university-exchange-program",
+        "title": "Yonsei University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/milan-bocconi-university-exchange-program",
+        "title": "Bocconi University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/bologna-university-bologna",
+        "title": "University of Bologna, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/berlin-freie-universitat-berlin",
+        "title": "Free University of Berlin, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/ecole-polytechnique-exchange-program",
+        "title": "École Polytechnique, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/barcelona-universitat-pompeu-fabra",
+        "title": "Universitat Pompeu Fabra, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/santiago-catholic-university-chile-exchange-program",
+        "title": "Catholic University of Chile, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/vienna-central-european-university-exchange-program",
+        "title": "Central European University, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/vienna-western-civilization",
+        "title": "Vienna in Western Civilization, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/jerusalem-middle-eastern-civilizations",
+        "title": "Jerusalem in Middle Eastern Civilizations, UChicago Study Abroad"
+      }
+    ],
+    "answers": [
+      {
+        "a": "University of Oxford",
+        "tier": 10,
+        "aliases": [
+          "oxford",
+          "oxford university",
+          "st catherines college oxford",
+          "st catherines",
+          "st catherine's college",
+          "saint catherines",
+          "st catz",
+          "catz",
+          "oxford st catherines",
+          "uni of oxford",
+          "st cats",
+          "saint catherine's college oxford",
+          "oxford uni"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "You go to St. Catherine's College, for autumn only. The minimum GPA is 3.8, with 3.9 highly recommended."
+      },
+      {
+        "a": "University of Cambridge",
+        "tier": 10,
+        "aliases": [
+          "cambridge",
+          "cambridge university",
+          "trinity college cambridge",
+          "trinity cambridge",
+          "cambridge trinity",
+          "cambridge trinity college",
+          "trinity cam",
+          "uni of cambridge",
+          "cambridge uni"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "You go to Trinity College, for the full year. Only one or two students get in annually."
+      },
+      {
+        "a": "London School of Economics",
+        "tier": 10,
+        "aliases": [
+          "lse",
+          "london school of economics and political science",
+          "london school of econ",
+          "london school",
+          "london economics"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "No autumn option: its courses for visiting students all last a full year."
+      },
+      {
+        "a": "King's College London",
+        "tier": 30,
+        "aliases": [
+          "kcl",
+          "kings college",
+          "kings",
+          "king's",
+          "kings college of london",
+          "kings london",
+          "london kings college",
+          "kings college ldn"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "Founded in 1829 as the Anglican answer to the secular University College."
+      },
+      {
+        "a": "University College London",
+        "tier": 30,
+        "aliases": [
+          "ucl",
+          "university college",
+          "uni college london",
+          "london university college",
+          "uc london"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "University of Edinburgh",
+        "tier": 30,
+        "aliases": [
+          "edinburgh",
+          "edinburgh university",
+          "edinburg",
+          "edinborough",
+          "edinboro",
+          "edinburough",
+          "uni of edinburgh",
+          "edin",
+          "edi",
+          "edinburgh uni"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Sciences Po",
+        "tier": 30,
+        "aliases": [
+          "science po",
+          "sciences po paris",
+          "sciencespo",
+          "sciences po menton",
+          "institut d'etudes politiques de paris",
+          "institut d'etudes politiques",
+          "iep paris",
+          "paris institute of political studies",
+          "siences po",
+          "iep",
+          "sciences politiques"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ],
+        "note": "You can also go to its Menton campus in the south, with courses in French, Arabic and English."
+      },
+      {
+        "a": "Sorbonne University",
+        "tier": 30,
+        "aliases": [
+          "sorbonne",
+          "la sorbonne",
+          "sorbonne universite",
+          "the sorbonne",
+          "sorbonne paris",
+          "paris sorbonne",
+          "pierre et marie curie",
+          "upmc",
+          "sorbone",
+          "paris 6",
+          "paris 4",
+          "sorbonne uni"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Trinity College Dublin",
+        "tier": 30,
+        "aliases": [
+          "tcd",
+          "dublin",
+          "trinity dublin",
+          "university of dublin",
+          "dublin university",
+          "trinity college of dublin",
+          "trinity college ireland",
+          "trinity ireland",
+          "dublin trinity",
+          "trinity college in dublin"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "Cannot offer on-campus housing. Students find their own rented rooms and sublets."
+      },
+      {
+        "a": "University of Bristol",
+        "tier": 60,
+        "aliases": [
+          "bristol",
+          "bristol university",
+          "bristol uni",
+          "uni of bristol",
+          "bristal",
+          "univ of bristol"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ]
+      },
+      {
+        "a": "Cardiff University",
+        "tier": 85,
+        "aliases": [
+          "cardiff",
+          "university of cardiff",
+          "prifysgol caerdydd",
+          "cardiff uni",
+          "cardif",
+          "university of wales cardiff",
+          "cardiff wales",
+          "uni of cardiff"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ],
+        "note": "The one in Wales. The program page also gives its name in Welsh: Prifysgol Caerdydd."
+      },
+      {
+        "a": "Peking University",
+        "tier": 60,
+        "aliases": [
+          "peking",
+          "pku",
+          "beida",
+          "beijing university",
+          "university of beijing",
+          "university of peking",
+          "peking uni",
+          "beijing uni",
+          "uni of peking"
+        ],
+        "src": [
+          0,
+          1,
+          12
+        ]
+      },
+      {
+        "a": "Renmin University",
+        "tier": 100,
+        "aliases": [
+          "renmin",
+          "renmin university of china",
+          "ruc",
+          "people's university",
+          "peoples university of china",
+          "renda",
+          "ren min",
+          "remin university"
+        ],
+        "src": [
+          0,
+          1,
+          13
+        ],
+        "note": "Also called the People's University. It runs exchanges with roughly 190 universities."
+      },
+      {
+        "a": "Fudan University",
+        "tier": 60,
+        "aliases": [
+          "fudan",
+          "university of fudan",
+          "fudan shanghai",
+          "fudan uni",
+          "fu dan",
+          "shanghai fudan"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ]
+      },
+      {
+        "a": "Waseda University",
+        "tier": 60,
+        "aliases": [
+          "waseda",
+          "university of waseda",
+          "waseda tokyo",
+          "sils",
+          "wasada",
+          "waseda uni",
+          "tokyo waseda",
+          "waseda university tokyo",
+          "waseda japan"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "Its program for visiting Americans takes one student from each partner university."
+      },
+      {
+        "a": "Kyoto Consortium for Japanese Studies",
+        "tier": 85,
+        "aliases": [
+          "kcjs",
+          "kyoto",
+          "kyoto consortium",
+          "kyoto program",
+          "doshisha",
+          "doshisha university"
+        ],
+        "src": [
+          0,
+          1,
+          16,
+          17
+        ],
+        "note": "Run by Columbia on behalf of a group of fourteen American universities."
+      },
+      {
+        "a": "Yonsei University",
+        "tier": 60,
+        "aliases": [
+          "yonsei",
+          "university of yonsei",
+          "yonsei seoul",
+          "yonsei uni",
+          "yonsai",
+          "yeonsei",
+          "yonse",
+          "yonsei korea"
+        ],
+        "src": [
+          0,
+          1,
+          18
+        ]
+      },
+      {
+        "a": "Bocconi University",
+        "tier": 60,
+        "aliases": [
+          "bocconi",
+          "universita bocconi",
+          "bocconi milan",
+          "luigi bocconi",
+          "boconi",
+          "bocchoni",
+          "university of bocconi",
+          "milan bocconi"
+        ],
+        "src": [
+          0,
+          1,
+          19
+        ]
+      },
+      {
+        "a": "University of Bologna",
+        "tier": 60,
+        "aliases": [
+          "bologna",
+          "bologna university",
+          "universita di bologna",
+          "unibo",
+          "bcsp",
+          "alma mater studiorum",
+          "balogna",
+          "university of bolonia",
+          "uni of bologna",
+          "bologna uni",
+          "bologna italy"
+        ],
+        "src": [
+          0,
+          1,
+          20
+        ],
+        "note": "Arguably Europe's oldest university. You can do it in Italian or in English."
+      },
+      {
+        "a": "Free University of Berlin",
+        "tier": 60,
+        "aliases": [
+          "freie universitat berlin",
+          "freie universitat",
+          "fu berlin",
+          "free university",
+          "freie",
+          "fub",
+          "berlin free university",
+          "berlin",
+          "bcgs",
+          "free u berlin",
+          "freie berlin",
+          "freie uni",
+          "freie uni berlin",
+          "free uni berlin",
+          "free uni"
+        ],
+        "src": [
+          0,
+          1,
+          21
+        ]
+      },
+      {
+        "a": "Humboldt University of Berlin",
+        "tier": 85,
+        "aliases": [
+          "humboldt",
+          "humboldt university",
+          "hu berlin",
+          "humboldt universitat",
+          "humboldt berlin",
+          "humbolt",
+          "humbolt university"
+        ],
+        "src": [
+          21
+        ],
+        "note": "Not the home base. Students in the Berlin program also have access to courses here."
+      },
+      {
+        "a": "Technical University of Berlin",
+        "tier": 100,
+        "aliases": [
+          "tu berlin",
+          "technical university",
+          "technische universitat berlin",
+          "technische universitat",
+          "tub",
+          "berlin tech",
+          "berlin technical university"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "École Polytechnique",
+        "tier": 85,
+        "aliases": [
+          "polytechnique",
+          "l'x",
+          "ecole polytechnique paris",
+          "polytechnic",
+          "x",
+          "ecole poly",
+          "ecole polytechnic",
+          "polytechnique paris",
+          "palaiseau",
+          "l'ecole polytechnique"
+        ],
+        "src": [
+          0,
+          1,
+          22
+        ],
+        "note": "Also known as l'X. Visiting students join a bachelor program taught entirely in English."
+      },
+      {
+        "a": "Université Paris Cité",
+        "tier": 85,
+        "aliases": [
+          "paris cite",
+          "paris cite university",
+          "paris city university",
+          "university of paris",
+          "universite de paris",
+          "u paris",
+          "paris university",
+          "paris diderot",
+          "paris 7",
+          "paris descartes",
+          "paris 5",
+          "uni of paris"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Université Paris Nanterre",
+        "tier": 100,
+        "aliases": [
+          "paris nanterre",
+          "nanterre",
+          "nanterre university",
+          "university of nanterre",
+          "paris nanterre university",
+          "paris 10",
+          "paris x",
+          "paris ouest"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Universitat Pompeu Fabra",
+        "tier": 85,
+        "aliases": [
+          "pompeu fabra",
+          "upf",
+          "pompeu fabra university",
+          "pompeu",
+          "pompeu fabra barcelona",
+          "upf barcelona",
+          "pompei fabra",
+          "pompeo fabra",
+          "universidad pompeu fabra",
+          "univ pompeu fabra"
+        ],
+        "src": [
+          0,
+          1,
+          23
+        ],
+        "note": "Created by the government of Catalonia in 1990. You may write exams in Catalan or Spanish."
+      },
+      {
+        "a": "Catholic University of Chile",
+        "tier": 85,
+        "aliases": [
+          "pontificia universidad catolica de chile",
+          "universidad catolica de chile",
+          "universidad catolica",
+          "la catolica",
+          "puc chile",
+          "catholic university",
+          "uc chile",
+          "pontifical catholic university of chile",
+          "catolica",
+          "puc",
+          "cuc",
+          "pontificia",
+          "catholic university chile",
+          "universidad de catolica",
+          "catholic university of chile santiago"
+        ],
+        "src": [
+          0,
+          1,
+          24
+        ]
+      },
+      {
+        "a": "Central European University",
+        "tier": 85,
+        "aliases": [
+          "ceu",
+          "central european",
+          "central european uni",
+          "ceu vienna",
+          "ceu budapest",
+          "central european university vienna",
+          "central europe university"
+        ],
+        "src": [
+          0,
+          1,
+          25
+        ],
+        "note": "Vienna campus only. The university also has a base in Budapest."
+      },
+      {
+        "a": "University of Vienna",
+        "tier": 60,
+        "aliases": [
+          "vienna university",
+          "vienna",
+          "universitat wien",
+          "uni wien",
+          "vienna uni",
+          "uni of vienna",
+          "univ of vienna"
+        ],
+        "src": [
+          26
+        ],
+        "note": "Home base of the autumn Vienna civ program. The university dates from the fourteenth century."
+      },
+      {
+        "a": "Hebrew University of Jerusalem",
+        "tier": 60,
+        "aliases": [
+          "hebrew university",
+          "hebrew u",
+          "hebrew uni",
+          "huji",
+          "hebrew",
+          "jerusalem",
+          "jerusalem university",
+          "university of jerusalem",
+          "rothberg",
+          "rothberg international school",
+          "mount scopus",
+          "hebrew university jerusalem"
+        ],
+        "src": [
+          27
+        ],
+        "note": "Campus of the Jerusalem civ program. The Spring 2027 group goes to Rome instead."
+      }
+    ]
+  },
+  {
+    "id": "academics-art-class",
+    "category": "academics",
+    "prompt": "Name a visual arts class at UChicago.",
+    "hint": "Any ARTV number in this year's College Catalog.",
+    "rule": "Accept any course with an ARTV (Visual Arts) number in the 2026-2027 College Catalog, whether listed on the Visual Arts page or given as an equivalent number on another program's page, and including those marked as not offered this year. That takes in film, architecture, theater design and art history courses if they carry an ARTV number. Sister courses in one medium or sequence count as one answer, and a plain name for the medium, a common technique within it (watercolor, etching, figure drawing) or the topic a course covers counts for that course. Reject courses with no ARTV number, such as most ARTH and MADD courses, and media no ARTV course teaches, such as glassblowing.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/visualarts/",
+        "title": "Visual Arts, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/MediaArtsandDesign/",
+        "title": "Media Arts and Design, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/humanrights/",
+        "title": "Human Rights, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/creativewriting/",
+        "title": "Creative Writing, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/theaterperformancestudies/",
+        "title": "Theater and Performance Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/genderstudies/",
+        "title": "Gender and Sexuality Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/cinemamediastudies/",
+        "title": "Cinema and Media Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "https://dova.uchicago.edu/undergraduate/courses-0",
+        "title": "Courses, Department of Visual Arts"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Visual Language",
+        "tier": 10,
+        "aliases": [
+          "visual language on images",
+          "visual language on objects",
+          "visual language on time and space",
+          "on images",
+          "on objects",
+          "on time and space",
+          "time and space",
+          "vis lang",
+          "visual languages",
+          "arts core",
+          "art core",
+          "core art",
+          "artv 101",
+          "artv 102",
+          "artv 103",
+          "2d art",
+          "3d art",
+          "visual language images",
+          "visual language objects",
+          "studio art",
+          "artv 10100",
+          "10100",
+          "artv 10200",
+          "10200",
+          "artv 10300",
+          "10300",
+          "visual language time and space",
+          "intro to art",
+          "introduction to art",
+          "intro to visual arts",
+          "introduction to visual arts",
+          "art 101",
+          "core art class",
+          "visual arts core",
+          "2d design",
+          "3d design",
+          "visual language class"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Three versions: images, objects, and time and space. Each one counts for the arts core."
+      },
+      {
+        "a": "Introduction to Painting",
+        "tier": 10,
+        "aliases": [
+          "painting",
+          "intro to painting",
+          "paint",
+          "painting class",
+          "oil painting",
+          "painting 1",
+          "painting i",
+          "painting 2",
+          "painting ii",
+          "introduction to painting ii",
+          "introduction to painting i",
+          "intro to painting 2",
+          "painting studio",
+          "advanced painting",
+          "painting 101",
+          "acrylic painting",
+          "artv 22000",
+          "22000",
+          "artv 22002",
+          "22002",
+          "artv 27200",
+          "27200",
+          "artv 27207",
+          "27207",
+          "intermediate painting",
+          "abstract painting",
+          "watercolor",
+          "watercolour",
+          "watercolor painting"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Drawing Concepts",
+        "tier": 10,
+        "aliases": [
+          "drawing",
+          "intro to drawing",
+          "introduction to drawing",
+          "drawing class",
+          "drawing 101",
+          "sketching",
+          "draw",
+          "concepts of drawing",
+          "artv 21702",
+          "21702",
+          "figure drawing",
+          "life drawing",
+          "drawing 1",
+          "still life drawing",
+          "charcoal drawing"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to Black and White Film Photography",
+        "tier": 30,
+        "aliases": [
+          "photography",
+          "intro to photography",
+          "introduction to photography",
+          "photo",
+          "film photography",
+          "black and white photography",
+          "black and white film photography",
+          "darkroom",
+          "photo class",
+          "intro to photo",
+          "photography 1",
+          "b and w photography",
+          "analog photography",
+          "35mm photography",
+          "artv 24000",
+          "24000",
+          "black and white",
+          "film photo",
+          "photo 1",
+          "photo i",
+          "photography i",
+          "black and white photo",
+          "b and w photo",
+          "bw photo",
+          "black and white film",
+          "darkroom photography",
+          "darkroom class"
+        ],
+        "src": [
+          0
+        ],
+        "note": "You bring your own 35mm camera. Some film and paper are provided."
+      },
+      {
+        "a": "Introduction to Sculpture",
+        "tier": 30,
+        "aliases": [
+          "sculpture",
+          "intro to sculpture",
+          "sculpting",
+          "sculpture class",
+          "welding",
+          "woodworking",
+          "metalworking",
+          "metal fabrication",
+          "sculpture 101",
+          "sculpure",
+          "artv 22200",
+          "22200",
+          "advanced problems in sculpture",
+          "advanced sculpture",
+          "sculpture 2",
+          "sculpture 1",
+          "wood carving",
+          "carving",
+          "welding class",
+          "woodworking class",
+          "wood shop"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "The basics here include welding and woodworking."
+      },
+      {
+        "a": "Ceramics: The Hand Built World for Decorative Surfaces",
+        "tier": 30,
+        "aliases": [
+          "ceramics",
+          "ceramic",
+          "pottery",
+          "clay",
+          "hand building",
+          "handbuilding",
+          "intro to ceramics",
+          "ceramics class",
+          "hand built world",
+          "the hand built world",
+          "seramics",
+          "handbuilt ceramics",
+          "artv 22328",
+          "22328",
+          "wheel throwing",
+          "pottery class",
+          "pottery wheel",
+          "ceramics 101"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Surface tricks include sgraffito, decals and image transfer."
+      },
+      {
+        "a": "Printmaking",
+        "tier": 30,
+        "aliases": [
+          "intro to printmaking",
+          "introduction to printmaking",
+          "print making",
+          "printmaking 1",
+          "printmaking i",
+          "the reproducible image",
+          "reproducible image",
+          "the layered image",
+          "layered image",
+          "woodblock printing",
+          "woodcut",
+          "relief printing",
+          "block printing",
+          "prints",
+          "artv 21490",
+          "21490",
+          "artv 21510",
+          "21510",
+          "print",
+          "printing",
+          "etching",
+          "intaglio",
+          "drypoint",
+          "lithography",
+          "monoprint",
+          "monotype",
+          "linocut",
+          "screen printing",
+          "screenprinting",
+          "screen print",
+          "silkscreen",
+          "silk screening",
+          "the layered image printmaking 1",
+          "the reproducible image printmaking 1",
+          "printmaking class"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "There are two first courses. One of them teaches Japanese and Western woodblock."
+      },
+      {
+        "a": "Introduction to Color Photography",
+        "tier": 30,
+        "aliases": [
+          "color photography",
+          "intro to color photography",
+          "color photo",
+          "colour photography",
+          "digital photography",
+          "digital photo",
+          "color film photography",
+          "dslr photography",
+          "artv 24004",
+          "24004",
+          "color film"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Media Art and Design Practice",
+        "tier": 30,
+        "aliases": [
+          "media art and design",
+          "media arts and design",
+          "media art",
+          "media arts",
+          "madd core",
+          "digital art",
+          "new media art",
+          "media design",
+          "media art practice",
+          "madd 16210",
+          "artv 16210",
+          "16210",
+          "memes",
+          "meme",
+          "app design",
+          "web design",
+          "glitch art",
+          "new media",
+          "interactive art",
+          "digital fabrication",
+          "digital media"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The internet meme is a listed area of study."
+      },
+      {
+        "a": "Animation: Practices & Principles",
+        "tier": 30,
+        "aliases": [
+          "animation",
+          "intro to animation",
+          "animation practices",
+          "animation class",
+          "stop motion",
+          "animating",
+          "principles of animation",
+          "hand drawn animation",
+          "animation principles",
+          "artv 20035",
+          "20035",
+          "2d animation",
+          "computer animation",
+          "animation 101"
+        ],
+        "src": [
+          0
+        ],
+        "note": "No drawing experience required."
+      },
+      {
+        "a": "Color Theory and Practice",
+        "tier": 30,
+        "aliases": [
+          "color theory",
+          "colour theory",
+          "color",
+          "color mixing",
+          "color theory class",
+          "color class",
+          "artv 21900",
+          "21900"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Contemporary Art",
+        "tier": 30,
+        "aliases": [
+          "modern art",
+          "contemporary art history",
+          "contemporary",
+          "contemp art",
+          "intro to contemporary art",
+          "postmodern art",
+          "pop art",
+          "conceptual art",
+          "artv 20006",
+          "20006"
+        ],
+        "src": [
+          0
+        ],
+        "note": "One topic is what happens to art when it engages with everything."
+      },
+      {
+        "a": "Video",
+        "tier": 30,
+        "aliases": [
+          "video art",
+          "video workshop",
+          "video production",
+          "intro to video",
+          "video 1",
+          "video i",
+          "video making",
+          "video class",
+          "artv 23801",
+          "23801",
+          "artv 23806",
+          "23806",
+          "experimental video",
+          "intro to video art",
+          "video 2",
+          "video ii"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Introduction to Film Analysis",
+        "tier": 30,
+        "aliases": [
+          "film analysis",
+          "intro to film analysis",
+          "intro to film",
+          "introduction to film",
+          "film",
+          "film class",
+          "film studies",
+          "analyzing film",
+          "artv 20300",
+          "20300"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Collage",
+        "tier": 60,
+        "aliases": [
+          "collage class",
+          "collaging",
+          "collages",
+          "intro to collage",
+          "colage",
+          "artv 24201",
+          "24201",
+          "mixed media"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Architecture Studio: Bodies, Objects, Spaces",
+        "tier": 60,
+        "aliases": [
+          "architecture",
+          "architecture studio",
+          "intro to architecture",
+          "bodies objects spaces",
+          "arch studio",
+          "bodies objects and spaces",
+          "architecture class",
+          "artv 22410",
+          "22410"
+        ],
+        "src": [
+          0
+        ],
+        "note": "You build an object the size of a body, then design a room for it."
+      },
+      {
+        "a": "Architecture Studio: Drawing, Visualization & Modeling",
+        "tier": 60,
+        "aliases": [
+          "architectural drawing",
+          "architecture drawing",
+          "architectural skills in depth",
+          "drawing visualization and modeling",
+          "drawing visualization modeling",
+          "architectural skills",
+          "architecture modeling",
+          "architecture drawing visualization and modeling architectural skills in depth",
+          "artv 22512",
+          "22512",
+          "architecture studio drawing visualization and modeling architectural skills in depth",
+          "3d modeling",
+          "digital modeling"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Experimental Drawing",
+        "tier": 60,
+        "aliases": [
+          "abstract drawing",
+          "non objective drawing",
+          "experimental draw",
+          "exp drawing",
+          "advanced drawing",
+          "artv 24709",
+          "24709"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Experimental Printmaking",
+        "tier": 60,
+        "aliases": [
+          "advanced printmaking",
+          "printmaking 2",
+          "printmaking ii",
+          "exp printmaking",
+          "alternative printmaking",
+          "artv 21600",
+          "21600"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Experimental Animation",
+        "tier": 60,
+        "aliases": [
+          "experimental animation exploring manual techniques",
+          "experimental animation digital and camera less production",
+          "exploring manual techniques",
+          "manual animation",
+          "camera less animation",
+          "digital animation",
+          "advanced animation",
+          "artv 23804",
+          "23804",
+          "artv 23809",
+          "23809"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Typography",
+        "tier": 60,
+        "aliases": [
+          "intro to typography",
+          "introduction to typography",
+          "advanced typography",
+          "typeface design",
+          "fonts",
+          "type design",
+          "font design",
+          "typography 1",
+          "lettering",
+          "artv 21808",
+          "21808",
+          "artv 20312",
+          "20312",
+          "typography class"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The advanced version runs from type foundries to variable type."
+      },
+      {
+        "a": "Intro to Genres: Graphic Design",
+        "tier": 30,
+        "aliases": [
+          "graphic design",
+          "intro to graphic design",
+          "introduction to graphic design",
+          "graphics design",
+          "graphic design class",
+          "crwr 12181",
+          "design",
+          "artv 20038",
+          "20038"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Photocopiers are among the design tools."
+      },
+      {
+        "a": "Graphic Design and Social Movements",
+        "tier": 85,
+        "aliases": [
+          "social movements",
+          "graphic design social movements",
+          "protest posters",
+          "protest art",
+          "political posters",
+          "poster design",
+          "posters",
+          "artv 20036",
+          "20036"
+        ],
+        "src": [
+          2
+        ],
+        "note": "The particular focus is the labor movement."
+      },
+      {
+        "a": "16mm Filmmaking",
+        "tier": 60,
+        "aliases": [
+          "filmmaking",
+          "introduction to 16mm filmmaking",
+          "intro to 16mm filmmaking",
+          "intermediate 16mm filmmaking",
+          "16mm",
+          "16mm film",
+          "16 mm filmmaking",
+          "film making",
+          "film production",
+          "intro to filmmaking",
+          "making movies",
+          "16 millimeter filmmaking",
+          "artv 23808",
+          "23808",
+          "artv 28001",
+          "28001",
+          "cinematography",
+          "intermediate filmmaking",
+          "intro to film production",
+          "introduction to film production"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "The gear includes a Bolex camera and a Sekonic light meter."
+      },
+      {
+        "a": "Documentary Production",
+        "tier": 60,
+        "aliases": [
+          "documentary",
+          "documentaries",
+          "documentary filmmaking",
+          "documentary production i",
+          "documentary production ii",
+          "documentary production 1",
+          "documentary production 2",
+          "documentary film",
+          "doc production",
+          "intro to documentary",
+          "artv 23930",
+          "23930",
+          "artv 23931",
+          "23931"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "ARTGAMES",
+        "tier": 60,
+        "aliases": [
+          "art games",
+          "artgame",
+          "video games",
+          "video game design",
+          "game design",
+          "games",
+          "games as art",
+          "video game art",
+          "making video games",
+          "game art",
+          "artv 25403",
+          "25403"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Walking simulators and metagames count as homework."
+      },
+      {
+        "a": "Virtual Reality Production",
+        "tier": 60,
+        "aliases": [
+          "virtual reality",
+          "vr",
+          "vr production",
+          "vr class",
+          "virtual reality art",
+          "making vr",
+          "artv 27920",
+          "27920"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Augmented Reality Production",
+        "tier": 85,
+        "aliases": [
+          "augmented reality",
+          "ar",
+          "ar production",
+          "ar class",
+          "augmented reality art",
+          "artv 27921",
+          "27921"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Costume Design and Technology for the Stage",
+        "tier": 60,
+        "aliases": [
+          "costume design",
+          "costumes",
+          "costume",
+          "costume design and technology",
+          "costuming",
+          "stage costumes",
+          "intro to costume design",
+          "costume class",
+          "artv 24554",
+          "24554"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Costume Construction for Fashion and Performance",
+        "tier": 60,
+        "aliases": [
+          "costume construction",
+          "sewing",
+          "fashion",
+          "fashion design",
+          "garment construction",
+          "making clothes",
+          "clothing design",
+          "costume making",
+          "fashion class",
+          "artv 27530",
+          "27530",
+          "textiles",
+          "fabric",
+          "sewing class"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The final project is a finished garment."
+      },
+      {
+        "a": "Costuming the Shape of Heroes and Villains",
+        "tier": 100,
+        "aliases": [
+          "heroes and villains",
+          "costuming heroes and villains",
+          "superhero costumes",
+          "heroes villains",
+          "shape of heroes and villains",
+          "villains",
+          "artv 20209",
+          "20209"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to Puppetry",
+        "tier": 60,
+        "aliases": [
+          "puppetry",
+          "puppets",
+          "puppet",
+          "intro to puppetry",
+          "puppet making",
+          "puppet class",
+          "puppeteering",
+          "puppet theater",
+          "shadow puppets",
+          "pupetry",
+          "artv 27700",
+          "27700",
+          "mask performance"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bunraku, shadow puppets and toy theater all get a turn."
+      },
+      {
+        "a": "Stage Design: Worldbuilding",
+        "tier": 60,
+        "aliases": [
+          "stage design",
+          "worldbuilding",
+          "world building",
+          "theater design",
+          "theatre design",
+          "intro to stage design",
+          "artv 20813",
+          "20813"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Scenic Design & Technology",
+        "tier": 60,
+        "aliases": [
+          "scenic design",
+          "set design",
+          "set building",
+          "scenic design and tech",
+          "scenery",
+          "set construction",
+          "sets",
+          "building sets",
+          "artv 20217",
+          "20217"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Scenography: Static and Kinetic Forms",
+        "tier": 100,
+        "aliases": [
+          "scenography",
+          "static and kinetic forms",
+          "senography",
+          "scenography static kinetic",
+          "artv 20208",
+          "20208"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Scene Painting",
+        "tier": 85,
+        "aliases": [
+          "scenic painting",
+          "painting scenery",
+          "painting sets",
+          "set painting",
+          "faux painting",
+          "theatrical painting",
+          "artv 20025",
+          "20025"
+        ],
+        "src": [
+          0
+        ],
+        "note": "By the end you can fake a surface with paint."
+      },
+      {
+        "a": "Projection Design & Technology",
+        "tier": 85,
+        "aliases": [
+          "projection design",
+          "projections",
+          "projection",
+          "projection mapping",
+          "projection design and tech",
+          "artv 20744",
+          "20744"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Painting with Light in Space",
+        "tier": 85,
+        "aliases": [
+          "painting with light",
+          "light painting",
+          "light art",
+          "painting light",
+          "projected light",
+          "artv 20944",
+          "20944"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Model Making: Sustainable and Creative Environments",
+        "tier": 85,
+        "aliases": [
+          "model making",
+          "modelmaking",
+          "scale models",
+          "sustainable and creative environments",
+          "building models",
+          "model building",
+          "sustainable model making",
+          "artv 20850",
+          "20850"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mold-Making and Casting",
+        "tier": 60,
+        "aliases": [
+          "mold making",
+          "casting",
+          "moldmaking",
+          "molds",
+          "plaster casting",
+          "life casting",
+          "mould making",
+          "mold making class",
+          "plaster",
+          "artv 24504",
+          "24504"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Life casting is one of the demonstrations."
+      },
+      {
+        "a": "Spectacle in Miniature",
+        "tier": 85,
+        "aliases": [
+          "miniatures",
+          "miniature",
+          "spectacle miniature",
+          "tiny theater",
+          "minis",
+          "artv 20216",
+          "20216"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mechanical contraptions are welcome."
+      },
+      {
+        "a": "The Zine: Where Ideas and Drawing Come Together",
+        "tier": 60,
+        "aliases": [
+          "the zine",
+          "zines",
+          "zine making",
+          "zine class",
+          "making zines",
+          "where ideas and drawing come together",
+          "artv 21006",
+          "21006"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Doodling is an official part of the weekly work."
+      },
+      {
+        "a": "Designing a Jewelry Collection for Paris Fashion Week",
+        "tier": 85,
+        "aliases": [
+          "paris fashion week",
+          "jewelry",
+          "jewelry design",
+          "jewelry making",
+          "jewellery",
+          "paris art fashion and commerce",
+          "art fashion and commerce",
+          "designing a jewelry collection",
+          "fashion week",
+          "jewelry class",
+          "paris art fashion and commerce designing a jewelry collection for paris fashion week",
+          "artv 21009",
+          "21009",
+          "art fashion and commerce designing a jewelry collection for paris fashion week"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The whole class acts as one jewelry house and makes one shared collection."
+      },
+      {
+        "a": "Florence: Drawing Through the World",
+        "tier": 60,
+        "aliases": [
+          "florence",
+          "drawing through the world",
+          "florence drawing",
+          "drawing in florence",
+          "september in florence",
+          "art in florence",
+          "florence study abroad",
+          "artv 15601",
+          "15601"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The September course for 2026 began on August 22. It counts for the arts core."
+      },
+      {
+        "a": "On Images: Picturing Paris, repetition or revelation?",
+        "tier": 85,
+        "aliases": [
+          "picturing paris",
+          "on images picturing paris",
+          "repetition or revelation",
+          "photography in paris",
+          "paris study abroad",
+          "drawing in paris",
+          "artv 15700",
+          "15700",
+          "picturing paris repetition or revelation"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Drawing in the World",
+        "tier": 85,
+        "aliases": [
+          "outdoor drawing",
+          "plein air",
+          "plein air drawing",
+          "drawing outside",
+          "drawing outdoors",
+          "landscape drawing",
+          "plein air painting",
+          "artv 21710",
+          "21710"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Every class begins outdoors."
+      },
+      {
+        "a": "Studio Practice",
+        "tier": 85,
+        "aliases": [
+          "art practice",
+          "daily practice",
+          "studio practise",
+          "contemporary art practice",
+          "artv studio practice",
+          "artv 21800",
+          "21800"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Studio Project",
+        "tier": 60,
+        "aliases": [
+          "studio project 1",
+          "studio project 2",
+          "studio project 3",
+          "studio project i",
+          "studio project ii",
+          "studio project iii",
+          "art thesis",
+          "senior studio",
+          "studio track",
+          "studio projects",
+          "thesis studio",
+          "artv 29600",
+          "29600",
+          "artv 29850",
+          "29850",
+          "artv 29900",
+          "29900",
+          "senior seminar",
+          "senior project",
+          "senior thesis",
+          "art capstone"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Parts one and two are for majors. Part three is only for the Studio Track."
+      },
+      {
+        "a": "Independent Study in Visual Arts",
+        "tier": 60,
+        "aliases": [
+          "independent study",
+          "reading course",
+          "reading and research",
+          "art independent study",
+          "visual arts independent study",
+          "reading and research course",
+          "artv 29700",
+          "29700"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Combustion Aesthetics",
+        "tier": 100,
+        "aliases": [
+          "combustion",
+          "fire",
+          "fire art",
+          "fire class",
+          "aesthetics of combustion",
+          "combustion esthetics",
+          "artv 20045",
+          "20045"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The reading of fire stretches from concrete and plastics to blues and metal music."
+      },
+      {
+        "a": "Untidy Objects",
+        "tier": 100,
+        "aliases": [
+          "untidy",
+          "messy objects",
+          "untidy object",
+          "plants and sculpture",
+          "art with plants",
+          "artv 22321",
+          "22321"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Sculpture meets gardening here."
+      },
+      {
+        "a": "On Art and Life",
+        "tier": 85,
+        "aliases": [
+          "art and life",
+          "on art and life class",
+          "art life",
+          "art and culture",
+          "artv 26214",
+          "26214"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Art & Machine Intelligence",
+        "tier": 60,
+        "aliases": [
+          "ai art",
+          "machine intelligence",
+          "art and ai",
+          "art and artificial intelligence",
+          "ai",
+          "generative ai art",
+          "artificial intelligence art",
+          "machine learning art",
+          "artv 22501",
+          "22501",
+          "ai class",
+          "ai art class"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The history starts with parlor games of the 18th century."
+      },
+      {
+        "a": "Computational Imaging",
+        "tier": 85,
+        "aliases": [
+          "photoshop",
+          "digital imaging",
+          "computer art",
+          "computer imaging",
+          "computational image",
+          "computer graphics",
+          "artv 22500",
+          "22500",
+          "photoshop class"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Data and Algorithm in Art",
+        "tier": 85,
+        "aliases": [
+          "data and algorithms in art",
+          "data art",
+          "algorithmic art",
+          "algorithms in art",
+          "data and art",
+          "generative art",
+          "data visualization",
+          "artv 22502",
+          "22502"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Metamedia",
+        "tier": 100,
+        "aliases": [
+          "meta media",
+          "metamedium",
+          "algorithms as art",
+          "metadata as content",
+          "artv 25402",
+          "25402"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Sound / Image Mapping",
+        "tier": 100,
+        "aliases": [
+          "sound image mapping",
+          "sound mapping",
+          "sound and image mapping",
+          "music visualization",
+          "sound and image",
+          "synesthesia",
+          "artv 27922",
+          "27922"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Color organs from the 19th century are part of the story."
+      },
+      {
+        "a": "Experimental Captures",
+        "tier": 100,
+        "aliases": [
+          "experimental capture",
+          "motion capture",
+          "photogrammetry",
+          "laser scanning",
+          "3d scanning",
+          "experimental cameras",
+          "artv 27923",
+          "27923"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Thinking About and Making Pictures",
+        "tier": 85,
+        "aliases": [
+          "making pictures",
+          "thinking about pictures",
+          "advanced photography",
+          "intermediate photography",
+          "photography 2",
+          "thinking and making pictures",
+          "artv 24007",
+          "24007"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Photo/Modernism/Esthetic",
+        "tier": 100,
+        "aliases": [
+          "photo modernism esthetic",
+          "history of photography",
+          "photography history",
+          "photo modernism aesthetic",
+          "photo modernism",
+          "artv 20704",
+          "20704"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Minimalist Experiment in Film and Video",
+        "tier": 100,
+        "aliases": [
+          "minimalist film",
+          "minimalist experiment",
+          "minimalism",
+          "minimalist video",
+          "minimalist experiments in film and video",
+          "minimalist film and video",
+          "artv 23805",
+          "23805"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Expanded Cinema",
+        "tier": 85,
+        "aliases": [
+          "expanded film",
+          "outdoor projection",
+          "cinema expanded",
+          "video installation",
+          "artv 23861",
+          "23861"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The finale is a projection outdoors on or near campus."
+      },
+      {
+        "a": "Framing, Re-framing, and Un-framing Cinema",
+        "tier": 100,
+        "aliases": [
+          "framing cinema",
+          "reframing cinema",
+          "framing reframing and unframing cinema",
+          "unframing cinema",
+          "framing reframing unframing cinema",
+          "artv 20805",
+          "20805"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "History of International Cinema",
+        "tier": 60,
+        "aliases": [
+          "international cinema",
+          "film history",
+          "history of cinema",
+          "silent film",
+          "silent era",
+          "sound era to 1960",
+          "history of film",
+          "history of international cinema i silent era",
+          "history of international cinema ii sound era to 1960",
+          "history of international cinema i",
+          "history of international cinema ii",
+          "cinema history",
+          "world cinema",
+          "silent films",
+          "artv 20002",
+          "20002",
+          "artv 20003",
+          "20003"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago Film History",
+        "tier": 85,
+        "aliases": [
+          "chicago film",
+          "chicago films",
+          "chicago movies",
+          "films of chicago",
+          "history of chicago film",
+          "chicago cinema",
+          "artv 20750",
+          "20750"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Chris Marker",
+        "tier": 100,
+        "aliases": [
+          "la jetee",
+          "marker",
+          "sans soleil",
+          "chris marker films",
+          "chris marker class",
+          "artv 20032",
+          "20032"
+        ],
+        "src": [
+          0
+        ],
+        "note": "He made a film almost entirely from still photographs."
+      },
+      {
+        "a": "Theories of Media",
+        "tier": 85,
+        "aliases": [
+          "media theory",
+          "theory of media",
+          "theories media",
+          "media theories",
+          "artv 20400",
+          "20400"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Metapictures",
+        "tier": 100,
+        "aliases": [
+          "meta pictures",
+          "metapicture",
+          "pictures within pictures",
+          "pictures of pictures",
+          "artv 20022",
+          "20022"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The duck or rabbit drawing is one of the suggested examples."
+      },
+      {
+        "a": "The Sonic Image",
+        "tier": 100,
+        "aliases": [
+          "sonic image",
+          "sonic images",
+          "sound studies",
+          "sound art",
+          "artv 20351",
+          "20351"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Introduction to Art, Technology, and Media",
+        "tier": 85,
+        "aliases": [
+          "art technology and media",
+          "art and technology",
+          "intro to art technology and media",
+          "art tech and media",
+          "technology and art",
+          "art and tech",
+          "artv 20315",
+          "20315"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Philippe Parreno's Media Temporalities",
+        "tier": 100,
+        "aliases": [
+          "philippe parreno",
+          "parreno",
+          "media temporalities",
+          "phillipe parreno",
+          "philippe parreno media temporalities",
+          "artv 20320",
+          "20320"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Staging the Internet",
+        "tier": 100,
+        "aliases": [
+          "stage the internet",
+          "internet",
+          "internet theater",
+          "internet art",
+          "staging internet",
+          "theater of the internet",
+          "artv 20214",
+          "20214"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Contemporary Political Strategies in Performance",
+        "tier": 100,
+        "aliases": [
+          "political strategies in performance",
+          "political performance",
+          "political art",
+          "art and politics",
+          "political strategies",
+          "political theater",
+          "artv 20213",
+          "20213"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The art strike is one of the strategies."
+      },
+      {
+        "a": "Imagining Futures: Speculative Design and Social Justice",
+        "tier": 100,
+        "aliases": [
+          "imagining futures",
+          "speculative design",
+          "design and social justice",
+          "speculative design and social justice",
+          "afrofuturism",
+          "art and social justice",
+          "artv 21110",
+          "21110"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Blog posts and art projects replace the usual midterm essay and final paper."
+      },
+      {
+        "a": "Alternate Reality Games: Theory and Production",
+        "tier": 85,
+        "aliases": [
+          "alternate reality games",
+          "alternate reality game",
+          "args",
+          "arg",
+          "alternate reality",
+          "transmedia games",
+          "alternate reality game design",
+          "artv 20700",
+          "20700"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Playable Theater and Transmedia Games",
+        "tier": 100,
+        "aliases": [
+          "playable theater",
+          "playable theatre",
+          "interactive theater",
+          "playable theater and games",
+          "larp",
+          "larping",
+          "immersive theater",
+          "artv 20875",
+          "20875"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to Digital Embodiment",
+        "tier": 100,
+        "aliases": [
+          "digital embodiment",
+          "intro to digital embodiment",
+          "digital identity",
+          "online identity",
+          "digital bodies",
+          "artv 20701",
+          "20701"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to Performance Installation",
+        "tier": 85,
+        "aliases": [
+          "performance installation",
+          "intro to performance installation",
+          "installation art",
+          "installation",
+          "installations",
+          "performance installations",
+          "artv 20207",
+          "20207"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Performance Art Installation: Imagining the End",
+        "tier": 85,
+        "aliases": [
+          "performance art",
+          "imagining the end",
+          "performance art installation",
+          "end of the world",
+          "the end of the world",
+          "apocalypse",
+          "artv 20945",
+          "20945"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Performance as Event",
+        "tier": 100,
+        "aliases": [
+          "performance event",
+          "performance as an event",
+          "performance as events",
+          "artv 20703",
+          "20703"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Scores and Graphic Performance",
+        "tier": 100,
+        "aliases": [
+          "graphic scores",
+          "scores",
+          "graphic score",
+          "graphic performance",
+          "performance scores",
+          "scores and performance",
+          "artv 24118",
+          "24118"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Site-Based Practice: Choreographing the Smart Museum",
+        "tier": 85,
+        "aliases": [
+          "site based practice",
+          "choreographing the smart museum",
+          "choreographing the smart",
+          "choreographing the logan center",
+          "site based practice choreographing the logan center",
+          "choreographing logan",
+          "dance",
+          "choreography",
+          "site specific dance",
+          "smart museum",
+          "logan center",
+          "artv 20027",
+          "20027",
+          "artv 20628",
+          "20628"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Dancers get the Smart Museum in one version and the Logan Center in the other."
+      },
+      {
+        "a": "How Design Thinks",
+        "tier": 100,
+        "aliases": [
+          "design thinking",
+          "how designers think",
+          "design process",
+          "how design thinks class",
+          "artv 20026",
+          "20026"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Adaptation: Text and Image",
+        "tier": 100,
+        "aliases": [
+          "text and image",
+          "adaptation",
+          "comics",
+          "picture books",
+          "image and text",
+          "graphic novels",
+          "comic books",
+          "adaptation text image",
+          "artv 20215",
+          "20215"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Adaptation Laboratory: Staging Berlin at Court Theatre",
+        "tier": 100,
+        "aliases": [
+          "adaptation laboratory",
+          "staging berlin",
+          "staging berlin at court theatre",
+          "court theatre",
+          "berlin",
+          "adaptation lab",
+          "court theater",
+          "artv 20807",
+          "20807"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The source is a graphic novel by Jason Lutes that ran from 2000 to 2018."
+      },
+      {
+        "a": "Expositions Practicum",
+        "tier": 100,
+        "aliases": [
+          "expositions",
+          "expositions magazine",
+          "magazine",
+          "exposition practicum",
+          "magazine design",
+          "expositions mag",
+          "artv 20808",
+          "20808"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Writing Art Criticism",
+        "tier": 85,
+        "aliases": [
+          "art criticism",
+          "art critic",
+          "art reviews",
+          "writing about art criticism",
+          "art critique",
+          "criticism",
+          "artv 27314",
+          "27314"
+        ],
+        "src": [
+          0
+        ],
+        "note": "You write six exhibition reviews and substantially rewrite four."
+      },
+      {
+        "a": "Creative Writing Studio: Writing About the Arts",
+        "tier": 85,
+        "aliases": [
+          "writing about the arts",
+          "writing about art",
+          "art writing",
+          "creative writing studio",
+          "arts writing",
+          "creative writing",
+          "artv 20244",
+          "20244"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Do You Read Me? Curating Postwar Artists' Books",
+        "tier": 100,
+        "aliases": [
+          "do you read me",
+          "artists books",
+          "artist books",
+          "artist book",
+          "curating",
+          "curating artists books",
+          "book arts",
+          "curation",
+          "curating postwar artists books",
+          "do you read me curating postwar artistss books",
+          "artv 20642",
+          "20642"
+        ],
+        "src": [
+          0
+        ],
+        "note": "One book in the course description comes with a sack of flour."
+      },
+      {
+        "a": "Unwrapping: Art and Money",
+        "tier": 85,
+        "aliases": [
+          "art and money",
+          "unwrapping",
+          "art market",
+          "the art market",
+          "art business",
+          "business of art",
+          "money",
+          "artv 20991",
+          "20991"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Institution/Critique: Within, Against, Beyond",
+        "tier": 100,
+        "aliases": [
+          "institutional critique",
+          "institution critique",
+          "within against beyond",
+          "institution critique within against beyond",
+          "critique",
+          "artv 28818",
+          "28818"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "What Was Art? What Is Art? What Will Art Be?",
+        "tier": 85,
+        "aliases": [
+          "what is art",
+          "what was art",
+          "what will art be",
+          "what was art what is art",
+          "art theory",
+          "philosophy of art",
+          "artv 20618",
+          "20618"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Arts + Public Life",
+        "tier": 85,
+        "aliases": [
+          "arts and public life",
+          "arts public life",
+          "apl",
+          "arts block",
+          "cultural stewardship",
+          "art and public life",
+          "arts public life relationships engagement and cultural stewardship on chicagos south side",
+          "arts and public life relationships engagement and cultural stewardship on chicagos south side",
+          "public life",
+          "artv 20707",
+          "20707"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Most meetings are on the Arts Block in Washington Park."
+      },
+      {
+        "a": "Urban Studies: Placemaking",
+        "tier": 85,
+        "aliases": [
+          "placemaking",
+          "place making",
+          "urban studies",
+          "urban design",
+          "theaster gates",
+          "place lab",
+          "artv 20663",
+          "20663",
+          "urban planning",
+          "city planning"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Classroom hours are spent with Theaster Gates."
+      },
+      {
+        "a": "Public Art, Land Art in Europe",
+        "tier": 85,
+        "aliases": [
+          "public art",
+          "land art",
+          "public art and land art",
+          "public art land art",
+          "land art in europe",
+          "gold gorvy traveling seminar",
+          "public art land art in europe gold gorvy traveling seminar",
+          "earthworks",
+          "traveling seminar",
+          "artv 20461",
+          "20461"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Two weeks of travel take in Kassel and Muenster."
+      },
+      {
+        "a": "Art and Ethnography",
+        "tier": 100,
+        "aliases": [
+          "ethnography",
+          "art ethnography",
+          "ethnography and art",
+          "ethnographic art",
+          "art and anthropology",
+          "artv 20303",
+          "20303"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Art and the Archive in Greater Latin America",
+        "tier": 100,
+        "aliases": [
+          "latin american art",
+          "art and the archive",
+          "art and archives",
+          "art in latin america",
+          "archives",
+          "art and archive in latin america",
+          "artv 20017",
+          "20017"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Introduction to Art, Religion, and Spirituality",
+        "tier": 85,
+        "aliases": [
+          "art and religion",
+          "religious art",
+          "art religion and spirituality",
+          "intro to art religion and spirituality",
+          "spirituality",
+          "religion and art",
+          "art and spirituality",
+          "artv 20804",
+          "20804"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Art as Biblical Interpretation",
+        "tier": 85,
+        "aliases": [
+          "biblical art",
+          "bible art",
+          "art and the bible",
+          "biblical interpretation",
+          "christian art",
+          "the bible in art",
+          "artv 20811",
+          "20811"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Iconoclasm and typology are both on the topic list."
+      },
+      {
+        "a": "Scroll, Screen, Stela: East Asian Art and Its Mediums",
+        "tier": 85,
+        "aliases": [
+          "east asian art",
+          "scroll screen stela",
+          "asian art",
+          "chinese art",
+          "japanese art",
+          "east asian art and its mediums",
+          "scroll screen and stela",
+          "korean art",
+          "artv 20816",
+          "20816"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Diasporic Practices in Contemporary Art",
+        "tier": 100,
+        "aliases": [
+          "diasporic practices",
+          "diaspora art",
+          "diasporic art",
+          "diaspora",
+          "diaspora in art",
+          "art of the diaspora",
+          "artv 24122",
+          "24122"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Sociology of the Arts",
+        "tier": 85,
+        "aliases": [
+          "sociology of art",
+          "art sociology",
+          "sociology",
+          "art and society",
+          "sociology of arts",
+          "artv 20607",
+          "20607"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Sensing the Anthropocene",
+        "tier": 100,
+        "aliases": [
+          "anthropocene",
+          "sensing anthropocene",
+          "climate art",
+          "environmental art",
+          "art and climate change",
+          "artv 22322",
+          "22322"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Classes are mostly outdoors, using hearing, taste, touch and smell."
+      },
+      {
+        "a": "Architecture of Memory",
+        "tier": 85,
+        "aliases": [
+          "memorial design",
+          "memorials",
+          "architecture and memory",
+          "designing a memorial",
+          "memory architecture",
+          "monuments",
+          "memory",
+          "artv 24267",
+          "24267"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Everyone designs a memorial."
+      },
+      {
+        "a": "Imagining Chicago's Common Buildings",
+        "tier": 85,
+        "aliases": [
+          "chicagos common buildings",
+          "common buildings",
+          "chicago buildings",
+          "chicago architecture",
+          "imagining chicago common buildings",
+          "bungalows",
+          "artv 20210",
+          "20210"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Children & Architecture",
+        "tier": 100,
+        "aliases": [
+          "architecture for children",
+          "children architecture",
+          "kids and architecture",
+          "playgrounds",
+          "playground design",
+          "architecture for kids",
+          "artv 20029",
+          "20029"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Advanced Architecture Studio: Plastic Shapes",
+        "tier": 100,
+        "aliases": [
+          "plastic shapes",
+          "advanced architecture studio",
+          "advanced architecture",
+          "plastic",
+          "plastics",
+          "artv 20020",
+          "20020"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Advanced Architecture Studio: Room for Art",
+        "tier": 100,
+        "aliases": [
+          "room for art",
+          "furniture design",
+          "exhibition design",
+          "gallery design",
+          "furniture",
+          "a room for art",
+          "museum design",
+          "artv 27421",
+          "27421"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Students build real displays for the Visual Resources Center."
+      }
+    ]
+  },
+  {
+    "id": "academics-class-about-city",
+    "category": "academics",
+    "prompt": "Name a city in a UChicago class title.",
+    "hint": "This year's catalog. Ancient cities and civ abroad count.",
+    "rule": "Accept a city or town, modern or ancient, whose name, or a word made from it (Athenian, Florentine, Corinthians, Assyrian), is in the title of an undergraduate course in the 2026-27 College Catalog, including titles in its requirement lists, offered this year or not. A shared title or passing mention is enough, and so is a title that names a person, book, canal or era by city (Hildegard of Bingen, Canterbury Tales, Suez Canal, Weimar Period). Also accept the city of a UChicago civilization or language course taught abroad (Oaxaca, Pune, Dakar, Marrakesh, Toledo). Old and new names of one city are one answer. A titled neighborhood counts for its city (Pilsen for Chicago, Harlem or Broadway for New York, Hollywood for Los Angeles). Reject Bollywood (not a place), regions, surnames, cities only in course descriptions, and cities with only an exchange or direct enrollment program (Kyoto, Milan, Oxford).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/architecturalstudies/",
+        "title": "Architectural Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/visualarts/",
+        "title": "Visual Arts, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/classicalstudies/",
+        "title": "Classical Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/eastasianlanguagescivilizations/",
+        "title": "East Asian Languages and Civilizations, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/englishlanguageliterature/",
+        "title": "English Language and Literature, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/neareasternlanguagescivilizations/",
+        "title": "Middle Eastern Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/history/",
+        "title": "History, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/romancelanguagesliteratures/",
+        "title": "Romance Languages and Literatures, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/arthistory/",
+        "title": "Art History, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/jewishstudies/",
+        "title": "Jewish Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/rdin/",
+        "title": "Race, Diaspora, and Indigeneity, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/archaeology/",
+        "title": "Archaeology, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/latinamericanstudies/",
+        "title": "Latin American and Caribbean Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/germanicstudies/",
+        "title": "Germanic Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/marrakesh-middle-eastern-civilizations-morocco",
+        "title": "Marrakesh: Middle Eastern Civilizations in Morocco, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/dakar-african-civilizations",
+        "title": "Dakar: African Civilizations, UChicago Study Abroad"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/toledo-intermediate-or-advanced-spanish",
+        "title": "Toledo: Intermediate or Advanced Spanish, UChicago Study Abroad"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/southasianlanguagescivilizations/",
+        "title": "South Asian Languages and Civilizations, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/fundamentalsissuesandtexts/",
+        "title": "Fundamentals: Issues and Texts, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/anthropology/",
+        "title": "Anthropology, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciences/",
+        "title": "Biological Sciences, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/democracystudies/",
+        "title": "Democracy Studies, College Catalog 2026-2027"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/cinemamediastudies/",
+        "title": "Cinema and Media Studies, College Catalog 2026-2027"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Chicago",
+        "tier": 10,
+        "aliases": [
+          "chi",
+          "chitown",
+          "chi town",
+          "chicagoland",
+          "the windy city",
+          "pilsen",
+          "chcago",
+          "south side of chicago",
+          "south chicago",
+          "south side",
+          "south side chicago",
+          "chicago south side",
+          "city of chicago"
+        ],
+        "src": [
+          0,
+          19
+        ],
+        "note": "One architecture studio is called Future City, Chicago Year 2137."
+      },
+      {
+        "a": "Paris",
+        "tier": 10,
+        "aliases": [
+          "paris france",
+          "parisian",
+          "pairs",
+          "paree",
+          "paname",
+          "paris civ"
+        ],
+        "src": [
+          1
+        ],
+        "note": "One studio course has students design a jewelry collection for Paris Fashion Week."
+      },
+      {
+        "a": "Rome",
+        "tier": 10,
+        "aliases": [
+          "roma",
+          "roman",
+          "romans",
+          "ancient rome",
+          "rome italy",
+          "roman empire",
+          "rome civ"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "London",
+        "tier": 30,
+        "aliases": [
+          "london england",
+          "london uk",
+          "ldn",
+          "londen",
+          "londres"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Elementary Chinese in London is a real course title."
+      },
+      {
+        "a": "Athens",
+        "tier": 30,
+        "aliases": [
+          "athenian",
+          "athenians",
+          "athens greece",
+          "ancient athens",
+          "athina",
+          "athen",
+          "athens civ"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "New York",
+        "tier": 30,
+        "aliases": [
+          "nyc",
+          "new york city",
+          "ny",
+          "n y c",
+          "manhattan",
+          "harlem",
+          "new york new york",
+          "broadway",
+          "ny city"
+        ],
+        "src": [
+          4,
+          22
+        ]
+      },
+      {
+        "a": "Berlin",
+        "tier": 30,
+        "aliases": [
+          "berlin germany",
+          "babylon berlin",
+          "east berlin",
+          "west berlin",
+          "berliner"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A class on turning a Berlin graphic novel into a play, held partly at Court Theatre rehearsals."
+      },
+      {
+        "a": "Jerusalem",
+        "tier": 30,
+        "aliases": [
+          "jeruselem",
+          "jeruslem",
+          "jerusalem israel",
+          "al quds",
+          "yerushalayim"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Istanbul",
+        "tier": 30,
+        "aliases": [
+          "constantinople",
+          "byzantium",
+          "byzantine",
+          "istambul",
+          "constantinopel",
+          "instanbul",
+          "istanbul turkey",
+          "konstantinopel",
+          "byzantine empire",
+          "ottoman istanbul"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Constantinople gets a class of its own, covering its run as capital of two empires."
+      },
+      {
+        "a": "Beijing",
+        "tier": 30,
+        "aliases": [
+          "peking",
+          "bejing",
+          "beijing china",
+          "bejiing",
+          "beiging"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Hong Kong",
+        "tier": 30,
+        "aliases": [
+          "hk",
+          "hongkong",
+          "hong kong china",
+          "hong king"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Barcelona",
+        "tier": 30,
+        "aliases": [
+          "barca",
+          "barcelona spain",
+          "barna",
+          "barcalona",
+          "barthelona",
+          "barcelona civ"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Rebranding Barcelona is a virtual tour of the city since the 1992 Olympics."
+      },
+      {
+        "a": "Tokyo",
+        "tier": 60,
+        "aliases": [
+          "tokyo japan",
+          "edo",
+          "tokio",
+          "toyko"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Built around four print series that each show the city about 100 ways."
+      },
+      {
+        "a": "Vienna",
+        "tier": 60,
+        "aliases": [
+          "wien",
+          "vienna austria",
+          "viennese",
+          "veinna"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Florence",
+        "tier": 60,
+        "aliases": [
+          "firenze",
+          "florentine",
+          "florence italy",
+          "florance",
+          "florentines"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A September course in Florence that counts for the Arts Core."
+      },
+      {
+        "a": "Cairo",
+        "tier": 60,
+        "aliases": [
+          "cairo egypt",
+          "al qahira",
+          "kairo",
+          "ciaro"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Versailles",
+        "tier": 60,
+        "aliases": [
+          "versaille",
+          "palace of versailles",
+          "versailles france",
+          "versai",
+          "versailes",
+          "chateau de versailles"
+        ],
+        "src": [
+          7
+        ],
+        "note": "The Versailles class runs from Moliere to Sofia Coppola."
+      },
+      {
+        "a": "Troy",
+        "tier": 60,
+        "aliases": [
+          "helen of troy",
+          "trojan",
+          "trojans",
+          "ancient troy",
+          "ilium",
+          "ilion"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Babylon",
+        "tier": 60,
+        "aliases": [
+          "babylonian",
+          "babylonia",
+          "babylonians",
+          "babylon iraq",
+          "babilon"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Salem",
+        "tier": 60,
+        "aliases": [
+          "salem massachusetts",
+          "salem mass",
+          "salem ma",
+          "salem witch trials",
+          "salem witches",
+          "salem witch"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Sparta",
+        "tier": 60,
+        "aliases": [
+          "spartan",
+          "spartans",
+          "ancient sparta",
+          "this is sparta",
+          "lacedaemon"
+        ],
+        "src": [
+          11
+        ],
+        "note": "The full title is This is Sparta (or Is It?)."
+      },
+      {
+        "a": "Sydney",
+        "tier": 60,
+        "aliases": [
+          "sidney",
+          "sydney australia",
+          "syndey",
+          "sidny"
+        ],
+        "src": [
+          6
+        ],
+        "note": "A September course on the colonial city, from the First Fleet in 1788 to 1901."
+      },
+      {
+        "a": "Granada",
+        "tier": 60,
+        "aliases": [
+          "granada spain",
+          "grenada",
+          "granda"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Oaxaca",
+        "tier": 60,
+        "aliases": [
+          "oaxaca mexico",
+          "oaxaca de juarez",
+          "oxaca",
+          "oahaca",
+          "wahaca",
+          "oaxaca civ"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Frankfurt",
+        "tier": 85,
+        "aliases": [
+          "frankfurt school",
+          "frankfurt germany",
+          "frankfort",
+          "frankfurt am main"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Sarajevo",
+        "tier": 85,
+        "aliases": [
+          "sarajevo bosnia",
+          "sarajavo",
+          "sarejevo",
+          "sarajevo bosnia and herzegovina"
+        ],
+        "src": [
+          6
+        ],
+        "note": "Shares one class title with Belgrade and Zagreb, slashes included."
+      },
+      {
+        "a": "Cordoba",
+        "tier": 85,
+        "aliases": [
+          "cordoba spain",
+          "cordova",
+          "qurtuba",
+          "cordaba"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Marrakesh",
+        "tier": 85,
+        "aliases": [
+          "marrakech",
+          "marakesh",
+          "marakech",
+          "marrakesh morocco",
+          "marrakech morocco"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Dakar",
+        "tier": 85,
+        "aliases": [
+          "dakar senegal",
+          "daker",
+          "dakkar",
+          "dakar civ"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Toledo",
+        "tier": 85,
+        "aliases": [
+          "toledo spain",
+          "toldeo",
+          "toledo espana"
+        ],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Pune",
+        "tier": 85,
+        "aliases": [
+          "poona",
+          "pune india",
+          "puna",
+          "pune civ"
+        ],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "Canterbury",
+        "tier": 85,
+        "aliases": [
+          "canterbury tales",
+          "canterbury england",
+          "the canterbury tales",
+          "cantebury",
+          "cantebury tales"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Corinth",
+        "tier": 85,
+        "aliases": [
+          "corinthians",
+          "1 corinthians",
+          "corinthian",
+          "first corinthians",
+          "ancient corinth",
+          "korinth"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Siem Reap",
+        "tier": 85,
+        "aliases": [
+          "angkor wat",
+          "angkor",
+          "siem riep",
+          "siem reap cambodia",
+          "seam reap",
+          "siam reap"
+        ],
+        "src": [
+          19
+        ],
+        "note": "Class is based first at a Buddhist monastery."
+      },
+      {
+        "a": "Uruk",
+        "tier": 85,
+        "aliases": [
+          "uruk mesopotamia",
+          "ancient uruk",
+          "erech",
+          "warka",
+          "urok"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Chichen Itza",
+        "tier": 85,
+        "aliases": [
+          "chichen",
+          "chichenitza",
+          "chitchen itza",
+          "chicken itza",
+          "chichen itza mexico"
+        ],
+        "src": [
+          11
+        ],
+        "note": "The whole course title is just Chichen Itza."
+      },
+      {
+        "a": "Teotihuacan",
+        "tier": 85,
+        "aliases": [
+          "teotihuacan mexico",
+          "teotihuacan pyramids",
+          "teotiwacan",
+          "teotihuacan city",
+          "teotihuican"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Woods Hole",
+        "tier": 85,
+        "aliases": [
+          "woods hole massachusetts",
+          "woods hole ma",
+          "woodshole",
+          "wood hole",
+          "mbl"
+        ],
+        "src": [
+          20
+        ],
+        "note": "Undergrads can take a class on the marine animals of Woods Hole."
+      },
+      {
+        "a": "Belgrade",
+        "tier": 85,
+        "aliases": [
+          "beograd",
+          "belgrade serbia",
+          "belgrad",
+          "bellgrade"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Zagreb",
+        "tier": 100,
+        "aliases": [
+          "zagreb croatia",
+          "zagreb hrvatska",
+          "zagrab",
+          "zagrebb"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Hamburg",
+        "tier": 85,
+        "aliases": [
+          "hamburg germany",
+          "hamberg",
+          "hambourg",
+          "hansestadt hamburg"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Amarna",
+        "tier": 100,
+        "aliases": [
+          "tell el amarna",
+          "el amarna",
+          "akhetaten",
+          "armana",
+          "amarna egypt"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Prerequisites: intermediate Akkadian plus two years of Hebrew or Arabic."
+      },
+      {
+        "a": "Ugarit",
+        "tier": 100,
+        "aliases": [
+          "ugaritic",
+          "ras shamra",
+          "ugarit syria",
+          "ugerit"
+        ],
+        "src": [
+          5
+        ],
+        "note": "A full year of its language is on the books, from texts of about 1250 to 1185 BC."
+      },
+      {
+        "a": "Akkad",
+        "tier": 100,
+        "aliases": [
+          "akkadian",
+          "akkadians",
+          "agade",
+          "akkade",
+          "accad"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Anyang",
+        "tier": 100,
+        "aliases": [
+          "anyang china",
+          "yinxu",
+          "an yang",
+          "yin xu"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Anuradhapura",
+        "tier": 100,
+        "aliases": [
+          "anuradapura",
+          "anuradhapura sri lanka",
+          "anuradhapuram",
+          "anaradhapura"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Shares its Buddha class with Amaravati."
+      },
+      {
+        "a": "Amaravati",
+        "tier": 100,
+        "aliases": [
+          "amravati",
+          "amaravathi",
+          "amaravati india",
+          "amarvati"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Bingen",
+        "tier": 100,
+        "aliases": [
+          "hildegard of bingen",
+          "bingen am rhein",
+          "bingen germany",
+          "hildegard von bingen",
+          "hildegard"
+        ],
+        "src": [
+          18
+        ],
+        "note": "The class on Hildegard has you make art as well as write a final paper."
+      },
+      {
+        "a": "Samosata",
+        "tier": 100,
+        "aliases": [
+          "lucian of samosata",
+          "samsat",
+          "samosata syria",
+          "samasota"
+        ],
+        "src": [
+          2
+        ],
+        "note": "A Greek reading class on Lucian, a satirist who grew up among Aramaic speakers."
+      },
+      {
+        "a": "Tusculum",
+        "tier": 100,
+        "aliases": [
+          "tusculan",
+          "tusculan disputations",
+          "tuscullum",
+          "tusculum italy"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Cleves",
+        "tier": 100,
+        "aliases": [
+          "la princesse de cleves",
+          "princesse de cleves",
+          "cleve",
+          "princess of cleves",
+          "kleve"
+        ],
+        "src": [
+          7
+        ],
+        "note": "In the catalog by way of the novel La Princesse de Cleves."
+      },
+      {
+        "a": "Los Angeles",
+        "tier": 60,
+        "aliases": [
+          "la",
+          "l a",
+          "hollywood",
+          "los angeles california"
+        ],
+        "src": [
+          22
+        ],
+        "note": "It gets in through Hollywood, in a philosophy class on classic film comedies."
+      },
+      {
+        "a": "Suez",
+        "tier": 85,
+        "aliases": [
+          "suez canal",
+          "suez egypt",
+          "suez city"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Weimar",
+        "tier": 85,
+        "aliases": [
+          "weimar republic",
+          "weimar germany",
+          "weimar period",
+          "wiemar"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "Assur",
+        "tier": 100,
+        "aliases": [
+          "ashur",
+          "asshur",
+          "assyria",
+          "assyrian",
+          "assyrians",
+          "assyrian empire",
+          "qalat sherqat"
+        ],
+        "src": [
+          6
+        ]
+      }
+    ]
   }
 ]
