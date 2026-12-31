@@ -11,7 +11,7 @@ export const close = async () => (await browser)?.close();
 export async function camera({ w = 960, h = 540, dpr = 2, url = "/", base = GAME, css = "", epoch = "2027-01-05T15:00:00Z", save = {}, touch = false } = {}) {
   browser ??= chromium.launch({ args: ["--font-render-hinting=none", "--disable-lcd-text", "--force-color-profile=srgb"] });
   const ctx = await (await browser).newContext({ viewport: { width: w, height: h }, deviceScaleFactor: dpr, hasTouch: touch, isMobile: touch, permissions: ["clipboard-read", "clipboard-write"], locale: "en-US", timezoneId: "America/Chicago" });
-  await ctx.addInitScript(`window.__epoch=${Date.parse(epoch)};`); await ctx.addInitScript(fs.readFileSync(path.join(here, "inject.js"), "utf8"));
+  await ctx.addInitScript(`window.__epoch=${Date.parse(epoch)};window.__dpr=${dpr};`); await ctx.addInitScript(fs.readFileSync(path.join(here, "inject.js"), "utf8"));
   await ctx.addInitScript((s) => { if (!localStorage.getItem("maroonillion:v1")) localStorage.setItem("maroonillion:v1", JSON.stringify({ player: crypto.randomUUID(), name: "", house: "", muted: false, seenHelp: true, days: {}, live: null, ...s })); }, save);
   const page = await ctx.newPage(), cdp = await ctx.newCDPSession(page); page.setDefaultTimeout(30000);
   page.on("pageerror", (e) => console.log("PAGE ERROR", e.message));
@@ -35,7 +35,7 @@ export async function camera({ w = 960, h = 540, dpr = 2, url = "/", base = GAME
     mark(k) { if (rec) rec.marks[k] = rec.n; },
     async cut() {
       await chain; const s = await page.evaluate((i) => __film.sounds.slice(i), rec.s0);
-      const meta = { frames: rec.n, w: w * dpr, h: h * dpr, marks: rec.marks, sounds: s.map((x) => ({ ...x, t: x.t - rec.from / 1000 })) };
+      const k = Number(process.env.K ?? 1), meta = { frames: rec.n, film: [(w * dpr) / k, (h * dpr) / k], marks: rec.marks, sounds: s.map((x) => ({ ...x, t: x.t - rec.from / 1000 })) };
       fs.writeFileSync(path.join(rec.dir, "clip.json"), JSON.stringify(meta)); console.log(rec.name, meta.frames, JSON.stringify(meta.marks)); rec = null; return meta;
     },
     /** Types like a person: uneven, but the same every time. */

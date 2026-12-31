@@ -3,6 +3,6 @@
 import * as L from "./lib.js"; import { film, frames } from "./film.js";
 window.total = frames;
 window.draw = async (n) => { L.reset(); await film(n); L.reset(); };
-window.send = async (n, id) => { await window.draw(n); const d = L.g.getImageData(0, 0, L.canvas.width, L.canvas.height).data; await fetch(`/frame?id=${id}`, { method: "POST", body: d }); };
+window.send = async (n, id) => { await window.draw(n); const d = await new Promise((r) => L.canvas.toBlob(r, "image/png")); /* raw pixels take far longer to leave the browser */ await fetch(`/frame?id=${id}`, { method: "POST", body: d }); };
 window.size = [L.canvas.width, L.canvas.height]; window.ready = true;
 </script>

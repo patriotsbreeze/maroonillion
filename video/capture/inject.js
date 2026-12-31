@@ -3,6 +3,8 @@
 (() => {
   const real = { set: window.setTimeout.bind(window), fetch: window.fetch.bind(window), Date };
   const epoch = window.__epoch, MS = 1000 / 60;
+  // Taking a screenshot makes Chrome report another pixel ratio, and the scene would move to suit it. Hold on to the real one.
+  const dpr = window.__dpr; Object.defineProperty(window, "devicePixelRatio", { get: () => dpr, configurable: true });
   let vt = 0, frame = 0, id = 1, inflight = 0, rafs = new Map(); const timers = new Map();
   const F = (window.__film = { sounds: [], marks: {}, get vt() { return vt; }, get frame() { return frame; } });
   performance.now = () => vt;
@@ -43,9 +45,9 @@
     const e = document.activeElement, on = e && e.matches?.("input.guess,.who input") && !e.readOnly;
     if (!on) { caret.remove(); return; }
     if (e.value !== lastText) { lastText = e.value; typedAt = vt; }
-    const c = getComputedStyle(e), b = e.getBoundingClientRect(), fs = parseFloat(c.fontSize); pen.font = `${c.fontWeight} ${c.fontSize} ${c.fontFamily}`;
-    const x = b.left + parseFloat(c.borderLeftWidth) + parseFloat(c.paddingLeft) + pen.measureText(e.value).width + 1;
-    caret.style.left = `${Math.round(x)}px`; caret.style.top = `${Math.round(b.top + b.height / 2 - fs * 0.55)}px`; caret.style.height = `${Math.round(fs * 1.1)}px`; caret.style.background = c.color;
+    const c = getComputedStyle(e), b = e.getBoundingClientRect(), z = e.currentCSSZoom ?? 1, fs = parseFloat(c.fontSize) * z; pen.font = `${c.fontWeight} ${fs}px ${c.fontFamily}`;
+    const x = b.left + (parseFloat(c.borderLeftWidth) + parseFloat(c.paddingLeft)) * z + pen.measureText(e.value).width + (e.value ? 1 : -3 * z); // beside the first letter of the placeholder, not on it
+    caret.style.left = `${Math.round(x)}px`; caret.style.top = `${Math.round(b.top + b.height / 2 - fs * 0.55)}px`; caret.style.width = `${Math.round(2 * z)}px`; caret.style.height = `${Math.round(fs * 1.1)}px`; caret.style.background = c.color;
     caret.style.visibility = Math.floor((vt - typedAt) / 530) % 2 ? "hidden" : "visible";
     if (!caret.isConnected) document.body.append(caret);
   };

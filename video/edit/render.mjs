@@ -12,8 +12,8 @@ const srv = http.createServer((req, res) => {
   fs.readFile(f, (e, d) => { if (e) { res.writeHead(404); res.end(); } else { res.writeHead(200, { "Content-Type": types[f.split(".").pop()] ?? "application/octet-stream" }); res.end(d); } });
 }).listen(0); await new Promise((r) => srv.once("listening", r));
 const url = `http://localhost:${srv.address().port}/edit/film.html?cut=${o.cut ?? "day0"}&fmt=${o.fmt ?? "wide"}&k=${k}${o.th ? `&th=${o.th}` : ""}`;
-const b = await chromium.launch({ args: ["--force-color-profile=srgb", "--font-render-hinting=none"] });
-const open = async () => { const p = await b.newPage(); p.on("pageerror", (e) => { console.error("PAGE", e.message); process.exit(1); }); p.on("console", (m) => m.type() === "error" && console.error(m.text())); await p.goto(url); await p.waitForFunction("window.ready"); return p; };
+const all = []; // one browser for each worker, because pages of one browser share a thread
+const open = async () => { const b = await chromium.launch({ args: ["--force-color-profile=srgb", "--font-render-hinting=none"] }); all.push(b); const p = await b.newPage(); p.on("pageerror", (e) => { console.error("PAGE", e.message); process.exit(1); }); p.on("console", (m) => m.type() === "error" && console.error(m.text())); await p.goto(url); await p.waitForFunction("window.ready"); return p; };
 const first = await open(), [w, h] = await first.evaluate("size"), total = await first.evaluate("total");
 if (o.stills) {
   fs.mkdirSync(o.out, { recursive: true });
@@ -23,7 +23,7 @@ if (o.stills) {
   const from = Number(o.from ?? 0), to = Math.min(total, Number(o.to ?? total)), n = to - from, t0 = Date.now(), parts = Array.from({ length: jobs }, (_, j) => [from + Math.floor((n * j) / jobs), from + Math.floor((n * (j + 1)) / jobs)]);
   const pages = [first, ...await Promise.all(parts.slice(1).map(open))];
   const segs = await Promise.all(parts.map(async ([a, z], j) => {
-    const seg = `${o.out}.${j}.mkv`, ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", `${w}x${h}`, "-r", "60", "-i", "-", "-c:v", "libx264rgb", "-qp", "0", "-preset", "ultrafast", "-threads", "2", seg], { stdio: ["pipe", "inherit", "inherit"] });
+    const seg = `${o.out}.${j}.mkv`, ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "png", "-framerate", "60", "-i", "-", "-c:v", "libx264rgb", "-qp", "0", "-preset", "ultrafast", "-threads", "2", seg], { stdio: ["pipe", "inherit", "inherit"] });
     sinks.set(String(j), ff.stdin); for (let i = a; i < z; i++) await pages[j].evaluate(([i, j]) => send(i, j), [i, j]);
     ff.stdin.end(); await new Promise((r) => ff.once("close", r)); return seg;
   }));
@@ -31,4 +31,4 @@ if (o.stills) {
   execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", `${o.out}.txt`, "-c", "copy", o.out]); for (const s of [...segs, `${o.out}.txt`]) fs.rmSync(s);
   console.log(`${n} frames ${w}x${h} in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
 }
-await b.close(); srv.close();
+await Promise.all(all.map((b) => b.close())); srv.close();
