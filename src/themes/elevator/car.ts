@@ -1,4 +1,4 @@
-import { dither, hash, type Ctx, type Sprite } from "@/pixel/kit";
+import { type Bake, blank, dither, hash, type Ctx, type Sprite } from "@/pixel/kit";
 import { dots, figure, grain, line, mid, oval, P, poly, r, text } from "./draw";
 import { VH, VW } from "./floors";
 
@@ -102,19 +102,22 @@ export const spillSprite = (tone: [string, string]): Sprite => sheet(VW + 60, 50
 export const slitSprite = (tone: [string, string]): Sprite => sheet(110, 40, (c) => { for (let y = 0; y < 40; y++) { const e = 23 + Math.round(y * 0.6), k = y < 6 ? 0.66 : y < 14 ? 0.48 : y < 24 ? 0.32 : y < 32 ? 0.2 : 0.1; wash(c, tone[1], k, 55 - e, y, e * 2, 1); wash(c, tone[0], k * 0.6, 55 - e + 6, y, e * 2 - 12, 1); } });
 
 /** What a one in a Maroonillion does to a small room: hard-edged light leaning out of the doorway, in three steps. Four turns of the same fan. */
-export const beams = (w: number, h: number, cx: number, fy: number, plate: boolean, f: number): Sprite => sheet(w, h, (c) => {
+export function* beams(w: number, h: number, cx: number, fy: number, plate: boolean, f: number): Bake<Sprite> {
+  const s = blank(w, h), c = s.img.getContext("2d")!;
   const x0 = cx - HALF - 5, x1 = cx + HALF + 4, y0 = fy - VH - 5, my = fy - VH * 0.45, px = buttonAt(cx) - 13, im = c.createImageData(w, h), d = im.data;
   const rgb = [P.cream, P.brass3, P.brass2].map((q) => [1, 3, 5].map((i) => parseInt(q.slice(i, i + 2), 16)));
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    if (x === 0 && y % 16 === 15) yield;
     const dx = Math.max(x0 - x, 0, x - x1), dy = Math.max(y0 - y, 0, y - fy); if (!dx && !dy) continue;
     if (plate && x >= px && x < px + PLATE - 3 && y >= fy + plateTop - 1 && y < fy - 7) continue;
     if (y < fy - VH - 5 && Math.hypot(x - cx, y - (fy - VH - 9)) < 34) continue;
     if (x >= cx + 41 && x < cx + 92 && y >= fy - 171 && y < fy - 147) continue;
-    const q = Math.hypot(dx, dy) / (y > fy ? 90 : 150) + (dither(x, y, 0.5) ? 0.012 : -0.012), a = (Math.atan2(y - my, x - cx) / (Math.PI * 2)) * 18 + f / 4, ray = a - Math.floor(a) < 0.5;
-    const R = Math.hypot(x - cx, (y - my) * 1.15) + (dither(x, y, 0.5) ? 2 : -2), s = R < 128 ? 0 : R < 178 ? 1 : 2; if (q > (ray ? 1 : 0.03)) continue;
-    const k = (ray ? [0.8, 0.5, 0.26][s] * (R > 236 ? 0.55 : 1) : 0.8), i = (y * w + x) * 4, col = rgb[s]; d[i] = col[0]; d[i + 1] = col[1]; d[i + 2] = col[2]; d[i + 3] = Math.round(k * 255);
+    const q = Math.hypot(dx, dy) / (y > fy ? 90 : 150) + (dither(x, y, 0.5) ? 0.012 : -0.012); if (q > 1) continue; // out of reach, ray or not
+    const a = (Math.atan2(y - my, x - cx) / (Math.PI * 2)) * 18 + f / 4, ray = a - Math.floor(a) < 0.5;
+    const R = Math.hypot(x - cx, (y - my) * 1.15) + (dither(x, y, 0.5) ? 2 : -2), step = R < 128 ? 0 : R < 178 ? 1 : 2; if (q > (ray ? 1 : 0.03)) continue;
+    const k = (ray ? [0.8, 0.5, 0.26][step] * (R > 236 ? 0.55 : 1) : 0.8), i = (y * w + x) * 4, col = rgb[step]; d[i] = col[0]; d[i + 1] = col[1]; d[i + 2] = col[2]; d[i + 3] = Math.round(k * 255);
   }
-  c.putImageData(im, 0, 0);
-});
+  c.putImageData(im, 0, 0); return s;
+}
 
 export const bell = figure.bind(null, 22, 22, (c: Ctx) => { oval(c, 11, 11, 9, 9, P.maroon); oval(c, 10, 10, 7.5, 7.5, P.red); oval(c, 8, 8, 3, 2.5, P.rose); r(c, 10, 10, 3, 3, P.brass2); r(c, 10, 10, 1, 1, P.brass3); });

@@ -1,5 +1,5 @@
 import { baked, hash, rect, stamp, sprite, dither, type Ctx, type Sprite } from "@/pixel/kit";
-import { block, line, oval, P, text, tree } from "./art";
+import { block, field, line, oval, P, text, tree } from "./art";
 
 /** One block of the building: how many piers wide, how many floors tall. */
 type Mass = readonly [piers: number, floors: number];
@@ -68,16 +68,16 @@ const evergreen = (w: number, h: number, seed: number): Sprite => baked(w + 4, h
 export function dome(w: number, h: number): Sprite {
   return baked(w, h + 6, (c) => {
     const cx = w / 2, ry = h, rx = w / 2 - 2;
-    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-      const nx = (x - cx + 0.5) / rx, ny = (h - y) / ry, r = nx * nx + ny * ny; if (r > 1) continue;
+    field(c, 0, 0, w, h, (x, y) => {
+      const nx = (x - cx + 0.5) / rx, ny = (h - y) / ry, r = nx * nx + ny * ny; if (r > 1) return "";
       const a = Math.asin(nx / Math.sqrt(1 - ny * ny * 0.999)) / (Math.PI / 2), b = Math.asin(ny) / (Math.PI / 2);
       const u = a * 7, v = b * 4.6, g = (q: number) => { const k = Math.abs(((q % 1) + 1) % 1 - 0.5); return k > 0.5 - 0.075 / Math.max(0.35, 1 - Math.abs(nx) * 0.7); };
       const glow = ny < 0.34 ? 1 : 0, sky = nx < -0.18 + ny * 0.3 && ny > 0.42 && nx > -0.74;
       let col: string = glow ? (dither(x, y, 1.15 - ny * 3) ? P.G2 : P.G1) : sky ? P.S3 : ny > 0.7 ? P.S1 : dither(x, y, (ny - 0.34) * 4) ? P.S0 : P.G0;
       if (g(u + v) || g(u - v)) col = glow ? P.E1 : sky ? P.S1 : P.B1;
       if (r > 0.955) col = nx < 0 ? P.S4 : P.B2;
-      rect(c, x, y, 1, 1, col);
-    }
+      return col;
+    });
     // Readers inside, very small.
     for (let i = 0; i < 9; i++) { const x = cx - rx * 0.7 + i * rx * 0.17; rect(c, x, h - 5, 2, 2, P.K1); rect(c, x - 1, h - 3, 5, 1, P.K2); rect(c, x + 4, h - 6, 1, 3, P.G3); }
     rect(c, 0, h - 1, w, 1, P.K2); rect(c, 0, h, w, 5, P.L4); rect(c, 0, h, w, 1, P.S4); rect(c, 0, h + 4, w, 2, P.S2);
@@ -110,9 +110,11 @@ const tower = (w: number, h: number, kind: number): Sprite => baked(w, h, (c) =>
 });
 
 export type Surface = { back: Sprite; front: Sprite; ground: number };
+/** Height of one floor of the Reg. The only thing that the free room above changes. */
+export const storey = (tall: boolean, room: number) => (tall ? Math.max(10, Math.min(30, Math.floor(room / 5))) : Math.max(15, Math.min(21, Math.floor(room / 5))));
 /** Everything above ground for one window size. y = ground is where Ash stands. room is the height the building may take before it hits the title. */
 export function surface(w: number, tall: boolean, shaft: number, room: number): Surface {
-  const st = tall ? Math.max(10, Math.min(30, Math.floor(room / 5))) : Math.max(15, Math.min(21, Math.floor(room / 5))), ground = Math.max(tall ? 0 : 176, st * 5 + 60), H = ground + 14;
+  const st = storey(tall, room), ground = Math.max(tall ? 0 : 176, st * 5 + 60), H = ground + 14;
   const D = tall ? dome(150, st > 17 ? 38 : 28) : dome(Math.max(120, Math.min(170, Math.round(w * 0.32))), 38), dx = tall ? Math.round(w * 0.68) : Math.max(334, Math.round(w * 0.985) - D.w);
   const far = baked(w, H, (c) => {
     const y = ground - 27, spots = tall ? [[0.88, 26, 84, 0], [1.02, 30, 60, 1]] : [[0.9, 20, 92, 0], [0.99, 30, 58, 1], [0.77, 24, 62, 1], [0.02, 26, 70, 1]];
@@ -123,7 +125,7 @@ export function surface(w: number, tall: boolean, shaft: number, room: number): 
     const base = ground - 24;
     // Snow field, darker where the ground dips.
     rect(c, 0, base - 3, w, H, P.S3);
-    for (let y = base - 1; y < H; y++) for (let x = 0; x < w; x++) { const q = Math.sin(x / 37 + y * 0.35) + Math.sin(x / 13 - y * 0.5) * 0.4 + (y - base) * 0.07; if (q > 0.35) rect(c, x, y, 1, 1, P.S4); else if (q < -0.95) rect(c, x, y, 1, 1, P.S2); }
+    field(c, 0, base - 1, w, H - base + 1, (x, j) => { const y = base - 1 + j, q = Math.sin(x / 37 + y * 0.35) + Math.sin(x / 13 - y * 0.5) * 0.4 + (y - base) * 0.07; return q > 0.35 ? P.S4 : q < -0.95 ? P.S2 : ""; });
     const R = tall ? reg([[1, 2.4], [1, 3.4], [w < 220 ? 4 : 5, 5], [2, 3.4], [2, 2.4]], 20, st) : reg([[2, 2.4], [2, 3.4], [5, 5], [2, 3.4], [2, 2.4], [1, 1.6]], 20, st), rx = shaft + (tall ? 48 : 68) - R.door, door = rx + R.door;
     if (!tall) stamp(c, tree(74, 21, false), rx + R.w + 8, base + 1);
     c.drawImage(R.img, rx, base - R.h + 2); c.drawImage(D.img, dx, base - D.h + 6);

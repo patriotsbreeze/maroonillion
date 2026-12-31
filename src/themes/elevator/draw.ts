@@ -50,8 +50,15 @@ export function ring(c: Ctx, cx: number, cy: number, rad: number, col: string, f
   c.fillStyle = col; const n = Math.ceil(rad * (to - from) * 1.6);
   for (let i = 0; i <= n; i++) { const a = from + ((to - from) * i) / n; c.fillRect(Math.round(cx + Math.cos(a) * rad), Math.round(cy + Math.sin(a) * rad), thick, thick); }
 }
+let pad: HTMLCanvasElement | null = null;
 /** Bayer-dithered area. `k` gives coverage 0..1 at each pixel. */
 export function dots(c: Ctx, x: number, y: number, w: number, h: number, col: string, k: number | ((x: number, y: number) => number)) {
+  // A large area goes through one image: hundreds of single pixels cost far more than one picture.
+  if (w * h > 400 && Number.isInteger(x) && Number.isInteger(y) && Number.isInteger(w) && Number.isInteger(h)) {
+    pad ??= document.createElement("canvas"); pad.width = w; pad.height = h; const q = pad.getContext("2d")!, d = q.createImageData(w, h), p = new Uint32Array(d.data.buffer), v = 0xff000000 | (parseInt(col.slice(5, 7), 16) << 16) | (parseInt(col.slice(3, 5), 16) << 8) | parseInt(col.slice(1, 3), 16);
+    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (dither(x + i, y + j, typeof k === "number" ? k : k(i, j))) p[j * w + i] = v;
+    q.putImageData(d, 0, 0); c.drawImage(pad, x, y); return;
+  }
   c.fillStyle = col;
   for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (dither(x + i, y + j, typeof k === "number" ? k : k(i, j))) c.fillRect(x + i, y + j, 1, 1);
 }

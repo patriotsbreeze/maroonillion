@@ -15,7 +15,10 @@ export function makeHall() {
     const TONE = [[P.sand, P.stone3, P.stone2], [P.stone3, P.stone2, P.stone1], [P.stone2, P.stone1, mix(P.stone1, P.plum, 0.4)], [P.stone1, mix(P.stone1, P.plum, 0.45), P.plum]];
     const level = (x: number, y: number) => { const d = Math.hypot((x - cx) / 215, (y - (UPH - 74)) / 150); return d < 0.52 ? 0 : d < 0.86 ? 1 : d < 1.2 ? 2 : 3; };
     const seams = [UPH - 332, UPH - 268, UPH - 204, UPH - 140, UPH - 76];
-    for (let x = ((cx % 6) + 6) % 6 - 6; x < w; x += 6) for (let y = 0; y < UPH; y += 2) { const n = TONE[level(x, y + Math.floor(hash(x, 7) * 4) * 2)]; r(c, x, y, 6, 2, n[1]); r(c, x, y, 1, 2, n[2]); r(c, x + 1, y, 1, 2, n[0]); }
+    for (let x = ((cx % 6) + 6) % 6 - 6; x < w; x += 6) for (let y = 0, k = level(x, Math.floor(hash(x, 7) * 4) * 2); y < UPH;) {
+      let e = y + 2, m = k; while (e < UPH && (m = level(x, e + Math.floor(hash(x, 7) * 4) * 2)) === k) e += 2;
+      const n = TONE[k]; r(c, x, y, 6, e - y, n[1]); r(c, x, y, 1, e - y, n[2]); r(c, x + 1, y, 1, e - y, n[0]); y = e; k = m;
+    }
     // Pour lines, chipped here and there, and damp under the sills.
     for (const y of seams) for (let x = ((cx % 6) + 6) % 6 - 6; x < w; x += 6) { const n = TONE[level(x, y)]; r(c, x, y, 6, 1, n[2]); if (hash(Math.floor(x / 36), y) > 0.7) r(c, x + 1, y + 1, 2, 2 + hash(x, y) * 7, n[0]); }
     for (const x of slits(cx)) for (let i = 0; i < 6; i++) r(c, x + i * 3, UPH - 70, 1, 6 + hash(i, x) * 20, P.stone1);
