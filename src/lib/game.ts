@@ -7,7 +7,8 @@ import { match, norm } from "./match";
 import { cleanName } from "./names";
 import { CATEGORY_LABEL, GRACE_MS, SECONDS } from "./rules";
 import { soft } from "./store";
-import { addDays, chicagoDay, chicagoMidnight, dayFromNumber, dayNumber, LAUNCH_AT, nextMidnight } from "./time";
+import { statusAt } from "./status";
+import { addDays, chicagoMidnight, dayFromNumber } from "./time";
 import { open, seal, type Run } from "./token";
 
 export class GameError extends Error {
@@ -22,12 +23,7 @@ const boardDay = (r: Run) => (r.pre ? r.day + PREVIEW : r.day);
 const runKey = (r: Run) => ({ id: r.id, day: boardDay(r), player: r.player });
 const tallyKey = (r: Run, p: Prompt) => (r.pre ? `preview:${p.id}` : p.id);
 
-export function status(preview: boolean) {
-  const t = now(), live = t >= LAUNCH_AT;
-  // Before launch everybody can play day 0. The preview pass skips ahead to day 1.
-  const today = live ? dayNumber(chicagoDay(t)) : preview ? 1 : 0;
-  return { now: t, launchAt: LAUNCH_AT, live, preview: preview && !live, today, nextAt: live ? nextMidnight(t) : LAUNCH_AT };
-}
+export const status = (preview: boolean) => statusAt(now(), preview);
 
 export async function start(body: Record<string, unknown>, preview: boolean) {
   const st = status(preview);

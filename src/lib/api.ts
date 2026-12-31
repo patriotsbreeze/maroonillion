@@ -1,4 +1,4 @@
-export type Status = { now: number; launchAt: number; live: boolean; preview: boolean; today: number; nextAt: number };
+export type { Status } from "./status";
 export type Ask = { token: string; index: number; total: number; prompt: string; hint: string | null; category: string; left: number };
 export type Deeper = { a: string; tier: number; note: string | null } | null;
 export type Reveal = {
@@ -9,8 +9,10 @@ export type Reply = { result: "miss"; many?: boolean } | { result: "close"; sugg
 export type Recap = {
   score: number; standing: { above: number; players: number } | null;
   picks: { prompt: string; answer: string | null; points: number; best: string | null }[];
+  /** False when the board did not get this run, so it has to be sent again. */
+  saved?: boolean;
 };
-export type Start = { token: string; day: number; index: number; total: number; picks: Recap["picks"] } | ({ done: true; day: number } & Recap);
+export type Start = { token: string; day: number; index: number; total: number; picks: Recap["picks"]; /** The next question, already on the clock, if `first` was sent. */ ask?: Ask } | ({ done: true; day: number } & Recap);
 export type Board = {
   day: number; open: boolean; players: number;
   top: { name: string; house: string | null; score: number }[];
