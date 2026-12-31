@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style><canvas></canvas>
+<script type="module">
+import * as L from "./lib.js"; import { film, frames } from "./film.js";
+window.total = frames;
+window.draw = async (n) => { L.reset(); await film(n); L.reset(); };
+window.send = async (n, id) => { await window.draw(n); const d = L.g.getImageData(0, 0, L.canvas.width, L.canvas.height).data; await fetch(`/frame?id=${id}`, { method: "POST", body: d }); };
+window.size = [L.canvas.width, L.canvas.height]; window.ready = true;
+</script>
