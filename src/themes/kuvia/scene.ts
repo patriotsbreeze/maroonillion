@@ -205,6 +205,9 @@ export function* kuviaScene(): Baking {
 
     // 4. The walk itself.
     const inView = places.map((q, i) => ({ q, x: cx + i * GAP, i })).filter(({ q, x }) => x + q.reach[1] > 0 && x + q.reach[0] < w).map((v) => ({ ...v, q: v.q.get() }));
+    // A very wide window sees past the west end of campus. The ground goes on there as its own mirror image.
+    const west = cx + places[0].reach[0];
+    if (west > 0) { c.save(); c.beginPath(); c.rect(0, g - 9, west, h); c.clip(); places[0].get().art.draw(c, west + places[0].reach[0], g, d, true); c.restore(); }
     for (const { q, x, i } of inView) {
       if (q.back) q.back.draw(c, x, g, d);
       if (i === 6) { const run = (t * 74) % 1100; c.save(); c.beginPath(); c.rect(x - 196, 0, 385, h); c.clip(); metra().draw(c, x + run - 460, g - 64, d); if (!calm && hash(Math.floor(t * 12), 5) > 0.86 && run < 540) rect(c, x + run - 460 + 107, g - 93, 2, 2, "#d8ecff"); c.restore(); }
