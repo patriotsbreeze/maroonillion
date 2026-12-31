@@ -8,7 +8,7 @@ const opt = (k, d) => { const i = rest.indexOf(`--${k}`); return i < 0 ? d : res
 const dir = opt("out", "shots"), phase = opt("phase", "ask"), tier = opt("tier", "60"), base = opt("base", "http://localhost:3177");
 fs.mkdirSync(dir, { recursive: true });
 const vp = { desktop: { width: 1440, height: 810 }, phone: { width: 390, height: 844 }, small: { width: 360, height: 640 }, wide: { width: 1920, height: 1080 } }[size];
-const b = await chromium.launch({ channel: "chrome" });
+const b = await chromium.launch(process.env.CHROME_BIN ? { executablePath: process.env.CHROME_BIN } : { channel: "chrome" });
 const page = await b.newPage({ viewport: vp, deviceScaleFactor: size === "phone" || size === "small" ? 2 : 1 });
 page.on("pageerror", (e) => console.log("PAGE ERROR", e.message));
 page.on("console", (m) => m.type() === "error" && console.log("CONSOLE", m.text().slice(0, 300)));

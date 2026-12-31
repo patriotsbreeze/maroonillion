@@ -6,7 +6,7 @@
 
 Seven questions a day. 25 seconds each. Doors open at midnight on January 5, 2027.
 
-**[Play the warm-up](https://maroonillion.vercel.app)**
+**[Play day 0 now](https://maroonillion.vercel.app)**
 
 </div>
 

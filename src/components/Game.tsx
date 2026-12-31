@@ -7,6 +7,7 @@ import { play, setMuted } from "@/lib/sound";
 import { dayFromNumber } from "@/lib/time";
 import { stationAt, type Phase, type Theme } from "@/themes/types";
 import { Archive, BoardSheet, HowTo, StatsSheet } from "./Sheets";
+import { Feedback } from "./Feedback";
 import { Stage } from "./Stage";
 
 type Mode = "daily" | "archive" | "warmup";
@@ -111,7 +112,7 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
   const score = picks.reduce((s, p) => s + p.points, 0);
   const total = ask?.total ?? 7, today = status?.today ?? 0;
   const doneToday = save?.days[today]?.ranked ? save.days[today] : null;
-  const canPlay = !!status && status.today >= 1;
+  const early = !!status && status.today < 1; // before launch, day 0 is what there is to play
 
   const unfinished = save?.live?.mode === "daily" && save.live.day === today - 1 ? save.live.day : 0;
 
@@ -140,7 +141,7 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
     const save = mine.current;
     if (busy.current || !save) return;
     const me = ++run.current, want = d ?? today;
-    busy.current = true; setProblem(""); setSheet(null); setRecap(null); setPicks([]); setMode(m); play("start");
+    busy.current = true; setProblem(""); setSheet(null); setRecap(null); setPicks([]); setToken(""); setMode(m); play("start");
     prime.current?.focus({ preventScroll: true }); // inside the tap, so phones open the keyboard; the real box takes over
     try {
       const live = save.live;
@@ -262,7 +263,7 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
   const streak = useMemo(() => (save ? stats(save, today).streak : 0), [save, today]);
   const byHall = useMemo(() => Object.entries(houses.reduce<Record<string, House[]>>((m, h) => ({ ...m, [h.hall]: [...(m[h.hall] ?? []), h] }), {})), [houses]);
   const playing = phase === "ask" || phase === "reveal";
-  const dayLabel = mode === "warmup" ? "Warm-up" : `No. ${day}`;
+  const dayLabel = mode === "warmup" ? "Warm-up" : day === 0 ? "Day 0" : `No. ${day}`;
   const extra = theme.extra?.({ phase, index: ask?.index ?? 0, total, category: ask?.category ?? null, points: picks.map((p) => p.points), score: target, dayLabel });
 
   return (
@@ -279,7 +280,7 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
         {!playing && <>
           <button type="button" className="chip" onClick={() => setSheet("how")}>How to play</button>
           <button type="button" className="chip" onClick={() => setSheet("stats")}>Stats</button>
-          {canPlay && <button type="button" className="chip" onClick={() => setSheet("board")}>Board</button>}
+          {status && <button type="button" className="chip" onClick={() => setSheet("board")}>Board</button>}
         </>}
         <button type="button" className="icon" aria-pressed={save?.muted ?? false} aria-label={save?.muted ? "Turn sound on" : "Turn sound off"}
           onClick={() => update((s) => { setMuted(!s.muted); return { ...s, muted: !s.muted }; })}>{save?.muted ? "♪̸" : "♪"}</button>
@@ -292,22 +293,17 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
           <div className="card start" ref={panel}>
             {(problem || down) && <p className="problem" role="alert">{problem || down}</p>}
             {down && <p><button type="button" className="chip" onClick={() => void refresh()}>Try again</button></p>}
-            {!status || !save ? <p className="loading">{down ? "" : "Loading…"}</p> : !canPlay ? (
-              <>
-                <p className="opens">Opens Tuesday, January 5</p>
-                <Countdown to={status.launchAt} skew={skew.current} />
-                <button type="button" className="go" ref={startButton} onClick={() => void begin("warmup")}>Warm up with 3 questions</button>
-              </>
-            ) : (
+            {!status || !save ? <p className="loading">{down ? "" : "Loading…"}</p> : (
               <>
                 {doneToday ? (
                   <>
-                    <p className="opens">Today: {doneToday.score} points. Next one in</p>
+                    <p className="opens">{early ? `Day 0: ${doneToday.score} points. Day 1 opens in` : `Today: ${doneToday.score} points. Next one in`}</p>
                     <Countdown to={status.nextAt} skew={skew.current} />
-                    <button type="button" className="go" onClick={() => { setMode("daily"); setDay(today); setPicks(doneToday.picks); setRecap(null); setPhase("done"); }}>See today&apos;s run</button>
+                    <button type="button" className="go" onClick={() => { setToken(""); setMode("daily"); setDay(today); setPicks(doneToday.picks); setRecap(null); setPhase("done"); }}>{early ? "See your run" : <>See today&apos;s run</>}</button>
                   </>
                 ) : (
                   <>
+                    {early && <p className="opens">Day 0 is open. Day 1 is Tuesday, January 5</p>}
                     <div className="who">
                       <label>Name<input value={save.name} maxLength={16} placeholder="For the board" autoComplete="off"
                         onChange={(e) => update((s) => ({ ...s, name: e.target.value }))} /></label>
@@ -321,13 +317,13 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
                 )}
                 {unfinished > 0 && <button type="button" className="link" onClick={() => void begin("daily", unfinished)}>Finish yesterday&apos;s run, No. {unfinished}</button>}
                 <div className="row">
-                  <button type="button" className="link" onClick={() => setSheet("archive")}>Past days</button>
+                  {!early && <button type="button" className="link" onClick={() => setSheet("archive")}>Past days</button>}
                   <button type="button" className="link" onClick={() => void begin("warmup")}>Warm-up</button>
                 </div>
               </>
             )}
           </div>
-          <p className="foot">{status && status.today >= 1 && <>No. {today}{streak > 0 && <> · {streak} day streak</>} · </>}An unofficial student project. Not affiliated with the University of Chicago or Krillion.</p>
+          <p className="foot">{status && <>{early ? "Day 0" : `No. ${today}`}{streak > 0 && <> · {streak} day streak</>} · </>}An unofficial student project. Not affiliated with the University of Chicago or Krillion.</p>
         </section>
       )}
 
@@ -377,7 +373,7 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
         <section className="end">
           <div className="card done" ref={panel}>
             {extra}
-            <p className="meta"><span>{dayLabel}</span><span>{mode === "warmup" ? "" : mode === "archive" ? "Replay" : dayFromNumber(Math.max(1, day)).slice(5).replace("-", "/")}</span></p>
+            <p className="meta"><span>{dayLabel}</span><span>{mode === "warmup" ? "" : mode === "archive" ? "Replay" : day === 0 ? "Before the doors open" : dayFromNumber(day).slice(5).replace("-", "/")}</span></p>
             <h2 className="total" ref={result} tabIndex={-1}><b>{score}</b><small>/ {picks.length * 100}</small></h2>
             <p className="landed">{here.name}</p>
             <p className="fact">{here.line}</p>
@@ -390,6 +386,7 @@ export function Game({ theme, switcher }: { theme: Theme; switcher?: React.React
             </ol>
             {recap?.standing && recap.standing.players > 1 && <p className="fact">You are {recap.standing.above + 1} of {recap.standing.players} so far.</p>}
             {problem && <p className="problem" role="alert">{problem}</p>}
+            {day === 0 && mode === "daily" && token && <Feedback token={token} />}
             <div className="row">
               <button type="button" className="go" onClick={() => void share()}>{copied ? "Copied" : "Share"}</button>
               {mode === "daily" && <button type="button" className="chip" onClick={() => setSheet("board")}>Board</button>}

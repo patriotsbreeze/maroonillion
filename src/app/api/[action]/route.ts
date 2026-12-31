@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { answer, ask, board, finish, GameError, HOUSES, report, start, status } from "@/lib/game";
+import { answer, ask, board, feedback, finish, GameError, HOUSES, report, start, status } from "@/lib/game";
 import { hasPreview } from "@/lib/preview";
 
 export const dynamic = "force-dynamic";
@@ -25,6 +25,7 @@ export async function POST(req: NextRequest, ctx: Ctx) {
     if (action === "answer") return json(await answer(body));
     if (action === "finish") return json(await finish(body));
     if (action === "report") return json(await report(body));
+    if (action === "feedback") return json(await feedback(body));
     return json({ error: "not_found" }, 404);
   } catch (e) {
     if (e instanceof GameError) return json({ error: e.code }, e.status);

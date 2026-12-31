@@ -4,9 +4,11 @@
     npm run dev             # http://localhost:3177
     npm test                # rules: dates, matching, schedule, store
     npm run content:check
-    node scripts/play.mjs   # plays a whole run in Chrome against the dev server
+    node scripts/play.mjs   # plays a whole run in Chrome against the dev server. ZERO=1 plays day 0
+    node scripts/perf.mjs load   # speed of a production build: cold, api, load or draw
 
-Before launch, visitors see a countdown and a 3 question warm-up. To play early, open
+Before launch, visitors play day 0: seven questions of its own (`content/verified/day0.json`) with its own board, and a box at the end
+that asks what they thought. It gives nothing away about day 1. To play day 1 early, open
 `/preview?key=dev` on your machine, or `/preview?key=<PREVIEW_KEY>` on the live site. `/preview?off=1`
 goes back to the public view. Preview runs have their own board and never touch real scores.
 
@@ -44,6 +46,8 @@ Look after the board:
     node scripts/board.mjs show 1
     node scripts/board.mjs hide 1 "Rude Name"
     node scripts/board.mjs reports        # guesses that players say should have counted
+    node scripts/board.mjs show 0         # who played day 0
+    node scripts/board.mjs feedback       # what day 0 testers thought
 
 `npm test` checks the rules without AWS. `TEST_TABLE=<name> npm test` runs the same checks on a real table (`pk` and `sk`,
 both strings). Never point it at the live one.

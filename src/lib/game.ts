@@ -24,6 +24,7 @@ const tallyKey = (r: Run, p: Prompt) => (r.pre ? `preview:${p.id}` : p.id);
 
 export function status(preview: boolean) {
   const t = now(), live = t >= LAUNCH_AT;
+  // Before launch everybody can play day 0. The preview pass skips ahead to day 1.
   const today = live ? dayNumber(chicagoDay(t)) : preview ? 1 : 0;
   return { now: t, launchAt: LAUNCH_AT, live, preview: preview && !live, today, nextAt: live ? nextMidnight(t) : LAUNCH_AT };
 }
@@ -33,9 +34,9 @@ export async function start(body: Record<string, unknown>, preview: boolean) {
   const mode = body.mode === "archive" ? "archive" : body.mode === "warmup" ? "warmup" : "daily";
   const player = String(body.player ?? "").replace(/[^a-z0-9-]/gi, "").slice(0, 40);
   if (player.length < 8) throw new GameError(400, "bad_player");
-  if (mode !== "warmup" && st.today < 1) throw new GameError(403, "locked");
   const day = mode === "archive" ? Number(body.day) : mode === "daily" ? st.today : 0;
-  if (mode === "archive" && !(Number.isInteger(day) && day >= 1 && day < st.today)) throw new GameError(400, "bad_day");
+  if (mode === "archive" && day >= st.today && !st.live) throw new GameError(403, "locked");
+  if (mode === "archive" && !(Number.isInteger(day) && day >= 0 && day < st.today)) throw new GameError(400, "bad_day");
 
   const run: Run = { id: randomUUID(), mode, day, player, i: 0, s: null, p: [], ...(st.preview ? { pre: true } : {}) };
   if (mode === "daily") {
@@ -133,7 +134,7 @@ export async function finish(body: Record<string, unknown>) {
   if (!run) throw new GameError(400, "bad_token");
   if (run.i < promptsFor(run).length) throw new GameError(409, "unfinished");
   // A run may end after midnight, but not a day later with yesterday's answers open in Past days.
-  const inTime = run.pre || now() < chicagoMidnight(addDays(dayFromNumber(Math.max(1, run.day)), 1)) + 36e5;
+  const inTime = run.pre || now() < chicagoMidnight(addDays(dayFromNumber(run.day), 1)) + 36e5;
   if (run.mode === "daily" && inTime) {
     const house = HOUSES.some((h) => h.name === body.house) || body.house === "Off campus" ? String(body.house) : null;
     await soft(async (s) => {
@@ -161,10 +162,19 @@ export async function report(body: Record<string, unknown>) {
   return { ok: true };
 }
 
+/** What a tester thought of day 0. Kept with the reports, under "feedback". */
+export async function feedback(body: Record<string, unknown>) {
+  const run = open(body.token), text = String(body.text ?? "").replace(/\s+/g, " ").trim().slice(0, 300);
+  if (!run || run.mode !== "daily" || run.day !== 0 || run.i < promptsFor(run).length || !text) throw new GameError(400, "bad_feedback");
+  // Say so if it was not kept, so that the player can send it again.
+  if (!(await soft(async (s) => { await s.report("feedback", text); return true; }, false))) throw new GameError(503, "server");
+  return { ok: true };
+}
+
 export async function board(dayParam: string | null, preview: boolean) {
   const st = status(preview);
-  const day = Number(dayParam) || st.today;
-  if (day < 1 || day > st.today) return { day: st.today, top: [], houses: [], players: 0, open: false };
+  const day = dayParam ? Number(dayParam) : st.today;
+  if (!Number.isInteger(day) || day < 0 || day > st.today) return { day: st.today, top: [], houses: [], players: 0, open: false };
   const b = await soft((s) => s.board(st.preview ? day + PREVIEW : day), null);
   return b ? { day, open: true, ...b } : { day, top: [], houses: [], players: 0, open: false };
 }

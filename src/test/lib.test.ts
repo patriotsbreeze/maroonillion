@@ -6,6 +6,7 @@ import { change, load, stats, type Save, type SavedDay } from "@/lib/save";
 import { promptsForDay } from "@/lib/schedule";
 import { DynamoStore } from "@/lib/dynamo";
 import { FileStore, type Store } from "@/lib/store";
+import { answer, ask, board, feedback, finish, start, status } from "@/lib/game";
 import { addDays, chicagoDay, chicagoMidnight, dayFromNumber, dayNumber, LAUNCH_AT, nextMidnight } from "@/lib/time";
 
 describe("time", () => {
@@ -169,5 +170,36 @@ describe("save", () => {
     let s = load(); full = true;
     s = change(s, (x) => ({ ...x, name: "Ash" })); s = change(s, (x) => ({ ...x, house: "Snell" }));
     expect(s).toMatchObject({ name: "Ash", house: "Snell" }); full = false;
+  });
+});
+
+describe("day 0", () => {
+  const db = globalThis as { __store?: Store | null };
+  const player = "tester-0001", pass = { preview: true, public: false };
+  it("is what the public plays before launch, once, and day 1 stays shut", async () => {
+    db.__store = new FileStore(null); vi.useFakeTimers({ now: LAUNCH_AT - 5 * 864e5, toFake: ["Date"] });
+    expect(status(pass.public)).toMatchObject({ live: false, today: 0, nextAt: LAUNCH_AT });
+    expect(status(pass.preview).today).toBe(1);
+    await expect(start({ mode: "archive", day: 1, player }, pass.public)).rejects.toMatchObject({ code: "locked" });
+    const s = await start({ mode: "daily", player }, pass.public); if ("done" in s) throw new Error("already done");
+    expect(s).toMatchObject({ day: 0, index: 0, total: 7 });
+    let token = s.token;
+    await expect(feedback({ token, text: "early" })).rejects.toMatchObject({ code: "bad_feedback" });
+    for (let i = 0; i < 7; i++) { token = (await ask({ token })).token; const r = await answer({ token, giveUp: true }); if (!("token" in r)) throw new Error("no verdict"); token = r.token; }
+    await finish({ token, name: "Ash", house: "Snell-Hitchcock" });
+    expect(await board(null, pass.public)).toMatchObject({ day: 0, open: true, players: 1 });
+    expect(await board("1", pass.public)).toMatchObject({ open: false });
+    expect(await feedback({ token, text: " Too  hard " })).toEqual({ ok: true });
+    await expect(feedback({ token, text: " " })).rejects.toMatchObject({ code: "bad_feedback" });
+    expect(await start({ mode: "daily", player }, pass.public)).toMatchObject({ done: true, day: 0 });
+  });
+  it("turns into a past day at launch", async () => {
+    vi.setSystemTime(LAUNCH_AT + 1000);
+    expect(status(pass.public)).toMatchObject({ live: true, today: 1 });
+    expect(await start({ mode: "archive", day: 0, player }, pass.public)).toMatchObject({ day: 0, total: 7 });
+    expect(await start({ mode: "daily", player }, pass.public)).toMatchObject({ day: 1, index: 0 });
+    expect(await board("0", pass.public)).toMatchObject({ day: 0, open: true, players: 1 });
+    await expect(start({ mode: "archive", day: 1, player }, pass.public)).rejects.toMatchObject({ code: "bad_day" });
+    vi.useRealTimers(); delete db.__store;
   });
 });
