@@ -9,6 +9,10 @@ Source for the Maroonillion videos. Nothing here is part of the app, and nothing
 
 Each cut comes in `wide` (1920x1080) and `tall` (1080x1920). `cuts.js` holds the questions, the words and the shot times.
 
+Five more day 0 films try other styles, each in its own three files named `styles/<letter>` under `capture/`, `edit/` and `sound/`:
+`A` one joke with huge numbers (16 s), `B` the viewer plays (28 s), `C` the walk to the sunrise (34 s), `D` an old cartridge game (30 s) and
+`E` a phone and a group chat (30 s, vertical). Across all six, only four of the seven day 0 questions are on screen. In `C` Ash walks slower than in the game.
+
 ## How it works
 1. `capture/` films the real game. `inject.js` stops the page's clock (timers, `requestAnimationFrame`, `Date`, CSS animations) and moves it on by
    exactly 1/60 s for each screenshot, so no frame is dropped or repeated. The page is 960x540 at 2x, so one art pixel is exactly 4 film pixels.
@@ -27,4 +31,5 @@ Needs ffmpeg, Python with numpy, and Playwright with Chromium. Use a scratch cop
     edit/encode.sh out/day0-wide.mkv out/day0.wav out/day0-wide.mp4
     capture/stop.sh /tmp/app
 
+For a style: `node capture/styles/A.mjs`, `node edit/render.mjs --style A --fmt wide --out out/A.mkv` (E uses `--fmt tall`), then `sound/styles/A.py` and `encode.sh`.
 The sound follows the wide clips, so film those first. The scores on the House Cup shot are made up (`capture/board-data.mjs`) and labelled "Sample scores." on screen.
