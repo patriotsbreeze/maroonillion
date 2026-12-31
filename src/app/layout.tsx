@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Courier_Prime, Jacquard_24, Jersey_15, Pixelify_Sans, Press_Start_2P, VT323 } from "next/font/google";
-import { DEFAULT_THEME } from "@/themes";
+import { DEFAULT_THEME } from "@/themes/names";
 import "./base.css";
 
 // Only the fonts of the default version are preloaded.

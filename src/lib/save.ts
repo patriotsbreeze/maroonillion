@@ -5,6 +5,8 @@ export type Save = {
   player: string; name: string; house: string; muted: boolean; seenHelp: boolean;
   days: Record<string, SavedDay>;
   live: { token: string; day: number; mode: "daily" | "archive"; picks: SavedPick[] } | null;
+  /** A finished run that the board has not confirmed yet. It is sent again until it has. */
+  owed: { token: string; day: number; name: string; house: string } | null;
 };
 let space = "live";
 let unsaved = false; // the last write failed, so memory is newer than storage
@@ -13,7 +15,7 @@ export function setSpace(to: "live" | "preview"): boolean { const changed = to !
 const key = () => (space === "live" ? "maroonillion:v1" : "maroonillion:preview");
 const blank = (): Save => ({
   player: globalThis.crypto?.randomUUID?.() ?? `p-${Date.now()}-${Math.random().toString(36).slice(2, 12)}`,
-  name: "", house: "", muted: false, seenHelp: false, days: {}, live: null,
+  name: "", house: "", muted: false, seenHelp: false, days: {}, live: null, owed: null,
 });
 /** A day that counted is never replaced by one that did not. */
 const mergeDays = (a: Save["days"], b: Save["days"]) => {

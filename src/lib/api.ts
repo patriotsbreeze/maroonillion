@@ -18,26 +18,39 @@ export type Board = {
   top: { name: string; house: string | null; score: number }[];
   houses: { house: string; players: number; average: number }[];
 };
-/** Longer than the server ever waits for its database. */
-const patience = () => AbortSignal.timeout?.(8000);
-export class ApiError extends Error { constructor(public code: string) { super(code); } }
+/**
+ * How long a first try may take. Always longer than the server itself waits for its database: 2.5 s in ask, twice that in answer.
+ * Anything else, and every second try, gets 8 s.
+ */
+const PATIENCE: Record<string, number> = { ask: 5000, answer: 6500 };
+const patience = (ms = 8000) => AbortSignal.timeout?.(ms);
+const pause = (ms: number) => new Promise((ok) => setTimeout(ok, ms));
+export class ApiError extends Error { constructor(public code: string, public status = 500) { super(code); } }
 
-/** Retries once on a dropped connection. The server keeps the first answer, so a repeat is safe. */
-export async function post<T>(action: string, body: unknown, tries = 2): Promise<T> {
+/**
+ * Tries again after a dropped connection (2 tries) or a busy server (3 tries), unless `tries` says otherwise.
+ * The server keeps the first answer, so a repeat is safe.
+ */
+export async function post<T>(action: string, body: unknown, tries?: number): Promise<T> {
+  const began = performance.now();
   for (let i = 1; ; i++) {
+    const luck = 0.6 + Math.random() * 0.8; // so that players do not all come back at the same moment
+    let wait = 500 * luck;
     try {
-      const r = await fetch(`/api/${action}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: patience() });
-      const data = await r.json().catch(() => ({}));
-      if (!r.ok) throw new ApiError(data.error ?? "server");
-      return data as T;
+      const r = await fetch(`/api/${action}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: patience(i === 1 ? PATIENCE[action] : undefined) });
+      if (r.ok) return (await r.json()) as T;
+      const { error } = await r.json().catch(() => ({})), full = r.status === 429, busy = full || r.status >= 500;
+      // An answer is against the clock. After 2 s it is better to tell the player.
+      if (!busy || i >= (tries ?? 3) || (action === "answer" && performance.now() - began > 2000)) throw new ApiError(full ? "busy" : typeof error === "string" ? error : "server", r.status);
+      wait = Math.min(3000, Number(r.headers.get("Retry-After")) * 1000 || 400 * 2 ** (i - 1) * luck);
     } catch (e) {
-      if (e instanceof ApiError || i >= tries) throw e;
-      await new Promise((ok) => setTimeout(ok, 500));
+      if (e instanceof ApiError || i >= (tries ?? 2)) throw e;
     }
+    await pause(wait);
   }
 }
 export const get = async <T,>(path: string): Promise<T> => {
   const r = await fetch(`/api/${path}`, { cache: "no-store", signal: patience() });
-  if (!r.ok) throw new ApiError("server");
+  if (!r.ok) throw new ApiError(r.status === 429 ? "busy" : "server", r.status);
   return r.json();
 };

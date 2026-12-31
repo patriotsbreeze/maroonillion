@@ -11,7 +11,7 @@ ctx.setDefaultTimeout(8000); const page = await ctx.newPage(), errors = [];
 page.on("pageerror", (e) => errors.push(e.message)); page.on("console", (m) => m.type() === "error" && !/40\d/.test(m.text()) && errors.push(m.text()));
 const seen = []; page.on("response", async (r) => { if (r.url().includes("/api/")) seen.push(await r.text().catch(() => "")); });
 
-await page.goto(zero ? `${base}/?v=${v}` : `${base}/preview?key=${process.env.KEY ?? "dev"}&v=${v}`); await page.waitForSelector(".go");
+await page.goto(zero ? `${base}/?v=${v}` : `${base}/preview?key=${process.env.KEY ?? "dev"}&v=${v}`); await page.waitForSelector(".go:enabled"); // it is on the page before it works
 const name = `T${Date.now() % 1e6}`;
 await page.fill(".who input", name); await page.selectOption(".who select", { index: 2 });
 await page.click(".go");
@@ -25,7 +25,7 @@ for (let i = 0; i < 7; i++) {
     await page.fill(".guess", "zzzz not a thing"); await page.keyboard.press("Enter"); await page.waitForSelector(".nope");
     ok(true, "a wrong guess can be retried");
     ok(!seen.join("").includes(p.answers.at(-1).a), "answers are not sent to the browser before you answer");
-    await page.waitForTimeout(1500); await page.reload(); await page.waitForSelector(".go");
+    await page.waitForTimeout(1500); await page.reload(); await page.waitForSelector(".go:enabled");
     ok((await page.textContent(".go")).includes("Pick up"), "reload offers to resume"); await page.click(".go"); await page.waitForSelector(".guess");
     ok(Number(await page.textContent(".time b")) < 25, "clock kept running over the reload");
     ok((await page.textContent(".prompt")) === text, "same prompt after the reload");
@@ -45,12 +45,12 @@ ok((await page.locator(".picks li").count()) === 7, "seven picks listed");
 if (size !== "phone") { await page.click(".done .go"); await page.waitForTimeout(200); const clip = await page.evaluate(() => navigator.clipboard.readText()); console.log(clip); ok(clip.includes(`${total}/700`), "share text"); }
 await page.click(".done .chip >> nth=0"); await page.waitForSelector(".board, dialog p"); await page.waitForTimeout(400);
 ok((await page.textContent("dialog")).includes(name), "on the leaderboard");
-await page.keyboard.press("Escape"); await page.reload(); await page.waitForSelector(".opens");
+await page.keyboard.press("Escape"); await page.reload(); await page.waitForSelector(".start .count");
 ok((await page.textContent(".start")).includes(`${zero ? "Day 0" : "Today"}: ${total}`), "cannot play the same day twice");
 await page.click(".bar .chip >> nth=1"); ok(/Played/.test(await page.textContent("dialog")) && (await page.textContent(".stats")).includes(String(total)), "stats saved");
 ok(!errors.length, `no page errors ${errors.slice(0, 3).join(" | ")}`);
 
-const fresh = await b.newContext(), q = await fresh.newPage(); await q.goto(base); await q.waitForSelector(".start .go");
+const fresh = await b.newContext(), q = await fresh.newPage(); await q.goto(base); await q.waitForSelector(".start .go:enabled");
 ok(/Day 0 is open.*January 5/.test(await q.textContent(".start")), "before launch the public gets day 0 and the date of day 1");
 const locked = await q.evaluate(async () => (await fetch("/api/start", { method: "POST", body: JSON.stringify({ mode: "archive", day: 1, player: "abcdefgh1" }) })).status);
 ok(locked === 403, "server keeps day 1 shut before launch");

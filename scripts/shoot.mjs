@@ -14,7 +14,7 @@ page.on("pageerror", (e) => console.log("PAGE ERROR", e.message));
 page.on("console", (m) => m.type() === "error" && console.log("CONSOLE", m.text().slice(0, 300)));
 for (const s of list.split(",")) {
   await page.goto(`${base}/studio?v=${v}&pos=${s}&phase=${phase}&tier=${tier}`, { waitUntil: "load" });
-  await page.waitForSelector("canvas.stage");
+  await page.waitForSelector("canvas.stage[style]");
   await page.waitForTimeout(1100);
   const f = `${dir}/${v}-${size}-${phase}-${s}.png`; await page.screenshot({ path: f }); console.log(f);
 }

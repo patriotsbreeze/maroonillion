@@ -1,14 +1,16 @@
 "use client";
-import { DEFAULT_THEME, THEMES } from "@/themes";
+import type { Status } from "@/lib/api";
+import { NAMES } from "@/themes/names";
+import type { Theme } from "@/themes/types";
 import { Game } from "./Game";
 
-/** choose: show the version switcher. Only people with the preview pass see it. */
-export function App({ version, choose }: { version: string | null; choose: boolean }) {
-  const theme = THEMES.find((t) => t.id === version) ?? THEMES.find((t) => t.id === DEFAULT_THEME)!;
+/** pass: this browser has the preview pass, which also shows the version switcher. guess: what the server thought there was to play. */
+export type AppProps = { pass?: boolean; guess: Status };
+export function App({ theme, pass = false, guess }: AppProps & { theme: Theme }) {
   return (
-    <Game key={theme.id} theme={theme} switcher={choose ? (
+    <Game key={theme.id} theme={theme} pass={pass} guess={guess} switcher={pass ? (
       <nav className="versions" aria-label="Versions">
-        {THEMES.map((t) => <a key={t.id} href={`/?v=${t.id}`} aria-current={t === theme ? "page" : undefined}>{t.name}</a>)}
+        {NAMES.map(([id, name]) => <a key={id} href={`/?v=${id}`} aria-current={id === theme.id ? "page" : undefined}>{name}</a>)}
       </nav>
     ) : null} />
   );

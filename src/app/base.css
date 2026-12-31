@@ -4,7 +4,6 @@
   --dim: #6d5550; --line: #2b0a12; --edge: 3px; --lift: 4px;
   --t0: #8d8580; --t10: #9aa3a8; --t30: #d9a62e; --t60: #e2762d; --t85: #c42f3b; --t100: #ff5a1f;
   --display: var(--f-black), serif; --ui: var(--f-jersey), system-ui, sans-serif; --body: var(--f-jersey), system-ui, sans-serif;
-  --vvh: 100dvh;
 }
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; overflow: hidden; overscroll-behavior: none; background: #15163a; }
@@ -18,7 +17,7 @@ ul, ol { list-style: none; padding: 0; }
 .stage { position: fixed; inset: 0; image-rendering: pixelated; }
 .prime { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; font-size: 16px; pointer-events: none; }
 
-.game { position: fixed; inset: 0; height: var(--vvh); display: grid; }
+.game { position: fixed; inset: 0; height: var(--vvh, 100dvh); display: grid; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 [tabindex="-1"]:focus { outline: 0; }
 .game > section { grid-area: 1 / 1; position: relative; min-height: 0; }
@@ -28,6 +27,10 @@ ul, ol { list-style: none; padding: 0; }
 .icon { flex: none; width: 40px; font-size: 22px; line-height: 1; }
 .chip { padding: 0 12px; font-size: 19px; }
 .icon:active, .chip:active, .go:active { translate: 2px 2px; box-shadow: none; }
+/* A tap that is waiting for the server: pressed at once, and it starts to pulse if the reply is slow. */
+.go[aria-busy="true"]:not(:disabled) { translate: 0 3px; } .link[aria-busy="true"]:not(:disabled) { opacity: 0.5; }
+.go[aria-busy="true"] { animation: waiting 1s 0.4s infinite; }
+@keyframes waiting { 50% { opacity: 0.6; } }
 .link { text-decoration: underline; text-underline-offset: 3px; min-height: 40px; padding: 0 4px; }
 .go { font-family: var(--ui); background: var(--accent); color: var(--on-accent); border: var(--edge) solid var(--line); box-shadow: var(--lift) var(--lift) 0 var(--line); min-height: 52px; padding: 4px 20px; font-size: 25px; }
 .go:hover { filter: brightness(1.1); }
@@ -37,6 +40,7 @@ ul, ol { list-style: none; padding: 0; }
 .home { display: flex; flex-direction: column; align-items: center; padding: 74px 16px max(14px, env(safe-area-inset-bottom)); text-align: center; }
 .logo { font: 400 clamp(60px, 13vw, 148px)/0.85 var(--display); color: var(--paper); text-shadow: 0 4px 0 var(--ink), 4px 0 0 var(--ink), -4px 0 0 var(--ink), 0 -4px 0 var(--ink), 5px 8px 0 var(--ink); }
 .tag { margin-top: 14px; font-size: 24px; color: var(--paper); text-shadow: 0 2px 0 var(--ink), 2px 0 0 var(--ink), -2px 0 0 var(--ink), 0 -2px 0 var(--ink); max-width: 34ch; text-wrap: balance; }
+.home :disabled, .bar :disabled { opacity: 1; } /* only until the save is loaded, so they do not blink */
 .start { margin-top: auto; width: min(440px, 100%); display: grid; gap: 14px; }
 .start .go { width: 100%; }
 .opens { font-size: 24px; }
@@ -133,4 +137,7 @@ html[data-keys] .ask:has(.nope, .close) .hint { display: none; }
   .game .home { padding-top: 60px; justify-content: flex-start; } .game .home .logo { font-size: clamp(36px, 8vw, 56px); } .game .home .tag { display: none; } .game .home .start { margin-top: 10px; }
   .play { justify-content: safe flex-end; }
 }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  .go[aria-busy="true"] { animation: none; opacity: 0.7; }
+}
