@@ -16005,5 +16005,6961 @@
     ]
    }
   ]
+ },
+ {
+  "id": "wildcard-lincoln-park-zoo",
+  "category": "wildcard",
+  "prompt": "Name an animal at Lincoln Park Zoo.",
+  "hint": "Zoo residents, not squirrels. 'Monkey' is fine.",
+  "rule": "Accept any animal in the zoo's own online animal list or on its exhibit pages as of December 2026, by species or by common type, including the wildlife those pages name at Nature Boardwalk. Species are grouped by everyday name. Also accept camel, kangaroo, ostrich, lemur, armadillo, spider and honey bee, which Wikipedia lists for the zoo but the zoo's current list omits. Reject elephant, tiger, orangutan, koala and strays such as squirrels, rats and raccoons.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.lpzoo.org/animal-sitemap.xml",
+    "title": "Index of animal pages, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/pepper-family-wildlife-center/",
+    "title": "Pepper Family Wildlife Center, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/african-lion/",
+    "title": "African lion, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/helen-brach-primate-house/",
+    "title": "Helen Brach Primate House, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/regenstein-macaque-forest/",
+    "title": "Regenstein Macaque Forest, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/regenstein-african-journey/",
+    "title": "Regenstein African Journey, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/giraffe/",
+    "title": "Giraffe, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/robert-and-mayari-pritzker-penguin-cove/",
+    "title": "Pritzker Penguin Cove, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/regenstein-center-for-african-apes/",
+    "title": "Regenstein Center for African Apes, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/western-lowland-gorilla/",
+    "title": "Western lowland gorilla, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/top-10-lincoln-park-zoo-happenings-in-2025/",
+    "title": "Top 10 Lincoln Park Zoo Happenings in 2025"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/camel-zebra/",
+    "title": "South Loop, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/top-11-lincoln-park-zoo-happenings-in-2026/",
+    "title": "Top 11 Lincoln Park Zoo Happenings in 2026"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/pritzker-family-childrens-zoo/",
+    "title": "Pritzker Family Children's Zoo, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/walter-family-arctic-tundra/",
+    "title": "Walter Family Arctic Tundra, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/pressroom/lincoln-park-zoo-says-see-you-later-to-beloved-polar-bear/",
+    "title": "See You Later to Beloved Polar Bear, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/kovler-seal-pool/",
+    "title": "Kovler Seal Pool, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/waterfowl-lagoon/",
+    "title": "Waterfowl Lagoon, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/chilean-flamingo/",
+    "title": "Chilean flamingo, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/regenstein-small-mammal-reptile-house/",
+    "title": "Regenstein Small Mammal-Reptile House, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/red-panda/",
+    "title": "Red panda, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/asian-small-clawed-otter/",
+    "title": "Asian small clawed otter, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/farm-in-the-zoo/",
+    "title": "Farm-in-the-Zoo, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/domestic-cattle/",
+    "title": "Domestic cattle, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/mccormick-bird-house/",
+    "title": "McCormick Bird House, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/pygmy-hippopotamus/",
+    "title": "Pygmy hippopotamus, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/snow-leopard/",
+    "title": "Snow leopard, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/water-birds/",
+    "title": "Water birds, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/turtles/",
+    "title": "Turtles, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/frogs/",
+    "title": "Frogs, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/nature-boardwalk/",
+    "title": "Nature Boardwalk, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/grizzly-bear/",
+    "title": "Grizzly bear, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/red-wolf/",
+    "title": "Red wolf, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/american-beaver/",
+    "title": "American beaver, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/pony/",
+    "title": "Pony, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/hoffmanns-two-toed-sloth/",
+    "title": "Hoffmanns two toed sloth, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/regenstein-birds-of-prey/",
+    "title": "Regenstein Birds of Prey, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/exhibits/hope-b-mccormick-swan-pond/",
+    "title": "Hope B. McCormick Swan Pond, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/bats/",
+    "title": "Bats, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/cinereous-vulture/",
+    "title": "Cinereous vulture, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/coyote/",
+    "title": "Coyote, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/aardvark/",
+    "title": "Aardvark, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/pere-davids-deer/",
+    "title": "Pere davids deer, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/naked-mole-rat/",
+    "title": "Naked mole rat, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/birds-of-prey/",
+    "title": "Birds of prey, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/madagascar-hissing-cockroach/",
+    "title": "Madagascar hissing cockroach, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Park_Zoo",
+    "title": "Lincoln Park Zoo, Wikipedia"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/axolotl/",
+    "title": "Axolotl, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/red-river-hog/",
+    "title": "Red river hog, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/chacoan-peccary/",
+    "title": "Chacoan peccary, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/pygmy-slow-loris/",
+    "title": "Pygmy slow loris, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/moholi-bushbaby/",
+    "title": "Moholi bushbaby, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/northern-tree-shrew/",
+    "title": "Northern tree shrew, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/spectacled-caiman/",
+    "title": "Spectacled caiman, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/rio-fuerte-beaded-lizard/",
+    "title": "Rio fuerte beaded lizard, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/lake-malawi-cichlid/",
+    "title": "Lake malawi cichlid, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/laughing-kookaburra/",
+    "title": "Laughing kookaburra, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/guam-kingfisher/",
+    "title": "Guam kingfisher, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/red-billed-hornbill/",
+    "title": "Red billed hornbill, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/tawny-frogmouth/",
+    "title": "Tawny frogmouth, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/black-crowned-night-heron/",
+    "title": "Black crowned night heron, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/songbirds/",
+    "title": "Songbirds, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/swifts-and-swallows/",
+    "title": "Swifts and swallows, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/semi-aquatic-mammals/",
+    "title": "Semi aquatic mammals, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/hamerkop/",
+    "title": "Hamerkop, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/helmeted-curassow/",
+    "title": "Helmeted curassow, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/kagu/",
+    "title": "Kagu, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/spotted-dikkop/",
+    "title": "Spotted dikkop, Lincoln Park Zoo"
+   },
+   {
+    "url": "https://www.lpzoo.org/animals/sunbittern/",
+    "title": "Sunbittern, Lincoln Park Zoo"
+   }
+  ],
+  "answers": [
+   {
+    "a": "African Lion",
+    "tier": 10,
+    "aliases": [
+     "lion",
+     "lions",
+     "lioness",
+     "lion cub",
+     "big cat",
+     "big cats",
+     "african lions"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The roar can be heard up to five miles away on open savanna."
+   },
+   {
+    "a": "Monkey",
+    "tier": 10,
+    "aliases": [
+     "monkeys",
+     "monkee",
+     "a monkey",
+     "primate",
+     "primates"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Giraffe",
+    "tier": 10,
+    "aliases": [
+     "giraffes",
+     "girafe",
+     "girraffe",
+     "giraff"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "African Penguin",
+    "tier": 10,
+    "aliases": [
+     "penguin",
+     "penguins",
+     "pengiun",
+     "african penguins",
+     "pinguin"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Their cove is modeled on Boulders Beach near Cape Town."
+   },
+   {
+    "a": "Western Lowland Gorilla",
+    "tier": 30,
+    "aliases": [
+     "gorilla",
+     "gorillas",
+     "gorila",
+     "guerilla",
+     "silverback",
+     "ape",
+     "apes",
+     "great ape",
+     "lowland gorilla"
+    ],
+    "src": [
+     8,
+     9
+    ],
+    "note": "The smallest of the gorilla subspecies."
+   },
+   {
+    "a": "Chimpanzee",
+    "tier": 30,
+    "aliases": [
+     "chimp",
+     "chimps",
+     "chimpanzees",
+     "chimpanze",
+     "chimpanzie"
+    ],
+    "src": [
+     8,
+     10
+    ],
+    "note": "Jane Goodall spent time with the behind the scenes troop here in September 2025."
+   },
+   {
+    "a": "Zebra",
+    "tier": 30,
+    "aliases": [
+     "zebras",
+     "plains zebra",
+     "grevys zebra",
+     "grevy zebra",
+     "grants zebra",
+     "zeebra"
+    ],
+    "src": [
+     11,
+     5,
+     12
+    ],
+    "note": "A Grevy's zebra named Zuri was born here in 2026."
+   },
+   {
+    "a": "Bear",
+    "tier": 30,
+    "aliases": [
+     "bears",
+     "a bear"
+    ],
+    "src": [
+     13,
+     14
+    ]
+   },
+   {
+    "a": "Polar Bear",
+    "tier": 30,
+    "aliases": [
+     "polar bears",
+     "poler bear",
+     "white bear",
+     "polarbear"
+    ],
+    "src": [
+     14,
+     15,
+     10
+    ],
+    "note": "Siku, resident since 2016, left for Madison, Wisconsin in late 2025."
+   },
+   {
+    "a": "Seal",
+    "tier": 30,
+    "aliases": [
+     "seals",
+     "harbor seal",
+     "grey seal",
+     "gray seal",
+     "harbour seal",
+     "harbor seals",
+     "grey seals"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Eastern Black Rhinoceros",
+    "tier": 30,
+    "aliases": [
+     "rhino",
+     "rhinos",
+     "rhinoceros",
+     "black rhino",
+     "rhinocerous",
+     "rhinocerus",
+     "rinoceros",
+     "eastern black rhino"
+    ],
+    "src": [
+     5,
+     12
+    ],
+    "note": "A calf named Hazina was born here in 2026."
+   },
+   {
+    "a": "Flamingo",
+    "tier": 30,
+    "aliases": [
+     "flamingos",
+     "flamingoes",
+     "chilean flamingo",
+     "flamingoe",
+     "pink flamingo",
+     "chilean flamingos"
+    ],
+    "src": [
+     17,
+     18
+    ],
+    "note": "The pink comes from the same pigment that makes carrots orange."
+   },
+   {
+    "a": "Snake",
+    "tier": 30,
+    "aliases": [
+     "snakes",
+     "serpent"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Red Panda",
+    "tier": 30,
+    "aliases": [
+     "red pandas",
+     "redpanda",
+     "panda",
+     "lesser panda"
+    ],
+    "src": [
+     1,
+     20
+    ],
+    "note": "They had the name panda before the giant ones did."
+   },
+   {
+    "a": "Otter",
+    "tier": 30,
+    "aliases": [
+     "otters",
+     "river otter",
+     "north american river otter",
+     "asian small clawed otter",
+     "small clawed otter",
+     "oter"
+    ],
+    "src": [
+     13,
+     19,
+     21
+    ],
+    "note": "The Asian small-clawed kind is the smallest of the 13 otter species."
+   },
+   {
+    "a": "Goat",
+    "tier": 30,
+    "aliases": [
+     "goats",
+     "domestic goat",
+     "nubian goat",
+     "mini nubian goat",
+     "billy goat",
+     "baby goat",
+     "goat kid"
+    ],
+    "src": [
+     22,
+     12
+    ],
+    "note": "The 2026 arrivals were goats named Stockton, Clark and Cannon."
+   },
+   {
+    "a": "Cow",
+    "tier": 30,
+    "aliases": [
+     "cows",
+     "cattle",
+     "domestic cattle",
+     "bull",
+     "calf",
+     "dairy cow",
+     "dexter cattle",
+     "dutch belted cow"
+    ],
+    "src": [
+     22,
+     23
+    ]
+   },
+   {
+    "a": "Bird",
+    "tier": 30,
+    "aliases": [
+     "birds",
+     "a bird",
+     "birdie"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Pygmy Hippopotamus",
+    "tier": 30,
+    "aliases": [
+     "hippo",
+     "hippos",
+     "pygmy hippo",
+     "pigmy hippo",
+     "hippopotamus",
+     "hippopotomus",
+     "pygmy hippos"
+    ],
+    "src": [
+     5,
+     25
+    ],
+    "note": "Weighs about a tenth of what a regular hippo does."
+   },
+   {
+    "a": "Snow Leopard",
+    "tier": 30,
+    "aliases": [
+     "snow leopards",
+     "leopard",
+     "leopards",
+     "snowleopard",
+     "leapord",
+     "snow leapord"
+    ],
+    "src": [
+     1,
+     26
+    ],
+    "note": "Does not roar. Will growl, chuff and moan."
+   },
+   {
+    "a": "Duck",
+    "tier": 30,
+    "aliases": [
+     "ducks",
+     "mallard",
+     "mallards",
+     "wood duck",
+     "duckling",
+     "mallard duck"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Turtle",
+    "tier": 30,
+    "aliases": [
+     "turtles",
+     "painted turtle",
+     "snapping turtle",
+     "pond slider",
+     "slider turtle",
+     "terrapin"
+    ],
+    "src": [
+     13,
+     28
+    ]
+   },
+   {
+    "a": "Frog",
+    "tier": 30,
+    "aliases": [
+     "frogs",
+     "bullfrog",
+     "american bullfrog",
+     "green frog",
+     "tree frog",
+     "froggy"
+    ],
+    "src": [
+     19,
+     29
+    ]
+   },
+   {
+    "a": "Pig",
+    "tier": 30,
+    "aliases": [
+     "pigs",
+     "domestic pig",
+     "piglet",
+     "hog",
+     "hogs",
+     "piggy",
+     "swine"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Lizard",
+    "tier": 60,
+    "aliases": [
+     "lizards",
+     "lizzard",
+     "lizerd"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Fish",
+    "tier": 60,
+    "aliases": [
+     "fishes",
+     "a fish",
+     "fishies"
+    ],
+    "src": [
+     30,
+     5
+    ]
+   },
+   {
+    "a": "Insect",
+    "tier": 60,
+    "aliases": [
+     "insects",
+     "bug",
+     "bugs"
+    ],
+    "src": [
+     30
+    ]
+   },
+   {
+    "a": "American Black Bear",
+    "tier": 60,
+    "aliases": [
+     "black bear",
+     "black bears",
+     "american black bears"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Grizzly Bear",
+    "tier": 60,
+    "aliases": [
+     "grizzly",
+     "grizzlies",
+     "brown bear",
+     "brown bears",
+     "grizzley bear",
+     "grizzly bears",
+     "grisly bear"
+    ],
+    "src": [
+     14,
+     31,
+     10
+    ],
+    "note": "The brown bears are sisters named Lexi and Ash."
+   },
+   {
+    "a": "Red Wolf",
+    "tier": 60,
+    "aliases": [
+     "wolf",
+     "wolves",
+     "red wolves",
+     "wolve"
+    ],
+    "src": [
+     13,
+     32
+    ],
+    "note": "Every living red wolf descends from 14 animals."
+   },
+   {
+    "a": "Lynx",
+    "tier": 60,
+    "aliases": [
+     "canada lynx",
+     "canadian lynx",
+     "links",
+     "lynxes"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Meerkat",
+    "tier": 60,
+    "aliases": [
+     "meerkats",
+     "meercat",
+     "mere cat",
+     "meerkat mob"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "American Beaver",
+    "tier": 60,
+    "aliases": [
+     "beaver",
+     "beavers",
+     "north american beaver",
+     "bever"
+    ],
+    "src": [
+     13,
+     33
+    ],
+    "note": "The largest rodent in North America."
+   },
+   {
+    "a": "Alpaca",
+    "tier": 60,
+    "aliases": [
+     "alpacas",
+     "alpacca",
+     "llama",
+     "llamas",
+     "lama"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Chicken",
+    "tier": 60,
+    "aliases": [
+     "chickens",
+     "domestic chicken",
+     "rooster",
+     "hen",
+     "hens",
+     "chick"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Pony",
+    "tier": 60,
+    "aliases": [
+     "ponies",
+     "horse",
+     "horses",
+     "shetland pony",
+     "pinto pony",
+     "poney"
+    ],
+    "src": [
+     22,
+     34
+    ]
+   },
+   {
+    "a": "Rabbit",
+    "tier": 60,
+    "aliases": [
+     "rabbits",
+     "bunny",
+     "bunnies",
+     "domestic rabbit",
+     "bunny rabbit",
+     "hare"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Japanese Macaque",
+    "tier": 60,
+    "aliases": [
+     "snow monkey",
+     "snow monkeys",
+     "macaque",
+     "macaques",
+     "japanese macaques",
+     "macaque monkey",
+     "maccaque"
+    ],
+    "src": [
+     4
+    ],
+    "note": "They have a hot spring, and they do touchscreen research."
+   },
+   {
+    "a": "Two-toed Sloth",
+    "tier": 60,
+    "aliases": [
+     "sloth",
+     "sloths",
+     "hoffmanns two toed sloth",
+     "two toed sloth",
+     "2 toed sloth",
+     "slothe"
+    ],
+    "src": [
+     19,
+     35
+    ],
+    "note": "Terrible on the ground, good at swimming."
+   },
+   {
+    "a": "Bald Eagle",
+    "tier": 60,
+    "aliases": [
+     "eagle",
+     "eagles",
+     "bald eagles",
+     "american eagle"
+    ],
+    "src": [
+     36
+    ]
+   },
+   {
+    "a": "Owl",
+    "tier": 60,
+    "aliases": [
+     "owls",
+     "snowy owl",
+     "snowy owls",
+     "snow owl"
+    ],
+    "src": [
+     36
+    ]
+   },
+   {
+    "a": "Swan",
+    "tier": 60,
+    "aliases": [
+     "swans",
+     "trumpeter swan",
+     "trumpeter swans"
+    ],
+    "src": [
+     37
+    ],
+    "note": "The zoo began in 1868 with a pair of swans from Central Park."
+   },
+   {
+    "a": "Parrot",
+    "tier": 60,
+    "aliases": [
+     "parrots",
+     "puerto rican parrot",
+     "bourkes parrot",
+     "bourke parrot",
+     "parakeet",
+     "parrott"
+    ],
+    "src": [
+     19,
+     24
+    ]
+   },
+   {
+    "a": "Bat",
+    "tier": 60,
+    "aliases": [
+     "bats",
+     "fruit bat",
+     "egyptian fruit bat",
+     "big brown bat",
+     "red bat"
+    ],
+    "src": [
+     19,
+     38
+    ]
+   },
+   {
+    "a": "Gibbon",
+    "tier": 85,
+    "aliases": [
+     "gibbons",
+     "lar gibbon",
+     "white cheeked gibbon",
+     "gibon",
+     "white handed gibbon"
+    ],
+    "src": [
+     3,
+     10
+    ]
+   },
+   {
+    "a": "Crocodile",
+    "tier": 60,
+    "aliases": [
+     "crocodiles",
+     "croc",
+     "crocs",
+     "dwarf crocodile",
+     "west african dwarf crocodile",
+     "crocodille"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "African Painted Dog",
+    "tier": 60,
+    "aliases": [
+     "painted dog",
+     "african wild dog",
+     "wild dog",
+     "painted dogs",
+     "wild dogs",
+     "painted wolf",
+     "dog"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Vulture",
+    "tier": 85,
+    "aliases": [
+     "vultures",
+     "cinereous vulture",
+     "vulcher",
+     "buzzard"
+    ],
+    "src": [
+     36,
+     39
+    ],
+    "note": "Has been spotted on Mount Everest."
+   },
+   {
+    "a": "Tortoise",
+    "tier": 60,
+    "aliases": [
+     "tortoises",
+     "red footed tortoise",
+     "tortise",
+     "red foot tortoise"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Toad",
+    "tier": 85,
+    "aliases": [
+     "toads",
+     "fire bellied toad",
+     "oriental fire bellied toad",
+     "fire belly toad"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Goose",
+    "tier": 60,
+    "aliases": [
+     "geese",
+     "canada goose",
+     "canadian goose",
+     "canada geese"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Coyote",
+    "tier": 85,
+    "aliases": [
+     "coyotes",
+     "cayote",
+     "kyote"
+    ],
+    "src": [
+     40,
+     30
+    ]
+   },
+   {
+    "a": "Aardvark",
+    "tier": 60,
+    "aliases": [
+     "aardvarks",
+     "ardvark",
+     "ardvaark",
+     "aardvarc"
+    ],
+    "src": [
+     5,
+     41
+    ],
+    "note": "The name means earth pig. It is not related to pigs."
+   },
+   {
+    "a": "Python",
+    "tier": 60,
+    "aliases": [
+     "pythons",
+     "rock python",
+     "african rock python",
+     "green tree python",
+     "tree python"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Rattlesnake",
+    "tier": 60,
+    "aliases": [
+     "rattlesnakes",
+     "rattler",
+     "eastern massasauga rattlesnake",
+     "aruba island rattlesnake",
+     "massasauga",
+     "rattle snake"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Poison Dart Frog",
+    "tier": 60,
+    "aliases": [
+     "dart frog",
+     "poison frog",
+     "poison dart frogs",
+     "anthonys poison dart frog",
+     "dyeing poison dart frog",
+     "poisonous frog",
+     "dyeing dart frog"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Stork",
+    "tier": 85,
+    "aliases": [
+     "storks",
+     "white stork",
+     "european white stork",
+     "abdims stork",
+     "abdim stork"
+    ],
+    "src": [
+     36,
+     24
+    ]
+   },
+   {
+    "a": "Deer",
+    "tier": 60,
+    "aliases": [
+     "pere davids deer",
+     "pere david deer",
+     "pere davids",
+     "dear",
+     "deers"
+    ],
+    "src": [
+     11,
+     42
+    ],
+    "note": "Named after a French missionary. The toes are webbed."
+   },
+   {
+    "a": "Naked Mole-rat",
+    "tier": 60,
+    "aliases": [
+     "naked mole rat",
+     "naked mole rats",
+     "mole rat",
+     "naked molerat",
+     "mole rats"
+    ],
+    "src": [
+     19,
+     43
+    ],
+    "note": "The longest-living rodent. It is ruled by a queen."
+   },
+   {
+    "a": "Iguana",
+    "tier": 60,
+    "aliases": [
+     "iguanas",
+     "jamaican iguana",
+     "igauna",
+     "iguanna"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Gecko",
+    "tier": 60,
+    "aliases": [
+     "geckos",
+     "geko",
+     "gekko",
+     "fat tailed gecko",
+     "iranian fat tailed gecko"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Porcupine",
+    "tier": 60,
+    "aliases": [
+     "porcupines",
+     "prehensile tailed porcupine",
+     "porqupine",
+     "brazilian porcupine",
+     "porkupine"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Pigeon",
+    "tier": 85,
+    "aliases": [
+     "pigeons",
+     "nicobar pigeon",
+     "pidgeon",
+     "nicobar pigeons"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Dove",
+    "tier": 85,
+    "aliases": [
+     "doves",
+     "fruit dove",
+     "jambu fruit dove",
+     "beautiful fruit dove",
+     "fruit doves",
+     "bleeding heart dove",
+     "luzon bleeding heart dove",
+     "bleeding heart"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Mouse",
+    "tier": 85,
+    "aliases": [
+     "mice",
+     "cactus mouse",
+     "cactus mice"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Hawk",
+    "tier": 85,
+    "aliases": [
+     "hawks",
+     "red tailed hawk",
+     "coopers hawk",
+     "sharp shinned hawk",
+     "bird of prey",
+     "birds of prey",
+     "raptor"
+    ],
+    "src": [
+     44
+    ]
+   },
+   {
+    "a": "Cockroach",
+    "tier": 85,
+    "aliases": [
+     "roach",
+     "roaches",
+     "cockroaches",
+     "madagascar hissing cockroach",
+     "hissing cockroach",
+     "madagascar cockroach"
+    ],
+    "src": [
+     5,
+     45
+    ],
+    "note": "It hisses by pushing air out of its breathing holes."
+   },
+   {
+    "a": "Stingray",
+    "tier": 60,
+    "aliases": [
+     "stingrays",
+     "sting ray",
+     "river stingray",
+     "ray",
+     "white blotched river stingray",
+     "freshwater stingray"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Bactrian Camel",
+    "tier": 60,
+    "aliases": [
+     "camel",
+     "camels",
+     "bactrian camels",
+     "two humped camel",
+     "camal"
+    ],
+    "src": [
+     46
+    ]
+   },
+   {
+    "a": "Red Kangaroo",
+    "tier": 60,
+    "aliases": [
+     "kangaroo",
+     "kangaroos",
+     "roo",
+     "red kangaroos",
+     "kangeroo"
+    ],
+    "src": [
+     46
+    ]
+   },
+   {
+    "a": "Ostrich",
+    "tier": 60,
+    "aliases": [
+     "ostriches",
+     "common ostrich",
+     "ostrige",
+     "ostritch"
+    ],
+    "src": [
+     46
+    ]
+   },
+   {
+    "a": "Lemur",
+    "tier": 85,
+    "aliases": [
+     "lemurs",
+     "crowned lemur",
+     "lemer"
+    ],
+    "src": [
+     46
+    ]
+   },
+   {
+    "a": "Armadillo",
+    "tier": 85,
+    "aliases": [
+     "armadillos",
+     "three banded armadillo",
+     "southern three banded armadillo",
+     "armadilo"
+    ],
+    "src": [
+     46
+    ]
+   },
+   {
+    "a": "Spider",
+    "tier": 85,
+    "aliases": [
+     "spiders",
+     "golden silk spider",
+     "tarantula",
+     "tarantulas",
+     "carlsbad green tarantula",
+     "terantula"
+    ],
+    "src": [
+     46
+    ]
+   },
+   {
+    "a": "Honey Bee",
+    "tier": 85,
+    "aliases": [
+     "bee",
+     "bees",
+     "honeybee",
+     "western honey bee",
+     "honeybees"
+    ],
+    "src": [
+     46
+    ]
+   },
+   {
+    "a": "Axolotl",
+    "tier": 60,
+    "aliases": [
+     "axolotls",
+     "axolotel",
+     "axalotl",
+     "axlotl",
+     "axelotl",
+     "mexican salamander",
+     "salamander"
+    ],
+    "src": [
+     19,
+     47
+    ],
+    "note": "Can regrow its limbs, its heart and parts of its brain."
+   },
+   {
+    "a": "Red River Hog",
+    "tier": 85,
+    "aliases": [
+     "red river hogs",
+     "river hog",
+     "river hogs",
+     "red hog"
+    ],
+    "src": [
+     5,
+     48
+    ],
+    "note": "Seen following chimpanzees around for dropped food."
+   },
+   {
+    "a": "Klipspringer",
+    "tier": 85,
+    "aliases": [
+     "klipspringers",
+     "antelope",
+     "klip springer",
+     "antelopes"
+    ],
+    "src": [
+     5,
+     12
+    ],
+    "note": "One named Cornelius arrived in 2026."
+   },
+   {
+    "a": "Chacoan Peccary",
+    "tier": 85,
+    "aliases": [
+     "peccary",
+     "peccaries",
+     "javelina",
+     "chaco peccary",
+     "pecary"
+    ],
+    "src": [
+     11,
+     49
+    ],
+    "note": "Western science thought it was extinct until the 1970s."
+   },
+   {
+    "a": "Sichuan Takin",
+    "tier": 85,
+    "aliases": [
+     "takin",
+     "takins",
+     "golden takin",
+     "sichuan takins",
+     "goat antelope"
+    ],
+    "src": [
+     11,
+     12
+    ],
+    "note": "The two brothers are named Porter and Taiyang."
+   },
+   {
+    "a": "Dwarf Mongoose",
+    "tier": 85,
+    "aliases": [
+     "mongoose",
+     "mongooses",
+     "common dwarf mongoose",
+     "mongeese"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Pygmy Slow Loris",
+    "tier": 85,
+    "aliases": [
+     "slow loris",
+     "loris",
+     "slow lorises",
+     "pygmy loris",
+     "pigmy slow loris"
+    ],
+    "src": [
+     19,
+     50
+    ],
+    "note": "Slow lorises are the only primates with a venomous bite."
+   },
+   {
+    "a": "Bushbaby",
+    "tier": 85,
+    "aliases": [
+     "bush baby",
+     "bushbabies",
+     "moholi bushbaby",
+     "galago",
+     "bush babies"
+    ],
+    "src": [
+     19,
+     51
+    ],
+    "note": "Marks its territory by washing its hands and feet in urine."
+   },
+   {
+    "a": "Northern Tree Shrew",
+    "tier": 100,
+    "aliases": [
+     "tree shrew",
+     "shrew",
+     "treeshrew",
+     "tree shrews",
+     "shrews"
+    ],
+    "src": [
+     19,
+     52
+    ],
+    "note": "Largest brain for its body of any animal, humans included."
+   },
+   {
+    "a": "Howler Monkey",
+    "tier": 85,
+    "aliases": [
+     "howler",
+     "howlers",
+     "black howler",
+     "black howler monkey",
+     "southern black howler monkey",
+     "howling monkey"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Colobus Monkey",
+    "tier": 85,
+    "aliases": [
+     "colobus",
+     "black and white colobus",
+     "black and white colobus monkey",
+     "colobus monkeys",
+     "colubus monkey"
+    ],
+    "src": [
+     3,
+     12
+    ],
+    "note": "The public named the 2026 baby Moshi."
+   },
+   {
+    "a": "Tamarin",
+    "tier": 85,
+    "aliases": [
+     "tamarins",
+     "emperor tamarin",
+     "pied tamarin",
+     "bearded emperor tamarin",
+     "tamarind",
+     "tamarin monkey"
+    ],
+    "src": [
+     19,
+     3,
+     10
+    ],
+    "note": "The emperor tamarins are named Sal and Feta."
+   },
+   {
+    "a": "De Brazza's Monkey",
+    "tier": 100,
+    "aliases": [
+     "de brazza",
+     "debrazza monkey",
+     "de brazza monkey",
+     "debrazzas",
+     "debrazzas monkey"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Diana Monkey",
+    "tier": 100,
+    "aliases": [
+     "diana",
+     "diana monkeys",
+     "dianna monkey"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "François' Langur",
+    "tier": 100,
+    "aliases": [
+     "langur",
+     "langurs",
+     "francois langur",
+     "francois langurs",
+     "langer"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Allen's Swamp Monkey",
+    "tier": 100,
+    "aliases": [
+     "swamp monkey",
+     "allens monkey",
+     "allen swamp monkey",
+     "swamp monkeys"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Titi Monkey",
+    "tier": 100,
+    "aliases": [
+     "titi",
+     "bolivian gray titi monkey",
+     "gray titi",
+     "grey titi monkey",
+     "titi monkeys",
+     "bolivian titi"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "White-faced Saki",
+    "tier": 100,
+    "aliases": [
+     "saki",
+     "saki monkey",
+     "sakis",
+     "white faced saki monkey"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Pig-nosed Turtle",
+    "tier": 100,
+    "aliases": [
+     "fly river turtle",
+     "fly river turtles",
+     "pignose turtle",
+     "pig nose turtle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Yellow-spotted River Turtle",
+    "tier": 100,
+    "aliases": [
+     "yellow spotted amazon river turtle",
+     "amazon river turtle",
+     "river turtle",
+     "yellow spotted turtle"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Box Turtle",
+    "tier": 85,
+    "aliases": [
+     "box turtles",
+     "ornate box turtle",
+     "three toed box turtle",
+     "boxed turtle",
+     "3 toed box turtle"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Blanding's Turtle",
+    "tier": 100,
+    "aliases": [
+     "blandings",
+     "blanding turtle",
+     "blandings turtles"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Spotted Turtle",
+    "tier": 100,
+    "aliases": [
+     "spotted turtles",
+     "spot turtle"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Wood Turtle",
+    "tier": 100,
+    "aliases": [
+     "wood turtles",
+     "wooden turtle"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Caiman",
+    "tier": 85,
+    "aliases": [
+     "caimans",
+     "spectacled caiman",
+     "cayman",
+     "caimen"
+    ],
+    "src": [
+     19,
+     53
+    ],
+    "note": "The bony ridges over its eyes look like a pair of glasses."
+   },
+   {
+    "a": "Boa",
+    "tier": 85,
+    "aliases": [
+     "boas",
+     "virgin islands boa",
+     "boa constrictor",
+     "tree boa"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Gaboon Viper",
+    "tier": 85,
+    "aliases": [
+     "viper",
+     "vipers",
+     "west african gaboon viper",
+     "gaboon"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Monitor Lizard",
+    "tier": 85,
+    "aliases": [
+     "black tree monitor",
+     "tree monitor",
+     "monitor",
+     "monitors",
+     "monitor lizards"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Skink",
+    "tier": 85,
+    "aliases": [
+     "skinks",
+     "prehensile tailed skink",
+     "monkey tailed skink",
+     "skinc"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Knight Anole",
+    "tier": 100,
+    "aliases": [
+     "anole",
+     "anoles",
+     "oriente knight anole",
+     "cuban knight anole"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Beaded Lizard",
+    "tier": 100,
+    "aliases": [
+     "rio fuerte beaded lizard",
+     "mexican beaded lizard",
+     "beaded lizards",
+     "bearded lizard"
+    ],
+    "src": [
+     19,
+     54
+    ],
+    "note": "The venom comes out through grooved teeth in the lower jaw."
+   },
+   {
+    "a": "Newt",
+    "tier": 85,
+    "aliases": [
+     "newts",
+     "emperor newt",
+     "nute",
+     "emperor newts"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Milk Frog",
+    "tier": 100,
+    "aliases": [
+     "amazon milk frog",
+     "milk frogs",
+     "amazon frog",
+     "amazon milk frogs"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Leaf Frog",
+    "tier": 100,
+    "aliases": [
+     "solomon islands leaf frog",
+     "solomon island leaf frog",
+     "leaf frogs"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Reed Frog",
+    "tier": 100,
+    "aliases": [
+     "whitebelly reed frog",
+     "white bellied reed frog",
+     "reed frogs"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Cichlid",
+    "tier": 100,
+    "aliases": [
+     "cichlids",
+     "lake malawi cichlid",
+     "ciclid",
+     "siclid"
+    ],
+    "src": [
+     5,
+     55
+    ],
+    "note": "One lake holds about 850 kinds of these fish."
+   },
+   {
+    "a": "Walkingstick",
+    "tier": 85,
+    "aliases": [
+     "stick insect",
+     "stick bug",
+     "walking stick",
+     "northern walkingstick",
+     "stick bugs",
+     "walking stick bug"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Kookaburra",
+    "tier": 85,
+    "aliases": [
+     "laughing kookaburra",
+     "kookaburras",
+     "kookabura",
+     "cookaburra"
+    ],
+    "src": [
+     24,
+     56
+    ],
+    "note": "Its laugh is the stock jungle noise in Hollywood movies."
+   },
+   {
+    "a": "Kingfisher",
+    "tier": 85,
+    "aliases": [
+     "guam kingfisher",
+     "kingfishers",
+     "king fisher",
+     "sihek"
+    ],
+    "src": [
+     24,
+     57
+    ],
+    "note": "Extinct in the wild since 1986. Zoos started with the last 29."
+   },
+   {
+    "a": "Ibis",
+    "tier": 85,
+    "aliases": [
+     "ibises",
+     "scarlet ibis",
+     "hadada ibis",
+     "hadeda ibis",
+     "ibis bird"
+    ],
+    "src": [
+     24,
+     5
+    ]
+   },
+   {
+    "a": "Hornbill",
+    "tier": 85,
+    "aliases": [
+     "red billed hornbill",
+     "hornbills",
+     "horn bill"
+    ],
+    "src": [
+     5,
+     58
+    ],
+    "note": "The female seals herself into the nest with her own droppings."
+   },
+   {
+    "a": "Frogmouth",
+    "tier": 85,
+    "aliases": [
+     "tawny frogmouth",
+     "frog mouth",
+     "frogmouths",
+     "tawny frog mouth"
+    ],
+    "src": [
+     24,
+     59
+    ],
+    "note": "Often mistaken for an owl. Its tongue is forked."
+   },
+   {
+    "a": "Cardinal",
+    "tier": 85,
+    "aliases": [
+     "cardinals",
+     "red capped cardinal",
+     "cardnal"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Heron",
+    "tier": 85,
+    "aliases": [
+     "herons",
+     "night heron",
+     "black crowned night heron",
+     "black crowned night herons",
+     "herron"
+    ],
+    "src": [
+     60
+    ],
+    "note": "The largest colony in Illinois nests at the zoo."
+   },
+   {
+    "a": "Songbird",
+    "tier": 85,
+    "aliases": [
+     "songbirds",
+     "song bird",
+     "song birds"
+    ],
+    "src": [
+     61
+    ]
+   },
+   {
+    "a": "Crow",
+    "tier": 85,
+    "aliases": [
+     "crows",
+     "american crow"
+    ],
+    "src": [
+     61
+    ]
+   },
+   {
+    "a": "Robin",
+    "tier": 85,
+    "aliases": [
+     "robins",
+     "american robin",
+     "american robins"
+    ],
+    "src": [
+     61
+    ]
+   },
+   {
+    "a": "Sparrow",
+    "tier": 85,
+    "aliases": [
+     "sparrows",
+     "house sparrow",
+     "sparow"
+    ],
+    "src": [
+     61
+    ]
+   },
+   {
+    "a": "Goldfinch",
+    "tier": 100,
+    "aliases": [
+     "finch",
+     "finches",
+     "american goldfinch",
+     "gold finch"
+    ],
+    "src": [
+     61
+    ]
+   },
+   {
+    "a": "Warbler",
+    "tier": 100,
+    "aliases": [
+     "warblers",
+     "palm warbler",
+     "warbeler"
+    ],
+    "src": [
+     61
+    ]
+   },
+   {
+    "a": "Swallow",
+    "tier": 100,
+    "aliases": [
+     "swallows",
+     "barn swallow",
+     "cliff swallow",
+     "purple martin",
+     "rough winged swallow"
+    ],
+    "src": [
+     62
+    ]
+   },
+   {
+    "a": "Chimney Swift",
+    "tier": 100,
+    "aliases": [
+     "swift",
+     "swifts",
+     "chimney swifts"
+    ],
+    "src": [
+     62
+    ]
+   },
+   {
+    "a": "Falcon",
+    "tier": 85,
+    "aliases": [
+     "falcons",
+     "kestrel",
+     "american kestrel",
+     "kestrels"
+    ],
+    "src": [
+     44
+    ]
+   },
+   {
+    "a": "American Coot",
+    "tier": 100,
+    "aliases": [
+     "coot",
+     "coots",
+     "american coots"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Muskrat",
+    "tier": 85,
+    "aliases": [
+     "muskrats",
+     "musk rat",
+     "muscrat"
+    ],
+    "src": [
+     63
+    ]
+   },
+   {
+    "a": "Mink",
+    "tier": 100,
+    "aliases": [
+     "minks",
+     "american mink",
+     "american minks"
+    ],
+    "src": [
+     63
+    ]
+   },
+   {
+    "a": "Partridge",
+    "tier": 100,
+    "aliases": [
+     "crested wood partridge",
+     "wood partridge",
+     "roulroul",
+     "patridge"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Swan Goose",
+    "tier": 85,
+    "aliases": [
+     "swan geese",
+     "swan gooses"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Spoonbill",
+    "tier": 85,
+    "aliases": [
+     "african spoonbill",
+     "spoonbills",
+     "spoon bill"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Guineafowl",
+    "tier": 100,
+    "aliases": [
+     "guinea fowl",
+     "crested guineafowl",
+     "guinea hen",
+     "crested guinea fowl"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Starling",
+    "tier": 85,
+    "aliases": [
+     "starlings",
+     "emerald starling",
+     "golden breasted starling",
+     "golden starling"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Myna",
+    "tier": 100,
+    "aliases": [
+     "bali myna",
+     "mynah",
+     "mynah bird",
+     "bali mynah",
+     "myna bird"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Teal",
+    "tier": 100,
+    "aliases": [
+     "blue billed teal",
+     "teals",
+     "teal duck"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Baer's Pochard",
+    "tier": 100,
+    "aliases": [
+     "pochard",
+     "baers pochards",
+     "baer pochard",
+     "pochards"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Barrow's Goldeneye",
+    "tier": 100,
+    "aliases": [
+     "goldeneye",
+     "golden eye",
+     "barrow goldeneye",
+     "goldeneyes"
+    ],
+    "src": [
+     37
+    ]
+   },
+   {
+    "a": "Hooded Merganser",
+    "tier": 100,
+    "aliases": [
+     "merganser",
+     "mergansers",
+     "hooded mergansers",
+     "hooded duck"
+    ],
+    "src": [
+     37
+    ]
+   },
+   {
+    "a": "Ruddy Duck",
+    "tier": 100,
+    "aliases": [
+     "north american ruddy duck",
+     "ruddy",
+     "ruddy ducks"
+    ],
+    "src": [
+     37
+    ]
+   },
+   {
+    "a": "Northern Pintail",
+    "tier": 100,
+    "aliases": [
+     "pintail",
+     "pintails",
+     "pintail duck",
+     "northern pintails"
+    ],
+    "src": [
+     37
+    ]
+   },
+   {
+    "a": "American Avocet",
+    "tier": 100,
+    "aliases": [
+     "avocet",
+     "avocets",
+     "avocette"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Black-necked Stilt",
+    "tier": 100,
+    "aliases": [
+     "stilt",
+     "stilts",
+     "black neck stilt",
+     "black necked stilts"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Honeyeater",
+    "tier": 100,
+    "aliases": [
+     "blue faced honeyeater",
+     "honey eater",
+     "honeyeaters"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Tanager",
+    "tier": 100,
+    "aliases": [
+     "blue grey tanager",
+     "blue gray tanager",
+     "tanagers"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Chinese Hwamei",
+    "tier": 100,
+    "aliases": [
+     "hwamei",
+     "hwamai",
+     "hwameis"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Bulbul",
+    "tier": 100,
+    "aliases": [
+     "collared finch billed bulbul",
+     "finch billed bulbul",
+     "collared finchbill",
+     "finchbill",
+     "bulbuls"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Green Broadbill",
+    "tier": 100,
+    "aliases": [
+     "broadbill",
+     "broadbills",
+     "broad bill"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Hamerkop",
+    "tier": 100,
+    "aliases": [
+     "hammerkop",
+     "hamerkops",
+     "hammerhead stork",
+     "hammer head"
+    ],
+    "src": [
+     24,
+     64
+    ],
+    "note": "Builds an enormous stick nest and keeps adding to it for years."
+   },
+   {
+    "a": "Helmeted Curassow",
+    "tier": 100,
+    "aliases": [
+     "curassow",
+     "curassows",
+     "curasow"
+    ],
+    "src": [
+     24,
+     65
+    ],
+    "note": "Named for the bony casque on its forehead."
+   },
+   {
+    "a": "Inca Tern",
+    "tier": 100,
+    "aliases": [
+     "tern",
+     "terns",
+     "inca terns"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Kagu",
+    "tier": 100,
+    "aliases": [
+     "kagus",
+     "cagou",
+     "kagoo"
+    ],
+    "src": [
+     24,
+     66
+    ],
+    "note": "Makes its own powder to stay clean and waterproof."
+   },
+   {
+    "a": "Masked Lapwing",
+    "tier": 100,
+    "aliases": [
+     "lapwing",
+     "lapwings"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Leiothrix",
+    "tier": 100,
+    "aliases": [
+     "red billed leiothrix",
+     "leothrix",
+     "pekin robin",
+     "leiothrix bird"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Robin-chat",
+    "tier": 100,
+    "aliases": [
+     "snowy headed robin chat",
+     "snowy crowned robin chat",
+     "robin chats"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Spotted Dikkop",
+    "tier": 100,
+    "aliases": [
+     "dikkop",
+     "thick knee",
+     "spotted thick knee",
+     "dikkops",
+     "dikop"
+    ],
+    "src": [
+     24,
+     67
+    ],
+    "note": "Also called a thick-knee, but the knobby joint is an ankle."
+   },
+   {
+    "a": "Sunbittern",
+    "tier": 100,
+    "aliases": [
+     "sun bittern",
+     "sunbitterns",
+     "bittern"
+    ],
+    "src": [
+     24,
+     68
+    ],
+    "note": "Flashes wing patterns that look like a big pair of eyes."
+   },
+   {
+    "a": "Weaver",
+    "tier": 100,
+    "aliases": [
+     "taveta golden weaver",
+     "golden weaver",
+     "buffalo weaver",
+     "white headed buffalo weaver",
+     "weaver bird",
+     "weavers"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Turaco",
+    "tier": 100,
+    "aliases": [
+     "violaceous turaco",
+     "violet turaco",
+     "turacos",
+     "touraco"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Roller",
+    "tier": 100,
+    "aliases": [
+     "blue bellied roller",
+     "rollers",
+     "roller bird"
+    ],
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-uchicago-words",
+  "category": "wildcard",
+  "prompt": "Name a word you can spell with the letters in UCHICAGO.",
+  "hint": "3+ letters. Two C's, one of the rest. No names or acronyms.",
+  "rule": "Accept any word of three or more letters made from U, C, H, I, C, A, G, O, each tile used at most once, that is in NWL2023 or Collins Scrabble Words 2021 or has its own Merriam-Webster entry as a word. Reject proper names (Chicago, UChicago, Iago, Hugo, Hua, Uca) and entries that are abbreviations (CIA, CIO, AUG). IOU, OUI and GAI are accepted because Merriam-Webster gives them noun senses. Spelling must be exact. Only C repeats, so hooch and huh do not fit, and there is no S for plurals.",
+  "exact": true,
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/scrabblewords/scrabblewords/main/words/North-American/NWL2023.txt",
+    "title": "NWL2023, North American Scrabble word list"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/scrabblewords/scrabblewords/main/words/British/CSW21.txt",
+    "title": "Collins Scrabble Words 2021"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/ouch",
+    "title": "ouch, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/chia",
+    "title": "chia, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/iou",
+    "title": "iou, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/gaucho",
+    "title": "gaucho, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/oui",
+    "title": "oui, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/ahu",
+    "title": "ahu, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/acuchi",
+    "title": "acuchi, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/cauch",
+    "title": "cauch, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/caucho",
+    "title": "caucho, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/choga",
+    "title": "choga, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/cigua",
+    "title": "cigua, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/couac",
+    "title": "couac, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/cuca",
+    "title": "cuca, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/cuchia",
+    "title": "cuchia, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/cuica",
+    "title": "cuica, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/goi",
+    "title": "goi, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/gou",
+    "title": "gou, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/guacho",
+    "title": "guacho, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/guao",
+    "title": "guao, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/hau",
+    "title": "hau, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/hicaco",
+    "title": "hicaco, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/huaco",
+    "title": "huaco, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/iao",
+    "title": "iao, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/icaco",
+    "title": "icaco, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/icho",
+    "title": "icho, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/ichu",
+    "title": "ichu, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/ough",
+    "title": "ough, Merriam-Webster"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/gai",
+    "title": "gai, Merriam-Webster"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Hug",
+    "tier": 10,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ago",
+    "tier": 10,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Couch",
+    "tier": 10,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "As a verb, to put into words."
+   },
+   {
+    "a": "Coach",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cough",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chug",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The Scrabble definition is to move with a dull explosive sound."
+   },
+   {
+    "a": "Hog",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ouch",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Also a noun: a setting for a precious stone."
+   },
+   {
+    "a": "Ugh",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chic",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ciao",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cog",
+    "tier": 30,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "As a verb, to cheat at dice."
+   },
+   {
+    "a": "Hag",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "In Scots, a verb: to hack."
+   },
+   {
+    "a": "Chia",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "An annual herb of the mint family, native to Mexico and Guatemala."
+   },
+   {
+    "a": "Chai",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chi",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Guac",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0
+    ],
+    "note": "In the North American Scrabble list. Not in Collins."
+   },
+   {
+    "a": "Choc",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Coca",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "IOU",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     4
+    ],
+    "note": "Merriam-Webster lists it as a noun, so it counts."
+   },
+   {
+    "a": "Cig",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hic",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The sound of a hiccup. Hiccup itself needs a P."
+   },
+   {
+    "a": "Gaucho",
+    "tier": 60,
+    "aliases": [],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "A cowboy of the South American pampas."
+   },
+   {
+    "a": "Chico",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "With a small c, a prickly shrub."
+   },
+   {
+    "a": "Chica",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ahi",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Och",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cha",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Oui",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Goa",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "With a small g, a Tibetan gazelle."
+   },
+   {
+    "a": "Augh",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ach",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chou",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ],
+    "note": "A cabbage, a soft rosette or a cream bun."
+   },
+   {
+    "a": "Hoc",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Hoi",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     1
+    ],
+    "note": "To urge or incite. Collins takes it."
+   },
+   {
+    "a": "Ich",
+    "tier": 85,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A disease of certain fishes. In Shakespeare, to eke."
+   },
+   {
+    "a": "Agio",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A premium paid to exchange one currency for another."
+   },
+   {
+    "a": "Cachou",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chao",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A monetary unit of Vietnam. So is hao."
+   },
+   {
+    "a": "Chiao",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gach",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Gauch",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "To behave boastfully. Gach and gatch mean the same."
+   },
+   {
+    "a": "Ghi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Guaco",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hao",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Huic",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ],
+    "note": "What you shout to encourage hunting hounds."
+   },
+   {
+    "a": "Oca",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ohia",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Acouchi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ],
+    "note": "A burrowing rodent. Seven of the eight letters."
+   },
+   {
+    "a": "Cag",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chaco",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ],
+    "note": "The hat a marching band wears. Also spelled shako."
+   },
+   {
+    "a": "Chog",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ],
+    "note": "Dialect for the core of a piece of fruit."
+   },
+   {
+    "a": "Coch",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Gau",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Gio",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Gouch",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Hoa",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Hui",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Huia",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     1
+    ],
+    "note": "A New Zealand bird akin to a crow."
+   },
+   {
+    "a": "Ahu",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Acuchi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Cauch",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     9
+    ],
+    "note": "It means a mess."
+   },
+   {
+    "a": "Caucho",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     10
+    ],
+    "note": "Wild rubber."
+   },
+   {
+    "a": "Choga",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     11
+    ],
+    "note": "A long cloak worn mainly in India and Pakistan."
+   },
+   {
+    "a": "Cigua",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Couac",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     13
+    ],
+    "note": "The strident noise a reed instrument makes when something is wrong with it."
+   },
+   {
+    "a": "Cuca",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Cuchia",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     15
+    ],
+    "note": "A sluggish fish from the swamps of Bengal that looks like an eel."
+   },
+   {
+    "a": "Cuica",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     16
+    ],
+    "note": "A Brazilian drum played with a rosined string."
+   },
+   {
+    "a": "Goi",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Gou",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Guacho",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Guao",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Hau",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Hicaco",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Huaco",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     23
+    ],
+    "note": "A pre-Columbian relic of Peru."
+   },
+   {
+    "a": "Iao",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Icaco",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Icho",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     26
+    ],
+    "note": "Another word for ginkgo."
+   },
+   {
+    "a": "Ichu",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Ough",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "GAI",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     29
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-capn-crunch",
+  "category": "wildcard",
+  "prompt": "Name a Cap'n Crunch cereal.",
+  "hint": "Any flavor, any year. Limited editions count.",
+  "rule": "Any cereal sold under the Cap'n Crunch name in the United States or Canada, current or discontinued, including the original, seasonal boxes, movie and comic tie-ins and the pouched Churro Bites. Alternate names for the same cereal (Holiday Crunch, cherry vanilla Mystery Crunch) count as one answer, as do versions that only change piece or box size. Reject popcorn mixes, treat bars, instant oatmeal, drinks, pancake mix, and other Quaker cereals such as Quisp and Life.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cap%27n_Crunch",
+    "title": "Cap'n Crunch, Wikipedia"
+   },
+   {
+    "url": "https://www.mrbreakfast.com/cereal_family.asp?familyid=11",
+    "title": "Cap'n Crunch & Friends Cereal Family, MrBreakfast.com"
+   },
+   {
+    "url": "https://www.theimpulsivebuy.com/wordpress/?s=cap%27n+crunch+spotted",
+    "title": "Cap'n Crunch sightings, The Impulsive Buy"
+   },
+   {
+    "url": "https://www.theimpulsivebuy.com/wordpress/tag/capn-crunch/page/1/",
+    "title": "Cap'n Crunch reviews, The Impulsive Buy"
+   },
+   {
+    "url": "https://www.cerealously.net/tag/capn-crunch/",
+    "title": "Cap'n Crunch posts, Cerealously"
+   },
+   {
+    "url": "https://www.supermanhomepage.com/?p=42775",
+    "title": "Superman, Supergirl & The Flash Takeover Cap'n Crunch, Superman Homepage"
+   },
+   {
+    "url": "https://www.snackandbakery.com/articles/114958-capn-crunch-debuts-mystery-flavor",
+    "title": "Cap'n Crunch debuts Mystery flavor, Snack Food & Wholesale Bakery"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Quaker_Oats_Company",
+    "title": "Quaker Oats Company, Wikipedia"
+   },
+   {
+    "url": "https://www.theimpulsivebuy.com/wordpress/tag/capn-crunch/page/2/",
+    "title": "Cap'n Crunch reviews, page 2, The Impulsive Buy"
+   },
+   {
+    "url": "https://www.theimpulsivebuy.com/wordpress/tag/capn-crunch/page/3/",
+    "title": "Cap'n Crunch reviews, page 3, The Impulsive Buy"
+   },
+   {
+    "url": "https://www.cerealously.net/tag/capn-crunch/page/2/",
+    "title": "Cap'n Crunch posts, page 2, Cerealously"
+   },
+   {
+    "url": "https://www.cerealously.net/tag/capn-crunch/page/4/",
+    "title": "Cap'n Crunch posts, page 4, Cerealously"
+   },
+   {
+    "url": "https://www.mrbreakfast.com/cereal_detail.asp?id=430",
+    "title": "Halloween Crunch, MrBreakfast.com"
+   },
+   {
+    "url": "https://www.mrbreakfast.com/cereal_detail.asp?id=432",
+    "title": "Choco Donuts, MrBreakfast.com"
+   },
+   {
+    "url": "https://www.mrbreakfast.com/cereal_detail.asp?id=1278",
+    "title": "Touchdown Crunch, MrBreakfast.com"
+   },
+   {
+    "url": "https://www.mrbreakfast.com/cereal_detail.asp?id=1382",
+    "title": "Soccer Crunch, MrBreakfast.com"
+   },
+   {
+    "url": "https://www.mrbreakfast.com/cereal_detail.asp?id=1702",
+    "title": "Freedom Crunch, MrBreakfast.com"
+   },
+   {
+    "url": "https://www.mrbreakfast.com/cereal_detail.asp?id=670",
+    "title": "Triple Crunch, MrBreakfast.com"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Original Cap'n Crunch",
+    "tier": 10,
+    "aliases": [
+     "original",
+     "cap n crunch",
+     "capn crunch",
+     "captain crunch",
+     "regular",
+     "regular captain crunch",
+     "original captain crunch",
+     "yellow",
+     "plain",
+     "classic",
+     "normal",
+     "og"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "Made by Quaker, whose headquarters is at 555 West Monroe Street in Chicago."
+   },
+   {
+    "a": "Crunch Berries",
+    "tier": 10,
+    "aliases": [
+     "crunchberries",
+     "crunch berry",
+     "berries",
+     "crunchberry",
+     "berry",
+     "berry crunch",
+     "cap n crunch berries",
+     "captain crunch berries",
+     "cap n crunch s crunch berries",
+     "capn crunchs crunch berries",
+     "capn crunch berries",
+     "3x bigger berries"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Peanut Butter Crunch",
+    "tier": 10,
+    "aliases": [
+     "peanut butter",
+     "pb",
+     "pb crunch",
+     "peanutbutter",
+     "peanut butter captain crunch",
+     "captain crunch peanut butter",
+     "cap n crunch s peanut butter crunch",
+     "peanut"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "First released in 1969. Its mascot was an elephant named Smedley."
+   },
+   {
+    "a": "Oops! All Berries",
+    "tier": 10,
+    "aliases": [
+     "oops all berries",
+     "all berries",
+     "oops",
+     "whoops all berries",
+     "only berries",
+     "just berries",
+     "oops berries",
+     "opps all berries"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Christmas Crunch",
+    "tier": 30,
+    "aliases": [
+     "christmas",
+     "holiday crunch",
+     "xmas crunch",
+     "holiday",
+     "xmas",
+     "santa crunch",
+     "christmas berries",
+     "captain crunch christmas"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "In Canada it is sold as Holiday Crunch."
+   },
+   {
+    "a": "Halloween Crunch",
+    "tier": 30,
+    "aliases": [
+     "halloween",
+     "ghost crunch",
+     "spooky crunch",
+     "ghosts",
+     "haloween crunch",
+     "ghost",
+     "captain crunch halloween"
+    ],
+    "src": [
+     0,
+     1,
+     12
+    ],
+    "note": "The Crunch Berries are ghosts. They turn the milk green."
+   },
+   {
+    "a": "Chocolatey Crunch",
+    "tier": 30,
+    "aliases": [
+     "chocolate crunch",
+     "chocolate",
+     "chocolaty crunch",
+     "chocolatey",
+     "chocolate captain crunch",
+     "cocoa crunch",
+     "captain crunch chocolate"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cinnamon Crunch",
+    "tier": 30,
+    "aliases": [
+     "cinnamon",
+     "jean lafoote s cinnamon crunch",
+     "jean lafoote",
+     "lafoote",
+     "cinamon crunch",
+     "cinnamon captain crunch",
+     "captain crunch cinnamon"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The 1973 original belonged to Jean LaFoote, a barefoot pirate."
+   },
+   {
+    "a": "Cotton Candy Crunch",
+    "tier": 60,
+    "aliases": [
+     "cotton candy",
+     "cotton candy berries",
+     "cottoncandy",
+     "cotton candy cereal",
+     "captain crunch cotton candy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Birthday Crunch",
+    "tier": 60,
+    "aliases": [
+     "birthday cake",
+     "birthday",
+     "birthday cake crunch",
+     "60th birthday crunch",
+     "cake",
+     "captain crunch birthday cake"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "A birthday cake flavor for the Cap'n turning 60."
+   },
+   {
+    "a": "Strawberry Shortcake Crunch",
+    "tier": 60,
+    "aliases": [
+     "strawberry shortcake",
+     "strawberry",
+     "strawberry crunch",
+     "shortcake",
+     "strawbery shortcake",
+     "captain crunch strawberry shortcake"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Blueberry Pancake Crunch",
+    "tier": 60,
+    "aliases": [
+     "blueberry pancake",
+     "blueberry",
+     "pancake",
+     "blueberry crunch",
+     "pancake crunch",
+     "blueberry pancakes",
+     "captain crunch blueberry pancake"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cinnamon Roll Crunch",
+    "tier": 60,
+    "aliases": [
+     "cinnamon roll",
+     "cinnamon bun",
+     "cinnamon rolls",
+     "cinnabon",
+     "cinamon roll",
+     "captain crunch cinnamon roll"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Orange Creampop Crunch",
+    "tier": 60,
+    "aliases": [
+     "orange creampop",
+     "creamsicle",
+     "orange",
+     "orange creamsicle",
+     "creampop",
+     "orange cream",
+     "orange crunch",
+     "captain crunch orange creampop"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Red, White & Blue Crunch",
+    "tier": 60,
+    "aliases": [
+     "red white and blue",
+     "4th of july",
+     "fourth of july",
+     "american flag",
+     "patriotic crunch",
+     "america crunch",
+     "red white blue",
+     "usa crunch",
+     "captain crunch red white and blue"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mystery Crunch",
+    "tier": 60,
+    "aliases": [
+     "mystery",
+     "mystery flavor",
+     "cherry vanilla",
+     "mystery cherry vanilla crunch",
+     "cherry vanilla crunch",
+     "cherry",
+     "wheres the capn",
+     "captain crunch mystery"
+    ],
+    "src": [
+     0,
+     1,
+     6
+    ],
+    "note": "The 2026 box dared you to guess whether the flavor was cheesy."
+   },
+   {
+    "a": "Choco Crunch",
+    "tier": 60,
+    "aliases": [
+     "choco",
+     "choco berries",
+     "chockle",
+     "chockle the blob",
+     "choco captain crunch",
+     "captain crunch choco"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Its 1982 mascot was Chockle the Blob."
+   },
+   {
+    "a": "Chocolatey Berry Crunch",
+    "tier": 60,
+    "aliases": [
+     "chocolate berry crunch",
+     "chocolate berry",
+     "chocolatey berry",
+     "chocolate crunch berries",
+     "chocolate berries",
+     "valentines",
+     "valentine s day crunch",
+     "valentines day",
+     "chocolate strawberry",
+     "captain crunch chocolate berry"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Caramel Popcorn Crunch",
+    "tier": 85,
+    "aliases": [
+     "caramel popcorn",
+     "caramel corn",
+     "popcorn",
+     "popcorn crunch",
+     "caramel popcorn cereal"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "Chocolate Caramel Crunch",
+    "tier": 85,
+    "aliases": [
+     "chocolate caramel",
+     "caramel",
+     "caramel crunch",
+     "choco caramel",
+     "caramel chocolate"
+    ],
+    "src": [
+     0,
+     3,
+     10
+    ]
+   },
+   {
+    "a": "Sprinkled Donut Crunch",
+    "tier": 85,
+    "aliases": [
+     "sprinkled donut",
+     "donut",
+     "donut crunch",
+     "sprinkle donut",
+     "sprinkled doughnut",
+     "sprinkle donut crunch",
+     "donuts",
+     "doughnut"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Choco Donuts",
+    "tier": 85,
+    "aliases": [
+     "oops choco donuts",
+     "chocolate donut",
+     "chocolate donuts",
+     "choco donut",
+     "chocolate doughnut",
+     "oops chocolate donuts"
+    ],
+    "src": [
+     0,
+     1,
+     13
+    ],
+    "note": "Full name: Oops! Choco Donuts."
+   },
+   {
+    "a": "Superman Crunch",
+    "tier": 85,
+    "aliases": [
+     "superman",
+     "super man crunch",
+     "superman returns",
+     "superman captain crunch",
+     "superman returns crunch"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Peanut butter pieces shaped like his shield, for Superman Returns in 2006."
+   },
+   {
+    "a": "Vanilly Crunch",
+    "tier": 85,
+    "aliases": [
+     "vanilla",
+     "vanilla crunch",
+     "vanilly",
+     "vanilla captain crunch",
+     "wilma the white whale"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Seadog was the first mascot, later replaced by Wilma the White Whale."
+   },
+   {
+    "a": "Punch Crunch",
+    "tier": 85,
+    "aliases": [
+     "punch",
+     "fruit punch",
+     "fruit punch crunch",
+     "harry s hippo",
+     "fruit punch captain crunch"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The mascot was a hippo in a sailor suit named Harry S. Hippo."
+   },
+   {
+    "a": "Airheads Berries",
+    "tier": 85,
+    "aliases": [
+     "airhead berries",
+     "airheads",
+     "airhead",
+     "airheads crunch",
+     "airhead crunch"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Touchdown Crunch",
+    "tier": 85,
+    "aliases": [
+     "touchdown",
+     "football crunch",
+     "football",
+     "touch down crunch",
+     "super bowl crunch"
+    ],
+    "src": [
+     1,
+     14
+    ],
+    "note": "One reviewer says the footballs looked more like flattened basketballs."
+   },
+   {
+    "a": "Home Run Crunch",
+    "tier": 85,
+    "aliases": [
+     "home run",
+     "homerun crunch",
+     "baseball crunch",
+     "baseball",
+     "homerun"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Galactic Crunch",
+    "tier": 85,
+    "aliases": [
+     "galactic",
+     "galaxy crunch",
+     "space crunch",
+     "galaxy",
+     "alien crunch",
+     "space"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Polar Crunch",
+    "tier": 85,
+    "aliases": [
+     "polar",
+     "polar berries",
+     "polar bear crunch",
+     "winter crunch",
+     "winter",
+     "cool berry"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Deep Sea Crunch",
+    "tier": 85,
+    "aliases": [
+     "deep sea",
+     "ocean crunch",
+     "sea creature crunch",
+     "deepsea crunch",
+     "shark crunch",
+     "under the sea"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Arctic Crunch",
+    "tier": 85,
+    "aliases": [
+     "arctic",
+     "vanilla frost",
+     "arctic crunch vanilla frost",
+     "artic crunch",
+     "artic"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Soccer Crunch",
+    "tier": 85,
+    "aliases": [
+     "soccer",
+     "world cup crunch",
+     "world cup",
+     "football soccer crunch",
+     "fifa crunch"
+    ],
+    "src": [
+     1,
+     11,
+     15
+    ],
+    "note": "Released for the 2010 World Cup, then again for 2018."
+   },
+   {
+    "a": "Beach Bash Crunch",
+    "tier": 85,
+    "aliases": [
+     "beach bash",
+     "beach crunch",
+     "beach",
+     "summer crunch",
+     "beach party crunch",
+     "summer"
+    ],
+    "src": [
+     1,
+     8
+    ]
+   },
+   {
+    "a": "Strong Berry",
+    "tier": 100,
+    "aliases": [
+     "strong berry crunch",
+     "supergirl",
+     "dc superman strong berry",
+     "superman strong berry",
+     "supergirl crunch",
+     "dc berry",
+     "strongberry"
+    ],
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Cinnamon Bolts",
+    "tier": 100,
+    "aliases": [
+     "flash",
+     "the flash",
+     "flash crunch",
+     "flash cinnamon bolts",
+     "cinnamon bolt",
+     "cinnamon lightning bolts"
+    ],
+    "src": [
+     2,
+     5
+    ],
+    "note": "The Flash got his own box in 2022, full of lightning bolts."
+   },
+   {
+    "a": "Canuck Crunch",
+    "tier": 100,
+    "aliases": [
+     "canuck",
+     "canada crunch",
+     "canada",
+     "canadian crunch",
+     "canada day crunch",
+     "canuk crunch"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Sold only in Canada. Red and white berries, like the flag."
+   },
+   {
+    "a": "Freedom Crunch",
+    "tier": 100,
+    "aliases": [
+     "freedom",
+     "freedom berries",
+     "bald eagle crunch",
+     "freedom captain crunch"
+    ],
+    "src": [
+     0,
+     1,
+     16
+    ],
+    "note": "The box had a bald eagle on the Cap'n's shoulder."
+   },
+   {
+    "a": "Hero Crunch",
+    "tier": 100,
+    "aliases": [
+     "hero",
+     "heroes crunch",
+     "camo crunch",
+     "military crunch",
+     "dollar general crunch"
+    ],
+    "src": [
+     0,
+     1,
+     10
+    ],
+    "note": "A Dollar General exclusive with a camouflage box."
+   },
+   {
+    "a": "Sea Berry Crunch",
+    "tier": 100,
+    "aliases": [
+     "sea berry",
+     "seaberry crunch",
+     "sea berries",
+     "octopus crunch",
+     "ocean berry crunch"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Oops! All Red Berries",
+    "tier": 100,
+    "aliases": [
+     "all red berries",
+     "oops all red berries",
+     "red berries",
+     "only red berries",
+     "red crunch berries",
+     "red berry"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Oops! Smashed Berries",
+    "tier": 100,
+    "aliases": [
+     "smashed berries",
+     "oops smashed berries",
+     "smashed",
+     "flat berries",
+     "smashed crunch berries"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Swirled Berries",
+    "tier": 100,
+    "aliases": [
+     "swirled",
+     "swirl berries",
+     "swirled crunch berries",
+     "swirly berries"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Very Berry",
+    "tier": 100,
+    "aliases": [
+     "very berry crunch",
+     "veryberry",
+     "very berries",
+     "very berry captain crunch"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Carnival Berries",
+    "tier": 100,
+    "aliases": [
+     "carnival",
+     "carnival crunch",
+     "color changing berries",
+     "circus crunch"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Sea Creature Berries",
+    "tier": 100,
+    "aliases": [
+     "sea creatures",
+     "sea creature",
+     "sea creature crunch berries",
+     "sea animal berries"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Neutron Berries",
+    "tier": 100,
+    "aliases": [
+     "jimmy neutron",
+     "jimmy neutron berries",
+     "neutron",
+     "jimmy neutron crunch",
+     "neutron crunch"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rugrats Go Wild Berries",
+    "tier": 100,
+    "aliases": [
+     "rugrats",
+     "rugrats berries",
+     "rugrats crunch",
+     "rugrats go wild",
+     "rugrats go wild crunch"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "CoZmic Crunch",
+    "tier": 100,
+    "aliases": [
+     "cosmic crunch",
+     "cosmic",
+     "cozmic",
+     "space dust",
+     "star crunch"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Came with orange space dust that turned the milk green."
+   },
+   {
+    "a": "Mystery Volcano Crunch",
+    "tier": 100,
+    "aliases": [
+     "volcano crunch",
+     "volcano",
+     "mystery volcano",
+     "lava crunch",
+     "lava rocks"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Came with a packet of lava rocks that popped in milk."
+   },
+   {
+    "a": "Treasure Hunt Crunch",
+    "tier": 100,
+    "aliases": [
+     "treasure hunt",
+     "treasure crunch",
+     "pirate crunch",
+     "treasure map crunch"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Crunch Treasures",
+    "tier": 100,
+    "aliases": [
+     "treasures",
+     "treasure",
+     "captain crunch treasures",
+     "half sugar",
+     "low sugar"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Pitched as having half the sugar of regular Cap'n Crunch."
+   },
+   {
+    "a": "Race Car Crunch",
+    "tier": 100,
+    "aliases": [
+     "race car",
+     "racecar crunch",
+     "racecar",
+     "nascar crunch",
+     "car crunch",
+     "racing crunch"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Triple Crunch",
+    "tier": 100,
+    "aliases": [
+     "triple",
+     "three in one",
+     "variety pack",
+     "3 in 1",
+     "triple pack"
+    ],
+    "src": [
+     1,
+     17
+    ],
+    "note": "Not a flavor. One box holding three bags of three different Cap'n Crunches."
+   },
+   {
+    "a": "Chocolatey Peanut Butter Crunch",
+    "tier": 100,
+    "aliases": [
+     "chocolate peanut butter",
+     "chocolate peanut butter crunch",
+     "chocolatey peanut butter",
+     "choco peanut butter",
+     "peanut butter chocolate",
+     "reeses"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chocolatey Churro Bites",
+    "tier": 100,
+    "aliases": [
+     "churro",
+     "churro bites",
+     "churros",
+     "churro crunch",
+     "chocolate churro",
+     "chocolatey churros"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-plato-dialogues",
+  "category": "wildcard",
+  "prompt": "Name a work by Plato.",
+  "hint": "You met him in Hum. Letters and ancient fakes count.",
+  "rule": "Accept any work that has passed under Plato's name since antiquity: the 35 dialogues and the Letters of the traditional canon, the works marked spurious (On Justice, On Virtue, Demodocus, Sisyphus, Eryxias, Axiochus, Definitions), Halcyon, the Epigrams, and the five lost spurious titles in Diogenes Laertius. Famous parts, ancient subtitles, and Greek or Latin titles count for the whole work. Atlantis goes to Critias, a bare Hippias to Hippias Major, a bare Alcibiades to First Alcibiades, and modern collections (Five Dialogues) to the Apology. Reject medieval Arabic and Syriac attributions, the lecture On the Good, dialogues he never wrote such as Hermocrates, and Plato's ideas that are not works.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Plato",
+    "title": "Plato, Wikipedia"
+   },
+   {
+    "url": "https://iep.utm.edu/plato/",
+    "title": "Plato, Internet Encyclopedia of Philosophy"
+   },
+   {
+    "url": "https://plato.stanford.edu/entries/plato/",
+    "title": "Plato, Stanford Encyclopedia of Philosophy"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pseudo-Platonica",
+    "title": "Pseudo-Platonica, Wikipedia"
+   },
+   {
+    "url": "https://www.gutenberg.org/cache/epub/57342/pg57342.txt",
+    "title": "Diogenes Laertius, Lives and Opinions of Eminent Philosophers, Project Gutenberg"
+   },
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/documents/humanities-core-courses/Human%20Being%20and%20Citizen%20sample%20syllabus.pdf",
+    "title": "Human Being and Citizen sample syllabus, UChicago College"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sisyphus_(dialogue)",
+    "title": "Sisyphus (dialogue), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eryxias_(dialogue)",
+    "title": "Eryxias (dialogue), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Theages",
+    "title": "Theages, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Demodocus_(dialogue)",
+    "title": "Demodocus (dialogue), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rival_Lovers",
+    "title": "Rival Lovers, Wikipedia"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/MediaArtsandDesign/",
+    "title": "Media Arts and Design, College Catalog"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Axiochus_(dialogue)",
+    "title": "Axiochus (dialogue), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Epigrams_(Plato)",
+    "title": "Epigrams (Plato), Wikipedia"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/philosophy/",
+    "title": "Philosophy, College Catalog"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hipparchus_(dialogue)",
+    "title": "Hipparchus (dialogue), Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Republic",
+    "tier": 10,
+    "aliases": [
+     "plato's republic",
+     "republics",
+     "repulic",
+     "republik",
+     "politeia",
+     "allegory of the cave",
+     "the cave",
+     "cave",
+     "plato's cave",
+     "cave allegory",
+     "platos cave",
+     "myth of the cave",
+     "ring of gyges",
+     "gyges",
+     "myth of er",
+     "ship of state",
+     "noble lie",
+     "philosopher king",
+     "philosopher kings",
+     "divided line",
+     "kallipolis",
+     "de republica",
+     "res publica"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     4,
+     11
+    ],
+    "note": "Ten books. The Allegory of the Cave is assigned in a Media Arts and Design course."
+   },
+   {
+    "a": "Symposium",
+    "tier": 10,
+    "aliases": [
+     "plato's symposium",
+     "symposion",
+     "simposium",
+     "symposeum",
+     "symposum",
+     "sympossium",
+     "symposiam",
+     "the banquet",
+     "banquet",
+     "drinking party",
+     "ladder of love"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "note": "Human Being and Citizen gave it a graded argument exercise worth 10 percent."
+   },
+   {
+    "a": "Apology",
+    "tier": 10,
+    "aliases": [
+     "apology of socrates",
+     "the apology of socrates",
+     "socrates apology",
+     "apologia",
+     "apologies",
+     "appology",
+     "apolagy",
+     "defense of socrates",
+     "defence of socrates",
+     "trial of socrates",
+     "the trial of socrates",
+     "trial and death of socrates",
+     "five dialogues"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "note": "The Greek word means defense. He is not sorry."
+   },
+   {
+    "a": "Crito",
+    "tier": 30,
+    "aliases": [
+     "crito dialogue",
+     "criton",
+     "krito",
+     "kriton",
+     "creto",
+     "critto",
+     "cryto",
+     "crido"
+    ],
+    "src": [
+     0,
+     1,
+     14
+    ],
+    "note": "Assigned in a UChicago philosophy of law course."
+   },
+   {
+    "a": "Meno",
+    "tier": 30,
+    "aliases": [
+     "menon",
+     "the meno",
+     "meeno",
+     "mino",
+     "meno's paradox",
+     "menos paradox",
+     "menno",
+     "on teaching virtue"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The one where Socrates does geometry with a slave to prove we remember everything."
+   },
+   {
+    "a": "Phaedo",
+    "tier": 30,
+    "aliases": [
+     "phaidon",
+     "phaedon",
+     "phado",
+     "phedo",
+     "pheado",
+     "phaido",
+     "faedo",
+     "fedo",
+     "feedo",
+     "on the soul",
+     "death of socrates",
+     "the death of socrates"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "When Plato read it aloud, everyone but Aristotle got up and left. So the story goes."
+   },
+   {
+    "a": "Phaedrus",
+    "tier": 30,
+    "aliases": [
+     "phaidros",
+     "phaedros",
+     "phadrus",
+     "phedrus",
+     "pheadrus",
+     "phaidrus",
+     "faedrus",
+     "fedrus",
+     "feedrus",
+     "phaedras"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Euthyphro",
+    "tier": 30,
+    "aliases": [
+     "euthyphron",
+     "euthypro",
+     "euthyfro",
+     "euthephro",
+     "euthyphro dilemma",
+     "eutyphro",
+     "euthrypho",
+     "uthyphro",
+     "youthyphro",
+     "youthifro",
+     "euthifro",
+     "on piety",
+     "on holiness"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Gorgias",
+    "tier": 30,
+    "aliases": [
+     "gorgeas",
+     "gorgious",
+     "gorgas",
+     "georgias",
+     "gorgius",
+     "gorgia",
+     "gorgias dialogue",
+     "on rhetoric"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Timaeus",
+    "tier": 60,
+    "aliases": [
+     "timaios",
+     "timeus",
+     "timeaus",
+     "timaus",
+     "timaeous",
+     "timeas",
+     "timaes"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "Reads like a science book. Matter turns out to be made of triangles."
+   },
+   {
+    "a": "Ion",
+    "tier": 60,
+    "aliases": [
+     "io",
+     "the ion",
+     "ionn",
+     "iyon",
+     "eon",
+     "ion dialogue",
+     "on the iliad"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Laws",
+    "tier": 60,
+    "aliases": [
+     "law",
+     "the laws",
+     "plato's laws",
+     "nomoi",
+     "leges",
+     "book of laws",
+     "on laws"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "note": "His last work, left on wax tablets. Socrates never shows up."
+   },
+   {
+    "a": "Protagoras",
+    "tier": 60,
+    "aliases": [
+     "protagorus",
+     "protagaras",
+     "protagoris",
+     "protagora",
+     "the sophists"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Theaetetus",
+    "tier": 60,
+    "aliases": [
+     "theatetus",
+     "theaitetos",
+     "thaetetus",
+     "theatitus",
+     "theatetes",
+     "theaetatus",
+     "thaeatetus",
+     "theatitis",
+     "thetetus",
+     "on knowledge"
+    ],
+    "src": [
+     0,
+     1,
+     4,
+     14
+    ]
+   },
+   {
+    "a": "Parmenides",
+    "tier": 60,
+    "aliases": [
+     "parmenedes",
+     "parminides",
+     "parmenadies",
+     "permenides",
+     "parmenidies",
+     "parmanides",
+     "on ideas",
+     "third man",
+     "third man argument"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Critias",
+    "tier": 60,
+    "aliases": [
+     "kritias",
+     "critius",
+     "critas",
+     "crytias",
+     "cretias",
+     "atlantis",
+     "atlanticus",
+     "myth of atlantis",
+     "atlantis story",
+     "story of atlantis"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "The Atlantis one. It is unfinished."
+   },
+   {
+    "a": "Sophist",
+    "tier": 60,
+    "aliases": [
+     "sophista",
+     "sofist",
+     "sophistes",
+     "sophis",
+     "sophistry"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Statesman",
+    "tier": 60,
+    "aliases": [
+     "the statesman",
+     "politicus",
+     "politikos",
+     "the politician",
+     "statesmen",
+     "states man",
+     "stateman",
+     "on monarchy"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Laches",
+    "tier": 85,
+    "aliases": [
+     "lachs",
+     "laces",
+     "lackes",
+     "latches",
+     "lakhes",
+     "laches dialogue",
+     "on courage"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Lysis",
+    "tier": 85,
+    "aliases": [
+     "lisis",
+     "lysias",
+     "lyses",
+     "lycis",
+     "lisys",
+     "on friendship"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Charmides",
+    "tier": 85,
+    "aliases": [
+     "charmedes",
+     "carmides",
+     "charmidies",
+     "kharmides",
+     "charmadies",
+     "on temperance"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Cratylus",
+    "tier": 85,
+    "aliases": [
+     "kratylos",
+     "cratilus",
+     "cratyllus",
+     "cratalus",
+     "kratylus",
+     "cratylos",
+     "on names",
+     "correctness of names"
+    ],
+    "src": [
+     0,
+     1,
+     4,
+     11
+    ]
+   },
+   {
+    "a": "Philebus",
+    "tier": 85,
+    "aliases": [
+     "philebos",
+     "phileebus",
+     "filebus",
+     "philibus",
+     "phillebus",
+     "on pleasure"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Letters",
+    "tier": 85,
+    "aliases": [
+     "letter",
+     "the letters",
+     "epistles",
+     "epistle",
+     "epistulae",
+     "plato's letters",
+     "seventh letter",
+     "7th letter",
+     "letter vii",
+     "letter 7",
+     "letter seven",
+     "the seventh letter"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "note": "Thirteen of them, mostly about politics in Syracuse and mostly not by him."
+   },
+   {
+    "a": "Euthydemus",
+    "tier": 85,
+    "aliases": [
+     "euthydemos",
+     "euthidemus",
+     "euthedemus",
+     "euthydamus",
+     "youthydemus",
+     "uthydemus"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Menexenus",
+    "tier": 85,
+    "aliases": [
+     "menexenos",
+     "menexinus",
+     "menexanus",
+     "menexus",
+     "mennexenus",
+     "funeral oration"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Hippias Major",
+    "tier": 85,
+    "aliases": [
+     "greater hippias",
+     "hippias",
+     "hippias maior",
+     "hippias 1",
+     "hippias i",
+     "hippias one",
+     "hipias major",
+     "hippeas major",
+     "big hippias",
+     "on beauty",
+     "hipias"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Hippias Minor",
+    "tier": 85,
+    "aliases": [
+     "lesser hippias",
+     "hippias 2",
+     "hippias ii",
+     "hippias two",
+     "hipias minor",
+     "hippeas minor",
+     "little hippias",
+     "on lying"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "First Alcibiades",
+    "tier": 85,
+    "aliases": [
+     "alcibiades",
+     "alcibiades i",
+     "alcibiades 1",
+     "alcibiades one",
+     "alcibiades major",
+     "greater alcibiades",
+     "1st alcibiades",
+     "alcibiades first",
+     "alkibiades",
+     "alcibiadies",
+     "alcibides",
+     "alcebiades"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Second Alcibiades",
+    "tier": 100,
+    "aliases": [
+     "alcibiades ii",
+     "alcibiades 2",
+     "alcibiades two",
+     "alcibiades minor",
+     "lesser alcibiades",
+     "2nd alcibiades",
+     "alcibiades second",
+     "on prayer"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Clitophon",
+    "tier": 100,
+    "aliases": [
+     "cleitophon",
+     "clitopho",
+     "kleitophon",
+     "clitophone",
+     "clytophon",
+     "clitofon"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Theages",
+    "tier": 100,
+    "aliases": [
+     "theagis",
+     "theagus",
+     "thaeges",
+     "theagies",
+     "thaages"
+    ],
+    "src": [
+     0,
+     1,
+     8
+    ],
+    "note": "Seth Benardete wrote his 1953 UChicago master's thesis on it."
+   },
+   {
+    "a": "Minos",
+    "tier": 100,
+    "aliases": [
+     "the minos",
+     "minoes",
+     "mynos",
+     "minoss",
+     "king minos",
+     "on law"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Hipparchus",
+    "tier": 100,
+    "aliases": [
+     "hipparchos",
+     "hipparch",
+     "hiparchus",
+     "hipparcus",
+     "hyparchus",
+     "love of gain",
+     "on the love of gain"
+    ],
+    "src": [
+     0,
+     1,
+     4,
+     15
+    ],
+    "note": "Socrates and an unnamed friend try to define the love of gain."
+   },
+   {
+    "a": "Rival Lovers",
+    "tier": 100,
+    "aliases": [
+     "lovers",
+     "the lovers",
+     "rivals",
+     "the rivals",
+     "amatores",
+     "erastai",
+     "anterastai",
+     "the rival lovers",
+     "rival lover"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     10
+    ],
+    "note": "An athlete against a humanities student. The crowd ends up siding with the athlete."
+   },
+   {
+    "a": "Epinomis",
+    "tier": 100,
+    "aliases": [
+     "epinomos",
+     "epinomes",
+     "appendix to the laws",
+     "epinomus",
+     "nocturnal council",
+     "nocturnal conversation",
+     "the philosopher",
+     "philosopher"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Definitions",
+    "tier": 100,
+    "aliases": [
+     "definition",
+     "horoi",
+     "definitiones",
+     "the definitions",
+     "dictionary"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Not by Plato himself. It came out of his Academy."
+   },
+   {
+    "a": "On Justice",
+    "tier": 100,
+    "aliases": [
+     "de iusto",
+     "de justo",
+     "justice",
+     "concerning justice",
+     "about justice"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "On Virtue",
+    "tier": 100,
+    "aliases": [
+     "de virtute",
+     "virtue",
+     "concerning virtue",
+     "about virtue"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Demodocus",
+    "tier": 100,
+    "aliases": [
+     "demodokos",
+     "demodicus",
+     "demodocos",
+     "demodacus",
+     "demodorus"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     9
+    ],
+    "note": "Argues against making decisions by committee. Almost certainly a fake."
+   },
+   {
+    "a": "Sisyphus",
+    "tier": 100,
+    "aliases": [
+     "sisyphos",
+     "sysiphus",
+     "sisiphus",
+     "sysyphus",
+     "sissyphus",
+     "sisyphis",
+     "sisyphi",
+     "sisifus",
+     "on deliberation"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     6
+    ],
+    "note": "No boulder. This Sisyphus is from Pharsalus and cannot say what deliberation is."
+   },
+   {
+    "a": "Eryxias",
+    "tier": 100,
+    "aliases": [
+     "erixias",
+     "eryxius",
+     "erixyas",
+     "eryxas",
+     "erasistratus",
+     "on wealth"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "note": "Concludes that the richest people are the most wretched."
+   },
+   {
+    "a": "Axiochus",
+    "tier": 100,
+    "aliases": [
+     "axiochos",
+     "axiocus",
+     "axiokus",
+     "axiokhos",
+     "axicus",
+     "on death"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     12
+    ]
+   },
+   {
+    "a": "Halcyon",
+    "tier": 100,
+    "aliases": [
+     "alcyon",
+     "alkyon",
+     "halkyon",
+     "halycon",
+     "halcion",
+     "the halcyon"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "note": "Already called a fake in antiquity, and pinned on a man named Leon."
+   },
+   {
+    "a": "Epigrams",
+    "tier": 100,
+    "aliases": [
+     "epigram",
+     "plato's epigrams",
+     "poems",
+     "poem",
+     "poetry",
+     "plato's poems",
+     "love poems",
+     "epigrammata"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     13
+    ],
+    "note": "Short poems. One of them speaks as an apple being thrown at a girl."
+   },
+   {
+    "a": "Midon",
+    "tier": 100,
+    "aliases": [
+     "horse breeder",
+     "the horse breeder",
+     "midon or the horse breeder",
+     "meidon",
+     "horsebreeder",
+     "mydon"
+    ],
+    "src": [
+     1,
+     3,
+     4
+    ],
+    "note": "Subtitled the Horse Breeder. Lost, and not his anyway."
+   },
+   {
+    "a": "Phaeacians",
+    "tier": 100,
+    "aliases": [
+     "phaiakes",
+     "pheacians",
+     "phaecians",
+     "phaeacian",
+     "the phaeacians",
+     "phacians"
+    ],
+    "src": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Chelidon",
+    "tier": 100,
+    "aliases": [
+     "khelidon",
+     "chelydon",
+     "the chelidon",
+     "kelidon",
+     "chellidon"
+    ],
+    "src": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Seventh Day",
+    "tier": 100,
+    "aliases": [
+     "the seventh day",
+     "7th day",
+     "hebdome",
+     "the seventh",
+     "seventh",
+     "hebdomas"
+    ],
+    "src": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Epimenides",
+    "tier": 100,
+    "aliases": [
+     "epimenedes",
+     "epiminides",
+     "epimenidies",
+     "epimenadies",
+     "the epimenides"
+    ],
+    "src": [
+     1,
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-home-alone-traps",
+  "category": "wildcard",
+  "prompt": "Name something Kevin uses against the burglars in Home Alone.",
+  "hint": "First movie only. Traps, weapons and tricks all count.",
+  "rule": "Any object, creature or trick that Kevin McCallister uses in the 1990 film Home Alone to hurt, trap, slow, scare, fool, evade or catch Harry and Marv, including the working parts of a trap and the shovel rescue that ranked trap lists count. Different names for one item are one answer. Reject things that appear only in the sequels, such as bricks, the staple gun, the tool chest, kerosene and the cement bag, and Marv's own crowbar.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://cinemablend.com/new/Every-Single-Home-Alone-1-Booby-Trap-Ordered-By-Greatness-40777.html",
+    "title": "Every Single Home Alone 1 Booby Trap Ordered By Greatness, CinemaBlend"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-9-summary.html",
+    "title": "Home Alone scene 9 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-10-summary.html",
+    "title": "Home Alone scene 10 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-7-summary.html",
+    "title": "Home Alone scene 7 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-6-summary.html",
+    "title": "Home Alone scene 6 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-4-summary.html",
+    "title": "Home Alone scene 4 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-8-summary.html",
+    "title": "Home Alone scene 8 summary, Shmoop"
+   },
+   {
+    "url": "https://watchmojo.com/articles/wm-film-top-20-home-alone-traps",
+    "title": "Top 20 Home Alone Traps, WatchMojo"
+   },
+   {
+    "url": "https://www.thepinknews.com/2026/12/20/home-alone-booby-traps/",
+    "title": "20 Home Alone Booby Traps That Got The Better Of Harry And Marv, PinkNews"
+   },
+   {
+    "url": "https://slashfilm.com/949162/how-all-those-mannequins-got-into-home-alone",
+    "title": "How All Those Mannequins Got Into Home Alone, SlashFilm"
+   },
+   {
+    "url": "https://scu.edu/illuminate/thought-leaders/phil-kesten/dont-try-this-at-home-alone.html",
+    "title": "Don't Try This at Home (Alone), Santa Clara University"
+   },
+   {
+    "url": "https://theweek.com/articles/469307/diagnosing-home-alone-burglars-injuries-professional-weighs",
+    "title": "Diagnosing the Home Alone burglars' injuries, The Week"
+   },
+   {
+    "url": "https://www.nme.com/blogs/nme-blogs/kevin-mccallisters-25-cruellest-home-alone-traps-25-years-on-from-the-original-764578",
+    "title": "Kevin McCallister's 25 cruellest Home Alone traps, NME"
+   },
+   {
+    "url": "https://www.buzzfeed.com/crystalro/home-alone-details",
+    "title": "17 Home Alone Details That Are Both Funny And Interesting, BuzzFeed"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Paint cans",
+    "tier": 10,
+    "aliases": [
+     "paint can",
+     "paint",
+     "paint buckets",
+     "paint bucket",
+     "swinging paint cans",
+     "cans of paint",
+     "can of paint",
+     "paint tins",
+     "buckets of paint",
+     "cans"
+    ],
+    "src": [
+     0,
+     1,
+     11,
+     8
+    ],
+    "note": "One of them knocks out Harry's gold tooth."
+   },
+   {
+    "a": "Micro Machines (toy cars)",
+    "tier": 10,
+    "aliases": [
+     "micro machines",
+     "micro machine",
+     "toy cars",
+     "toy car",
+     "toy trucks",
+     "hot wheels",
+     "matchbox cars",
+     "cars",
+     "little cars",
+     "mini cars",
+     "toys",
+     "toys on the floor"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ]
+   },
+   {
+    "a": "Clothes iron",
+    "tier": 30,
+    "aliases": [
+     "iron",
+     "the iron",
+     "clothing iron",
+     "steam iron",
+     "hot iron",
+     "falling iron",
+     "iron down the chute",
+     "ironing iron",
+     "pulley",
+     "iron on a string",
+     "light switch",
+     "light cord",
+     "light bulb cord",
+     "light string"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "Marv thinks he is pulling a light cord."
+   },
+   {
+    "a": "Blowtorch",
+    "tier": 30,
+    "aliases": [
+     "blow torch",
+     "torch",
+     "blowtorch to the head",
+     "flamethrower",
+     "flame thrower",
+     "fire",
+     "flame",
+     "flames",
+     "butane torch",
+     "propane torch"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ],
+    "note": "By one doctor's count, Harry stays under it for about seven seconds."
+   },
+   {
+    "a": "Christmas ornaments",
+    "tier": 30,
+    "aliases": [
+     "ornaments",
+     "ornament",
+     "glass ornaments",
+     "christmas tree ornaments",
+     "baubles",
+     "glass baubles",
+     "broken ornaments",
+     "broken glass",
+     "glass",
+     "glass balls",
+     "christmas balls",
+     "window",
+     "christmas decorations"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ]
+   },
+   {
+    "a": "Hot doorknob",
+    "tier": 30,
+    "aliases": [
+     "doorknob",
+     "door knob",
+     "hot door knob",
+     "door handle",
+     "hot door handle",
+     "burning doorknob",
+     "heated doorknob",
+     "red hot doorknob",
+     "hot handle",
+     "front door"
+    ],
+    "src": [
+     0,
+     1,
+     7,
+     8
+    ],
+    "note": "It brands Harry's palm with an M, which is still there in the sequel."
+   },
+   {
+    "a": "Icy steps",
+    "tier": 30,
+    "aliases": [
+     "ice",
+     "icy stairs",
+     "ice on the stairs",
+     "ice on the steps",
+     "frozen steps",
+     "frozen stairs",
+     "slippery stairs",
+     "slippery steps",
+     "basement stairs",
+     "stairs",
+     "steps",
+     "water",
+     "hose",
+     "garden hose",
+     "bucket of water",
+     "iced stairs",
+     "ice stairs",
+     "frozen water"
+    ],
+    "src": [
+     0,
+     1,
+     8
+    ]
+   },
+   {
+    "a": "BB gun",
+    "tier": 30,
+    "aliases": [
+     "bb",
+     "gun",
+     "air rifle",
+     "air gun",
+     "pellet gun",
+     "airsoft gun",
+     "rifle",
+     "bbs",
+     "toy gun",
+     "buzzs bb gun",
+     "bee bee gun",
+     "nerf gun",
+     "shotgun"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "It belongs to his brother Buzz."
+   },
+   {
+    "a": "Tarantula",
+    "tier": 30,
+    "aliases": [
+     "spider",
+     "buzzs tarantula",
+     "pet tarantula",
+     "buzzs spider",
+     "pet spider",
+     "tranchula",
+     "giant spider",
+     "the spider on his face"
+    ],
+    "src": [
+     0,
+     2,
+     8
+    ],
+    "note": "Marv swings a crowbar at it and hits Harry."
+   },
+   {
+    "a": "Nail",
+    "tier": 30,
+    "aliases": [
+     "nails",
+     "nail on the stairs",
+     "nail in the stairs",
+     "nail on the step",
+     "rusty nail",
+     "nail in the foot",
+     "spike",
+     "upturned nail"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "CinemaBlend's complaint is that he only used one."
+   },
+   {
+    "a": "Feathers",
+    "tier": 30,
+    "aliases": [
+     "feather",
+     "pillow feathers",
+     "goose feathers",
+     "down feathers",
+     "pillow",
+     "pillows",
+     "chicken feathers",
+     "feather trap"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Tar",
+    "tier": 60,
+    "aliases": [
+     "tar on the stairs",
+     "sticky tar",
+     "black tar",
+     "sticky stairs",
+     "tar stairs",
+     "tarred steps",
+     "pitch",
+     "black goo",
+     "roofing tar"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "It takes Marv's shoes and his socks."
+   },
+   {
+    "a": "Fan",
+    "tier": 60,
+    "aliases": [
+     "electric fan",
+     "floor fan",
+     "desk fan",
+     "box fan",
+     "feather fan",
+     "fan with feathers",
+     "blower",
+     "big fan"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Glue",
+    "tier": 60,
+    "aliases": [
+     "sticky glue",
+     "glue on plastic wrap",
+     "super glue",
+     "superglue",
+     "goo",
+     "adhesive",
+     "sticky stuff",
+     "hot glue",
+     "syrup",
+     "honey",
+     "caulk",
+     "slime"
+    ],
+    "src": [
+     1,
+     8,
+     12
+    ]
+   },
+   {
+    "a": "Treehouse zip line",
+    "tier": 60,
+    "aliases": [
+     "zip line",
+     "zipline",
+     "zip wire",
+     "rope",
+     "rope to the treehouse",
+     "treehouse rope",
+     "treehouse",
+     "tree house",
+     "cutting the rope",
+     "cut rope",
+     "zip line to the treehouse",
+     "coat hanger",
+     "hanger",
+     "bike handlebars",
+     "handlebars"
+    ],
+    "src": [
+     0,
+     2,
+     7
+    ]
+   },
+   {
+    "a": "Firecrackers",
+    "tier": 60,
+    "aliases": [
+     "firecracker",
+     "fireworks",
+     "firework",
+     "fire crackers",
+     "buzzs firecrackers",
+     "explosives",
+     "cherry bombs",
+     "pot",
+     "pots",
+     "firecrackers in a pot",
+     "bang snaps"
+    ],
+    "src": [
+     3
+    ],
+    "note": "They were Buzz's. They made the gunfire on the VHS tape sound real."
+   },
+   {
+    "a": "Gangster movie",
+    "tier": 60,
+    "aliases": [
+     "angels with filthy souls",
+     "the gangster movie",
+     "gangster film",
+     "movie",
+     "old movie",
+     "black and white movie",
+     "tv",
+     "television",
+     "vhs",
+     "vhs tape",
+     "vcr",
+     "the tv",
+     "keep the change you filthy animal",
+     "merry christmas ya filthy animal",
+     "filthy animal movie",
+     "remote",
+     "movie gunshots",
+     "gunshot sounds"
+    ],
+    "src": [
+     3
+    ],
+    "note": "Marv believes he has overheard a real shooting."
+   },
+   {
+    "a": "Mannequins",
+    "tier": 60,
+    "aliases": [
+     "mannequin",
+     "manikins",
+     "dummies",
+     "dummy",
+     "mannequins at the party",
+     "fake party",
+     "fake people",
+     "fake christmas party",
+     "party",
+     "manequins",
+     "dolls",
+     "silhouettes"
+    ],
+    "src": [
+     4,
+     9,
+     13
+    ],
+    "note": "In the original script they came alive in the basement and scared Kevin."
+   },
+   {
+    "a": "Michael Jordan cutout",
+    "tier": 60,
+    "aliases": [
+     "michael jordan",
+     "jordan",
+     "cardboard cutout",
+     "cardboard michael jordan",
+     "michael jordan poster",
+     "cutout",
+     "cardboard cut out",
+     "mj",
+     "mj cutout",
+     "michael jordan cardboard cutout",
+     "poster"
+    ],
+    "src": [
+     4,
+     9,
+     13
+    ],
+    "note": "SlashFilm calls him locomotive powered."
+   },
+   {
+    "a": "Tripwire",
+    "tier": 85,
+    "aliases": [
+     "trip wire",
+     "string",
+     "strings",
+     "cord",
+     "trip rope",
+     "tripping rope",
+     "wire",
+     "rope across the hallway",
+     "trip line",
+     "twine",
+     "fishing line",
+     "rope trap"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Plastic wrap",
+    "tier": 85,
+    "aliases": [
+     "saran wrap",
+     "cling wrap",
+     "cling film",
+     "cellophane",
+     "plastic",
+     "plastic sheet",
+     "seran wrap",
+     "clingfilm",
+     "glad wrap",
+     "plastic film"
+    ],
+    "src": [
+     0,
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Hedge clippers",
+    "tier": 85,
+    "aliases": [
+     "clippers",
+     "shears",
+     "garden shears",
+     "hedge shears",
+     "pruning shears",
+     "hedge trimmers",
+     "garden clippers",
+     "scissors",
+     "big scissors",
+     "hedge cutters",
+     "bolt cutters"
+    ],
+    "src": [
+     0,
+     2,
+     12
+    ]
+   },
+   {
+    "a": "Old Man Marley's snow shovel",
+    "tier": 85,
+    "aliases": [
+     "snow shovel",
+     "shovel",
+     "marley",
+     "old man marley",
+     "marleys shovel",
+     "neighbor",
+     "the old man",
+     "shovel guy",
+     "his neighbor"
+    ],
+    "src": [
+     0,
+     2,
+     12
+    ],
+    "note": "CinemaBlend ranks being rescued with it as trap number eight."
+   },
+   {
+    "a": "Doggy door",
+    "tier": 85,
+    "aliases": [
+     "dog door",
+     "doggie door",
+     "pet door",
+     "cat flap",
+     "dog flap",
+     "cat door",
+     "doggy flap",
+     "catflap"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Laundry chute",
+    "tier": 85,
+    "aliases": [
+     "chute",
+     "laundry shoot",
+     "clothes chute",
+     "laundry shaft",
+     "vent",
+     "laundry shute"
+    ],
+    "src": [
+     1,
+     7,
+     11
+    ]
+   },
+   {
+    "a": "Toy train",
+    "tier": 85,
+    "aliases": [
+     "train",
+     "train set",
+     "model train",
+     "electric train",
+     "toy train set",
+     "toy locomotive",
+     "locomotive"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "House lights",
+    "tier": 85,
+    "aliases": [
+     "lights",
+     "light",
+     "basement light",
+     "turning on the lights",
+     "lamp",
+     "lamps",
+     "light bulb",
+     "christmas lights"
+    ],
+    "src": [
+     5
+    ],
+    "note": "The first break in ends when he turns on the basement light. Then he hides under a bed."
+   },
+   {
+    "a": "Phone",
+    "tier": 100,
+    "aliases": [
+     "telephone",
+     "police",
+     "cops",
+     "calling the police",
+     "911",
+     "phone call",
+     "calling the cops",
+     "the police",
+     "call 911",
+     "calling 911"
+    ],
+    "src": [
+     2
+    ],
+    "note": "He gives the police the neighbor's address, because that is where he is leading the burglars."
+   },
+   {
+    "a": "Charcoal starter",
+    "tier": 100,
+    "aliases": [
+     "barbecue starter",
+     "bbq starter",
+     "electric charcoal starter",
+     "electric barbecue starter",
+     "bbq lighter",
+     "lighter",
+     "heating coil",
+     "electric heater",
+     "heater",
+     "fire starter",
+     "charcoal lighter",
+     "heating element",
+     "grill starter"
+    ],
+    "src": [
+     10,
+     8
+    ],
+    "note": "A Santa Clara University article puts it at about 1,500 degrees."
+   },
+   {
+    "a": "Rockin' Around the Christmas Tree",
+    "tier": 100,
+    "aliases": [
+     "music",
+     "christmas music",
+     "loud music",
+     "brenda lee",
+     "rocking around the christmas tree",
+     "party music",
+     "stereo",
+     "record player",
+     "song",
+     "speakers"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Pencil",
+    "tier": 100,
+    "aliases": [
+     "pencil in the fan",
+     "pen",
+     "pencils",
+     "pencil jammed in the fan"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It jams the fan until Harry trips the string."
+   },
+   {
+    "a": "Yelling for his dad",
+    "tier": 100,
+    "aliases": [
+     "yelling",
+     "fake dad",
+     "pretend dad",
+     "his dad",
+     "dad",
+     "screaming",
+     "shouting",
+     "his voice",
+     "taunting",
+     "taunts",
+     "calling for his dad",
+     "pretending his dad is home",
+     "lying"
+    ],
+    "src": [
+     6,
+     11
+    ],
+    "note": "Harry sees through it."
+   },
+   {
+    "a": "Nativity scene",
+    "tier": 100,
+    "aliases": [
+     "nativity",
+     "manger",
+     "nativity display",
+     "church nativity",
+     "hiding in the nativity",
+     "manger scene",
+     "church"
+    ],
+    "src": [
+     4
+    ],
+    "note": "He hides in it when the van follows him."
+   },
+   {
+    "a": "Map of the house",
+    "tier": 100,
+    "aliases": [
+     "battle plan",
+     "map",
+     "plan",
+     "the plan",
+     "blueprint",
+     "blueprints",
+     "drawing",
+     "house plan",
+     "crayon map",
+     "floor plan"
+    ],
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wildcard-chicago-musical-songs",
+  "category": "wildcard",
+  "prompt": "Name a song from the musical Chicago.",
+  "hint": "Stage or 2002 movie. Instrumentals and cut songs count.",
+  "rule": "Accept any titled number in the 1975 or 1996 stage versions of Kander and Ebb's Chicago, the 2002 film or its soundtrack album (instrumentals and bonus tracks included), and any titled song documented as written for the show and cut. Reprises count as the same song. A well known lyric counts for its song. Reject songs by the band Chicago and songs about the city.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_(musical)",
+    "title": "Chicago (musical), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_(2002_film)",
+    "title": "Chicago (2002 film), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_(soundtrack)",
+    "title": "Chicago (soundtrack), Wikipedia"
+   },
+   {
+    "url": "https://playbill.com/article/track-listings-for-chicago-soundtrack-announced-com-110582",
+    "title": "Track Listings for Chicago Soundtrack Announced, Playbill"
+   },
+   {
+    "url": "https://playbill.com/article/chicago-10th-anniversary-cd-dvd-box-set-due-in-stores-oct-3-com-135344",
+    "title": "Chicago 10th Anniversary Box Set, Playbill"
+   },
+   {
+    "url": "https://www.masterworksbroadway.com/blog/chicago-then-and-now-by-peter-filichia/",
+    "title": "Chicago Then and Now, Masterworks Broadway"
+   },
+   {
+    "url": "https://www.masterworksbroadway.com/blog/more-on-chicago-then-and-now-by-peter-filichia/",
+    "title": "More on Chicago Then and Now, Masterworks Broadway"
+   }
+  ],
+  "answers": [
+   {
+    "a": "All That Jazz",
+    "tier": 10,
+    "aliases": [
+     "and all that jazz",
+     "jazz",
+     "all the jazz",
+     "all of that jazz",
+     "come on babe",
+     "come on babe why dont we paint the town",
+     "paint the town",
+     "all that jazz reprise",
+     "overture and all that jazz",
+     "start the car"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Cell Block Tango",
+    "tier": 10,
+    "aliases": [
+     "cellblock tango",
+     "he had it coming",
+     "he had it comin",
+     "cell block",
+     "tango",
+     "pop six squish cicero lipschitz",
+     "pop six squish",
+     "pop six squish uh uh cicero lipschitz",
+     "cicero",
+     "lipschitz",
+     "they had it coming",
+     "he only had himself to blame",
+     "he ran into my knife ten times",
+     "he ran into my knife",
+     "cell block tango he had it comin",
+     "jail tango",
+     "prison tango",
+     "jailhouse tango"
+    ],
+    "src": [
+     0,
+     3,
+     4,
+     5
+    ],
+    "note": "In the 1973 script Lipschitz was the sculptor Jacques Lipschitz, not Alvin's last name."
+   },
+   {
+    "a": "Razzle Dazzle",
+    "tier": 30,
+    "aliases": [
+     "give em the old razzle dazzle",
+     "the old razzle dazzle",
+     "razzle dazzle em",
+     "razzle",
+     "dazzle",
+     "razzle dazzle reprise",
+     "how can they see with sequins in their eyes",
+     "razel dazel",
+     "rasle dazzle"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ],
+    "note": "The finger snaps were Fred Ebb's idea, added to please Bob Fosse."
+   },
+   {
+    "a": "Roxie",
+    "tier": 30,
+    "aliases": [
+     "roxy",
+     "roxie hart",
+     "roxy hart",
+     "the name on everybodys lips",
+     "the name on everybodys lips is gonna be roxie",
+     "name on everyones lips",
+     "roxies song"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "We Both Reached for the Gun",
+    "tier": 30,
+    "aliases": [
+     "they both reached for the gun",
+     "both reached for the gun",
+     "we both reached 4 the gun",
+     "the gun",
+     "gun",
+     "reached for the gun",
+     "the press conference rag",
+     "press conference rag",
+     "press conference",
+     "oh yes oh yes oh yes they both",
+     "oh yes they both",
+     "we both grabbed the gun",
+     "the gun song",
+     "understandable",
+     "the puppet song",
+     "the ventriloquist song"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Mister Cellophane",
+    "tier": 30,
+    "aliases": [
+     "mr cellophane",
+     "cellophane",
+     "cellophane man",
+     "shoulda been my name",
+     "cellophane shoulda been my name",
+     "cellophane should have been my name",
+     "you can look right through me",
+     "walk right by me",
+     "selophane",
+     "mr selophane",
+     "amos song"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ],
+    "note": "In the 1973 script the orchestra plays this when Amos leaves. Later he gets silence."
+   },
+   {
+    "a": "When You're Good to Mama",
+    "tier": 30,
+    "aliases": [
+     "when youre good to mama mamas good to you",
+     "good to mama",
+     "mamas good to you",
+     "be good to mama",
+     "if youre good to mama",
+     "mama",
+     "mama morton",
+     "when your good to mama",
+     "when you good to mama",
+     "when you are good to mama"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ],
+    "note": "Not written yet in the August 1973 script. Matron Morton had no solo."
+   },
+   {
+    "a": "Funny Honey",
+    "tier": 60,
+    "aliases": [
+     "that funny honey of mine",
+     "funny honey of mine",
+     "funny hunny",
+     "my funny honey",
+     "honey",
+     "sometimes im right sometimes im wrong"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "All I Care About",
+    "tier": 60,
+    "aliases": [
+     "all i care about is love",
+     "all i care about is you",
+     "i dont care about expensive things",
+     "all i care for is love",
+     "all i care",
+     "we want billy"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Nowadays",
+    "tier": 60,
+    "aliases": [
+     "now a days",
+     "now days",
+     "nowdays",
+     "its good isnt it",
+     "isnt it grand isnt it great",
+     "in fifty years or so",
+     "in 50 years or so",
+     "you can like the life youre living"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ],
+    "note": "Replaced a finale that Fosse thought looked like an amateur act."
+   },
+   {
+    "a": "Hot Honey Rag",
+    "tier": 60,
+    "aliases": [
+     "nowadays hot honey rag",
+     "honey rag",
+     "the hot honey rag",
+     "hot honey",
+     "hot honey dance",
+     "hot honey rag dance",
+     "hot hunny rag"
+    ],
+    "src": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Class",
+    "tier": 60,
+    "aliases": [
+     "whatever happened to class",
+     "what ever happened to class",
+     "whatever happened to fair dealing",
+     "aint there no decency left",
+     "no class",
+     "what happened to class",
+     "nobodys got no class"
+    ],
+    "src": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "note": "Filmed for the 2002 movie, cut, then restored for its NBC broadcast in 2005."
+   },
+   {
+    "a": "Overture",
+    "tier": 60,
+    "aliases": [
+     "the overture",
+     "opening",
+     "intro",
+     "overature",
+     "overchure",
+     "opening number",
+     "overture music"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Me and My Baby",
+    "tier": 60,
+    "aliases": [
+     "my baby and me",
+     "me and my baby my baby and me",
+     "my baby",
+     "the baby song",
+     "me n my baby"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "Cut from the movie, but an instrumental plays where it would have been."
+   },
+   {
+    "a": "I Can't Do It Alone",
+    "tier": 60,
+    "aliases": [
+     "i cant do it alone reprise",
+     "cant do it alone",
+     "i cannot do it alone",
+     "my sister and i",
+     "i just cant do it alone",
+     "cant do it by myself",
+     "do it alone"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "My Own Best Friend",
+    "tier": 85,
+    "aliases": [
+     "im my own best friend",
+     "i am my own best friend",
+     "own best friend",
+     "best friend",
+     "baby im my own best friend",
+     "my best friend"
+    ],
+    "src": [
+     0,
+     4,
+     6
+    ],
+    "note": "Conceived as a solo for Roxie. Velma joined later."
+   },
+   {
+    "a": "I Know a Girl",
+    "tier": 85,
+    "aliases": [
+     "know a girl",
+     "i know a girl like that",
+     "i knew a girl",
+     "i know this girl"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "When Velma Takes the Stand",
+    "tier": 85,
+    "aliases": [
+     "velma takes the stand",
+     "when i take the stand",
+     "takes the stand",
+     "when velma takes stand",
+     "when velma testifies",
+     "when velma took the stand"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "In the 1973 script the title was the only lyric."
+   },
+   {
+    "a": "A Little Bit of Good",
+    "tier": 85,
+    "aliases": [
+     "little bit of good",
+     "theres a little bit of good in everyone",
+     "a little bit of good in everyone",
+     "a little good",
+     "a little bit good",
+     "bit of good"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Tap Dance",
+    "tier": 85,
+    "aliases": [
+     "the tap dance",
+     "tap",
+     "tapdance",
+     "amos tap dance",
+     "tap dancing",
+     "tap number"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "I Move On",
+    "tier": 85,
+    "aliases": [
+     "move on",
+     "and i move on",
+     "i just move on",
+     "i moved on",
+     "and we move on",
+     "moving on",
+     "end credits song"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "Written for the 2002 film. The stars recorded their parts in different cities."
+   },
+   {
+    "a": "Finale",
+    "tier": 85,
+    "aliases": [
+     "the finale",
+     "grand finale",
+     "act 1 finale",
+     "act one finale",
+     "act 2 finale",
+     "act two finale",
+     "finale act i",
+     "finale act ii"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Entr'acte",
+    "tier": 85,
+    "aliases": [
+     "entracte",
+     "entre acte",
+     "entr acte",
+     "entre act",
+     "intermission",
+     "intermission music",
+     "onteract",
+     "act 2 opening"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Chicago After Midnight",
+    "tier": 100,
+    "aliases": [
+     "after midnight",
+     "chicago at midnight",
+     "after midnite",
+     "midnight"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "The orchestra gets this one. The movie album also has Danny Elfman's After Midnight."
+   },
+   {
+    "a": "Loopin' the Loop",
+    "tier": 100,
+    "aliases": [
+     "looping the loop",
+     "loopin the loop",
+     "loop the loop",
+     "the loop",
+     "loop",
+     "loopin loop",
+     "looping",
+     "loopin"
+    ],
+    "src": [
+     0,
+     4,
+     6
+    ],
+    "note": "The original closer, about the Loop. It was cut, but its tune is still in the Overture."
+   },
+   {
+    "a": "Ten Percent",
+    "tier": 100,
+    "aliases": [
+     "10 percent",
+     "ten per cent",
+     "my ten percent",
+     "ten percent of",
+     "the agent song",
+     "10 per cent"
+    ],
+    "src": [
+     0,
+     4,
+     5
+    ],
+    "note": "Sung by an agent named Henry Glassman. The song and Henry were both cut."
+   },
+   {
+    "a": "Roxie's Suite",
+    "tier": 100,
+    "aliases": [
+     "roxies suite",
+     "roxy suite",
+     "roxie suite",
+     "roxys suite",
+     "roxies sweet",
+     "the roxie suite"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "A Danny Elfman instrumental on the movie album."
+   },
+   {
+    "a": "Love Is a Crime",
+    "tier": 100,
+    "aliases": [
+     "loves a crime",
+     "love is crime",
+     "crime",
+     "love is a crime anastacia"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Anastacia's bonus track on the movie album. It is not in the movie."
+   },
+   {
+    "a": "Keep It Hot",
+    "tier": 100,
+    "aliases": [
+     "keep it hot keep it hot",
+     "keeping it hot",
+     "keep hot",
+     "keepin it hot"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "R.S.V.P.",
+    "tier": 100,
+    "aliases": [
+     "rsvp",
+     "r s v p",
+     "r.s.v.p",
+     "respondez sil vous plait"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rose Colored Glasses",
+    "tier": 100,
+    "aliases": [
+     "rose coloured glasses",
+     "rose tinted glasses",
+     "rose glasses",
+     "rose colored glass",
+     "rose color glasses"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "Mary Sunshine's number before A Little Bit of Good."
+   },
+   {
+    "a": "Pansy Eyes",
+    "tier": 100,
+    "aliases": [
+     "pansy",
+     "pansies",
+     "p p p pansy eyes",
+     "pansy eye",
+     "pansey eyes"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "Written for a barbershop quartet that stuttered the title."
+   },
+   {
+    "a": "It",
+    "tier": 100,
+    "aliases": [
+     "we wanna get it",
+     "it girl",
+     "we want to get it",
+     "give us some it",
+     "the it song"
+    ],
+    "src": [
+     6
+    ],
+    "note": "An early closing duet for Roxie and Velma that name checks Clara Bow."
+   },
+   {
+    "a": "No",
+    "tier": 100,
+    "aliases": [
+     "no no no",
+     "the no song",
+     "no no",
+     "just say no"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
  }
 ]

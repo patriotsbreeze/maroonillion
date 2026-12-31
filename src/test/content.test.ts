@@ -8,7 +8,7 @@ type P = { id: string; category: string; prompt: string; exact?: boolean; checke
 const read = (k: string): P[] => JSON.parse(fs.readFileSync(`content/verified/${k}.json`, "utf8"));
 const files = [...CATEGORIES, "warmup", "day0"];
 /** Days written so far. Each category file holds one prompt per day; day 0 and the warm-up have their own files. */
-const DAYS = 14;
+const DAYS = 20;
 
 describe("question bank", () => {
   for (const k of files) it(`${k}: every answer and alias scores as itself`, () => {

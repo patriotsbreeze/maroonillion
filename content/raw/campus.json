@@ -4494,5 +4494,5819 @@
     ]
    }
   ]
+ },
+ {
+  "id": "campus-shuttle-route",
+  "category": "campus",
+  "prompt": "Name a UChicago shuttle, past or present.",
+  "hint": "Any route or campus ride service. Not CTA, Metra or Divvy.",
+  "rule": "Accept any named shuttle route or passenger ride service run for, contracted by or subsidized by the University, its Student Government or Argonne, current or discontinued, including the umbrella names UGo, NightRide, SafeRide and Via. Reject CTA buses (even the free 171 and 172), Metra trains, Divvy, Zipcar, commercial airport vans and one time event charters.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://physicalsciences.uchicago.edu/current-students/transportation/",
+    "title": "Transportation, Physical Sciences Division"
+   },
+   {
+    "url": "https://csl.uchicago.edu/news/article/transportation-options-for-students-25-26/",
+    "title": "Transportation Options for Students, September 2025"
+   },
+   {
+    "url": "https://emeritifaculty.uchicago.edu/resources/transportation/",
+    "title": "Transportation, Emeriti Faculty"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/new-nightride-provides-expanded-night-shuttle-service-fixed-routes",
+    "title": "New NightRide provides expanded night shuttle service, UChicago News"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/university-announces-new-bus-stops-times-and-routes",
+    "title": "University announces new bus stops, times and routes, UChicago News"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/new-53rd-street-shuttle-expands-campus-connections",
+    "title": "New 53rd Street Shuttle expands campus connections, UChicago News"
+   },
+   {
+    "url": "https://d3qi0qp55mx5f5.cloudfront.net/safety-security/uploads/files/2016_TransBrochure.pdf",
+    "title": "UChicago Transportation and Parking brochure, 2015 to 2016"
+   },
+   {
+    "url": "https://chicagomaroon.com/8875/news/cta-buses-scrapped-uchicago-under-fire-for-overburdened-shuttle-service/",
+    "title": "CTA buses scrapped, UchicaGO under fire, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagomaroon.com/11824/news/weekend-downtown-shuttle-takes-off/",
+    "title": "Weekend downtown shuttle takes off, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagomaroon.com/23676/news/stops-added-daytime-shuttles/",
+    "title": "Stops Added to Daytime Shuttles, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagomaroon.com/43817/news/university-announces-new-via-rideshare-service-to-replace-lyft-program-in-september/",
+    "title": "University Announces New Via Rideshare Service, Chicago Maroon"
+   },
+   {
+    "url": "https://csl.uchicago.edu/news/article/airport-shuttles-available-dec-12-and-13",
+    "title": "Airport Shuttles Available, Campus and Student Life"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=3974",
+    "title": "SG offers post-finals airport shuttle, Chicago Maroon"
+   },
+   {
+    "url": "https://knowledge.uchicago.edu/record/3884?ln=en",
+    "title": "Urban Renewal and the University of Chicago Campus Shuttle System, Knowledge UChicago"
+   },
+   {
+    "url": "https://www.studentarts.uchicago.edu/resources/artsroute",
+    "title": "Washington Park Shuttle Route, Student Arts"
+   },
+   {
+    "url": "https://chicagomaroon.com/15995/news/approximate-shuttle-schedule-announced/",
+    "title": "Approximate shuttle schedule announced, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagomaroon.com/37591/news/downtown-shuttle-runs-with-partial-service-from-january-9-to-january-17/",
+    "title": "Downtown Shuttle Runs with Partial Service, Chicago Maroon"
+   },
+   {
+    "url": "https://webarchive.library.unt.edu/eot2008/20090109030745/http://www.anl.gov/Visiting/shuttle.html",
+    "title": "Argonne-University of Chicago Shuttle, archived January 2009"
+   }
+  ],
+  "answers": [
+   {
+    "a": "UGo Shuttles",
+    "tier": 10,
+    "aliases": [
+     "ugo",
+     "u go",
+     "ugo shuttle",
+     "ugo bus",
+     "uchicago shuttle",
+     "daytime shuttle",
+     "ugo daytime",
+     "day shuttle"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "NightRide",
+    "tier": 10,
+    "aliases": [
+     "night ride",
+     "nightride shuttle",
+     "ugo nightride",
+     "night shuttle",
+     "evening shuttle",
+     "nite ride",
+     "nighttime shuttle"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Since the 2025 schedule change it stops at midnight. Hardly anyone was riding after that."
+   },
+   {
+    "a": "RideSmart by Via",
+    "tier": 10,
+    "aliases": [
+     "via",
+     "ridesmart",
+     "ride smart",
+     "via ride",
+     "via van",
+     "uchicago via",
+     "via rideshare",
+     "via ridesmart"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "If the van would take over 15 minutes, the app can offer you a free Lyft instead."
+   },
+   {
+    "a": "Downtown Campus Connector",
+    "tier": 30,
+    "aliases": [
+     "downtown",
+     "downtown shuttle",
+     "downtown connector",
+     "campus connector",
+     "connector",
+     "dcc",
+     "loop shuttle",
+     "downtown route"
+    ],
+    "src": [
+     0,
+     1,
+     16
+    ]
+   },
+   {
+    "a": "North Route",
+    "tier": 30,
+    "aliases": [
+     "north",
+     "north shuttle",
+     "ugo north",
+     "nightride north",
+     "north bus",
+     "north nightride"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "South Route",
+    "tier": 30,
+    "aliases": [
+     "south",
+     "south shuttle",
+     "ugo south",
+     "nightride south",
+     "south bus",
+     "red south",
+     "south nightride"
+    ],
+    "src": [
+     0,
+     2,
+     15
+    ],
+    "note": "Its display once read Red South, which left riders to work out that it was the same route."
+   },
+   {
+    "a": "East Route",
+    "tier": 30,
+    "aliases": [
+     "east",
+     "east shuttle",
+     "ugo east",
+     "nightride east",
+     "east bus",
+     "east nightride"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Central Route",
+    "tier": 30,
+    "aliases": [
+     "central",
+     "central shuttle",
+     "ugo central",
+     "nightride central",
+     "central bus",
+     "central nightride"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ],
+    "note": "It was extended to 60th and Ellis so Broadview residents could get to Cathey for meals."
+   },
+   {
+    "a": "53rd Street Express",
+    "tier": 30,
+    "aliases": [
+     "53rd",
+     "53",
+     "53rd street",
+     "53rd st",
+     "53rd express",
+     "53rd street shuttle",
+     "53rd st express",
+     "harper court shuttle",
+     "fifty third street express"
+    ],
+    "src": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Lyft Ride Smart",
+    "tier": 60,
+    "aliases": [
+     "lyft",
+     "lyft ridesmart",
+     "lyft program",
+     "free lyft",
+     "lyft rides",
+     "free lyfts"
+    ],
+    "src": [
+     10
+    ],
+    "note": "It began with 10 rides a month at up to $15 each, then shrank to seven at up to $10."
+   },
+   {
+    "a": "South Loop Shuttle",
+    "tier": 60,
+    "aliases": [
+     "south loop",
+     "south loop route",
+     "weekend shuttle",
+     "weekend downtown shuttle",
+     "roosevelt shuttle",
+     "roosevelt",
+     "south loop express"
+    ],
+    "src": [
+     1,
+     2,
+     8
+    ],
+    "note": "At launch it ran hourly from 9 p.m. to 4 a.m. between Reynolds Club and the Roosevelt L stop."
+   },
+   {
+    "a": "Red Line/Arts Block",
+    "tier": 60,
+    "aliases": [
+     "red line",
+     "arts block",
+     "red line shuttle",
+     "arts block shuttle",
+     "garfield shuttle",
+     "green line shuttle",
+     "washington park shuttle",
+     "garfield red line",
+     "red line arts block route"
+    ],
+    "src": [
+     0,
+     14
+    ]
+   },
+   {
+    "a": "Regents Express",
+    "tier": 60,
+    "aliases": [
+     "regents",
+     "regents shuttle",
+     "regents park",
+     "regent express",
+     "regents park shuttle",
+     "regents route"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It waits outside the Law School on weekday evenings."
+   },
+   {
+    "a": "SafeRide",
+    "tier": 60,
+    "aliases": [
+     "safe ride",
+     "safe rides",
+     "saferide van",
+     "safe ride program",
+     "saferides"
+    ],
+    "src": [
+     3,
+     15
+    ],
+    "note": "Door to door and booked by phone. NightRide absorbed it because of the long waits."
+   },
+   {
+    "a": "Midway Metra",
+    "tier": 60,
+    "aliases": [
+     "midway metra shuttle",
+     "midway",
+     "midway metra route",
+     "midway shuttle",
+     "midway plaisance shuttle"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Gleacher Express",
+    "tier": 60,
+    "aliases": [
+     "gleacher",
+     "gleacher shuttle",
+     "gleacher center shuttle",
+     "booth shuttle",
+     "booth express",
+     "gleacher center express",
+     "gleecher"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Drexel Route",
+    "tier": 85,
+    "aliases": [
+     "drexel",
+     "drexel shuttle",
+     "ugo drexel",
+     "drexel bus",
+     "drexel express"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Apostolic Route",
+    "tier": 85,
+    "aliases": [
+     "apostolic",
+     "apostolic shuttle",
+     "ugo apostolic",
+     "apostolic church shuttle",
+     "apostolic bus",
+     "apostalic"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Friend Center and Metra",
+    "tier": 85,
+    "aliases": [
+     "friend center",
+     "friend",
+     "friend center metra",
+     "friend family center",
+     "friend center shuttle",
+     "friend metra",
+     "friends center"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Polsky Express",
+    "tier": 85,
+    "aliases": [
+     "polsky",
+     "polsky shuttle",
+     "polsky center shuttle",
+     "polski express",
+     "polsky route"
+    ],
+    "src": [
+     2,
+     9
+    ]
+   },
+   {
+    "a": "Airport Shuttle",
+    "tier": 85,
+    "aliases": [
+     "airport",
+     "ohare shuttle",
+     "o hare",
+     "midway airport shuttle",
+     "ohare",
+     "airport van",
+     "student government airport shuttle",
+     "airport bus"
+    ],
+    "src": [
+     11,
+     12
+    ],
+    "note": "Run by Student Government for the end of the quarter. The first time, 14 shuttles filled within 24 hours."
+   },
+   {
+    "a": "Dial-A-Ride",
+    "tier": 85,
+    "aliases": [
+     "dial a ride",
+     "dialaride",
+     "dial ride",
+     "accessible shuttle",
+     "paratransit",
+     "ada shuttle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Apostolic/Drexel Route",
+    "tier": 100,
+    "aliases": [
+     "apostolic drexel",
+     "drexel apostolic",
+     "apostolic and drexel",
+     "apostolic drexel shuttle",
+     "drexel apostolic shuttle"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Two morning routes that become one at 10 a.m."
+   },
+   {
+    "a": "CIE Shuttle",
+    "tier": 100,
+    "aliases": [
+     "cie",
+     "chicago innovation exchange",
+     "innovation exchange shuttle",
+     "cie route",
+     "chicago innovation exchange shuttle"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Named for the Chicago Innovation Exchange on 53rd Street. It started at the Logan Center."
+   },
+   {
+    "a": "Route 200",
+    "tier": 100,
+    "aliases": [
+     "200",
+     "the 200",
+     "bus 200",
+     "200 shuttle",
+     "route two hundred"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A daytime route for South Campus. The student president had wanted the money for a downtown bus."
+   },
+   {
+    "a": "Phoenix Route",
+    "tier": 100,
+    "aliases": [
+     "phoenix",
+     "phoenix shuttle",
+     "phoenix bus",
+     "pheonix",
+     "phoenix line"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Cut under the UchicaGO plan, together with the Maroon route."
+   },
+   {
+    "a": "Maroon Route",
+    "tier": 100,
+    "aliases": [
+     "maroon",
+     "maroon shuttle",
+     "maroon bus",
+     "maroon line",
+     "maroon express"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "UC Bus",
+    "tier": 100,
+    "aliases": [
+     "uc bus service",
+     "ucbus",
+     "u c bus",
+     "uc shuttle",
+     "campus bus"
+    ],
+    "src": [
+     13
+    ],
+    "note": "The original campus bus, running since February 4, 1957."
+   },
+   {
+    "a": "Argonne Shuttle",
+    "tier": 100,
+    "aliases": [
+     "argonne",
+     "argonne lab shuttle",
+     "argonne national lab shuttle",
+     "argonne bus",
+     "anl shuttle",
+     "argonne national laboratory",
+     "argon shuttle"
+    ],
+    "src": [
+     17
+    ],
+    "note": "Free to ride, but commuting to work on it was expressly forbidden."
+   }
+  ]
+ },
+ {
+  "id": "campus-packing-list",
+  "category": "campus",
+  "prompt": "Name something UChicago tells you to pack for the dorm.",
+  "hint": "From its Housing and summer session packing lists.",
+  "rule": "Accept anything named on the Housing & Residence Life What Should I Bring handout (including its toilet paper note) or in the packing advice of the Summer Session residential page and Pre-College FAQ. Accept ordinary examples or synonyms of a listed item, such as soap for toiletries, a coat for a warm layer or a Keurig for a coffee maker. Reject furniture already in the room, items on the leave at home list (microwave, toaster, candles, space heater, router) and things no list names, such as snacks.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/2023-08/What%20to%20Bring%20and%20Not%20Bring_0.pdf",
+    "title": "What Should I Bring?, UChicago Housing & Residence Life"
+   },
+   {
+    "url": "https://summer.uchicago.edu/pre-college/admitted-students/residential-programs/",
+    "title": "Residential Programs packing list, UChicago Summer Session"
+   },
+   {
+    "url": "https://summer.uchicago.edu/pre-college/pre-college-faq/",
+    "title": "Pre-College FAQ, What should I pack?, UChicago Summer Session"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Sheets",
+    "tier": 10,
+    "aliases": [
+     "bedsheets",
+     "bed sheets",
+     "bedding",
+     "linens",
+     "bed linens",
+     "twin xl sheets",
+     "twin xl",
+     "pillowcase",
+     "pillow case",
+     "fitted sheet"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Get twin extra long. Every dorm bed is one."
+   },
+   {
+    "a": "Towels",
+    "tier": 10,
+    "aliases": [
+     "towel",
+     "bath towel",
+     "bath towels",
+     "shower towel",
+     "beach towel",
+     "hand towel"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Laptop",
+    "tier": 10,
+    "aliases": [
+     "computer",
+     "macbook",
+     "mac",
+     "pc",
+     "chromebook",
+     "laptop computer",
+     "ipad",
+     "tablet",
+     "laptops",
+     "desktop"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Clothes",
+    "tier": 10,
+    "aliases": [
+     "clothing",
+     "light clothing",
+     "outfits",
+     "shirts",
+     "t shirts",
+     "shorts",
+     "pants",
+     "sweatpants",
+     "leggings",
+     "jeans",
+     "socks",
+     "underwear",
+     "pajamas",
+     "dress"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The summer list says to dress for highs of 90 to 95 degrees."
+   },
+   {
+    "a": "Pillow",
+    "tier": 30,
+    "aliases": [
+     "pillows",
+     "bed pillow",
+     "throw pillow",
+     "body pillow",
+     "pilow"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Blanket",
+    "tier": 30,
+    "aliases": [
+     "comforter",
+     "blankets",
+     "duvet",
+     "quilt",
+     "throw blanket",
+     "extra blanket",
+     "bedspread"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The summer list warns that air conditioned dorms get chilly at night."
+   },
+   {
+    "a": "Shower shoes",
+    "tier": 30,
+    "aliases": [
+     "flip flops",
+     "shower sandals",
+     "sandals",
+     "slides",
+     "shower slippers",
+     "flipflops",
+     "crocs",
+     "slippers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shower caddy",
+    "tier": 30,
+    "aliases": [
+     "caddy",
+     "shower basket",
+     "shower tote",
+     "shower bag",
+     "shower caddie",
+     "bathroom caddy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Toiletries",
+    "tier": 30,
+    "aliases": [
+     "soap",
+     "body wash",
+     "conditioner",
+     "toiletry bag",
+     "face wash",
+     "razor",
+     "lotion",
+     "skincare",
+     "shaving cream",
+     "contact solution",
+     "hand soap",
+     "comb",
+     "tampons",
+     "floss",
+     "mouthwash",
+     "makeup",
+     "hairbrush"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Toothbrush",
+    "tier": 30,
+    "aliases": [
+     "tooth brush",
+     "electric toothbrush",
+     "toothbrushes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Phone charger",
+    "tier": 30,
+    "aliases": [
+     "charger",
+     "chargers",
+     "charging cable",
+     "cell phone charger",
+     "iphone charger",
+     "charging cord",
+     "usb cable"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Phone",
+    "tier": 30,
+    "aliases": [
+     "cell phone",
+     "cellphone",
+     "iphone",
+     "smartphone",
+     "mobile phone"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hangers",
+    "tier": 30,
+    "aliases": [
+     "clothes hangers",
+     "coat hangers",
+     "hanger",
+     "closet hangers"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The Housing list names them twice, under laundry and under storage."
+   },
+   {
+    "a": "Backpack",
+    "tier": 30,
+    "aliases": [
+     "bag",
+     "book bag",
+     "bookbag",
+     "school bag",
+     "tote bag",
+     "bags",
+     "back pack"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Warm layer",
+    "tier": 30,
+    "aliases": [
+     "jacket",
+     "sweater",
+     "hoodie",
+     "sweatshirt",
+     "coat",
+     "winter coat",
+     "warm clothes",
+     "winter jacket",
+     "puffer",
+     "parka",
+     "gloves",
+     "hat",
+     "scarf",
+     "beanie",
+     "sweaters",
+     "jackets",
+     "cardigan",
+     "fleece",
+     "warm clothing"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "From the summer list. The Housing list never gets around to coats."
+   },
+   {
+    "a": "Umbrella",
+    "tier": 30,
+    "aliases": [
+     "umbrellas",
+     "rain umbrella",
+     "umbrela"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Mini fridge",
+    "tier": 30,
+    "aliases": [
+     "fridge",
+     "refrigerator",
+     "personal refrigerator",
+     "microfridge",
+     "minifridge",
+     "micro fridge",
+     "small fridge"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Your own can be 4 cubic feet at most."
+   },
+   {
+    "a": "Toothpaste",
+    "tier": 60,
+    "aliases": [
+     "tooth paste",
+     "colgate",
+     "crest"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shampoo",
+    "tier": 60,
+    "aliases": [
+     "shampoos",
+     "dry shampoo",
+     "hair wash"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Deodorant",
+    "tier": 60,
+    "aliases": [
+     "deodorants",
+     "antiperspirant",
+     "deoderant",
+     "deodarant",
+     "old spice"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lamp",
+    "tier": 60,
+    "aliases": [
+     "desk lamp",
+     "floor lamp",
+     "light",
+     "reading lamp",
+     "desk light",
+     "lights",
+     "non halogen lamp"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Anything but halogen, which is on the banned half of the same handout."
+   },
+   {
+    "a": "Fan",
+    "tier": 60,
+    "aliases": [
+     "box fan",
+     "standing fan",
+     "desk fan",
+     "stand fan",
+     "floor fan",
+     "electric fan"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Suggested for BJ, Snell-Hitchcock and I-House, the halls without air conditioning."
+   },
+   {
+    "a": "Laundry hamper",
+    "tier": 60,
+    "aliases": [
+     "hamper",
+     "laundry basket",
+     "laundry bag",
+     "hampers",
+     "clothes basket",
+     "dirty clothes hamper"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Laundry detergent",
+    "tier": 60,
+    "aliases": [
+     "detergent",
+     "tide pods",
+     "tide",
+     "laundry soap",
+     "laundry pods",
+     "laundry supplies"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Headphones",
+    "tier": 60,
+    "aliases": [
+     "earbuds",
+     "airpods",
+     "ear buds",
+     "earphones",
+     "headset",
+     "noise canceling headphones",
+     "air pods"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Power strip",
+    "tier": 60,
+    "aliases": [
+     "surge protector",
+     "powerstrip",
+     "power bar",
+     "surge protection",
+     "outlet strip",
+     "power strip with surge protection"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Posters",
+    "tier": 60,
+    "aliases": [
+     "poster",
+     "wall art",
+     "wall posters",
+     "art prints"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Photos",
+    "tier": 60,
+    "aliases": [
+     "pictures",
+     "photo",
+     "picture",
+     "family photos",
+     "polaroids",
+     "framed photos",
+     "picture frame",
+     "photographs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mementos",
+    "tier": 60,
+    "aliases": [
+     "personal items",
+     "decorations",
+     "decor",
+     "keepsakes",
+     "souvenirs",
+     "stuffed animal",
+     "plushie",
+     "sentimental items",
+     "room decor",
+     "momentos"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mattress pad",
+    "tier": 60,
+    "aliases": [
+     "mattress topper",
+     "mattress cover",
+     "mattress protector",
+     "topper",
+     "bed topper",
+     "foam topper"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rug",
+    "tier": 60,
+    "aliases": [
+     "area rug",
+     "carpet",
+     "rugs",
+     "floor rug",
+     "bath mat"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Skip it in Campus North, Max P, RGG, Woodlawn and Snell-Hitchcock. They are carpeted."
+   },
+   {
+    "a": "Rain jacket",
+    "tier": 60,
+    "aliases": [
+     "raincoat",
+     "rain coat",
+     "rain gear",
+     "poncho",
+     "rain boots",
+     "rainjacket"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Medication",
+    "tier": 60,
+    "aliases": [
+     "medicine",
+     "meds",
+     "prescriptions",
+     "ibuprofen",
+     "advil",
+     "tylenol",
+     "pills",
+     "prescription medication",
+     "painkillers",
+     "vitamins"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kettle",
+    "tier": 60,
+    "aliases": [
+     "tea kettle",
+     "electric kettle",
+     "water boiler",
+     "hot water kettle",
+     "kettel"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Only the kind that shuts itself off."
+   },
+   {
+    "a": "Coffee maker",
+    "tier": 60,
+    "aliases": [
+     "coffeemaker",
+     "coffee machine",
+     "keurig",
+     "nespresso",
+     "coffee pot",
+     "french press"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pens and pencils",
+    "tier": 60,
+    "aliases": [
+     "pens",
+     "pencils",
+     "pen",
+     "pencil",
+     "writing utensils",
+     "highlighters"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Notebooks",
+    "tier": 60,
+    "aliases": [
+     "notebook",
+     "note books",
+     "spiral notebook",
+     "journal",
+     "notepad"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Water bottle",
+    "tier": 60,
+    "aliases": [
+     "hydro flask",
+     "reusable water bottle",
+     "stanley",
+     "nalgene",
+     "waterbottle",
+     "owala"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Photo ID",
+    "tier": 60,
+    "aliases": [
+     "drivers license",
+     "driver's license",
+     "id",
+     "state id",
+     "license",
+     "identification",
+     "id card"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Shoes",
+    "tier": 60,
+    "aliases": [
+     "walking shoes",
+     "sneakers",
+     "tennis shoes",
+     "comfortable shoes",
+     "running shoes",
+     "boots",
+     "snow boots"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Cups",
+    "tier": 60,
+    "aliases": [
+     "cup",
+     "mug",
+     "mugs",
+     "glasses",
+     "coffee mug",
+     "drinking glass"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Plates",
+    "tier": 60,
+    "aliases": [
+     "plate",
+     "dishes",
+     "paper plates",
+     "dinnerware",
+     "dish"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bowls",
+    "tier": 60,
+    "aliases": [
+     "bowl",
+     "cereal bowl",
+     "soup bowl"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Utensils",
+    "tier": 60,
+    "aliases": [
+     "silverware",
+     "forks",
+     "spoons",
+     "cutlery",
+     "eating utensils",
+     "fork",
+     "spoon",
+     "cooking utensils",
+     "spatula",
+     "chopsticks"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "First aid kit",
+    "tier": 60,
+    "aliases": [
+     "first aid",
+     "bandaids",
+     "band aids",
+     "first aid box",
+     "bandages",
+     "medical kit"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cleaning supplies",
+    "tier": 60,
+    "aliases": [
+     "cleaning products",
+     "cleaner",
+     "vacuum",
+     "cleaning spray",
+     "paper towels",
+     "duster",
+     "sponge",
+     "dish soap",
+     "windex",
+     "swiffer",
+     "mop"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Disinfecting wipes",
+    "tier": 60,
+    "aliases": [
+     "clorox wipes",
+     "sanitizing wipes",
+     "wipes",
+     "lysol wipes",
+     "cleaning wipes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Whiteboard",
+    "tier": 60,
+    "aliases": [
+     "dry erase board",
+     "white board",
+     "dry erase",
+     "dry erase markers",
+     "whiteboard markers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Money",
+    "tier": 60,
+    "aliases": [
+     "cash",
+     "spending money",
+     "pocket money",
+     "dollars",
+     "personal spending money"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Passport",
+    "tier": 60,
+    "aliases": [
+     "passports",
+     "us passport",
+     "my passport"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Credit card",
+    "tier": 60,
+    "aliases": [
+     "debit card",
+     "credit cards",
+     "bank card",
+     "debit",
+     "credit",
+     "amex"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Trash bags",
+    "tier": 85,
+    "aliases": [
+     "garbage bags",
+     "small trash bags",
+     "bin bags",
+     "trash bag",
+     "bin liners"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The bags are on you. The trash can comes with the room."
+   },
+   {
+    "a": "Broom",
+    "tier": 85,
+    "aliases": [
+     "brooms",
+     "sweeper",
+     "broomstick"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dustpan",
+    "tier": 85,
+    "aliases": [
+     "dust pan",
+     "dustpans",
+     "dust pan and brush"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hand sanitizer",
+    "tier": 85,
+    "aliases": [
+     "purell",
+     "sanitizer",
+     "hand sanitiser",
+     "hand gel"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Face masks",
+    "tier": 85,
+    "aliases": [
+     "masks",
+     "mask",
+     "face mask",
+     "kn95",
+     "surgical masks",
+     "n95"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Washcloths",
+    "tier": 85,
+    "aliases": [
+     "washcloth",
+     "wash cloth",
+     "face cloth",
+     "face towel",
+     "wash rag"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Iron",
+    "tier": 85,
+    "aliases": [
+     "clothes iron",
+     "clothing iron",
+     "steam iron",
+     "garment iron"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Toilet paper",
+    "tier": 85,
+    "aliases": [
+     "tp",
+     "toilet tissue",
+     "bath tissue",
+     "toilet roll",
+     "toiletpaper"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Only if your bathroom is semi-private. Community bathrooms are stocked."
+   },
+   {
+    "a": "Pots and pans",
+    "tier": 85,
+    "aliases": [
+     "pots",
+     "pans",
+     "pot",
+     "pan",
+     "cookware",
+     "frying pan",
+     "saucepan"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Storage containers",
+    "tier": 85,
+    "aliases": [
+     "tupperware",
+     "food containers",
+     "food storage",
+     "containers",
+     "leftover containers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shoe rack",
+    "tier": 85,
+    "aliases": [
+     "shoe storage",
+     "shoe organizer",
+     "shoe shelf",
+     "shoerack",
+     "shoe holder"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Storage bins",
+    "tier": 85,
+    "aliases": [
+     "storage",
+     "crates",
+     "milk crates",
+     "stacking containers",
+     "bins",
+     "stackable bins",
+     "plastic bins",
+     "storage boxes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Underbed storage",
+    "tier": 85,
+    "aliases": [
+     "under bed storage",
+     "under bed organizer",
+     "underbed organizer",
+     "bed storage",
+     "under bed bins",
+     "under bed drawers"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A raised bed leaves about 36 inches of room underneath."
+   },
+   {
+    "a": "Bike lock",
+    "tier": 85,
+    "aliases": [
+     "bicycle lock",
+     "u lock",
+     "bike chain",
+     "bikelock"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Only if you are bringing the bike. E-bikes are banned."
+   },
+   {
+    "a": "Office supplies",
+    "tier": 85,
+    "aliases": [
+     "school supplies",
+     "stationery",
+     "stapler",
+     "scissors",
+     "desk supplies",
+     "calculator",
+     "paper",
+     "post its",
+     "sticky notes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Laptop charger",
+    "tier": 85,
+    "aliases": [
+     "power cord",
+     "computer charger",
+     "macbook charger",
+     "laptop power cord",
+     "laptop cord"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Insurance card",
+    "tier": 85,
+    "aliases": [
+     "insurance",
+     "health insurance",
+     "insurance information",
+     "insurance info",
+     "health insurance card"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Social security card",
+    "tier": 85,
+    "aliases": [
+     "social security",
+     "ssn",
+     "ss card",
+     "social security number",
+     "ssn card"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Visa",
+    "tier": 85,
+    "aliases": [
+     "student visa",
+     "f1 visa",
+     "visas",
+     "travel visa",
+     "f 1 visa"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Swimsuit",
+    "tier": 85,
+    "aliases": [
+     "bathing suit",
+     "swimwear",
+     "swim trunks",
+     "bikini",
+     "swim suit",
+     "swimming suit"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Summer list only. The regular Housing list has a rain jacket instead."
+   },
+   {
+    "a": "Sunscreen",
+    "tier": 85,
+    "aliases": [
+     "sunblock",
+     "spf",
+     "sun screen",
+     "sun block",
+     "sun cream"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Folders",
+    "tier": 85,
+    "aliases": [
+     "folder",
+     "binder",
+     "binders",
+     "file folders"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Camera",
+    "tier": 85,
+    "aliases": [
+     "digital camera",
+     "film camera",
+     "cameras",
+     "polaroid camera"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Thermometer",
+    "tier": 100,
+    "aliases": [
+     "thermometers",
+     "fever thermometer",
+     "themometer",
+     "digital thermometer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ironing board",
+    "tier": 100,
+    "aliases": [
+     "iron board",
+     "ironing table",
+     "ironingboard",
+     "ironing mat"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Painter's tape",
+    "tier": 85,
+    "aliases": [
+     "tape",
+     "blue tape",
+     "painters tape",
+     "masking tape",
+     "painter tape",
+     "wall tape"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The approved way to hang things. Tacks, nails and putty are banned."
+   },
+   {
+    "a": "Seat cushion",
+    "tier": 100,
+    "aliases": [
+     "chair cushion",
+     "cushion",
+     "seat pad",
+     "desk chair cushion",
+     "chair pad",
+     "butt pillow"
+    ],
+    "src": [
+     0
+    ],
+    "note": "For the desk chair the room comes with."
+   },
+   {
+    "a": "Laptop lock",
+    "tier": 100,
+    "aliases": [
+     "laptop locking cable",
+     "laptop cable lock",
+     "locking cable",
+     "kensington lock",
+     "computer lock",
+     "laptop security cable"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fabric softener",
+    "tier": 100,
+    "aliases": [
+     "softener",
+     "dryer sheets",
+     "downy",
+     "laundry softener"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Summer Session supplies the detergent but makes you bring this yourself."
+   }
+  ]
+ },
+ {
+  "id": "campus-sliced-bread",
+  "category": "campus",
+  "prompt": "Name a campus building older than sliced bread.",
+  "hint": "Opened by the end of 1928, still standing, still in use.",
+  "rule": "Sliced bread first went on sale on July 7, 1928, so the whole of 1928 counts. Accept any building on the University's campus map, including houses, churches and religious centers, that a source dates to 1928 or earlier, plus the President's House and Cobb Gate. Reject demolished buildings, fraternity houses, off-campus apartments and former dorms the University has sold, and near misses such as Jones, Eckhart and Social Sciences (1929 to 1930), Burton-Judson, ISAC and International House.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sliced_bread",
+    "title": "Sliced bread, Wikipedia"
+   },
+   {
+    "url": "https://archive.org/download/NationalRegisterNominationsForChicago/HydePark-kenwoodNrNom1_text.pdf",
+    "title": "Hyde Park Kenwood Historic District, National Register nomination"
+   },
+   {
+    "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+    "title": "University of Chicago Directory Map 2024"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/",
+    "title": "Explore Locations, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://archive.org/download/universityofchic00univ/universityofchic00univ_djvu.txt",
+    "title": "The University of Chicago: An Official Guide, 1919"
+   },
+   {
+    "url": "https://mbsaa.uchicago.edu/2026/07/evolution-of-the-university-of-chicagos-medical-campus/",
+    "title": "Evolution of the Medical Campus, UChicago MBSAA"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Quadrangle_Club_(University_of_Chicago)",
+    "title": "Quadrangle Club, Wikipedia"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-00685.xml",
+    "title": "Belfield Hall, UChicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse2.xml%7C30",
+    "title": "Breckinridge Hall, UChicago Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse2.xml%7C34",
+    "title": "Calvert House, UChicago Photographic Archive"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/forefront/news/renovation-project-wins-historical-honors",
+    "title": "American School renovation, UChicago Medicine"
+   },
+   {
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000317_text",
+    "title": "Lorado Taft Midway Studios, National Register nomination"
+   },
+   {
+    "url": "https://www.preservationchicago.org/woodlawn-avenue/",
+    "title": "Woodlawn Avenue, Preservation Chicago"
+   },
+   {
+    "url": "https://chicagomaroon.com/40891/news/university-purchases-historic-south-woodlawn-ave-mansion/",
+    "title": "University purchases South Woodlawn mansion, Chicago Maroon"
+   },
+   {
+    "url": "https://registrar.uchicago.edu/staff/classroom-scheduling/buildings-directory",
+    "title": "Buildings Directory, University Registrar"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/arts_incubator/",
+    "title": "Washington Park Arts Incubator, Architecture at UChicago"
+   },
+   {
+    "url": "https://www.preservationchicago.org/win-preliminary-landmark-recommendation-approved-for-hyde-park-union-church-3/",
+    "title": "Hyde Park Union Church, Preservation Chicago"
+   },
+   {
+    "url": "https://57thstreetmeeting.org/",
+    "title": "57th Street Meeting of Friends"
+   },
+   {
+    "url": "https://emeritifaculty.uchicago.edu/emeriti-center",
+    "title": "Emeriti Center at Alumni House, UChicago"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20130408/hyde-park/david-axelrod-opens-doors-on-institute-of-politics-at-university-of-chicago/",
+    "title": "Institute of Politics opens, DNAinfo"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/cobb_gate/",
+    "title": "Cobb Gate, Architecture at UChicago"
+   },
+   {
+    "url": "https://stevanovichcenter.uchicago.edu/",
+    "title": "Stevanovich Center for Financial Mathematics"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/robie_house/",
+    "title": "Robie House, Architecture at UChicago"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Cobb Hall",
+    "tier": 10,
+    "aliases": [
+     "cobb",
+     "cobb lecture hall",
+     "silas cobb hall",
+     "cob hall",
+     "cobb cafe"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "Finished in October 1892, almost 36 years before the first packaged slice."
+   },
+   {
+    "a": "Harper Memorial Library",
+    "tier": 10,
+    "aliases": [
+     "harper",
+     "harper library",
+     "harper reading room",
+     "harper memorial",
+     "cathey learning center",
+     "harper hall"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Rockefeller Chapel",
+    "tier": 10,
+    "aliases": [
+     "rockefeller",
+     "rocky",
+     "rock chapel",
+     "rockefeller memorial chapel",
+     "rockafeller",
+     "rockefeller church",
+     "the chapel",
+     "university chapel"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "Finished in October 1928. Sliced bread went on sale that July. We are letting it in."
+   },
+   {
+    "a": "Ida Noyes Hall",
+    "tier": 30,
+    "aliases": [
+     "ida noyes",
+     "ida",
+     "noyes",
+     "the pub",
+     "ida noyce",
+     "doc films",
+     "noyes hall"
+    ],
+    "src": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "note": "Dedicated in June 1916. It came with a swimming pool."
+   },
+   {
+    "a": "Reynolds Club",
+    "tier": 30,
+    "aliases": [
+     "reynolds",
+     "reynolds clubhouse",
+     "c shop",
+     "cshop",
+     "hallowed grounds",
+     "the reynolds club"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Hutchinson Commons",
+    "tier": 30,
+    "aliases": [
+     "hutch",
+     "hutchinson",
+     "hutchinson hall",
+     "hutch commons",
+     "hutchinson dining hall",
+     "hutchison commons"
+    ],
+    "src": [
+     1,
+     2,
+     4
+    ],
+    "note": "The 1919 guide calls it a replica of Christ Church Hall at Oxford."
+   },
+   {
+    "a": "Mandel Hall",
+    "tier": 30,
+    "aliases": [
+     "mandel",
+     "leon mandel hall",
+     "mandel assembly hall",
+     "mandell hall",
+     "mandel theater"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Swift Hall",
+    "tier": 30,
+    "aliases": [
+     "swift",
+     "div school",
+     "divinity school",
+     "swift building",
+     "grounds of being"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Completed in April 1926, six months ahead of Bond Chapel next door."
+   },
+   {
+    "a": "Bond Chapel",
+    "tier": 30,
+    "aliases": [
+     "bond",
+     "joseph bond chapel",
+     "joseph bond",
+     "bonds chapel"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Kent Chemical Laboratory",
+    "tier": 30,
+    "aliases": [
+     "kent",
+     "kent hall",
+     "kent lab",
+     "kent laboratory",
+     "kent chem"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Ryerson Laboratory",
+    "tier": 30,
+    "aliases": [
+     "ryerson",
+     "ryerson hall",
+     "ryerson physical laboratory",
+     "ryerson observatory",
+     "ryerson lab",
+     "rierson"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Bartlett Hall",
+    "tier": 30,
+    "aliases": [
+     "bartlett",
+     "bartlett dining commons",
+     "bartlett gym",
+     "bartlett gymnasium",
+     "bartlett dining hall",
+     "frank dickinson bartlett gymnasium",
+     "bartlet"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Dedicated as a gym in January 1904. The dining hall came later."
+   },
+   {
+    "a": "Robie House",
+    "tier": 30,
+    "aliases": [
+     "robie",
+     "frank lloyd wright house",
+     "frederick robie house",
+     "the robie house",
+     "flw house",
+     "roby house",
+     "wright house"
+    ],
+    "src": [
+     2,
+     22
+    ]
+   },
+   {
+    "a": "Rosenwald Hall",
+    "tier": 60,
+    "aliases": [
+     "rosenwald",
+     "admissions",
+     "college admissions",
+     "admissions office",
+     "julius rosenwald hall",
+     "rosenwald building",
+     "rosenwall"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Stuart Hall",
+    "tier": 60,
+    "aliases": [
+     "stuart",
+     "stewart hall",
+     "harold leonard stuart hall",
+     "stuart building",
+     "stewart"
+    ],
+    "src": [
+     1,
+     2,
+     14
+    ],
+    "note": "Finished in 1904 as the Law School."
+   },
+   {
+    "a": "Snell Hall",
+    "tier": 60,
+    "aliases": [
+     "snell",
+     "snell hitchcock",
+     "snitchcock",
+     "snell dorm",
+     "snell house"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Completed in April 1893."
+   },
+   {
+    "a": "Hitchcock Hall",
+    "tier": 60,
+    "aliases": [
+     "hitchcock",
+     "hitch",
+     "charles hitchcock hall",
+     "hitchcock dorm",
+     "hitchcock house"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Saieh Hall",
+    "tier": 60,
+    "aliases": [
+     "saieh",
+     "saieh hall for economics",
+     "econ building",
+     "economics building",
+     "economics department",
+     "saeih",
+     "old theological seminary"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "Finished in June 1928 as a seminary. It beat sliced bread by about a month."
+   },
+   {
+    "a": "Haskell Hall",
+    "tier": 60,
+    "aliases": [
+     "haskell",
+     "anthropology building",
+     "haskell museum",
+     "haskel hall",
+     "anthro building"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Wieboldt Hall",
+    "tier": 60,
+    "aliases": [
+     "wieboldt",
+     "weiboldt",
+     "wiebolt",
+     "weibolt hall",
+     "wieboldt building"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Classics Building",
+    "tier": 60,
+    "aliases": [
+     "classics",
+     "classics hall",
+     "classics cafe",
+     "hiram kelly memorial",
+     "classic building"
+    ],
+    "src": [
+     1,
+     2,
+     14
+    ]
+   },
+   {
+    "a": "Goodspeed Hall",
+    "tier": 60,
+    "aliases": [
+     "goodspeed",
+     "good speed",
+     "fulton recital hall",
+     "music department",
+     "goodspeed building"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Walker Museum",
+    "tier": 60,
+    "aliases": [
+     "walker",
+     "walker hall",
+     "walker building",
+     "george walker museum"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Foster Hall",
+    "tier": 60,
+    "aliases": [
+     "foster",
+     "nancy foster hall",
+     "foster building",
+     "foster dorm"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Gates Hall",
+    "tier": 60,
+    "aliases": [
+     "gates",
+     "gates blake",
+     "gates building",
+     "gates blake hall"
+    ],
+    "src": [
+     1,
+     2,
+     14
+    ]
+   },
+   {
+    "a": "Mitchell Tower",
+    "tier": 60,
+    "aliases": [
+     "mitchell",
+     "bell tower",
+     "clock tower",
+     "tower group",
+     "john j mitchell tower",
+     "mitchel tower"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Cobb Gate",
+    "tier": 60,
+    "aliases": [
+     "cobbs gate",
+     "gargoyle gate",
+     "the gargoyles",
+     "cobb gates",
+     "hull gate"
+    ],
+    "src": [
+     1,
+     3,
+     20
+    ],
+    "note": "A gate, not a building. The University files it with its buildings, so it counts."
+   },
+   {
+    "a": "Quadrangle Club",
+    "tier": 60,
+    "aliases": [
+     "quad club",
+     "the quad club",
+     "quadrangle",
+     "faculty club",
+     "quads club"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "The current clubhouse opened on December 21, 1922."
+   },
+   {
+    "a": "President's House",
+    "tier": 60,
+    "aliases": [
+     "presidents house",
+     "the president's house",
+     "presidents mansion",
+     "president house",
+     "harper house",
+     "5855 s university"
+    ],
+    "src": [
+     1,
+     4
+    ],
+    "note": "Completed in May 1895 for William Rainey Harper."
+   },
+   {
+    "a": "Laboratory Schools (Blaine Hall)",
+    "tier": 60,
+    "aliases": [
+     "blaine",
+     "blaine hall",
+     "emmons blaine hall",
+     "lab school",
+     "lab schools",
+     "lab",
+     "laboratory school",
+     "laboratory schools"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "UChicago Bookstore",
+    "tier": 60,
+    "aliases": [
+     "bookstore",
+     "campus bookstore",
+     "press building",
+     "the bookstore",
+     "barnes and noble",
+     "old press building",
+     "university press building",
+     "book store"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Built in 1902 for the University Press."
+   },
+   {
+    "a": "Alumni House",
+    "tier": 60,
+    "aliases": [
+     "college advising center",
+     "advising",
+     "college advising",
+     "alumni center",
+     "advising center",
+     "5555 s woodlawn",
+     "academic advising"
+    ],
+    "src": [
+     1,
+     2,
+     18
+    ],
+    "note": "Built in 1922 as a fraternity house."
+   },
+   {
+    "a": "Billings Hospital",
+    "tier": 60,
+    "aliases": [
+     "billings",
+     "hospital",
+     "the hospital",
+     "albert merritt billings hospital",
+     "billings hall",
+     "uchicago hospital"
+    ],
+    "src": [
+     1,
+     2,
+     5
+    ],
+    "note": "Opened on October 3, 1927. The first medical building on campus."
+   },
+   {
+    "a": "Institute of Politics",
+    "tier": 60,
+    "aliases": [
+     "iop",
+     "iop house",
+     "5707 s woodlawn",
+     "5707",
+     "institute of politics house",
+     "politics institute"
+    ],
+    "src": [
+     2,
+     12,
+     19
+    ],
+    "note": "The house dates from 1909. The Institute moved in during 2013."
+   },
+   {
+    "a": "Erman Biology Center",
+    "tier": 85,
+    "aliases": [
+     "erman",
+     "erman hall",
+     "botany building",
+     "botany",
+     "erman biology"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Culver Hall",
+    "tier": 85,
+    "aliases": [
+     "culver",
+     "physiology building",
+     "culver building",
+     "hull physiological laboratory"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The 1919 guide calls it the first American lab dedicated to physiology."
+   },
+   {
+    "a": "Zoology Building",
+    "tier": 85,
+    "aliases": [
+     "zoology",
+     "zoo building",
+     "zoology hall",
+     "zoology lab",
+     "zoology laboratory"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Anatomy Building",
+    "tier": 85,
+    "aliases": [
+     "anatomy",
+     "anatomy hall",
+     "anatomy lab",
+     "hull anatomical laboratory"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Blake Hall",
+    "tier": 85,
+    "aliases": [
+     "blake",
+     "blake building",
+     "blake dorm"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Green Hall",
+    "tier": 85,
+    "aliases": [
+     "green",
+     "green building",
+     "psychology building",
+     "psych building"
+    ],
+    "src": [
+     1,
+     2,
+     14
+    ],
+    "note": "Completed in January 1899, more than five years after Kelly and Beecher."
+   },
+   {
+    "a": "Kelly Hall",
+    "tier": 85,
+    "aliases": [
+     "kelly",
+     "kelley hall",
+     "kelly building",
+     "kelley"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Beecher Hall",
+    "tier": 85,
+    "aliases": [
+     "beecher",
+     "beacher hall",
+     "beecher building",
+     "beacher"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Midway Studios",
+    "tier": 85,
+    "aliases": [
+     "midway studio",
+     "lorado taft midway studios",
+     "taft studios",
+     "lorado taft studio",
+     "art studios"
+    ],
+    "src": [
+     2,
+     11
+    ],
+    "note": "Lorado Taft's workshop from 1906. It began as a deserted brick barn."
+   },
+   {
+    "a": "Belfield Hall",
+    "tier": 85,
+    "aliases": [
+     "belfield",
+     "henry holmes belfield hall",
+     "bellfield",
+     "belfield building"
+    ],
+    "src": [
+     2,
+     4,
+     7
+    ],
+    "note": "Opened as a manual training school, forge and foundry included."
+   },
+   {
+    "a": "Abbott Memorial Hall",
+    "tier": 85,
+    "aliases": [
+     "abbott",
+     "abbott hall",
+     "abbot hall",
+     "abbot",
+     "abbott memorial"
+    ],
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Newberger Hillel Center",
+    "tier": 85,
+    "aliases": [
+     "hillel",
+     "uchicago hillel",
+     "hillel house",
+     "5715 s woodlawn",
+     "the hillel",
+     "newberger hillel"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Calvert House",
+    "tier": 85,
+    "aliases": [
+     "calvert",
+     "catholic center",
+     "catholic student center",
+     "5735 s university",
+     "robert herrick house"
+    ],
+    "src": [
+     2,
+     9
+    ],
+    "note": "It has also been a Japanese consulate and a frat lodge."
+   },
+   {
+    "a": "Old houses on Woodlawn Avenue",
+    "tier": 85,
+    "aliases": [
+     "5710",
+     "5710 s woodlawn",
+     "omsa",
+     "omsa house",
+     "lgbtq student life",
+     "paulson institute",
+     "5711 s woodlawn",
+     "5720 s woodlawn",
+     "5725 s woodlawn",
+     "5730 s woodlawn",
+     "5740 s woodlawn",
+     "5736 s woodlawn",
+     "5750 s woodlawn",
+     "human development",
+     "scalia house",
+     "scalias house",
+     "woodlawn houses",
+     "woodlawn mansions",
+     "woodlawn avenue houses"
+    ],
+    "src": [
+     1,
+     2,
+     12,
+     13
+    ],
+    "note": "The one at 5725 dates from 1900. Antonin Scalia owned it in the 1970s."
+   },
+   {
+    "a": "Center for the Study of Gender and Sexuality",
+    "tier": 85,
+    "aliases": [
+     "csgs",
+     "5733 s university",
+     "5733",
+     "gender studies",
+     "csrpc",
+     "center for gender studies",
+     "gender and sexuality",
+     "race politics and culture"
+    ],
+    "src": [
+     1,
+     2,
+     14
+    ]
+   },
+   {
+    "a": "Disciples Divinity House",
+    "tier": 85,
+    "aliases": [
+     "disciples",
+     "disciples house",
+     "ddh",
+     "divinity house",
+     "disciples divinity"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "University Church",
+    "tier": 85,
+    "aliases": [
+     "university church chicago",
+     "disciples church",
+     "university disciples church",
+     "5655 s university"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Hyde Park Union Church",
+    "tier": 85,
+    "aliases": [
+     "union church",
+     "hyde park union",
+     "hpuc",
+     "hyde park baptist church",
+     "5600 s woodlawn"
+    ],
+    "src": [
+     2,
+     16
+    ]
+   },
+   {
+    "a": "Breckinridge Hall",
+    "tier": 85,
+    "aliases": [
+     "breckinridge",
+     "breckenridge",
+     "breck",
+     "breckinridge house",
+     "eleanor club",
+     "1442 e 59th",
+     "breckenridge hall"
+    ],
+    "src": [
+     2,
+     8
+    ],
+    "note": "Finished in 1916. It was the Eleanor Club before it was a dorm."
+   },
+   {
+    "a": "Arts Incubator",
+    "tier": 85,
+    "aliases": [
+     "washington park arts incubator",
+     "incubator",
+     "arts block",
+     "the arts incubator",
+     "arts and public life"
+    ],
+    "src": [
+     2,
+     15
+    ]
+   },
+   {
+    "a": "American School Building",
+    "tier": 100,
+    "aliases": [
+     "american school",
+     "american school of correspondence",
+     "850 e 58th",
+     "correspondence school"
+    ],
+    "src": [
+     2,
+     10
+    ],
+    "note": "Headquarters of an education by mail school, built in 1906 and 1907."
+   },
+   {
+    "a": "Taft House",
+    "tier": 100,
+    "aliases": [
+     "lorado taft house",
+     "935 e 60th",
+     "taft",
+     "tafts house"
+    ],
+    "src": [
+     2,
+     11,
+     14
+    ]
+   },
+   {
+    "a": "Institute on the Formation of Knowledge",
+    "tier": 100,
+    "aliases": [
+     "ifk",
+     "5737 s university",
+     "5737",
+     "formation of knowledge",
+     "stevanovich institute",
+     "sifk",
+     "george vincent house"
+    ],
+    "src": [
+     1,
+     2,
+     14
+    ]
+   },
+   {
+    "a": "Math-Stat Building",
+    "tier": 100,
+    "aliases": [
+     "math stat",
+     "mathstat",
+     "stevanovich center",
+     "5727 s university",
+     "5727",
+     "financial mathematics",
+     "william gardner hale house"
+    ],
+    "src": [
+     1,
+     14,
+     21
+    ],
+    "note": "An 1897 house. It moved here from 5757 S. University in 1927."
+   },
+   {
+    "a": "Quaker House",
+    "tier": 100,
+    "aliases": [
+     "quakers",
+     "quaker meeting house",
+     "society of friends",
+     "friends meeting",
+     "5615 s woodlawn",
+     "57th street meeting"
+    ],
+    "src": [
+     1,
+     2,
+     17
+    ]
+   },
+   {
+    "a": "Lillie House (5801 S. Kenwood)",
+    "tier": 100,
+    "aliases": [
+     "lillie house",
+     "frank lillie house",
+     "5801 s kenwood",
+     "5801",
+     "lilly house",
+     "frank r lillie house"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "campus-ida-noyes",
+  "category": "campus",
+  "prompt": "Name a spot in Ida Noyes Hall.",
+  "hint": "Room, office, hangout or landmark. Past ones count.",
+  "rule": "Accept any room, office, resident organization, hangout or fixed landmark in Ida Noyes Hall at 1212 E. 59th St., now or at any time since 1916, including its courtyard and basic parts of the building (lobby, basement, stairs, hallways, bathrooms). Spaces for old student clubs and any office shared by student groups count as Student group offices. Reject loose objects such as chairs, events that only visit, and things in other buildings such as WHPK, Hallowed Grounds or Mandel Hall.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://studentcenters.uchicago.edu/facilities-spaces/",
+    "title": "Facilities and Capacities, Student Centers"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/building-neighbors/",
+    "title": "Building Partners, Student Centers"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/about-us",
+    "title": "About Us and building histories, Student Centers"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/building-manager-shift-report",
+    "title": "Building Manager Shift Report, Student Centers"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/career-advancement-request-form",
+    "title": "Career Advancement Space Request, Student Centers"
+   },
+   {
+    "url": "https://chicagomaroon.com/l5ky",
+    "title": "History of Ida Noyes Hall, Chicago Maroon"
+   },
+   {
+    "url": "https://archive.org/stream/universityofchic01univ/universityofchic01univ_djvu.txt",
+    "title": "The University of Chicago: An Official Guide, Internet Archive"
+   },
+   {
+    "url": "https://csl.uchicago.edu/about/students-staff-and-program-profiles/ida-noyes-hall-foyer-named-for-marion-talbot",
+    "title": "Ida Noyes Hall Foyer Named for Marion Talbot, Campus and Student Life"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=26177",
+    "title": "Mount Olympus in a Basement, Chicago Maroon"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/?p=901",
+    "title": "Contact Us, Student Centers"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=2310",
+    "title": "Portrait of Ida Noyes story, Chicago Maroon, 2005"
+   },
+   {
+    "url": "https://magazine.uchicago.edu/0404/alumni/arch.shtml",
+    "title": "Dry run, University of Chicago Magazine, April 2004"
+   },
+   {
+    "url": "https://csl.uchicago.edu/about/staff-profiles/lupe-nieves",
+    "title": "Lupe Nieves profile, Campus and Student Life"
+   },
+   {
+    "url": "https://docfilms.org/volunteer",
+    "title": "Volunteer, Doc Films"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/remembering-marion-talbot-trailblazing-dean-women-uchicago",
+    "title": "Remembering Marion Talbot, UChicago News"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/pub/",
+    "title": "The Pub, Student Centers"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/ida_noyes_hall",
+    "title": "Ida Noyes Hall, Architecture at the University of Chicago"
+   }
+  ],
+  "answers": [
+   {
+    "a": "The Pub",
+    "tier": 10,
+    "aliases": [
+     "pub",
+     "bar",
+     "the bar",
+     "uchicago pub",
+     "campus pub",
+     "campus bar",
+     "pub trivia",
+     "trivia night"
+    ],
+    "src": [
+     1,
+     5,
+     15
+    ],
+    "note": "Opened in November 1974, with yearlong memberships for $2."
+   },
+   {
+    "a": "Doc Films",
+    "tier": 10,
+    "aliases": [
+     "doc",
+     "docs",
+     "documentary films",
+     "doc film",
+     "film society",
+     "box office",
+     "ticket desk",
+     "concession stand",
+     "concessions"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Career Advancement",
+    "tier": 10,
+    "aliases": [
+     "career center",
+     "career adv",
+     "interview rooms",
+     "interview room",
+     "career office",
+     "careers office",
+     "career advising",
+     "career services",
+     "career advancment",
+     "careers",
+     "trott",
+     "trott business program",
+     "caps"
+    ],
+    "src": [
+     1,
+     3
+    ],
+    "note": "Takes up space on both the second and third floors."
+   },
+   {
+    "a": "Max Palevsky Cinema",
+    "tier": 30,
+    "aliases": [
+     "max p cinema",
+     "palevsky",
+     "palevsky cinema",
+     "movie theater",
+     "movie theatre",
+     "cinema",
+     "max palevsky",
+     "movies",
+     "max palevsky theater",
+     "film theater"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "Seats 475. It used to be the women's gym."
+   },
+   {
+    "a": "Cloister Club",
+    "tier": 30,
+    "aliases": [
+     "cloister",
+     "the cloister",
+     "cloisters",
+     "cloister room",
+     "cloyster club",
+     "closter club",
+     "banquet hall",
+     "event hall",
+     "event space"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "The biggest event room in the building. It was once the dining hall."
+   },
+   {
+    "a": "The Chicago Maroon office",
+    "tier": 30,
+    "aliases": [
+     "maroon",
+     "chicago maroon",
+     "the maroon",
+     "maroon office",
+     "newspaper",
+     "newspaper office",
+     "student newspaper",
+     "maroon newsroom",
+     "newsroom"
+    ],
+    "src": [
+     1,
+     5
+    ],
+    "note": "Moved into the building in 1955."
+   },
+   {
+    "a": "Bathrooms",
+    "tier": 30,
+    "aliases": [
+     "bathroom",
+     "restroom",
+     "restrooms",
+     "toilet",
+     "toilets",
+     "washroom",
+     "womens bathroom",
+     "mens bathroom"
+    ],
+    "src": [
+     3
+    ],
+    "note": "Building managers must knock on every bathroom door before locking up."
+   },
+   {
+    "a": "Swimming pool",
+    "tier": 30,
+    "aliases": [
+     "pool",
+     "the pool",
+     "old pool",
+     "abandoned pool",
+     "natatorium",
+     "ida noyes pool",
+     "swiming pool",
+     "secret pool"
+    ],
+    "src": [
+     2,
+     6,
+     11
+    ],
+    "note": "Drained when Ratner opened. Four lanes, 20 yards."
+   },
+   {
+    "a": "Gymnasium",
+    "tier": 60,
+    "aliases": [
+     "gym",
+     "the gym",
+     "old gym",
+     "womens gym",
+     "womens gymnasium",
+     "gymnasum",
+     "basketball court",
+     "spectators gallery",
+     "gym balcony"
+    ],
+    "src": [
+     2,
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Library",
+    "tier": 60,
+    "aliases": [
+     "the library",
+     "ida noyes library",
+     "library room",
+     "ida library",
+     "inh library"
+    ],
+    "src": [
+     0,
+     10
+    ],
+    "note": "The books on the shelves are stocked by Event Services."
+   },
+   {
+    "a": "Library Lounge",
+    "tier": 60,
+    "aliases": [
+     "lounge",
+     "the lounge",
+     "common room",
+     "library louge",
+     "first floor lounge"
+    ],
+    "src": [
+     0
+    ],
+    "note": "You cannot rent it without the Library next door."
+   },
+   {
+    "a": "East Lounge",
+    "tier": 60,
+    "aliases": [
+     "east",
+     "e lounge",
+     "the east lounge",
+     "east louge"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "West Lounge",
+    "tier": 60,
+    "aliases": [
+     "west",
+     "w lounge",
+     "the west lounge",
+     "west louge"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Third Floor Theater",
+    "tier": 60,
+    "aliases": [
+     "theater",
+     "theatre",
+     "3rd floor theater",
+     "third floor theatre",
+     "3rd floor theatre",
+     "ida noyes theater",
+     "stage",
+     "the stage",
+     "upstairs theater"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Dance Room",
+    "tier": 60,
+    "aliases": [
+     "dance studio",
+     "dance practice room",
+     "dance",
+     "rehearsal room",
+     "dance space",
+     "practice room"
+    ],
+    "src": [
+     1,
+     8
+    ],
+    "note": "The Maroon's directions to Spiritual Life: past the dance studio and the Pub."
+   },
+   {
+    "a": "Spiritual Life",
+    "tier": 60,
+    "aliases": [
+     "spiritual life office",
+     "spiritual office",
+     "religious life",
+     "religious life office",
+     "office of spiritual life",
+     "spirit office",
+     "slo",
+     "suite 034"
+    ],
+    "src": [
+     1,
+     8
+    ]
+   },
+   {
+    "a": "Prayer room",
+    "tier": 60,
+    "aliases": [
+     "prayer rooms",
+     "prayer space",
+     "prayer spaces",
+     "muslim prayer room",
+     "musalla",
+     "interfaith room",
+     "prayer",
+     "chapel"
+    ],
+    "src": [
+     1,
+     8
+    ]
+   },
+   {
+    "a": "Lobby",
+    "tier": 60,
+    "aliases": [
+     "foyer",
+     "talbot foyer",
+     "marion talbot foyer",
+     "entrance",
+     "entryway",
+     "main hall",
+     "front hall",
+     "first floor lobby",
+     "marion talbot lobby"
+    ],
+    "src": [
+     4,
+     7
+    ],
+    "note": "Named in 2016 for Marion Talbot, who helped design the building."
+   },
+   {
+    "a": "Stairs",
+    "tier": 60,
+    "aliases": [
+     "staircase",
+     "stairwell",
+     "stairway",
+     "main staircase",
+     "grand staircase",
+     "steps",
+     "staircases",
+     "iron staircase"
+    ],
+    "src": [
+     3,
+     16
+    ]
+   },
+   {
+    "a": "Basement",
+    "tier": 60,
+    "aliases": [
+     "lower level",
+     "the basement",
+     "downstairs",
+     "basment",
+     "ground floor",
+     "ida noyes basement"
+    ],
+    "src": [
+     1,
+     8
+    ]
+   },
+   {
+    "a": "Hallways",
+    "tier": 60,
+    "aliases": [
+     "hallway",
+     "hall",
+     "halls",
+     "corridor",
+     "corridors",
+     "the hallway"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Meditation room",
+    "tier": 85,
+    "aliases": [
+     "meditation",
+     "meditation space",
+     "quiet room",
+     "meditation spaces",
+     "mediation room",
+     "reflection room"
+    ],
+    "src": [
+     1,
+     8
+    ]
+   },
+   {
+    "a": "Courtyard",
+    "tier": 85,
+    "aliases": [
+     "cloister garden",
+     "garden",
+     "the courtyard",
+     "court yard",
+     "ida noyes courtyard",
+     "patio",
+     "cloister courtyard"
+    ],
+    "src": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Masque of Youth mural",
+    "tier": 85,
+    "aliases": [
+     "mural",
+     "the mural",
+     "murals",
+     "masque of youth",
+     "spirit of youth",
+     "botke mural",
+     "jessie arms botke mural",
+     "painting on the wall"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Painted in 1918. It shows an outdoor ceremony held in 1916."
+   },
+   {
+    "a": "Portrait of Ida Noyes",
+    "tier": 85,
+    "aliases": [
+     "portrait",
+     "painting",
+     "ida noyes portrait",
+     "painting of ida noyes",
+     "ida portrait",
+     "picture of ida noyes",
+     "ida noyes painting"
+    ],
+    "src": [
+     5,
+     10
+    ]
+   },
+   {
+    "a": "Student Centers office",
+    "tier": 85,
+    "aliases": [
+     "student centers",
+     "main office",
+     "building manager",
+     "building office",
+     "front desk",
+     "event services",
+     "student center office",
+     "suite 106",
+     "office of event services",
+     "info desk",
+     "reception"
+    ],
+    "src": [
+     6,
+     9
+    ]
+   },
+   {
+    "a": "Meeting Room 117",
+    "tier": 85,
+    "aliases": [
+     "meeting room",
+     "meeting rooms",
+     "room 117",
+     "117",
+     "conference room",
+     "conference rooms",
+     "club room",
+     "club rooms",
+     "club meeting room"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Holds ten people. The Cloister Club holds 259."
+   },
+   {
+    "a": "Student group offices",
+    "tier": 85,
+    "aliases": [
+     "offices",
+     "office",
+     "rso offices",
+     "rso office",
+     "student org offices",
+     "club offices",
+     "student organization offices",
+     "student offices",
+     "club office",
+     "rso room"
+    ],
+    "src": [
+     6,
+     12
+    ]
+   },
+   {
+    "a": "Booth study space",
+    "tier": 85,
+    "aliases": [
+     "study space",
+     "study room",
+     "study rooms",
+     "study area",
+     "study hall",
+     "booth study room",
+     "booth",
+     "business school study space",
+     "booth study hall",
+     "study lounge"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Built in 2008 where the swimming pool used to be."
+   },
+   {
+    "a": "Locker rooms",
+    "tier": 85,
+    "aliases": [
+     "locker room",
+     "lockers",
+     "womens locker room",
+     "showers",
+     "shower",
+     "changing room",
+     "dressing rooms",
+     "dressing room",
+     "shower room"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "The Pub was carved out of part of the women's locker room."
+   },
+   {
+    "a": "Cafeteria",
+    "tier": 85,
+    "aliases": [
+     "dining hall",
+     "refectory",
+     "dining room",
+     "the refectory",
+     "cafe",
+     "cafateria",
+     "dining rooms",
+     "ida noyes dining hall",
+     "food hall"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "The refectory was unpopular enough to earn its own memo in 1931."
+   },
+   {
+    "a": "Fireplace",
+    "tier": 85,
+    "aliases": [
+     "fire place",
+     "library fireplace",
+     "fireplaces",
+     "mantel",
+     "mantle",
+     "hearth"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Projection booth",
+    "tier": 85,
+    "aliases": [
+     "projector room",
+     "projection room",
+     "projector booth",
+     "projectionist booth",
+     "projector",
+     "doc booth"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Ballroom",
+    "tier": 85,
+    "aliases": [
+     "ball room",
+     "dance hall",
+     "the ballroom",
+     "balroom"
+    ],
+    "src": [
+     2,
+     14
+    ]
+   },
+   {
+    "a": "Bowling alley",
+    "tier": 100,
+    "aliases": [
+     "bowling",
+     "bowling alleys",
+     "bowling lanes",
+     "bowling lane",
+     "bowling ally"
+    ],
+    "src": [
+     6
+    ],
+    "note": "The west end of the basement once had two."
+   },
+   {
+    "a": "Kitchen",
+    "tier": 100,
+    "aliases": [
+     "kitchens",
+     "the kitchen",
+     "pub kitchen",
+     "catering kitchen",
+     "catering prep space",
+     "prep kitchen"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Trophy room",
+    "tier": 100,
+    "aliases": [
+     "trophies",
+     "trophy case",
+     "trophy",
+     "trophy hall"
+    ],
+    "src": [
+     6,
+     14
+    ]
+   },
+   {
+    "a": "Game room",
+    "tier": 100,
+    "aliases": [
+     "games room",
+     "gameroom",
+     "rec room",
+     "recreation room"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Sun parlor",
+    "tier": 100,
+    "aliases": [
+     "sunroom",
+     "sun room",
+     "solarium",
+     "sun parlour",
+     "sun porch"
+    ],
+    "src": [
+     6,
+     16
+    ]
+   },
+   {
+    "a": "Roof garden",
+    "tier": 100,
+    "aliases": [
+     "roof",
+     "rooftop",
+     "roof deck",
+     "rooftop garden",
+     "roof terrace",
+     "terrace"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Off the third floor sun parlor, looking over the Midway."
+   },
+   {
+    "a": "ORCSA",
+    "tier": 100,
+    "aliases": [
+     "orsca",
+     "office of the reynolds club and student activities",
+     "student activities office",
+     "student activities",
+     "orcsa office"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Center for Identity and Inclusion",
+    "tier": 100,
+    "aliases": [
+     "ci i",
+     "cii",
+     "center for identity inclusion",
+     "identity and inclusion",
+     "ci and i",
+     "cii office"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Tower Office",
+    "tier": 100,
+    "aliases": [
+     "tower",
+     "the tower",
+     "tower room",
+     "tower staircase"
+    ],
+    "src": [
+     3
+    ],
+    "note": "Its staircase gets checked for people and trash every night."
+   },
+   {
+    "a": "Tea alcove",
+    "tier": 100,
+    "aliases": [
+     "tea room",
+     "tea nook",
+     "kitchenette",
+     "tearoom",
+     "tea kitchen"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Checkroom",
+    "tier": 100,
+    "aliases": [
+     "coat check",
+     "coatroom",
+     "coat room",
+     "cloakroom",
+     "check room",
+     "cloak room"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Parlors",
+    "tier": 100,
+    "aliases": [
+     "parlor",
+     "parlour",
+     "parlours",
+     "parlor b",
+     "parlor d",
+     "sitting room",
+     "alumnae parlor",
+     "ywcl room"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Parlor D belonged to the Young Women's Christian League."
+   },
+   {
+    "a": "Physical Culture offices",
+    "tier": 100,
+    "aliases": [
+     "department of physical culture",
+     "physical education office",
+     "pe office",
+     "physical education",
+     "athletics office",
+     "gym office",
+     "gym teachers office",
+     "pe department"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Examining physician's rooms",
+    "tier": 100,
+    "aliases": [
+     "doctors office",
+     "doctor",
+     "physician",
+     "examining physician",
+     "exam room",
+     "medical office",
+     "examination room"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Corrective gymnastics room",
+    "tier": 100,
+    "aliases": [
+     "corrective gymnastics",
+     "corrective gym",
+     "gymnastics room",
+     "gymnastics",
+     "corrective gymnasium"
+    ],
+    "src": [
+     6
+    ],
+    "note": "The large west room upstairs, next to the director's office."
+   }
+  ]
+ },
+ {
+  "id": "campus-arts-pass",
+  "category": "campus",
+  "prompt": "Name somewhere ArtsPass gets you in free or cheap.",
+  "hint": "Official partners for your UCID. Museums, shows, film.",
+  "rule": "Accept any organization in the ArtsPass partner directory on the UChicago Arts & Humanities site as of December 31, 2026 (71 partners), including partners that are free to everyone. A venue that a partner's page names as its own stage or site counts as that partner. Reject places with no directory entry (Shedd, Adler, Doc Films) and other UCID perks such as the gym, shuttles or transit.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://artshumanities.uchicago.edu/uchicago-arts/artspass/partner-organizations",
+    "title": "ArtsPass Partner Organizations, page 1, UChicago Arts & Humanities"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/uchicago-arts/artspass/partner-organizations?page=1",
+    "title": "ArtsPass Partner Organizations, page 2, UChicago Arts & Humanities"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/uchicago-arts/artspass/partner-organizations?page=2",
+    "title": "ArtsPass Partner Organizations, page 3, UChicago Arts & Humanities"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/uchicago-arts/artspass/partner-organizations?page=3",
+    "title": "ArtsPass Partner Organizations, page 4, UChicago Arts & Humanities"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/uchicago-arts/artspass/partner-organizations?page=4",
+    "title": "ArtsPass Partner Organizations, page 5, UChicago Arts & Humanities"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/art-institute-chicago",
+    "title": "The Art Institute of Chicago, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/field-museum",
+    "title": "Field Museum, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/griffin-museum-science-and-industry",
+    "title": "Griffin Museum of Science and Industry, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/museum-contemporary-art-chicago",
+    "title": "Museum of Contemporary Art Chicago, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/joffrey-ballet",
+    "title": "Joffrey Ballet, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/lyric-opera-chicago-0",
+    "title": "Lyric Opera of Chicago, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/second-city",
+    "title": "The Second City, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/court-theatre-0",
+    "title": "Court Theatre, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/dusable-black-history-museum-and-education-center",
+    "title": "The DuSable Black History Museum and Education Center, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/frank-lloyd-wrights-robie-house",
+    "title": "Frank Lloyd Wright's Robie House, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/steppenwolf-theatre-company",
+    "title": "Steppenwolf Theatre Company, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/broadway-chicago",
+    "title": "Broadway in Chicago, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/institute-study-ancient-cultures",
+    "title": "Institute for the Study of Ancient Cultures, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/chicago-history-museum",
+    "title": "The Chicago History Museum, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/chicago-shakespeare-theater",
+    "title": "Chicago Shakespeare Theater, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/music-box-theatre",
+    "title": "Music Box Theatre, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/gene-siskel-film-center",
+    "title": "Gene Siskel Film Center, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/university-chicago-presents",
+    "title": "University of Chicago Presents, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/hyde-park-arts-center-0",
+    "title": "Hyde Park Arts Center, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/io-theater",
+    "title": "The iO Theater, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/revival",
+    "title": "The Revival, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/hubbard-street-dance-chicago",
+    "title": "Hubbard Street Dance Chicago, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/lookingglass-theatre-company",
+    "title": "Lookingglass Theatre Company, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/chicago-international-film-festival",
+    "title": "Chicago International Film Festival, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/chicago-department-cultural-affairs-and-special-events",
+    "title": "Chicago Department of Cultural Affairs and Special Events, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/poetry-foundation-0",
+    "title": "Poetry Foundation, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/mary-and-leigh-block-museum-art",
+    "title": "Mary and Leigh Block Museum of Art, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/hyde-park-school-dance-0",
+    "title": "Hyde Park School of Dance, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/definition-theatre",
+    "title": "Definition Theatre, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/music-baroque",
+    "title": "Music of the Baroque, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/chicago-detours",
+    "title": "Chicago Detours, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/league-chicago-theaters",
+    "title": "League of Chicago Theaters, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/trap-door-theatre",
+    "title": "Trap Door Theatre, ArtsPass partner page"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/partner/first-floor-theater",
+    "title": "First Floor Theater, ArtsPass partner page"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Art Institute of Chicago",
+    "tier": 10,
+    "aliases": [
+     "art institute",
+     "the art institute",
+     "aic",
+     "artic",
+     "art museum",
+     "chicago art institute",
+     "art insitute"
+    ],
+    "src": [
+     3,
+     5
+    ],
+    "note": "Free for UChicago students. Show your UCID at the ticket counter."
+   },
+   {
+    "a": "Field Museum",
+    "tier": 10,
+    "aliases": [
+     "field",
+     "the field",
+     "field museum of natural history",
+     "natural history museum",
+     "dinosaur museum",
+     "feild museum"
+    ],
+    "src": [
+     1,
+     6
+    ],
+    "note": "Basic admission is free for you and one guest."
+   },
+   {
+    "a": "Griffin Museum of Science and Industry",
+    "tier": 10,
+    "aliases": [
+     "msi",
+     "museum of science and industry",
+     "science and industry",
+     "science and industry museum",
+     "griffin msi",
+     "griffin museum",
+     "science museum",
+     "museum of science"
+    ],
+    "src": [
+     1,
+     7
+    ],
+    "note": "One free general admission ticket per visit. You have to ask at the counter, not online."
+   },
+   {
+    "a": "Museum of Contemporary Art",
+    "tier": 30,
+    "aliases": [
+     "mca",
+     "mca chicago",
+     "contemporary art museum",
+     "contemporary art",
+     "museum of contemporary art chicago",
+     "modern art museum"
+    ],
+    "src": [
+     2,
+     8
+    ],
+    "note": "Free with a UCID, and the building has its own 300 seat theater."
+   },
+   {
+    "a": "Joffrey Ballet",
+    "tier": 30,
+    "aliases": [
+     "joffrey",
+     "the joffrey",
+     "ballet",
+     "the ballet",
+     "chicago ballet",
+     "joffery ballet",
+     "joffery",
+     "jeffrey ballet"
+    ],
+    "src": [
+     2,
+     9
+    ],
+    "note": "$20 with code JRUSH, starting two hours before the show."
+   },
+   {
+    "a": "Chicago Symphony Orchestra",
+    "tier": 30,
+    "aliases": [
+     "cso",
+     "symphony",
+     "the symphony",
+     "chicago symphony",
+     "symphony center",
+     "symphony orchestra",
+     "orchestra hall",
+     "the orchestra"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lyric Opera of Chicago",
+    "tier": 30,
+    "aliases": [
+     "lyric opera",
+     "lyric",
+     "the lyric",
+     "chicago lyric opera",
+     "lyric opera house",
+     "civic opera house",
+     "chicago lyric"
+    ],
+    "src": [
+     2,
+     10
+    ],
+    "note": "Sign up for the student program and tickets are $25. Some nights add a reception with giveaways."
+   },
+   {
+    "a": "The Second City",
+    "tier": 30,
+    "aliases": [
+     "second city",
+     "2nd city",
+     "second city theater",
+     "second city improv",
+     "second city comedy",
+     "second city chicago"
+    ],
+    "src": [
+     4,
+     11
+    ],
+    "note": "15% off shows and Level 1 classes. The company traces its beginnings to the UChicago campus."
+   },
+   {
+    "a": "Court Theatre",
+    "tier": 30,
+    "aliases": [
+     "court",
+     "court theater",
+     "the court",
+     "the court theatre",
+     "uchicago court theatre"
+    ],
+    "src": [
+     1,
+     12
+    ],
+    "note": "UChicago students get in free starting an hour before evening shows, if seats are left."
+   },
+   {
+    "a": "Smart Museum of Art",
+    "tier": 30,
+    "aliases": [
+     "smart",
+     "smart museum",
+     "the smart",
+     "david and alfred smart museum of art",
+     "smart art museum"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "DuSable Black History Museum",
+    "tier": 30,
+    "aliases": [
+     "dusable",
+     "dusable museum",
+     "dusable museum of african american history",
+     "dusable black history museum and education center",
+     "black history museum",
+     "african american history museum",
+     "du sable",
+     "dusabel"
+    ],
+    "src": [
+     3,
+     13
+    ],
+    "note": "Free with a UCID. The collection has more than 15,000 pieces."
+   },
+   {
+    "a": "Robie House",
+    "tier": 30,
+    "aliases": [
+     "frank lloyd wrights robie house",
+     "frank lloyd wright house",
+     "frank lloyd wright",
+     "robie",
+     "frederick c robie house",
+     "flw house",
+     "roby house"
+    ],
+    "src": [
+     1,
+     14
+    ],
+    "note": "Free tours on the first Monday of the month. Any other day it is $5 off."
+   },
+   {
+    "a": "Logan Center for the Arts",
+    "tier": 30,
+    "aliases": [
+     "logan",
+     "logan center",
+     "the logan",
+     "reva and david logan center for the arts",
+     "logan arts center",
+     "logan center for arts"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Goodman Theatre",
+    "tier": 60,
+    "aliases": [
+     "goodman",
+     "the goodman",
+     "goodman theater",
+     "goodmans theatre"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Steppenwolf Theatre Company",
+    "tier": 60,
+    "aliases": [
+     "steppenwolf",
+     "steppenwolf theatre",
+     "steppenwolf theater",
+     "steppen wolf",
+     "stepenwolf",
+     "steppenwolfe"
+    ],
+    "src": [
+     3,
+     15
+    ],
+    "note": "$15 student tickets to every production, two per order."
+   },
+   {
+    "a": "Broadway in Chicago",
+    "tier": 60,
+    "aliases": [
+     "broadway",
+     "broadway chicago",
+     "cadillac palace",
+     "cadillac palace theatre",
+     "cibc theatre",
+     "nederlander theatre",
+     "james m nederlander theatre",
+     "broadway playhouse",
+     "broadway shows",
+     "nederlander",
+     "nederlander theater",
+     "cadillac palace theater",
+     "palace theater",
+     "cibc",
+     "broadway musicals"
+    ],
+    "src": [
+     0,
+     16
+    ],
+    "note": "One partner, five theaters. The deals are day of show rush tickets and lotteries."
+   },
+   {
+    "a": "Institute for the Study of Ancient Cultures",
+    "tier": 60,
+    "aliases": [
+     "isac",
+     "isac museum",
+     "oriental institute",
+     "oi",
+     "the oi",
+     "ancient cultures museum",
+     "institute for study of ancient cultures",
+     "oriental institute museum"
+    ],
+    "src": [
+     1,
+     17
+    ],
+    "note": "Your UCID gets you a free membership."
+   },
+   {
+    "a": "Chicago History Museum",
+    "tier": 60,
+    "aliases": [
+     "history museum",
+     "chicago historical society",
+     "chicago history",
+     "chm",
+     "museum of chicago history"
+    ],
+    "src": [
+     3,
+     18
+    ],
+    "note": "Cheap is relative. Student admission is $17."
+   },
+   {
+    "a": "Chicago Shakespeare Theater",
+    "tier": 60,
+    "aliases": [
+     "chicago shakespeare",
+     "shakespeare theater",
+     "shakespeare theatre",
+     "shakespeare",
+     "chicago shakes",
+     "chicago shakespeare theatre",
+     "shakespear theater"
+    ],
+    "src": [
+     0,
+     19
+    ],
+    "note": "$30 tickets for anyone under 30. Your plus one can be older."
+   },
+   {
+    "a": "Music Box Theatre",
+    "tier": 60,
+    "aliases": [
+     "music box",
+     "the music box",
+     "music box theater",
+     "musicbox",
+     "musicbox theatre"
+    ],
+    "src": [
+     2,
+     20
+    ],
+    "note": "Open since 1929, with fake stars and moving clouds on the ceiling."
+   },
+   {
+    "a": "Gene Siskel Film Center",
+    "tier": 60,
+    "aliases": [
+     "siskel",
+     "gene siskel",
+     "siskel film center",
+     "siskel center",
+     "film center",
+     "gene siskel center",
+     "gene siskel theater"
+    ],
+    "src": [
+     1,
+     21
+    ],
+    "note": "$9 student tickets, bought in person at the box office."
+   },
+   {
+    "a": "Harris Theater",
+    "tier": 60,
+    "aliases": [
+     "harris",
+     "harris theatre",
+     "harris theater for music and dance",
+     "harris theater for music and dance at millennium park",
+     "harris theater millennium park"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "National Museum of Mexican Art",
+    "tier": 60,
+    "aliases": [
+     "mexican art museum",
+     "mexican museum",
+     "museum of mexican art",
+     "mexican art",
+     "nmma",
+     "pilsen museum",
+     "mexican american museum"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Chicago Architecture Center",
+    "tier": 60,
+    "aliases": [
+     "architecture center",
+     "architecture museum",
+     "cac",
+     "chicago architecture foundation",
+     "architecture foundation",
+     "architecture walking tour"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "UChicago Presents",
+    "tier": 60,
+    "aliases": [
+     "university of chicago presents",
+     "uchicago presents concert",
+     "chicago presents",
+     "mandel hall",
+     "mandel",
+     "rockefeller chapel",
+     "rockefeller memorial chapel",
+     "rockefeller"
+    ],
+    "src": [
+     4,
+     22
+    ],
+    "note": "$14 student tickets, in rooms like Mandel Hall and Rockefeller Chapel."
+   },
+   {
+    "a": "The Renaissance Society",
+    "tier": 60,
+    "aliases": [
+     "renaissance society",
+     "the ren",
+     "ren",
+     "renaissance society gallery",
+     "ren society",
+     "renaissance"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Hyde Park Art Center",
+    "tier": 60,
+    "aliases": [
+     "hyde park arts center",
+     "hpac",
+     "hyde park art",
+     "hyde park center for the arts",
+     "hyde park art classes"
+    ],
+    "src": [
+     1,
+     23
+    ],
+    "note": "All the art classes are pay what you can."
+   },
+   {
+    "a": "iO Theater",
+    "tier": 60,
+    "aliases": [
+     "io",
+     "io theatre",
+     "io improv",
+     "improv olympic",
+     "improvolympic",
+     "io chicago",
+     "io comedy"
+    ],
+    "src": [
+     3,
+     24
+    ],
+    "note": "Code ARTSPASS makes some shows $5. Tina Fey and Seth Meyers came through here."
+   },
+   {
+    "a": "Auditorium Theatre",
+    "tier": 60,
+    "aliases": [
+     "auditorium",
+     "the auditorium",
+     "auditorium theater",
+     "auditorium theatre of roosevelt university",
+     "roosevelt auditorium",
+     "the auditorium theatre"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "The Revival",
+    "tier": 60,
+    "aliases": [
+     "revival",
+     "the revival theater",
+     "revival theatre",
+     "revival improv",
+     "the revival improv",
+     "revival comedy"
+    ],
+    "src": [
+     3,
+     25
+    ],
+    "note": "Honors the Compass Players, who opened at 55th and University in 1955. Now in the South Loop."
+   },
+   {
+    "a": "Hubbard Street Dance Chicago",
+    "tier": 60,
+    "aliases": [
+     "hubbard street",
+     "hubbard street dance",
+     "hubbard",
+     "hubbard dance",
+     "hubbard st dance"
+    ],
+    "src": [
+     1,
+     26
+    ],
+    "note": "$25 rush tickets at the Harris Theater box office, an hour before the show."
+   },
+   {
+    "a": "Arts + Public Life",
+    "tier": 60,
+    "aliases": [
+     "arts and public life",
+     "apl",
+     "arts public life",
+     "arts incubator",
+     "arts block",
+     "green line performing arts center",
+     "l1 retail store",
+     "arts lawn",
+     "washington park arts incubator"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "American Writers Museum",
+    "tier": 85,
+    "aliases": [
+     "writers museum",
+     "american writers",
+     "awm",
+     "writer museum",
+     "american writer museum",
+     "literature museum"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Museum of Contemporary Photography",
+    "tier": 85,
+    "aliases": [
+     "mocp",
+     "photography museum",
+     "contemporary photography",
+     "museum of photography",
+     "photo museum",
+     "columbia college museum"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Lookingglass Theatre Company",
+    "tier": 85,
+    "aliases": [
+     "lookingglass",
+     "looking glass",
+     "lookingglass theatre",
+     "looking glass theater",
+     "lookinglass",
+     "looking glass theatre company"
+    ],
+    "src": [
+     2,
+     27
+    ],
+    "note": "Its theater is a former boiler room in the Pumping Station on Michigan Avenue."
+   },
+   {
+    "a": "International Museum of Surgical Science",
+    "tier": 85,
+    "aliases": [
+     "surgical science museum",
+     "surgery museum",
+     "surgical museum",
+     "museum of surgical science",
+     "surgical science",
+     "imss",
+     "museum of surgery",
+     "medical museum"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Jane Addams Hull-House Museum",
+    "tier": 60,
+    "aliases": [
+     "hull house",
+     "jane addams",
+     "jane addams hull house",
+     "hull house museum",
+     "jane addams house",
+     "jane adams",
+     "jane adams hull house"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Driehaus Museum",
+    "tier": 85,
+    "aliases": [
+     "driehaus",
+     "richard h driehaus museum",
+     "nickerson mansion",
+     "dreihaus",
+     "dreihaus museum",
+     "drihaus"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chicago International Film Festival",
+    "tier": 85,
+    "aliases": [
+     "film festival",
+     "chicago film festival",
+     "international film festival",
+     "ciff",
+     "film fest",
+     "chicago film fest"
+    ],
+    "src": [
+     0,
+     28
+    ],
+    "note": "$10 student tickets for screenings at the Logan Center."
+   },
+   {
+    "a": "Chicago Humanities Festival",
+    "tier": 85,
+    "aliases": [
+     "humanities festival",
+     "chicago humanities",
+     "chf",
+     "chicago humanities fest"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "City of Chicago Cultural Affairs (DCASE)",
+    "tier": 85,
+    "aliases": [
+     "dcase",
+     "chicago department of cultural affairs and special events",
+     "department of cultural affairs and special events",
+     "department of cultural affairs",
+     "cultural affairs",
+     "chicago cultural center",
+     "cultural center",
+     "millennium park",
+     "milennium park"
+    ],
+    "src": [
+     0,
+     29
+    ],
+    "note": "A partner whose events are free for the whole city anyway."
+   },
+   {
+    "a": "Poetry Foundation",
+    "tier": 85,
+    "aliases": [
+     "poetry",
+     "the poetry foundation",
+     "poetry magazine",
+     "poetry library",
+     "poetry center"
+    ],
+    "src": [
+     3,
+     30
+    ],
+    "note": "Events are free for everyone. Students get half off Poetry magazine."
+   },
+   {
+    "a": "Writers Theatre",
+    "tier": 85,
+    "aliases": [
+     "writers theater",
+     "writers theatre glencoe",
+     "writer theatre",
+     "glencoe theater"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Block Museum of Art",
+    "tier": 85,
+    "aliases": [
+     "block museum",
+     "the block",
+     "block",
+     "mary and leigh block museum of art",
+     "northwestern art museum",
+     "northwestern museum",
+     "mary and leigh block museum"
+    ],
+    "src": [
+     2,
+     31
+    ],
+    "note": "Northwestern's museum is free anyway, but UChicago students can get a free gift."
+   },
+   {
+    "a": "Intuit Art Museum",
+    "tier": 85,
+    "aliases": [
+     "intuit",
+     "outsider art museum",
+     "intuit center for intuitive and outsider art",
+     "intuit museum",
+     "outsider art",
+     "self taught art museum"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Loyola University Museum of Art",
+    "tier": 85,
+    "aliases": [
+     "luma",
+     "loyola museum",
+     "loyola art museum",
+     "loyola",
+     "loyola university museum"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "National Veterans Art Museum",
+    "tier": 85,
+    "aliases": [
+     "veterans museum",
+     "veterans art museum",
+     "nvam",
+     "vietnam veterans art museum",
+     "veteran art museum",
+     "vietnam museum"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Ukrainian National Museum",
+    "tier": 85,
+    "aliases": [
+     "ukrainian museum",
+     "ukraine museum",
+     "ukranian museum",
+     "ukranian national museum",
+     "ukrainian village museum"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Ukrainian Institute of Modern Art",
+    "tier": 85,
+    "aliases": [
+     "uima",
+     "ukrainian modern art",
+     "ukranian institute of modern art",
+     "ukrainian art museum",
+     "ukrainian institute",
+     "ukrainian modern art museum"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Hyde Park School of Dance",
+    "tier": 85,
+    "aliases": [
+     "hyde park dance",
+     "hpsd",
+     "hyde park dance school",
+     "hyde park dance studio",
+     "hyde park dance classes"
+    ],
+    "src": [
+     1,
+     32
+    ],
+    "note": "Student discount on sessions of adult classes, from ballet to tap to Pilates."
+   },
+   {
+    "a": "Definition Theatre",
+    "tier": 85,
+    "aliases": [
+     "definition",
+     "definition theater",
+     "definition theatre company"
+    ],
+    "src": [
+     1,
+     33
+    ],
+    "note": "On 55th Street in Hyde Park. The code ARTSPASS15 makes tickets $15."
+   },
+   {
+    "a": "Chicago Opera Theater",
+    "tier": 85,
+    "aliases": [
+     "chicago opera",
+     "chicago opera theatre",
+     "cot",
+     "opera theater",
+     "studebaker theater",
+     "studebaker",
+     "opera theatre",
+     "athenaeum",
+     "athenaeum theater"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music of the Baroque",
+    "tier": 85,
+    "aliases": [
+     "baroque",
+     "baroque music",
+     "baroque orchestra",
+     "mob",
+     "music of baroque"
+    ],
+    "src": [
+     2,
+     34
+    ],
+    "note": "Free student tickets for the 2026 to 27 season. It was founded in Hyde Park in 1970."
+   },
+   {
+    "a": "Chicago Sinfonietta",
+    "tier": 85,
+    "aliases": [
+     "sinfonietta",
+     "sinfonieta",
+     "the sinfonietta",
+     "chicago sinfonieta"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "TimeLine Theatre Company",
+    "tier": 85,
+    "aliases": [
+     "timeline",
+     "timeline theatre",
+     "timeline theater",
+     "time line theatre"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Porchlight Music Theatre",
+    "tier": 85,
+    "aliases": [
+     "porchlight",
+     "porchlight theatre",
+     "porchlight theater",
+     "porch light",
+     "ruth page center",
+     "ruth page center for the arts"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "The Dance Center of Columbia College",
+    "tier": 85,
+    "aliases": [
+     "dance center",
+     "columbia dance center",
+     "columbia college dance center",
+     "the dance center of columbia college chicago",
+     "columbia college dance",
+     "columbia college"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "About Face Theatre",
+    "tier": 85,
+    "aliases": [
+     "about face",
+     "about face theater",
+     "aboutface theatre"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chicago Detours",
+    "tier": 100,
+    "aliases": [
+     "detours",
+     "chicago detour",
+     "detours chicago",
+     "detours tours"
+    ],
+    "src": [
+     0,
+     35
+    ],
+    "note": "15% off walking tours. A UChicago grad founded it."
+   },
+   {
+    "a": "League of Chicago Theatres",
+    "tier": 100,
+    "aliases": [
+     "league of chicago theaters",
+     "theater league",
+     "theatre league",
+     "hot tix",
+     "chicago theater league",
+     "chicago plays"
+    ],
+    "src": [
+     2,
+     36
+    ],
+    "note": "It started so that theaters could run a downtown Hot Tix booth."
+   },
+   {
+    "a": "Chicago a cappella",
+    "tier": 85,
+    "aliases": [
+     "a cappella",
+     "acapella",
+     "chicago acapella",
+     "a capella",
+     "chicago a capella",
+     "acappella"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Trap Door Theatre",
+    "tier": 100,
+    "aliases": [
+     "trap door",
+     "trapdoor",
+     "trapdoor theatre",
+     "trap door theater"
+    ],
+    "src": [
+     4,
+     37
+    ],
+    "note": "Goes looking for obscure plays, mostly European. Code ARTSPASS halves the price."
+   },
+   {
+    "a": "Joel Hall Dancers and Center",
+    "tier": 100,
+    "aliases": [
+     "joel hall",
+     "joel hall dancers",
+     "joel hall dance center",
+     "joel hall dance"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Lucky Plush Productions",
+    "tier": 100,
+    "aliases": [
+     "lucky plush",
+     "luckyplush",
+     "lucky plush dance"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Cerqua Rivera Dance Theatre",
+    "tier": 100,
+    "aliases": [
+     "cerqua rivera",
+     "cerqua",
+     "crdt",
+     "cerqua rivera dance theater",
+     "cerca rivera"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Access Contemporary Music",
+    "tier": 100,
+    "aliases": [
+     "acm",
+     "access contemporary",
+     "access music",
+     "thirsty ears festival",
+     "thirsty ears"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fulcrum Point New Music Project",
+    "tier": 100,
+    "aliases": [
+     "fulcrum point",
+     "fulcrum",
+     "fulcrum point music"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "First Floor Theater",
+    "tier": 100,
+    "aliases": [
+     "first floor",
+     "first floor theatre",
+     "1st floor theater",
+     "raven theatre",
+     "raven theater"
+    ],
+    "src": [
+     1,
+     38
+    ],
+    "note": "UChicago grads started it in 2012. Code ARTSPASS makes tickets $12."
+   },
+   {
+    "a": "Remy Bumppo Theatre Company",
+    "tier": 100,
+    "aliases": [
+     "remy bumppo",
+     "remy bumpo",
+     "remy bumppo theater",
+     "remy",
+     "theater wit",
+     "theatre wit"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Rivendell Theatre Ensemble",
+    "tier": 100,
+    "aliases": [
+     "rivendell",
+     "rivendell theatre",
+     "rivendell theater",
+     "rivendel"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Silk Road Cultural Center",
+    "tier": 100,
+    "aliases": [
+     "silk road",
+     "silk road rising",
+     "silk road theatre",
+     "silk road center"
+    ],
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "campus-building-starts-with-s",
+  "category": "campus",
+  "prompt": "Name a campus building that starts with S.",
+  "hint": "Standing now. Hospital buildings and nicknames count.",
+  "rule": "Accept any building, garage, plant or sports venue standing on the UChicago or medical campus, or listed on the campus directory map, if its official name, the full name of its donor or a name people really use starts with S. Reject demolished or sold buildings (Shoreland), rooms and cafes inside buildings, open fields and lots, University apartment buildings, buildings not yet open, and schools off the map (Sonia Shankman Orthogenic School).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+    "title": "University of Chicago Directory Map 2024"
+   },
+   {
+    "url": "https://registrar.uchicago.edu/faculty-staff/classroom-scheduling/buildings-directory-2/",
+    "title": "Classroom Buildings Directory, University Registrar"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/browse-buildings-and-grounds.html",
+    "title": "Buildings and Grounds, UChicago Photographic Archive"
+   },
+   {
+    "url": "https://mag.uchicago.edu/university-news/snapshots-13",
+    "title": "Snapshots, University of Chicago Magazine"
+   },
+   {
+    "url": "https://divinity.uchicago.edu/Swift100",
+    "title": "Swift 100, Divinity School"
+   },
+   {
+    "url": "https://bfi.uchicago.edu/news/university-names-saieh-hall-for-economics/",
+    "title": "University Names Saieh Hall for Economics"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Housing_at_the_University_of_Chicago",
+    "title": "Housing at the University of Chicago, Wikipedia"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/renovated-searle-chemistry-laboratory-reopen-june-1",
+    "title": "Renovated Searle Chemistry Laboratory to reopen, UChicago News"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/uchicago-dedicates-data-science-and-ai-building-honor-alumni-supporters",
+    "title": "UChicago dedicates data science and AI building, UChicago News"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/uchicagos-crown-family-school-dedicates-building-after-founding-dean-edith-abbott",
+    "title": "Crown Family School dedicates building after Edith Abbott, UChicago News"
+   },
+   {
+    "url": "https://wellness.uchicago.edu/about/student-wellness-center/",
+    "title": "Student Wellness Center, UChicago Student Wellness"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/earl_shapiro_hall/",
+    "title": "Earl Shapiro Hall, Architecture at UChicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/south_campus_chiller_plant/",
+    "title": "South Campus Chiller Plant, Architecture at UChicago"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07959.xml",
+    "title": "Surgery Brain Research Institutes, Photographic Archive"
+   },
+   {
+    "url": "https://stevanovichcenter.uchicago.edu/contact-2/",
+    "title": "Contact, Stevanovich Center for Financial Mathematics"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/cobb_lecture_hall/",
+    "title": "Cobb Lecture Hall, Architecture at UChicago"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-04676.xml",
+    "title": "Kent Chemical Laboratory, Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-04776.xml",
+    "title": "Kersten Physics Teaching Center, Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-08681.xml",
+    "title": "Wyler Children's Hospital, Photographic Archive"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07374.xml",
+    "title": "Charles Gilman Smith Hospital, Photographic Archive"
+   },
+   {
+    "url": "https://57thstreetmeeting.org/",
+    "title": "57th Street Meeting of Friends"
+   },
+   {
+    "url": "https://disabilities.uchicago.edu/about-3-2-2-2/contact-us/",
+    "title": "Contact Us, Student Disability Services"
+   },
+   {
+    "url": "https://chicagopresents.uchicago.edu/visit/directions-and-parking",
+    "title": "Directions and Parking, UChicago Presents"
+   },
+   {
+    "url": "https://chicagostudies.uchicago.edu/tours/campus-plant-sustainability",
+    "title": "Campus Plant Sustainability tour, Chicago Studies"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Saieh Hall",
+    "tier": 10,
+    "aliases": [
+     "saieh",
+     "saieh hall for economics",
+     "saeih",
+     "seih",
+     "sieh",
+     "sayeh",
+     "saiah",
+     "saieh econ building"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "Named for Alvaro Saieh, a trustee with two UChicago degrees."
+   },
+   {
+    "a": "Stuart Hall",
+    "tier": 10,
+    "aliases": [
+     "stuart",
+     "stewart",
+     "stewart hall",
+     "stuart building",
+     "harold leonard stuart hall"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Built in 1904 for the Law School. Now philosophy upstairs and a thrift store in the basement."
+   },
+   {
+    "a": "Swift Hall",
+    "tier": 10,
+    "aliases": [
+     "swift",
+     "swift building",
+     "swift divinity school",
+     "taylor swift hall"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "Its basement coffee shop sells a latte called the Swift Kick."
+   },
+   {
+    "a": "Smart Museum of Art",
+    "tier": 30,
+    "aliases": [
+     "smart",
+     "smart museum",
+     "the smart",
+     "david and alfred smart museum",
+     "smart art museum",
+     "smart gallery"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Snell-Hitchcock Hall",
+    "tier": 30,
+    "aliases": [
+     "snell",
+     "snell hall",
+     "snitchcock",
+     "snell hitchcock",
+     "snel",
+     "snell dorm"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Snell went up in 1892. It connects to Searle through emergency exits."
+   },
+   {
+    "a": "Searle Chemistry Laboratory",
+    "tier": 30,
+    "aliases": [
+     "searle",
+     "searle lab",
+     "searle hall",
+     "searle chemistry",
+     "searle chem",
+     "serle",
+     "searl",
+     "searle building"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "Finished in 1968. Its later renovation cost $49 million."
+   },
+   {
+    "a": "Social Science Research Building",
+    "tier": 30,
+    "aliases": [
+     "ssrb",
+     "ss",
+     "social sciences",
+     "social science",
+     "social sciences building",
+     "social science building",
+     "social sciences research building",
+     "soc sci",
+     "sosc building",
+     "ss building"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "South Campus (Renee Granville-Grossman)",
+    "tier": 30,
+    "aliases": [
+     "south",
+     "south campus",
+     "south dorm",
+     "south campus dorm",
+     "south campus residence hall",
+     "south campus residential commons",
+     "south dining hall",
+     "south campus dining hall"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Opened in 2009 as South Campus Residence Hall. Students still call it South."
+   },
+   {
+    "a": "SSA Building (Edith Abbott Hall)",
+    "tier": 60,
+    "aliases": [
+     "ssa",
+     "ssa building",
+     "school of social service administration",
+     "social service administration building",
+     "social work school",
+     "school of social work",
+     "social work building",
+     "social service administration"
+    ],
+    "src": [
+     1,
+     2,
+     9
+    ],
+    "note": "The registrar still codes it SSA. Mies van der Rohe designed it."
+   },
+   {
+    "a": "Seminary Co-op Bookstore",
+    "tier": 60,
+    "aliases": [
+     "seminary coop",
+     "sem coop",
+     "semcoop",
+     "seminary co op",
+     "seminary",
+     "sem co op",
+     "seminary bookstore",
+     "seminary coop bookstore"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Student Wellness Center",
+    "tier": 60,
+    "aliases": [
+     "student wellness",
+     "student health",
+     "swc",
+     "student health center",
+     "student counseling",
+     "student wellness building",
+     "student health and counseling"
+    ],
+    "src": [
+     0,
+     10
+    ],
+    "note": "Finished at the end of 2020, with its own door on 59th Street."
+   },
+   {
+    "a": "Stagg Field",
+    "tier": 60,
+    "aliases": [
+     "stagg",
+     "stag field",
+     "stagg stadium",
+     "stag",
+     "stagg football field"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "The Study Hotel",
+    "tier": 60,
+    "aliases": [
+     "study",
+     "study hotel",
+     "study at university of chicago",
+     "study at uchicago",
+     "the study at the university of chicago",
+     "study hotels"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stony Island Hall",
+    "tier": 85,
+    "aliases": [
+     "stony",
+     "stony island",
+     "stoney island",
+     "stoney",
+     "stony hall",
+     "stoney island hall",
+     "5700 s stony island",
+     "5700 south stony island"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "A dorm until 2020. The campus map now lists it only by its address."
+   },
+   {
+    "a": "Suzuki Center",
+    "tier": 85,
+    "aliases": [
+     "suzuki",
+     "suzuki building",
+     "lorraine and yuji suzuki center",
+     "suzuki data science",
+     "suzuki hall",
+     "suzuki data science center"
+    ],
+    "src": [
+     8
+    ],
+    "note": "The Data Science Institute's home. It used to be McCormick Theological Seminary."
+   },
+   {
+    "a": "Shapiro Hall",
+    "tier": 85,
+    "aliases": [
+     "shapiro",
+     "earl shapiro hall",
+     "shapiro lab school",
+     "earl shapiro",
+     "shapiro building",
+     "shapero"
+    ],
+    "src": [
+     0,
+     11
+    ],
+    "note": "Lab Schools building with rooftop playgrounds."
+   },
+   {
+    "a": "Sunny Gymnasium",
+    "tier": 85,
+    "aliases": [
+     "sunny",
+     "sunny gym",
+     "sunny gymnasium lab school",
+     "sunny hall",
+     "sunny gymnasium building"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Steam Plant",
+    "tier": 85,
+    "aliases": [
+     "steam",
+     "south steam plant",
+     "steam power plant",
+     "steam building",
+     "steam heating plant",
+     "steamplant"
+    ],
+    "src": [
+     0,
+     23
+    ],
+    "note": "Built in 1929. A walkable tunnel runs from here for a mile, ending near Levi Hall."
+   },
+   {
+    "a": "Student Disability Services",
+    "tier": 85,
+    "aliases": [
+     "sds",
+     "student disability",
+     "disability services",
+     "student disability center",
+     "student disability office",
+     "student disabilities services"
+    ],
+    "src": [
+     0,
+     21
+    ]
+   },
+   {
+    "a": "Safety & Security",
+    "tier": 85,
+    "aliases": [
+     "safety",
+     "security",
+     "safety and security building",
+     "security building",
+     "safety building",
+     "safety and security office"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "South Campus Chiller Plant",
+    "tier": 85,
+    "aliases": [
+     "chiller plant",
+     "south chiller plant",
+     "chiller",
+     "south campus chiller",
+     "sccp",
+     "south campus utility plant",
+     "south campus plant"
+    ],
+    "src": [
+     0,
+     12
+    ],
+    "note": "Helmut Jahn gave it glass walls so that you can see the color coded pipes inside."
+   },
+   {
+    "a": "Stevanovich Center",
+    "tier": 100,
+    "aliases": [
+     "stevanovich",
+     "stevanovich center for financial mathematics",
+     "statistics mathematics building",
+     "statistics building",
+     "stats building",
+     "stat math building",
+     "stefanovich",
+     "stevanovic"
+    ],
+    "src": [
+     14,
+     1,
+     2
+    ],
+    "note": "Shares 5727 S. University with the Math-Stat Building."
+   },
+   {
+    "a": "Surgery Brain Research Pavilion",
+    "tier": 100,
+    "aliases": [
+     "sbri",
+     "surgery brain",
+     "surgery brain research",
+     "surgery brain research institutes",
+     "surgery brain research institute",
+     "surgery building",
+     "surgery brain pavilion",
+     "surgery"
+    ],
+    "src": [
+     13,
+     2
+    ]
+   },
+   {
+    "a": "Smith Hospital",
+    "tier": 100,
+    "aliases": [
+     "smith",
+     "charles gilman smith hospital",
+     "gilman smith",
+     "smith building",
+     "smith hall"
+    ],
+    "src": [
+     0,
+     19
+    ]
+   },
+   {
+    "a": "SSC",
+    "tier": 100,
+    "aliases": [
+     "ssc building",
+     "950 e 61st",
+     "950 e 61st st",
+     "950 east 61st street"
+    ],
+    "src": [
+     1
+    ],
+    "note": "A registrar code for 950 E. 61st St. The directory never says what it stands for."
+   },
+   {
+    "a": "Society of Friends",
+    "tier": 100,
+    "aliases": [
+     "friends meeting house",
+     "quaker house",
+     "quakers",
+     "society of friends meeting house",
+     "57th street meeting",
+     "society of friends house"
+    ],
+    "src": [
+     0,
+     20
+    ],
+    "note": "The Quakers, at 5615 S. Woodlawn. They worship at 10:30 on Sundays."
+   },
+   {
+    "a": "Stony Island Child Development Center",
+    "tier": 100,
+    "aliases": [
+     "stony island daycare",
+     "stony island childcare",
+     "stony island child care",
+     "child development center stony island",
+     "stony island child care center",
+     "child development stony"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "South parking garage",
+    "tier": 100,
+    "aliases": [
+     "south parking",
+     "south campus parking",
+     "drexel south parking",
+     "kimbark south parking",
+     "south garage",
+     "south campus parking garage",
+     "south parking structure"
+    ],
+    "src": [
+     0,
+     22
+    ]
+   },
+   {
+    "a": "Silas Cobb Hall",
+    "tier": 100,
+    "aliases": [
+     "silas b cobb hall",
+     "silas cobb",
+     "silas b cobb",
+     "silas cobb lecture hall"
+    ],
+    "src": [
+     0,
+     15
+    ],
+    "note": "First names count. It was the first building finished for opening day in 1892."
+   },
+   {
+    "a": "Sidney A. Kent Chemical Laboratory",
+    "tier": 100,
+    "aliases": [
+     "sidney kent",
+     "sidney kent lab",
+     "sidney kent hall",
+     "sidney a kent",
+     "sidney kent laboratory"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "Samuel Kersten Jr. Physics Teaching Center",
+    "tier": 100,
+    "aliases": [
+     "samuel kersten",
+     "sam kersten",
+     "samuel kersten physics",
+     "samuel kersten jr",
+     "samuel kersten physics teaching center"
+    ],
+    "src": [
+     0,
+     17
+    ]
+   },
+   {
+    "a": "Silvain and Arma Wyler Children's Hospital",
+    "tier": 100,
+    "aliases": [
+     "silvain wyler",
+     "silvain and arma wyler",
+     "silvain wyler hospital",
+     "sylvain wyler",
+     "silvain and arma wyler hospital"
+    ],
+    "src": [
+     0,
+     18
+    ]
+   }
+  ]
  }
 ]

@@ -10899,5 +10899,6297 @@
     ]
    }
   ]
+ },
+ {
+  "id": "chicago-nicknames",
+  "category": "chicago",
+  "prompt": "Name a nickname for Chicago.",
+  "hint": "Slang, mottos and slogans all count.",
+  "rule": "Accept any nickname, slang name, motto, civic or tourism slogan, or well known poem or song epithet for the city of Chicago as a whole that a source applies to it. Spelling variants count as the same answer. Reject nicknames for a single neighborhood, street, building, team or person, nicknames for Illinois, and labels about crime beyond those listed.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_nicknames_for_Chicago",
+    "title": "Nicknames of Chicago, Wikipedia"
+   },
+   {
+    "url": "https://www.choosechicago.com/articles/about-chicago/chicago-facts/",
+    "title": "Chicago facts, Choose Chicago"
+   },
+   {
+    "url": "https://barrypopik.com/blog/chi_town_chicago_nickname",
+    "title": "Chi-Town, Barry Popik"
+   },
+   {
+    "url": "https://chicagoreader.com/news-politics/chicago-is-a-city-of-objectionable-nicknames/",
+    "title": "Chicago is a city of objectionable nicknames, Chicago Reader"
+   },
+   {
+    "url": "https://learningenglish.voanews.com/a/words-and-their-stories-nicknames-for-chicago-125685983/112538.html",
+    "title": "Nicknames for Chicago, VOA Learning English"
+   },
+   {
+    "url": "https://freechicagowalkingtours.com/chicago-nicknames/",
+    "title": "Chicago Nicknames: The Complete Guide, Free Chicago Walking Tours"
+   },
+   {
+    "url": "https://www.cbsnews.com/newyork/news/10-things-you-didnt-know-about-chicago/",
+    "title": "10 Things You Didn't Know About Chicago, CBS News"
+   },
+   {
+    "url": "https://www.amli.com/blog/popular-chicago-nicknames-and-their-origins",
+    "title": "Origins of Chicago's Most Popular Nicknames, AMLI"
+   },
+   {
+    "url": "https://abc7chicago.com/312-day-area-code-original-city-of-chicago/5187016/",
+    "title": "312 Day: Celebrating the original Chicago area code, ABC7"
+   },
+   {
+    "url": "https://www.chipublib.org/chicago-facts/",
+    "title": "Chicago Facts, Chicago Public Library"
+   },
+   {
+    "url": "https://dictionaryscoop.com/article/Why-Is-She-The-Windy-City-11-Stories-Of-Chicago-Nicknames",
+    "title": "Learn 11 of the City's Nicknames, Dictionary Scoop"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sweet_Home_Chicago",
+    "title": "Sweet Home Chicago, Wikipedia"
+   },
+   {
+    "url": "https://barrypopik.com/blog/paris_on_the_prairie_chicago_nickname",
+    "title": "Paris on the Prairie, Barry Popik"
+   },
+   {
+    "url": "https://barrypopik.com/blog/garden_city_chicago_nickname",
+    "title": "Garden City, Barry Popik"
+   },
+   {
+    "url": "https://listserv.linguistlist.org/pipermail/ads-l/2003-July/032690.html",
+    "title": "City nicknames lists (1881 to 1894), American Dialect Society list"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/new-tourism-ads-to-proclaim-chicago-second-to-none",
+    "title": "New Tourism Ads To Proclaim Chicago Second To None, CBS Chicago"
+   },
+   {
+    "url": "https://www.traveller.com.au/is-chicagos-terrible-new-slogan-designed-to-keep-tourists-away-h22c1o",
+    "title": "Is Chicago's terrible new slogan designed to keep tourists away?, Traveller"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/new-chicago-tourism-campaign-never-done-outdone",
+    "title": "New Chicago tourism campaign, CBS Chicago"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/exhibit-showcases-history-of-chicago-as-candy-capital",
+    "title": "Exhibit Showcases History Of Chicago As Candy Capital, CBS Chicago"
+   },
+   {
+    "url": "https://everand.com/book/548700773/Chicago-Union-Station",
+    "title": "Chicago Union Station by Fred Ash, preview"
+   },
+   {
+    "url": "https://barrypopik.com/blog/porkpolis_cincinnati_chicago_nickname",
+    "title": "Porkopolis, Barry Popik"
+   },
+   {
+    "url": "https://barrypopik.com/blog/city_on_the_make_chicago_nickname",
+    "title": "City on the Make, Barry Popik"
+   },
+   {
+    "url": "https://barrypopik.com/blog/i_will_chicago_motto",
+    "title": "I Will (Chicago motto), Barry Popik"
+   },
+   {
+    "url": "https://barrypopik.com/blog/great_state_of_chicago_chicago_nickname",
+    "title": "Great State of Chicago, Barry Popik"
+   },
+   {
+    "url": "https://barrypopik.com/blog/queen-city-of-the-lakes-chicago-nickname",
+    "title": "Queen City of the Lakes, Barry Popik"
+   },
+   {
+    "url": "https://www.loveexploring.com/news/306851/how-american-cities-got-their-nicknames",
+    "title": "How American cities got their nicknames, loveEXPLORING"
+   },
+   {
+    "url": "https://pequodspizza.com/?p=3975",
+    "title": "Why Chicago is called the Windy City, Pequod's Pizza"
+   },
+   {
+    "url": "https://www.wbez.org/politics/2023/05/14/modern-chicago-city-council-marks-100th-anniversary-leaving-mixed-past-behind",
+    "title": "Modern Chicago City Council marks 100th anniversary, WBEZ"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Windy City",
+    "tier": 10,
+    "aliases": [
+     "windy",
+     "da windy city",
+     "windycity",
+     "the windy",
+     "wind city",
+     "city of wind",
+     "windy town",
+     "windy city chicago"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Buffalo and Green Bay were both called this before Chicago was."
+   },
+   {
+    "a": "Chi-Town",
+    "tier": 10,
+    "aliases": [
+     "chitown",
+     "chi town",
+     "shy town",
+     "shytown",
+     "shi town",
+     "chi twon",
+     "chai town",
+     "chi towne"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ],
+    "note": "In print by 1901. A 1976 CB radio handbook also gives Shy Town."
+   },
+   {
+    "a": "Second City",
+    "tier": 10,
+    "aliases": [
+     "the 2nd city",
+     "2nd city",
+     "second",
+     "secondcity",
+     "americas second city",
+     "chicago the second city"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The New Yorker's A. J. Liebling meant it as an insult. A comedy theater took the name."
+   },
+   {
+    "a": "City of Big Shoulders",
+    "tier": 30,
+    "aliases": [
+     "big shoulders",
+     "city of the big shoulders",
+     "city of broad shoulders",
+     "broad shoulders",
+     "city of the broad shoulders",
+     "big shoulder city",
+     "stormy husky brawling",
+     "shoulders"
+    ],
+    "src": [
+     0,
+     4,
+     1
+    ],
+    "note": "Sandburg, 1914. It is the last of several nicknames in the poem."
+   },
+   {
+    "a": "Chiberia",
+    "tier": 30,
+    "aliases": [
+     "chi beria",
+     "chibera",
+     "chyberia",
+     "shiberia",
+     "chicago siberia",
+     "chi siberia"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "Coined in 2014 by a National Weather Service meteorologist."
+   },
+   {
+    "a": "Chiraq",
+    "tier": 30,
+    "aliases": [
+     "chi raq",
+     "chirac",
+     "chi rack",
+     "shiraq",
+     "chi iraq",
+     "chiraqq"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "The Chi",
+    "tier": 30,
+    "aliases": [
+     "chi",
+     "da chi",
+     "the shy",
+     "shy",
+     "in the chi"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Chicagoland",
+    "tier": 30,
+    "aliases": [
+     "chicago land",
+     "chicagoland area",
+     "greater chicagoland",
+     "chi land",
+     "chiland"
+    ],
+    "src": [
+     6,
+     3
+    ]
+   },
+   {
+    "a": "The City",
+    "tier": 60,
+    "aliases": [
+     "city",
+     "da city"
+    ],
+    "src": [
+     5
+    ],
+    "note": "According to one tour company, this is what residents really say."
+   },
+   {
+    "a": "Chi-City",
+    "tier": 60,
+    "aliases": [
+     "chi city",
+     "chicity",
+     "shy city",
+     "chi cty",
+     "shi city"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "City That Works",
+    "tier": 60,
+    "aliases": [
+     "the city that works",
+     "works",
+     "city which works",
+     "a city that works",
+     "the city that actually works",
+     "city works"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "City by the Lake",
+    "tier": 60,
+    "aliases": [
+     "city on the lake",
+     "by the lake",
+     "city near the lake",
+     "lakeside city",
+     "city beside the lake"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "The 312 or the 773",
+    "tier": 60,
+    "aliases": [
+     "312",
+     "the 312",
+     "773",
+     "the 773",
+     "three one two",
+     "seven seven three",
+     "area code 312",
+     "area code 773",
+     "872",
+     "the 872"
+    ],
+    "src": [
+     0,
+     5,
+     8
+    ]
+   },
+   {
+    "a": "Hog Butcher for the World",
+    "tier": 60,
+    "aliases": [
+     "hog butcher",
+     "hog butcher to the world",
+     "hog butcher of the world",
+     "butcher of the world",
+     "hog butchers",
+     "pig butcher",
+     "worlds hog butcher"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "City in a Garden",
+    "tier": 60,
+    "aliases": [
+     "urbs in horto",
+     "city in the garden",
+     "urbs in orto",
+     "garden in a city",
+     "hortus in urbe",
+     "urbs horto",
+     "urbs en horto"
+    ],
+    "src": [
+     0,
+     9,
+     1
+    ],
+    "note": "The motto on the city seal since 1837, usually left in Latin as Urbs in Horto."
+   },
+   {
+    "a": "My Kind of Town",
+    "tier": 60,
+    "aliases": [
+     "my kinda town",
+     "my kind of town chicago is",
+     "my type of town",
+     "sinatra my kind of town",
+     "kind of town",
+     "my kind of city"
+    ],
+    "src": [
+     7,
+     10
+    ]
+   },
+   {
+    "a": "Third Coast",
+    "tier": 60,
+    "aliases": [
+     "the 3rd coast",
+     "3rd coast",
+     "americas third coast",
+     "third coast city"
+    ],
+    "src": [
+     5,
+     3
+    ]
+   },
+   {
+    "a": "White City",
+    "tier": 60,
+    "aliases": [
+     "the white city",
+     "whitecity",
+     "devil in the white city",
+     "city of white"
+    ],
+    "src": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": "Sweet Home Chicago",
+    "tier": 60,
+    "aliases": [
+     "sweet home",
+     "sweet home chi",
+     "home sweet home chicago",
+     "home sweet chicago",
+     "sweet chicago"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Paris on the Prairie",
+    "tier": 85,
+    "aliases": [
+     "paris of the prairie",
+     "paris of the midwest",
+     "prairie paris",
+     "paris on the plains",
+     "paris in the prairie",
+     "paris of the plains"
+    ],
+    "src": [
+     0,
+     7,
+     12
+    ],
+    "note": "St. Louis was called this in 1867 and Denver in 1894."
+   },
+   {
+    "a": "Mud City",
+    "tier": 85,
+    "aliases": [
+     "mudtown",
+     "mud town",
+     "muddy city",
+     "city of mud",
+     "mudcity",
+     "the mud"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "Possibly the oldest one. The city was built on a mud flat."
+   },
+   {
+    "a": "City Beautiful",
+    "tier": 85,
+    "aliases": [
+     "the city beautiful",
+     "beautiful city",
+     "city of beauty",
+     "chicago the beautiful"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "Great American City",
+    "tier": 85,
+    "aliases": [
+     "the great american city",
+     "last great american city",
+     "the last of the great american cities",
+     "most american city",
+     "great american town"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "That Toddlin' Town",
+    "tier": 85,
+    "aliases": [
+     "toddlin town",
+     "toddling town",
+     "that toddling town",
+     "todlin town",
+     "toddler town",
+     "toddle town",
+     "chicago that toddlin town"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "The toddle was a dance popular in the city in the 1920s."
+   },
+   {
+    "a": "Garden City",
+    "tier": 85,
+    "aliases": [
+     "the garden city",
+     "city of gardens",
+     "gardencity",
+     "garden town"
+    ],
+    "src": [
+     13,
+     14
+    ]
+   },
+   {
+    "a": "Second to None",
+    "tier": 85,
+    "aliases": [
+     "chicago second to none",
+     "2nd to none",
+     "city second to none",
+     "second to no one"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "a": "Make No Little Plans",
+    "tier": 85,
+    "aliases": [
+     "make no small plans",
+     "no little plans",
+     "no small plans",
+     "make big plans",
+     "make no little plan"
+    ],
+    "src": [
+     15,
+     16
+    ],
+    "note": "A tourism slogan until 2011, attributed to Daniel Burnham."
+   },
+   {
+    "a": "Never Done. Never Outdone.",
+    "tier": 85,
+    "aliases": [
+     "never done never outdone",
+     "never outdone",
+     "never done",
+     "not done never outdone",
+     "never been outdone"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Candy Capital of the World",
+    "tier": 85,
+    "aliases": [
+     "candy capital",
+     "americas candy capital",
+     "candy capitol",
+     "candy city",
+     "candy capital of america"
+    ],
+    "src": [
+     18
+    ],
+    "note": "The second Mayor Daley still used it in 1997, angry that Frango Mints were leaving."
+   },
+   {
+    "a": "Railroad Capital of the World",
+    "tier": 85,
+    "aliases": [
+     "railroad capital",
+     "rail capital",
+     "railway capital",
+     "train capital",
+     "railroad city",
+     "railroad capital of america",
+     "rail hub",
+     "railroad capitol"
+    ],
+    "src": [
+     19,
+     1
+    ]
+   },
+   {
+    "a": "Smelly Onion",
+    "tier": 85,
+    "aliases": [
+     "stinky onion",
+     "the onion",
+     "big onion",
+     "wild onion",
+     "onion city",
+     "the big onion",
+     "stinking onion",
+     "city of onions",
+     "wild garlic"
+    ],
+    "src": [
+     7
+    ],
+    "note": "From shikaakwa, a word for the garlic plant that grew along the river."
+   },
+   {
+    "a": "Porkopolis",
+    "tier": 85,
+    "aliases": [
+     "pork opolis",
+     "porkoplis",
+     "hogopolis",
+     "pork city",
+     "porktown",
+     "porkapolis",
+     "hog city",
+     "hogtown"
+    ],
+    "src": [
+     20,
+     5
+    ],
+    "note": "Cincinnati had it first. Chicago claimed the title in 1862."
+   },
+   {
+    "a": "City on the Make",
+    "tier": 85,
+    "aliases": [
+     "on the make",
+     "chicago city on the make",
+     "a city on the make",
+     "town on the make"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Heart of America",
+    "tier": 85,
+    "aliases": [
+     "americas heart",
+     "the heart of america",
+     "heart of the midwest",
+     "heartland",
+     "heart of the nation",
+     "heart of the country"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Greatest City in the World",
+    "tier": 85,
+    "aliases": [
+     "best city in the world",
+     "greatest city",
+     "greatest city on earth",
+     "best city",
+     "the best city in america",
+     "greatest city in america"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "I Will",
+    "tier": 100,
+    "aliases": [
+     "the i will city",
+     "i will city",
+     "i will motto",
+     "the i will spirit"
+    ],
+    "src": [
+     22,
+     9
+    ]
+   },
+   {
+    "a": "Great State of Chicago",
+    "tier": 100,
+    "aliases": [
+     "state of chicago",
+     "the great state",
+     "the state of chicago"
+    ],
+    "src": [
+     23
+    ],
+    "note": "In use by 1877, long before the line was pinned on Dan Quayle."
+   },
+   {
+    "a": "Great Commercial Tree",
+    "tier": 100,
+    "aliases": [
+     "commercial tree",
+     "thy great commercial tree",
+     "great commerical tree",
+     "the commercial tree",
+     "great tree"
+    ],
+    "src": [
+     0,
+     10
+    ],
+    "note": "A line in the Illinois state song."
+   },
+   {
+    "a": "Queen City of the Lakes",
+    "tier": 100,
+    "aliases": [
+     "queen of the lakes",
+     "queen city",
+     "queen of the lake",
+     "queen city of the lake",
+     "queen city of the great lakes",
+     "queen of the great lakes",
+     "lake queen",
+     "queen city of the west"
+    ],
+    "src": [
+     24
+    ],
+    "note": "In print for Chicago by 1845. Buffalo had been using it since at least 1835."
+   },
+   {
+    "a": "City of the Lakes",
+    "tier": 100,
+    "aliases": [
+     "lake city",
+     "city of lakes",
+     "the lake city",
+     "lake town",
+     "city of the great lakes",
+     "great lakes city"
+    ],
+    "src": [
+     14,
+     24
+    ]
+   },
+   {
+    "a": "Gem of the Lakes",
+    "tier": 100,
+    "aliases": [
+     "gem of the lake",
+     "the gem",
+     "gem of the great lakes",
+     "jewel of the lakes",
+     "pearl of the lakes",
+     "lake gem"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Metropolis of the West",
+    "tier": 100,
+    "aliases": [
+     "metropolis",
+     "western metropolis",
+     "the metropolis",
+     "metropolis of the midwest",
+     "capital of the midwest",
+     "midwest metropolis"
+    ],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Wonder City",
+    "tier": 100,
+    "aliases": [
+     "the wonder city",
+     "city of wonder",
+     "city of wonders",
+     "wondercity"
+    ],
+    "src": [
+     9,
+     26
+    ]
+   },
+   {
+    "a": "Convention City",
+    "tier": 100,
+    "aliases": [
+     "the convention city",
+     "city of conventions",
+     "convention capital",
+     "convention town"
+    ],
+    "src": [
+     9,
+     26
+    ]
+   },
+   {
+    "a": "Great Central Market",
+    "tier": 100,
+    "aliases": [
+     "central market",
+     "the great market",
+     "great market",
+     "the central market"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "City of Stories",
+    "tier": 100,
+    "aliases": [
+     "chicago city of stories",
+     "the city of stories",
+     "story city",
+     "a city of stories"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Chicago Not in Chicago",
+    "tier": 100,
+    "aliases": [
+     "not in chicago",
+     "when youre not in chicago",
+     "chicago but not in chicago",
+     "when you not in chicago"
+    ],
+    "src": [
+     16
+    ],
+    "note": "A real city slogan. The ads featured a bus tour of New York."
+   },
+   {
+    "a": "For the Time of Your Life",
+    "tier": 100,
+    "aliases": [
+     "time of your life",
+     "the time of your life",
+     "have the time of your life",
+     "time of ur life"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Beirut on the Lake",
+    "tier": 100,
+    "aliases": [
+     "beirut by the lake",
+     "beirut",
+     "beruit on the lake",
+     "lake beirut",
+     "beirut on lake michigan"
+    ],
+    "src": [
+     27
+    ],
+    "note": "The Wall Street Journal's name for it during the 1980s Council Wars."
+   },
+   {
+    "a": "City of Sin",
+    "tier": 100,
+    "aliases": [
+     "sin city",
+     "the city of sin",
+     "sinful city",
+     "sin town"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Big Windy",
+    "tier": 100,
+    "aliases": [
+     "the big windy",
+     "big wind",
+     "the big wind",
+     "big windy city"
+    ],
+    "src": [
+     2
+    ],
+    "note": "CB radio slang, from a 1976 handbook."
+   },
+   {
+    "a": "Big C",
+    "tier": 100,
+    "aliases": [
+     "the big c",
+     "bigc",
+     "big chi",
+     "big chicago"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Cattle Town",
+    "tier": 100,
+    "aliases": [
+     "cow town",
+     "cattletown",
+     "cowtown",
+     "cattle city",
+     "cow city",
+     "stockyard city"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Tool Maker",
+    "tier": 100,
+    "aliases": [
+     "toolmaker",
+     "tool maker for the world",
+     "toolmaker of the world",
+     "the tool maker"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Stacker of Wheat",
+    "tier": 100,
+    "aliases": [
+     "wheat stacker",
+     "stacker of the wheat",
+     "wheat stackers",
+     "stacking wheat"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Player with Railroads",
+    "tier": 100,
+    "aliases": [
+     "player with rail roads",
+     "railroad player",
+     "plays with railroads",
+     "player of railroads"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "The Nation's Freight Handler",
+    "tier": 100,
+    "aliases": [
+     "nations freight handler",
+     "freight handler",
+     "freight handler to the nation",
+     "americas freight handler",
+     "freight handler of the nation"
+    ],
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chicago-candy",
+  "category": "chicago",
+  "prompt": "Name a candy made by Mars, Ferrara or Tootsie Roll.",
+  "hint": "Chicago candy giants. Wrigley, gum and mints count.",
+  "rule": "Any candy, chocolate, gum or mint brand that a cited page lists for Tootsie Roll Industries, Ferrara (with Brach's, Jelly Belly, Dori, Carambar & Co and the former Nestle candy it handles) or Mars (with Wrigley), current or retired, plus the Brach's staples named on its page. All three have Chicago headquarters; for Mars that is its snack and candy division. Flavors and spinoffs count as the parent brand. Not candy, so out: Combos, KIND, granola bars other than Kudos, Pringles, Pop-Tarts, Rice Krispies Treats, cookies, peanuts and pet food. Ferrero's own brands (Kinder, Tic Tac, Ferrero Rocher) and other companies' candy do not count.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.ferrara.com/us/en/all-brands",
+    "title": "All Brands (Ferrara)"
+   },
+   {
+    "url": "https://www.ferrara.com/us/en/iconic-brands",
+    "title": "Iconic Brands (Ferrara)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ferrara_Candy_Company",
+    "title": "Ferrara Candy Company (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Brach%27s",
+    "title": "Brach's (Wikipedia)"
+   },
+   {
+    "url": "https://tootsie.com/product-brand/other-candy/",
+    "title": "Other Candy (Tootsie)"
+   },
+   {
+    "url": "https://tootsie.com/history/",
+    "title": "History (Tootsie)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tootsie_Roll_Industries",
+    "title": "Tootsie Roll Industries (Wikipedia)"
+   },
+   {
+    "url": "https://www.mars.com/our-brands/mars-snacking",
+    "title": "Mars Snacking brands (Mars)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "List of Mars Inc. brands (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mars_Inc.",
+    "title": "Mars Inc. (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrigley_Company",
+    "title": "Wrigley Company (Wikipedia)"
+   },
+   {
+    "url": "https://carambarco.com/en/",
+    "title": "Carambar & Co brands"
+   },
+   {
+    "url": "https://dori.com.br/",
+    "title": "Dori Alimentos brands"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Farley%27s_%26_Sathers_Candy_Company",
+    "title": "Farley's & Sathers Candy Company (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Charms_Blow_Pops",
+    "title": "Charms Candy Company (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Snickers",
+    "title": "Snickers (Wikipedia)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Tootsie Roll",
+    "tier": 10,
+    "aliases": [
+     "tootsie rolls",
+     "tootsie",
+     "tootsies",
+     "tootsieroll",
+     "tootsy roll",
+     "tootsi roll",
+     "tootsie midgees",
+     "midgees",
+     "tootsie fruit rolls",
+     "vanilla tootsie roll"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "Named after the inventor's daughter. It moved to Chicago in 1968."
+   },
+   {
+    "a": "Snickers",
+    "tier": 10,
+    "aliases": [
+     "snicker",
+     "snickers bar",
+     "snikers",
+     "snickers ice cream"
+    ],
+    "src": [
+     7,
+     8,
+     15
+    ],
+    "note": "Invented at the Mars factory in Chicago in 1930 and named after the family horse."
+   },
+   {
+    "a": "M&M's",
+    "tier": 10,
+    "aliases": [
+     "m&m",
+     "m&ms",
+     "mms",
+     "m and m",
+     "m and ms",
+     "m n ms",
+     "mnms",
+     "mandms",
+     "m ms",
+     "peanut m&ms",
+     "peanut butter m&ms",
+     "mini m&ms",
+     "my m&ms",
+     "eminems"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Skittles",
+    "tier": 10,
+    "aliases": [
+     "skittle",
+     "skitles",
+     "sour skittles",
+     "skittles gummies",
+     "tropical skittles"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Twix",
+    "tier": 30,
+    "aliases": [
+     "twix bar",
+     "twixs",
+     "left twix",
+     "right twix",
+     "twicks"
+    ],
+    "src": [
+     7,
+     8
+    ],
+    "note": "Reached the United States in 1979."
+   },
+   {
+    "a": "Starburst",
+    "tier": 30,
+    "aliases": [
+     "starbursts",
+     "star burst",
+     "pink starburst",
+     "opal fruits",
+     "starburst jellybeans",
+     "starburst gummies"
+    ],
+    "src": [
+     7,
+     8,
+     9
+    ],
+    "note": "Britain first knew it as Opal Fruits."
+   },
+   {
+    "a": "Milky Way",
+    "tier": 30,
+    "aliases": [
+     "milkyway",
+     "milky way bar",
+     "milky ways",
+     "milky way midnight",
+     "milky way dark"
+    ],
+    "src": [
+     7,
+     8
+    ],
+    "note": "Named after a malted milk drink, not the galaxy."
+   },
+   {
+    "a": "3 Musketeers",
+    "tier": 30,
+    "aliases": [
+     "three musketeers",
+     "3 musketeer",
+     "musketeers",
+     "3 muskateers",
+     "three muskateers",
+     "three musketeer",
+     "musketeer"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Nerds",
+    "tier": 30,
+    "aliases": [
+     "nerd",
+     "nerds gummy clusters",
+     "nerd clusters",
+     "gummy clusters",
+     "nerds clusters",
+     "nerds rope",
+     "nerds ropes",
+     "rainbow nerds"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Gummy Clusters alone passed $500 million in sales by October 2024."
+   },
+   {
+    "a": "Tootsie Pop",
+    "tier": 30,
+    "aliases": [
+     "tootsie pops",
+     "tootsie roll pop",
+     "tootsie roll pops",
+     "tootsie lollipop",
+     "tootsi pop",
+     "tootsie roll lollipop",
+     "tootsie bunch pops"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "Invented in 1931. The count of licks to the center is still open."
+   },
+   {
+    "a": "Jelly Belly",
+    "tier": 30,
+    "aliases": [
+     "jelly bellies",
+     "jellybelly",
+     "jelly beans",
+     "jellybeans",
+     "jelly bean",
+     "jelly belly beans",
+     "bean boozled",
+     "beanboozled"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Ferrara bought the company in 2023."
+   },
+   {
+    "a": "SweeTarts",
+    "tier": 30,
+    "aliases": [
+     "sweet tarts",
+     "sweettarts",
+     "sweetart",
+     "sweet tart",
+     "sweetarts ropes",
+     "sweet tart ropes",
+     "chewy sweetarts",
+     "shock tarts"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Laffy Taffy",
+    "tier": 30,
+    "aliases": [
+     "laffy taffies",
+     "laffytaffy",
+     "laughy taffy",
+     "laffy",
+     "banana laffy taffy",
+     "taffy",
+     "tangy taffy"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Named for the jokes on the wrapper."
+   },
+   {
+    "a": "Butterfinger",
+    "tier": 30,
+    "aliases": [
+     "butterfingers",
+     "butter finger",
+     "butter fingers",
+     "butterfinger cups"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Baby Ruth",
+    "tier": 60,
+    "aliases": [
+     "babe ruth",
+     "baby ruths",
+     "baby ruth bar",
+     "babyruth"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Introduced in 1921."
+   },
+   {
+    "a": "Crunch",
+    "tier": 60,
+    "aliases": [
+     "nestle crunch",
+     "crunch bar",
+     "nestle crunch bar",
+     "nestles crunch",
+     "crunch bars",
+     "buncha crunch"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "100 Grand",
+    "tier": 60,
+    "aliases": [
+     "100 grand bar",
+     "hundred grand",
+     "one hundred grand",
+     "100 grands",
+     "100 thousand dollar bar",
+     "100k bar"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Raisinets",
+    "tier": 60,
+    "aliases": [
+     "raisinet",
+     "raisinettes",
+     "raisonettes",
+     "raisonets",
+     "chocolate covered raisins"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Life Savers",
+    "tier": 60,
+    "aliases": [
+     "lifesavers",
+     "life saver",
+     "lifesaver",
+     "lifesaver mints",
+     "life savers gummies",
+     "lifesaver gummies",
+     "gummi savers",
+     "wint o green",
+     "pep o mint"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "Pep-O-Mint came first. More than 40 flavors have followed."
+   },
+   {
+    "a": "Dove",
+    "tier": 60,
+    "aliases": [
+     "dove chocolate",
+     "dove bar",
+     "dove bars",
+     "dove promises",
+     "dove chocolates"
+    ],
+    "src": [
+     7,
+     8,
+     9
+    ],
+    "note": "Sold as Galaxy in the Middle East."
+   },
+   {
+    "a": "Altoids",
+    "tier": 60,
+    "aliases": [
+     "altoid",
+     "altoids mints",
+     "altoid mints",
+     "curiously strong mints",
+     "alltoids"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "On sale since 1780. The first job was settling stomachs."
+   },
+   {
+    "a": "Juicy Fruit",
+    "tier": 60,
+    "aliases": [
+     "juicy fruit gum",
+     "juicyfruit",
+     "juicy fruits",
+     "jucy fruit"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "The first product ever scanned by UPC bar code was a 10 pack of this, in 1974."
+   },
+   {
+    "a": "Extra",
+    "tier": 60,
+    "aliases": [
+     "extra gum",
+     "wrigleys extra",
+     "extra polar ice",
+     "extra spearmint",
+     "polar ice"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "Wrigley's first sugar free gum in the U.S., from 1984."
+   },
+   {
+    "a": "Orbit",
+    "tier": 60,
+    "aliases": [
+     "orbit gum",
+     "orbits",
+     "orbitz",
+     "orbit white"
+    ],
+    "src": [
+     7,
+     10
+    ]
+   },
+   {
+    "a": "5 Gum",
+    "tier": 60,
+    "aliases": [
+     "5",
+     "five gum",
+     "five",
+     "5gum",
+     "5 gum cobalt"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "Launched in 2007 with ads about how it feels to chew it."
+   },
+   {
+    "a": "Hubba Bubba",
+    "tier": 60,
+    "aliases": [
+     "hubba buba",
+     "hubbabubba",
+     "hubba bubba gum",
+     "hubba hubba"
+    ],
+    "src": [
+     7,
+     10
+    ]
+   },
+   {
+    "a": "Doublemint",
+    "tier": 60,
+    "aliases": [
+     "double mint",
+     "doublemint gum",
+     "double mint gum",
+     "wrigleys doublemint"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "Launched in 1914. Now sold in more than 140 countries."
+   },
+   {
+    "a": "Wrigley's Spearmint",
+    "tier": 60,
+    "aliases": [
+     "spearmint",
+     "spearmint gum",
+     "wrigley spearmint",
+     "wrigleys",
+     "wrigleys gum",
+     "wrigley gum",
+     "wrigley"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "Launched in 1893, just months after Juicy Fruit."
+   },
+   {
+    "a": "Blow Pop",
+    "tier": 60,
+    "aliases": [
+     "blow pops",
+     "blowpop",
+     "blowpops",
+     "charms blow pop",
+     "charms blow pops",
+     "charm blow pops",
+     "blow pop minis"
+    ],
+    "src": [
+     6,
+     14
+    ]
+   },
+   {
+    "a": "Junior Mints",
+    "tier": 60,
+    "aliases": [
+     "junior mint",
+     "jr mints",
+     "jr mint",
+     "junor mints",
+     "juniors mints"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Dots",
+    "tier": 60,
+    "aliases": [
+     "dot",
+     "mason dots",
+     "dots gumdrops",
+     "gumdrops",
+     "gum drops",
+     "gumdrop",
+     "dots candy",
+     "tropical dots",
+     "ghost dots"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "Joined Tootsie in 1972 and is made at the Chicago plant."
+   },
+   {
+    "a": "Andes Mints",
+    "tier": 60,
+    "aliases": [
+     "andes",
+     "andes chocolate mints",
+     "andes mint",
+     "andes candies",
+     "creme de menthe thins",
+     "andies mints",
+     "olive garden mints",
+     "andes creme de menthe"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "Tootsie bought it in 2000, along with the factory in Delavan, Wisconsin."
+   },
+   {
+    "a": "Trolli",
+    "tier": 60,
+    "aliases": [
+     "trolli gummies",
+     "trolli gummy worms",
+     "sour brite crawlers",
+     "trolly",
+     "troli",
+     "sour gummy worms",
+     "brite crawlers",
+     "trolli sour worms"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Lemonhead",
+    "tier": 60,
+    "aliases": [
+     "lemonheads",
+     "lemon head",
+     "lemon heads",
+     "lemonhead candy",
+     "cherryhead",
+     "cherryheads",
+     "grapehead",
+     "grapeheads",
+     "applehead",
+     "appleheads",
+     "alexander the grape"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Ferrara makes about 2 million of them a day."
+   },
+   {
+    "a": "Now and Later",
+    "tier": 60,
+    "aliases": [
+     "now and laters",
+     "now n later",
+     "now n laters",
+     "now or later",
+     "now or laters",
+     "nowandlater",
+     "now later"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Taffy squares in 19 fruit flavors."
+   },
+   {
+    "a": "Fun Dip",
+    "tier": 60,
+    "aliases": [
+     "fundip",
+     "fun dips",
+     "fun dipp",
+     "lik m aid",
+     "lick em aid"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Debuted at 10 cents a packet."
+   },
+   {
+    "a": "Everlasting Gobstopper",
+    "tier": 60,
+    "aliases": [
+     "gobstopper",
+     "gobstoppers",
+     "everlasting gobstoppers",
+     "everlasting gob stopper",
+     "gob stopper",
+     "gob stoppers"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Pixy Stix",
+    "tier": 60,
+    "aliases": [
+     "pixie sticks",
+     "pixy sticks",
+     "pixie stix",
+     "pixy stick",
+     "pixie stick",
+     "pixi sticks",
+     "pixystix"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Flavored sugar in a straw since 1959."
+   },
+   {
+    "a": "Runts",
+    "tier": 60,
+    "aliases": [
+     "runt",
+     "runts candy",
+     "banana runts",
+     "fruit runts"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Launched in 1982."
+   },
+   {
+    "a": "Red Hots",
+    "tier": 60,
+    "aliases": [
+     "red hot",
+     "redhots",
+     "redhot",
+     "red hots candy",
+     "cinnamon imperials"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Created in the 1930s by Ferrara Pan Candy, back when it was a family firm."
+   },
+   {
+    "a": "Brach's Candy Corn",
+    "tier": 60,
+    "aliases": [
+     "candy corn",
+     "candy corns",
+     "candycorn",
+     "brachs candy corn",
+     "mellowcreme",
+     "mellowcreme pumpkins",
+     "candy pumpkins"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Mars Bar",
+    "tier": 60,
+    "aliases": [
+     "mars",
+     "mars bars",
+     "the mars bar",
+     "mars chocolate bar"
+    ],
+    "src": [
+     7,
+     8,
+     9
+    ],
+    "note": "Created in 1932 by Forrest Mars, the founder's son, in England."
+   },
+   {
+    "a": "Brach's",
+    "tier": 60,
+    "aliases": [
+     "brach",
+     "brachs candy",
+     "brachs caramels",
+     "brachs nougats",
+     "pick a mix",
+     "brachs jelly beans",
+     "caramel royals"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Began in 1904 as Brach's Palace of Sweets, a storefront on North Avenue."
+   },
+   {
+    "a": "Black Forest",
+    "tier": 60,
+    "aliases": [
+     "black forest gummies",
+     "black forest gummy bears",
+     "gummy bears",
+     "gummy bear",
+     "gummi bears",
+     "gummy worms",
+     "gummies",
+     "black forest fruit snacks"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Sugar Daddy",
+    "tier": 60,
+    "aliases": [
+     "sugar daddies",
+     "sugar daddys",
+     "sugardaddy",
+     "suger daddy"
+    ],
+    "src": [
+     4,
+     6
+    ],
+    "note": "A caramel lollipop from 1925, first sold under a different name."
+   },
+   {
+    "a": "Charleston Chew",
+    "tier": 60,
+    "aliases": [
+     "charleston chews",
+     "charlston chew",
+     "charlestown chew",
+     "charleston",
+     "charlie chew"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "Joined Tootsie in 1993, with Junior Mints and Sugar Daddy."
+   },
+   {
+    "a": "Dubble Bubble",
+    "tier": 60,
+    "aliases": [
+     "double bubble",
+     "dubble bubble gum",
+     "double bubble gum",
+     "dubble buble",
+     "gumballs",
+     "gumball",
+     "gum balls",
+     "home run bat",
+     "dubble bubble twist gum"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Caramel Apple Pops",
+    "tier": 60,
+    "aliases": [
+     "caramel apple pop",
+     "caramel apple lollipop",
+     "caramel apple lollipops",
+     "caramel apple suckers",
+     "carmel apple pops",
+     "caramel apple sucker"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Big Red",
+    "tier": 60,
+    "aliases": [
+     "big red gum",
+     "bigred",
+     "cinnamon gum",
+     "wrigleys big red"
+    ],
+    "src": [
+     7,
+     10
+    ]
+   },
+   {
+    "a": "Winterfresh",
+    "tier": 60,
+    "aliases": [
+     "winter fresh",
+     "winterfresh gum",
+     "winter fresh gum"
+    ],
+    "src": [
+     7,
+     10
+    ],
+    "note": "Launched in 1994 on the promise of icy cool breath."
+   },
+   {
+    "a": "Eclipse",
+    "tier": 60,
+    "aliases": [
+     "eclipse gum",
+     "eclipse mints",
+     "eclipse ice",
+     "eclispe"
+    ],
+    "src": [
+     7,
+     10
+    ]
+   },
+   {
+    "a": "Bubble Tape",
+    "tier": 60,
+    "aliases": [
+     "bubbletape",
+     "hubba bubba bubble tape",
+     "gum tape",
+     "hubba bubba tape"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "Big League Chew",
+    "tier": 60,
+    "aliases": [
+     "big league chews",
+     "big league chew gum",
+     "bigleague chew",
+     "big league"
+    ],
+    "src": [
+     10,
+     8
+    ],
+    "note": "A Wrigley gum until 2010, when it went to Ford Gum."
+   },
+   {
+    "a": "Atomic Fireball",
+    "tier": 60,
+    "aliases": [
+     "atomic fireballs",
+     "fireball",
+     "fireballs",
+     "atomic fire ball",
+     "fire balls",
+     "atomic fire balls"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Invented by Nello Ferrara in 1954. NASA flight controllers are fans."
+   },
+   {
+    "a": "Conversation Hearts",
+    "tier": 60,
+    "aliases": [
+     "candy hearts",
+     "brachs conversation hearts",
+     "conversation heart",
+     "candy heart",
+     "valentine hearts",
+     "brachs sweethearts",
+     "sweethearts"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Ferrara sells more of these than anyone."
+   },
+   {
+    "a": "Sugar Babies",
+    "tier": 85,
+    "aliases": [
+     "sugar baby",
+     "sugarbabies",
+     "sugar babys",
+     "suger babies"
+    ],
+    "src": [
+     4,
+     6
+    ],
+    "note": "The 1935 follow up to Sugar Daddy."
+   },
+   {
+    "a": "Razzles",
+    "tier": 85,
+    "aliases": [
+     "razzle",
+     "razzels",
+     "razzles gum",
+     "tropical razzles"
+    ],
+    "src": [
+     4,
+     6
+    ],
+    "note": "Starts as a candy, turns into a gum."
+   },
+   {
+    "a": "Cry Baby",
+    "tier": 85,
+    "aliases": [
+     "crybaby",
+     "cry babies",
+     "crybabies",
+     "cry baby gum",
+     "cry baby tears",
+     "crybaby gum"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Fluffy Stuff",
+    "tier": 85,
+    "aliases": [
+     "fluffy stuff cotton candy",
+     "cotton candy",
+     "fluffystuff",
+     "fluffy stuff cottontails"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Frooties",
+    "tier": 85,
+    "aliases": [
+     "frootie",
+     "fruities",
+     "fruitys",
+     "tootsie frooties",
+     "frutis"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Nik-L-Nip",
+    "tier": 85,
+    "aliases": [
+     "nik l nip",
+     "nickel nip",
+     "nickle nip",
+     "wax bottles",
+     "wax bottle",
+     "nik l nips",
+     "wax bottle candy",
+     "niklnip"
+    ],
+    "src": [
+     4,
+     6
+    ],
+    "note": "Tiny wax bottles full of fruit flavored liquid. Nearly a century old."
+   },
+   {
+    "a": "Wack-O-Wax",
+    "tier": 85,
+    "aliases": [
+     "wax lips",
+     "wacko wax",
+     "wack o wax lips",
+     "wax fangs",
+     "wax mustache",
+     "wacky wax",
+     "whack o wax",
+     "wax teeth",
+     "wax mustaches"
+    ],
+    "src": [
+     4,
+     6
+    ],
+    "note": "Edible lips, fangs and mustaches, first made in the early 1900s."
+   },
+   {
+    "a": "Cella's",
+    "tier": 85,
+    "aliases": [
+     "cella",
+     "cellas cherries",
+     "chocolate covered cherries",
+     "cellas cordials",
+     "cherry cordials",
+     "chocolate cherries",
+     "celas"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "Joined Tootsie in 1985."
+   },
+   {
+    "a": "Crows",
+    "tier": 85,
+    "aliases": [
+     "crow",
+     "black crows",
+     "crows licorice",
+     "mason crows"
+    ],
+    "src": [
+     5,
+     6
+    ],
+    "note": "Dots, but licorice."
+   },
+   {
+    "a": "Junior Caramels",
+    "tier": 85,
+    "aliases": [
+     "junior caramel",
+     "jr caramels",
+     "junior carmels"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Charms",
+    "tier": 85,
+    "aliases": [
+     "charm",
+     "charms squares",
+     "charms sour balls",
+     "tropical charms",
+     "charms candy",
+     "charms pops",
+     "charms flat pops"
+    ],
+    "src": [
+     5,
+     14
+    ],
+    "note": "Packed in combat rations until 2007. Troops had decided they were bad luck."
+   },
+   {
+    "a": "Freedent",
+    "tier": 85,
+    "aliases": [
+     "freedent gum",
+     "freedant",
+     "free dent"
+    ],
+    "src": [
+     10,
+     8
+    ]
+   },
+   {
+    "a": "Creme Savers",
+    "tier": 85,
+    "aliases": [
+     "cream savers",
+     "creme saver",
+     "cream saver",
+     "strawberry creme savers"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Maltesers",
+    "tier": 85,
+    "aliases": [
+     "malteser",
+     "maltesars",
+     "malteesers",
+     "maltezers"
+    ],
+    "src": [
+     7,
+     8
+    ],
+    "note": "Introduced in the U.K. in 1936."
+   },
+   {
+    "a": "Galaxy",
+    "tier": 85,
+    "aliases": [
+     "galaxy bar",
+     "galaxy chocolate",
+     "galaxy ripple",
+     "galaxy caramel",
+     "galaxy bubbles",
+     "galaxy honeycomb crisp"
+    ],
+    "src": [
+     7,
+     8,
+     9
+    ],
+    "note": "The same chocolate is Dove in America."
+   },
+   {
+    "a": "Bounty",
+    "tier": 85,
+    "aliases": [
+     "bounty bar",
+     "bountys",
+     "bounty chocolate",
+     "bounty bars"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Celebrations",
+    "tier": 85,
+    "aliases": [
+     "celebration",
+     "celebrations chocolates",
+     "mars celebrations"
+    ],
+    "src": [
+     7,
+     8
+    ],
+    "note": "A box of other Mars candies, shrunk. Launched in 1997."
+   },
+   {
+    "a": "Ethel M",
+    "tier": 85,
+    "aliases": [
+     "ethel m chocolates",
+     "ethel",
+     "ethel mars",
+     "ethel m chocolate"
+    ],
+    "src": [
+     7,
+     8
+    ],
+    "note": "Forrest Mars retired to Nevada and named a chocolate line for his mother."
+   },
+   {
+    "a": "Tru Fru",
+    "tier": 85,
+    "aliases": [
+     "trufru",
+     "true fru",
+     "true fruit",
+     "trufru strawberries",
+     "tru fruit",
+     "frozen chocolate strawberries"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Kudos",
+    "tier": 85,
+    "aliases": [
+     "kudos bar",
+     "kudos bars",
+     "kudos granola bar"
+    ],
+    "src": [
+     9,
+     8
+    ]
+   },
+   {
+    "a": "Boston Baked Beans",
+    "tier": 85,
+    "aliases": [
+     "boston beans",
+     "baked beans",
+     "boston baked bean",
+     "boston bake beans"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Candy coated peanuts. No beans. Sold since 1924."
+   },
+   {
+    "a": "Spree",
+    "tier": 85,
+    "aliases": [
+     "sprees",
+     "chewy spree",
+     "spree candy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bottle Caps",
+    "tier": 85,
+    "aliases": [
+     "bottle cap",
+     "bottlecaps",
+     "bottlecap",
+     "soda bottle caps"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Soda pop flavors, out since 1972."
+   },
+   {
+    "a": "Chuckles",
+    "tier": 85,
+    "aliases": [
+     "chuckle",
+     "chuckels",
+     "chuckles candy",
+     "chuckles jelly"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Five jelly colors since 1921. One of them is black."
+   },
+   {
+    "a": "Jujyfruits",
+    "tier": 85,
+    "aliases": [
+     "jujyfruit",
+     "jujy fruits",
+     "juju fruits",
+     "jujifruits",
+     "jujufruits",
+     "heide",
+     "jujy fruit",
+     "jujufruit"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Jujubes",
+    "tier": 85,
+    "aliases": [
+     "jujube",
+     "jujubees",
+     "juju bees",
+     "jujubee"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Goobers",
+    "tier": 85,
+    "aliases": [
+     "goober",
+     "gubers",
+     "chocolate covered peanuts"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Sno-Caps",
+    "tier": 85,
+    "aliases": [
+     "snow caps",
+     "snowcaps",
+     "snocaps",
+     "sno cap",
+     "snow cap",
+     "snocap"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Oh Henry!",
+    "tier": 85,
+    "aliases": [
+     "oh henry",
+     "o henry",
+     "oh henry bar",
+     "ohenry",
+     "oh henrys"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Chunky",
+    "tier": 85,
+    "aliases": [
+     "chunky bar",
+     "chunkys",
+     "chunkies"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Nips",
+    "tier": 85,
+    "aliases": [
+     "nips caramel",
+     "coffee nips",
+     "caramel nips",
+     "nip",
+     "coffee nip"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Jaw Busters",
+    "tier": 85,
+    "aliases": [
+     "jawbreaker",
+     "jawbreakers",
+     "jawbusters",
+     "jaw breaker",
+     "jaw breakers",
+     "jaw buster",
+     "jawbuster"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "The original 1919 jawbreaker, in five layers that change color."
+   },
+   {
+    "a": "Super Bubble",
+    "tier": 85,
+    "aliases": [
+     "superbubble",
+     "super bubble gum",
+     "super bubbles"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Individually wrapped bubble gum, first sold in 1946."
+   },
+   {
+    "a": "Fruit Stripe",
+    "tier": 85,
+    "aliases": [
+     "fruit stripe gum",
+     "fruit stripes",
+     "fruit striped gum",
+     "zebra gum",
+     "fruitstripe"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Ferrara discontinued it in 2024."
+   },
+   {
+    "a": "Bobs Candies",
+    "tier": 85,
+    "aliases": [
+     "bobs",
+     "candy canes",
+     "candy cane",
+     "bobs candy canes",
+     "bobs candy",
+     "bobs sweet stripes",
+     "bobs mints"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Its parent, Ferrara, is the largest producer of candy canes."
+   },
+   {
+    "a": "Funables",
+    "tier": 85,
+    "aliases": [
+     "funable",
+     "funables fruit snacks",
+     "fun ables",
+     "fruit snacks"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Brach's Star Brites",
+    "tier": 85,
+    "aliases": [
+     "star brites",
+     "star brite mints",
+     "starlight mints",
+     "starlight mint",
+     "peppermints",
+     "peppermint",
+     "peppermint candy",
+     "starbrites"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Maple Nut Goodies",
+    "tier": 85,
+    "aliases": [
+     "maple nut goodie",
+     "brachs maple nut goodies",
+     "maple nut"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Bridge Mix",
+    "tier": 85,
+    "aliases": [
+     "brachs bridge mix",
+     "chocolate bridge mix",
+     "bridgemix"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Malted Milk Balls",
+    "tier": 85,
+    "aliases": [
+     "malt balls",
+     "brachs malt balls",
+     "malted milk ball",
+     "malt ball",
+     "malted milk eggs",
+     "fiesta malted milk eggs"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Lemon Drops",
+    "tier": 85,
+    "aliases": [
+     "lemon drop",
+     "brachs lemon drops"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Terry's Chocolate Orange",
+    "tier": 85,
+    "aliases": [
+     "chocolate orange",
+     "terrys",
+     "terry chocolate orange",
+     "chocolate oranges",
+     "terrys orange",
+     "orange chocolate ball"
+    ],
+    "src": [
+     0,
+     11,
+     2
+    ],
+    "note": "Yes, really. Ferrara's French arm owns it."
+   },
+   {
+    "a": "Sugar Mama",
+    "tier": 100,
+    "aliases": [
+     "sugar mamas",
+     "sugar momma",
+     "sugar mamma",
+     "sugar mommy"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Child's Play",
+    "tier": 100,
+    "aliases": [
+     "childs play mix",
+     "childsplay",
+     "tootsie childs play"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Candy Blox",
+    "tier": 100,
+    "aliases": [
+     "candy blocks",
+     "lego candy",
+     "candy bricks",
+     "candyblox",
+     "candy legos"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Thrills",
+    "tier": 100,
+    "aliases": [
+     "thrills gum",
+     "thrill"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Polar Mint",
+    "tier": 100,
+    "aliases": [
+     "polar mints"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Tootsie Hoots",
+    "tier": 100,
+    "aliases": [
+     "hoots",
+     "tootsie hoot",
+     "hoot"
+    ],
+    "src": [
+     5
+    ],
+    "note": "New in 2026: a chewy center in a thin candy shell."
+   },
+   {
+    "a": "Minstrels",
+    "tier": 100,
+    "aliases": [
+     "galaxy minstrels",
+     "minstrel"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Airwaves",
+    "tier": 100,
+    "aliases": [
+     "airwaves gum",
+     "air waves",
+     "airwave"
+    ],
+    "src": [
+     7,
+     10
+    ]
+   },
+   {
+    "a": "Excel",
+    "tier": 100,
+    "aliases": [
+     "excel gum",
+     "excell",
+     "excel mints",
+     "excel mist"
+    ],
+    "src": [
+     10,
+     8
+    ]
+   },
+   {
+    "a": "American Heritage Chocolate",
+    "tier": 100,
+    "aliases": [
+     "american heritage",
+     "american heritage chocolates"
+    ],
+    "src": [
+     7,
+     8
+    ],
+    "note": "Developed by Mars in 2006 to taste like chocolate's distant past."
+   },
+   {
+    "a": "Balisto",
+    "tier": 100,
+    "aliases": [
+     "balisto bar",
+     "ballisto"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Hotel Chocolat",
+    "tier": 100,
+    "aliases": [
+     "hotel chocolate",
+     "hotel chocolats"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Revels",
+    "tier": 100,
+    "aliases": [
+     "revel",
+     "mars revels"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Marathon",
+    "tier": 100,
+    "aliases": [
+     "marathon bar",
+     "marathon bars"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Munch",
+    "tier": 100,
+    "aliases": [
+     "munch bar",
+     "snickers munch",
+     "munch bars"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Forever Yours",
+    "tier": 100,
+    "aliases": [
+     "forever yours bar"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Fling",
+    "tier": 100,
+    "aliases": [
+     "fling bar",
+     "mars fling",
+     "flings"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Amicelli",
+    "tier": 100,
+    "aliases": [
+     "amiceli",
+     "amicelli wafers"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Turin",
+    "tier": 100,
+    "aliases": [
+     "chocolates turin",
+     "turin chocolates"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "A. Korkunov",
+    "tier": 100,
+    "aliases": [
+     "korkunov",
+     "korkunov chocolate"
+    ],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Callard & Bowser",
+    "tier": 100,
+    "aliases": [
+     "callard and bowser suchard",
+     "callard bowser",
+     "callard and bowsers"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "PB Max",
+    "tier": 100,
+    "aliases": [
+     "pbmax",
+     "pb max bar",
+     "peanut butter max"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "M-Azing",
+    "tier": 100,
+    "aliases": [
+     "mazing",
+     "m azing bar"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Summit",
+    "tier": 100,
+    "aliases": [
+     "summit bar",
+     "summit cookie bars",
+     "summit cookie bar"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Banjo",
+    "tier": 100,
+    "aliases": [
+     "banjo bar",
+     "banjo candy bar"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Pacers",
+    "tier": 100,
+    "aliases": [
+     "pacer"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Spangles",
+    "tier": 100,
+    "aliases": [
+     "spangle"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Topic",
+    "tier": 100,
+    "aliases": [
+     "topic bar"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Treets",
+    "tier": 100,
+    "aliases": [
+     "treet",
+     "treets peanut"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Flyte",
+    "tier": 100,
+    "aliases": [
+     "flyte bar",
+     "flight bar"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Bliss",
+    "tier": 100,
+    "aliases": [
+     "bliss bar",
+     "bliss candy bar"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Royals",
+    "tier": 100,
+    "aliases": [
+     "royal",
+     "mars royals"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "AquaDrops",
+    "tier": 100,
+    "aliases": [
+     "aqua drops",
+     "aquadrop"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Lucas",
+    "tier": 100,
+    "aliases": [
+     "lucas candy",
+     "lucas mexican candy",
+     "lucas chamoy"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Alert",
+    "tier": 100,
+    "aliases": [
+     "alert gum",
+     "alert energy gum",
+     "caffeine gum",
+     "energy gum"
+    ],
+    "src": [
+     8,
+     10
+    ],
+    "note": "Caffeinated gum from 2013. Wrigley paused it once the FDA had questions."
+   },
+   {
+    "a": "Alpine",
+    "tier": 100,
+    "aliases": [
+     "alpine gum",
+     "alpine throat relief gum"
+    ],
+    "src": [
+     8,
+     10
+    ],
+    "note": "Sold only in Canada, for sore throats. Discontinued in 2005."
+   },
+   {
+    "a": "Surpass",
+    "tier": 100,
+    "aliases": [
+     "surpass gum"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Ouch!",
+    "tier": 100,
+    "aliases": [
+     "ouch",
+     "ouch gum",
+     "ouch bubble gum"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Rondo",
+    "tier": 100,
+    "aliases": [
+     "rondo mints"
+    ],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Lockets",
+    "tier": 100,
+    "aliases": [
+     "locket"
+    ],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Tunes",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "Sugus",
+    "tier": 100,
+    "aliases": [
+     "suguss",
+     "sugus chews"
+    ],
+    "src": [
+     8,
+     10
+    ]
+   },
+   {
+    "a": "P.K.",
+    "tier": 100,
+    "aliases": [
+     "pk",
+     "pk gum",
+     "wrigleys pk",
+     "p k gum"
+    ],
+    "src": [
+     10
+    ],
+    "note": "A gum named for Philip K. Wrigley, the founder's son."
+   },
+   {
+    "a": "Solano",
+    "tier": 100,
+    "aliases": [
+     "solano candy"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Boomer",
+    "tier": 100,
+    "aliases": [
+     "boomer gum",
+     "boomers"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Pim Pom",
+    "tier": 100,
+    "aliases": [
+     "pimpom",
+     "pim poms",
+     "pimpoms"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Cool Air",
+    "tier": 100,
+    "aliases": [
+     "coolair",
+     "cool air gum"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Big Boy",
+    "tier": 100,
+    "aliases": [
+     "big boy gum"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Big G",
+    "tier": 100,
+    "aliases": [
+     "big g gum"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "TaTa",
+    "tier": 100,
+    "aliases": [
+     "ta ta",
+     "tatas"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Rain-Blo",
+    "tier": 100,
+    "aliases": [
+     "rainblo",
+     "rain blow",
+     "rainblow",
+     "rainblo gumballs"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Double Dipped Peanuts",
+    "tier": 100,
+    "aliases": [
+     "double dipped peanut",
+     "double dip peanuts",
+     "brachs double dipped peanuts"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Chocolate Stars",
+    "tier": 100,
+    "aliases": [
+     "brachs chocolate stars",
+     "chocolate star"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Almond Supremes",
+    "tier": 100,
+    "aliases": [
+     "almond supreme"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Spice Drops",
+    "tier": 100,
+    "aliases": [
+     "spice drop",
+     "brachs spice drops",
+     "spiced gumdrops"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Jelly Bird Eggs",
+    "tier": 100,
+    "aliases": [
+     "bird eggs",
+     "jelly eggs",
+     "brachs bird eggs"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Farley's",
+    "tier": 100,
+    "aliases": [
+     "farley",
+     "farleys gummies",
+     "farleys fruit snacks"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Sathers",
+    "tier": 100,
+    "aliases": [
+     "sather",
+     "sathers candy"
+    ],
+    "src": [
+     2,
+     13
+    ]
+   },
+   {
+    "a": "Long Fellers",
+    "tier": 100,
+    "aliases": [
+     "long feller",
+     "longfellers"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Try-umph",
+    "tier": 100,
+    "aliases": [
+     "tryumph",
+     "triumph gum",
+     "try umph gum"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Stretch Island",
+    "tier": 100,
+    "aliases": [
+     "stretch island fruit leather",
+     "fruit leather",
+     "stretch island fruit"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Carambar",
+    "tier": 100,
+    "aliases": [
+     "carambars",
+     "caranbar"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Lutti",
+    "tier": 100,
+    "aliases": [
+     "luttis",
+     "lutti gummies"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Krema",
+    "tier": 100,
+    "aliases": [
+     "kremas",
+     "krema candy"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Vichy Pastilles",
+    "tier": 100,
+    "aliases": [
+     "vichy",
+     "pastilles vichy",
+     "vichy mints",
+     "vichy pastille"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Poulain",
+    "tier": 100,
+    "aliases": [
+     "chocolat poulain",
+     "poulain chocolate"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Michoko",
+    "tier": 100,
+    "aliases": [
+     "michokos",
+     "michoco"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Malabar",
+    "tier": 100,
+    "aliases": [
+     "malabar gum",
+     "malabars"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "La Pie Qui Chante",
+    "tier": 100,
+    "aliases": [
+     "pie qui chante"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Dulciora",
+    "tier": 100,
+    "aliases": [
+     "dulcioras"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Suchard",
+    "tier": 100,
+    "aliases": [
+     "rocher suchard",
+     "suchard rocher",
+     "suchard chocolate"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Disqueti",
+    "tier": 100,
+    "aliases": [
+     "disquete",
+     "disquetis"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Gomets",
+    "tier": 100,
+    "aliases": [
+     "gomet",
+     "gometes"
+    ],
+    "src": [
+     0,
+     12,
+     2
+    ],
+    "note": "Brazilian. Ferrara bought its maker, Dori, in 2023."
+   },
+   {
+    "a": "Tubo",
+    "tier": 100,
+    "aliases": [
+     "tubos",
+     "dori tubo"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Another Brazilian one, from Dori."
+   },
+   {
+    "a": "Yogurte100",
+    "tier": 100,
+    "aliases": [
+     "yogurte 100",
+     "yogurte",
+     "yogurt 100"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Bolete",
+    "tier": 100,
+    "aliases": [
+     "boletes",
+     "bolete gum"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Lua Cheia",
+    "tier": 100,
+    "aliases": [
+     "luacheia"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Facepop",
+    "tier": 100,
+    "aliases": [
+     "face pop",
+     "facepops",
+     "face pops"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Jubes",
+    "tier": 100,
+    "aliases": [
+     "dori jubes"
+    ],
+    "src": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chicago-ohare-airlines",
+  "category": "chicago",
+  "prompt": "Name an airline you can fly out of O'Hare.",
+  "hint": "Any time in 2026 or 2027. Regional brands count.",
+  "rule": "Any airline or regional brand with scheduled passenger flights from O'Hare at some point in 2026, or announced to start in 2027. This includes Southwest and Spirit, which left in 2026, and Condor, which starts in May 2027. Regional operators with an O'Hare base (SkyWest, Republic, GoJet, Envoy) count; other regional operators are accepted under the brand they fly for, and Avianca's national units count as Avianca. Cargo airlines, codeshares, charters, HiSky (planned for 2026 but never started) and airlines gone before 2026 (Air New Zealand, Cape Air, Southern Airways Express) do not count.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/O%27Hare_International_Airport",
+    "title": "O'Hare International Airport: airlines and destinations (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/w/index.php?title=O%27Hare_International_Airport&oldid=1330662841",
+    "title": "O'Hare airlines and destinations as of Jan. 1, 2026 (Wikipedia)"
+   },
+   {
+    "url": "https://abc7chicago.com/post/southwest-airlines-discontinue-flights-chicagos-ohare-airport-june-continue-service-midway/18710361/",
+    "title": "Southwest to discontinue O'Hare flights in June (ABC7)"
+   },
+   {
+    "url": "https://www.opb.org/article/2026/05/02/spirit-airlines-says-it-will-cease-operations/",
+    "title": "Spirit Airlines ceases operations (NPR/OPB)"
+   },
+   {
+    "url": "https://airlinegeeks.com/2026/07/30/condor-adds-new-u-s-route/",
+    "title": "Condor Adds New U.S. Route (AirlineGeeks)"
+   },
+   {
+    "url": "https://www.travelweek.ca/news/airlines/porters-ytz-chicago-flights-heading-for-ord-instead-of-mdw-as-of-sept-1-report/",
+    "title": "Porter's Chicago flights heading for ORD (Travelweek)"
+   },
+   {
+    "url": "https://airlinegeeks.com/2026/11/12/philippine-airlines-launches-new-u-s-route/",
+    "title": "Philippine Airlines Launches New U.S. Route (AirlineGeeks)"
+   },
+   {
+    "url": "https://www.cbsnews.com/chicago/news/first-direct-flight-cairo-egypt-departs-chicago-ohare/",
+    "title": "First direct flight to Cairo departs from O'Hare (CBS Chicago)"
+   },
+   {
+    "url": "https://www.aveloair.com/flights/chicago-to-new-haven",
+    "title": "Flights from Chicago (O'Hare) to New Haven (Avelo)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SkyWest_Airlines",
+    "title": "SkyWest Airlines (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Republic_Airways",
+    "title": "Republic Airways (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Envoy_Air",
+    "title": "Envoy Air (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/GoJet_Airlines",
+    "title": "GoJet Airlines (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Delta_Connection",
+    "title": "Delta Connection (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/American_Eagle_(airline_brand)",
+    "title": "American Eagle (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/United_Express",
+    "title": "United Express (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jazz_Aviation",
+    "title": "Jazz Aviation (Wikipedia)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "United Airlines",
+    "tier": 10,
+    "aliases": [
+     "united",
+     "ua",
+     "ual",
+     "united air",
+     "untied"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "American Airlines",
+    "tier": 10,
+    "aliases": [
+     "american",
+     "aa",
+     "american air",
+     "american airline",
+     "americn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Delta Air Lines",
+    "tier": 10,
+    "aliases": [
+     "delta",
+     "delta airlines",
+     "delta air",
+     "dl"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Southwest Airlines",
+    "tier": 30,
+    "aliases": [
+     "southwest",
+     "south west",
+     "sw",
+     "southwest air",
+     "swa",
+     "southwestern"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "It quit O'Hare in June 2026 but stayed at Midway."
+   },
+   {
+    "a": "Spirit Airlines",
+    "tier": 30,
+    "aliases": [
+     "spirit",
+     "spirit air",
+     "nk",
+     "sprit"
+    ],
+    "src": [
+     1,
+     3
+    ],
+    "note": "It shut down entirely in May 2026."
+   },
+   {
+    "a": "Frontier Airlines",
+    "tier": 30,
+    "aliases": [
+     "frontier",
+     "frontier air",
+     "fronteir"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "JetBlue",
+    "tier": 30,
+    "aliases": [
+     "jet blue",
+     "jetblue airways",
+     "jet blue airlines",
+     "jetblu"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Alaska Airlines",
+    "tier": 30,
+    "aliases": [
+     "alaska",
+     "alaskan",
+     "alaskan airlines",
+     "alaska air"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "British Airways",
+    "tier": 30,
+    "aliases": [
+     "british",
+     "ba",
+     "british air",
+     "british airlines",
+     "british airway"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lufthansa",
+    "tier": 30,
+    "aliases": [
+     "luftansa",
+     "lufthanza",
+     "lufthansa airlines",
+     "lufthansa german airlines",
+     "german airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Emirates",
+    "tier": 30,
+    "aliases": [
+     "emirates airlines",
+     "emirates airline",
+     "emirate",
+     "fly emirates"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Air France",
+    "tier": 30,
+    "aliases": [
+     "airfrance",
+     "france",
+     "af",
+     "french airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Air Canada",
+    "tier": 30,
+    "aliases": [
+     "aircanada",
+     "canada",
+     "canadian airlines",
+     "air canada rouge"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Qatar Airways",
+    "tier": 60,
+    "aliases": [
+     "qatar",
+     "qatar airlines",
+     "qatar air",
+     "quatar"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Air India",
+    "tier": 60,
+    "aliases": [
+     "airindia",
+     "india",
+     "indian airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Turkish Airlines",
+    "tier": 60,
+    "aliases": [
+     "turkish",
+     "turkish air",
+     "turkish airline",
+     "turkey airlines",
+     "thy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Korean Air",
+    "tier": 60,
+    "aliases": [
+     "korean",
+     "korean airlines",
+     "korea air",
+     "koreanair"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Japan Airlines",
+    "tier": 60,
+    "aliases": [
+     "jal",
+     "japan",
+     "japan air",
+     "japanese airlines",
+     "japan air lines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "All Nippon Airways",
+    "tier": 60,
+    "aliases": [
+     "ana",
+     "all nippon",
+     "nippon",
+     "nippon airways",
+     "all nippon airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cathay Pacific",
+    "tier": 60,
+    "aliases": [
+     "cathay",
+     "cathay airlines",
+     "cathay pacific airways",
+     "cathy pacific",
+     "cx"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "KLM",
+    "tier": 60,
+    "aliases": [
+     "klm royal dutch airlines",
+     "royal dutch airlines",
+     "royal dutch",
+     "dutch airlines",
+     "klm airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Iberia",
+    "tier": 60,
+    "aliases": [
+     "iberia airlines",
+     "iberian",
+     "iberian airlines",
+     "iberia air"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Aer Lingus",
+    "tier": 60,
+    "aliases": [
+     "air lingus",
+     "aerlingus",
+     "lingus",
+     "aer lingus airlines",
+     "irish airlines"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Dublin is its one nonstop from here."
+   },
+   {
+    "a": "Swiss International Air Lines",
+    "tier": 60,
+    "aliases": [
+     "swiss",
+     "swiss air",
+     "swissair",
+     "swiss airlines",
+     "swiss international",
+     "swiss international airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Etihad Airways",
+    "tier": 60,
+    "aliases": [
+     "etihad",
+     "etihad airlines",
+     "ethihad",
+     "ettihad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "LOT Polish Airlines",
+    "tier": 60,
+    "aliases": [
+     "lot",
+     "polish airlines",
+     "lot polish",
+     "polish",
+     "lot airlines"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Flies nonstop to both Warsaw and Kraków."
+   },
+   {
+    "a": "EVA Air",
+    "tier": 60,
+    "aliases": [
+     "eva",
+     "evaair",
+     "eva airways",
+     "eva airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Icelandair",
+    "tier": 60,
+    "aliases": [
+     "iceland air",
+     "iceland",
+     "icelandic",
+     "icelandic air",
+     "icelandic airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Aeroméxico",
+    "tier": 60,
+    "aliases": [
+     "aeromexico",
+     "aero mexico",
+     "air mexico",
+     "mexican airlines",
+     "aeromexico connect"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sun Country Airlines",
+    "tier": 60,
+    "aliases": [
+     "sun country",
+     "suncountry",
+     "sun country air"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Knoxville and Asheville are due to join its O'Hare map in May 2027."
+   },
+   {
+    "a": "Volaris",
+    "tier": 60,
+    "aliases": [
+     "volaris airlines",
+     "volaris air",
+     "voaris",
+     "volares"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Puebla, Querétaro and Morelia are all on its O'Hare list."
+   },
+   {
+    "a": "United Express",
+    "tier": 60,
+    "aliases": [
+     "united regional",
+     "united express airlines",
+     "mesa",
+     "mesa airlines",
+     "commuteair",
+     "commute air"
+    ],
+    "src": [
+     0,
+     15
+    ]
+   },
+   {
+    "a": "American Eagle",
+    "tier": 60,
+    "aliases": [
+     "eagle",
+     "american eagle airlines",
+     "aa eagle",
+     "psa",
+     "psa airlines",
+     "piedmont",
+     "piedmont airlines"
+    ],
+    "src": [
+     0,
+     14
+    ]
+   },
+   {
+    "a": "Viva",
+    "tier": 85,
+    "aliases": [
+     "viva aerobus",
+     "vivaaerobus",
+     "viva aero bus",
+     "viva airlines",
+     "aerobus",
+     "viva mexico"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ethiopian Airlines",
+    "tier": 85,
+    "aliases": [
+     "ethiopian",
+     "ethiopia airlines",
+     "ethiopian air",
+     "ethopian airlines",
+     "ethiopia"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Scandinavian Airlines",
+    "tier": 85,
+    "aliases": [
+     "sas",
+     "scandinavian",
+     "scandinavian air",
+     "scandinavian airlines system",
+     "sas airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Finnair",
+    "tier": 85,
+    "aliases": [
+     "finn air",
+     "fin air",
+     "finnish airlines",
+     "finland airlines"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A summer visitor, with seasonal flights to Helsinki."
+   },
+   {
+    "a": "TAP Air Portugal",
+    "tier": 85,
+    "aliases": [
+     "tap",
+     "air portugal",
+     "tap portugal",
+     "portugal airlines",
+     "tap airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Austrian Airlines",
+    "tier": 85,
+    "aliases": [
+     "austrian",
+     "austria airlines",
+     "austrian air"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "ITA Airways",
+    "tier": 85,
+    "aliases": [
+     "ita",
+     "ita airlines",
+     "italia trasporto aereo",
+     "alitalia",
+     "italian airlines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Copa Airlines",
+    "tier": 85,
+    "aliases": [
+     "copa",
+     "copa air",
+     "compania panamena",
+     "copa panama"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Avianca",
+    "tier": 85,
+    "aliases": [
+     "avianca airlines",
+     "avianca costa rica",
+     "avianca el salvador",
+     "taca",
+     "avianca colombia"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Philippine Airlines",
+    "tier": 85,
+    "aliases": [
+     "philippine",
+     "philippines airlines",
+     "philippine air",
+     "philippines",
+     "pal",
+     "phillipine airlines",
+     "filipino airlines"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Its November 2026 debut was the first nonstop between the Philippines and the Midwest."
+   },
+   {
+    "a": "EgyptAir",
+    "tier": 85,
+    "aliases": [
+     "egypt air",
+     "egypt",
+     "egyptian airlines",
+     "egyptian air",
+     "egypt airlines"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "The first Cairo flight left on a Sunday morning in June 2026."
+   },
+   {
+    "a": "WestJet",
+    "tier": 85,
+    "aliases": [
+     "west jet",
+     "westjet airlines",
+     "west jet airlines"
+    ],
+    "src": [
+     0
+    ],
+    "note": "One seasonal route, to Calgary."
+   },
+   {
+    "a": "Porter Airlines",
+    "tier": 85,
+    "aliases": [
+     "porter",
+     "porter air",
+     "flyporter",
+     "fly porter"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "Moved over from Midway in September 2026, flying to Billy Bishop in Toronto."
+   },
+   {
+    "a": "Avelo Airlines",
+    "tier": 85,
+    "aliases": [
+     "avelo",
+     "avelo air",
+     "avello"
+    ],
+    "src": [
+     0,
+     8
+    ],
+    "note": "One seasonal O'Hare route, to New Haven."
+   },
+   {
+    "a": "SkyWest Airlines",
+    "tier": 85,
+    "aliases": [
+     "skywest",
+     "sky west",
+     "sky west airlines"
+    ],
+    "src": [
+     9,
+     15
+    ],
+    "note": "Your ticket says United or American. It has a hub here for both."
+   },
+   {
+    "a": "Delta Connection",
+    "tier": 85,
+    "aliases": [
+     "delta connect",
+     "delta connection airlines",
+     "delta regional",
+     "endeavor",
+     "endeavor air",
+     "endeavour"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "Air Canada Express",
+    "tier": 85,
+    "aliases": [
+     "canada express",
+     "air canada jazz",
+     "jazz",
+     "jazz aviation",
+     "jazz air"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "Condor",
+    "tier": 100,
+    "aliases": [
+     "condor airlines",
+     "condor air",
+     "condor flugdienst"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Daily Frankfurt flights are due to begin May 14, 2027."
+   },
+   {
+    "a": "Royal Jordanian",
+    "tier": 100,
+    "aliases": [
+     "jordanian",
+     "royal jordanian airlines",
+     "jordanian airlines",
+     "royal jordan",
+     "jordan airlines"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Nonstop to Amman."
+   },
+   {
+    "a": "Air Serbia",
+    "tier": 100,
+    "aliases": [
+     "airserbia",
+     "serbia",
+     "serbian airlines",
+     "serbian air"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Nonstop to Belgrade."
+   },
+   {
+    "a": "Arajet",
+    "tier": 100,
+    "aliases": [
+     "ara jet",
+     "arajet airlines",
+     "arrajet"
+    ],
+    "src": [
+     0
+    ],
+    "note": "One destination from O'Hare: Punta Cana."
+   },
+   {
+    "a": "Contour Airlines",
+    "tier": 100,
+    "aliases": [
+     "contour",
+     "contour air",
+     "contour aviation",
+     "countour"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Its O'Hare map includes Kirksville, Manistee and Cape Girardeau."
+   },
+   {
+    "a": "Denver Air Connection",
+    "tier": 100,
+    "aliases": [
+     "denver air",
+     "denver airlines",
+     "key lime air",
+     "key lime",
+     "denver connection"
+    ],
+    "src": [
+     0
+    ],
+    "note": "From here it goes to Ironwood, Muskegon and Jackson, Tennessee. Not Denver."
+   },
+   {
+    "a": "Republic Airways",
+    "tier": 100,
+    "aliases": [
+     "republic",
+     "republic airlines",
+     "republic air"
+    ],
+    "src": [
+     10,
+     15
+    ]
+   },
+   {
+    "a": "GoJet Airlines",
+    "tier": 100,
+    "aliases": [
+     "gojet",
+     "go jet",
+     "go jet airlines"
+    ],
+    "src": [
+     12,
+     15
+    ],
+    "note": "It flies as United Express and bases crews at O'Hare."
+   },
+   {
+    "a": "Envoy Air",
+    "tier": 100,
+    "aliases": [
+     "envoy",
+     "envoy airlines",
+     "envoy airways"
+    ],
+    "src": [
+     11,
+     14
+    ],
+    "note": "It flies as American Eagle and has a crew base at O'Hare."
+   }
+  ]
+ },
+ {
+  "id": "chicago-title-years",
+  "category": "chicago",
+  "prompt": "Name a year a Chicago pro team won it all.",
+  "hint": "Major leagues. The year they clinched, or the NFL season.",
+  "rule": "Accept the calendar year in which a Chicago major league team clinched its league title: NFL (Bears, Cardinals), MLB, NBA, NHL, WNBA, MLS, NASL (Sting), Federal League and Negro leagues, plus 1986 for the Super Bowl played that January. Before the World Series, a first place finish counts unless the team then lost a postseason series, so 1901 and the White Stockings of 1870 are in, the tied years 1882 and 1885 are in and 1886 is out. As a generous edge, also accept Fire U.S. Open Cups, the Wolves' Turner and Calder Cups and top league titles by the Rush, Bandits and Hounds. Reject pennants, division and conference titles that ended in a loss, the opening year of an NBA or NHL season, college titles, and other minor, regional, semi-pro or amateur teams. A bare two digit year means the most recent match.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_pre-World_Series_baseball_champions",
+    "title": "List of pre-World Series baseball champions, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sports_in_Chicago",
+    "title": "Sports in Chicago, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Chicago_Bears_seasons",
+    "title": "List of Chicago Bears seasons, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Super_Bowl_XX",
+    "title": "Super Bowl XX, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Cardinals",
+    "title": "Chicago Cardinals, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Chicago_Cubs_seasons",
+    "title": "List of Chicago Cubs seasons, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Chicago_White_Sox_seasons",
+    "title": "List of Chicago White Sox seasons, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Whales",
+    "title": "Chicago Whales, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_American_Giants",
+    "title": "Chicago American Giants, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Chicago_Blackhawks_seasons",
+    "title": "List of Chicago Blackhawks seasons, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Sting",
+    "title": "Chicago Sting, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Fire_FC",
+    "title": "Chicago Fire FC, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Sky",
+    "title": "Chicago Sky, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Wolves",
+    "title": "Chicago Wolves, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Rush",
+    "title": "Chicago Rush, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Bandits",
+    "title": "Chicago Bandits, Wikipedia"
+   },
+   {
+    "url": "https://www.chicagohounds.com/?p=9201",
+    "title": "Chicago Hounds Crowned 2026 Major League Rugby Champions"
+   }
+  ],
+  "answers": [
+   {
+    "a": "1870",
+    "tier": 100,
+    "aliases": [
+     "1870 white stockings",
+     "white stockings 1870",
+     "1870 cubs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "2016",
+    "tier": 10,
+    "aliases": [
+     "16",
+     "2016 cubs",
+     "cubs 2016",
+     "2016 bandits",
+     "bandits 2016",
+     "2016 world series",
+     "16 cubs"
+    ],
+    "src": [
+     1,
+     5,
+     15
+    ],
+    "note": "The Cubs' first title since 1908. The Bandits won pro softball the same year."
+   },
+   {
+    "a": "1985",
+    "tier": 10,
+    "aliases": [
+     "85",
+     "1985 bears",
+     "bears 1985",
+     "85 bears",
+     "super bowl xx",
+     "super bowl 20",
+     "1985-86",
+     "super bowl shuffle"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "The season year. The Super Bowl itself was played in January 1986."
+   },
+   {
+    "a": "1998",
+    "tier": 10,
+    "aliases": [
+     "98",
+     "1998 bulls",
+     "bulls 1998",
+     "1997-98",
+     "1998 fire",
+     "fire 1998",
+     "1998 wolves",
+     "wolves 1998",
+     "1998 nba finals",
+     "1998 open cup",
+     "1998 nba championship",
+     "1998 mls cup",
+     "last dance",
+     "the last dance"
+    ],
+    "src": [
+     1,
+     11,
+     13
+    ],
+    "note": "The Bulls, the Fire and the Wolves all won titles."
+   },
+   {
+    "a": "1996",
+    "tier": 30,
+    "aliases": [
+     "96",
+     "1996 bulls",
+     "bulls 1996",
+     "1995-96",
+     "1996 nba finals",
+     "1996 nba championship"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "1997",
+    "tier": 30,
+    "aliases": [
+     "97",
+     "1997 bulls",
+     "bulls 1997",
+     "1996-97",
+     "1997 nba finals",
+     "1997 nba championship"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "1991",
+    "tier": 30,
+    "aliases": [
+     "91",
+     "1991 bulls",
+     "bulls 1991",
+     "1990-91",
+     "1991 nba finals",
+     "1991 nba championship"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "2010",
+    "tier": 30,
+    "aliases": [
+     "10",
+     "2010 blackhawks",
+     "blackhawks 2010",
+     "2010 hawks",
+     "2009-10",
+     "2010 stanley cup"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "2015",
+    "tier": 30,
+    "aliases": [
+     "15",
+     "2015 blackhawks",
+     "blackhawks 2015",
+     "2015 hawks",
+     "2014-15",
+     "2015 bandits",
+     "bandits 2015",
+     "2015 stanley cup"
+    ],
+    "src": [
+     1,
+     9,
+     15
+    ]
+   },
+   {
+    "a": "2013",
+    "tier": 30,
+    "aliases": [
+     "13",
+     "2013 blackhawks",
+     "blackhawks 2013",
+     "2013 hawks",
+     "2012-13",
+     "2013 stanley cup"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "2005",
+    "tier": 30,
+    "aliases": [
+     "05",
+     "2005 white sox",
+     "white sox 2005",
+     "2005 sox",
+     "2005 world series"
+    ],
+    "src": [
+     1,
+     6
+    ]
+   },
+   {
+    "a": "1992",
+    "tier": 60,
+    "aliases": [
+     "92",
+     "1992 bulls",
+     "bulls 1992",
+     "1991-92",
+     "1992 nba finals",
+     "1992 nba championship"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "1993",
+    "tier": 60,
+    "aliases": [
+     "93",
+     "1993 bulls",
+     "bulls 1993",
+     "1992-93",
+     "1993 nba finals",
+     "1993 nba championship"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "2021",
+    "tier": 60,
+    "aliases": [
+     "21",
+     "2021 sky",
+     "sky 2021",
+     "2021 wnba finals"
+    ],
+    "src": [
+     1,
+     12
+    ],
+    "note": "The Sky went 16-16 in the regular season, then won it all as a 6 seed."
+   },
+   {
+    "a": "1908",
+    "tier": 60,
+    "aliases": [
+     "1908 cubs",
+     "cubs 1908",
+     "1908 world series"
+    ],
+    "src": [
+     1,
+     5
+    ],
+    "note": "The Cubs waited 108 seasons for the next one."
+   },
+   {
+    "a": "1986",
+    "tier": 60,
+    "aliases": [
+     "86",
+     "1986 bears",
+     "bears 1986",
+     "january 1986",
+     "jan 1986",
+     "1986 super bowl"
+    ],
+    "src": [
+     3
+    ],
+    "note": "Super Bowl XX was played January 26, 1986. The Bears won 46 to 10."
+   },
+   {
+    "a": "2026",
+    "tier": 60,
+    "aliases": [
+     "26",
+     "2026 hounds",
+     "hounds 2026"
+    ],
+    "src": [
+     16
+    ],
+    "note": "The Hounds won Major League Rugby with a perfect season. The final was 35 to 17."
+   },
+   {
+    "a": "1907",
+    "tier": 85,
+    "aliases": [
+     "1907 cubs",
+     "cubs 1907",
+     "1907 world series"
+    ],
+    "src": [
+     1,
+     5
+    ]
+   },
+   {
+    "a": "1906",
+    "tier": 85,
+    "aliases": [
+     "1906 white sox",
+     "white sox 1906",
+     "1906 sox",
+     "1906 world series"
+    ],
+    "src": [
+     1,
+     6
+    ],
+    "note": "The White Sox beat the Cubs in the World Series, four games to two."
+   },
+   {
+    "a": "1917",
+    "tier": 85,
+    "aliases": [
+     "1917 white sox",
+     "white sox 1917",
+     "1917 sox",
+     "1917 world series"
+    ],
+    "src": [
+     1,
+     6
+    ]
+   },
+   {
+    "a": "1961",
+    "tier": 85,
+    "aliases": [
+     "61",
+     "1961 blackhawks",
+     "blackhawks 1961",
+     "1961 hawks",
+     "1960-61",
+     "1961 stanley cup"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "1963",
+    "tier": 85,
+    "aliases": [
+     "63",
+     "1963 bears",
+     "bears 1963"
+    ],
+    "src": [
+     1,
+     2,
+     10
+    ],
+    "note": "The city's last major title until the Sting won in 1981."
+   },
+   {
+    "a": "1934",
+    "tier": 85,
+    "aliases": [
+     "34",
+     "1934 blackhawks",
+     "blackhawks 1934",
+     "1934 hawks",
+     "1933-34",
+     "1934 stanley cup"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "1938",
+    "tier": 85,
+    "aliases": [
+     "38",
+     "1938 blackhawks",
+     "blackhawks 1938",
+     "1938 hawks",
+     "1937-38",
+     "1938 stanley cup"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "1940",
+    "tier": 85,
+    "aliases": [
+     "40",
+     "1940 bears",
+     "bears 1940"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The Bears beat Washington 73 to 0 for the title."
+   },
+   {
+    "a": "1946",
+    "tier": 85,
+    "aliases": [
+     "46",
+     "1946 bears",
+     "bears 1946"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "2006",
+    "tier": 85,
+    "aliases": [
+     "06",
+     "2006 fire",
+     "fire 2006",
+     "2006 rush",
+     "rush 2006",
+     "2006 open cup"
+    ],
+    "src": [
+     11,
+     14
+    ],
+    "note": "The Rush won ArenaBowl XX, 69 to 61. The Fire won the U.S. Open Cup."
+   },
+   {
+    "a": "2022",
+    "tier": 85,
+    "aliases": [
+     "22",
+     "2022 wolves",
+     "wolves 2022",
+     "2021-22"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "1933",
+    "tier": 85,
+    "aliases": [
+     "33",
+     "1933 bears",
+     "bears 1933"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "1941",
+    "tier": 85,
+    "aliases": [
+     "41",
+     "1941 bears",
+     "bears 1941"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "1943",
+    "tier": 85,
+    "aliases": [
+     "43",
+     "1943 bears",
+     "bears 1943"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "1932",
+    "tier": 100,
+    "aliases": [
+     "32",
+     "1932 bears",
+     "bears 1932",
+     "1932 american giants",
+     "american giants 1932",
+     "1932 chicago american giants"
+    ],
+    "src": [
+     1,
+     2,
+     8
+    ],
+    "note": "The Bears' season included the NFL's first playoff game."
+   },
+   {
+    "a": "1921",
+    "tier": 100,
+    "aliases": [
+     "1921 bears",
+     "bears 1921",
+     "1921 american giants",
+     "american giants 1921",
+     "1921 chicago american giants"
+    ],
+    "src": [
+     1,
+     2,
+     8
+    ]
+   },
+   {
+    "a": "1947",
+    "tier": 100,
+    "aliases": [
+     "47",
+     "1947 cardinals",
+     "cardinals 1947"
+    ],
+    "src": [
+     1,
+     4
+    ],
+    "note": "The Cardinals played football here long before Arizona. This was their second title."
+   },
+   {
+    "a": "1925",
+    "tier": 100,
+    "aliases": [
+     "1925 cardinals",
+     "cardinals 1925"
+    ],
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": "1981",
+    "tier": 100,
+    "aliases": [
+     "81",
+     "1981 sting",
+     "sting 1981",
+     "1981 soccer bowl"
+    ],
+    "src": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": "1984",
+    "tier": 100,
+    "aliases": [
+     "84",
+     "1984 sting",
+     "sting 1984",
+     "1984 soccer bowl"
+    ],
+    "src": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": "2008",
+    "tier": 100,
+    "aliases": [
+     "08",
+     "2008 wolves",
+     "wolves 2008",
+     "2007-08",
+     "2008 bandits",
+     "bandits 2008"
+    ],
+    "src": [
+     13,
+     15
+    ]
+   },
+   {
+    "a": "2000",
+    "tier": 100,
+    "aliases": [
+     "00",
+     "2000 fire",
+     "fire 2000",
+     "2000 wolves",
+     "wolves 2000",
+     "1999-00",
+     "2000 open cup"
+    ],
+    "src": [
+     11,
+     13
+    ]
+   },
+   {
+    "a": "2002",
+    "tier": 100,
+    "aliases": [
+     "02",
+     "2002 wolves",
+     "wolves 2002",
+     "2001-02"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "2003",
+    "tier": 100,
+    "aliases": [
+     "03",
+     "2003 fire",
+     "fire 2003",
+     "2003 open cup"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "2011",
+    "tier": 100,
+    "aliases": [
+     "11",
+     "2011 bandits",
+     "bandits 2011"
+    ],
+    "src": [
+     15
+    ],
+    "note": "The Bandits went 20-20, then won the softball title."
+   },
+   {
+    "a": "1915",
+    "tier": 100,
+    "aliases": [
+     "1915 whales",
+     "whales 1915"
+    ],
+    "src": [
+     7
+    ],
+    "note": "The Whales won the Federal League and played in what is now Wrigley Field."
+   },
+   {
+    "a": "1920",
+    "tier": 100,
+    "aliases": [
+     "1920 american giants",
+     "american giants 1920",
+     "1920 chicago american giants"
+    ],
+    "src": [
+     8
+    ],
+    "note": "The American Giants won the Negro National League, then won the next two."
+   },
+   {
+    "a": "1922",
+    "tier": 100,
+    "aliases": [
+     "1922 american giants",
+     "american giants 1922",
+     "1922 chicago american giants"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "1926",
+    "tier": 100,
+    "aliases": [
+     "1926 american giants",
+     "american giants 1926",
+     "1926 chicago american giants"
+    ],
+    "src": [
+     1,
+     8
+    ]
+   },
+   {
+    "a": "1927",
+    "tier": 100,
+    "aliases": [
+     "1927 american giants",
+     "american giants 1927",
+     "1927 chicago american giants"
+    ],
+    "src": [
+     1,
+     8
+    ]
+   },
+   {
+    "a": "1901",
+    "tier": 100,
+    "aliases": [
+     "1901 white sox",
+     "white sox 1901",
+     "1901 sox"
+    ],
+    "src": [
+     6
+    ],
+    "note": "The White Sox won the first American League pennant. No World Series yet."
+   },
+   {
+    "a": "1876",
+    "tier": 100,
+    "aliases": [
+     "1876 white stockings",
+     "white stockings 1876",
+     "1876 cubs"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "1880",
+    "tier": 100,
+    "aliases": [
+     "1880 white stockings",
+     "white stockings 1880",
+     "1880 cubs"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "1881",
+    "tier": 100,
+    "aliases": [
+     "1881 white stockings",
+     "white stockings 1881",
+     "1881 cubs"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "1882",
+    "tier": 100,
+    "aliases": [
+     "1882 white stockings",
+     "white stockings 1882",
+     "1882 cubs"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "1885",
+    "tier": 100,
+    "aliases": [
+     "1885 white stockings",
+     "white stockings 1885",
+     "1885 cubs"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "The World Series against St. Louis ended in a 3-3-1 tie."
+   }
+  ]
+ },
+ {
+  "id": "chicago-bordering-suburbs",
+  "category": "chicago",
+  "prompt": "Name a suburb that touches Chicago.",
+  "hint": "City, town or village. Even a corner counts.",
+  "rule": "Any incorporated city, town or village whose boundary meets the Chicago city limits in the Census Bureau's January 2026 boundary file, O'Hare included, even at a single corner. There are 35: 34 in Illinois, plus Hammond, Indiana. Near misses do not count: Berwyn, Lyons and Bridgeview come close but do not touch. Chicago neighborhoods, townships and counties do not count.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+    "title": "Incorporated Places boundaries, January 2026 (US Census Bureau TIGERweb)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Evanston,_Illinois",
+    "title": "Evanston, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Oak_Park,_Illinois",
+    "title": "Oak Park, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Skokie,_Illinois",
+    "title": "Skokie, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rosemont,_Illinois",
+    "title": "Rosemont, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hammond,_Indiana",
+    "title": "Hammond, Indiana (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Evergreen_Park,_Illinois",
+    "title": "Evergreen Park, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lincolnwood,_Illinois",
+    "title": "Lincolnwood, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Park_Ridge,_Illinois",
+    "title": "Park Ridge, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Elk_Grove_Village,_Illinois",
+    "title": "Elk Grove Village, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Calumet_City,_Illinois",
+    "title": "Calumet City, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dolton,_Illinois",
+    "title": "Dolton, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/River_Forest,_Illinois",
+    "title": "River Forest, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Franklin_Park,_Illinois",
+    "title": "Franklin Park, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bensenville,_Illinois",
+    "title": "Bensenville, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Alsip,_Illinois",
+    "title": "Alsip, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Riverdale,_Illinois",
+    "title": "Riverdale, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Norridge,_Illinois",
+    "title": "Norridge, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Summit,_Illinois",
+    "title": "Summit, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bedford_Park,_Illinois",
+    "title": "Bedford Park, Illinois (Wikipedia)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Burnham,_Illinois",
+    "title": "Burnham, Illinois (Wikipedia)"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Evanston",
+    "tier": 10,
+    "aliases": [
+     "evenston",
+     "evanstown",
+     "evanstan",
+     "evanston il",
+     "evanston illinois",
+     "northwestern",
+     "e town"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Northwestern was founded in 1851, before the city around it was incorporated."
+   },
+   {
+    "a": "Oak Park",
+    "tier": 10,
+    "aliases": [
+     "oakpark",
+     "oak prk",
+     "oak park il",
+     "oak park illinois",
+     "village of oak park",
+     "oak pk"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Frank Lloyd Wright settled here in 1889. It split from Cicero in 1902."
+   },
+   {
+    "a": "Skokie",
+    "tier": 30,
+    "aliases": [
+     "skokie il",
+     "skokie illinois",
+     "skokey",
+     "skoky",
+     "skoki",
+     "village of skokie",
+     "niles center"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Formerly Niles Center. It long billed itself as The World's Largest Village."
+   },
+   {
+    "a": "Cicero",
+    "tier": 30,
+    "aliases": [
+     "cicero il",
+     "cicero illinois",
+     "town of cicero",
+     "cisero",
+     "cicerro",
+     "cicaro"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rosemont",
+    "tier": 30,
+    "aliases": [
+     "rosemont il",
+     "rosemont illinois",
+     "rosement",
+     "rosmont",
+     "rosemount",
+     "village of rosemont"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Population 3,952, plus the Allstate Arena."
+   },
+   {
+    "a": "Hammond, Indiana",
+    "tier": 30,
+    "aliases": [
+     "hammond",
+     "hammond in",
+     "hammond ind",
+     "hamond",
+     "hammon",
+     "city of hammond"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "The only city in Indiana that borders Chicago."
+   },
+   {
+    "a": "Oak Lawn",
+    "tier": 30,
+    "aliases": [
+     "oaklawn",
+     "oak lawn il",
+     "oak lawn illinois",
+     "oak laun",
+     "village of oak lawn",
+     "oak lawns"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Evergreen Park",
+    "tier": 60,
+    "aliases": [
+     "evergreen",
+     "evergreen pk",
+     "evergreen park il",
+     "ever green park",
+     "evergreen park illinois",
+     "evergreenpark"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Chicago is its neighbor on the north, the east and the south."
+   },
+   {
+    "a": "Lincolnwood",
+    "tier": 60,
+    "aliases": [
+     "lincoln wood",
+     "lincolnwood il",
+     "lincolnwood illinois",
+     "linconwood",
+     "lincolwood",
+     "tessville"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Used to be called Tessville."
+   },
+   {
+    "a": "Des Plaines",
+    "tier": 60,
+    "aliases": [
+     "desplaines",
+     "des plains",
+     "des plaines il",
+     "des planes",
+     "desplains",
+     "des plaines illinois",
+     "de plaines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Park Ridge",
+    "tier": 60,
+    "aliases": [
+     "parkridge",
+     "park ridge il",
+     "park ridge illinois",
+     "park rige",
+     "city of park ridge",
+     "brickton"
+    ],
+    "src": [
+     0,
+     8
+    ],
+    "note": "Once called Pennyville, then Brickton, for its clay."
+   },
+   {
+    "a": "Niles",
+    "tier": 60,
+    "aliases": [
+     "niles il",
+     "niles illinois",
+     "nile",
+     "village of niles",
+     "nyles"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Elk Grove Village",
+    "tier": 60,
+    "aliases": [
+     "elk grove",
+     "elkgrove",
+     "elk grove il",
+     "elkgrove village",
+     "elk grove village il",
+     "village of elk grove village",
+     "village of elk grove"
+    ],
+    "src": [
+     0,
+     9
+    ],
+    "note": "Officially the Village of Elk Grove Village."
+   },
+   {
+    "a": "Calumet City",
+    "tier": 60,
+    "aliases": [
+     "cal city",
+     "calumet city il",
+     "calumet city illinois",
+     "calamet city",
+     "calument city",
+     "west hammond",
+     "cal city il"
+    ],
+    "src": [
+     0,
+     10
+    ],
+    "note": "Locals say Cal City. Its two water towers are painted as smiley faces."
+   },
+   {
+    "a": "Blue Island",
+    "tier": 60,
+    "aliases": [
+     "blueisland",
+     "blue island il",
+     "blue island illinois",
+     "blue iland",
+     "city of blue island",
+     "blue isle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dolton",
+    "tier": 60,
+    "aliases": [
+     "dolton il",
+     "dolton illinois",
+     "dalton",
+     "doltan",
+     "village of dolton",
+     "dolten"
+    ],
+    "src": [
+     0,
+     11
+    ],
+    "note": "Pope Leo XIV grew up here."
+   },
+   {
+    "a": "River Forest",
+    "tier": 60,
+    "aliases": [
+     "riverforest",
+     "river forest il",
+     "river forest illinois",
+     "river forrest",
+     "village of river forest",
+     "river forrest il"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Elmwood Park",
+    "tier": 60,
+    "aliases": [
+     "elmwood",
+     "elmwood park il",
+     "elmwood pk",
+     "elm wood park",
+     "elmwood park illinois",
+     "elmwoodpark"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Franklin Park",
+    "tier": 85,
+    "aliases": [
+     "franklin",
+     "franklin park il",
+     "franklin pk",
+     "franklin park illinois",
+     "franklinpark",
+     "village of franklin park"
+    ],
+    "src": [
+     0,
+     13
+    ],
+    "note": "Named for Lesser Franklin, a real estate broker."
+   },
+   {
+    "a": "Schiller Park",
+    "tier": 85,
+    "aliases": [
+     "schiller",
+     "schiller park il",
+     "shiller park",
+     "schiler park",
+     "schiller pk",
+     "schiller park illinois",
+     "shiller"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bensenville",
+    "tier": 85,
+    "aliases": [
+     "bensenville il",
+     "bensonville",
+     "bensinville",
+     "benson ville",
+     "bensenvile",
+     "bensenville illinois"
+    ],
+    "src": [
+     0,
+     14
+    ],
+    "note": "It was first known as Tioga."
+   },
+   {
+    "a": "Burbank",
+    "tier": 85,
+    "aliases": [
+     "burbank il",
+     "burbank illinois",
+     "city of burbank",
+     "berbank",
+     "burbanks",
+     "burbank il 60459"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Alsip",
+    "tier": 85,
+    "aliases": [
+     "alsip il",
+     "alsip illinois",
+     "village of alsip",
+     "allsip",
+     "alsop",
+     "alsips"
+    ],
+    "src": [
+     0,
+     15
+    ],
+    "note": "Named after Frank Alsip, who owned the brickyard."
+   },
+   {
+    "a": "Riverdale",
+    "tier": 85,
+    "aliases": [
+     "river dale",
+     "riverdale il",
+     "riverdale illinois",
+     "village of riverdale",
+     "riverdail",
+     "riverdel"
+    ],
+    "src": [
+     0,
+     16
+    ],
+    "note": "There is also a Riverdale inside Chicago, right across the line."
+   },
+   {
+    "a": "Norridge",
+    "tier": 85,
+    "aliases": [
+     "norridge il",
+     "norridge illinois",
+     "noridge",
+     "norrige",
+     "norwridge",
+     "village of norridge"
+    ],
+    "src": [
+     0,
+     17
+    ],
+    "note": "With Harwood Heights, it forms an island with Chicago on all sides."
+   },
+   {
+    "a": "Harwood Heights",
+    "tier": 85,
+    "aliases": [
+     "harwood",
+     "harwood hts",
+     "harwood heights il",
+     "hardwood heights",
+     "harwood height",
+     "harwood heights illinois"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Summit",
+    "tier": 85,
+    "aliases": [
+     "summit il",
+     "summit illinois",
+     "summit argo",
+     "argo",
+     "argo summit",
+     "village of summit",
+     "sumit"
+    ],
+    "src": [
+     0,
+     18
+    ],
+    "note": "Named for the highest point on the Chicago Portage."
+   },
+   {
+    "a": "Bedford Park",
+    "tier": 85,
+    "aliases": [
+     "bedford",
+     "bedford park il",
+     "bedford pk",
+     "bedford park illinois",
+     "bedfordpark",
+     "village of bedford park"
+    ],
+    "src": [
+     0,
+     19
+    ],
+    "note": "Population 602, along with vast amounts of heavy industry."
+   },
+   {
+    "a": "River Grove",
+    "tier": 85,
+    "aliases": [
+     "rivergrove",
+     "river grove il",
+     "river grove illinois",
+     "village of river grove",
+     "river groves",
+     "river grv"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Calumet Park",
+    "tier": 85,
+    "aliases": [
+     "calumet pk",
+     "calumet park il",
+     "calamet park",
+     "calument park",
+     "cal park",
+     "calumet park illinois",
+     "village of calumet park"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Stickney",
+    "tier": 85,
+    "aliases": [
+     "stickney il",
+     "stickney illinois",
+     "village of stickney",
+     "stickny",
+     "stikney",
+     "stickney village"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Burnham",
+    "tier": 100,
+    "aliases": [
+     "burnham il",
+     "burnham illinois",
+     "village of burnham",
+     "burnam",
+     "bernham",
+     "burnhum"
+    ],
+    "src": [
+     0,
+     20
+    ],
+    "note": "It has a Chicago ZIP code, 60633."
+   },
+   {
+    "a": "Forest View",
+    "tier": 100,
+    "aliases": [
+     "forestview",
+     "forest view il",
+     "forrest view",
+     "forest view illinois",
+     "village of forest view",
+     "forest vew"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hometown",
+    "tier": 100,
+    "aliases": [
+     "home town",
+     "hometown il",
+     "hometown illinois",
+     "city of hometown",
+     "home town il",
+     "hometowne"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Merrionette Park",
+    "tier": 100,
+    "aliases": [
+     "merrionette",
+     "marionette park",
+     "merionette park",
+     "marionette",
+     "merrionette park il",
+     "merrionett park",
+     "merionette"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chicago-state-streets",
+  "category": "chicago",
+  "prompt": "Name a U.S. state that is also a Chicago street.",
+  "hint": "Full state name only. Jersey and York do not count.",
+  "rule": "Accept any of the 50 states whose full name is the name of an official street, avenue, place, boulevard, terrace or parkway inside Chicago city limits, whatever it was named for. Both city street files give exactly these 15. Reject partial matches (Jersey Avenue, York Road, Rhodes Avenue, Indianapolis Avenue), Columbia (not a state), suburban streets, honorary signs and streets that no longer exist.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://data.cityofchicago.org/resource/i6bp-fvbx.json?$limit=5000",
+    "title": "Chicago Street Names, City of Chicago Data Portal"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/pr57-gg9e.json?$select=distinct%20street_nam,pre_dir,street_typ&$limit=9000",
+    "title": "Street Center Lines, City of Chicago Data Portal"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Chicago_placename_etymologies",
+    "title": "List of Chicago placename etymologies, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Michigan_Avenue_(Chicago)",
+    "title": "Michigan Avenue (Chicago), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/California_station_(CTA_Blue_Line)",
+    "title": "California station (CTA Blue Line), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ohio_Street_Beach",
+    "title": "Ohio Street Beach, Wikipedia"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/find-a-location",
+    "title": "Find a Location, UChicago Medicine"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/875_North_Michigan_Avenue",
+    "title": "875 North Michigan Avenue, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Michigan",
+    "tier": 10,
+    "aliases": [
+     "michigan avenue",
+     "michigan ave",
+     "mich ave",
+     "mich",
+     "mi",
+     "mag mile",
+     "michagan",
+     "lower michigan"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "Michigan Avenue is named for the lake."
+   },
+   {
+    "a": "Washington",
+    "tier": 10,
+    "aliases": [
+     "washington street",
+     "washington st",
+     "washington boulevard",
+     "washington blvd",
+     "washington state",
+     "wa",
+     "washingtin"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The street is named for George, not the state."
+   },
+   {
+    "a": "Illinois",
+    "tier": 30,
+    "aliases": [
+     "illinois street",
+     "illinois st",
+     "lower illinois",
+     "il",
+     "illinios",
+     "illinoise",
+     "ilinois"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ohio",
+    "tier": 30,
+    "aliases": [
+     "ohio street",
+     "ohio st",
+     "ohio street beach",
+     "oh",
+     "ohio feeder",
+     "ohoi"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "a": "California",
+    "tier": 30,
+    "aliases": [
+     "california avenue",
+     "california ave",
+     "california boulevard",
+     "california terrace",
+     "cali",
+     "ca",
+     "calif",
+     "californa"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "The Blue Line station named for it is at 2211 North California."
+   },
+   {
+    "a": "Indiana",
+    "tier": 30,
+    "aliases": [
+     "indiana avenue",
+     "indiana ave",
+     "indiana parkway",
+     "ind",
+     "in",
+     "indianna"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maryland",
+    "tier": 30,
+    "aliases": [
+     "maryland avenue",
+     "maryland ave",
+     "md",
+     "maryland av",
+     "marryland",
+     "marylin"
+    ],
+    "src": [
+     0,
+     1,
+     6
+    ],
+    "note": "UChicago Medicine's mailing address is 5841 South Maryland."
+   },
+   {
+    "a": "Delaware",
+    "tier": 60,
+    "aliases": [
+     "delaware place",
+     "delaware pl",
+     "delaware street",
+     "de",
+     "deleware",
+     "delawear"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "The Hancock tower on Michigan also has an entrance at 175 East Delaware."
+   },
+   {
+    "a": "Wisconsin",
+    "tier": 60,
+    "aliases": [
+     "wisconsin street",
+     "wisconsin st",
+     "wisc",
+     "wi",
+     "wisconson",
+     "winsconsin"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Virginia",
+    "tier": 85,
+    "aliases": [
+     "virginia avenue",
+     "virginia ave",
+     "va",
+     "virgina",
+     "virgina avenue"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Iowa",
+    "tier": 85,
+    "aliases": [
+     "iowa street",
+     "iowa st",
+     "ia",
+     "iowa avenue",
+     "ioway"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Montana",
+    "tier": 85,
+    "aliases": [
+     "montana street",
+     "montana st",
+     "mt",
+     "montanna",
+     "montana avenue"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kentucky",
+    "tier": 100,
+    "aliases": [
+     "kentucky avenue",
+     "kentucky ave",
+     "ky",
+     "kentuky",
+     "kentucky street",
+     "kentuckey"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Kentucky Avenue covers two blocks of addresses, 4800 to 4999 North."
+   },
+   {
+    "a": "Vermont",
+    "tier": 100,
+    "aliases": [
+     "vermont street",
+     "vermont st",
+     "vt",
+     "vermount",
+     "vermont avenue"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "New Hampshire",
+    "tier": 100,
+    "aliases": [
+     "new hampshire avenue",
+     "new hampshire ave",
+     "nh",
+     "n hampshire",
+     "new hamshire",
+     "new hampshir"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "New Hampshire Avenue runs only from 5628 to 5799 North."
+   }
+  ]
  }
 ]

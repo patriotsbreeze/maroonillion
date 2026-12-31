@@ -3,7 +3,7 @@
 The seven prompts for each day, without the answers. Day 0 is the set for testers; day 1 is Tuesday, January 5, 2027.
 The order inside a day is by category here. From day 2 on, the game shuffles it.
 
-The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 14 they start to repeat.
+The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 20 they start to repeat.
 
 ## Day 0: for testers, before launch
 
@@ -154,3 +154,63 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 - **Hyde Park:** Name something you can order at Valois.
 - **Chicago:** Name a Chicago museum outside UChicago.
 - **Wild card:** Name a Dungeons & Dragons class.
+
+## Day 15: Tuesday, January 19, 2027
+
+- **Campus:** Name a UChicago shuttle, past or present.
+- **Academics:** Name a national fellowship the College helps students win.
+- **Lore:** Name a punctuation mark.
+- **People:** Name a character from the original Wizard of Oz.
+- **Hyde Park:** Name something that debuted or got famous at the 1893 World's Fair.
+- **Chicago:** Name a nickname for Chicago.
+- **Wild card:** Name an animal at Lincoln Park Zoo.
+
+## Day 16: Wednesday, January 20, 2027
+
+- **Campus:** Name something UChicago tells you to pack for the dorm.
+- **Academics:** Name a book in the title of a UChicago class.
+- **Lore:** Name a UChicago intramural sport or game.
+- **People:** Name a Chicago team or college mascot.
+- **Hyde Park:** Name a street you can turn onto from Lake Shore Drive.
+- **Chicago:** Name a candy made by Mars, Ferrara or Tootsie Roll.
+- **Wild card:** Name a word you can spell with the letters in UCHICAGO.
+
+## Day 17: Thursday, January 21, 2027
+
+- **Campus:** Name a campus building older than sliced bread.
+- **Academics:** Name an econ class at UChicago.
+- **Lore:** Name a fictional character who went to UChicago.
+- **People:** Name someone interviewed in The Last Dance.
+- **Hyde Park:** Name a city, state or country with its own Hyde Park.
+- **Chicago:** Name an airline you can fly out of O'Hare.
+- **Wild card:** Name a Cap'n Crunch cereal.
+
+## Day 18: Friday, January 22, 2027
+
+- **Campus:** Name a spot in Ida Noyes Hall.
+- **Academics:** Name a country in a UChicago class title.
+- **Lore:** Name something named after Barack Obama.
+- **People:** Name a character from Grease.
+- **Hyde Park:** Name a Kilwins ice cream flavor.
+- **Chicago:** Name a year a Chicago pro team won it all.
+- **Wild card:** Name a work by Plato.
+
+## Day 19: Saturday, January 23, 2027
+
+- **Campus:** Name somewhere ArtsPass gets you in free or cheap.
+- **Academics:** Name a psych class at UChicago.
+- **Lore:** Name a movie Doc Films is showing this quarter.
+- **People:** Name someone who played for the 2016 Cubs.
+- **Hyde Park:** Name a Hyde Park store that isn't about food.
+- **Chicago:** Name a suburb that touches Chicago.
+- **Wild card:** Name something Kevin uses against the burglars in Home Alone.
+
+## Day 20: Sunday, January 24, 2027
+
+- **Campus:** Name a campus building that starts with S.
+- **Academics:** Name a telescope or observatory UChicago astronomers work with.
+- **Lore:** Name a U.S. president since UChicago was founded.
+- **People:** Name a character from Shameless.
+- **Hyde Park:** Name a country that showed up at the 1893 World's Fair.
+- **Chicago:** Name a U.S. state that is also a Chicago street.
+- **Wild card:** Name a song from the musical Chicago.
