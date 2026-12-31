@@ -14,8 +14,10 @@ else if (cmd === "hide" && day && who) {
   for (const r of found) aws("update-item", "--key", JSON.stringify({ pk: { S: `board#${Number(day)}` }, sk: r.key }), "--update-expression", "REMOVE #n", "--expression-attribute-names", '{"#n":"name"}');
   console.log(found.length ? `Hidden: ${found.length}` : "Nobody by that name");
 } else if (cmd === "feedback") {
-  const items = aws("query", "--key-condition-expression", "pk = :p", "--expression-attribute-values", '{":p":{"S":"report#feedback"}}').Items;
-  for (const x of items) console.log(`${x.n.N}x  ${x.sk.S}`);
+  const under = (pk) => aws("query", "--key-condition-expression", "pk = :p", "--expression-attribute-values", JSON.stringify({ ":p": { S: pk } })).Items;
+  for (const x of under("feedback#0").sort((a, b) => a.at.S.localeCompare(b.at.S))) console.log(`${x.at.S.slice(0, 16).replace("T", " ")}  ${x.text.S}`);
+  // Notes sent before each tester had a row of their own.
+  for (const x of under("report#feedback")) console.log(`${x.n.N}x  ${x.sk.S}`);
 } else if (cmd === "reports") {
   const items = aws("scan", "--filter-expression", "begins_with(pk, :r)", "--expression-attribute-values", '{":r":{"S":"report#"}}').Items;
   console.table(items.filter((x) => x.pk.S !== "report#feedback").map((x) => ({ prompt: x.pk.S.slice(7), guess: x.sk.S, n: Number(x.n.N) })).sort((a, b) => b.n - a.n));

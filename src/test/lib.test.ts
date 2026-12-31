@@ -1,12 +1,15 @@
 import { describe, expect, it, vi } from "vitest";
-import { distance, match, norm } from "@/lib/match";
+import { bank, promptsOn, warmupPrompts } from "@/lib/bank";
+import { distance, match, norm, type Matchable } from "@/lib/match";
 import { cleanName } from "@/lib/names";
 import { CATEGORIES } from "@/lib/rules";
 import { change, load, stats, type Save, type SavedDay } from "@/lib/save";
-import { promptsForDay } from "@/lib/schedule";
+import { promptsForDay, rng } from "@/lib/schedule";
 import { DynamoStore } from "@/lib/dynamo";
 import { FileStore, type Store } from "@/lib/store";
 import { answer, ask, board, feedback, finish, start, status } from "@/lib/game";
+import { fakeDynamo } from "./fake-dynamo";
+import { match as reference, norm as referenceNorm } from "./match-reference";
 import { addDays, chicagoDay, chicagoMidnight, dayFromNumber, dayNumber, LAUNCH_AT, nextMidnight } from "@/lib/time";
 
 describe("time", () => {
@@ -62,6 +65,31 @@ describe("match", () => {
     expect(match("eckhart librery", list)).toEqual({ kind: "hit", index: 1 });
   });
   it("counts swapped letters once", () => expect(distance("reg", "rge")).toBe(1));
+  it("weighs the nearest answers against each other", () => {
+    expect(match("maplewoxd", [{ a: "Maplewood" }, { a: "Mapleword" }])).toEqual({ kind: "miss" });
+    expect(match("maplewoxd", [{ a: "Maplewood" }, { a: "Maplewo" }])).toEqual({ kind: "close", index: 0 });
+    expect(match("maplewoxd", [{ a: "Maplewood", aliases: ["maplewold"] }])).toEqual({ kind: "hit", index: 0 });
+    expect(match("xaplewood", [{ a: "Maplewood", aliases: ["xaplewoo"] }])).toEqual({ kind: "close", index: 0 });
+    expect(match("xaplewood", [{ a: "xaplewoo", aliases: ["Maplewood"] }])).toEqual({ kind: "hit", index: 0 });
+  });
+  // match-reference.ts is the first matcher: slow, simple, and right by definition.
+  it("judges as the reference does", () => {
+    const next = rng(1890), pick = <T,>(xs: readonly T[]) => xs[Math.floor(next() * xs.length)], letters = "abcdeilnorst 1é";
+    const spoil = (s: string) => { for (let n = Math.floor(next() * 4); n > 0; n--) { const i = Math.floor(next() * (s.length + 1)), k = next(); s = k < 0.3 ? s.slice(0, i) + s.slice(i + 1) : k < 0.6 ? s.slice(0, i) + pick([...letters]) + s.slice(i) : k < 0.8 ? s.slice(0, i) + pick([...letters]) + s.slice(i + 1) : s.slice(0, i) + (s[i + 1] ?? "") + (s[i] ?? "") + s.slice(i + 2); } return s; };
+    const cut = (s: string) => { const w = s.split(" ").filter(() => next() < 0.7); return next() < 0.3 ? w.reverse().join(" ") : w.join(next() < 0.2 ? "" : " "); };
+    const compare = (guess: string, list: Matchable[], exact = false) => expect(match(guess, list, exact), `${guess} in ${list.length > 9 ? list[0].a : JSON.stringify(list)}`).toEqual(reference(guess, list, exact));
+    for (const p of Object.values(bank).flat().concat(warmupPrompts, promptsOn(0))) if (p.answers.length <= 170) for (let i = 0; i < 8; i++) {
+      const x = pick(p.answers), name = pick([x.a, ...(x.aliases ?? [])]);
+      expect(norm(name)).toBe(referenceNorm(name));
+      compare(pick([spoil(name), cut(name), spoil(cut(name))]), p.answers, i === 0);
+    }
+    // Tiny invented lists, where ties are common.
+    const words = ["maple", "mapel", "maples", "hall", "house", "the", "ab", "abc", "abcd", "stone", "store", "55", "56", ""], name = () => Array.from({ length: 1 + Math.floor(next() * 3) }, () => pick(words)).join(" ");
+    for (let i = 0; i < 2500; i++) {
+      const list = Array.from({ length: 1 + Math.floor(next() * 4) }, () => ({ a: name(), aliases: next() < 0.4 ? [name()] : undefined }));
+      compare(next() < 0.7 ? spoil(name()) : spoil(pick(list).a), list);
+    }
+  }, 30000);
 });
 
 describe("schedule", () => {
@@ -96,9 +124,9 @@ describe("names", () => {
   });
 });
 
-// Also runs against a real table: TEST_TABLE=<name> npm test
-const stores: [string, () => Store][] = [["file", () => new FileStore(null)]];
-if (process.env.TEST_TABLE) stores.push(["table", () => new DynamoStore(process.env.TEST_TABLE!)]);
+// The table is a stand-in on this machine. For a real one: TEST_TABLE=<name> npm test
+if (!process.env.TEST_TABLE) await fakeDynamo();
+const stores: [string, () => Store][] = [["file", () => new FileStore(null)], ["table", () => new DynamoStore(process.env.TEST_TABLE ?? "fake")]];
 describe.each(stores)("%s store", (_, make) => {
   const day = 1e6 + Math.floor(Math.random() * 1e9), q = `q${day}`, me = { id: "r1", day, player: "p1" };
   const play = async (s: Store, n: number, points: number, name: string | null, house: string | null, at = 5000) => {
@@ -131,9 +159,31 @@ describe.each(stores)("%s store", (_, make) => {
     expect(b.top.map((t) => t.name)).toEqual(["A", "B", "C", "Ash"]);
     expect(b.players).toBe(5);
     expect(b.houses).toEqual([{ house: "Snell", players: 3, average: 76.7 }]);
-    expect(await s.rank(day, 60)).toEqual({ above: 2, players: 5 });
+    expect(await s.rank(day, "x4", 60)).toEqual({ above: 2, players: 5 });
+    expect(await s.rank(day, "not saved", 0)).toEqual({ above: 5, players: 6 });
     expect(await s.tally(q)).toEqual({ x: 2, rare: 3 });
     expect(await s.tally(`${q}b`)).toEqual({ "": 1 });
+  });
+  it("opens the run with its first clock, or with the first clock that lands", async () => {
+    const r = { id: "f", day: day + 2, player: "f" }, lost = { ...r, id: "g", player: "g" };
+    expect((await s.openRun(r, { prompt: `${q}f`, now: 5000 })).picks).toMatchObject([{ idx: 0, prompt_id: `${q}f`, answered_at: null }]);
+    expect((await s.openRun({ ...r, id: "other" }, { prompt: `${q}f`, now: 9000 })).picks.map((p) => p.started_at)).toEqual([new Date(5000).toISOString()]);
+    expect(await s.startPick(r, 0, `${q}f`, 9000)).toBe(5000);
+    expect(await s.startPick(lost, 0, `${q}f`, 6000)).toBe(6000); // the write that opens the run never landed
+    expect((await s.openRun({ ...lost, id: "late" })).run.id).toBe("g");
+    await expect(s.startPick({ ...lost, id: "late" }, 1, `${q}f`, 1)).rejects.toThrow("no such run");
+  });
+  it("fills in what was lost when the run ends, and keeps what was not", async () => {
+    const r = { id: "h", day: day + 3, player: "h" }, played = ["a", "b", null].map((answer, i) => ({ prompt: `${q}h${i}`, answer, points: answer ? 30 : 0 }));
+    await s.openRun(r, { prompt: `${q}h0`, now: 1000 }); await s.lockPick(r, 0, "first", 10, 2000); await s.startPick(r, 1, `${q}h1`, 3000);
+    expect(await s.finish(r, "H", null, 9000, played)).toBe(40);
+    const { run, picks } = await s.openRun(r), t = new Date(9000).toISOString();
+    expect(run).toMatchObject({ score: 40, finished_at: t });
+    expect(picks.map((p) => [p.answer, p.points, Date.parse(p.started_at), p.answered_at === t])).toEqual([["first", 10, 1000, false], ["b", 30, 3000, true], [null, 0, 9000, true]]);
+    expect(await s.tally(`${q}h0`)).toEqual({ first: 1 }); expect(await s.tally(`${q}h1`)).toEqual({ b: 1 });
+    expect(await s.finish({ ...r, id: "n", player: "never stored" }, "N", null, 9000, played)).toBe(60);
+    await expect(s.finish({ ...r, id: "other" }, "H", null, 9000, played)).rejects.toThrow("no such run");
+    expect((await s.board(r.day)).top.map((x) => [x.name, x.score])).toEqual([["N", 60], ["H", 40]]);
   });
   it("counts a double click and two tabs once", async () => {
     const r = { id: "d", day: day + 1, player: "d" };
