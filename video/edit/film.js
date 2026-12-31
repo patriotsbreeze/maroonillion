@@ -36,7 +36,7 @@ async function halves(n, seam) {
     if (seam > 0) await within(0, 0, W, seam, () => clip(N("hookL"), n, { to: [0, 0, W, 880] }));
     if (seam > -40) { rect(0, seam - 8, W, 56, C.night); knitRow(0, seam, W, 40); } return;
   }
-  await clip(N("hookR"), n); if (seam > 0) await within(0, 0, seam, H, () => clip(N("hookL"), n, { x: 860, to: [0, 0, 960, H] }));
+  await clip(N("hookR"), n); if (seam > 0) await within(0, 0, seam, H, () => clip(N("hookL"), n, { x: 820, to: [0, 0, 960, H] }));
   if (seam > -24) { rect(seam - 32, 0, 64, H, C.night); knitCol(seam - 24, 0, 48, H); }
 }
 const knitRow = (x, y, w, h) => { rect(x, y, w, h, C.yarn); for (let i = x; i < x + w; i += 8) for (let j = 0; j < h; j += 8) if (((i / 8) + (j / 8)) % 4 === 0) rect(i, y + j, 8, 8, C.yarn2); for (let i = 60; i < w; i += 160) flake(x + i, y + h / 2 - 12, 8); };
@@ -51,7 +51,7 @@ async function hook(n) {
     const px = room(high, 100, { w: 880, px: 6, num: 10, tag: false }); plate(100, 592, 880, 136, low, 10, { px, num: 8, tag: false }); plate(100, 1232, 880, 176, high, 100, { px, num: 10, hot: true, tag: false }); return;
   }
   if (n < TURN) label(q, W / 2, q.length > 1 ? 32 : 40, { mid: true, font: q.length > 1 ? MID : BIG, px: q.length > 1 ? 5 : 6 }); else label(RULE, W / 2, 32, { mid: true, font: MID, px: 5, pop: n - TURN });
-  const px = room(high, 100, { w: 832, px: 6, num: 11, tag: false }); plate(56, 796, 832, 228, low, 10, { px, num: 11, tag: false }); plate(1032, 796, 832, 228, high, 100, { px, num: 11, hot: true, tag: false });
+  const num = room(high, 100, { w: 832, px: 6, num: 11, tag: false }) < 5 ? 9 : 11, px = room(high, 100, { w: 832, px: 6, num, tag: false }); plate(56, 796, 832, 228, low, 10, { px, num, tag: false }); plate(1032, 796, 832, 228, high, 100, { px, num, hot: true, tag: false });
 }
 const fitPx = (s, w, px) => { while (px > 3 && width(s, jersey(px)) > w) px--; return px; }, fit = (s, w, px) => jersey(fitPx(s, w, px));
 
@@ -67,10 +67,10 @@ async function title(i) {
 }
 const spot = TALL ? (l, p, o) => label(l, W / 2, 216, { mid: true, pop: p, font: MID, px: 5, ...o }) : (l, p, o) => label(l, 56, 56, { pop: p, ...o });
 async function one(i) {
-  if (i >= ONE.back) { // Rewind: back to the empty question.
-    const k = (i - ONE.back) / (T.two - T.one - ONE.back - 1); await clip(N("one"), Math.round((ONE.yes + 14) * (1 - k))); return;
+  if (i >= ONE.back) { // Rewind: the answer goes, the letters go one at a time, the clock fills up again.
+    const k = i - ONE.back, mix = (a, b, t) => Math.round(a + (b - a) * clamp(t)); return clip(N("one"), k < 6 ? mix(ONE.yes + 10, ONE.yes + 1, k / 5) : k < 28 ? mix(ONE.typed, ONE.type, (k - 6) / 21) : mix(10, 0, (k - 28) / 7));
   }
-  await clip(N("one"), i); if (i < ONE.yes) spot("25 seconds.", i); else if (i >= ONE.yes + 12) spot(TALL ? ["Correct.", "Also obvious."] : ["Correct.", "Also obvious."], i - ONE.yes - 12);
+  await clip(N("one"), i); if (i < ONE.yes) spot("25 seconds.", i); else if (i >= ONE.yes + 8) spot(TALL ? ["Correct.", "Also obvious."] : ["Correct.", "Also obvious."], i - ONE.yes - 8);
 }
 async function two(i) { await clip(N("two"), i); if (i < TWO.ask) spot("Same question.", i); }
 async function walk(i) {
@@ -82,7 +82,7 @@ function slip(x, y, w, h, { title, kind, n, score, max, at }) {
   text(`${score}`, x + 44, y + h - 116, { font: jersey(8), color: C.ink }); const sw = width(`${score}`, jersey(8)); text(`/${max}`, x + 44 + sw + 12, y + h - 116, { font: SUB, color: C.dim }); text(`At: ${at}`, x + 44, y + h - 40, { font: FINE, color: C.ink });
 }
 async function share(n, i) {
-  await clip(N("walk"), n - T.walk); const S = D.share, drop = i > 168 ? (i - 168) * (TALL ? 144 : 80) : 0, a = i < 4 ? 32 - i * 8 : 0, b = i - 30 < 4 ? 32 - (i - 30) * 8 : 0;
+  await clip(N("walk"), n - T.walk); const S = D.share, drop = 12 * Math.max(0, i - 166) ** 2, a = i < 4 ? 32 - i * 8 : 0, b = i - 30 < 4 ? 32 - (i - 30) * 8 : 0;
   const lo = { title: S.title, kind: "white", n: S.n, score: S.low, max: S.max, at: "Cobb Gate" }, hi = { title: S.title, kind: "fire", n: S.n, score: S.max, max: S.max, at: "Promontory Point" };
   if (TALL) { slip(100, 296 - a + drop, 880, 516, lo); if (i >= 30) slip(100, 860 - b + drop, 880, 516, hi); return; }
   slip(64, 72 - a + drop, 856, 520, lo); if (i >= 30) slip(1000, 72 - b + drop, 856, 520, hi);
@@ -90,11 +90,11 @@ async function share(n, i) {
 async function cup(n, i) {
   await clip(N("walk"), n - T.walk); const [bx, by, bw, bh] = (await meta(N("cup"))).box, d = i < 4 ? 32 - i * 8 : 0, z = 1;
   // The sheet is a picture of the real board, set on the game's card. Never scaled, so its type stays sharp.
-  const w = Math.round(bw * z), h = Math.round(bh * z), x = TALL ? snap((W - w) / 2) : 72, y = (TALL ? 464 : 64) - d;
+  const w = Math.round(bw * z), h = Math.round(bh * z), x = TALL ? snap((W - w) / 2) : 72, y = (TALL ? 464 : 40) - d;
   card(x, y, w, h, { lip: null }); await clipBox(N("cup"), [bx + 6, by + 6, bw - 12, bh - 12], [x + 6, y + 6, w - 12, h - 12]);
   const stamp = { px: 4, font: SUB, fill: C.accent, color: C.cream, lip: C.yarn2 };
-  if (TALL) { label("Sample scores.", W / 2, 304, { mid: true, ...stamp }); label(["Best house", "average wins."], W / 2, y + d + h + 48, { mid: true, font: SUB, px: 4 }); return; }
-  label(["Sample", "scores."], x + w + 72, 64, stamp); label("Best house average wins.", 72, 868, { font: MID, px: 5 });
+  if (TALL) { label("Sample scores.", W / 2, 304, { mid: true, ...stamp }); label(["Best house", "average wins."], W / 2, 1208, { mid: true, font: SUB, px: 4 }); return; }
+  label(["Sample", "scores."], x + w + 72, 40, stamp); label("Best house average wins.", 72, 904, { font: MID, px: 5 });
 }
 async function clipBox(name, [sx, sy, sw, sh], [dx, dy, dw, dh]) { const b = await createImageBitmap(await (await fetch(`/clips/${name}/00000.png`)).blob()), m = await meta(name), s = b.width / m.film[0]; g.drawImage(b, sx * s, sy * s, sw * s, sh * s, dx, dy, dw, dh); }
 const SAY = { elevator: "Also: an elevator.", descent: "Also: a reactor.", quad: "Also: autumn." };
@@ -105,10 +105,10 @@ async function worlds(i) {
 }
 async function turn(i) { await clip(N("turn"), i); spot("Your turn.", i, TALL ? {} : { font: BIG, px: 6 }); }
 async function end(i) {
-  await clip(N("end"), i); const [a, b] = D.end, small = "Unofficial student project. Not affiliated with the University of Chicago.";
+  await clip(N("end"), i); const [a, b] = D.end, small = "Unofficial student project. Not affiliated with the University of Chicago or Krillion.";
   if (TALL) {
     card(80, 144, 920, 688, { band: 48 }); text("maroonillion", W / 2, 328, { font: jersey(6), color: C.ink, align: "center" }); text(".vercel.app", W / 2, 454, { font: jersey(6), color: C.ink, align: "center" });
-    text(a, W / 2, 580, { font: fit(a, 840, 4), color: C.accent, align: "center" }); text(b, W / 2, 664, { font: FINE, color: C.ink, align: "center" }); text("Unofficial student project. Not affiliated", W / 2, 740, { font: jersey(2), color: C.dim, align: "center" }); text("with the University of Chicago.", W / 2, 792, { font: jersey(2), color: C.dim, align: "center" }); return;
+    text(a, W / 2, 580, { font: fit(a, 840, 4), color: C.accent, align: "center" }); text(b, W / 2, 664, { font: FINE, color: C.ink, align: "center" }); text("Unofficial student project. Not affiliated", W / 2, 740, { font: jersey(2), color: C.dim, align: "center" }); text("with the University of Chicago or Krillion.", W / 2, 792, { font: jersey(2), color: C.dim, align: "center" }); return;
   }
   card(72, 470, 1776, 556, { band: 56 }); text("maroonillion.vercel.app", W / 2, 680, { font: jersey(7), color: C.ink, align: "center" }); text(a, W / 2, 806, { font: jersey(5), color: C.accent, align: "center" }); text(b, W / 2, 902, { font: jersey(4), color: C.ink, align: "center" }); text(small, W / 2, 984, { font: jersey(2), color: C.dim, align: "center" });
 }

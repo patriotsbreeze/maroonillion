@@ -34,7 +34,7 @@ def logged(name, start, upto=None):
     for s in c["sounds"]:
         if upto is None or s["t"] < upto / 60: x = app_tone(s); fx.add(x, start + s["t"], GAIN * (0.62 if s["type"] == "square" and s["freq"] < 180 else 1.6 if s["freq"] == 880 else 1)); wet.add(x, start + s["t"], 0.8)
     for k, v in c["marks"].items():
-        if k.startswith("key."): fx.add(click(int(k[4:]) * 5 + v), start + v / 60, 0.26, -0.12 + (v % 5) * 0.06)
+        if k.startswith("key."): fx.add(click(int(k[4:]) * 5 + v), start + v / 60, 0.42, -0.12 + (v % 5) * 0.06)
 def thud(at, vol=0.3): fx.add(kick(), at, vol); fx.add(lp(noise(int(0.08 * SR), 12000, 4), 1800) * np.exp(-np.arange(int(0.08 * SR)) / SR * 50), at, vol * 0.7)   # paper landing
 
 # 1. Hook: the 100 rings straight away, then the lone 10 answers it.
@@ -52,23 +52,23 @@ bass("G2", S["title"], 1); bass("D2", S["title"] + B, 1); bass("G2", S["title"] 
 # 4. The obvious try: half the band, then none of it.
 s = S["one"]
 for b, n in enumerate(["E2", "E2", "C2", "D2"]): bass(n, s + b * B, 0.6, 0.2)
-arp(["E4", "B4", "G4", "B4"], s, 4, 0.024, 2); drums(s, 4, kicks=(0, 2), snares=(), hats=1, vol=0.6); logged("one", s, ONE["back"])
-k = int(1.9 * SR); wind = lp(noise(k, SR, 31), 700) * (0.6 + 0.4 * np.sin(np.arange(k) / SR * 3.1)) * np.minimum(1, np.arange(k)[::-1] / 6000) * np.minimum(1, np.arange(k) / 6000); fx.add(wind, s + ONE["yes"] / 60 + 0.1, 0.12)
-bass("A1", s + ONE["yes"] / 60 + 1.0, 1.6, 0.14)
-rw = s + ONE["back"] / 60; [fx.add(pulse(420 + i * 95, int(0.024 * SR), 0.25) * 0.8, rw + i * 0.034, 0.06, 0.2 * (-1) ** i) for i in range(13)]; fx.add(whoosh(0.48, True), rw, 0.24)
+arp(["E4", "B4", "G4", "B4"], s, 4, 0.046, 2); drums(s, 4, kicks=(0, 2), snares=(), hats=1, vol=0.6); logged("one", s, ONE["back"])
+k = int(1.35 * SR); wind = lp(noise(k, SR, 31), 700) * (0.6 + 0.4 * np.sin(np.arange(k) / SR * 3.1)) * np.minimum(1, np.arange(k)[::-1] / 6000) * np.minimum(1, np.arange(k) / 6000); fx.add(wind, s + ONE["yes"] / 60 + 0.1, 0.12)
+bass("A1", s + ONE["yes"] / 60 + 0.75, 1.2, 0.14)
+rw = s + ONE["back"] / 60; [fx.add(pulse(1150 - i * 95, int(0.03 * SR), 0.25) * 0.8, rw + 0.1 + i * 0.05, 0.08, 0.2 * (-1) ** i) for i in range(7)]; fx.add(whoosh(0.6, True), rw, 0.24); thud(s + (ONE["yes"] + 8) / 60, 0.14)
 # 5. The rare try: a held breath, then everything.
-s = S["two"]; bass("D2", s, 1.4, 0.2); bass("D2", s + 2 * B, 0.8, 0.2); arp(["D4", "A4"], s, 3, 0.024, 2); bass("A1", s + TWO["ask"] / 60, 1.5, 0.2); arp(["C#5", "A4"], s + TWO["ask"] / 60 + B, 2, 0.022, 4); logged("two", s); hit = s + TWO["yes"] / 60
+s = S["two"]; bass("D2", s, 1.4, 0.2); bass("D2", s + 2 * B, 0.8, 0.2); arp(["D4", "A4"], s, 3, 0.04, 2); bass("A1", s + TWO["ask"] / 60, 1.5, 0.2); arp(["C#5", "A4"], s + TWO["ask"] / 60, 3, 0.036, 4); logged("two", s); hit = s + TWO["yes"] / 60
 ring(196, hit, 0.10); ring(392, hit + 0.45, 0.06); music.add(whoosh(0.8), hit + 0.05, 0.16)
-for b, (n, c) in enumerate([("G2", ["G4", "B4", "D5", "G5"]), ("D2", ["F#4", "A4", "D5", "F#5"]), ("E2", ["G4", "B4", "E5", "G5"])][:3]): bass(n, hit + b * 2 * B, 1); b < 2 and bass(n, hit + (b * 2 + 1.5) * B, 0.5); arp(c, hit + b * 2 * B, 2 if b < 2 else 1, 0.026); pad(c[:3], hit + b * 2 * B, 0.95 if b < 2 else 0.45, 0.012)
-for n, b, l in [("D5", 1, .5), ("G5", 1.5, 1), ("F#5", 2.5, .5), ("D5", 3, 1), ("B4", 4, .5), ("D5", 4.5, .5)]: lead(n, hit + b * B, l, 0.07)
-drums(hit, 5)
+for b, (n, c) in enumerate([("G2", ["G4", "B4", "D5", "G5"]), ("D2", ["F#4", "A4", "D5", "F#5"]), ("E2", ["G4", "B4", "E5", "G5"])][:2]): bass(n, hit + b * 2 * B, 1); b < 2 and bass(n, hit + (b * 2 + 1.5) * B, 0.5); arp(c, hit + b * 2 * B, 2 if b < 2 else 1, 0.026); pad(c[:3], hit + b * 2 * B, 0.95 if b < 2 else 0.45, 0.012)
+for n, b, l in [("D5", 1, .5), ("G5", 1.5, 1), ("F#5", 2.5, .5), ("D5", 3, 1)]: lead(n, hit + b * B, l, 0.07)
+drums(hit, 4)
 # 6. The walk: the tune in full, boots in snow, then only the boots.
 s = S["walk"]; P = [("C2", ["E4", "G4", "C5", "E5"]), ("G2", ["D4", "G4", "B4", "D5"]), ("A2", ["E4", "A4", "C5", "E5"]), ("D2", ["F#4", "A4", "D5", "F#5"])]
 for b, (n, c) in enumerate(P):
     at = s + b * 2 * B; [bass(n, at + x * B, 0.45, 0.25) for x in (0, 0.75, 1.5)]; arp(c, at, 2, 0.026); pad(c[:3], at, 0.98, 0.014)
 for n, b, l in [("G4", 0, .5), ("C5", .5, .5), ("E5", 1, 1), ("D5", 2, .5), ("B4", 2.5, .5), ("G4", 3, 1), ("A4", 4, .5), ("C5", 4.5, .5), ("E5", 5, .5), ("G5", 5.5, .5), ("F#5", 6, 1), ("A5", 7, 1)]: lead(n, s + b * B, l, 0.085)
 drums(s, 8, hats=4)
-for i in range(18): fx.add(step(40 + i), s + i * B / 2, 0.34 if i > 14 else 0.14, -0.15 if i % 2 else 0.15)
+for i in range(18): fx.add(step(40 + i), s + i * B / 2, 0.34 if i > 14 else 0.20, -0.15 if i % 2 else 0.15)
 k = int(6.0 * SR); q = np.arange(k) / SR; sea = lp(noise(k, SR, 77), 700) * (0.55 + 0.45 * np.sin(q * 1.9)) * np.minimum(1, q / 1.2) * np.minimum(1, q[::-1] / 1.5); fx.add(sea, s + 3.6, 0.13)
 # 7. Sunrise: the game's four finish bells, on the beat.
 s = S["sun"]; pad(["G3", "D4", "G4"], s, 2.0, 0.026); arp(["G4", "D5"], s + B, 3, 0.016, 2); bass("G1", s, 3.2, 0.22)
@@ -92,7 +92,7 @@ for n, b, l in [("D5", 5, .5), ("F#5", 5.5, .5), ("A5", 6, 1)]: lead(n, s + b * 
 drums(s, 7)
 # 11. Your turn: only the clock.
 s = S["turn"]; logged("turn", s); thud(s, 0.26)
-for b in range(10): f = 1175 if b % 2 == 0 else 880; k = int(0.05 * SR); fx.add(pulse(f, k, 0.25) * np.exp(-np.arange(k) / SR * 70), s + b * B / 2, 0.10 if b % 2 == 0 else 0.06, 0.2 if b % 2 else -0.2)   # tick, tock
+for b in range(10): f = 1175 if b % 2 == 0 else 880; k = int(0.05 * SR); fx.add(pulse(f, k, 0.25) * np.exp(-np.arange(k) / SR * 70), s + b * B / 2, 0.24 if b % 2 == 0 else 0.15, 0.2 if b % 2 else -0.2)   # tick, tock
 for b in range(5): bass("D2", s + b * B, 0.35, 0.2)
 # 12. End card.
 s = S["end"]; thud(s, 0.34); ring(392, s, 0.10); ring(196, s, 0.12); pad(["G3", "B3", "D4", "G4"], s, 1.9, 0.02); pad(["E3", "C4", "G4"], s + 2.0, 0.95, 0.018)
