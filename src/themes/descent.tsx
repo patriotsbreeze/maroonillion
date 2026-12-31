@@ -1,5 +1,4 @@
 import "./descent.css";
-import { descentScene } from "./descent/scene";
 import type { Theme } from "./types";
 
 export const descent: Theme = {
@@ -17,7 +16,8 @@ export const descent: Theme = {
   tiers: { 0: "Overdue", 10: "Core Requirement", 30: "Elective", 60: "Upper Level", 85: "Deep Stacks", 100: "One in a Maroonillion" },
   words: { start: "Go down", next: "Keep going down", last: "See how deep you got", lock: "Lock in", skip: "Skip", rail: "Level", again: "Back up" },
   how: ["Seven prompts a day, the same for everyone.", "25 seconds to name one thing that fits.", "The obvious answer scores 10. The most obscure ones score 100. Points lower the cart.", "Wrong guesses cost nothing but time. Your first right answer locks in.", "One run a day. New prompts at midnight, Chicago time."],
-  scene: descentScene,
+  // The painting code is large, so the page does not wait for it.
+  scene: () => import("./descent/scene").then((m) => m.descentScene()),
   extra: ({ phase, index, total, points }) => phase === "ask" || phase === "reveal" ? (
     <span className="tabs7" aria-hidden="true">{Array.from({ length: total }, (_, i) => <i key={i} data-now={i === index || undefined} data-tier={i < points.length && i !== index ? points[i] : undefined} />)}</span>
   ) : null,
