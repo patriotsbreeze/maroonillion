@@ -56549,5 +56549,5998 @@
         "note": "A territory. He won it 84 votes to 48 in March 2020, his last win of the season."
       }
     ]
+  },
+  {
+    "id": "lore-indiana-jones-characters",
+    "category": "lore",
+    "prompt": "Name a character from an Indiana Jones movie.",
+    "hint": "Any of the five Harrison Ford movies. Indy studied here.",
+    "rule": "Accept any character in the five Harrison Ford films (Raiders, Temple of Doom, Last Crusade, Crystal Skull, Dial of Destiny): anyone named in the cast lists, credited roles a viewer would describe, animals and creatures, on their own or as a group, and unseen figures who come up in the films (Abner Ravenwood, Colin Williams, Nurhaci, Kali). Reject characters found only in Young Indiana Jones, games, novels, comics or deleted drafts, and actor names.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Indiana_Jones_characters",
+        "title": "List of Indiana Jones characters, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+        "title": "Raiders of the Lost Ark, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Temple_of_Doom",
+        "title": "Indiana Jones and the Temple of Doom, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade",
+        "title": "Indiana Jones and the Last Crusade, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull",
+        "title": "Indiana Jones and the Kingdom of the Crystal Skull, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Dial_of_Destiny",
+        "title": "Indiana Jones and the Dial of Destiny, Wikipedia"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/85-raiders-of-the-lost-ark/cast",
+        "title": "Raiders of the Lost Ark cast, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/87-indiana-jones-and-the-temple-of-doom/cast",
+        "title": "Temple of Doom cast, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/89-indiana-jones-and-the-last-crusade/cast",
+        "title": "Last Crusade cast, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/217-indiana-jones-and-the-kingdom-of-the-crystal-skull/cast",
+        "title": "Kingdom of the Crystal Skull cast, TMDB"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/335977-indiana-jones-and-the-dial-of-destiny/cast",
+        "title": "Dial of Destiny cast, TMDB"
+      },
+      {
+        "url": "https://humanehollywood.org/production/indiana-jones-and-the-kingdom-of-the-crystal-skull/",
+        "title": "Crystal Skull animal action report, Humane Hollywood"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/indiana-jones-last-crusade/scene-1-summary.html",
+        "title": "Last Crusade scene 1 summary, Shmoop"
+      },
+      {
+        "url": "https://theweek.com/feature/briefing/1024634/indiana-jones-and-the-dial-of-destiny-the-best-easter-eggs-references-and",
+        "title": "Dial of Destiny Easter eggs, The Week"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sallah",
+        "title": "Sallah, Wikipedia"
+      },
+      {
+        "url": "https://www.shmoop.com/study-guides/indiana-jones-temple-of-doom/scene-7-summary.html",
+        "title": "Temple of Doom scene 7 summary, Shmoop"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Indiana Jones",
+        "tier": 10,
+        "aliases": [
+          "indy",
+          "indiana",
+          "jones",
+          "dr jones",
+          "doctor jones",
+          "henry jones jr",
+          "junior",
+          "indianna jones",
+          "indianna",
+          "young indy",
+          "young indiana jones",
+          "professor jones",
+          "indie",
+          "indy jr",
+          "indiana jones jr",
+          "mutts dad",
+          "old indy",
+          "harrison fords character"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Marion Ravenwood",
+        "tier": 30,
+        "aliases": [
+          "marion",
+          "marian",
+          "marion williams",
+          "marian ravenwood",
+          "marion jones",
+          "indys wife",
+          "indys girlfriend",
+          "marion ravenswood",
+          "mutts mom",
+          "mutts mother"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Runs a bar in Nepal when Indy turns up asking about a medallion."
+      },
+      {
+        "a": "Short Round",
+        "tier": 30,
+        "aliases": [
+          "shorty",
+          "short rounds",
+          "shortround",
+          "wan li",
+          "wan li jones",
+          "the kid sidekick",
+          "chinese kid",
+          "asian kid",
+          "short round kid",
+          "indys kid sidekick",
+          "temple of doom kid",
+          "kid from temple of doom"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Drives a taxi in Shanghai at age 12. The novelization gives his real name as Wan Li."
+      },
+      {
+        "a": "Henry Jones Sr.",
+        "tier": 30,
+        "aliases": [
+          "henry jones senior",
+          "indys dad",
+          "indys father",
+          "indiana jones dad",
+          "indiana jones father",
+          "professor henry jones",
+          "jones sr",
+          "jones senior",
+          "henry sr",
+          "henry senior",
+          "dr henry jones sr",
+          "indiana jones sr",
+          "young henry",
+          "his dad",
+          "his father",
+          "the dad",
+          "indys pops",
+          "sean connerys character"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Sallah",
+        "tier": 30,
+        "aliases": [
+          "salla",
+          "sala",
+          "salah",
+          "sallah el kahir",
+          "sallah mohammed faisel el kahir",
+          "indys egyptian friend"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "By 1969 he drives a cab in New York."
+      },
+      {
+        "a": "Mutt Williams",
+        "tier": 30,
+        "aliases": [
+          "mutt",
+          "mutt jones",
+          "henry jones iii",
+          "henry jones the third",
+          "indys son",
+          "indiana jones son",
+          "the greaser son",
+          "mut williams",
+          "indianas son",
+          "indiana son"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "The screenwriter wanted a nerd. George Lucas said no."
+      },
+      {
+        "a": "Marcus Brody",
+        "tier": 60,
+        "aliases": [
+          "marcus",
+          "brody",
+          "dr brody",
+          "dr marcus brody",
+          "the museum curator",
+          "markus brody",
+          "museum guy",
+          "curator"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "René Belloq",
+        "tier": 60,
+        "aliases": [
+          "belloque",
+          "bellocq",
+          "belloq",
+          "rene belloq",
+          "bellock",
+          "belloc",
+          "rene",
+          "dr belloq",
+          "the french archaeologist",
+          "french guy",
+          "evil french guy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Arnold Toht",
+        "tier": 60,
+        "aliases": [
+          "toht",
+          "major toht",
+          "major arnold toht",
+          "arnold ernst toht",
+          "tot",
+          "the guy whose face melts",
+          "face melting guy",
+          "gestapo agent toht",
+          "coat hanger guy",
+          "melting nazi",
+          "nazi with glasses",
+          "nazi with the glasses",
+          "melted face nazi",
+          "face melt guy",
+          "the nazi whose face melts",
+          "nazi whose face melts",
+          "the nazi who melts",
+          "nazi who melts",
+          "guy who melts"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Willie Scott",
+        "tier": 60,
+        "aliases": [
+          "willie",
+          "willy scott",
+          "willy",
+          "wilhelmina scott",
+          "wilhelmina",
+          "the singer",
+          "nightclub singer",
+          "the lounge singer",
+          "girl from temple of doom",
+          "singer lady"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Sings at Club Obi Wan, named for a different Lucas franchise."
+      },
+      {
+        "a": "Mola Ram",
+        "tier": 60,
+        "aliases": [
+          "molaram",
+          "mola",
+          "the thuggee priest",
+          "the high priest",
+          "heart guy",
+          "the heart ripping guy",
+          "mola rum",
+          "heart ripper guy",
+          "heart ripper",
+          "guy who rips hearts out",
+          "guy who rips out hearts",
+          "guy who pulls out hearts",
+          "evil priest",
+          "cult leader",
+          "mola ram guy"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Elsa Schneider",
+        "tier": 60,
+        "aliases": [
+          "elsa",
+          "schneider",
+          "dr elsa schneider",
+          "dr schneider",
+          "elsa schnieder",
+          "doctor elsa",
+          "dr elsa",
+          "blonde nazi lady",
+          "blonde nazi",
+          "nazi woman",
+          "nazi girl",
+          "girl from last crusade"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Walter Donovan",
+        "tier": 85,
+        "aliases": [
+          "donovan",
+          "walter",
+          "mr donovan",
+          "wrong grail guy",
+          "he chose poorly guy",
+          "the guy who chose poorly",
+          "guy who drinks from the wrong grail",
+          "guy who drank from the wrong cup",
+          "guy who picked the wrong cup",
+          "guy who chose wrong",
+          "chose poorly"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "His actor originally auditioned to play Vogel."
+      },
+      {
+        "a": "Grail Knight",
+        "tier": 60,
+        "aliases": [
+          "the knight",
+          "knight",
+          "the old knight",
+          "holy grail knight",
+          "the last knight",
+          "crusader knight",
+          "he chose wisely guy",
+          "knight guarding the grail",
+          "old knight guy"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Laurence Olivier was the first idea for the part."
+      },
+      {
+        "a": "Irina Spalko",
+        "tier": 60,
+        "aliases": [
+          "spalko",
+          "irina",
+          "colonel spalko",
+          "irena spalko",
+          "dr spalko",
+          "the soviet villain",
+          "the russian lady",
+          "evil russian lady",
+          "russian woman",
+          "russian villain",
+          "soviet lady"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Cate Blanchett learned to fence for the part."
+      },
+      {
+        "a": "Helena Shaw",
+        "tier": 60,
+        "aliases": [
+          "helena",
+          "indys goddaughter",
+          "the goddaughter",
+          "young helena",
+          "wombat",
+          "helen shaw"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Jürgen Voller",
+        "tier": 60,
+        "aliases": [
+          "voller",
+          "jurgen voller",
+          "dr voller",
+          "dr schmidt",
+          "jurgen",
+          "juergen voller",
+          "dr jurgen voller",
+          "vohler",
+          "nazi scientist"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Works at NASA under the name Dr. Schmidt."
+      },
+      {
+        "a": "Satipo",
+        "tier": 85,
+        "aliases": [
+          "satippo",
+          "throw me the idol guy",
+          "the guide who betrays indy",
+          "sapito",
+          "satipo the guide"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Alfred Molina's film debut."
+      },
+      {
+        "a": "Barranca",
+        "tier": 100,
+        "aliases": [
+          "baranca",
+          "barranka",
+          "the other peruvian guide"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jock Lindsey",
+        "tier": 85,
+        "aliases": [
+          "jock",
+          "jock lindsay",
+          "jock lindsy",
+          "indys pilot",
+          "the seaplane pilot",
+          "float plane pilot"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A cocktail lounge at Disney Springs is named for his hangar."
+      },
+      {
+        "a": "Reggie the Snake",
+        "tier": 60,
+        "aliases": [
+          "reggie",
+          "the snake",
+          "snake",
+          "jocks snake",
+          "pet snake",
+          "snakes",
+          "python",
+          "cobra",
+          "cobras",
+          "giant snake"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Jock's pet."
+      },
+      {
+        "a": "Colonel Dietrich",
+        "tier": 85,
+        "aliases": [
+          "dietrich",
+          "herman dietrich",
+          "col dietrich",
+          "deitrich",
+          "hermann dietrich",
+          "colonel deitrich"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Major Gobler",
+        "tier": 100,
+        "aliases": [
+          "gobler",
+          "gobbler",
+          "major gobbler",
+          "goebler"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cairo Swordsman",
+        "tier": 60,
+        "aliases": [
+          "the swordsman",
+          "swordsman",
+          "arab swordsman",
+          "sword guy",
+          "guy with the sword",
+          "the guy indy shoots",
+          "scimitar guy",
+          "guy with the big sword",
+          "egyptian swordsman"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Harrison Ford did not want to spend three days filming a normal fight."
+      },
+      {
+        "a": "Captain Katanga",
+        "tier": 85,
+        "aliases": [
+          "katanga",
+          "simon katanga",
+          "the ship captain",
+          "the boat captain",
+          "captain simon katanga",
+          "kantanga"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Luftwaffe Mechanic",
+        "tier": 85,
+        "aliases": [
+          "german mechanic",
+          "the mechanic",
+          "1st mechanic",
+          "first mechanic",
+          "propeller guy",
+          "airplane mechanic",
+          "flying wing mechanic",
+          "shirtless mechanic",
+          "nazi mechanic",
+          "bald mechanic",
+          "big bald nazi",
+          "big bald german guy",
+          "bald guy in the propeller"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Abner Ravenwood",
+        "tier": 85,
+        "aliases": [
+          "abner",
+          "marions dad",
+          "marions father",
+          "professor ravenwood",
+          "abner ravenswood",
+          "indys mentor"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Indy's mentor at the University of Chicago. Never appears on screen."
+      },
+      {
+        "a": "Colonel Musgrove",
+        "tier": 100,
+        "aliases": [
+          "musgrove",
+          "col musgrove",
+          "colonel musgrave",
+          "musgrave"
+        ],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Major Eaton",
+        "tier": 100,
+        "aliases": [
+          "eaton",
+          "top men guy",
+          "the top men guy",
+          "maj eaton"
+        ],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Flying Wing Pilot",
+        "tier": 100,
+        "aliases": [
+          "the flying wing pilot",
+          "german pilot",
+          "nazi pilot"
+        ],
+        "src": [
+          1,
+          6
+        ],
+        "note": "Played by Frank Marshall, the movie's producer."
+      },
+      {
+        "a": "Giant Sherpa",
+        "tier": 100,
+        "aliases": [
+          "sherpa",
+          "the sherpa",
+          "nepalese sherpa",
+          "the giant sherpa"
+        ],
+        "src": [
+          1,
+          6
+        ],
+        "note": "Same actor as the mechanic Indy fights at the airstrip."
+      },
+      {
+        "a": "Monkey Man",
+        "tier": 85,
+        "aliases": [
+          "man with the monkey",
+          "the monkey guy",
+          "monkey guy",
+          "monkeys owner",
+          "eyepatch man"
+        ],
+        "src": [
+          1,
+          6
+        ],
+        "note": "Same actor as Barranca, the guide in Peru."
+      },
+      {
+        "a": "The Monkey",
+        "tier": 60,
+        "aliases": [
+          "monkey",
+          "cairo monkey",
+          "the spy monkey",
+          "nazi monkey",
+          "bad dates monkey",
+          "capuchin",
+          "the monkey that dies",
+          "monkey that dies"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Its salute took a grape hung overhead and 50 takes."
+      },
+      {
+        "a": "Mohan",
+        "tier": 100,
+        "aliases": [
+          "mohann",
+          "mohan from the bar"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Messenger Pirate",
+        "tier": 100,
+        "aliases": [
+          "pirate",
+          "the pirate",
+          "pirate messenger"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Bureaucrat",
+        "tier": 100,
+        "aliases": [
+          "the bureaucrat",
+          "government bureaucrat",
+          "beaurocrat"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Australian Climber",
+        "tier": 100,
+        "aliases": [
+          "climber",
+          "the climber",
+          "mountain climber",
+          "drinking contest climber"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Ratty Nepalese",
+        "tier": 100,
+        "aliases": [
+          "ratty nepalese man",
+          "the ratty nepalese"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Mean Mongolian",
+        "tier": 100,
+        "aliases": [
+          "mongolian",
+          "the mongolian"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Otto",
+        "tier": 100,
+        "aliases": [
+          "oto"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Imam",
+        "tier": 85,
+        "aliases": [
+          "the imam",
+          "old man who reads the medallion",
+          "imam in cairo",
+          "emam"
+        ],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Omar",
+        "tier": 100,
+        "aliases": [
+          "omar from cairo"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Abu",
+        "tier": 100,
+        "aliases": [
+          "aboo"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Fayah",
+        "tier": 100,
+        "aliases": [
+          "faya",
+          "sallahs wife",
+          "fiyah"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "U-Boat Captain",
+        "tier": 100,
+        "aliases": [
+          "submarine captain",
+          "sub captain",
+          "oskar schomburg",
+          "schomburg",
+          "uboat commander",
+          "u boat commander"
+        ],
+        "src": [
+          3,
+          6
+        ],
+        "note": "Played by the actor who later turns up as Hitler in Last Crusade."
+      },
+      {
+        "a": "Ark Spirits",
+        "tier": 85,
+        "aliases": [
+          "the spirits",
+          "ghosts",
+          "the ghosts",
+          "ark ghosts",
+          "ark of the covenant ghosts",
+          "ark angels",
+          "spirits"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "German Soldiers",
+        "tier": 60,
+        "aliases": [
+          "nazis",
+          "nazi",
+          "nazi soldier",
+          "german soldier",
+          "the nazis",
+          "nazi soldiers",
+          "ss soldier",
+          "german agent",
+          "gestapo",
+          "gestapo officer",
+          "gestapo agent",
+          "ss officer",
+          "ss guard",
+          "ss stormtrooper",
+          "ss kommando",
+          "nazi officer",
+          "german officer",
+          "german lieutenant",
+          "young soldier",
+          "sergeant",
+          "tall captain",
+          "2nd nazi",
+          "second nazi",
+          "sentry",
+          "staff car officer",
+          "radio op",
+          "principal ss officer",
+          "officer at castle",
+          "female officer at castle",
+          "young officer at castle",
+          "stormtrooper",
+          "kommando commander",
+          "goblers gunner",
+          "navigator",
+          "heinkel pilot",
+          "nazi guy",
+          "nazi guard",
+          "german guy",
+          "evil nazi"
+        ],
+        "src": [
+          1,
+          6,
+          8,
+          10
+        ]
+      },
+      {
+        "a": "Lao Che",
+        "tier": 85,
+        "aliases": [
+          "lao",
+          "lao chay",
+          "laoche",
+          "the shanghai gangster",
+          "shanghai crime boss",
+          "loa che"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Wu Han",
+        "tier": 85,
+        "aliases": [
+          "wuhan",
+          "woo han",
+          "wu hahn",
+          "the fake waiter"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "David Yip's film debut."
+      },
+      {
+        "a": "Kao Kan",
+        "tier": 100,
+        "aliases": [
+          "kao",
+          "kao chan",
+          "kao kahn",
+          "lao ches son"
+        ],
+        "src": [
+          0,
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Chen",
+        "tier": 100,
+        "aliases": [
+          "chen che",
+          "lao ches other son"
+        ],
+        "src": [
+          0,
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Art Weber",
+        "tier": 100,
+        "aliases": [
+          "earl weber",
+          "the airport guy",
+          "arthur weber",
+          "airport official"
+        ],
+        "src": [
+          2,
+          7
+        ],
+        "note": "Dan Aykroyd, briefly, with a British accent."
+      },
+      {
+        "a": "Chattar Lal",
+        "tier": 85,
+        "aliases": [
+          "chattar",
+          "chatar lal",
+          "chatter lal",
+          "prime minister of pankot",
+          "the prime minister",
+          "prime minister"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Zalim Singh",
+        "tier": 85,
+        "aliases": [
+          "maharaja",
+          "the maharaja",
+          "maharajah",
+          "little maharaja",
+          "the boy king",
+          "zalim",
+          "maharaja of pankot",
+          "maharaja zalim singh",
+          "maharaja kid",
+          "kid maharaja"
+        ],
+        "src": [
+          0,
+          2,
+          7
+        ],
+        "note": "A child actor on screen, with someone else's voice."
+      },
+      {
+        "a": "Chief Guard",
+        "tier": 100,
+        "aliases": [
+          "the chief guard",
+          "thuggee overseer",
+          "thuggee chief guard",
+          "mine overseer",
+          "conveyor belt guy",
+          "rock crusher guy"
+        ],
+        "src": [
+          0,
+          2,
+          7
+        ],
+        "note": "Pat Roach again. He plays a sherpa and a mechanic in Raiders."
+      },
+      {
+        "a": "Captain Blumburtt",
+        "tier": 100,
+        "aliases": [
+          "blumburtt",
+          "phillip blumburtt",
+          "philip blumburtt",
+          "captain phillip blumburtt",
+          "blumburt",
+          "bloomburt",
+          "the british captain"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Village Shaman",
+        "tier": 100,
+        "aliases": [
+          "shaman",
+          "the shaman",
+          "mayapore shaman",
+          "village elder"
+        ],
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Village Chieftain",
+        "tier": 100,
+        "aliases": [
+          "chieftain",
+          "the chieftain",
+          "village chief",
+          "chieftain of mayapore"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Sajnu",
+        "tier": 100,
+        "aliases": [
+          "sanju",
+          "sajnoo"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Palace Dinner Guest",
+        "tier": 100,
+        "aliases": [
+          "eel eater",
+          "merchant",
+          "the merchant",
+          "dinner guest",
+          "snake eater",
+          "guy who eats the eel",
+          "eel guy",
+          "snake surprise guy",
+          "banquet guest"
+        ],
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Sacrifice Victim",
+        "tier": 85,
+        "aliases": [
+          "the sacrifice",
+          "sacrifice",
+          "human sacrifice",
+          "guy whose heart gets ripped out",
+          "sacrificed man",
+          "heart victim"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Thuggee Cultists",
+        "tier": 60,
+        "aliases": [
+          "thuggee",
+          "thuggees",
+          "cultist",
+          "cultists",
+          "thuggee guard",
+          "temple guard",
+          "palace guard",
+          "the cult",
+          "thugee",
+          "thugs"
+        ],
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Enslaved Children",
+        "tier": 85,
+        "aliases": [
+          "slave children",
+          "slave child",
+          "the children",
+          "village children",
+          "village child",
+          "child slaves",
+          "kids in the mine",
+          "boy in cell"
+        ],
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Village Woman",
+        "tier": 100,
+        "aliases": [
+          "village women",
+          "mayapore villager",
+          "villager",
+          "villagers"
+        ],
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Maitre d'",
+        "tier": 100,
+        "aliases": [
+          "club obi wan maitre d",
+          "club obi wan host",
+          "maitre d of club obi wan",
+          "club maitre d",
+          "l'atlantique maitre d"
+        ],
+        "src": [
+          7,
+          10
+        ]
+      },
+      {
+        "a": "Nightclub Dancer",
+        "tier": 100,
+        "aliases": [
+          "dancer",
+          "dancers",
+          "showgirl",
+          "showgirls",
+          "club dancers",
+          "anything goes dancer",
+          "chorus girls"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Lao Che's Pilots",
+        "tier": 100,
+        "aliases": [
+          "chinese pilot",
+          "chinese co pilot",
+          "lao che pilot",
+          "pilots who bail out",
+          "plane pilots"
+        ],
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "a": "Chief Henchman",
+        "tier": 100,
+        "aliases": [
+          "the chief henchman",
+          "triad henchman",
+          "lao ches henchman"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Airport Missionary",
+        "tier": 100,
+        "aliases": [
+          "missionary",
+          "missionaries",
+          "the missionary"
+        ],
+        "src": [
+          7
+        ],
+        "note": "One of them is George Lucas."
+      },
+      {
+        "a": "Airport Tourist",
+        "tier": 100,
+        "aliases": [
+          "tourist",
+          "tourists",
+          "tourist at airport"
+        ],
+        "src": [
+          7
+        ],
+        "note": "One of them is Steven Spielberg."
+      },
+      {
+        "a": "Herman Mueller",
+        "tier": 100,
+        "aliases": [
+          "herman",
+          "the boy scout friend",
+          "hermann mueller",
+          "herman muller"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Garth",
+        "tier": 85,
+        "aliases": [
+          "fedora",
+          "guy with the fedora",
+          "the fedora guy",
+          "the man in the fedora",
+          "fedora man",
+          "guy who gives indy his hat",
+          "the hat guy"
+        ],
+        "src": [
+          0,
+          3,
+          8
+        ],
+        "note": "Leads the grave robbers, then gives young Indy the hat."
+      },
+      {
+        "a": "Panama Hat",
+        "tier": 85,
+        "aliases": [
+          "man with the panama hat",
+          "man in the panama hat",
+          "the panama hat guy",
+          "young panama hat",
+          "panama hat man"
+        ],
+        "src": [
+          0,
+          3,
+          8
+        ]
+      },
+      {
+        "a": "Grave Robbers",
+        "tier": 100,
+        "aliases": [
+          "roscoe",
+          "rosco",
+          "half breed",
+          "rough rider",
+          "tomb robbers",
+          "grave robber",
+          "tomb robber",
+          "garths gang"
+        ],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "Sheriff",
+        "tier": 100,
+        "aliases": [
+          "the sheriff",
+          "deputy sheriff",
+          "deputy",
+          "town sheriff",
+          "sherif"
+        ],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "Havelock",
+        "tier": 100,
+        "aliases": [
+          "scoutmaster",
+          "scout master",
+          "mr havelock",
+          "boy scout leader",
+          "troop leader"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Boy Scout",
+        "tier": 85,
+        "aliases": [
+          "boy scouts",
+          "scout",
+          "scouts",
+          "scout 1",
+          "scout 2"
+        ],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "Indiana the Dog",
+        "tier": 60,
+        "aliases": [
+          "the dog",
+          "dog",
+          "indys dog",
+          "indiana dog",
+          "alaskan malamute",
+          "we named the dog indiana",
+          "indiana jones dog"
+        ],
+        "src": [
+          3
+        ],
+        "note": "An Alaskan Malamute, and the source of the nickname."
+      },
+      {
+        "a": "Kazim",
+        "tier": 85,
+        "aliases": [
+          "kasim",
+          "kazeem",
+          "leader of the brotherhood of the cruciform sword",
+          "brotherhood of the cruciform sword",
+          "brother of the cruciform sword"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "A traffic jam cost his actor a chance at playing Sallah."
+      },
+      {
+        "a": "Colonel Vogel",
+        "tier": 85,
+        "aliases": [
+          "vogel",
+          "ernst vogel",
+          "herr oberst",
+          "no ticket guy",
+          "the no ticket guy",
+          "standartenfuhrer vogel",
+          "colonel ernst vogel",
+          "col vogel"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Adolf Hitler",
+        "tier": 60,
+        "aliases": [
+          "hitler",
+          "adolph hitler",
+          "the fuhrer",
+          "hitler signing the diary"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Heinrich Himmler",
+        "tier": 100,
+        "aliases": [
+          "himmler",
+          "heinrich himler"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Sultan of Hatay",
+        "tier": 100,
+        "aliases": [
+          "sultan",
+          "the sultan",
+          "hatay sultan",
+          "rolls royce guy"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "The real Hatay State was a republic, with no sultan."
+      },
+      {
+        "a": "Mrs. Donovan",
+        "tier": 100,
+        "aliases": [
+          "walter donovans wife",
+          "donovans wife",
+          "misses donovan"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Castle Butler",
+        "tier": 85,
+        "aliases": [
+          "butler",
+          "the butler",
+          "brunwald castle butler",
+          "castle brunwald butler"
+        ],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "Irene",
+        "tier": 100,
+        "aliases": [
+          "indys secretary",
+          "irene the secretary"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Professor Stanton",
+        "tier": 100,
+        "aliases": [
+          "stanton",
+          "prof stanton"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Dr. Mulbray",
+        "tier": 100,
+        "aliases": [
+          "mulbray",
+          "mulbrey",
+          "doctor mulbray"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "World War One Ace",
+        "tier": 100,
+        "aliases": [
+          "flying ace",
+          "wwi ace",
+          "ww1 ace",
+          "world war i flying ace",
+          "the flying ace"
+        ],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "G-Man",
+        "tier": 100,
+        "aliases": [
+          "gman",
+          "the g man",
+          "mysterious agent"
+        ],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "Librarian",
+        "tier": 85,
+        "aliases": [
+          "the librarian",
+          "library stamp guy",
+          "stamp guy",
+          "venice librarian",
+          "librarian with the stamp"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Hatay Tank Gunner",
+        "tier": 100,
+        "aliases": [
+          "tank gunner",
+          "tank driver",
+          "hatay tank driver",
+          "tank crewman"
+        ],
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "a": "Zeppelin Passenger",
+        "tier": 100,
+        "aliases": [
+          "man on zeppelin",
+          "passenger on the zeppelin",
+          "blimp passenger",
+          "zeppelin crewman"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Flower Girl",
+        "tier": 100,
+        "aliases": [
+          "the flower girl",
+          "girl with flowers"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Film Director",
+        "tier": 100,
+        "aliases": [
+          "the film director"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Richard, the Grail Knight's Brother",
+        "tier": 100,
+        "aliases": [
+          "knights brother",
+          "the other knight",
+          "richard the knight",
+          "grail knights brother",
+          "sir richard",
+          "richard"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mac McHale",
+        "tier": 85,
+        "aliases": [
+          "mac",
+          "george mchale",
+          "mchale",
+          "george mac mchale",
+          "mac michale"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "His boots were inspired by a photo of Ernest Hemingway."
+      },
+      {
+        "a": "Harold Oxley",
+        "tier": 85,
+        "aliases": [
+          "ox",
+          "oxley",
+          "professor oxley",
+          "harold oxly",
+          "professor harold oxley"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Partly inspired by Ben Gunn from Treasure Island."
+      },
+      {
+        "a": "Antonin Dovchenko",
+        "tier": 85,
+        "aliases": [
+          "dovchenko",
+          "colonel dovchenko",
+          "the big russian",
+          "dovshenko",
+          "antonin",
+          "the ant guy"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Dean Stanforth",
+        "tier": 85,
+        "aliases": [
+          "stanforth",
+          "charles stanforth",
+          "charlie stanforth",
+          "dean charles stanforth",
+          "the dean",
+          "dean",
+          "dean charlie stanforth",
+          "stanford"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Deirdre Stanforth",
+        "tier": 100,
+        "aliases": [
+          "deirdre",
+          "dean stanforths wife",
+          "deidre stanforth",
+          "mrs stanforth"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "General Ross",
+        "tier": 100,
+        "aliases": [
+          "bob ross",
+          "general bob ross",
+          "ross",
+          "gen ross"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Full name Bob Ross."
+      },
+      {
+        "a": "Agent Smith",
+        "tier": 100,
+        "aliases": [
+          "smith",
+          "paul smith",
+          "fbi agent smith"
+        ],
+        "src": [
+          0,
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Agent Taylor",
+        "tier": 100,
+        "aliases": [
+          "taylor",
+          "fbi agent taylor"
+        ],
+        "src": [
+          0,
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Colin Williams",
+        "tier": 100,
+        "aliases": [
+          "colin",
+          "mutts stepdad",
+          "mutts stepfather",
+          "marions first husband"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Interdimensional Alien",
+        "tier": 60,
+        "aliases": [
+          "alien",
+          "aliens",
+          "the alien",
+          "the aliens",
+          "crystal skull alien",
+          "crystal skeleton",
+          "interdimensional being",
+          "roswell alien",
+          "skeletons",
+          "crystal skeletons",
+          "crystal skull",
+          "crystal skull aliens"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Dimitri",
+        "tier": 100,
+        "aliases": [
+          "dmitri",
+          "russian suit",
+          "dimitry"
+        ],
+        "src": [
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Russian Soldiers",
+        "tier": 60,
+        "aliases": [
+          "russian soldier",
+          "russians",
+          "soviets",
+          "soviet soldiers",
+          "soviet soldier",
+          "soviet agent",
+          "kgb",
+          "kgb agent",
+          "the russians",
+          "grant",
+          "roosevelt"
+        ],
+        "src": [
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Francisco de Orellana",
+        "tier": 100,
+        "aliases": [
+          "orellana",
+          "de orellana",
+          "orellana the conquistador",
+          "the conquistador"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Slugger",
+        "tier": 100,
+        "aliases": [
+          "the slugger",
+          "diner slugger"
+        ],
+        "src": [
+          9
+        ],
+        "note": "Played by Sasha Spielberg."
+      },
+      {
+        "a": "Wedding Minister",
+        "tier": 100,
+        "aliases": [
+          "minister",
+          "the minister",
+          "the priest at the wedding"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Library Student",
+        "tier": 100,
+        "aliases": [
+          "student in library",
+          "student in the library",
+          "the library student"
+        ],
+        "src": [
+          4,
+          9
+        ],
+        "note": "Played by Chet Hanks."
+      },
+      {
+        "a": "Letterman",
+        "tier": 100,
+        "aliases": [
+          "jock guy",
+          "jocks",
+          "letterman jacket guy",
+          "varsity football player",
+          "joe college"
+        ],
+        "src": [
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Greaser",
+        "tier": 100,
+        "aliases": [
+          "greasers",
+          "greaser girl",
+          "the greasers"
+        ],
+        "src": [
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Diner Waitress",
+        "tier": 100,
+        "aliases": [
+          "waitress",
+          "the waitress",
+          "malt shop waitress"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Cemetery Warrior",
+        "tier": 100,
+        "aliases": [
+          "cemetery guard",
+          "cemetery warriors",
+          "graveyard warrior",
+          "cemetary guard"
+        ],
+        "src": [
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Ugha Warrior",
+        "tier": 100,
+        "aliases": [
+          "ugha",
+          "ugha warriors",
+          "ugha tribe",
+          "ugha tribesman",
+          "ugha mud warrior"
+        ],
+        "src": [
+          4,
+          9
+        ]
+      },
+      {
+        "a": "Sanitarium Nun",
+        "tier": 100,
+        "aliases": [
+          "nun",
+          "the nun",
+          "asylum nun"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Asylum Inmate",
+        "tier": 100,
+        "aliases": [
+          "fast speaking inmate",
+          "shouting inmate",
+          "inmate",
+          "sanitarium inmate"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Teddy Kumar",
+        "tier": 60,
+        "aliases": [
+          "teddy",
+          "helenas sidekick",
+          "teddy the kid",
+          "tedy kumar",
+          "kid from dial of destiny",
+          "boy from dial of destiny"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Basil Shaw",
+        "tier": 85,
+        "aliases": [
+          "basil",
+          "helenas dad",
+          "helenas father",
+          "professor basil shaw"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "His actor's father was in the Young Indiana Jones show."
+      },
+      {
+        "a": "Renaldo",
+        "tier": 85,
+        "aliases": [
+          "reynaldo",
+          "ronaldo",
+          "rinaldo",
+          "the frogman",
+          "the diver"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "An expert frogman. Antonio Banderas called the part a cameo."
+      },
+      {
+        "a": "Archimedes",
+        "tier": 60,
+        "aliases": [
+          "archimedies",
+          "archemedes",
+          "archimedes of syracuse",
+          "arkimedes"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Trades Indy the dial and keeps the wristwatch."
+      },
+      {
+        "a": "Klaber",
+        "tier": 85,
+        "aliases": [
+          "clabber",
+          "klabber",
+          "vollers henchman",
+          "claber"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Agent Mason",
+        "tier": 85,
+        "aliases": [
+          "mason",
+          "cia agent mason",
+          "the cia agent"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Colonel Weber",
+        "tier": 100,
+        "aliases": [
+          "col weber",
+          "nazi colonel weber",
+          "colonel webber"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Hauke",
+        "tier": 100,
+        "aliases": [
+          "hauk",
+          "hawke",
+          "hawk",
+          "the giant henchman",
+          "big henchman"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Durkin",
+        "tier": 100,
+        "aliases": [
+          "agent durkin",
+          "durken"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Aziz Rahim",
+        "tier": 100,
+        "aliases": [
+          "rahim",
+          "aziz",
+          "helenas ex fiance",
+          "helenas fiance",
+          "raheem"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Pontimus",
+        "tier": 100,
+        "aliases": [
+          "pontimous",
+          "pontimas",
+          "roman soldier"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Maximus",
+        "tier": 100,
+        "aliases": [
+          "maximous"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Mandy",
+        "tier": 100,
+        "aliases": [
+          "mandy from hunter college"
+        ],
+        "src": [
+          5,
+          10
+        ]
+      },
+      {
+        "a": "Professor Plimpton",
+        "tier": 100,
+        "aliases": [
+          "plimpton",
+          "prof plimpton"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Professor Donner",
+        "tier": 100,
+        "aliases": [
+          "donner",
+          "prof donner"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Fran",
+        "tier": 100,
+        "aliases": [
+          "fran from the college"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Miss Jaffrey",
+        "tier": 100,
+        "aliases": [
+          "jaffrey",
+          "ms jaffrey",
+          "jaffrey the bidder"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Hector",
+        "tier": 100,
+        "aliases": [
+          "salty diver",
+          "hector the diver"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Popeye",
+        "tier": 100,
+        "aliases": [
+          "popeye the diver",
+          "lead scuba diver",
+          "scuba diver"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Larry",
+        "tier": 100,
+        "aliases": [
+          "beat poet guy",
+          "beat poet",
+          "larry the beat poet"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Bartender Bob",
+        "tier": 100,
+        "aliases": [
+          "bob the bartender",
+          "the bartender",
+          "bartender"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Jabari",
+        "tier": 100,
+        "aliases": [
+          "sallahs grandson",
+          "sallahs grandkid"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Alia",
+        "tier": 100,
+        "aliases": [
+          "sallahs granddaughter",
+          "aliya"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Louis",
+        "tier": 100,
+        "aliases": [
+          "drunk airline pilot",
+          "louis the pilot",
+          "drunk pilot"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Luigi",
+        "tier": 100,
+        "aliases": [
+          "italian engineer",
+          "luigi the engineer"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Gunther",
+        "tier": 100,
+        "aliases": [
+          "gunter"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Dutch Prince",
+        "tier": 100,
+        "aliases": [
+          "the dutch prince",
+          "dutch bidder"
+        ],
+        "src": [
+          5,
+          10
+        ],
+        "note": "Same actor who was the body double for the young, digital Indy."
+      },
+      {
+        "a": "Apollo 11 Astronauts",
+        "tier": 100,
+        "aliases": [
+          "astronauts",
+          "astronaut",
+          "neil armstrong",
+          "buzz aldrin",
+          "michael collins",
+          "the astronauts"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Indy's Student",
+        "tier": 85,
+        "aliases": [
+          "indys students",
+          "student",
+          "students",
+          "girl with love you on her eyelids",
+          "love you eyelids girl",
+          "love you girl",
+          "confused student",
+          "hippie student",
+          "bubblegum student",
+          "sketching student",
+          "indys class"
+        ],
+        "src": [
+          1,
+          10
+        ],
+        "note": "One writes \"Love You\" across her eyelids in Raiders."
+      },
+      {
+        "a": "Hippie",
+        "tier": 100,
+        "aliases": [
+          "hippies",
+          "hippie girl",
+          "filthy guitar guy",
+          "the hippies"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Hovitos",
+        "tier": 85,
+        "aliases": [
+          "hovito",
+          "the hovitos",
+          "hovito warriors",
+          "hovito tribe",
+          "the natives",
+          "natives",
+          "peruvian natives"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Baby Elephant",
+        "tier": 100,
+        "aliases": [
+          "elephant",
+          "the elephant",
+          "elephants",
+          "short rounds elephant"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Circus Lion",
+        "tier": 100,
+        "aliases": [
+          "lion",
+          "the lion",
+          "lion on the train"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Palace Assassin",
+        "tier": 100,
+        "aliases": [
+          "assassin",
+          "the assassin",
+          "guy who attacks indy in his room",
+          "pankot assassin"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Mounted Cop",
+        "tier": 100,
+        "aliases": [
+          "cop on a horse",
+          "horse cop",
+          "policeman on horse",
+          "mounted police",
+          "barricade cop",
+          "cop",
+          "cops",
+          "police officer"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Archimedes' Servant",
+        "tier": 100,
+        "aliases": [
+          "archimedes servant",
+          "archimedes assistant",
+          "servant of archimedes"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Rats",
+        "tier": 85,
+        "aliases": [
+          "rat",
+          "the rats",
+          "catacomb rats",
+          "venice rats"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Giant Ants",
+        "tier": 85,
+        "aliases": [
+          "ants",
+          "ant",
+          "fire ants",
+          "siafu",
+          "killer ants",
+          "man eating ants",
+          "army ants"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Crocodiles",
+        "tier": 85,
+        "aliases": [
+          "crocodile",
+          "crocs",
+          "croc",
+          "alligator",
+          "alligators",
+          "gators"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Bugs",
+        "tier": 85,
+        "aliases": [
+          "bug",
+          "insects",
+          "insect",
+          "beetles",
+          "centipede",
+          "centipedes"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Jungle Monkeys",
+        "tier": 100,
+        "aliases": [
+          "monkeys",
+          "mutts monkeys",
+          "vine monkeys",
+          "swinging monkeys"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Prairie Dogs",
+        "tier": 100,
+        "aliases": [
+          "prairie dog",
+          "gopher",
+          "gophers",
+          "groundhog"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Circus Rhino",
+        "tier": 100,
+        "aliases": [
+          "rhino",
+          "rhinoceros"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Scorpion",
+        "tier": 100,
+        "aliases": [
+          "scorpions"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Indy's Mother",
+        "tier": 100,
+        "aliases": [
+          "indys mom",
+          "anna jones",
+          "anna mary jones",
+          "indiana jones mom",
+          "indiana jones mother",
+          "mrs jones",
+          "henrys wife",
+          "his mom",
+          "his mother"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nurhaci",
+        "tier": 100,
+        "aliases": [
+          "nurhachi",
+          "emperor nurhaci"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Coronado",
+        "tier": 100,
+        "aliases": [
+          "francisco coronado",
+          "vazquez de coronado",
+          "francisco vazquez de coronado"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Peruvian Porter",
+        "tier": 100,
+        "aliases": [
+          "porter",
+          "peruvian porters"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Truck Driver",
+        "tier": 100,
+        "aliases": [
+          "german truck driver",
+          "driver of german truck",
+          "the truck driver"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Nazi Spy on the Plane",
+        "tier": 100,
+        "aliases": [
+          "nazi spy",
+          "nazi spy on the airplane",
+          "spy on the plane"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Hatay Soldier",
+        "tier": 100,
+        "aliases": [
+          "hatay soldiers",
+          "hatay soldier in temple"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "College Brawler",
+        "tier": 100,
+        "aliases": [
+          "brawler",
+          "college brawlers",
+          "malt shop teen",
+          "diner teen",
+          "teenage boy",
+          "teenage girl"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Military Police",
+        "tier": 100,
+        "aliases": [
+          "mp",
+          "mps",
+          "mp sergeant",
+          "mp in guard hut",
+          "m p sergeant"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Russian Scientist",
+        "tier": 100,
+        "aliases": [
+          "dr pavlov",
+          "pavlov",
+          "russian scientists"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Toba",
+        "tier": 100,
+        "aliases": [
+          "mayan warrior"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Cave Warrior",
+        "tier": 100,
+        "aliases": [
+          "cave warriors"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Auction Bidder",
+        "tier": 100,
+        "aliases": [
+          "bidder",
+          "bidders",
+          "chinese hat bidder",
+          "chinese hat guy"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Stewardess",
+        "tier": 100,
+        "aliases": [
+          "flight attendant",
+          "pan am stewardess",
+          "drunk airline stewardess",
+          "air hostess"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Reporter",
+        "tier": 100,
+        "aliases": [
+          "journalist",
+          "tv reporter",
+          "the reporter"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Hotel Porter",
+        "tier": 100,
+        "aliases": [
+          "bellhop"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Cabbie",
+        "tier": 100,
+        "aliases": [
+          "screaming cabbie",
+          "screaming cab driver",
+          "angry cabbie",
+          "cab driver"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Basil's Housekeeper",
+        "tier": 100,
+        "aliases": [
+          "housekeeper",
+          "basil shaws housekeeper",
+          "the housekeeper"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Beauty Queen",
+        "tier": 100,
+        "aliases": [
+          "screaming beauty queen",
+          "parade queen"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Moroccan Policeman",
+        "tier": 100,
+        "aliases": [
+          "moroccan police",
+          "moroccan cop",
+          "tangier police"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Italian Tour Guide",
+        "tier": 100,
+        "aliases": [
+          "tour guide"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Italian Ticket Seller",
+        "tier": 100,
+        "aliases": [
+          "ticket seller",
+          "ticket guy"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Rich Kid",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Milanese Suit Man",
+        "tier": 100,
+        "aliases": [
+          "suit man",
+          "milanese man"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Sirene Deck Hand",
+        "tier": 100,
+        "aliases": [
+          "deck hand",
+          "deckhand"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Hotel Security",
+        "tier": 100,
+        "aliases": [
+          "hotel security guard"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Con Ed Van Driver",
+        "tier": 100,
+        "aliases": [
+          "con ed driver",
+          "con ed guy",
+          "van driver"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Appliance Store Drunk",
+        "tier": 100,
+        "aliases": [
+          "drunk at the appliance store",
+          "drunk"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Government PR Man",
+        "tier": 100,
+        "aliases": [
+          "gov pr man",
+          "pr man",
+          "pr guy"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Horse",
+        "tier": 85,
+        "aliases": [
+          "horses",
+          "indys horse",
+          "the horse"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Tarantulas",
+        "tier": 85,
+        "aliases": [
+          "tarantula",
+          "spider",
+          "spiders"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Eels",
+        "tier": 85,
+        "aliases": [
+          "eel",
+          "sea eels"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Vulture",
+        "tier": 100,
+        "aliases": [
+          "vultures"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Peruvian Farm Animals",
+        "tier": 100,
+        "aliases": [
+          "chicken",
+          "llama",
+          "llamas",
+          "goat",
+          "goats",
+          "donkey",
+          "donkeys",
+          "chickens"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Cheerleader",
+        "tier": 100,
+        "aliases": [
+          "cheerleaders"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Wedding Guest",
+        "tier": 100,
+        "aliases": [
+          "wedding guests"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Club Obi Wan Guest",
+        "tier": 100,
+        "aliases": [
+          "nightclub guest",
+          "club patron",
+          "obi wan club patron"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Peruvian Villager",
+        "tier": 100,
+        "aliases": [
+          "peruvian villagers",
+          "peruvian village boy",
+          "candle seller",
+          "peruvian nun"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Man in Overalls",
+        "tier": 100,
+        "aliases": [
+          "overalls"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Intelligence Officer",
+        "tier": 100,
+        "aliases": [
+          "armed intelligence officer"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Kali",
+        "tier": 85,
+        "aliases": [
+          "kali ma",
+          "goddess kali"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Pancho Villa",
+        "tier": 100,
+        "aliases": [
+          "villa",
+          "general villa"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Seagulls",
+        "tier": 85,
+        "aliases": [
+          "seagull",
+          "gull",
+          "gulls",
+          "birds",
+          "bird"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Camels",
+        "tier": 85,
+        "aliases": [
+          "camel",
+          "sallahs camels"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Vampire Bats",
+        "tier": 85,
+        "aliases": [
+          "bats",
+          "bat",
+          "giant bats",
+          "giant vampire bats",
+          "vampire bat"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Shiva",
+        "tier": 100,
+        "aliases": [
+          "lord shiva",
+          "siva"
+        ],
+        "src": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lore-vonnegut-books",
+    "category": "lore",
+    "prompt": "Name a Kurt Vonnegut book.",
+    "hint": "Any kind of book. One became his UChicago thesis.",
+    "rule": "Any book by Kurt Vonnegut issued under its own title in print or as an ebook, before or after 2007: novels, story and essay collections, plays, speeches, letters, drawings, interview books, children's books, omnibus editions and co-written books. Short stories count when they were also sold as a book of their own (2 B R 0 2 B, The Big Trip Up Yonder, Who Am I This Time?, Miss Temptation, Basic Training, and the stories from Look at the Birdie, each sold as an ebook in 2009). Harrison Bergeron and other famous stories, and stage scripts made from them, score as Welcome to the Monkey House, the collection that holds them. Alternate titles and subtitles count for the same book. Reject other single stories and articles, plays never issued as books, his rejected thesis on good and evil in simple tasks, audio only releases, anthologies by many authors, books about him, and books by others such as The Eden Express or Venus on the Half-Shell.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kurt_Vonnegut_bibliography",
+        "title": "Kurt Vonnegut bibliography, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Template:Kurt_Vonnegut",
+        "title": "Kurt Vonnegut works index, Wikipedia"
+      },
+      {
+        "url": "https://blogs.charleston.edu/vonnegut/?p=240",
+        "title": "Vonnegut's Works, The Kurt Vonnegut Society"
+      },
+      {
+        "url": "https://chronicle.uchicago.edu/070510/vonnegut.shtml",
+        "title": "Cat's Cradle also earned him master's, University of Chicago Chronicle"
+      },
+      {
+        "url": "https://mag.uchicago.edu/university-news/piece-master",
+        "title": "A piece of the master, The University of Chicago Magazine"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Palm_Sunday_(book)",
+        "title": "Palm Sunday, Wikipedia"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?author=kurt+vonnegut&fields=title,first_publish_year,edition_count,publisher&limit=300&language=eng",
+        "title": "Books by Kurt Vonnegut, Open Library"
+      },
+      {
+        "url": "https://www.sevenstories.com/authors/33-kurt-vonnegut",
+        "title": "Kurt Vonnegut, Seven Stories Press"
+      },
+      {
+        "url": "https://www.penguin.co.uk/books/480278/monkey-business-by-vonnegut-kurt/9781529983913",
+        "title": "Monkey Business, Penguin UK"
+      },
+      {
+        "url": "https://www.publishersweekly.com/9780593133019",
+        "title": "Love, Kurt, Publishers Weekly"
+      },
+      {
+        "url": "https://www.publishersweekly.com/9781580933773",
+        "title": "Kurt Vonnegut Drawings, Publishers Weekly"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/216120/kurt-vonnegut-the-last-interview-by-kurt-vonnegut/9781612190907/",
+        "title": "The Last Interview, Penguin Random House"
+      },
+      {
+        "url": "https://ubcpress.ca/conversations-with-kurt-vonnegut",
+        "title": "Conversations with Kurt Vonnegut, UBC Press"
+      },
+      {
+        "url": "https://loa.org/books/518-the-complete-novels-4-volume-boxed-set",
+        "title": "The Complete Novels, Library of America"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Vonnegut_by_the_Dozen",
+        "title": "Vonnegut by the Dozen, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Welcome_to_the_Monkey_House",
+        "title": "Welcome to the Monkey House, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Canary_in_a_Cat_House",
+        "title": "Canary in a Cat House, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Slapstick_(novel)",
+        "title": "Slapstick, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jailbird_(novel)",
+        "title": "Jailbird, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/God_Bless_You,_Dr._Kevorkian",
+        "title": "God Bless You, Dr. Kevorkian, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Breakfast_of_Champions",
+        "title": "Breakfast of Champions, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_(novel)",
+        "title": "Galapagos, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wampeters,_Foma_and_Granfalloons",
+        "title": "Wampeters, Foma and Granfalloons, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Like_Shaking_Hands_with_God",
+        "title": "Like Shaking Hands with God, Wikipedia"
+      },
+      {
+        "url": "https://openlibrary.org/works/OL15006682W/editions.json",
+        "title": "On Mark Twain, Lincoln, Imperialist Wars and the Weather, Open Library"
+      },
+      {
+        "url": "https://authorlink.com/news-and-views/news/unpublished-vonnegut-stories-to-become-e-book-2/",
+        "title": "Unpublished Vonnegut Stories to Become E-Book, Authorlink"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201778/hello-red-stories-by-kurt-vonnegut/",
+        "title": "Hello, Red, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201781/the-petrified-ants-stories-by-kurt-vonnegut/",
+        "title": "The Petrified Ants, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201782/confido-stories-by-kurt-vonnegut/",
+        "title": "Confido, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201784/fubar-short-story-by-kurt-vonnegut/",
+        "title": "FUBAR, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201785/shout-about-it-from-the-housetops-stories-by-kurt-vonnegut/",
+        "title": "Shout About It from the Housetops, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201786/ed-lubys-key-club-stories-by-kurt-vonnegut/",
+        "title": "Ed Luby's Key Club, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201787/a-song-for-selma-stories-by-kurt-vonnegut/",
+        "title": "A Song for Selma, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201788/hall-of-mirrors-short-story-by-kurt-vonnegut/",
+        "title": "Hall of Mirrors, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201789/the-nice-little-people-stories-by-kurt-vonnegut/",
+        "title": "The Nice Little People, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201790/little-drops-of-water-stories-by-kurt-vonnegut/",
+        "title": "Little Drops of Water, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201791/the-honor-of-a-newsboy-stories-by-kurt-vonnegut/",
+        "title": "The Honor of a Newsboy, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201792/king-and-queen-of-the-universe-stories-by-kurt-vonnegut/",
+        "title": "King and Queen of the Universe, Penguin Random House"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/201793/the-good-explainer-stories-by-kurt-vonnegut/",
+        "title": "The Good Explainer, Penguin Random House"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Slaughterhouse-Five",
+        "tier": 10,
+        "aliases": [
+          "slaughterhouse 5",
+          "slaughterhouse",
+          "slaughter house five",
+          "slaughter house 5",
+          "slaughterhouse v",
+          "the children's crusade",
+          "slaughterhouse five graphic novel",
+          "sh5",
+          "slaughterhouse five or the childrens crusade"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ],
+        "note": "He graded his own books in Palm Sunday. This one got an A+."
+      },
+      {
+        "a": "Cat's Cradle",
+        "tier": 10,
+        "aliases": [
+          "cats cradle",
+          "cat cradle",
+          "cats craddle",
+          "cat's cradel",
+          "the cat's cradle",
+          "ice nine",
+          "ice 9"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "Accepted as his UChicago thesis. The degree finally arrived in 1971."
+      },
+      {
+        "a": "Breakfast of Champions",
+        "tier": 30,
+        "aliases": [
+          "breakfast of champion",
+          "breakfast for champions",
+          "breakfast champions",
+          "goodbye blue monday",
+          "breakfast of the champions",
+          "breakfast of champs"
+        ],
+        "src": [
+          0,
+          2,
+          5,
+          20
+        ],
+        "note": "Full of his own drawings. He graded it a C."
+      },
+      {
+        "a": "The Sirens of Titan",
+        "tier": 30,
+        "aliases": [
+          "sirens of titan",
+          "sirens",
+          "siren of titan",
+          "sirens of the titan",
+          "sirens of titans",
+          "syrens of titan"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Welcome to the Monkey House",
+        "tier": 30,
+        "aliases": [
+          "monkey house",
+          "welcome to the monkeyhouse",
+          "monkeyhouse",
+          "welcome to monkey house",
+          "harrison bergeron",
+          "harrison bergeson",
+          "epicac",
+          "long walk to forever",
+          "report on the barnhouse effect",
+          "barnhouse effect",
+          "next door",
+          "kid nobody could handle",
+          "the handicapper general",
+          "go back to your precious wife and son",
+          "all the king's horses",
+          "the euphio question",
+          "deer in the works",
+          "welcome to the monkey house special edition",
+          "welcome to the monkey house the special edition"
+        ],
+        "src": [
+          0,
+          2,
+          15,
+          5
+        ],
+        "note": "The home of Harrison Bergeron. He gave the whole collection a B minus."
+      },
+      {
+        "a": "Mother Night",
+        "tier": 30,
+        "aliases": [
+          "mothernight",
+          "mother nite",
+          "mother of night",
+          "mothers night"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Player Piano",
+        "tier": 60,
+        "aliases": [
+          "the player piano",
+          "piano player",
+          "playerpiano",
+          "utopia 14",
+          "utopia fourteen"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "His first novel. A 1954 reprint renamed it Utopia 14."
+      },
+      {
+        "a": "God Bless You, Mr. Rosewater",
+        "tier": 60,
+        "aliases": [
+          "mr rosewater",
+          "rosewater",
+          "god bless you mister rosewater",
+          "god bless mr rosewater",
+          "pearls before swine",
+          "god bless you rosewater",
+          "god bless you mr rosewater or pearls before swine"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Galápagos",
+        "tier": 60,
+        "aliases": [
+          "galapagos islands",
+          "galapogos",
+          "galopagos",
+          "galapagoes",
+          "the galapagos"
+        ],
+        "src": [
+          0,
+          2,
+          21
+        ],
+        "note": "Narrated by a ghost who has watched humans for a million years."
+      },
+      {
+        "a": "A Man Without a Country",
+        "tier": 60,
+        "aliases": [
+          "man without a country",
+          "man without country",
+          "a man without country",
+          "man with no country",
+          "a man with no country"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Timequake",
+        "tier": 60,
+        "aliases": [
+          "time quake",
+          "timequakes",
+          "the timequake",
+          "time quakes"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "He announced at Mandel Hall in 1997 that this novel would be his last."
+      },
+      {
+        "a": "Slapstick",
+        "tier": 60,
+        "aliases": [
+          "lonesome no more",
+          "slap stick",
+          "slapstick or lonesome no more",
+          "slapsticks"
+        ],
+        "src": [
+          0,
+          2,
+          5,
+          17
+        ],
+        "note": "Dedicated to Laurel and Hardy. He graded it a D."
+      },
+      {
+        "a": "Hocus Pocus",
+        "tier": 60,
+        "aliases": [
+          "hocuspocus",
+          "hokus pokus",
+          "hocus pokus",
+          "what's the hurry son",
+          "hocus pocus or what's the hurry son"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Bluebeard",
+        "tier": 85,
+        "aliases": [
+          "blue beard",
+          "blubeard",
+          "autobiography of rabo karabekian",
+          "rabo karabekian",
+          "bluebeard the autobiography of rabo karabekian"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Jailbird",
+        "tier": 85,
+        "aliases": [
+          "jail bird",
+          "jailbirds",
+          "the jailbird",
+          "jale bird"
+        ],
+        "src": [
+          0,
+          2,
+          18,
+          5
+        ],
+        "note": "Often called his Watergate novel. He gave it an A."
+      },
+      {
+        "a": "Deadeye Dick",
+        "tier": 85,
+        "aliases": [
+          "dead eye dick",
+          "deadeye",
+          "dead eye",
+          "dead eyed dick",
+          "deadeyed dick"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Palm Sunday",
+        "tier": 85,
+        "aliases": [
+          "palmsunday",
+          "palm sundae",
+          "palm sunday an autobiographical collage",
+          "palm sundays"
+        ],
+        "src": [
+          0,
+          2,
+          5
+        ],
+        "note": "This is the book with the report card. It graded itself a C."
+      },
+      {
+        "a": "Wampeters, Foma and Granfalloons",
+        "tier": 85,
+        "aliases": [
+          "wampeters",
+          "granfalloons",
+          "foma",
+          "wampeters foma granfalloons",
+          "wampeters foma",
+          "wampeters foma and grandfalloons",
+          "grandfalloons",
+          "whampeters"
+        ],
+        "src": [
+          0,
+          2,
+          22
+        ],
+        "note": "All three words come from Cat's Cradle. Foma are harmless untruths."
+      },
+      {
+        "a": "God Bless You, Dr. Kevorkian",
+        "tier": 85,
+        "aliases": [
+          "dr kevorkian",
+          "kevorkian",
+          "god bless you doctor kevorkian",
+          "god bless dr kevorkian",
+          "god bless you dr kervorkian",
+          "kervorkian"
+        ],
+        "src": [
+          0,
+          2,
+          19
+        ]
+      },
+      {
+        "a": "Bagombo Snuff Box",
+        "tier": 85,
+        "aliases": [
+          "snuff box",
+          "bagombo",
+          "snuffbox",
+          "bagombo snuffbox",
+          "bogambo snuff box",
+          "bagumbo snuff box"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Armageddon in Retrospect",
+        "tier": 85,
+        "aliases": [
+          "armageddon",
+          "armagedon in retrospect",
+          "armaggedon in retrospect",
+          "armageddon retrospect"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Look at the Birdie",
+        "tier": 85,
+        "aliases": [
+          "look at the bird",
+          "birdie",
+          "look at the birdy",
+          "look at that birdie",
+          "look at the birdies"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "While Mortals Sleep",
+        "tier": 85,
+        "aliases": [
+          "as mortals sleep",
+          "when mortals sleep",
+          "while mortals slept",
+          "mortals sleep",
+          "while the mortals sleep"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "If This Isn't Nice, What Is?",
+        "tier": 85,
+        "aliases": [
+          "if this isn't nice",
+          "if this isn't nice what is it",
+          "advice to the young",
+          "if that isn't nice what is",
+          "graduation speeches",
+          "commencement speeches",
+          "speeches"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "His graduation speeches, collected. It is now on an expanded third edition."
+      },
+      {
+        "a": "Happy Birthday, Wanda June",
+        "tier": 85,
+        "aliases": [
+          "wanda june",
+          "happy birthday wanda",
+          "happy birthday wanda jane",
+          "penelope"
+        ],
+        "src": [
+          0,
+          4,
+          5
+        ],
+        "note": "University Theater staged this play in 1992. He graded it a D."
+      },
+      {
+        "a": "Fates Worse Than Death",
+        "tier": 85,
+        "aliases": [
+          "a fate worse than death",
+          "fate worse than death",
+          "fates worse then death",
+          "fates worse"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Complete Stories",
+        "tier": 85,
+        "aliases": [
+          "the complete stories",
+          "complete short stories",
+          "collected stories",
+          "kurt vonnegut complete stories",
+          "collected short stories"
+        ],
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Kurt Vonnegut: Letters",
+        "tier": 85,
+        "aliases": [
+          "letters",
+          "kurt vonnegut letters",
+          "vonnegut letters",
+          "the letters of kurt vonnegut",
+          "collected letters"
+        ],
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Pity the Reader",
+        "tier": 85,
+        "aliases": [
+          "pity the reader on writing with style",
+          "on writing with style",
+          "pity the readers",
+          "writing with style"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "2 B R 0 2 B",
+        "tier": 85,
+        "aliases": [
+          "2br02b",
+          "2bro2b",
+          "2 b r 0 2 b",
+          "2 br 02 b",
+          "to be or naught to be",
+          "2 b r naught 2 b",
+          "to be or not to be",
+          "2 b or not 2 b"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Love, Kurt",
+        "tier": 100,
+        "aliases": [
+          "love kurt the vonnegut love letters",
+          "love letters",
+          "vonnegut love letters",
+          "the love letters"
+        ],
+        "src": [
+          9,
+          6
+        ],
+        "note": "Love letters to Jane Cox that their daughter found in the attic."
+      },
+      {
+        "a": "Canary in a Cat House",
+        "tier": 100,
+        "aliases": [
+          "canary in a cathouse",
+          "canary",
+          "canary in the cat house",
+          "canary in the cathouse",
+          "cat house",
+          "cathouse"
+        ],
+        "src": [
+          0,
+          2,
+          16
+        ]
+      },
+      {
+        "a": "Sucker's Portfolio",
+        "tier": 100,
+        "aliases": [
+          "suckers portfolio",
+          "a sucker's portfolio",
+          "sucker portfolio",
+          "the sucker's portfolio"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "We Are What We Pretend to Be",
+        "tier": 100,
+        "aliases": [
+          "we are what we pretend",
+          "what we pretend to be",
+          "we are who we pretend to be",
+          "the first and last works",
+          "first and last works",
+          "if god were alive today"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Basic Training",
+        "tier": 100,
+        "aliases": [
+          "basic traning",
+          "basic training novella",
+          "basic trainning"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Like Shaking Hands with God",
+        "tier": 100,
+        "aliases": [
+          "shaking hands with god",
+          "like shaking god's hand",
+          "shaking hands with god a conversation about writing",
+          "a conversation about writing"
+        ],
+        "src": [
+          0,
+          2,
+          7,
+          23
+        ]
+      },
+      {
+        "a": "Between Time and Timbuktu",
+        "tier": 100,
+        "aliases": [
+          "time and timbuktu",
+          "timbuktu",
+          "between time and timbuctoo",
+          "prometheus 5",
+          "between time and timbuktoo"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Sun Moon Star",
+        "tier": 100,
+        "aliases": [
+          "sun moon and star",
+          "sun moon stars",
+          "sun moon and stars",
+          "the sun the moon and the star",
+          "christmas book"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "A children's book from 1980, illustrated by Ivan Chermayeff."
+      },
+      {
+        "a": "Nothing Is Lost Save Honor",
+        "tier": 100,
+        "aliases": [
+          "nothing lost save honor",
+          "nothing is lost but honor",
+          "nothing is lost save honour",
+          "two essays"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Vonnegut by the Dozen",
+        "tier": 100,
+        "aliases": [
+          "by the dozen",
+          "kurt vonnegut by the dozen",
+          "twelve pieces",
+          "vonnegut dozen"
+        ],
+        "src": [
+          14,
+          1
+        ],
+        "note": "Twelve essays he wrote for The Nation, sold as an ebook."
+      },
+      {
+        "a": "The Cornell Sun Years",
+        "tier": 100,
+        "aliases": [
+          "cornell sun",
+          "cornell sun years",
+          "the cornell sun",
+          "kurt vonnegut the cornell sun years",
+          "cornell daily sun"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kurt Vonnegut Drawings",
+        "tier": 100,
+        "aliases": [
+          "drawings",
+          "vonnegut drawings",
+          "the drawings",
+          "art book"
+        ],
+        "src": [
+          10,
+          6
+        ]
+      },
+      {
+        "a": "The Last Interview",
+        "tier": 100,
+        "aliases": [
+          "last interview",
+          "kurt vonnegut the last interview",
+          "the last interviews",
+          "last interview and other conversations"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Conversations with Kurt Vonnegut",
+        "tier": 100,
+        "aliases": [
+          "conversations",
+          "conversations with vonnegut",
+          "conversation with kurt vonnegut"
+        ],
+        "src": [
+          12,
+          6
+        ]
+      },
+      {
+        "a": "Monkey Business",
+        "tier": 100,
+        "aliases": [
+          "the monkey business",
+          "monkey bussiness",
+          "monkey busines",
+          "monkey biz"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Four dystopian stories in 112 pages, published in 2026."
+      },
+      {
+        "a": "The Complete Novels",
+        "tier": 100,
+        "aliases": [
+          "complete novels",
+          "library of america",
+          "loa",
+          "collected novels",
+          "novels and stories",
+          "novels and stories 1950 1962",
+          "novels and stories 1963 1973",
+          "novels 1976 1985",
+          "novels 1987 1997",
+          "boxed set",
+          "box set"
+        ],
+        "src": [
+          13,
+          0
+        ]
+      },
+      {
+        "a": "Three Complete Novels",
+        "tier": 100,
+        "aliases": [
+          "3 complete novels",
+          "three novels",
+          "3 novels"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "The Big Trip Up Yonder",
+        "tier": 100,
+        "aliases": [
+          "big trip up yonder",
+          "big trip",
+          "the big trip",
+          "tomorrow and tomorrow and tomorrow",
+          "tomorrow and tomorrow"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Who Am I This Time?",
+        "tier": 100,
+        "aliases": [
+          "who am i",
+          "who am i this time",
+          "my name is everyone",
+          "who am i now"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Miss Temptation",
+        "tier": 100,
+        "aliases": [
+          "ms temptation",
+          "temptation",
+          "mrs temptation",
+          "miss temptations"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "On Mark Twain, Lincoln, Imperialist Wars and the Weather",
+        "tier": 100,
+        "aliases": [
+          "mark twain lincoln imperialist wars and the weather",
+          "imperialist wars and the weather",
+          "imperialist wars",
+          "on mark twain",
+          "kurt vonnegut on mark twain"
+        ],
+        "src": [
+          24
+        ],
+        "note": "A 12 page booklet from 2004."
+      },
+      {
+        "a": "Hello, Red",
+        "tier": 100,
+        "aliases": [
+          "hello red story",
+          "hello red ebook"
+        ],
+        "src": [
+          26,
+          25
+        ],
+        "note": "The first of fourteen stories sold one at a time as ebooks in 2009."
+      },
+      {
+        "a": "The Petrified Ants",
+        "tier": 100,
+        "aliases": [
+          "petrified ants",
+          "petrified ant"
+        ],
+        "src": [
+          27
+        ]
+      },
+      {
+        "a": "Confido",
+        "tier": 100,
+        "aliases": [
+          "confido story",
+          "confidoe"
+        ],
+        "src": [
+          28
+        ]
+      },
+      {
+        "a": "FUBAR",
+        "tier": 100,
+        "aliases": [
+          "f u b a r",
+          "foobar"
+        ],
+        "src": [
+          29
+        ]
+      },
+      {
+        "a": "Shout About It from the Housetops",
+        "tier": 100,
+        "aliases": [
+          "shout about it from the rooftops",
+          "shout it from the housetops",
+          "shout it from the rooftops",
+          "shout about it"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Ed Luby's Key Club",
+        "tier": 100,
+        "aliases": [
+          "key club",
+          "ed luby",
+          "ed lubys"
+        ],
+        "src": [
+          31
+        ]
+      },
+      {
+        "a": "A Song for Selma",
+        "tier": 100,
+        "aliases": [
+          "song for selma",
+          "selma"
+        ],
+        "src": [
+          32
+        ]
+      },
+      {
+        "a": "Hall of Mirrors",
+        "tier": 100,
+        "aliases": [
+          "the hall of mirrors",
+          "house of mirrors"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "The Nice Little People",
+        "tier": 100,
+        "aliases": [
+          "nice little people",
+          "little people"
+        ],
+        "src": [
+          34
+        ]
+      },
+      {
+        "a": "Little Drops of Water",
+        "tier": 100,
+        "aliases": [
+          "drops of water",
+          "little drops"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "The Honor of a Newsboy",
+        "tier": 100,
+        "aliases": [
+          "honor of a newsboy",
+          "honour of a newsboy",
+          "newsboy"
+        ],
+        "src": [
+          36
+        ]
+      },
+      {
+        "a": "King and Queen of the Universe",
+        "tier": 100,
+        "aliases": [
+          "the king and queen of the universe",
+          "king and queen"
+        ],
+        "src": [
+          37
+        ]
+      },
+      {
+        "a": "The Good Explainer",
+        "tier": 100,
+        "aliases": [
+          "good explainer",
+          "explainer"
+        ],
+        "src": [
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lore-named-after-fermi",
+    "category": "lore",
+    "prompt": "Name something named after Enrico Fermi.",
+    "hint": "UChicago's reactor guy. Science, places, anything.",
+    "rule": "Accept anything that carries Enrico Fermi's name, directly or through another Fermi namesake: elements, particles, physics and math terms, labs, prizes, reactors, spacecraft, schools, streets, companies, songs and stories. A bare kind of thing (a school, a street, a crater, an award) counts when a listed namesake is of that kind. Physics terms that share a concept are one answer. Reject things he built, won or discovered that do not bear his name (Chicago Pile 1, the Nobel Prize), other members of his family, and biographies of him.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_things_named_after_Enrico_Fermi",
+        "title": "List of things named after Enrico Fermi, Wikipedia"
+      },
+      {
+        "url": "https://news.fnal.gov/2017/01/why-are-we-called-fermilab/",
+        "title": "Why are we called Fermilab?, Fermilab News"
+      },
+      {
+        "url": "https://efi.uchicago.edu/the-efi/history",
+        "title": "History, Enrico Fermi Institute"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_paradox",
+        "title": "Fermi paradox, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermium",
+        "title": "Fermium, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_problem",
+        "title": "Fermi problem, Wikipedia"
+      },
+      {
+        "url": "https://science.nasa.gov/mission/fermi/",
+        "title": "Fermi Gamma-ray Space Telescope, NASA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+        "title": "Enrico Fermi, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Enrico_Fermi_Award",
+        "title": "Enrico Fermi Award, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_(crater)",
+        "title": "Fermi (crater), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Enrico_Fermi_High_School",
+        "title": "Enrico Fermi High School, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_(microarchitecture)",
+        "title": "Fermi (microarchitecture), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_Paradox_(disambiguation)",
+        "title": "Fermi Paradox (disambiguation), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Femtometre",
+        "title": "Femtometre, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_Explorer",
+        "title": "Fermi Explorer, Wikipedia"
+      },
+      {
+        "url": "https://www.energytech.com/data-center-power/article/55301465/fermi-america-promising-600-mw-off-grid-gas-power-for-texas-panhandle-ai-campus",
+        "title": "Fermi America promising 600 MW off-grid gas power, EnergyTech"
+      },
+      {
+        "url": "https://efi.uchicago.edu/fellowships",
+        "title": "Fellowships, Enrico Fermi Institute"
+      },
+      {
+        "url": "https://www.cref.it/en/",
+        "title": "Enrico Fermi Research Center and Museum, CREF"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_energy",
+        "title": "Fermi energy, Wikipedia"
+      },
+      {
+        "url": "https://hyperphysics.gsu.edu/hbase/Solids/Fermi.html",
+        "title": "Fermi level and Fermi function, HyperPhysics"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_gas",
+        "title": "Fermi gas, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Beta_decay",
+        "title": "Beta decay, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_(disambiguation)",
+        "title": "Fermi (disambiguation), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermionic_condensate",
+        "title": "Fermionic condensate, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem",
+        "title": "Fermi-Pasta-Ulam-Tsingou problem, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_1",
+        "title": "Fermi 1, Wikipedia"
+      },
+      {
+        "url": "https://www.soinc.org/fermi-questions-c",
+        "title": "Fermi Questions, Science Olympiad"
+      },
+      {
+        "url": "https://arxiv.org/abs/2502.06757",
+        "title": "Observation of Magnon-Polarons in the Fermi-Hubbard Model, arXiv"
+      },
+      {
+        "url": "https://arxiv.org/html/2411.19725v2",
+        "title": "On polarons and dimerons in the attractive Hubbard model, arXiv"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/FERMIAC",
+        "title": "FERMIAC, Wikipedia"
+      },
+      {
+        "url": "https://www.osti.gov/biblio/4347198",
+        "title": "Time Dependence of the Slowing Down of Neutrons (subject: Fermi age), OSTI"
+      },
+      {
+        "url": "https://www.wbez.org/news/2013/04/30/one-chicago-school-closing-sets-off-domino-effect",
+        "title": "One Chicago school closing sets off domino effect, WBEZ"
+      },
+      {
+        "url": "https://www.wbez.org/chicago/2016/03/31/italian-prime-minister-inaugurates-new-bilingual-school-in-chicago",
+        "title": "Italian Prime Minister inaugurates new bilingual school in Chicago, WBEZ"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1543150",
+        "title": "The Fermi Paradox, Steam"
+      },
+      {
+        "url": "https://www.pcgamer.com/the-fermi-paradox-is-a-sci-fi-strategy-game-about-avoiding-extinction/",
+        "title": "The Fermi Paradox is a sci-fi strategy game, PC Gamer"
+      },
+      {
+        "url": "https://www.hpc.cineca.it/newsletter/fermi-the-new-powerful-computational-resource-for-italian-scientists/",
+        "title": "FERMI, the new computational resource for Italian scientists, CINECA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Enrico_Fermi_Nuclear_Generating_Station",
+        "title": "Enrico Fermi Nuclear Generating Station, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sfermion",
+        "title": "Sfermion, Wikipedia"
+      },
+      {
+        "url": "https://www.mollat.com/livres/2050050/jean-pierre-boudine-le-paradoxe-de-fermi",
+        "title": "Le paradoxe de Fermi, Librairie Mollat"
+      },
+      {
+        "url": "https://www.nysenate.gov/newsroom/articles/2013/joseph-e-robach/enrico-fermi-school-17-ribbon-cutting",
+        "title": "Enrico Fermi School 17 ribbon cutting, NYSenate.gov"
+      },
+      {
+        "url": "https://it.wikipedia.org/wiki/Enrico_Fermi",
+        "title": "Enrico Fermi, Italian Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fermi_Project",
+        "title": "Fermi Project, Wikipedia"
+      },
+      {
+        "url": "https://it.wikipedia.org/wiki/Enrico_Fermi_(nave)",
+        "title": "Enrico Fermi (nave), Italian Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Fermilab",
+        "tier": 10,
+        "aliases": [
+          "fermi lab",
+          "fermilabs",
+          "fermi national accelerator laboratory",
+          "fermi national lab",
+          "fermi national laboratory",
+          "fnal",
+          "fermi laboratory",
+          "fermi accelerator",
+          "particle accelerator",
+          "the lab in batavia",
+          "a lab",
+          "national lab",
+          "that lab in batavia",
+          "fermi lab batavia",
+          "lab in illinois",
+          "national lab in illinois",
+          "illinois particle accelerator"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "It was just the National Accelerator Laboratory until May 11, 1974."
+      },
+      {
+        "a": "Fermi paradox",
+        "tier": 10,
+        "aliases": [
+          "fermis paradox",
+          "the alien paradox",
+          "where are the aliens",
+          "where is everybody",
+          "where is everyone",
+          "fermi alien paradox",
+          "aliens paradox",
+          "fermi paradox aliens",
+          "the alien question",
+          "alien question",
+          "alien thing"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "It started over lunch at Los Alamos in 1950. Fermi asked where everybody was."
+      },
+      {
+        "a": "Fermium",
+        "tier": 30,
+        "aliases": [
+          "element 100",
+          "fm",
+          "the element",
+          "an element",
+          "element fermium",
+          "fermi element",
+          "fermiun",
+          "chemical element",
+          "element fm"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Element 100, first found in the debris of a hydrogen bomb test."
+      },
+      {
+        "a": "Enrico Fermi Institute",
+        "tier": 30,
+        "aliases": [
+          "efi",
+          "fermi institute",
+          "the institute",
+          "institute",
+          "uchicago fermi institute",
+          "enrico fermi institute uchicago",
+          "research institute",
+          "physics institute",
+          "fermi building at uchicago",
+          "uchicago institute"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "UChicago first called it the Institute for Nuclear Studies."
+      },
+      {
+        "a": "Fermi problem",
+        "tier": 30,
+        "aliases": [
+          "fermi estimation",
+          "fermi estimate",
+          "fermi question",
+          "fermi questions",
+          "estimation problem",
+          "fermi approximation",
+          "fermi estimates",
+          "fermi quiz",
+          "piano tuners in chicago",
+          "fermi method",
+          "fermi math",
+          "science olympiad fermi questions",
+          "science olympiad event",
+          "back of the envelope problem",
+          "fermi estimation problems",
+          "fermi estimation problem",
+          "fermi problems",
+          "fermi approximation problems"
+        ],
+        "src": [
+          0,
+          5,
+          26
+        ],
+        "note": "The classic example asks for the number of piano tuners in Chicago."
+      },
+      {
+        "a": "Fermion",
+        "tier": 30,
+        "aliases": [
+          "fermions",
+          "a particle",
+          "particle",
+          "particles",
+          "type of particle",
+          "subatomic particle",
+          "fermionic",
+          "dirac fermion",
+          "majorana fermion",
+          "weyl fermion",
+          "composite fermion",
+          "fermi particle",
+          "fermi particles"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Dirac coined the name in 1945."
+      },
+      {
+        "a": "Fermi Gamma-ray Space Telescope",
+        "tier": 30,
+        "aliases": [
+          "fermi telescope",
+          "fermi space telescope",
+          "a telescope",
+          "space telescope",
+          "gamma ray telescope",
+          "fermi satellite",
+          "satellite",
+          "glast",
+          "fgst",
+          "nasa telescope",
+          "fermi lat",
+          "fermi large area telescope",
+          "fermi gbm",
+          "fermi observatory",
+          "fermi gamma ray telescope",
+          "a space telescope"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Launched as GLAST in June 2008. NASA renamed it for Fermi that summer."
+      },
+      {
+        "a": "Fermi level",
+        "tier": 30,
+        "aliases": [
+          "fermi levels",
+          "quasi fermi level",
+          "imref",
+          "fermi lvl",
+          "quasi fermi levels"
+        ],
+        "src": [
+          0,
+          19
+        ],
+        "note": "The quasi Fermi level is also called imref. That is fermi backwards."
+      },
+      {
+        "a": "Fermi energy",
+        "tier": 30,
+        "aliases": [
+          "fermi energies",
+          "e fermi",
+          "fermi enegry",
+          "ef energy"
+        ],
+        "src": [
+          0,
+          18
+        ]
+      },
+      {
+        "a": "Enrico Fermi Award",
+        "tier": 60,
+        "aliases": [
+          "fermi award",
+          "an award",
+          "award",
+          "fermi medal",
+          "doe fermi award",
+          "presidential fermi award",
+          "science award"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "Conferred by the president of the United States. Established in 1956."
+      },
+      {
+        "a": "Enrico Fermi Nuclear Generating Station",
+        "tier": 60,
+        "aliases": [
+          "nuclear power plant",
+          "power plant",
+          "nuclear plant",
+          "fermi 2",
+          "fermi 1",
+          "fermi nuclear plant",
+          "fermi power plant",
+          "michigan nuclear plant",
+          "fermi reactor",
+          "a reactor",
+          "reactor",
+          "fermi nuclear reactor",
+          "nuclear reactor",
+          "monroe michigan plant",
+          "detroit nuclear plant",
+          "fermi nuclear power plant",
+          "fermi ii",
+          "fermi two",
+          "fermi one",
+          "fermi 3",
+          "fermi three",
+          "fermi iii",
+          "fermi nuclear plant michigan",
+          "fermi michigan",
+          "nuclear plant in michigan",
+          "power plant in michigan"
+        ],
+        "src": [
+          0,
+          7,
+          25,
+          36
+        ],
+        "note": "On Lake Erie, south of Detroit. Fermi 1 there was a sodium cooled breeder reactor."
+      },
+      {
+        "a": "Fermi-Dirac statistics",
+        "tier": 60,
+        "aliases": [
+          "fermi dirac",
+          "fermi statistics",
+          "fermi dirac distribution",
+          "fermi distribution",
+          "fermi function",
+          "fd statistics",
+          "fermi dirac integral",
+          "complete fermi dirac integral",
+          "incomplete fermi dirac integral",
+          "fermi dirac function",
+          "fermi factor",
+          "fermi dirac stats"
+        ],
+        "src": [
+          0,
+          19
+        ]
+      },
+      {
+        "a": "Fermi's golden rule",
+        "tier": 60,
+        "aliases": [
+          "fermi golden rule",
+          "golden rule",
+          "the golden rule",
+          "golden rule of physics",
+          "fermis golden rule",
+          "fgr"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi surface",
+        "tier": 60,
+        "aliases": [
+          "fermi surfaces",
+          "fermi sphere",
+          "fermi edge",
+          "fermi surface of a metal"
+        ],
+        "src": [
+          0,
+          20
+        ]
+      },
+      {
+        "a": "Fermi gas",
+        "tier": 60,
+        "aliases": [
+          "fermi gases",
+          "ideal fermi gas",
+          "free fermi gas",
+          "degenerate fermi gas",
+          "fermi pressure",
+          "fermi degeneracy pressure"
+        ],
+        "src": [
+          0,
+          20
+        ]
+      },
+      {
+        "a": "Fermi crater on the Moon",
+        "tier": 60,
+        "aliases": [
+          "moon crater",
+          "crater",
+          "a crater",
+          "lunar crater",
+          "fermi crater",
+          "crater on the moon",
+          "the moon crater",
+          "a crater on the moon"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "It is on the far side, so you can never see it from Earth."
+      },
+      {
+        "a": "An Enrico Fermi street",
+        "tier": 60,
+        "aliases": [
+          "via enrico fermi",
+          "via fermi",
+          "viale enrico fermi",
+          "street",
+          "a street",
+          "road",
+          "a road",
+          "italian street",
+          "fermi street",
+          "a street in italy",
+          "fermi road",
+          "streets in italy",
+          "viale fermi",
+          "fermi drive",
+          "avenue",
+          "streets in rome",
+          "street in rome",
+          "a street in rome",
+          "streets",
+          "roads"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "An Enrico Fermi school",
+        "tier": 60,
+        "aliases": [
+          "school",
+          "a school",
+          "italian school",
+          "schools in italy",
+          "liceo enrico fermi",
+          "liceo fermi",
+          "liceo scientifico enrico fermi",
+          "istituto enrico fermi",
+          "iti fermi",
+          "elementary school",
+          "middle school",
+          "fermi school",
+          "a school in italy",
+          "rochester school",
+          "scuola enrico fermi",
+          "school 17",
+          "enrico fermi school 17",
+          "rochester school 17",
+          "chicago school",
+          "a chicago school",
+          "school in chicago",
+          "schools"
+        ],
+        "src": [
+          0,
+          39,
+          31,
+          32
+        ],
+        "note": "Almost every Italian town has a Fermi school, square or street."
+      },
+      {
+        "a": "8103 Fermi, an asteroid",
+        "tier": 85,
+        "aliases": [
+          "asteroid",
+          "an asteroid",
+          "fermi asteroid",
+          "asteroid fermi",
+          "8103 fermi",
+          "asteroid 8103",
+          "minor planet",
+          "main belt asteroid",
+          "asteroid 8103 fermi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi, the unit of length",
+        "tier": 85,
+        "aliases": [
+          "fermi unit",
+          "unit of length",
+          "a unit",
+          "unit",
+          "femtometer",
+          "femtometre",
+          "unit of measurement",
+          "fermi length unit",
+          "fermis",
+          "femtometer aka fermi",
+          "fermi length",
+          "fermi femtometer"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "One femtometre. Robert Hofstadter coined it in a 1956 paper."
+      },
+      {
+        "a": "Fermi interaction",
+        "tier": 60,
+        "aliases": [
+          "fermis interaction",
+          "fermi theory",
+          "fermi theory of beta decay",
+          "fermis theory of beta decay",
+          "four fermion interaction",
+          "fermi beta decay",
+          "beta decay theory",
+          "fermi theory of weak interaction"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Fermi constant",
+        "tier": 85,
+        "aliases": [
+          "fermi coupling constant",
+          "fermis constant",
+          "gf",
+          "fermi coupling",
+          "a constant",
+          "constant"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi sea",
+        "tier": 85,
+        "aliases": [
+          "the fermi sea",
+          "fermi seas",
+          "sea of fermions",
+          "fermi ocean"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi liquid theory",
+        "tier": 85,
+        "aliases": [
+          "fermi liquid",
+          "fermi liquids",
+          "landau fermi liquid",
+          "non fermi liquid",
+          "fermi fluid"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi temperature",
+        "tier": 85,
+        "aliases": [
+          "fermi temp",
+          "fermi temperatures",
+          "fermi temprature",
+          "tf temperature"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Fermi velocity",
+        "tier": 85,
+        "aliases": [
+          "fermi speed",
+          "fermi velocities",
+          "fermi velocty"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Fermi momentum",
+        "tier": 85,
+        "aliases": [
+          "fermi wavevector",
+          "fermi wave vector",
+          "fermi wavenumber",
+          "fermi radius",
+          "kf",
+          "fermi k",
+          "fermi wavelength"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Fermi acceleration",
+        "tier": 85,
+        "aliases": [
+          "fermi mechanism",
+          "fermi accelerator mechanism",
+          "fermi shock acceleration",
+          "second order fermi acceleration",
+          "first order fermi acceleration",
+          "cosmic ray acceleration"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi bubbles",
+        "tier": 85,
+        "aliases": [
+          "fermi bubble",
+          "the fermi bubbles",
+          "milky way bubbles",
+          "gamma ray bubbles",
+          "galactic bubbles"
+        ],
+        "src": [
+          6
+        ],
+        "note": "Found in data from the Fermi telescope. They span about 50,000 light years."
+      },
+      {
+        "a": "Fermi architecture by Nvidia",
+        "tier": 85,
+        "aliases": [
+          "nvidia fermi",
+          "nvidia chip",
+          "nvidia gpu",
+          "fermi gpu",
+          "gpu",
+          "a gpu",
+          "graphics card",
+          "fermi microarchitecture",
+          "fermi chip",
+          "computer chip",
+          "gpu architecture",
+          "nvidia fermi gpu",
+          "nvidia fermi architecture",
+          "nvidia graphics card",
+          "fermi graphics card"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "It powered the GeForce 400 and 500 series."
+      },
+      {
+        "a": "Fermi America, the energy company",
+        "tier": 85,
+        "aliases": [
+          "fermi america",
+          "a company",
+          "company",
+          "fermi inc",
+          "rick perry company",
+          "rick perrys company",
+          "frmi",
+          "energy company",
+          "ai data center company",
+          "texas energy company"
+        ],
+        "src": [
+          15
+        ],
+        "note": "Rick Perry is a co-founder. The plan is an AI campus in Amarillo."
+      },
+      {
+        "a": "Enrico Fermi postdoctoral fellowship at UChicago",
+        "tier": 85,
+        "aliases": [
+          "fermi fellowship",
+          "enrico fermi fellowship",
+          "fellowship",
+          "a fellowship",
+          "fermi fellow",
+          "fermi postdoc",
+          "postdoc",
+          "enrico fermi fellow",
+          "efi fellowship"
+        ],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Thomas-Fermi model",
+        "tier": 85,
+        "aliases": [
+          "thomas fermi",
+          "thomas fermi screening",
+          "thomas fermi equation",
+          "thomas fermi approximation",
+          "thomas fermi theory",
+          "tf model"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi-Pasta-Ulam-Tsingou problem",
+        "tier": 85,
+        "aliases": [
+          "fermi pasta ulam",
+          "fput",
+          "fpu",
+          "fermi pasta",
+          "fpu problem",
+          "fput problem",
+          "fermi pasta ulam problem",
+          "fermi pasta ulam tsingou",
+          "pasta problem"
+        ],
+        "src": [
+          0,
+          24
+        ],
+        "note": "The Pasta is John Pasta. The problem is about a simulated vibrating string."
+      },
+      {
+        "a": "Fermionic condensate",
+        "tier": 85,
+        "aliases": [
+          "fermi condensate",
+          "fermi dirac condensate",
+          "fermion condensate",
+          "fermionic condensates",
+          "fermi einstein condensate"
+        ],
+        "src": [
+          0,
+          23
+        ],
+        "note": "Deborah Jin first made one from atoms on December 16, 2003."
+      },
+      {
+        "a": "Fermi, a Turin metro station",
+        "tier": 85,
+        "aliases": [
+          "metro station",
+          "a metro station",
+          "turin metro",
+          "turin metro station",
+          "fermi station",
+          "fermi metro",
+          "subway station",
+          "train station",
+          "fermi metro station",
+          "turin subway",
+          "torino metro"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "EUR Fermi, a Rome metro station",
+        "tier": 100,
+        "aliases": [
+          "eur fermi",
+          "rome metro",
+          "rome metro station",
+          "rome subway",
+          "eur fermi station",
+          "roma metro",
+          "rome station"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi Paradox by Avenged Sevenfold",
+        "tier": 85,
+        "aliases": [
+          "avenged sevenfold song",
+          "a song",
+          "song",
+          "fermi song",
+          "fermi paradox song",
+          "a7x song",
+          "metal song",
+          "fermi paradox avenged sevenfold"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "Track from the 2016 album The Stage."
+      },
+      {
+        "a": "Fermi Paradox by Hank Green",
+        "tier": 100,
+        "aliases": [
+          "hank green song",
+          "fermi paradox hank green",
+          "the hank green song"
+        ],
+        "src": [
+          12
+        ],
+        "note": "From Ellen Hardcastle, 2011."
+      },
+      {
+        "a": "Fermi Paradox by Tub Ring",
+        "tier": 100,
+        "aliases": [
+          "tub ring album",
+          "an album",
+          "album",
+          "fermi paradox album",
+          "fermi paradox tub ring"
+        ],
+        "src": [
+          0,
+          12
+        ]
+      },
+      {
+        "a": "Fermi Paradox by McFarlane and Surrick",
+        "tier": 100,
+        "aliases": [
+          "mcfarlane and surrick album",
+          "ronn mcfarlane album",
+          "fermi paradox ronn mcfarlane"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Enrico Fermi High School in Connecticut",
+        "tier": 85,
+        "aliases": [
+          "fermi high school",
+          "enrico fermi high school",
+          "high school",
+          "a high school",
+          "enfield connecticut school",
+          "fermi high",
+          "connecticut high school",
+          "fermi wing",
+          "steam wing",
+          "a high school in connecticut",
+          "high school in connecticut"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "Closed in 2016. The name moved to a wing of Enfield High School."
+      },
+      {
+        "a": "Enrico Fermi School in Yonkers",
+        "tier": 100,
+        "aliases": [
+          "yonkers school",
+          "yonkers",
+          "school in yonkers",
+          "fermi school yonkers",
+          "new york school"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Instituto Italiano Enrico Fermi in Panama",
+        "tier": 100,
+        "aliases": [
+          "panama school",
+          "school in panama",
+          "instituto enrico fermi",
+          "instituto italiano enrico fermi",
+          "panama"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Enrico Fermi Drive in San Diego",
+        "tier": 100,
+        "aliases": [
+          "enrico fermi drive",
+          "san diego street",
+          "san diego",
+          "san diego road",
+          "enrico fermi dr",
+          "street in san diego"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi Avenue at Harwell",
+        "tier": 100,
+        "aliases": [
+          "fermi avenue",
+          "harwell",
+          "harwell campus",
+          "fermi ave",
+          "harwell street",
+          "street in england"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "A piazza in Italy",
+        "tier": 60,
+        "aliases": [
+          "piazza fermi",
+          "piazza enrico fermi",
+          "square",
+          "a square",
+          "piazza",
+          "italian square",
+          "town square",
+          "plaza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Enrico Fermi Research Center and Museum in Rome",
+        "tier": 85,
+        "aliases": [
+          "fermi museum",
+          "enrico fermi museum",
+          "museum",
+          "a museum",
+          "cref",
+          "centro fermi",
+          "fermi research center",
+          "enrico fermi research center",
+          "rome museum",
+          "research center"
+        ],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "Enrico Fermi Prize",
+        "tier": 85,
+        "aliases": [
+          "fermi prize",
+          "prize",
+          "a prize",
+          "italian physical society prize",
+          "premio fermi",
+          "premio enrico fermi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "International School of Physics Enrico Fermi",
+        "tier": 100,
+        "aliases": [
+          "varenna",
+          "varenna school",
+          "varenna summer school",
+          "summer school",
+          "physics summer school",
+          "international school of physics",
+          "fermi summer school",
+          "italian physical society school"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A summer school run every year by the Italian Physical Society."
+      },
+      {
+        "a": "Enrico Fermi Professorship at Columbia",
+        "tier": 100,
+        "aliases": [
+          "professorship",
+          "a professorship",
+          "fermi professor",
+          "enrico fermi professor",
+          "fermi professorship",
+          "columbia professorship",
+          "endowed chair",
+          "fermi chair",
+          "professor of physics"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Enrico Fermi Nuclear Power Plant in Trino, Italy",
+        "tier": 100,
+        "aliases": [
+          "italian nuclear plant",
+          "trino",
+          "trino vercellese",
+          "trino nuclear plant",
+          "nuclear plant in italy",
+          "italian power plant",
+          "italian reactor"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "RA-1 Enrico Fermi reactor in Argentina",
+        "tier": 100,
+        "aliases": [
+          "ra1",
+          "ra 1",
+          "ra 1 enrico fermi",
+          "argentina reactor",
+          "argentine reactor",
+          "research reactor",
+          "reactor in argentina",
+          "argentinian reactor"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "FERMIAC",
+        "tier": 85,
+        "aliases": [
+          "fermi trolley",
+          "fermiac computer",
+          "fermis trolley",
+          "a computer",
+          "computer",
+          "monte carlo trolley",
+          "analog computer"
+        ],
+        "src": [
+          0,
+          29
+        ],
+        "note": "A brass trolley pushed by hand across a drawing to trace neutrons."
+      },
+      {
+        "a": "Fermi Linux",
+        "tier": 100,
+        "aliases": [
+          "linux",
+          "linux distro",
+          "scientific linux fermi",
+          "fermi linux distro",
+          "operating system",
+          "fermilab linux",
+          "linux distribution"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Distributions made by Fermilab."
+      },
+      {
+        "a": "Fermi Explorer spacecraft",
+        "tier": 100,
+        "aliases": [
+          "fermi explorer",
+          "spacecraft",
+          "a spacecraft",
+          "spaceship",
+          "interstellar probe",
+          "space probe",
+          "fermi probe",
+          "fermi explorer mission",
+          "space mission",
+          "starship"
+        ],
+        "src": [
+          0,
+          14
+        ],
+        "note": "Proposed trip to Alpha Centauri. It would take about 77,000 years."
+      },
+      {
+        "a": "FERMI free-electron laser in Trieste",
+        "tier": 100,
+        "aliases": [
+          "fermi laser",
+          "laser",
+          "a laser",
+          "free electron laser",
+          "trieste",
+          "fermi fel",
+          "trieste laser",
+          "fermi elettra"
+        ],
+        "src": [
+          22,
+          40
+        ]
+      },
+      {
+        "a": "FeRMI research federation in Toulouse",
+        "tier": 100,
+        "aliases": [
+          "toulouse",
+          "toulouse research federation",
+          "fermi toulouse",
+          "research federation"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi Project",
+        "tier": 100,
+        "aliases": [
+          "the fermi project",
+          "fermi philanthropy",
+          "a charity",
+          "charity",
+          "nonprofit",
+          "philanthropic organization"
+        ],
+        "src": [
+          0,
+          41
+        ],
+        "note": "Named for the fermi, the tiny unit of length, which is named for him."
+      },
+      {
+        "a": "The Fermi's, a play",
+        "tier": 100,
+        "aliases": [
+          "a play",
+          "play",
+          "the fermis play",
+          "fermi play",
+          "play about fermi",
+          "theater play"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A play about Enrico and Laura Fermi."
+      },
+      {
+        "a": "Fermi and Frost",
+        "tier": 100,
+        "aliases": [
+          "frederik pohl story",
+          "short story",
+          "a short story",
+          "fermi story",
+          "sci fi story",
+          "fermi and frost story",
+          "fermi frost",
+          "pohl story"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Fermi Paradox Is Our Business Model",
+        "tier": 100,
+        "aliases": [
+          "charlie jane anders story",
+          "fermi paradox story",
+          "fermi business model",
+          "business model story",
+          "fermi paradox business model"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi arc",
+        "tier": 100,
+        "aliases": [
+          "fermi arcs",
+          "fermi arc states",
+          "fermi arc superconductor"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi hole and Fermi heap",
+        "tier": 100,
+        "aliases": [
+          "fermi hole",
+          "fermi heap",
+          "fermi holes",
+          "fermi heaps"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi contact interaction",
+        "tier": 100,
+        "aliases": [
+          "fermi contact",
+          "contact interaction",
+          "fermi contact term",
+          "fermi contact coupling"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi resonance",
+        "tier": 85,
+        "aliases": [
+          "fermi resonances",
+          "fermi resonance spectroscopy",
+          "fermi resonace"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Four factor formula",
+        "tier": 100,
+        "aliases": [
+          "fermi four factor formula",
+          "fermis four factor formula",
+          "four factor",
+          "fermi formula",
+          "4 factor formula"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi-Kurie plot",
+        "tier": 100,
+        "aliases": [
+          "kurie plot",
+          "fermi kurie",
+          "fermi plot",
+          "fermi curie plot"
+        ],
+        "src": [
+          0,
+          21
+        ]
+      },
+      {
+        "a": "Fermi point",
+        "tier": 100,
+        "aliases": [
+          "fermi points",
+          "fermi node",
+          "fermi point topology"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi pseudopotential",
+        "tier": 100,
+        "aliases": [
+          "pseudopotential",
+          "fermi pseudo potential",
+          "fermi potential",
+          "pseudo potential"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi motion",
+        "tier": 100,
+        "aliases": [
+          "fermi movement",
+          "nucleon motion",
+          "fermi motion of nucleons"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi-Ulam model",
+        "tier": 100,
+        "aliases": [
+          "fermi ulam",
+          "fermi pustylnikov model",
+          "fermi pustylnikov",
+          "fermi ulam accelerator"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi glow",
+        "tier": 100,
+        "aliases": [
+          "the fermi glow",
+          "fermi glows",
+          "fermi light"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi ball",
+        "tier": 100,
+        "aliases": [
+          "fermi balls",
+          "fermiball",
+          "fermi balls dark matter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi transition",
+        "tier": 100,
+        "aliases": [
+          "fermi transitions",
+          "fermi beta transition",
+          "fermi decay"
+        ],
+        "src": [
+          0,
+          21
+        ]
+      },
+      {
+        "a": "Fermi-Walker transport",
+        "tier": 100,
+        "aliases": [
+          "fermi walker",
+          "fermi walker differentiation",
+          "fermi walker derivative",
+          "walker transport",
+          "fermi transport"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi coordinates",
+        "tier": 100,
+        "aliases": [
+          "fermi normal coordinates",
+          "fermi coordinate",
+          "fermi coordinate system"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermionic field",
+        "tier": 100,
+        "aliases": [
+          "fermion field",
+          "fermi field",
+          "fermi fields",
+          "fermionic fields"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chandrasekhar-Fermi method",
+        "tier": 100,
+        "aliases": [
+          "chandrasekhar fermi",
+          "chandra fermi method",
+          "davis chandrasekhar fermi",
+          "chandra fermi"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Fermi filter",
+        "tier": 100,
+        "aliases": [
+          "fermi filters",
+          "neutron filter",
+          "fermi neutron filter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fermi-Szilard reactor",
+        "tier": 100,
+        "aliases": [
+          "fermi szilard",
+          "neutronic reactor",
+          "fermi szilard neutronic reactor",
+          "fermi szilard patent",
+          "fermi szilard neutronic reactor patent"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Its official name is a neutronic reactor, US patent 2,708,656."
+      },
+      {
+        "a": "Fermi-Hubbard model",
+        "tier": 100,
+        "aliases": [
+          "fermi hubbard",
+          "fermi hubbard hamiltonian",
+          "fermionic hubbard model"
+        ],
+        "src": [
+          27
+        ]
+      },
+      {
+        "a": "Fermi polaron",
+        "tier": 100,
+        "aliases": [
+          "fermi polarons",
+          "fermi polaron problem"
+        ],
+        "src": [
+          28
+        ]
+      },
+      {
+        "a": "Fermi age",
+        "tier": 100,
+        "aliases": [
+          "fermi age theory",
+          "fermi age equation",
+          "neutron age",
+          "fermi age of neutrons"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "F Division at Los Alamos",
+        "tier": 100,
+        "aliases": [
+          "f division",
+          "los alamos division",
+          "los alamos f division",
+          "fermi division",
+          "manhattan project division"
+        ],
+        "src": [
+          7
+        ],
+        "note": "One of its four branches worked on the hydrogen bomb under Teller."
+      },
+      {
+        "a": "Fermi Elementary School in South Shore",
+        "tier": 85,
+        "aliases": [
+          "fermi elementary",
+          "fermi elementary school",
+          "enrico fermi elementary",
+          "enrico fermi elementary school",
+          "chicago public school",
+          "south shore school",
+          "cps school"
+        ],
+        "src": [
+          31
+        ],
+        "note": "Slated in 2013 to close into South Shore Fine Arts Academy, which was in the same building."
+      },
+      {
+        "a": "Scuola Italiana Enrico Fermi in Chicago",
+        "tier": 100,
+        "aliases": [
+          "scuola italiana",
+          "scuola italiana enrico fermi",
+          "scuola fermi",
+          "italian school in chicago",
+          "chicago italian school",
+          "bilingual school"
+        ],
+        "src": [
+          32
+        ],
+        "note": "Chicago's first bilingual Italian school. Italy's prime minister came to open it."
+      },
+      {
+        "a": "The Fermi Paradox, a video game",
+        "tier": 100,
+        "aliases": [
+          "video game",
+          "a video game",
+          "game",
+          "a game",
+          "computer game",
+          "steam game",
+          "fermi paradox game",
+          "fermi paradox video game"
+        ],
+        "src": [
+          33,
+          34
+        ]
+      },
+      {
+        "a": "Fermi supercomputer in Italy",
+        "tier": 100,
+        "aliases": [
+          "supercomputer",
+          "a supercomputer",
+          "fermi supercomputer",
+          "cineca",
+          "cineca fermi",
+          "fermi blue gene"
+        ],
+        "src": [
+          35,
+          22
+        ]
+      },
+      {
+        "a": "Sfermion",
+        "tier": 100,
+        "aliases": [
+          "sfermions",
+          "scalar fermion",
+          "fermion superpartner"
+        ],
+        "src": [
+          37
+        ]
+      },
+      {
+        "a": "Le paradoxe de Fermi, a novel",
+        "tier": 100,
+        "aliases": [
+          "novel",
+          "a novel",
+          "book",
+          "a book",
+          "french novel",
+          "le paradoxe de fermi",
+          "paradoxe de fermi",
+          "fermi book",
+          "fermi novel",
+          "fermi paradox book",
+          "fermi paradox novel"
+        ],
+        "src": [
+          38
+        ]
+      },
+      {
+        "a": "Enrico Fermi, an Italian navy ship",
+        "tier": 100,
+        "aliases": [
+          "ship",
+          "a ship",
+          "boat",
+          "navy ship",
+          "fermi ship",
+          "enrico fermi ship",
+          "nave enrico fermi",
+          "italian ship",
+          "nuclear ship"
+        ],
+        "src": [
+          40,
+          42
+        ],
+        "note": "A nuclear powered supply ship planned in 1966."
+      },
+      {
+        "a": "A physics department in Italy",
+        "tier": 100,
+        "aliases": [
+          "physics department",
+          "a physics department",
+          "physics building",
+          "university department",
+          "university building",
+          "a building",
+          "building",
+          "pisa physics department",
+          "university of pisa physics department",
+          "sapienza physics building"
+        ],
+        "src": [
+          40
+        ]
+      }
+    ]
   }
 ]

@@ -21761,5 +21761,6223 @@
         ]
       }
     ]
+  },
+  {
+    "id": "campus-quad-court",
+    "category": "campus",
+    "prompt": "Name a quad, courtyard, garden or field on campus.",
+    "hint": "Dorm courtyards, gates and the Midway count too.",
+    "rule": "Accept any quad, courtyard, garden, lawn, athletic field, gate or named outdoor gathering spot on UChicago property today, by official name or by the building it belongs to: the 19 bookable quads on the Student Centers list, dorm and museum courtyards, botanic garden plantings, varsity fields, the Lab Schools grounds, C-Bench, and the Midway with its rink and gardens. The indoor Rothman Winter Garden counts because of its name. Reject public parks other than the Midway, sculptures, buildings with no outdoor space, lost places such as Dudley Field, and the Cancer Pavilion gardens, which open in April 2027.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://studentcenters.uchicago.edu/quad-maps/",
+        "title": "Quad Maps, UChicago Student Centers"
+      },
+      {
+        "url": "https://studentcenters.uchicago.edu/outdoors",
+        "title": "Outdoor Events and Installations, UChicago Student Centers"
+      },
+      {
+        "url": "https://mag.uchicago.edu/university-news/evergreen",
+        "title": "Evergreen, University of Chicago Magazine"
+      },
+      {
+        "url": "https://photoarchive.lib.uchicago.edu/browse-buildings-and-grounds.html",
+        "title": "Browse Buildings and Grounds, UChicago Photographic Archive"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/main_quadrangle",
+        "title": "Main Quadrangle, Architecture at the University of Chicago"
+      },
+      {
+        "url": "https://studentcenters.uchicago.edu/facilities-spaces",
+        "title": "Facilities and Capacities, Student Centers"
+      },
+      {
+        "url": "https://125.uchicago.edu/then-and-now/classics-quadrangle",
+        "title": "Classics Quadrangle, UChicago 125th Anniversary"
+      },
+      {
+        "url": "https://125.uchicago.edu/then-and-now/cobb-gate",
+        "title": "Cobb Gate, UChicago 125th Anniversary"
+      },
+      {
+        "url": "https://magazine.uchicago.edu/0406/alumni/arch.shtml",
+        "title": "Benchmark, University of Chicago Magazine"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/cochrane_woods_art_center/",
+        "title": "Smart Museum and Cochrane-Woods Art Center, Architecture at UChicago"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/laird_bell_law_quadrangle/",
+        "title": "Laird Bell Law Quadrangle, Architecture at UChicago"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/law-school-honored-renovation-saarinen-designed-courtyard-reflecting-pool",
+        "title": "Law School honored for courtyard and reflecting pool, UChicago News"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/william_eckhardt_research_center/",
+        "title": "William Eckhardt Research Center, Architecture at UChicago"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/campus-north",
+        "title": "Campus North, Housing & Residence Life"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/woodlawn-commons",
+        "title": "Woodlawn Residential Commons, Housing & Residence Life"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/snell-hitchcock/",
+        "title": "Snell-Hitchcock Hall, Housing & Residence Life"
+      },
+      {
+        "url": "https://housing.uchicago.edu/residence-life/residential-commons/reneee-granville-grossman",
+        "title": "Renee Granville-Grossman, Housing & Residence Life"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Burton%E2%80%93Judson_Courts",
+        "title": "Burton-Judson Courts, Wikipedia"
+      },
+      {
+        "url": "https://ihouse.uchicago.edu/sponsorships_venues/diverse_venues_worldly_spaces",
+        "title": "Venues & Facilities, International House"
+      },
+      {
+        "url": "https://athletics.uchicago.edu/sports/2023/6/12/facilities-athletic-fields.aspx",
+        "title": "Athletic Fields, UChicago Athletics"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/midway-plaisance-park",
+        "title": "Midway Plaisance Park, Chicago Park District"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/quiet-uchicago-garden-volunteers-cultivate-food-and-community",
+        "title": "In a quiet UChicago garden, UChicago News"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/arts-lawn-community-centered-space-washington-park-celebrates-opening",
+        "title": "Arts Lawn celebrates opening, UChicago News"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/ida_noyes_hall/",
+        "title": "Ida Noyes Hall, Architecture at UChicago"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/charles_m._harper_center/",
+        "title": "Charles M. Harper Center, Architecture at UChicago"
+      },
+      {
+        "url": "https://www.ucls.uchicago.edu/uploaded/Maps/Lab_campus_new.pdf",
+        "title": "Laboratory Schools campus map"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stagg_Field",
+        "title": "Stagg Field, Wikipedia"
+      },
+      {
+        "url": "https://chi.streetsblog.org/2014/08/20/no-longer-marooned-u-of-c-unifies-campus-with-new-pedestrian-spaces",
+        "title": "U. of C. unifies campus with new pedestrian spaces, Streetsblog Chicago"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/why-booth/global-footprint/north-america/harper-center",
+        "title": "Harper Center, Chicago Booth"
+      },
+      {
+        "url": "https://davidrubensteinforum.uchicago.edu/chicago_catering_events/",
+        "title": "Catering and Events, David Rubenstein Forum"
+      },
+      {
+        "url": "https://davidrubensteinforum.uchicago.edu/david-rubenstein-forum/",
+        "title": "About the David Rubenstein Forum"
+      },
+      {
+        "url": "https://homepages.bluffton.edu/~SULLIVANM/illinois/chicago/palevskylegorreta/dorm4.html",
+        "title": "Max Palevsky Residential Commons, Bluffton University"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/joe_and_rika_mansueto_library/",
+        "title": "Joe and Rika Mansueto Library, Architecture at UChicago"
+      },
+      {
+        "url": "https://il-asla.org/award/comer-childrens-garden/",
+        "title": "Comer Children's Hospital Play Garden, ILASLA"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/earl-shapiro-hall-opens-doors-new-world-laboratory-schools-youngest-learners",
+        "title": "Earl Shapiro Hall opens, UChicago News"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/harper_court/",
+        "title": "Harper Court, Architecture at UChicago"
+      },
+      {
+        "url": "https://www.hargreaves.com/work/logan-center-for-the-arts/",
+        "title": "Logan Center for the Arts, Hargreaves"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/botany-pond-restoration-revitalizes-beloved-campus-landmark",
+        "title": "Botany Pond restoration, UChicago News"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/midway_crossings",
+        "title": "Midway Crossings, Architecture at UChicago"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Main Quad",
+        "tier": 10,
+        "aliases": [
+          "the quad",
+          "quad",
+          "the quads",
+          "quads",
+          "main quads",
+          "main quadrangle",
+          "main quadrangles",
+          "center of the quad",
+          "quadrangle",
+          "the main quad",
+          "quadrangles"
+        ],
+        "src": [
+          4,
+          0
+        ]
+      },
+      {
+        "a": "Botany Pond",
+        "tier": 10,
+        "aliases": [
+          "the pond",
+          "pond",
+          "botany",
+          "duck pond",
+          "the duck pond",
+          "botony pond"
+        ],
+        "src": [
+          0,
+          2,
+          37
+        ],
+        "note": "Reopened after a restoration that had to rebuild its ecosystem from scratch."
+      },
+      {
+        "a": "Hutchinson Courtyard",
+        "tier": 10,
+        "aliases": [
+          "hutch",
+          "reynolds",
+          "reynolds club",
+          "hutch court",
+          "hutch courtyard",
+          "hutchinson",
+          "hutchinson court",
+          "reynolds club courtyard",
+          "reynolds courtyard",
+          "hutchison courtyard"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Comes with picnic tables and plenty of power outlets."
+      },
+      {
+        "a": "Harper Quad",
+        "tier": 30,
+        "aliases": [
+          "harper",
+          "harper quadrangle",
+          "harper library quad",
+          "harper courtyard",
+          "harper lawn",
+          "harper memorial quad"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bartlett Quad",
+        "tier": 30,
+        "aliases": [
+          "bartlett",
+          "bartlett quadrangle",
+          "bartlett courtyard",
+          "bartlett lawn"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cobb Gate",
+        "tier": 30,
+        "aliases": [
+          "the gate",
+          "gargoyle gate",
+          "cobb gates",
+          "cobb arch",
+          "cobb gateway",
+          "gate by the reg"
+        ],
+        "src": [
+          7,
+          3
+        ],
+        "note": "It once led out of the quad to a football stadium. Now it leads to the Reg."
+      },
+      {
+        "a": "Midway Plaisance",
+        "tier": 30,
+        "aliases": [
+          "the midway",
+          "midway",
+          "midway park",
+          "midway fields",
+          "midway field",
+          "the midway fields",
+          "midway soccer field",
+          "midway plaisence",
+          "midway crossings"
+        ],
+        "src": [
+          20,
+          38
+        ]
+      },
+      {
+        "a": "Stagg Field",
+        "tier": 30,
+        "aliases": [
+          "stagg",
+          "amos alonzo stagg field",
+          "football field",
+          "the football field",
+          "stag field",
+          "outdoor athletic complex",
+          "stagg gate",
+          "stagg field gate"
+        ],
+        "src": [
+          19,
+          26
+        ]
+      },
+      {
+        "a": "Crerar Quad",
+        "tier": 30,
+        "aliases": [
+          "crerar",
+          "science quad",
+          "the science quad",
+          "science quadrangle",
+          "crerar quadrangle",
+          "crerar lawn",
+          "crerar courtyard",
+          "cs quad",
+          "sci quad"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Classics Quad",
+        "tier": 60,
+        "aliases": [
+          "classics",
+          "classics quadrangle",
+          "classics courtyard",
+          "wieboldt quad",
+          "gates blake quad",
+          "cafe classics courtyard"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Site of the first outdoor convocation, in 1894."
+      },
+      {
+        "a": "Social Sciences Quad",
+        "tier": 60,
+        "aliases": [
+          "social sciences",
+          "soc sci quad",
+          "ssrb quad",
+          "social science quad",
+          "sosc quad",
+          "social sciences quadrangle",
+          "stuart quad",
+          "social science research quad",
+          "women s quad",
+          "womens quad",
+          "women s quadrangle",
+          "womens quadrangle"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cobb Quad",
+        "tier": 60,
+        "aliases": [
+          "cobb courtyard",
+          "cobb lawn",
+          "cobb hall quad",
+          "cobb quadrangle",
+          "outside cobb",
+          "cobb hall",
+          "cobb"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kent Quad",
+        "tier": 60,
+        "aliases": [
+          "kent",
+          "kent quadrangle",
+          "kent lawn",
+          "kent lab quad"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Eckhart Quad",
+        "tier": 60,
+        "aliases": [
+          "eckhart",
+          "eckhart quadrangle",
+          "eckhart lawn",
+          "math quad",
+          "eckart quad",
+          "eckhardt quad",
+          "eckhardt"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Swift Quad",
+        "tier": 60,
+        "aliases": [
+          "swift",
+          "swift quadrangle",
+          "swift lawn",
+          "swift hall quad",
+          "div school quad"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ryerson Quad",
+        "tier": 85,
+        "aliases": [
+          "ryerson",
+          "ryerson quadrangle",
+          "ryerson lawn",
+          "ryerson hall quad"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Rosenwald Quad",
+        "tier": 85,
+        "aliases": [
+          "rosenwald",
+          "rosenwald quadrangle",
+          "rosenwald lawn",
+          "rosenwald hall quad"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Walker Quad",
+        "tier": 100,
+        "aliases": [
+          "walker",
+          "walker quadrangle",
+          "walker museum quad",
+          "walker lawn"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Levi Quad",
+        "tier": 100,
+        "aliases": [
+          "levi",
+          "levi hall quad",
+          "admin quad",
+          "levi quadrangle",
+          "administration building quad"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A small triangle of grass, and still bookable as its own quad."
+      },
+      {
+        "a": "Snell-Hitchcock courtyard",
+        "tier": 60,
+        "aliases": [
+          "snitchcock",
+          "snell",
+          "hitchcock",
+          "snitchcock courtyard",
+          "snell hitchcock",
+          "hitchcock court",
+          "hitchcock courtyard",
+          "snell courtyard",
+          "searle snell quad",
+          "searle quad",
+          "snell quad",
+          "hitchcock quad",
+          "searle"
+        ],
+        "src": [
+          0,
+          15,
+          3
+        ],
+        "note": "Student Centers calls it the Searle/Snell Quad. No grilling."
+      },
+      {
+        "a": "Saieh Quad",
+        "tier": 85,
+        "aliases": [
+          "saieh",
+          "econ quad",
+          "saieh hall quad",
+          "saieh lawn",
+          "saieh courtyard",
+          "isac lawn",
+          "oi lawn",
+          "rockefeller",
+          "rockefeller lawn",
+          "rockefeller chapel lawn",
+          "rockefeller chapel",
+          "rockefeller quad"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The lawn between ISAC and Woodlawn, just north of Rockefeller Chapel."
+      },
+      {
+        "a": "North Science Quad",
+        "tier": 85,
+        "aliases": [
+          "north science",
+          "north science quadrangle",
+          "north sciences quad",
+          "erc quad",
+          "eckhardt research center quad",
+          "bslc quad",
+          "erc courtyard"
+        ],
+        "src": [
+          0,
+          12
+        ]
+      },
+      {
+        "a": "North Campus Quad",
+        "tier": 85,
+        "aliases": [
+          "north quad",
+          "north campus",
+          "crown smart quad",
+          "smart quad",
+          "crown quad",
+          "north quadrangle"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hull Court",
+        "tier": 60,
+        "aliases": [
+          "hull",
+          "hull courtyard",
+          "hull quad",
+          "hull court quad",
+          "hull quadrangle",
+          "biology quad"
+        ],
+        "src": [
+          2,
+          3
+        ],
+        "note": "The first botany chair got to plant it, pond included."
+      },
+      {
+        "a": "Hull Gate",
+        "tier": 60,
+        "aliases": [
+          "hull gates",
+          "botany pond gate",
+          "gate by botany pond",
+          "57th street gate",
+          "hull arch"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "C-Bench",
+        "tier": 60,
+        "aliases": [
+          "c bench",
+          "the c bench",
+          "cbench",
+          "cobb bench",
+          "bench outside cobb",
+          "the bench",
+          "class of 1903 bench"
+        ],
+        "src": [
+          8,
+          3
+        ],
+        "note": "Until the 1960s, custom kept it for lettermen and their dates."
+      },
+      {
+        "a": "Law School courtyard",
+        "tier": 60,
+        "aliases": [
+          "law",
+          "laird bell law quadrangle",
+          "law quad",
+          "law school quad",
+          "law school",
+          "law school fountain",
+          "law school pool",
+          "reflecting pool",
+          "laird bell",
+          "law school garden",
+          "levin reflecting pool",
+          "law courtyard"
+        ],
+        "src": [
+          10,
+          11
+        ],
+        "note": "The reflecting pool is a quarter inch deep."
+      },
+      {
+        "a": "Smart Museum sculpture garden",
+        "tier": 60,
+        "aliases": [
+          "smart museum courtyard",
+          "elden sculpture garden",
+          "sculpture garden",
+          "vera and a d elden sculpture garden",
+          "smart museum garden",
+          "smart museum",
+          "smart courtyard",
+          "smart garden",
+          "cwac courtyard"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Burton-Judson courtyards",
+        "tier": 30,
+        "aliases": [
+          "bj courtyard",
+          "bj",
+          "burton",
+          "judson",
+          "bj courts",
+          "burton judson",
+          "burton judson courts",
+          "burton court",
+          "judson court",
+          "burton courtyard",
+          "judson courtyard",
+          "bj quad",
+          "burton judson courtyard"
+        ],
+        "src": [
+          17
+        ],
+        "note": "There are two, one for each president in the name."
+      },
+      {
+        "a": "Campus North courtyard",
+        "tier": 60,
+        "aliases": [
+          "campus north",
+          "north courtyard",
+          "campus north residential commons",
+          "campus north quad",
+          "campus north garden",
+          "north dorm courtyard"
+        ],
+        "src": [
+          13
+        ],
+        "note": "Has grills."
+      },
+      {
+        "a": "Woodlawn Commons courtyard",
+        "tier": 60,
+        "aliases": [
+          "woodlawn",
+          "woodlawn courtyard",
+          "woodlawn commons",
+          "wrc courtyard",
+          "woodlawn residential commons",
+          "woodlawn quad",
+          "wrc"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Renee Granville-Grossman courtyard",
+        "tier": 60,
+        "aliases": [
+          "south",
+          "south courtyard",
+          "south campus courtyard",
+          "renee courtyard",
+          "rgg courtyard",
+          "granville grossman courtyard",
+          "renee granville grossman",
+          "campus south courtyard",
+          "cathey courtyard",
+          "renee",
+          "rgg",
+          "south quad",
+          "south campus quad",
+          "south campus"
+        ],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "International House courtyard",
+        "tier": 60,
+        "aliases": [
+          "i house courtyard",
+          "ihouse courtyard",
+          "i house",
+          "ihouse",
+          "international house",
+          "i house fountain",
+          "international house fountain"
+        ],
+        "src": [
+          18
+        ],
+        "note": "The fountain courtyard is by Beatrix Farrand."
+      },
+      {
+        "a": "International House North Garden",
+        "tier": 100,
+        "aliases": [
+          "north garden",
+          "i house garden",
+          "ihouse garden",
+          "i house north garden",
+          "international house garden"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Campus South Athletic Field",
+        "tier": 60,
+        "aliases": [
+          "south field",
+          "south campus field",
+          "campus south field",
+          "south athletic field",
+          "turf field",
+          "woodlawn field",
+          "campus south athletic",
+          "south campus athletic field"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "J. Kyle Anderson Field",
+        "tier": 85,
+        "aliases": [
+          "baseball field",
+          "the baseball field",
+          "anderson field",
+          "kyle anderson field",
+          "baseball diamond"
+        ],
+        "src": [
+          19
+        ],
+        "note": "Named for a player who came back and coached baseball from 1934 to 1971."
+      },
+      {
+        "a": "Ted Haydon Track",
+        "tier": 85,
+        "aliases": [
+          "track",
+          "the track",
+          "haydon track",
+          "stagg track",
+          "running track",
+          "stagg field track"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Stagg Tennis Courts",
+        "tier": 85,
+        "aliases": [
+          "tennis courts",
+          "the tennis courts",
+          "tennis court",
+          "stagg courts",
+          "stagg field tennis courts"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Midway Ice Rink",
+        "tier": 60,
+        "aliases": [
+          "ice rink",
+          "the rink",
+          "skating rink",
+          "midway rink",
+          "midway skating rink",
+          "ice skating rink",
+          "midway plaisance ice rink",
+          "midway ice skating",
+          "ice skating"
+        ],
+        "src": [
+          20
+        ],
+        "note": "The Park District puts it on the exact site of the 1893 Ferris wheel."
+      },
+      {
+        "a": "Midway Winter Garden",
+        "tier": 85,
+        "aliases": [
+          "midway winter gardens",
+          "midway garden",
+          "midway gardens",
+          "north winter garden",
+          "south winter garden",
+          "midway plaisance winter garden"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Readers' Garden",
+        "tier": 100,
+        "aliases": [
+          "readers garden",
+          "reader s garden",
+          "reading garden",
+          "midway readers garden",
+          "the readers garden"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Allison Davis Garden",
+        "tier": 100,
+        "aliases": [
+          "allison davis",
+          "davis garden",
+          "dr allison davis garden",
+          "alison davis garden"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Main Quad Circle",
+        "tier": 60,
+        "aliases": [
+          "circle",
+          "the circle",
+          "circle garden",
+          "main circle",
+          "quad circle",
+          "center circle",
+          "main quad circle garden",
+          "the circle garden"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "It has eight acorn ornaments. The campus planner says not to call them sculptures."
+      },
+      {
+        "a": "Swift Hall Cloister Garden",
+        "tier": 85,
+        "aliases": [
+          "cloister garden",
+          "swift cloister",
+          "swift garden",
+          "swift hall garden",
+          "swift cloister garden",
+          "swift courtyard",
+          "swift hall courtyard",
+          "bond chapel garden",
+          "bond chapel courtyard",
+          "cloister",
+          "bond chapel cloister",
+          "bond cloister",
+          "bond chapel"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Three of its oaks are older than Swift Hall, which was designed around them."
+      },
+      {
+        "a": "Dan Hall Garden",
+        "tier": 100,
+        "aliases": [
+          "dan hall",
+          "hall garden",
+          "dean hall garden",
+          "daniel hall garden"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Honors a former dean of admissions."
+      },
+      {
+        "a": "Kramer beds",
+        "tier": 100,
+        "aliases": [
+          "kramer garden",
+          "kramer flower beds",
+          "levi flower beds",
+          "flower beds",
+          "levi garden",
+          "kramer gardens"
+        ],
+        "src": [
+          2
+        ],
+        "note": "The flower beds along the walk to Levi Hall, given in 1973."
+      },
+      {
+        "a": "Regenstein lawn",
+        "tier": 60,
+        "aliases": [
+          "reg lawn",
+          "the reg",
+          "reg",
+          "regenstein",
+          "outside the reg",
+          "regenstein garden",
+          "regenstein entry garden",
+          "reg garden",
+          "reg courtyard",
+          "regenstein courtyard",
+          "mansueto lawn",
+          "reg quad",
+          "library quad",
+          "library quadrangle",
+          "mansueto",
+          "mansueto quad"
+        ],
+        "src": [
+          7,
+          2,
+          32
+        ]
+      },
+      {
+        "a": "Ida Noyes courtyard",
+        "tier": 60,
+        "aliases": [
+          "ida noyes",
+          "ida courtyard",
+          "ida noyes garden",
+          "ida garden",
+          "ida noyes cloister garden",
+          "ida noyes quad",
+          "ida"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Logan Center courtyard",
+        "tier": 60,
+        "aliases": [
+          "logan",
+          "logan courtyard",
+          "logan center",
+          "logan garden",
+          "logan terrace",
+          "logan patio",
+          "logan center terrace",
+          "midway studios courtyard",
+          "logan quad",
+          "logan arts courtyard",
+          "logan lawn",
+          "logan center lawn"
+        ],
+        "src": [
+          36
+        ]
+      },
+      {
+        "a": "Rothman Winter Garden",
+        "tier": 85,
+        "aliases": [
+          "winter garden",
+          "booth",
+          "booth winter garden",
+          "the winter garden",
+          "harper center",
+          "booth atrium",
+          "harper center winter garden"
+        ],
+        "src": [
+          24
+        ],
+        "note": "The Booth atrium. Six stories of glass, with Gothic arches made of steel."
+      },
+      {
+        "a": "Phoenix Farms garden",
+        "tier": 85,
+        "aliases": [
+          "phoenix farms",
+          "avant garden",
+          "community garden",
+          "student garden",
+          "vegetable garden",
+          "the community garden",
+          "phoenix farm",
+          "avante garden"
+        ],
+        "src": [
+          21
+        ],
+        "note": "Students grow radishes and cucamelons behind the Smart Museum."
+      },
+      {
+        "a": "Nuclear Energy quad",
+        "tier": 85,
+        "aliases": [
+          "nuclear energy",
+          "nuclear energy plaza",
+          "cp1 site",
+          "chicago pile 1",
+          "nuclear energy courtyard",
+          "henry moore plaza",
+          "nuclear reactor site",
+          "cp 1"
+        ],
+        "src": [
+          32
+        ]
+      },
+      {
+        "a": "Arts Lawn",
+        "tier": 100,
+        "aliases": [
+          "the arts lawn",
+          "arts block lawn",
+          "arts block",
+          "washington park arts lawn",
+          "green line arts center lawn",
+          "arts lawn washington park"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "58th Street promenade",
+        "tier": 100,
+        "aliases": [
+          "58th street",
+          "58th st",
+          "58th street walkway",
+          "58th street plaza",
+          "58th street pedestrian walkway",
+          "58th"
+        ],
+        "src": [
+          27
+        ],
+        "note": "A regular road until 2014."
+      },
+      {
+        "a": "Harper Court",
+        "tier": 85,
+        "aliases": [
+          "harper court plaza",
+          "harper court courtyard",
+          "harpercourt"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Scammon Garden",
+        "tier": 100,
+        "aliases": [
+          "scammon",
+          "scammons garden",
+          "scammon gardens",
+          "lab school garden",
+          "lab garden"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Jackman Field",
+        "tier": 85,
+        "aliases": [
+          "jackman",
+          "lab school field",
+          "lab field",
+          "lab schools field",
+          "jackmann field",
+          "lab school track"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Blaine Courtyard",
+        "tier": 100,
+        "aliases": [
+          "lab school courtyard",
+          "blaine",
+          "blaine hall courtyard",
+          "lab courtyard",
+          "lab schools courtyard"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Kenwood Mall",
+        "tier": 100,
+        "aliases": [
+          "kenwood mall lab",
+          "lab school mall",
+          "the kenwood mall"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Lab Schools Secret Garden",
+        "tier": 100,
+        "aliases": [
+          "secret garden",
+          "the secret garden",
+          "lab secret garden",
+          "lab school secret garden"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Lab Schools Japanese Garden",
+        "tier": 100,
+        "aliases": [
+          "japanese garden",
+          "lab japanese garden",
+          "lab school japanese garden"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Booth Summer Garden",
+        "tier": 85,
+        "aliases": [
+          "summer garden",
+          "harper center summer garden",
+          "booth patio",
+          "booth courtyard",
+          "booth garden",
+          "harper center courtyard"
+        ],
+        "src": [
+          28
+        ],
+        "note": "The patio at the south entrance, with Giuseppe Penone's Ideas of Stone."
+      },
+      {
+        "a": "Rubenstein Forum Bosque Garden",
+        "tier": 100,
+        "aliases": [
+          "bosque garden",
+          "bosque",
+          "rubenstein",
+          "rubenstein forum",
+          "rubenstein garden",
+          "rubenstein courtyard",
+          "forum garden",
+          "david rubenstein forum"
+        ],
+        "src": [
+          29,
+          30
+        ]
+      },
+      {
+        "a": "Max Palevsky courtyard",
+        "tier": 60,
+        "aliases": [
+          "max p courtyard",
+          "max p",
+          "max palevsky",
+          "max p quad",
+          "max p east courtyard",
+          "max palevsky east courtyard",
+          "max east courtyard",
+          "max courtyard"
+        ],
+        "src": [
+          31
+        ]
+      },
+      {
+        "a": "Varsity soccer field",
+        "tier": 85,
+        "aliases": [
+          "soccer field",
+          "soccer fields",
+          "soccer",
+          "ratner field",
+          "ratner fields",
+          "ratner lawn",
+          "ratner"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Softball field",
+        "tier": 85,
+        "aliases": [
+          "softball",
+          "softball fields",
+          "softball diamond",
+          "varsity softball field"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Comer Children's Play Garden",
+        "tier": 100,
+        "aliases": [
+          "comer garden",
+          "comer play garden",
+          "comer",
+          "play garden",
+          "hospital garden",
+          "comer hospital garden"
+        ],
+        "src": [
+          33
+        ],
+        "note": "The design was inspired by Dr. Seuss."
+      },
+      {
+        "a": "Earl Shapiro Hall courtyard",
+        "tier": 100,
+        "aliases": [
+          "earl shapiro courtyard",
+          "earl shapiro",
+          "shapiro courtyard",
+          "earl shapiro hall"
+        ],
+        "src": [
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-botany-pond",
+    "category": "campus",
+    "prompt": "Name something that lives at Botany Pond.",
+    "hint": "On record in or near it, past or present. Visitors count.",
+    "rule": "Accept any kind of living thing that a cited source places in Botany Pond, now or in the past; plants and insects on record within about 150 meters of it; other animals on record within about 250 meters of it or that a University page names as a common campus animal; and any species the University announced for the restored pond. Common names, broad groups (fish, bird, mammal, bug) and exact species all count; look-alike species are folded into the common name, and cattail counts as Reeds. People and their dogs count. Reject things that are not alive (bridge, benches, rocks) and living things with no record there (alligator, swan, beaver, rat, duckweed).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://news.uchicago.edu/story/native-fish-plants-and-zooplankton-botany-pond-transforms-sustainable-ecosystem",
+        "title": "Botany Pond transforms into sustainable ecosystem, UChicago News"
+      },
+      {
+        "url": "https://news.uchicago.edu/gallery/photo-gallery-species-botany-pond",
+        "title": "Species of Botany Pond photo gallery, UChicago News"
+      },
+      {
+        "url": "https://mag.uchicago.edu/sites/default/files/2026-02/TheCore-Spring-26-Poster.pdf",
+        "title": "Flora and Fauna of Botany Pond 2026, The Core poster"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/beloved-botany-pond-getting-sustainable-upgrades",
+        "title": "Beloved Botany Pond getting sustainable upgrades, UChicago News"
+      },
+      {
+        "url": "https://mag.uchicago.edu/university-news/evergreen",
+        "title": "Evergreen, The University of Chicago Magazine"
+      },
+      {
+        "url": "https://api.inaturalist.org/v1/observations/species_counts?lat=41.79093&lng=-87.59938&radius=0.05&per_page=500",
+        "title": "iNaturalist species recorded within 50 m of Botany Pond"
+      },
+      {
+        "url": "https://api.inaturalist.org/v1/observations/species_counts?lat=41.79093&lng=-87.59938&radius=0.25&per_page=500&iconic_taxa=Aves,Mammalia,Amphibia,Reptilia,Mollusca,Actinopterygii",
+        "title": "iNaturalist animals recorded within 250 m of Botany Pond"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2025/10/11/wildlife-at-botany-pond-turtles-are-back/",
+        "title": "Wildlife at Botany Pond: turtles are back, Why Evolution Is True"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2026/07/30/the-latest-from-botany-pond/",
+        "title": "The latest from Botany Pond, Why Evolution Is True"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2026/08/28/pcces-wildlife-photos-and-videos-duck-update/",
+        "title": "Duck update, Why Evolution Is True"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2026/09/30/the-last-duck-post-of-2026/",
+        "title": "The last duck post of 2026, Why Evolution Is True"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2018/05/01/geese-and-ducks/",
+        "title": "Geese and ducks, Why Evolution Is True"
+      },
+      {
+        "url": "https://magazine.uchicago.edu/0310/features/webbed.shtml",
+        "title": "Webbed footage, University of Chicago Magazine, October 2003"
+      },
+      {
+        "url": "https://magazine.uchicago.edu/0878/chicago_journal/pond.shtml",
+        "title": "Fond of the Pond, University of Chicago Magazine, 2008"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/rite-spring-making-way-ducklings-botany-pond",
+        "title": "Rite of spring: Making way for ducklings, UChicago News"
+      },
+      {
+        "url": "https://mag.uchicago.edu/top-birds",
+        "title": "Top 5 campus birds, The Core"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2026/04/08/ducks-and-turtles-at-botany-pond/",
+        "title": "Ducks (and turtles) at Botany Pond, Why Evolution Is True"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2026/06/04/the-duck-situation-at-botany-pond/",
+        "title": "The duck situation at Botany Pond, Why Evolution Is True"
+      },
+      {
+        "url": "https://whyevolutionistrue.com/2018/06/17/sunday-duck-report-3/",
+        "title": "Sunday duck report, Why Evolution Is True"
+      },
+      {
+        "url": "https://api.inaturalist.org/v1/observations/species_counts?lat=41.79093&lng=-87.59938&radius=0.15&per_page=500&iconic_taxa=Plantae,Insecta",
+        "title": "iNaturalist plants and insects recorded within 150 m of Botany Pond"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Duck",
+        "tier": 10,
+        "aliases": [
+          "ducks",
+          "duckie",
+          "ducky",
+          "the ducks",
+          "wild duck",
+          "botany pond duck",
+          "waterfowl",
+          "mother duck",
+          "mama duck",
+          "momma duck",
+          "mom duck",
+          "duck family",
+          "female duck",
+          "male duck",
+          "duckys",
+          "duckies",
+          "momma ducks",
+          "ducks and ducklings"
+        ],
+        "src": [
+          0,
+          14
+        ],
+        "note": "The University keeps a live webcam on the pond so you can check on them."
+      },
+      {
+        "a": "Turtle",
+        "tier": 10,
+        "aliases": [
+          "turtles",
+          "turtel",
+          "tortoise",
+          "the turtles",
+          "baby turtle",
+          "reptile",
+          "reptiles",
+          "terrapin",
+          "turtles sunbathing",
+          "sunbathing turtles"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "During the renovation they spent two winters with a wildlife rehabilitator."
+      },
+      {
+        "a": "Fish",
+        "tier": 10,
+        "aliases": [
+          "fishes",
+          "fishies",
+          "fishy",
+          "little fish",
+          "tiny fish",
+          "native fish",
+          "baby fish",
+          "small fish",
+          "fish eggs"
+        ],
+        "src": [
+          0
+        ],
+        "note": "More than 700 native ones were poured in from bags."
+      },
+      {
+        "a": "Duckling",
+        "tier": 30,
+        "aliases": [
+          "ducklings",
+          "baby duck",
+          "baby ducks",
+          "duck babies"
+        ],
+        "src": [
+          14
+        ],
+        "note": "They jump down from window ledges to reach the water. Facilities puts out soft landing pads."
+      },
+      {
+        "a": "Mallard",
+        "tier": 30,
+        "aliases": [
+          "mallards",
+          "mallard duck",
+          "mallard ducks",
+          "malard",
+          "honey the duck",
+          "drake",
+          "honey",
+          "dorothy",
+          "miss duck",
+          "vashti",
+          "hen",
+          "drakes",
+          "male mallard",
+          "female mallard",
+          "armon"
+        ],
+        "src": [
+          14,
+          5
+        ],
+        "note": "One named Honey raised broods here for years. Her nest was on a ledge of Erman Hall."
+      },
+      {
+        "a": "Frog",
+        "tier": 30,
+        "aliases": [
+          "frogs",
+          "froggy",
+          "froggies",
+          "toad",
+          "toads",
+          "amphibian",
+          "amphibians",
+          "american toad",
+          "froggs",
+          "baby frog"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Goose",
+        "tier": 30,
+        "aliases": [
+          "geese",
+          "canada goose",
+          "canada geese",
+          "canadian goose",
+          "canadian geese",
+          "gosling",
+          "goslings",
+          "baby goose",
+          "baby geese"
+        ],
+        "src": [
+          11
+        ],
+        "note": "One family was moved here from the roof of the Searle chemistry building."
+      },
+      {
+        "a": "Squirrel",
+        "tier": 30,
+        "aliases": [
+          "squirrels",
+          "squirel",
+          "squirell",
+          "gray squirrel",
+          "grey squirrel",
+          "eastern gray squirrel",
+          "rodent",
+          "rodents",
+          "black squirrel",
+          "white squirrel",
+          "fat squirrel"
+        ],
+        "src": [
+          10,
+          5
+        ],
+        "note": "One retired professor feeds them nuts by the pond. Some climb onto him."
+      },
+      {
+        "a": "Algae",
+        "tier": 30,
+        "aliases": [
+          "algea",
+          "alge",
+          "green algae",
+          "pond scum",
+          "scum",
+          "seaweed",
+          "slime",
+          "algae bloom",
+          "algal bloom"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "It gives the refilled pond a light green tint, which is meant to be there."
+      },
+      {
+        "a": "Lily Pad",
+        "tier": 30,
+        "aliases": [
+          "lily pads",
+          "water lily",
+          "water lilies",
+          "waterlily",
+          "lily",
+          "lilies",
+          "lilypad",
+          "lilypads",
+          "lilly pad",
+          "lilly pads",
+          "fragrant water lily",
+          "nymphaea",
+          "lilly",
+          "water lilly"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "One of 11 aquatic plant species put in after the renovation."
+      },
+      {
+        "a": "Bird",
+        "tier": 30,
+        "aliases": [
+          "birds",
+          "birdie",
+          "songbird",
+          "songbirds",
+          "baby bird",
+          "baby birds"
+        ],
+        "src": [
+          14,
+          5
+        ]
+      },
+      {
+        "a": "Bug",
+        "tier": 30,
+        "aliases": [
+          "bugs",
+          "insect",
+          "insects",
+          "water bug",
+          "water bugs",
+          "invertebrate",
+          "invertebrates",
+          "larvae",
+          "larva",
+          "nymph",
+          "giant water bug"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Mosquito",
+        "tier": 30,
+        "aliases": [
+          "mosquitoes",
+          "mosquitos",
+          "misquito",
+          "mosqito",
+          "mosquito larvae",
+          "mosquitoe"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Plant",
+        "tier": 30,
+        "aliases": [
+          "plants",
+          "aquatic plants",
+          "water plants",
+          "pond plants",
+          "shrub",
+          "shrubs",
+          "bush",
+          "bushes",
+          "weed",
+          "weeds",
+          "vegetation",
+          "leaves",
+          "native plants",
+          "perennial",
+          "perennials",
+          "hedge",
+          "leaf",
+          "pondweed",
+          "pond weed",
+          "marsh plant"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Dragonfly",
+        "tier": 30,
+        "aliases": [
+          "dragonflies",
+          "dragon fly",
+          "dragon flies",
+          "dragonfly larvae",
+          "dragonfly larva",
+          "green darner",
+          "darner",
+          "blue dasher",
+          "meadowhawk",
+          "skimmer",
+          "whitetail"
+        ],
+        "src": [
+          8,
+          3,
+          5
+        ],
+        "note": "In late spring the old pond turned them out by the hundreds."
+      },
+      {
+        "a": "Tree",
+        "tier": 60,
+        "aliases": [
+          "trees"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Flower",
+        "tier": 60,
+        "aliases": [
+          "flowers",
+          "wildflower",
+          "wildflowers"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Grass",
+        "tier": 60,
+        "aliases": [
+          "grasses",
+          "lawn",
+          "turf",
+          "switchgrass",
+          "pond grass"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Goldfish",
+        "tier": 60,
+        "aliases": [
+          "gold fish",
+          "goldfishes",
+          "pet goldfish"
+        ],
+        "src": [
+          7,
+          4,
+          5
+        ],
+        "note": "A blue heron once ate every last one. A later batch was removed by snorkelers."
+      },
+      {
+        "a": "Koi",
+        "tier": 60,
+        "aliases": [
+          "koi fish",
+          "coy fish",
+          "coi",
+          "koy",
+          "coi fish",
+          "carp"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Faculty used to stock the pond with fish. Some spawned there too."
+      },
+      {
+        "a": "Catfish",
+        "tier": 60,
+        "aliases": [
+          "cat fish",
+          "channel catfish",
+          "channel cat",
+          "catfishes"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "On move in day they cruised under the water lettuce while the minnows scattered."
+      },
+      {
+        "a": "Minnow",
+        "tier": 60,
+        "aliases": [
+          "minnows",
+          "minow",
+          "minows",
+          "minnow fish"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Tadpole",
+        "tier": 60,
+        "aliases": [
+          "tadpoles",
+          "tad pole",
+          "polliwog",
+          "pollywog",
+          "tadpols"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Leopard frogs and spring peepers were the two kinds named in the restoration plan."
+      },
+      {
+        "a": "Bullfrog",
+        "tier": 60,
+        "aliases": [
+          "bull frog",
+          "bullfrogs",
+          "american bullfrog",
+          "bull frogs"
+        ],
+        "src": [
+          5
+        ],
+        "note": "iNaturalist users have logged two within 50 meters of the pond."
+      },
+      {
+        "a": "Snail",
+        "tier": 60,
+        "aliases": [
+          "snails",
+          "pond snail",
+          "water snail",
+          "pond snails",
+          "mollusk",
+          "mollusks",
+          "mollusc"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Crayfish",
+        "tier": 60,
+        "aliases": [
+          "crawfish",
+          "crawdad",
+          "crawdads",
+          "cray fish",
+          "craw fish",
+          "red swamp crayfish",
+          "crayfishes",
+          "mudbug",
+          "crustacean",
+          "crustaceans",
+          "crawdaddy"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "The red swamp kind has four iNaturalist records by the pond."
+      },
+      {
+        "a": "Heron",
+        "tier": 60,
+        "aliases": [
+          "herons",
+          "great blue heron",
+          "blue heron",
+          "great blue herons"
+        ],
+        "src": [
+          10,
+          4,
+          5
+        ],
+        "note": "One stood in the channel in 2026 and the ducks were too rattled to eat."
+      },
+      {
+        "a": "Hawk",
+        "tier": 60,
+        "aliases": [
+          "hawks",
+          "cooper's hawk",
+          "coopers hawk",
+          "red tailed hawk",
+          "redtail hawk",
+          "raptor",
+          "raptors",
+          "bird of prey",
+          "birds of prey"
+        ],
+        "src": [
+          9,
+          3,
+          5
+        ],
+        "note": "Cooper's hawks nested in the quad. The young ones like to inspect the pond."
+      },
+      {
+        "a": "Rabbit",
+        "tier": 60,
+        "aliases": [
+          "rabbits",
+          "bunny",
+          "bunnies",
+          "cottontail",
+          "eastern cottontail",
+          "rabit",
+          "bunny rabbit",
+          "bunny rabbits",
+          "wild rabbit"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Raccoon",
+        "tier": 60,
+        "aliases": [
+          "raccoons",
+          "racoon",
+          "racoons",
+          "trash panda"
+        ],
+        "src": [
+          18,
+          6
+        ]
+      },
+      {
+        "a": "Bacteria",
+        "tier": 60,
+        "aliases": [
+          "bacterium",
+          "germs",
+          "microbes",
+          "microbe",
+          "bacterias",
+          "germ",
+          "microorganisms",
+          "e coli"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Billions of them, brought in with mud from other bodies of water."
+      },
+      {
+        "a": "Bee",
+        "tier": 60,
+        "aliases": [
+          "bees",
+          "carpenter bee",
+          "leafcutter bee",
+          "nomad bee",
+          "sweat bee"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Ant",
+        "tier": 60,
+        "aliases": [
+          "ants",
+          "black ant",
+          "carpenter ant",
+          "winter ant",
+          "pavement ant",
+          "red ant",
+          "red ants"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Winter ants had 26 iNaturalist records here by December 2026."
+      },
+      {
+        "a": "Fly",
+        "tier": 60,
+        "aliases": [
+          "flies",
+          "blowfly",
+          "house fly",
+          "housefly",
+          "fruit fly",
+          "fruit flies",
+          "maggot",
+          "maggots",
+          "horsefly",
+          "horse fly"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Spider",
+        "tier": 60,
+        "aliases": [
+          "spiders",
+          "orb weaver",
+          "orbweaver",
+          "spyder",
+          "jumping spider",
+          "wolf spider",
+          "arachnid",
+          "arachnids"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Worm",
+        "tier": 60,
+        "aliases": [
+          "worms",
+          "earthworm",
+          "earthworms",
+          "earth worm",
+          "nightcrawler"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Butterfly",
+        "tier": 60,
+        "aliases": [
+          "butterflies",
+          "butterflys",
+          "red admiral",
+          "swallowtail",
+          "mourning cloak",
+          "skipper",
+          "tiger swallowtail"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Robin",
+        "tier": 60,
+        "aliases": [
+          "robins",
+          "american robin",
+          "robbin"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Cardinal",
+        "tier": 60,
+        "aliases": [
+          "cardinals",
+          "northern cardinal",
+          "red bird",
+          "redbird"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Sparrow",
+        "tier": 60,
+        "aliases": [
+          "sparrows",
+          "house sparrow",
+          "white throated sparrow",
+          "sparow"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Moss",
+        "tier": 60,
+        "aliases": [
+          "mosses",
+          "mos"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Red-Eared Slider",
+        "tier": 60,
+        "aliases": [
+          "red eared slider turtle",
+          "slider",
+          "sliders",
+          "red eared sliders",
+          "pond slider",
+          "red ear slider",
+          "red eared turtle"
+        ],
+        "src": [
+          2,
+          3
+        ],
+        "note": "The only turtle to make the 2026 flora and fauna poster."
+      },
+      {
+        "a": "Wood Duck",
+        "tier": 60,
+        "aliases": [
+          "wood ducks",
+          "woodduck",
+          "woodie",
+          "woodies",
+          "aix sponsa"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Eight iNaturalist records by the pond as of December 2026, against 54 for the mallard."
+      },
+      {
+        "a": "Beetle",
+        "tier": 60,
+        "aliases": [
+          "beetles",
+          "water beetle",
+          "water beetles",
+          "beatle",
+          "beetels",
+          "japanese beetle",
+          "june bug",
+          "june beetle",
+          "milkweed beetle",
+          "diving beetle",
+          "whirligig beetle"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "A fish biologist expected these to turn up by themselves once the food chain filled in."
+      },
+      {
+        "a": "Lotus",
+        "tier": 60,
+        "aliases": [
+          "lotus flower",
+          "american lotus",
+          "lotuses",
+          "lotus plant",
+          "nelumbo",
+          "yellow lotus"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The American species, chosen for the restored pond."
+      },
+      {
+        "a": "Plankton",
+        "tier": 60,
+        "aliases": [
+          "planktons",
+          "plancton",
+          "plankten"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Humans",
+        "tier": 60,
+        "aliases": [
+          "human",
+          "people",
+          "students",
+          "student",
+          "person",
+          "human being",
+          "snorkeler",
+          "snorkelers",
+          "professors",
+          "undergrad",
+          "undergrads",
+          "prof",
+          "kids",
+          "children",
+          "couple",
+          "couples",
+          "tourist",
+          "tourists",
+          "visitors",
+          "gardener",
+          "jerry coyne",
+          "coyne",
+          "duck guy",
+          "grad student",
+          "grad students",
+          "freshman",
+          "freshmen",
+          "first years",
+          "alumni",
+          "phd student",
+          "the duck man",
+          "people kissing",
+          "visitor",
+          "tour group",
+          "students making out",
+          "people making out",
+          "couples kissing",
+          "professor",
+          "faculty",
+          "photographer",
+          "tour guide"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Snorkelers went in to catch the goldfish. Ducks will not put up with people in the water."
+      },
+      {
+        "a": "Crow",
+        "tier": 60,
+        "aliases": [
+          "crows",
+          "american crow",
+          "raven"
+        ],
+        "src": [
+          6,
+          15
+        ]
+      },
+      {
+        "a": "Ginkgo",
+        "tier": 60,
+        "aliases": [
+          "ginkgo tree",
+          "gingko",
+          "gingko tree",
+          "ginko",
+          "ginko tree",
+          "ginkgo biloba",
+          "vomit tree",
+          "maidenhair tree",
+          "ginkgo trees",
+          "gingko trees"
+        ],
+        "src": [
+          4,
+          5
+        ],
+        "note": "Old campus name: the vomit tree. Crews used to hang a canopy each September to catch the fruit."
+      },
+      {
+        "a": "Zooplankton",
+        "tier": 60,
+        "aliases": [
+          "zoo plankton",
+          "zooplanktons"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Caught with a net in Jackson Park and poured in so baby fish would have lunch."
+      },
+      {
+        "a": "Painted Turtle",
+        "tier": 60,
+        "aliases": [
+          "painted turtles",
+          "paint turtle"
+        ],
+        "src": [
+          3,
+          5
+        ]
+      },
+      {
+        "a": "Bumblebee",
+        "tier": 60,
+        "aliases": [
+          "bumblebees",
+          "bumble bee",
+          "bumble bees",
+          "common eastern bumble bee"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Wasp",
+        "tier": 60,
+        "aliases": [
+          "wasps",
+          "yellowjacket",
+          "yellow jacket",
+          "yellow jackets",
+          "yellowjackets",
+          "hornet",
+          "hornets",
+          "paper wasp",
+          "cicada killer",
+          "mud dauber",
+          "digger wasp"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Moth",
+        "tier": 60,
+        "aliases": [
+          "moths",
+          "spongy moth",
+          "sphinx moth",
+          "hummingbird moth"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Ladybug",
+        "tier": 60,
+        "aliases": [
+          "ladybugs",
+          "lady bug",
+          "ladybird",
+          "lady beetle",
+          "lady bugs"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Firefly",
+        "tier": 60,
+        "aliases": [
+          "fireflies",
+          "fire fly",
+          "lightning bug",
+          "lightning bugs",
+          "fire flies"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Fern",
+        "tier": 60,
+        "aliases": [
+          "ferns",
+          "ostrich fern",
+          "lady fern",
+          "ferns and moss"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Native ones were planted to give wildlife somewhere to hide."
+      },
+      {
+        "a": "Ivy",
+        "tier": 60,
+        "aliases": [
+          "common ivy",
+          "english ivy",
+          "boston ivy",
+          "ivies",
+          "vines",
+          "vine",
+          "japanese creeper"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Pigeon",
+        "tier": 60,
+        "aliases": [
+          "pigeons",
+          "rock pigeon",
+          "rock dove",
+          "dove"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Dog",
+        "tier": 60,
+        "aliases": [
+          "dogs",
+          "puppy",
+          "doggo"
+        ],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Animal",
+        "tier": 60,
+        "aliases": [
+          "animals",
+          "wildlife",
+          "critters",
+          "critter"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Reeds",
+        "tier": 85,
+        "aliases": [
+          "reed",
+          "rush",
+          "rushes",
+          "soft rush",
+          "juncus",
+          "bulrush",
+          "cattail",
+          "cattails",
+          "cat tail",
+          "cat tails"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Mouse",
+        "tier": 85,
+        "aliases": [
+          "mice",
+          "house mouse",
+          "field mouse",
+          "deer mouse"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Opossum",
+        "tier": 85,
+        "aliases": [
+          "possum",
+          "opossums",
+          "possums",
+          "oppossum",
+          "virginia opossum"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Cat",
+        "tier": 85,
+        "aliases": [
+          "cats",
+          "stray cat",
+          "feral cat",
+          "feral cats",
+          "kitty"
+        ],
+        "src": [
+          12,
+          6
+        ]
+      },
+      {
+        "a": "Phytoplankton",
+        "tier": 85,
+        "aliases": [
+          "phyto plankton",
+          "fitoplankton",
+          "phytoplanktons",
+          "diatom",
+          "diatoms"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Copepod",
+        "tier": 85,
+        "aliases": [
+          "copepods",
+          "copapod",
+          "copopod",
+          "copepoda",
+          "diacyclops thomasi",
+          "cyclops"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "A biology professor finds them very cute and says he could watch them all day."
+      },
+      {
+        "a": "Water Flea",
+        "tier": 85,
+        "aliases": [
+          "water fleas",
+          "daphnia",
+          "waterflea",
+          "daphnia longiremis",
+          "bosmina",
+          "holopedium",
+          "daphnea"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Three kinds made the pond's 2026 poster."
+      },
+      {
+        "a": "Pumpkinseed",
+        "tier": 85,
+        "aliases": [
+          "pumpkinseeds",
+          "pumpkin seed",
+          "pumpkin seed fish",
+          "pumpkinseed sunfish",
+          "sunfish",
+          "pumpkinseed fish",
+          "lepomis gibbosus"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Bluegill",
+        "tier": 85,
+        "aliases": [
+          "blue gill",
+          "bluegills",
+          "blue gills",
+          "lepomis macrochirus"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Largemouth Bass",
+        "tier": 85,
+        "aliases": [
+          "bass",
+          "large mouth bass",
+          "large mouthed bass",
+          "largemouth"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Leopard Frog",
+        "tier": 85,
+        "aliases": [
+          "leopard frogs",
+          "northern leopard frog",
+          "lepard frog"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Green Frog",
+        "tier": 85,
+        "aliases": [
+          "green frogs",
+          "north american green frog",
+          "american green frog"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Softshell Turtle",
+        "tier": 85,
+        "aliases": [
+          "spiny softshell turtle",
+          "soft shell turtle",
+          "softshell",
+          "spiny softshell",
+          "soft shelled turtle",
+          "softshell turtles"
+        ],
+        "src": [
+          3
+        ],
+        "note": "A spiny one was a popular resident for many years."
+      },
+      {
+        "a": "Falcon",
+        "tier": 85,
+        "aliases": [
+          "peregrine falcon",
+          "falcons",
+          "peregrine",
+          "perigrine falcon"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Owl",
+        "tier": 85,
+        "aliases": [
+          "owls",
+          "saw whet owl",
+          "northern saw whet owl"
+        ],
+        "src": [
+          6
+        ],
+        "note": "A saw whet owl, logged once on iNaturalist within 250 meters."
+      },
+      {
+        "a": "Kingfisher",
+        "tier": 85,
+        "aliases": [
+          "king fisher",
+          "belted kingfisher",
+          "kingfishers"
+        ],
+        "src": [
+          6
+        ],
+        "note": "Logged once on iNaturalist within 250 meters of the pond."
+      },
+      {
+        "a": "Finch",
+        "tier": 85,
+        "aliases": [
+          "finches",
+          "goldfinch",
+          "american goldfinch",
+          "house finch"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Chickadee",
+        "tier": 85,
+        "aliases": [
+          "chickadees",
+          "black capped chickadee",
+          "chicadee"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Warbler",
+        "tier": 85,
+        "aliases": [
+          "warblers",
+          "wilson's warbler",
+          "tennessee warbler",
+          "yellow warbler"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Thrush",
+        "tier": 85,
+        "aliases": [
+          "thrushes",
+          "hermit thrush",
+          "swainson's thrush"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Woodpecker",
+        "tier": 85,
+        "aliases": [
+          "woodpeckers",
+          "downy woodpecker",
+          "hairy woodpecker",
+          "sapsucker",
+          "wood pecker"
+        ],
+        "src": [
+          6,
+          15
+        ]
+      },
+      {
+        "a": "Hummingbird",
+        "tier": 85,
+        "aliases": [
+          "hummingbirds",
+          "humming bird",
+          "ruby throated hummingbird"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Starling",
+        "tier": 85,
+        "aliases": [
+          "starlings",
+          "european starling"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Parakeet",
+        "tier": 85,
+        "aliases": [
+          "monk parakeet",
+          "parakeets",
+          "monk parakeets",
+          "parrot",
+          "parrots"
+        ],
+        "src": [
+          6
+        ],
+        "note": "One monk parakeet record on iNaturalist within 250 meters."
+      },
+      {
+        "a": "Damselfly",
+        "tier": 85,
+        "aliases": [
+          "damselflies",
+          "damsel fly",
+          "damsel flies",
+          "eastern forktail",
+          "forktail"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Water Strider",
+        "tier": 85,
+        "aliases": [
+          "water striders",
+          "pond skater",
+          "water skater",
+          "water skimmer",
+          "waterstrider",
+          "strider",
+          "jesus bug",
+          "pond skaters"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Honeybee",
+        "tier": 85,
+        "aliases": [
+          "honeybees",
+          "honey bee",
+          "honey bees",
+          "western honey bee"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Caterpillar",
+        "tier": 85,
+        "aliases": [
+          "caterpillars",
+          "catapillar",
+          "webworm",
+          "bagworm"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Monarch",
+        "tier": 85,
+        "aliases": [
+          "monarch butterfly",
+          "monarchs",
+          "monarch butterflies"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Midge",
+        "tier": 85,
+        "aliases": [
+          "midges",
+          "gnat",
+          "gnats",
+          "non biting midge",
+          "lake fly",
+          "lake flies"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Praying Mantis",
+        "tier": 85,
+        "aliases": [
+          "mantis",
+          "chinese mantis",
+          "mantises",
+          "preying mantis",
+          "praying mantises"
+        ],
+        "src": [
+          5
+        ],
+        "note": "The five on iNaturalist here are all Chinese mantises."
+      },
+      {
+        "a": "Cicada",
+        "tier": 85,
+        "aliases": [
+          "cicadas",
+          "dog day cicada",
+          "sicada"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Cricket",
+        "tier": 85,
+        "aliases": [
+          "crickets",
+          "tree cricket",
+          "ground cricket"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Grasshopper",
+        "tier": 85,
+        "aliases": [
+          "grasshoppers",
+          "grass hopper",
+          "grass hoppers"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Cockroach",
+        "tier": 85,
+        "aliases": [
+          "cockroaches",
+          "roach",
+          "roaches",
+          "cocroach"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Lanternfly",
+        "tier": 85,
+        "aliases": [
+          "spotted lanternfly",
+          "lantern fly",
+          "lanternflies",
+          "spotted lanternflies",
+          "lantern flies"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Two iNaturalist records within 50 meters of the pond so far."
+      },
+      {
+        "a": "Pill Bug",
+        "tier": 85,
+        "aliases": [
+          "roly poly",
+          "rolly polly",
+          "pillbug",
+          "pill bugs",
+          "woodlouse",
+          "potato bug",
+          "rolie polie",
+          "roly polies",
+          "roly polys",
+          "rolly pollies",
+          "pillbugs"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Centipede",
+        "tier": 85,
+        "aliases": [
+          "centipedes",
+          "house centipede",
+          "centepede"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Millipede",
+        "tier": 85,
+        "aliases": [
+          "millipedes",
+          "milipede",
+          "millepede"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Daddy Longlegs",
+        "tier": 85,
+        "aliases": [
+          "daddy long legs",
+          "harvestman",
+          "harvestmen",
+          "daddy long leg",
+          "cellar spider"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Slug",
+        "tier": 85,
+        "aliases": [
+          "slugs",
+          "garden slug",
+          "milky slug"
+        ],
+        "src": [
+          5,
+          6
+        ]
+      },
+      {
+        "a": "Mushroom",
+        "tier": 85,
+        "aliases": [
+          "mushrooms",
+          "fungus",
+          "fungi",
+          "ink cap",
+          "inkcap",
+          "wine cap"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Lichen",
+        "tier": 85,
+        "aliases": [
+          "lichens",
+          "liken",
+          "lichin"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Iris",
+        "tier": 85,
+        "aliases": [
+          "irises",
+          "blue flag iris",
+          "blue iris",
+          "blue flag",
+          "iris versicolor",
+          "purple iris",
+          "water iris"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Water Lettuce",
+        "tier": 85,
+        "aliases": [
+          "waterlettuce",
+          "pistia",
+          "pond lettuce",
+          "lettuce"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "The catfish made for the cover of a clump of it on arrival day."
+      },
+      {
+        "a": "Sedge",
+        "tier": 85,
+        "aliases": [
+          "sedges",
+          "native sedges",
+          "sedge grass",
+          "carex"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Planted because ducklings like to nestle in it."
+      },
+      {
+        "a": "Bald Cypress",
+        "tier": 85,
+        "aliases": [
+          "cypress",
+          "cypress tree",
+          "cypress trees",
+          "bald cypress tree",
+          "baldcypress",
+          "bald cypresses",
+          "taxodium",
+          "swamp cypress"
+        ],
+        "src": [
+          13,
+          5
+        ],
+        "note": "Added in the restoration that ran from 2004 to 2008."
+      },
+      {
+        "a": "Rose",
+        "tier": 85,
+        "aliases": [
+          "roses",
+          "rose bush",
+          "rosebush",
+          "prairie rose"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "The summer shift in the pond garden's planting plan."
+      },
+      {
+        "a": "Aster",
+        "tier": 85,
+        "aliases": [
+          "asters",
+          "purple aster",
+          "purple asters"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Planted for fall color, in bright purple."
+      },
+      {
+        "a": "Geranium",
+        "tier": 85,
+        "aliases": [
+          "geraniums",
+          "wild geranium",
+          "wild geraniums",
+          "cranesbill"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "The native wild kind blooms by the pond in spring."
+      },
+      {
+        "a": "Hosta",
+        "tier": 85,
+        "aliases": [
+          "hostas",
+          "hosta plant",
+          "plantain lily"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Ten iNaturalist records by the pond as of December 2026."
+      },
+      {
+        "a": "Daffodil",
+        "tier": 85,
+        "aliases": [
+          "daffodils",
+          "narcissus",
+          "daffodill"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Tulip",
+        "tier": 85,
+        "aliases": [
+          "tulips",
+          "lady tulip"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Crocus",
+        "tier": 85,
+        "aliases": [
+          "crocuses",
+          "croccus"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Bluebell",
+        "tier": 85,
+        "aliases": [
+          "bluebells",
+          "virginia bluebells",
+          "blue bell",
+          "blue bells"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Hydrangea",
+        "tier": 85,
+        "aliases": [
+          "hydrangeas",
+          "oakleaf hydrangea",
+          "hydranga"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Magnolia",
+        "tier": 85,
+        "aliases": [
+          "magnolias",
+          "magnolia tree",
+          "star magnolia",
+          "southern magnolia",
+          "umbrella magnolia"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Redbud",
+        "tier": 85,
+        "aliases": [
+          "redbuds",
+          "redbud tree",
+          "eastern redbud",
+          "red bud"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Oak",
+        "tier": 85,
+        "aliases": [
+          "oak tree",
+          "oaks",
+          "swamp white oak",
+          "white oak",
+          "oak trees",
+          "bur oak"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Maple",
+        "tier": 85,
+        "aliases": [
+          "maple tree",
+          "japanese maple",
+          "maples",
+          "maple trees",
+          "red maple"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Pine",
+        "tier": 85,
+        "aliases": [
+          "pine tree",
+          "pines",
+          "pine trees",
+          "evergreen",
+          "conifer"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Dandelion",
+        "tier": 85,
+        "aliases": [
+          "dandelions",
+          "dandylion",
+          "dandilion"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Mammal",
+        "tier": 85,
+        "aliases": [
+          "mammals"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Crabapple",
+        "tier": 85,
+        "aliases": [
+          "crab apple",
+          "flowering crabapple",
+          "apple tree"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Clover",
+        "tier": 85,
+        "aliases": [
+          "white clover",
+          "clovers",
+          "four leaf clover"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Rotifer",
+        "tier": 100,
+        "aliases": [
+          "rotifers",
+          "rotifera",
+          "keratella",
+          "rotafer"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Described by the professor who netted them as little R2D2s with hairs."
+      },
+      {
+        "a": "Cyanobacteria",
+        "tier": 100,
+        "aliases": [
+          "blue green algae",
+          "cyanobacterium",
+          "cyano bacteria",
+          "blue green bacteria"
+        ],
+        "src": [
+          3
+        ],
+        "note": "One of the things the renovation was meant to get rid of."
+      },
+      {
+        "a": "Creek Chub",
+        "tier": 100,
+        "aliases": [
+          "creek chubs",
+          "chub",
+          "chubs",
+          "creekchub",
+          "semotilus"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "One of six native fish picked with help from the state natural resources department."
+      },
+      {
+        "a": "White Sucker",
+        "tier": 100,
+        "aliases": [
+          "white suckers",
+          "sucker",
+          "suckers",
+          "suckerfish",
+          "sucker fish"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Golden Shiner",
+        "tier": 100,
+        "aliases": [
+          "golden shiners",
+          "shiner",
+          "shiners",
+          "golden shiner minnow"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Fathead Minnow",
+        "tier": 100,
+        "aliases": [
+          "fathead minnows",
+          "fathead",
+          "flathead minnow",
+          "fat head minnow",
+          "fatheads"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Illinois has more than fifty kinds of minnow. This is one of the few the pond got."
+      },
+      {
+        "a": "Spring Peeper",
+        "tier": 100,
+        "aliases": [
+          "spring peepers",
+          "peeper",
+          "peepers",
+          "peeper frog",
+          "tree frog",
+          "treefrog",
+          "tree frogs"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Map Turtle",
+        "tier": 100,
+        "aliases": [
+          "map turtles",
+          "northern map turtle",
+          "common map turtle"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Yellow-Bellied Slider",
+        "tier": 100,
+        "aliases": [
+          "yellow bellied sliders",
+          "yellow belly slider",
+          "yellowbelly slider",
+          "yellow bellied turtle"
+        ],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "Night Heron",
+        "tier": 100,
+        "aliases": [
+          "black crowned night heron",
+          "night herons",
+          "black crowned heron"
+        ],
+        "src": [
+          3
+        ],
+        "note": "The old pond drew them, along with mallards and Cooper's hawks."
+      },
+      {
+        "a": "Green Heron",
+        "tier": 100,
+        "aliases": [
+          "green herons",
+          "green backed heron"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Cormorant",
+        "tier": 100,
+        "aliases": [
+          "double crested cormorant",
+          "cormorants",
+          "cormorent"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Kinglet",
+        "tier": 100,
+        "aliases": [
+          "kinglets",
+          "golden crowned kinglet",
+          "ruby crowned kinglet"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Crane Fly",
+        "tier": 100,
+        "aliases": [
+          "crane flies",
+          "cranefly",
+          "daddy longlegs fly"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Stink Bug",
+        "tier": 100,
+        "aliases": [
+          "stink bugs",
+          "stinkbug",
+          "stinkbugs",
+          "shield bug"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Earwig",
+        "tier": 100,
+        "aliases": [
+          "earwigs",
+          "ear wig",
+          "european earwig"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Lacewing",
+        "tier": 100,
+        "aliases": [
+          "lacewings",
+          "green lacewing",
+          "lace wing"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Mite",
+        "tier": 100,
+        "aliases": [
+          "mites",
+          "whirligig mite"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Springtail",
+        "tier": 100,
+        "aliases": [
+          "springtails",
+          "spring tail",
+          "spring tails"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Nematode",
+        "tier": 100,
+        "aliases": [
+          "nematodes",
+          "roundworm",
+          "roundworms",
+          "nematoda"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Arrowhead",
+        "tier": 100,
+        "aliases": [
+          "arrowheads",
+          "arrowhead plant",
+          "broadleaf arrowhead",
+          "duck potato",
+          "sagittaria",
+          "wapato"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Water Smartweed",
+        "tier": 100,
+        "aliases": [
+          "smartweed",
+          "smart weed",
+          "water smart weed",
+          "persicaria",
+          "water knotweed"
+        ],
+        "src": [
+          2
+        ],
+        "note": "On the pond's 2026 poster, alongside the arrowhead and the lotus."
+      },
+      {
+        "a": "Pickerelweed",
+        "tier": 100,
+        "aliases": [
+          "pickerel weed",
+          "pontederia",
+          "pickeral weed"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Yellow Pond Lily",
+        "tier": 100,
+        "aliases": [
+          "pond lily",
+          "pond lilies",
+          "spatterdock",
+          "nuphar",
+          "yellow water lily",
+          "cow lily"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Water Plantain",
+        "tier": 100,
+        "aliases": [
+          "water plantains",
+          "alisma",
+          "plantain"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Anemone",
+        "tier": 100,
+        "aliases": [
+          "japanese anemone",
+          "japanese anemones",
+          "anemones",
+          "pink anemone",
+          "windflower"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Pink, Japanese, and blooming by the pond in fall."
+      },
+      {
+        "a": "Snowdrop",
+        "tier": 100,
+        "aliases": [
+          "snowdrops",
+          "snow drop",
+          "snowflake flower",
+          "summer snowflake",
+          "snowflake"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Bleeding Heart",
+        "tier": 100,
+        "aliases": [
+          "bleeding hearts",
+          "asian bleeding heart",
+          "bleeding heart flower"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Squill",
+        "tier": 100,
+        "aliases": [
+          "striped squill",
+          "siberian squill",
+          "scilla"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Aralia",
+        "tier": 100,
+        "aliases": [
+          "aralia tree",
+          "aralias"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Too rare for the arboretum's expert to name at first. It grows by Hull Gate."
+      },
+      {
+        "a": "Yew",
+        "tier": 100,
+        "aliases": [
+          "yews",
+          "yew bush",
+          "yew hedge",
+          "taxus"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Honey Locust",
+        "tier": 100,
+        "aliases": [
+          "honey locust tree",
+          "honeylocust",
+          "locust tree",
+          "honey locusts"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Rhododendron",
+        "tier": 100,
+        "aliases": [
+          "rhododendrons",
+          "azalea",
+          "azaleas",
+          "rhodedendron"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Witch Hazel",
+        "tier": 100,
+        "aliases": [
+          "witchhazel",
+          "witch hazels",
+          "hamamelis"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Juniper",
+        "tier": 100,
+        "aliases": [
+          "junipers",
+          "creeping juniper",
+          "juniper bush"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Buckeye",
+        "tier": 100,
+        "aliases": [
+          "buckeyes",
+          "bottlebrush buckeye",
+          "horse chestnut",
+          "buckeye tree"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Junco",
+        "tier": 100,
+        "aliases": [
+          "juncos",
+          "dark eyed junco"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Catbird",
+        "tier": 100,
+        "aliases": [
+          "catbirds",
+          "gray catbird",
+          "grey catbird"
+        ],
+        "src": [
+          6,
+          15
+        ]
+      },
+      {
+        "a": "Wren",
+        "tier": 100,
+        "aliases": [
+          "wrens",
+          "house wren",
+          "winter wren"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Nuthatch",
+        "tier": 100,
+        "aliases": [
+          "red breasted nuthatch"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Brown Creeper",
+        "tier": 100,
+        "aliases": [
+          "creeper"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Blackbird",
+        "tier": 100,
+        "aliases": [
+          "blackbirds",
+          "rusty blackbird"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Cowbird",
+        "tier": 100,
+        "aliases": [
+          "brown headed cowbird"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Flycatcher",
+        "tier": 100,
+        "aliases": [
+          "great crested flycatcher"
+        ],
+        "src": [
+          5,
+          6
+        ]
+      },
+      {
+        "a": "Gnatcatcher",
+        "tier": 100,
+        "aliases": [
+          "blue gray gnatcatcher"
+        ],
+        "src": [
+          5,
+          6
+        ]
+      },
+      {
+        "a": "Vireo",
+        "tier": 100,
+        "aliases": [
+          "red eyed vireo"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Bunting",
+        "tier": 100,
+        "aliases": [
+          "indigo bunting"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Ovenbird",
+        "tier": 100,
+        "aliases": [
+          "oven bird"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Waterthrush",
+        "tier": 100,
+        "aliases": [
+          "northern waterthrush",
+          "water thrush"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Aphid",
+        "tier": 100,
+        "aliases": [
+          "aphids"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Leafhopper",
+        "tier": 100,
+        "aliases": [
+          "leaf hopper",
+          "red banded leafhopper"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Weevil",
+        "tier": 100,
+        "aliases": [
+          "weevils"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Sawfly",
+        "tier": 100,
+        "aliases": [
+          "saw fly",
+          "sawflies"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Hoverfly",
+        "tier": 100,
+        "aliases": [
+          "hover fly",
+          "hoverflies",
+          "hover flies"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Sumac",
+        "tier": 100,
+        "aliases": [
+          "smooth sumac",
+          "staghorn sumac"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Ash Tree",
+        "tier": 100,
+        "aliases": [
+          "ash",
+          "green ash"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Tupelo",
+        "tier": 100,
+        "aliases": [
+          "black tupelo",
+          "black gum"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Sweetgum",
+        "tier": 100,
+        "aliases": [
+          "sweet gum",
+          "american sweetgum"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Grapevine",
+        "tier": 100,
+        "aliases": [
+          "grape",
+          "grapes",
+          "grape vine",
+          "wild grape"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Clematis",
+        "tier": 100,
+        "aliases": [
+          "leatherflower"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Viburnum",
+        "tier": 100,
+        "aliases": [
+          "leatherleaf viburnum"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Honeysuckle",
+        "tier": 100,
+        "aliases": [
+          "bush honeysuckle"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Holly",
+        "tier": 100,
+        "aliases": [
+          "winterberry",
+          "winterberry holly"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Boxwood",
+        "tier": 100,
+        "aliases": [
+          "box",
+          "box hedge",
+          "boxwood hedge"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Gooseberry",
+        "tier": 100,
+        "aliases": [
+          "currant",
+          "currants",
+          "gooseberries"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Bramble",
+        "tier": 100,
+        "aliases": [
+          "brambles",
+          "blackberry",
+          "raspberry"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Euonymus",
+        "tier": 100,
+        "aliases": [
+          "burning bush",
+          "wintercreeper"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Joe Pye Weed",
+        "tier": 100,
+        "aliases": [
+          "joe pye",
+          "sweet joe pye weed"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Bee Balm",
+        "tier": 100,
+        "aliases": [
+          "beebalm",
+          "bergamot",
+          "monarda"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Coneflower",
+        "tier": 100,
+        "aliases": [
+          "coneflowers",
+          "black eyed susan",
+          "black eyed susans",
+          "rudbeckia"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Astilbe",
+        "tier": 100,
+        "aliases": [
+          "false goats beard"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Sweet Woodruff",
+        "tier": 100,
+        "aliases": [
+          "woodruff"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Lungwort",
+        "tier": 100,
+        "aliases": [
+          "lungworts"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Hellebore",
+        "tier": 100,
+        "aliases": [
+          "lenten rose",
+          "hellebores"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Winter Aconite",
+        "tier": 100,
+        "aliases": [
+          "aconite"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Buttercup",
+        "tier": 100,
+        "aliases": [
+          "buttercups"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Hibiscus",
+        "tier": 100,
+        "aliases": [
+          "flower of an hour",
+          "mallow"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Loosestrife",
+        "tier": 100,
+        "aliases": [
+          "dotted loosestrife"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Poppy",
+        "tier": 100,
+        "aliases": [
+          "plume poppy",
+          "poppies"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Coral Bells",
+        "tier": 100,
+        "aliases": [
+          "heuchera",
+          "alumroot"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Bugloss",
+        "tier": 100,
+        "aliases": [
+          "siberian bugloss",
+          "brunnera"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Orchid",
+        "tier": 100,
+        "aliases": [
+          "helleborine",
+          "orchids"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Elm",
+        "tier": 100,
+        "aliases": [
+          "elm tree",
+          "elms"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Mulberry",
+        "tier": 100,
+        "aliases": [
+          "mulberry tree",
+          "white mulberry",
+          "mulberries"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Hackberry",
+        "tier": 100,
+        "aliases": [
+          "hackberry tree",
+          "common hackberry"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Cottonwood",
+        "tier": 100,
+        "aliases": [
+          "cottonwood tree",
+          "eastern cottonwood"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Hawthorn",
+        "tier": 100,
+        "aliases": [
+          "hawthorn tree",
+          "hawthorns"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Dogwood",
+        "tier": 100,
+        "aliases": [
+          "dogwood tree",
+          "cornelian cherry"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Plum Tree",
+        "tier": 100,
+        "aliases": [
+          "plum",
+          "plums"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Serviceberry",
+        "tier": 100,
+        "aliases": [
+          "serviceberries",
+          "juneberry"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Arborvitae",
+        "tier": 100,
+        "aliases": [
+          "white cedar",
+          "cedar",
+          "cedar tree"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Daylily",
+        "tier": 100,
+        "aliases": [
+          "day lily",
+          "daylilies",
+          "day lilies"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Peony",
+        "tier": 100,
+        "aliases": [
+          "peonies"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Pansy",
+        "tier": 100,
+        "aliases": [
+          "pansies",
+          "wild pansy"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Hyacinth",
+        "tier": 100,
+        "aliases": [
+          "hyacinths",
+          "grape hyacinth"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Phlox",
+        "tier": 100,
+        "aliases": [
+          "moss phlox",
+          "creeping phlox"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Pachysandra",
+        "tier": 100,
+        "aliases": [
+          "japanese pachysandra"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Sage",
+        "tier": 100,
+        "aliases": [
+          "salvia",
+          "wood sage"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Chickweed",
+        "tier": 100,
+        "aliases": [
+          "common chickweed"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Thistle",
+        "tier": 100,
+        "aliases": [
+          "sow thistle",
+          "thistles"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Nightshade",
+        "tier": 100,
+        "aliases": [
+          "bittersweet nightshade"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Allium",
+        "tier": 100,
+        "aliases": [
+          "alliums",
+          "ornamental onion"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Pokeweed",
+        "tier": 100,
+        "aliases": [
+          "poke weed",
+          "pokeberry"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Spiderwort",
+        "tier": 100,
+        "aliases": [
+          "tradescantia"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Columbine",
+        "tier": 100,
+        "aliases": [
+          "columbines"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Wild Indigo",
+        "tier": 100,
+        "aliases": [
+          "baptisia"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "River Oats",
+        "tier": 100,
+        "aliases": [
+          "sea oats"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Snakeroot",
+        "tier": 100,
+        "aliases": [
+          "white snakeroot"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Fothergilla",
+        "tier": 100,
+        "aliases": [
+          "witch alder"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Katydid",
+        "tier": 100,
+        "aliases": [
+          "katydids"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Assassin Bug",
+        "tier": 100,
+        "aliases": [
+          "assassin bugs",
+          "ambush bug",
+          "wheel bug"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Milkweed Bug",
+        "tier": 100,
+        "aliases": [
+          "milkweed bugs",
+          "large milkweed bug"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Boxelder Bug",
+        "tier": 100,
+        "aliases": [
+          "boxelder bugs",
+          "box elder bug"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Yellowlegs",
+        "tier": 100,
+        "aliases": [
+          "greater yellowlegs",
+          "shorebird",
+          "sandpiper"
+        ],
+        "src": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campus-class-building",
+    "category": "campus",
+    "prompt": "Name a building where UChicago holds classes.",
+    "hint": "Gyms, museums, far-off campuses count. Most dorms don't.",
+    "rule": "Any building on the University Registrar's Classroom Buildings Directory, plus any other building, on campus or off, where a cited page puts a UChicago class, a class meeting or a classroom or seminar space. Dance and fitness classes count. A building that only has offices, housing, dining or events does not, and a one-time field trip does not count.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://registrar.uchicago.edu/faculty-staff/classroom-scheduling/buildings-directory-2/",
+        "title": "Classroom Buildings Directory, University Registrar"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/cobb_lecture_hall/",
+        "title": "Cobb Lecture Hall, UChicago Architecture"
+      },
+      {
+        "url": "https://mag.uchicago.edu/university-news/snapshots-13",
+        "title": "Snapshots, University of Chicago Magazine"
+      },
+      {
+        "url": "https://mag.uchicago.edu/university-news/classroom-management",
+        "title": "Classroom management, University of Chicago Magazine"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/main_quadrangle/",
+        "title": "Main Quadrangle, UChicago Architecture"
+      },
+      {
+        "url": "https://bfi.uchicago.edu/news/university-names-saieh-hall-for-economics/",
+        "title": "University names Saieh Hall for Economics, BFI"
+      },
+      {
+        "url": "https://divinity.uchicago.edu/Swift100",
+        "title": "Swift 100, Divinity School"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/gerald_ratner_athletics_center/",
+        "title": "Gerald Ratner Athletics Center, UChicago Architecture"
+      },
+      {
+        "url": "https://publicart.uchicago.edu/art/haskell-hall-totem-pole/",
+        "title": "Haskell Hall Totem Pole, UChicago Public Art"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/renovated-searle-chemistry-laboratory-reopen-june-1",
+        "title": "Renovated Searle Chemistry Laboratory to reopen, UChicago News"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/cummings_life_science_center/",
+        "title": "Cummings Life Science Center, UChicago Architecture"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/law-school-honored-renovation-saarinen-designed-courtyard-reflecting-pool",
+        "title": "Law School honored for renovation, UChicago News"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/crownschool/",
+        "title": "Crown Family School, UChicago Architecture"
+      },
+      {
+        "url": "https://harris.uchicago.edu/news-events/events/harris-campus-visit-25",
+        "title": "Harris Campus Visit, Harris School of Public Policy"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/new-keller-center-reflects-harris-public-policys-growing-ambitions",
+        "title": "New Keller Center, UChicago News"
+      },
+      {
+        "url": "https://architecture.uchicago.edu/locations/keller_center/",
+        "title": "Keller Center, UChicago Architecture"
+      },
+      {
+        "url": "https://taps.uchicago.edu/dance/dance-classes-and-workshops",
+        "title": "WQ27 Dance Classes and Workshops, TAPS"
+      },
+      {
+        "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000317_text",
+        "title": "Lorado Taft Midway Studios, National Historic Landmark nomination"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/arthistory/",
+        "title": "Art History, College Catalog"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/visualarts/",
+        "title": "Visual Arts, College Catalog"
+      },
+      {
+        "url": "https://datascience.uchicago.edu/about/visiting-dsi/",
+        "title": "Visiting DSI, Data Science Institute"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/uchicago-dedicates-data-science-and-ai-building-honor-alumni-supporters",
+        "title": "UChicago dedicates data science and AI building, UChicago News"
+      },
+      {
+        "url": "https://centerinparis.uchicago.edu/about",
+        "title": "About, Center in Paris"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/uchicago-celebrates-opening-john-w-boyer-center-paris",
+        "title": "UChicago celebrates opening of the John W. Boyer Center in Paris"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/mba/executive/hong-kong-campus",
+        "title": "Hong Kong Campus, Chicago Booth"
+      },
+      {
+        "url": "https://college.uchicago.edu/academics/study-abroad",
+        "title": "Study Abroad, the College"
+      },
+      {
+        "url": "https://www.chicagobooth.edu/mba/executive/london-campus",
+        "title": "London Campus, Chicago Booth"
+      },
+      {
+        "url": "https://college.uchicago.edu/academics/mbl-september-courses",
+        "title": "MBL September Courses, the College"
+      },
+      {
+        "url": "https://artsandpubliclife.org/",
+        "title": "Arts + Public Life"
+      },
+      {
+        "url": "http://collegecatalog.uchicago.edu/thecollege/eastasianlanguagescivilizations/",
+        "title": "East Asian Languages and Civilizations, College Catalog"
+      },
+      {
+        "url": "https://spoonuniversity.com/school/u-chicago/5-fitness-classes-on-uchicago-campus-you-need-to-try-before-graduating/",
+        "title": "5 Fitness Classes on UChicago's Campus, Spoon University"
+      },
+      {
+        "url": "https://athletics.uchicago.edu/sports/2023/6/12/henry-crown.aspx",
+        "title": "Henry Crown Field House, UChicago Athletics"
+      },
+      {
+        "url": "https://wellness.uchicago.edu/healthy-living/wellness-programming/koru-mindfulness-meditation",
+        "title": "Mindfulness Meditation, UChicago Student Wellness"
+      },
+      {
+        "url": "https://mag.uchicago.edu/node/2733",
+        "title": "Doing yoga in church, University of Chicago Magazine"
+      },
+      {
+        "url": "https://spirit.uchicago.edu/programs/",
+        "title": "Programs, Spiritual Life"
+      },
+      {
+        "url": "https://ihouse.uchicago.edu/calendar_event/grad-salsa-class",
+        "title": "Salsa Class, International House"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/uchicago-announces-new-center-delhi",
+        "title": "UChicago announces new Center in Delhi"
+      },
+      {
+        "url": "https://study-abroad.uchicago.edu/programs/beijing-east-asian-civilizations",
+        "title": "Beijing: East Asia, Then and Now, Study Abroad"
+      },
+      {
+        "url": "https://taekwondo.uchicago.edu/",
+        "title": "UChicago Taekwondo Club"
+      },
+      {
+        "url": "https://athletics.uchicago.edu/sports/2023/6/12/recreation-fitchicago.aspx",
+        "title": "FitChicago, UChicago Athletics"
+      },
+      {
+        "url": "https://news.uchicago.edu/story/new-center-fuses-media-arts-data-and-design",
+        "title": "New center fuses media arts, data and design, UChicago News"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Cobb Hall",
+        "tier": 10,
+        "aliases": [
+          "cobb",
+          "cobb lecture hall",
+          "cob hall",
+          "cobb lecture",
+          "cobbs hall",
+          "silas cobb hall"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Named for Silas Cobb, designed by Henry Ives Cobb. No relation."
+      },
+      {
+        "a": "Harper Memorial Library",
+        "tier": 10,
+        "aliases": [
+          "harper",
+          "harper library",
+          "harper memorial",
+          "harper hall",
+          "william rainey harper memorial library",
+          "harper reading room",
+          "harper mem",
+          "harper mem library"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Stuart Hall",
+        "tier": 10,
+        "aliases": [
+          "stuart",
+          "stewart hall",
+          "stewart",
+          "harold leonard stuart hall",
+          "stuart building",
+          "philosophy",
+          "philosophy department",
+          "stu"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Built in 1904. The Law School had it until the 1950s, then the business school."
+      },
+      {
+        "a": "Kent Chemical Laboratory",
+        "tier": 30,
+        "aliases": [
+          "kent",
+          "kent hall",
+          "kent lab",
+          "kent 107",
+          "kent chem",
+          "kent chemistry",
+          "kent chemical",
+          "kent chem lab"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Kent 107 is the largest classroom the Registrar schedules."
+      },
+      {
+        "a": "Biological Sciences Learning Center",
+        "tier": 30,
+        "aliases": [
+          "bslc",
+          "donnelley",
+          "donnelly",
+          "donnelley biological sciences learning center",
+          "bio building",
+          "biology building",
+          "bio sciences learning center",
+          "biological sciences",
+          "pritzker school of medicine",
+          "med school",
+          "medical school",
+          "bio",
+          "biology"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eckhart Hall",
+        "tier": 30,
+        "aliases": [
+          "eckhart",
+          "eckart",
+          "eckart hall",
+          "math building",
+          "eckhart math",
+          "eckhart library",
+          "math"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Social Science Research Building",
+        "tier": 30,
+        "aliases": [
+          "ssrb",
+          "ss",
+          "social sciences",
+          "social science",
+          "social sciences building",
+          "social science building",
+          "social sciences research building",
+          "soc sci building",
+          "sosc building",
+          "1126",
+          "ss building",
+          "ssr",
+          "soc sci",
+          "sosc",
+          "ss research bldg",
+          "ss research building",
+          "social science research bldg",
+          "social science research"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Saieh Hall",
+        "tier": 30,
+        "aliases": [
+          "saieh",
+          "saieh hall for economics",
+          "econ building",
+          "economics building",
+          "saeih",
+          "seih",
+          "sieh",
+          "sayeh",
+          "saiah",
+          "econ department",
+          "bfi",
+          "becker friedman",
+          "becker friedman institute",
+          "econ",
+          "economics",
+          "saieh hall econ",
+          "saieh econ"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Alvaro Saieh, whose gift helped pay for it, has two UChicago degrees."
+      },
+      {
+        "a": "Logan Center for the Arts",
+        "tier": 30,
+        "aliases": [
+          "logan",
+          "logan center",
+          "reva and david logan center for the arts",
+          "logan arts center",
+          "logan center performance hall",
+          "logan tower",
+          "arts center",
+          "logan arts"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Regenstein Library",
+        "tier": 30,
+        "aliases": [
+          "reg",
+          "the reg",
+          "regenstein",
+          "joseph regenstein library",
+          "regenstien",
+          "jrl",
+          "regenstine",
+          "special collections",
+          "franke institute"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Crerar Library",
+        "tier": 30,
+        "aliases": [
+          "crerar",
+          "john crerar library",
+          "john crerar",
+          "jcl",
+          "cs building",
+          "computer science building",
+          "madd center",
+          "madd",
+          "media arts data and design center",
+          "crear",
+          "creerar",
+          "weston game lab",
+          "game lab",
+          "hack arts lab",
+          "cs",
+          "comp sci",
+          "computer science"
+        ],
+        "src": [
+          0,
+          40
+        ]
+      },
+      {
+        "a": "Kersten Physics Teaching Center",
+        "tier": 60,
+        "aliases": [
+          "kptc",
+          "kersten",
+          "kersten physics",
+          "physics building",
+          "physics teaching center",
+          "kirsten",
+          "kerstin",
+          "physics"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ryerson Laboratory",
+        "tier": 60,
+        "aliases": [
+          "ryerson",
+          "ryerson hall",
+          "ryerson physical laboratory",
+          "ryerson lab",
+          "rierson",
+          "ryersen"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "The one with an observatory on the roof."
+      },
+      {
+        "a": "Rosenwald Hall",
+        "tier": 60,
+        "aliases": [
+          "rosenwald",
+          "rosenwald building",
+          "rosenwald admissions",
+          "rosenwalt",
+          "rosenwall",
+          "college admissions"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Harper Center (Booth)",
+        "tier": 60,
+        "aliases": [
+          "harper center",
+          "booth",
+          "booth school of business",
+          "business school",
+          "charles m harper center",
+          "booth building",
+          "b school",
+          "booth school",
+          "chicago booth",
+          "booth harper center",
+          "booth harper"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Swift Hall",
+        "tier": 60,
+        "aliases": [
+          "swift",
+          "divinity school",
+          "div school",
+          "swift divinity school",
+          "swift building",
+          "swift lecture hall",
+          "divinity"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Its basement coffee shop sells a latte called the Swift Kick."
+      },
+      {
+        "a": "Ratner Athletics Center",
+        "tier": 60,
+        "aliases": [
+          "ratner",
+          "gerald ratner athletics center",
+          "ratner gym",
+          "ratner athletic center",
+          "the gym",
+          "gym",
+          "ratner pool",
+          "rattner",
+          "ratner dance studio"
+        ],
+        "src": [
+          7,
+          39
+        ],
+        "note": "It has classroom space as well as a 50-meter pool and a dance studio."
+      },
+      {
+        "a": "Hinds Laboratory",
+        "tier": 60,
+        "aliases": [
+          "hinds",
+          "henry hinds",
+          "hinds lab",
+          "henry hinds laboratory for the geophysical sciences",
+          "geosci building",
+          "geophysical sciences building",
+          "geophysical sciences",
+          "geosci",
+          "hinds hall",
+          "hgs",
+          "hinds building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gordon Center for Integrative Science",
+        "tier": 60,
+        "aliases": [
+          "gcis",
+          "gordon center",
+          "gordon",
+          "integrative science",
+          "integrative science building",
+          "gordon center for integrative sciences",
+          "gbic"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eckhardt Research Center",
+        "tier": 60,
+        "aliases": [
+          "erc",
+          "eckhardt",
+          "william eckhardt research center",
+          "pme building",
+          "pme",
+          "molecular engineering building",
+          "eckhart research center",
+          "pritzker school of molecular engineering",
+          "william eckhardt"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Eckhardt with a d. Eckhart Hall, on the quad, does without."
+      },
+      {
+        "a": "Pick Hall",
+        "tier": 60,
+        "aliases": [
+          "pick",
+          "albert pick hall",
+          "albert pick",
+          "pick hall for international studies",
+          "pic hall",
+          "international studies building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wieboldt Hall",
+        "tier": 60,
+        "aliases": [
+          "wieboldt",
+          "weiboldt",
+          "wiebolt",
+          "weibolt",
+          "wieboldt building",
+          "wieboldt hall 408",
+          "weebolt",
+          "wiebold"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Haskell Hall",
+        "tier": 60,
+        "aliases": [
+          "haskell",
+          "haskel",
+          "anthropology building",
+          "anthro building",
+          "haskill",
+          "haskell building",
+          "anthropology",
+          "anthro"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "It keeps a totem pole from the 1948 Chicago Railroad Fair."
+      },
+      {
+        "a": "Classics Building",
+        "tier": 60,
+        "aliases": [
+          "classics",
+          "classics hall",
+          "hiram kelly memorial",
+          "classics quad",
+          "classic building",
+          "hiram kelly",
+          "classics center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Foster Hall",
+        "tier": 60,
+        "aliases": [
+          "foster",
+          "foster building",
+          "nancy foster hall",
+          "fosters",
+          "foster hall 505"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Walker Museum",
+        "tier": 60,
+        "aliases": [
+          "walker",
+          "walker hall",
+          "walker building",
+          "english building",
+          "english department",
+          "george walker museum",
+          "english"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Goodspeed Hall",
+        "tier": 60,
+        "aliases": [
+          "goodspeed",
+          "good speed",
+          "fulton recital hall",
+          "fulton hall",
+          "music building",
+          "goodspeed building",
+          "fulton",
+          "music department",
+          "music"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gates-Blake Hall",
+        "tier": 60,
+        "aliases": [
+          "gates",
+          "blake",
+          "gates blake",
+          "gates hall",
+          "blake hall",
+          "gates blake halls",
+          "gates and blake"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Jones Laboratory",
+        "tier": 60,
+        "aliases": [
+          "jones",
+          "jones lab",
+          "george herbert jones laboratory",
+          "jones hall",
+          "ghj",
+          "george herbert jones",
+          "jones building"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Searle Chemistry Laboratory",
+        "tier": 60,
+        "aliases": [
+          "searle",
+          "searle lab",
+          "searle hall",
+          "searle chemistry",
+          "chem building",
+          "chemistry building",
+          "serle",
+          "searl",
+          "scl",
+          "chem",
+          "chemistry"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "Finished in 1968. The Searle family gave $1 million, and so did the NSF."
+      },
+      {
+        "a": "Cummings Life Science Center",
+        "tier": 60,
+        "aliases": [
+          "cummings",
+          "clsc",
+          "cummings life sciences center",
+          "cummings life sciences",
+          "cumings",
+          "life science center",
+          "cummings center"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "Those 40 brick towers up the outside are the exhaust system."
+      },
+      {
+        "a": "Cochrane-Woods Art Center",
+        "tier": 60,
+        "aliases": [
+          "cwac",
+          "cochrane woods",
+          "art history building",
+          "cochrane woods art center",
+          "cochran woods",
+          "see wack",
+          "quack",
+          "art history department",
+          "cwack"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Law School",
+        "tier": 60,
+        "aliases": [
+          "the law school",
+          "law",
+          "laird bell quadrangle",
+          "laird bell law quadrangle",
+          "laird bell",
+          "lbq",
+          "law quad",
+          "law school building",
+          "law library",
+          "kane center",
+          "uchicago law"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "Its reflecting pool is a quarter inch deep, and drained in winter."
+      },
+      {
+        "a": "Crown Family School (Edith Abbott Hall)",
+        "tier": 60,
+        "aliases": [
+          "ssa",
+          "crown family school",
+          "crown school",
+          "edith abbott hall",
+          "edith abbott",
+          "ssa building",
+          "social work school",
+          "school of social service administration",
+          "social work building",
+          "crown family school of social work",
+          "edith abbot",
+          "social work",
+          "school of social work",
+          "crown family"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "Designed by Mies van der Rohe, enormous glass lobby included."
+      },
+      {
+        "a": "Keller Center (Harris School)",
+        "tier": 60,
+        "aliases": [
+          "harris",
+          "keller",
+          "harris school",
+          "keller center",
+          "harris school of public policy",
+          "harris public policy",
+          "the keller center",
+          "public policy building",
+          "harris building",
+          "kellar center",
+          "1307 e 60th",
+          "public policy",
+          "harris keller center",
+          "harris keller"
+        ],
+        "src": [
+          13,
+          14,
+          15
+        ],
+        "note": "A dorm before Harris. The atrium is paneled with trees felled by the ash borer."
+      },
+      {
+        "a": "Institute for the Study of Ancient Cultures",
+        "tier": 60,
+        "aliases": [
+          "isac",
+          "oriental institute",
+          "oi",
+          "oriental institute museum",
+          "the oi",
+          "isac museum",
+          "ancient cultures",
+          "study of ancient cultures",
+          "breasted hall",
+          "oriental inst"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Registrar still files it under OR."
+      },
+      {
+        "a": "Smart Museum of Art",
+        "tier": 60,
+        "aliases": [
+          "smart",
+          "smart museum",
+          "the smart",
+          "david and alfred smart museum",
+          "smart art museum",
+          "smart gallery",
+          "dasm"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bartlett Hall",
+        "tier": 60,
+        "aliases": [
+          "bartlett",
+          "bartlett dining hall",
+          "bartlett commons",
+          "bartlett dining commons",
+          "bars",
+          "bartlett arts rehearsal studio",
+          "bartlet",
+          "bartlett gym"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "Rockefeller Chapel",
+        "tier": 60,
+        "aliases": [
+          "rockefeller",
+          "rockefeller memorial chapel",
+          "rock chapel",
+          "rocky",
+          "rockefeler",
+          "rockefeller church",
+          "rmc",
+          "rock"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Campus North Residential Commons",
+        "tier": 60,
+        "aliases": [
+          "campus north",
+          "north",
+          "cnrc",
+          "campus north dorm",
+          "north campus",
+          "north dorm",
+          "campus north residence hall",
+          "baker dining hall"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The only dorm on the Registrar's list of classroom buildings."
+      },
+      {
+        "a": "Ida Noyes Hall",
+        "tier": 60,
+        "aliases": [
+          "ida noyes",
+          "ida",
+          "noyes",
+          "ida noyes dance room",
+          "ida noyes building",
+          "noyes hall",
+          "ida noise"
+        ],
+        "src": [
+          16
+        ],
+        "note": "Beginning ballet meets here on Tuesdays this winter."
+      },
+      {
+        "a": "Center in Paris",
+        "tier": 60,
+        "aliases": [
+          "paris",
+          "paris center",
+          "john w boyer center",
+          "boyer center",
+          "john w boyer center in paris",
+          "uchicago center in paris",
+          "the paris center",
+          "john boyer center",
+          "uchicago paris"
+        ],
+        "src": [
+          22,
+          23
+        ],
+        "note": "Ten full-sized classrooms, directly above a Metro stop."
+      },
+      {
+        "a": "Henry Crown Field House",
+        "tier": 60,
+        "aliases": [
+          "crown fieldhouse",
+          "henry crown",
+          "crown gym",
+          "crown athletic center",
+          "henry crown fieldhouse",
+          "crown track",
+          "crown field house",
+          "field house",
+          "fieldhouse"
+        ],
+        "src": [
+          38,
+          39,
+          30,
+          31
+        ]
+      },
+      {
+        "a": "Midway Studios",
+        "tier": 85,
+        "aliases": [
+          "midway studio",
+          "lorado taft midway studios",
+          "taft studios",
+          "taft midway studios",
+          "midway art studios",
+          "dova studios"
+        ],
+        "src": [
+          0,
+          17
+        ],
+        "note": "Lorado Taft started it in a deserted brick barn on the Midway."
+      },
+      {
+        "a": "Gleacher Center",
+        "tier": 85,
+        "aliases": [
+          "gleacher",
+          "booth downtown",
+          "downtown booth",
+          "gleacher downtown",
+          "glacier center",
+          "gleecher",
+          "gleacher building",
+          "downtown campus"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Erman Biology Center",
+        "tier": 85,
+        "aliases": [
+          "erman",
+          "ebc",
+          "erman biology",
+          "erman hall",
+          "erman building",
+          "ida b and walter erman biology center",
+          "ehrman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Zoology Building",
+        "tier": 85,
+        "aliases": [
+          "zoology",
+          "zoo building",
+          "zoology hall",
+          "zoology lab",
+          "hull zoology",
+          "zoology department"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anatomy Building",
+        "tier": 85,
+        "aliases": [
+          "anatomy",
+          "anatomy hall",
+          "anatomy lab",
+          "hull anatomy",
+          "anatomy department"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Abbott Memorial Hall",
+        "tier": 85,
+        "aliases": [
+          "abbott",
+          "abbott hall",
+          "abbot hall",
+          "abbot",
+          "abbott memorial",
+          "abbot memorial hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Billings Hospital",
+        "tier": 85,
+        "aliases": [
+          "billings",
+          "hospital",
+          "the hospital",
+          "uchicago hospital",
+          "uchicago medicine",
+          "uchicago med",
+          "medical center",
+          "billings hall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Psychology buildings (Green, Beecher, Kelly)",
+        "tier": 85,
+        "aliases": [
+          "psychology building",
+          "psych building",
+          "psychology",
+          "green hall",
+          "green",
+          "beecher hall",
+          "beecher",
+          "kelly hall",
+          "kelly",
+          "psych",
+          "psychology department"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Math-Stat Building",
+        "tier": 85,
+        "aliases": [
+          "math stat",
+          "mathstat",
+          "statistics building",
+          "stats building",
+          "stat building",
+          "math stat building",
+          "5727 s university",
+          "stevanovich center",
+          "mathematics statistics building",
+          "stats",
+          "statistics",
+          "math stat bldg"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Center for Gender and Race Studies (5733)",
+        "tier": 85,
+        "aliases": [
+          "5733",
+          "5733 s university",
+          "gender studies",
+          "csgs",
+          "csrpc",
+          "center for the study of race politics and culture",
+          "gender studies building",
+          "center for the study of gender and sexuality",
+          "center for gender studies",
+          "race politics and culture",
+          "race center"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Institute on the Formation of Knowledge",
+        "tier": 85,
+        "aliases": [
+          "ifk",
+          "stevanovich institute",
+          "formation of knowledge",
+          "stevanovich institute on the formation of knowledge",
+          "sifk",
+          "5737 s university",
+          "5737"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Young Memorial Building",
+        "tier": 85,
+        "aliases": [
+          "young",
+          "young memorial",
+          "young building",
+          "young hall",
+          "5555 s ellis"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Taft House",
+        "tier": 85,
+        "aliases": [
+          "taft",
+          "lorado taft house",
+          "lorado taft",
+          "taft hall",
+          "935 e 60th"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Toyota Technological Institute",
+        "tier": 85,
+        "aliases": [
+          "ttic",
+          "tti",
+          "toyota",
+          "toyota technological institute at chicago",
+          "toyota technical institute",
+          "toyota institute",
+          "6045 s kenwood"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Field Museum",
+        "tier": 85,
+        "aliases": [
+          "field",
+          "the field museum",
+          "field museum of natural history",
+          "natural history museum",
+          "the field",
+          "feild museum"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Registrar has a building code for it: FMNH."
+      },
+      {
+        "a": "Art Institute of Chicago",
+        "tier": 85,
+        "aliases": [
+          "art institute",
+          "aic",
+          "the art institute",
+          "chicago art institute",
+          "art inst"
+        ],
+        "src": [
+          0,
+          18
+        ],
+        "note": "One course meets here, except for the first class, which is in CWAC."
+      },
+      {
+        "a": "Court Theatre",
+        "tier": 85,
+        "aliases": [
+          "court",
+          "court theater",
+          "the court theatre",
+          "court theatre building",
+          "court theater rehearsal room"
+        ],
+        "src": [
+          19
+        ],
+        "note": "A seminar on staging Berlin split its time between here and a campus theater lab."
+      },
+      {
+        "a": "1155 E. 60th St.",
+        "tier": 85,
+        "aliases": [
+          "1155",
+          "1155 e 60th",
+          "1155 e 60th street",
+          "1155 east 60th",
+          "1155 building",
+          "1155 east 60th street"
+        ],
+        "src": [
+          0,
+          14
+        ],
+        "note": "Harris lived here for most of its life before the Keller Center."
+      },
+      {
+        "a": "Suzuki Center (Data Science Institute)",
+        "tier": 85,
+        "aliases": [
+          "suzuki",
+          "suzuki center",
+          "dsi",
+          "data science institute",
+          "data science building",
+          "5460 s university",
+          "lorraine and yuji suzuki center",
+          "data science",
+          "ai building",
+          "mccormick seminary",
+          "mccormick theological seminary"
+        ],
+        "src": [
+          21
+        ],
+        "note": "Two seminar spaces, in what used to be a seminary."
+      },
+      {
+        "a": "Yuen Campus in Hong Kong",
+        "tier": 85,
+        "aliases": [
+          "hong kong",
+          "hong kong campus",
+          "yuen campus",
+          "uchicago hong kong",
+          "booth hong kong",
+          "hk campus",
+          "hong kong center"
+        ],
+        "src": [
+          24,
+          25
+        ]
+      },
+      {
+        "a": "Student Wellness Center",
+        "tier": 85,
+        "aliases": [
+          "student wellness",
+          "wellness center",
+          "wellness",
+          "uchicago student wellness",
+          "student health",
+          "health center",
+          "840 e 59th"
+        ],
+        "src": [
+          32
+        ],
+        "note": "Its four-week meditation class meets Wednesdays at 3 this January."
+      },
+      {
+        "a": "Bond Chapel",
+        "tier": 85,
+        "aliases": [
+          "bond",
+          "joseph bond chapel",
+          "bond chappel"
+        ],
+        "src": [
+          33,
+          34
+        ],
+        "note": "A yoga class moved in after the pews were swapped for chairs."
+      },
+      {
+        "a": "International House",
+        "tier": 85,
+        "aliases": [
+          "ihouse",
+          "i house",
+          "international house of chicago",
+          "1414 e 59th",
+          "intl house"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Chapin Hall",
+        "tier": 100,
+        "aliases": [
+          "chapin",
+          "1313",
+          "1313 e 60th",
+          "1313 building",
+          "chapin center",
+          "1313 east 60th",
+          "chapen"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Edelstone Center",
+        "tier": 100,
+        "aliases": [
+          "edelstone",
+          "edelston",
+          "edelstein center",
+          "edelstone building",
+          "6030 s ellis",
+          "edlestone"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ben May Institute",
+        "tier": 100,
+        "aliases": [
+          "ben may",
+          "ben may department",
+          "ben may lab",
+          "ben may laboratory",
+          "ben may cancer institute"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "950 E. 61st St.",
+        "tier": 100,
+        "aliases": [
+          "950",
+          "ssc",
+          "950 e 61st",
+          "950 e 61st street",
+          "950 east 61st",
+          "950 building",
+          "social services center"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Registrar has no name for it, only an address and a code, SSC."
+      },
+      {
+        "a": "NBC Tower (Booth 455)",
+        "tier": 100,
+        "aliases": [
+          "nbc tower",
+          "booth 455",
+          "455 n cityfront plaza",
+          "nbc",
+          "nbc building",
+          "455",
+          "cityfront plaza"
+        ],
+        "src": [
+          0,
+          20
+        ],
+        "note": "The Data Science Institute keeps its educational programs here and in Ryerson."
+      },
+      {
+        "a": "Booth London campus",
+        "tier": 100,
+        "aliases": [
+          "london",
+          "london campus",
+          "booth london",
+          "rothman campus",
+          "uchicago london",
+          "london center"
+        ],
+        "src": [
+          26
+        ]
+      },
+      {
+        "a": "Center in Beijing",
+        "tier": 100,
+        "aliases": [
+          "beijing",
+          "beijing center",
+          "uchicago beijing",
+          "uchicago center in beijing",
+          "china center"
+        ],
+        "src": [
+          37
+        ]
+      },
+      {
+        "a": "Center in Delhi",
+        "tier": 100,
+        "aliases": [
+          "delhi",
+          "delhi center",
+          "new delhi",
+          "uchicago delhi",
+          "uchicago center in delhi",
+          "india center"
+        ],
+        "src": [
+          36
+        ]
+      },
+      {
+        "a": "Marine Biological Laboratory",
+        "tier": 100,
+        "aliases": [
+          "mbl",
+          "woods hole",
+          "marine bio lab",
+          "marine biology lab",
+          "marine lab",
+          "woods hole lab"
+        ],
+        "src": [
+          27
+        ],
+        "note": "September courses here meet up to eight hours a day."
+      },
+      {
+        "a": "Arts Block in Washington Park",
+        "tier": 100,
+        "aliases": [
+          "arts block",
+          "arts incubator",
+          "green line performing arts center",
+          "arts and public life",
+          "arts public life",
+          "apl",
+          "glpac",
+          "the arts incubator",
+          "green line arts center"
+        ],
+        "src": [
+          18,
+          28
+        ]
+      },
+      {
+        "a": "Heritage Museum of Asian Art",
+        "tier": 100,
+        "aliases": [
+          "heritage museum",
+          "asian art museum",
+          "museum of asian art",
+          "heritage asian art museum"
+        ],
+        "src": [
+          29
+        ]
+      }
+    ]
   }
 ]

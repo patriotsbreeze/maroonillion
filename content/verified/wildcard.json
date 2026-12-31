@@ -42244,5 +42244,5453 @@
         ]
       }
     ]
+  },
+  {
+    "id": "wildcard-consulates",
+    "category": "wildcard",
+    "prompt": "Name a country with a consulate in Chicago.",
+    "hint": "Honorary ones and ones in the suburbs count.",
+    "rule": "Accept any country on the Chicago Consular Corps member list, or with a Chicago-area consular office in the 2026 Congressional Directory, or on Wikipedia's list of missions in the Chicago area. Career or honorary, suburban addresses included, and posts those lists mark vacant or closed still count. Taiwan counts through its Economic and Cultural Office. Reject countries on none of the lists (Russia, Cuba, Vietnam). Nigeria's Chicago consulate was approved in December 2026 but no opening has been reported, so reject it until it opens. Reject Hong Kong, Curaçao and Aruba, whose directory entries repeat the Chinese and Dutch consulates, and Quebec, which is not a country.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations",
+        "title": "Member Nations, Chicago Consular Corps"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_and_trade_organizations_in_Chicago",
+        "title": "List of diplomatic missions and trade organizations in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/CDIR-2026-02-20/pdf/CDIR-2026-02-20.pdf",
+        "title": "Congressional Directory, 119th Congress, Diplomatic Offices"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/china",
+        "title": "China, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/poland",
+        "title": "Poland, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/republicofkorea",
+        "title": "South Korea, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/india",
+        "title": "India, Chicago Consular Corps"
+      },
+      {
+        "url": "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-76508.html",
+        "title": "Ignazio Cassis opens consulate general in Chicago, Swiss Federal Council"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/venezuela",
+        "title": "Venezuela, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/southafrica",
+        "title": "South Africa, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/honduras",
+        "title": "Honduras, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/jamaica",
+        "title": "Jamaica, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/newzealand",
+        "title": "New Zealand, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/costarica",
+        "title": "Costa Rica, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/uruguay",
+        "title": "Uruguay, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/iceland",
+        "title": "Iceland, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/ghana",
+        "title": "Ghana, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/slovenia",
+        "title": "Slovenia, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/luxembourg",
+        "title": "Luxembourg, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/jordan",
+        "title": "Jordan, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/mongolia",
+        "title": "Mongolia, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/moldova",
+        "title": "Moldova, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/belize",
+        "title": "Belize, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/rwanda",
+        "title": "Rwanda, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/tanzania",
+        "title": "Tanzania, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/liechtenstein",
+        "title": "Liechtenstein, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/comoros",
+        "title": "Comoros, Chicago Consular Corps"
+      },
+      {
+        "url": "https://chicagoconsularcorps.org/member-nations/congo",
+        "title": "Republic of the Congo, Chicago Consular Corps"
+      },
+      {
+        "url": "https://blueprint.ng/tinubu-approves-new-nigerian-consulates-in-houston-chicago/",
+        "title": "Tinubu approves new Nigerian consulates in Houston, Chicago, Blueprint"
+      },
+      {
+        "url": "https://saffamag.com/2021/11/23/end-of-an-era-for-south-african-consul-general-in-chicago/",
+        "title": "End of an era for South African Consul General in Chicago, SAffa Magazine"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Mexico",
+        "tier": 10,
+        "aliases": [
+          "mexican",
+          "mejico",
+          "méxico",
+          "mexco",
+          "mexico consulate",
+          "mexican consulate",
+          "mexico embassy",
+          "mexican embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "China",
+        "tier": 10,
+        "aliases": [
+          "chinese",
+          "prc",
+          "peoples republic of china",
+          "mainland china",
+          "china consulate",
+          "chinese consulate",
+          "china embassy",
+          "chinese embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "On West Erie Street. The visa office is a separate stop on East Erie."
+      },
+      {
+        "a": "Canada",
+        "tier": 10,
+        "aliases": [
+          "canadian",
+          "cananda",
+          "canda",
+          "canada consulate",
+          "canadian consulate",
+          "canada embassy",
+          "canadian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "France",
+        "tier": 10,
+        "aliases": [
+          "french",
+          "frace",
+          "french republic",
+          "france consulate",
+          "french consulate",
+          "france embassy",
+          "french embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "United Kingdom",
+        "tier": 30,
+        "aliases": [
+          "uk",
+          "britain",
+          "great britain",
+          "england",
+          "british",
+          "gb",
+          "scotland",
+          "wales",
+          "united kindgom",
+          "northern ireland",
+          "united kingdom consulate",
+          "uk consulate",
+          "british consulate",
+          "united kingdom embassy",
+          "uk embassy",
+          "british embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Germany",
+        "tier": 30,
+        "aliases": [
+          "german",
+          "deutschland",
+          "germnay",
+          "federal republic of germany",
+          "germany consulate",
+          "german consulate",
+          "germany embassy",
+          "german embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Japan",
+        "tier": 30,
+        "aliases": [
+          "japanese",
+          "nippon",
+          "jpan",
+          "japan consulate",
+          "japanese consulate",
+          "japan embassy",
+          "japanese embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "India",
+        "tier": 30,
+        "aliases": [
+          "indian",
+          "bharat",
+          "inda",
+          "india consulate",
+          "indian consulate",
+          "india embassy",
+          "indian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Poland",
+        "tier": 30,
+        "aliases": [
+          "polish",
+          "polska",
+          "polland",
+          "poland consulate",
+          "polish consulate",
+          "poland embassy",
+          "polish embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "note": "At 1530 North Lake Shore Drive."
+      },
+      {
+        "a": "Italy",
+        "tier": 30,
+        "aliases": [
+          "italian",
+          "italia",
+          "itlay",
+          "italy consulate",
+          "italian consulate",
+          "italy embassy",
+          "italian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "South Korea",
+        "tier": 30,
+        "aliases": [
+          "korea",
+          "republic of korea",
+          "rok",
+          "s korea",
+          "korean",
+          "south korean",
+          "south korea consulate",
+          "korean consulate",
+          "korea consulate",
+          "south korean consulate",
+          "south korea embassy",
+          "korean embassy",
+          "korea embassy",
+          "south korean embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "note": "Upstairs in NBC Tower, which it shares with India's consulate."
+      },
+      {
+        "a": "Spain",
+        "tier": 30,
+        "aliases": [
+          "spanish",
+          "espana",
+          "spian",
+          "spain consulate",
+          "spanish consulate",
+          "spain embassy",
+          "spanish embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Ireland",
+        "tier": 30,
+        "aliases": [
+          "irish",
+          "eire",
+          "republic of ireland",
+          "irland",
+          "ireland consulate",
+          "irish consulate",
+          "ireland embassy",
+          "irish embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Brazil",
+        "tier": 30,
+        "aliases": [
+          "brasil",
+          "brazilian",
+          "brazillian",
+          "brazzil",
+          "brazil consulate",
+          "brazilian consulate",
+          "brazil embassy",
+          "brazilian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Israel",
+        "tier": 60,
+        "aliases": [
+          "israeli",
+          "isreal",
+          "isreali",
+          "israel consulate",
+          "israeli consulate",
+          "israel embassy",
+          "israeli embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Greece",
+        "tier": 60,
+        "aliases": [
+          "greek",
+          "hellas",
+          "hellenic republic",
+          "greese",
+          "greece consulate",
+          "greek consulate",
+          "greece embassy",
+          "greek embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Ukraine",
+        "tier": 60,
+        "aliases": [
+          "ukrainian",
+          "ukranian",
+          "the ukraine",
+          "ukrane",
+          "ukrain",
+          "ukraine consulate",
+          "ukrainian consulate",
+          "ukraine embassy",
+          "ukrainian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Colombia",
+        "tier": 60,
+        "aliases": [
+          "columbia",
+          "colombian",
+          "columbian",
+          "colombia consulate",
+          "colombian consulate",
+          "colombia embassy",
+          "colombian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Argentina",
+        "tier": 60,
+        "aliases": [
+          "argentine",
+          "argentinian",
+          "argentinia",
+          "argintina",
+          "argentina consulate",
+          "argentine consulate",
+          "argentina embassy",
+          "argentine embassy",
+          "argentinian consulate",
+          "argentinian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Australia",
+        "tier": 60,
+        "aliases": [
+          "australian",
+          "aussie",
+          "austrailia",
+          "austrlia",
+          "austalia",
+          "oz",
+          "australia consulate",
+          "australian consulate",
+          "australia embassy",
+          "australian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Sweden",
+        "tier": 60,
+        "aliases": [
+          "swedish",
+          "sverige",
+          "sweeden",
+          "sweden consulate",
+          "swedish consulate",
+          "sweden embassy",
+          "swedish embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "An honorary consulate on North Clark Street, in Andersonville."
+      },
+      {
+        "a": "Netherlands",
+        "tier": 60,
+        "aliases": [
+          "holland",
+          "dutch",
+          "the netherlands",
+          "nederland",
+          "netherland",
+          "neatherlands",
+          "netherlands consulate",
+          "dutch consulate",
+          "netherlands embassy",
+          "dutch embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Turkey",
+        "tier": 60,
+        "aliases": [
+          "turkiye",
+          "türkiye",
+          "turkish",
+          "turky",
+          "republic of turkey",
+          "turkey consulate",
+          "turkish consulate",
+          "turkiye consulate",
+          "turkey embassy",
+          "turkish embassy",
+          "turkiye embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Egypt",
+        "tier": 60,
+        "aliases": [
+          "egyptian",
+          "egpyt",
+          "arab republic of egypt",
+          "eygpt",
+          "egypt consulate",
+          "egyptian consulate",
+          "egypt embassy",
+          "egyptian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Philippines",
+        "tier": 60,
+        "aliases": [
+          "filipino",
+          "the philippines",
+          "phillipines",
+          "philipines",
+          "pilipinas",
+          "philippine",
+          "philippines consulate",
+          "filipino consulate",
+          "philippine consulate",
+          "philippines embassy",
+          "filipino embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Taiwan",
+        "tier": 60,
+        "aliases": [
+          "taiwanese",
+          "republic of china",
+          "roc",
+          "taipei",
+          "teco",
+          "taipei economic and cultural office",
+          "tawain",
+          "taiwan consulate",
+          "taiwanese consulate",
+          "taiwan embassy",
+          "taiwanese embassy"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Its Chicago post is officially an Economic and Cultural Office."
+      },
+      {
+        "a": "Switzerland",
+        "tier": 60,
+        "aliases": [
+          "swiss",
+          "suisse",
+          "schweiz",
+          "swizterland",
+          "switz",
+          "switzerland consulate",
+          "swiss consulate",
+          "switzerland embassy",
+          "swiss embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "note": "Reopened its Chicago consulate general in September 2019."
+      },
+      {
+        "a": "Thailand",
+        "tier": 60,
+        "aliases": [
+          "thai",
+          "tailand",
+          "siam",
+          "thailand consulate",
+          "thai consulate",
+          "thailand embassy",
+          "thai embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Portugal",
+        "tier": 60,
+        "aliases": [
+          "portuguese",
+          "portugese",
+          "portugul",
+          "portugal consulate",
+          "portuguese consulate",
+          "portugal embassy",
+          "portuguese embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pakistan",
+        "tier": 60,
+        "aliases": [
+          "pakistani",
+          "pakstan",
+          "pakisthan",
+          "pakistan consulate",
+          "pakistani consulate",
+          "pakistan embassy",
+          "pakistani embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Peru",
+        "tier": 60,
+        "aliases": [
+          "peruvian",
+          "perú",
+          "peru consulate",
+          "peruvian consulate",
+          "peru embassy",
+          "peruvian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Venezuela",
+        "tier": 60,
+        "aliases": [
+          "venezuelan",
+          "venezula",
+          "venezeula",
+          "venuzuela",
+          "venezuela consulate",
+          "venezuelan consulate",
+          "venezuela embassy",
+          "venezuelan embassy"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ],
+        "note": "Closed, but still on the consular corps list, so it counts."
+      },
+      {
+        "a": "South Africa",
+        "tier": 60,
+        "aliases": [
+          "south african",
+          "rsa",
+          "s africa",
+          "south africa consulate",
+          "south african consulate",
+          "south africa embassy",
+          "south african embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          9,
+          29
+        ],
+        "note": "Opened in 1977, closed in December 2021. Still on the consular corps list, so it counts."
+      },
+      {
+        "a": "Ecuador",
+        "tier": 60,
+        "aliases": [
+          "ecuadorian",
+          "equador",
+          "ecuadorean",
+          "equator",
+          "ecuador consulate",
+          "ecuadorian consulate",
+          "ecuador embassy",
+          "ecuadorian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Guatemala",
+        "tier": 60,
+        "aliases": [
+          "guatemalan",
+          "guatamala",
+          "guatemela",
+          "guatemala consulate",
+          "guatemalan consulate",
+          "guatemala embassy",
+          "guatemalan embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Chile",
+        "tier": 60,
+        "aliases": [
+          "chilean",
+          "chili",
+          "chilian",
+          "chile consulate",
+          "chilean consulate",
+          "chile embassy",
+          "chilean embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Norway",
+        "tier": 60,
+        "aliases": [
+          "norwegian",
+          "norge",
+          "norway consulate",
+          "norwegian consulate",
+          "norway embassy",
+          "norwegian embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Denmark",
+        "tier": 60,
+        "aliases": [
+          "danish",
+          "danmark",
+          "denmark consulate",
+          "danish consulate",
+          "denmark embassy",
+          "danish embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Belgium",
+        "tier": 60,
+        "aliases": [
+          "belgian",
+          "belguim",
+          "belgie",
+          "belgique",
+          "belgium consulate",
+          "belgian consulate",
+          "belgium embassy",
+          "belgian embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lithuania",
+        "tier": 60,
+        "aliases": [
+          "lithuanian",
+          "lithuana",
+          "lietuva",
+          "lituania",
+          "lithuania consulate",
+          "lithuanian consulate",
+          "lithuania embassy",
+          "lithuanian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Serbia",
+        "tier": 60,
+        "aliases": [
+          "serbian",
+          "srbija",
+          "republic of serbia",
+          "serbia consulate",
+          "serbian consulate",
+          "serbia embassy",
+          "serbian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Croatia",
+        "tier": 60,
+        "aliases": [
+          "croatian",
+          "hrvatska",
+          "croacia",
+          "croatia consulate",
+          "croatian consulate",
+          "croatia embassy",
+          "croatian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Czech Republic",
+        "tier": 60,
+        "aliases": [
+          "czechia",
+          "czech",
+          "check republic",
+          "chech republic",
+          "czech rep",
+          "czechoslovakia",
+          "czech republic consulate",
+          "czech consulate",
+          "czech republic embassy",
+          "czech embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Dominican Republic",
+        "tier": 60,
+        "aliases": [
+          "dominican",
+          "dr",
+          "the dr",
+          "republica dominicana",
+          "dominican rep",
+          "dominican republic consulate",
+          "dominican consulate",
+          "dominican republic embassy",
+          "dominican embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "El Salvador",
+        "tier": 60,
+        "aliases": [
+          "salvador",
+          "salvadoran",
+          "salvadorian",
+          "el salvidor",
+          "el salvador consulate",
+          "salvadoran consulate",
+          "el salvador embassy",
+          "salvadoran embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Haiti",
+        "tier": 60,
+        "aliases": [
+          "haitian",
+          "hati",
+          "ayiti",
+          "hayti",
+          "haiti consulate",
+          "haitian consulate",
+          "haiti embassy",
+          "haitian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Honduras",
+        "tier": 60,
+        "aliases": [
+          "honduran",
+          "hondurus",
+          "honduras consulate",
+          "honduran consulate",
+          "honduras embassy",
+          "honduran embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          10
+        ],
+        "note": "The listed address is on Harlem Avenue in Harwood Heights."
+      },
+      {
+        "a": "Jamaica",
+        "tier": 60,
+        "aliases": [
+          "jamaican",
+          "jamacia",
+          "jamaca",
+          "jamaica consulate",
+          "jamaican consulate",
+          "jamaica embassy",
+          "jamaican embassy"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ],
+        "note": "The listed address is on King Drive in Kenwood. The post is marked vacant."
+      },
+      {
+        "a": "Indonesia",
+        "tier": 85,
+        "aliases": [
+          "indonesian",
+          "indonisia",
+          "indo",
+          "indonesia consulate",
+          "indonesian consulate",
+          "indonesia embassy",
+          "indonesian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Austria",
+        "tier": 85,
+        "aliases": [
+          "austrian",
+          "osterreich",
+          "austria consulate",
+          "austrian consulate",
+          "austria embassy",
+          "austrian embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Finland",
+        "tier": 85,
+        "aliases": [
+          "finnish",
+          "suomi",
+          "finish",
+          "finland consulate",
+          "finnish consulate",
+          "finland embassy",
+          "finnish embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Romania",
+        "tier": 85,
+        "aliases": [
+          "romanian",
+          "rumania",
+          "roumania",
+          "romania consulate",
+          "romanian consulate",
+          "romania embassy",
+          "romanian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Hungary",
+        "tier": 85,
+        "aliases": [
+          "hungarian",
+          "magyarorszag",
+          "hungry",
+          "hungary consulate",
+          "hungarian consulate",
+          "hungary embassy",
+          "hungarian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Bulgaria",
+        "tier": 85,
+        "aliases": [
+          "bulgarian",
+          "bulgeria",
+          "bulgaria consulate",
+          "bulgarian consulate",
+          "bulgaria embassy",
+          "bulgarian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Bosnia and Herzegovina",
+        "tier": 85,
+        "aliases": [
+          "bosnia",
+          "bosnian",
+          "bosnia herzegovina",
+          "bih",
+          "bosnia hercegovina",
+          "herzegovina",
+          "bosnia and herzegovina consulate",
+          "bosnia consulate",
+          "bosnian consulate",
+          "bosnia and herzegovina embassy",
+          "bosnia embassy",
+          "bosnian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "New Zealand",
+        "tier": 85,
+        "aliases": [
+          "nz",
+          "kiwi",
+          "new zeland",
+          "aotearoa",
+          "new zealander",
+          "new zealand consulate",
+          "new zealand embassy"
+        ],
+        "src": [
+          0,
+          1,
+          12
+        ],
+        "note": "Its honorary consulate is on Devon Avenue in Rosemont."
+      },
+      {
+        "a": "Morocco",
+        "tier": 85,
+        "aliases": [
+          "moroccan",
+          "morroco",
+          "marocco",
+          "maroc",
+          "morocco consulate",
+          "moroccan consulate",
+          "morocco embassy",
+          "moroccan embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Singapore",
+        "tier": 85,
+        "aliases": [
+          "singaporean",
+          "singapor",
+          "singapour",
+          "singapore consulate",
+          "singaporean consulate",
+          "singapore embassy",
+          "singaporean embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Costa Rica",
+        "tier": 85,
+        "aliases": [
+          "costa rican",
+          "costarica",
+          "costa rico",
+          "costa rica consulate",
+          "costa rican consulate",
+          "costa rica embassy",
+          "costa rican embassy"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "Closed, but still on the consular corps list, so it counts."
+      },
+      {
+        "a": "Uruguay",
+        "tier": 85,
+        "aliases": [
+          "uruguayan",
+          "urugay",
+          "uraguay",
+          "uruguay consulate",
+          "uruguayan consulate",
+          "uruguay embassy",
+          "uruguayan embassy"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ],
+        "note": "Closed, but still on the consular corps list, so it counts."
+      },
+      {
+        "a": "Iceland",
+        "tier": 85,
+        "aliases": [
+          "icelandic",
+          "icland",
+          "republic of iceland",
+          "iceland consulate",
+          "icelandic consulate",
+          "iceland embassy",
+          "icelandic embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          15
+        ],
+        "note": "Its honorary consulate is in Oak Brook."
+      },
+      {
+        "a": "Bangladesh",
+        "tier": 85,
+        "aliases": [
+          "bangladeshi",
+          "bangledesh",
+          "bangla",
+          "bangladesh consulate",
+          "bangladeshi consulate",
+          "bangladesh embassy",
+          "bangladeshi embassy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ghana",
+        "tier": 85,
+        "aliases": [
+          "ghanaian",
+          "gana",
+          "ghanian",
+          "ghana consulate",
+          "ghanaian consulate",
+          "ghana embassy",
+          "ghanaian embassy"
+        ],
+        "src": [
+          0,
+          16
+        ],
+        "note": "On the consular corps list, but the honorary post is marked vacant."
+      },
+      {
+        "a": "Ethiopia",
+        "tier": 85,
+        "aliases": [
+          "ethiopian",
+          "etheopia",
+          "ethopia",
+          "ethiopia consulate",
+          "ethiopian consulate",
+          "ethiopia embassy",
+          "ethiopian embassy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Armenia",
+        "tier": 85,
+        "aliases": [
+          "armenian",
+          "armina",
+          "hayastan",
+          "armenia consulate",
+          "armenian consulate",
+          "armenia embassy",
+          "armenian embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bahamas",
+        "tier": 85,
+        "aliases": [
+          "the bahamas",
+          "bahamian",
+          "bahama",
+          "bahammas",
+          "bahamas consulate",
+          "bahamian consulate",
+          "bahamas embassy",
+          "bahamian embassy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Estonia",
+        "tier": 85,
+        "aliases": [
+          "estonian",
+          "eesti",
+          "estonia consulate",
+          "estonian consulate",
+          "estonia embassy",
+          "estonian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Latvia",
+        "tier": 85,
+        "aliases": [
+          "latvian",
+          "latvija",
+          "lativa",
+          "latvia consulate",
+          "latvian consulate",
+          "latvia embassy",
+          "latvian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Slovakia",
+        "tier": 85,
+        "aliases": [
+          "slovak",
+          "slovak republic",
+          "slovensko",
+          "slovakia consulate",
+          "slovak consulate",
+          "slovakia embassy",
+          "slovak embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Slovenia",
+        "tier": 85,
+        "aliases": [
+          "slovenian",
+          "slovene",
+          "slovenija",
+          "slovenia consulate",
+          "slovenian consulate",
+          "slovenia embassy",
+          "slovenian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          17
+        ],
+        "note": "Its honorary consulate is on Main Street in Lemont."
+      },
+      {
+        "a": "Luxembourg",
+        "tier": 85,
+        "aliases": [
+          "luxemburg",
+          "luxembourgish",
+          "lux",
+          "luxemborg",
+          "luxembourg consulate",
+          "luxembourgish consulate",
+          "luxembourg embassy",
+          "luxembourgish embassy"
+        ],
+        "src": [
+          0,
+          1,
+          18
+        ],
+        "note": "Its honorary consulate is in Elburn."
+      },
+      {
+        "a": "Jordan",
+        "tier": 85,
+        "aliases": [
+          "jordanian",
+          "hashemite kingdom of jordan",
+          "jordon",
+          "jordan consulate",
+          "jordanian consulate",
+          "jordan embassy",
+          "jordanian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          19
+        ],
+        "note": "Its honorary consulate is in Alsip."
+      },
+      {
+        "a": "Nepal",
+        "tier": 85,
+        "aliases": [
+          "nepali",
+          "nepalese",
+          "napal",
+          "nepal consulate",
+          "nepali consulate",
+          "nepal embassy",
+          "nepali embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Sri Lanka",
+        "tier": 85,
+        "aliases": [
+          "sri lankan",
+          "srilanka",
+          "shri lanka",
+          "ceylon",
+          "sri lanka consulate",
+          "sri lankan consulate",
+          "sri lanka embassy",
+          "sri lankan embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Mongolia",
+        "tier": 85,
+        "aliases": [
+          "mongolian",
+          "mongol",
+          "mongolia consulate",
+          "mongolian consulate",
+          "mongolia embassy",
+          "mongolian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          20
+        ],
+        "note": "Its consulate is on Plaza Drive in Schaumburg."
+      },
+      {
+        "a": "North Macedonia",
+        "tier": 85,
+        "aliases": [
+          "macedonia",
+          "macedonian",
+          "northern macedonia",
+          "fyrom",
+          "n macedonia",
+          "north macedonia consulate",
+          "macedonia consulate",
+          "macedonian consulate",
+          "north macedonia embassy",
+          "macedonia embassy",
+          "macedonian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Montenegro",
+        "tier": 85,
+        "aliases": [
+          "montenegrin",
+          "crna gora",
+          "montenigro",
+          "montenegro consulate",
+          "montenegrin consulate",
+          "montenegro embassy",
+          "montenegrin embassy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cyprus",
+        "tier": 85,
+        "aliases": [
+          "cypriot",
+          "cypress",
+          "republic of cyprus",
+          "cyprus consulate",
+          "cypriot consulate",
+          "cyprus embassy",
+          "cypriot embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Belize",
+        "tier": 85,
+        "aliases": [
+          "belizean",
+          "belise",
+          "beliz",
+          "belize consulate",
+          "belizean consulate",
+          "belize embassy",
+          "belizean embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          22
+        ],
+        "note": "Its honorary consulate is on Orrington Avenue in Evanston."
+      },
+      {
+        "a": "Barbados",
+        "tier": 85,
+        "aliases": [
+          "barbadian",
+          "bajan",
+          "barbadoes",
+          "barbados consulate",
+          "barbadian consulate",
+          "barbados embassy",
+          "barbadian embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Monaco",
+        "tier": 85,
+        "aliases": [
+          "monegasque",
+          "principality of monaco",
+          "monacco",
+          "monaco consulate",
+          "monegasque consulate",
+          "monaco embassy",
+          "monegasque embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Malta",
+        "tier": 85,
+        "aliases": [
+          "maltese",
+          "republic of malta",
+          "malta consulate",
+          "maltese consulate",
+          "malta embassy",
+          "maltese embassy"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The listed address is in Barrington."
+      },
+      {
+        "a": "Rwanda",
+        "tier": 85,
+        "aliases": [
+          "rwandan",
+          "ruanda",
+          "rawanda",
+          "rwanda consulate",
+          "rwandan consulate",
+          "rwanda embassy",
+          "rwandan embassy"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          23
+        ],
+        "note": "The listed address is in Geneva. Geneva, Illinois. The post is marked vacant."
+      },
+      {
+        "a": "Uganda",
+        "tier": 85,
+        "aliases": [
+          "ugandan",
+          "republic of uganda",
+          "uganda consulate",
+          "ugandan consulate",
+          "uganda embassy",
+          "ugandan embassy"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The listed address is on South Dobson Avenue in Avalon Park."
+      },
+      {
+        "a": "Tanzania",
+        "tier": 85,
+        "aliases": [
+          "tanzanian",
+          "tansania",
+          "tanzinia",
+          "tanzania consulate",
+          "tanzanian consulate",
+          "tanzania embassy",
+          "tanzanian embassy"
+        ],
+        "src": [
+          0,
+          1,
+          24
+        ],
+        "note": "The listed address is in Edwardsville, Illinois. The post is marked vacant."
+      },
+      {
+        "a": "Liberia",
+        "tier": 85,
+        "aliases": [
+          "liberian",
+          "libera",
+          "republic of liberia",
+          "liberia consulate",
+          "liberian consulate",
+          "liberia embassy",
+          "liberian embassy"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The listed address is on South Bennett Avenue in South Shore."
+      },
+      {
+        "a": "Moldova",
+        "tier": 100,
+        "aliases": [
+          "moldovan",
+          "moldavia",
+          "republic of moldova",
+          "moldova consulate",
+          "moldovan consulate",
+          "moldova embassy",
+          "moldovan embassy"
+        ],
+        "src": [
+          0,
+          21
+        ],
+        "note": "A full consulate general, in Naperville."
+      },
+      {
+        "a": "Grenada",
+        "tier": 100,
+        "aliases": [
+          "grenadian",
+          "granada",
+          "grenadan",
+          "grenada consulate",
+          "grenadian consulate",
+          "grenada embassy",
+          "grenadian embassy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Liechtenstein",
+        "tier": 100,
+        "aliases": [
+          "lichtenstein",
+          "leichtenstein",
+          "lichenstein",
+          "principality of liechtenstein",
+          "liechtenstein consulate",
+          "liechtenstein embassy"
+        ],
+        "src": [
+          0,
+          1,
+          25
+        ],
+        "note": "The honorary consulate is on North Howe Street."
+      },
+      {
+        "a": "Kyrgyzstan",
+        "tier": 100,
+        "aliases": [
+          "kyrgyz",
+          "kyrgyz republic",
+          "kirgizstan",
+          "kyrgistan",
+          "krygyzstan",
+          "kyrgystan",
+          "kyrgyzstan consulate",
+          "kyrgyz consulate",
+          "kyrgyzstan embassy",
+          "kyrgyz embassy"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "San Marino",
+        "tier": 100,
+        "aliases": [
+          "sanmarino",
+          "republic of san marino",
+          "sammarinese",
+          "san merino",
+          "san marino consulate",
+          "sammarinese consulate",
+          "san marino embassy",
+          "sammarinese embassy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cabo Verde",
+        "tier": 100,
+        "aliases": [
+          "cape verde",
+          "cape verdean",
+          "cabo verdean",
+          "cap verde",
+          "cabo verde consulate",
+          "cape verde consulate",
+          "cape verdean consulate",
+          "cabo verde embassy",
+          "cape verde embassy",
+          "cape verdean embassy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Comoros",
+        "tier": 100,
+        "aliases": [
+          "the comoros",
+          "comoro islands",
+          "comorian",
+          "comoros islands",
+          "comorros",
+          "comoros consulate",
+          "comorian consulate",
+          "comoros embassy",
+          "comorian embassy"
+        ],
+        "src": [
+          0,
+          26
+        ],
+        "note": "Its honorary consulate is on South Michigan Avenue."
+      },
+      {
+        "a": "Republic of the Congo",
+        "tier": 100,
+        "aliases": [
+          "congo",
+          "congo brazzaville",
+          "republic of congo",
+          "congolese",
+          "the congo",
+          "republic of the congo consulate",
+          "congo consulate",
+          "congolese consulate",
+          "republic of the congo embassy",
+          "congo embassy",
+          "congolese embassy"
+        ],
+        "src": [
+          0,
+          27
+        ],
+        "note": "This is the Brazzaville one. Its honorary consulate is in Bolingbrook."
+      },
+      {
+        "a": "Sierra Leone",
+        "tier": 100,
+        "aliases": [
+          "sierra leonean",
+          "siera leone",
+          "sierra leon",
+          "sierraleone",
+          "sierra leone consulate",
+          "sierra leonean consulate",
+          "sierra leone embassy",
+          "sierra leonean embassy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mauritius",
+        "tier": 100,
+        "aliases": [
+          "mauritian",
+          "maritius",
+          "mauritious",
+          "mauritius consulate",
+          "mauritian consulate",
+          "mauritius embassy",
+          "mauritian embassy"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The listed address is on Corporate Boulevard in Aurora."
+      },
+      {
+        "a": "São Tomé and Príncipe",
+        "tier": 100,
+        "aliases": [
+          "sao tome",
+          "principe",
+          "sao tome principe",
+          "santo tome",
+          "sao tome e principe",
+          "sao tome and principe consulate",
+          "sao tome consulate",
+          "sao tome and principe embassy",
+          "sao tome embassy"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "The listed address is in Libertyville."
+      }
+    ]
+  },
+  {
+    "id": "wildcard-kraft-heinz-brands",
+    "category": "wildcard",
+    "prompt": "Name a Kraft Heinz brand.",
+    "hint": "Owned or licensed since the 2015 merger. Any country.",
+    "rule": "Accept any brand Kraft Heinz has owned, sold under license, made through a joint venture or listed in its catalog, in any country, at any point since Kraft and Heinz merged on July 2, 2015. Brands on Heinz's last brand list before the merger count, and so do brands sold later (Planters, Cracker Barrel cheese, Plasmon). Tang counts through the Canadian catalog. Product lines count for their parent brand (tater tots for Ore-Ida, 57 for Heinz). Reject brands that left Kraft or Heinz before the merger or went to Mondelez in 2012 (Oreo, Ritz, Triscuit, Cadbury, StarKist, DiGiorno).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.kraftheinzcompany.com/brands.html",
+        "title": "Beloved Global Brands, The Kraft Heinz Company"
+      },
+      {
+        "url": "https://www.kraftheinz.com/brands",
+        "title": "Brands, Kraft Heinz United States"
+      },
+      {
+        "url": "https://www.kraftheinz.com/sitemap-products.xml",
+        "title": "Product catalog index by brand and country, Kraft Heinz"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kraft_Heinz",
+        "title": "Kraft Heinz, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Heinz",
+        "title": "Heinz, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kraft_Foods",
+        "title": "Kraft Foods, Wikipedia"
+      },
+      {
+        "url": "https://www.kraftheinz.com/en-NZ/brands",
+        "title": "Brands, Kraft Heinz New Zealand"
+      },
+      {
+        "url": "https://www.fooddive.com/news/kraft-heinz-sells-natural-cheese-business-to-lactalis-for-32b/585247/",
+        "title": "Kraft Heinz sells natural cheese business to Lactalis, Food Dive"
+      },
+      {
+        "url": "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-announces-closing-of-acquisition-of-planters-snacking-business/",
+        "title": "Hormel Foods closes acquisition of Planters"
+      },
+      {
+        "url": "https://dailycoffeenews.com/2026/11/04/kraft-heinz-selling-north-american-coffee-business-for-650-million/",
+        "title": "Kraft Heinz Selling North American Coffee Business, Daily Coffee News"
+      },
+      {
+        "url": "https://www.foodmanufacture.co.uk/Article/2025/07/10/kraft-heinz-to-sell-food-brands-and-production-site-to-princes-owner",
+        "title": "Kraft Heinz to sell Italian food brands, Food Manufacture"
+      },
+      {
+        "url": "https://esmmagazine.com/a-brands/kraft-heinz-completes-sale-of-indian-brands-to-zydus-wellness-70427",
+        "title": "Kraft Heinz completes sale of Indian brands, ESM"
+      },
+      {
+        "url": "https://www.cbsnews.com/colorado/news/oprah-branded-food/",
+        "title": "Oprah-Branded Mashed Potatoes, Soups, CBS News"
+      },
+      {
+        "url": "https://www.fooddive.com/news/ihop-coffee-kraft-heinz-launch/642890/",
+        "title": "Kraft Heinz to launch IHOP coffee, Food Dive"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wattie%27s",
+        "title": "Wattie's, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Oscar_Mayer",
+        "title": "Oscar Mayer, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kool-Aid",
+        "title": "Kool-Aid, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Miracle_Whip",
+        "title": "Miracle Whip, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mrs._Grass",
+        "title": "Mrs. Grass, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bagel_Bites",
+        "title": "Bagel Bites, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Capri_Sun",
+        "title": "Capri-Sun, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Calumet_Baking_Powder_Company",
+        "title": "Calumet Baking Powder Company, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Maxwell_House",
+        "title": "Maxwell House, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lunchables",
+        "title": "Lunchables, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Velveeta",
+        "title": "Velveeta, Wikipedia"
+      },
+      {
+        "url": "https://www.thetakeout.com/2144330/brands-kraft-heinz-owns/",
+        "title": "14 Popular Brands Kraft Heinz Owns, The Takeout"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Planters",
+        "title": "Planters, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Template:The_Kraft_Heinz_Company",
+        "title": "Kraft Heinz brand index, Wikipedia"
+      },
+      {
+        "url": "https://www.kraftheinz.com/en-AU/brands",
+        "title": "Brands, Kraft Heinz Australia"
+      },
+      {
+        "url": "https://www.kraftheinz.com/en-CA/brands",
+        "title": "Brands, Kraft Heinz Canada"
+      },
+      {
+        "url": "https://marketrealist.com/2015/04/kraft-heinz-merger-overview-heinz",
+        "title": "Heinz brand list before the merger, Market Realist"
+      },
+      {
+        "url": "https://www.dairyfoods.com/articles/93255-kraft-heinz-canada-to-sell-its-natural-cheese-business-to-parmalat",
+        "title": "Kraft Heinz Canada to sell natural cheese business, Dairy Foods"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Smart_Ones",
+        "title": "Smart Ones, Wikipedia"
+      },
+      {
+        "url": "https://www.efanews.eu/item/30532-kraft-heinz-sells-russian-baby-food-business.html",
+        "title": "Kraft Heinz sells Russian baby food business, efanews"
+      },
+      {
+        "url": "https://www.chinadaily.com.cn/a/202410/15/WS670dd763a310f1265a1c7ad7.html",
+        "title": "Kraft Heinz in China, China Daily"
+      },
+      {
+        "url": "https://esmmagazine.com/a-brands/kraft-heinz-completes-purchase-assan-foods-148720",
+        "title": "Kraft Heinz completes purchase of Assan Foods, ESM"
+      },
+      {
+        "url": "https://mercadoeconsumo.com.br/30/09/2021/noticias/kraft-heinz-compra-a-br-spices/",
+        "title": "Kraft Heinz buys majority of BR Spices, Mercado&Consumo"
+      },
+      {
+        "url": "https://www.fooddive.com/news/kraft-heinz-enters-joint-venture-with-notco/619224/",
+        "title": "Kraft Heinz enters joint venture with NotCo, Food Dive"
+      },
+      {
+        "url": "https://kraftheinzawayfromhome.com/escalon",
+        "title": "Escalon family of brands, Kraft Heinz Away From Home"
+      },
+      {
+        "url": "https://www.kraftheinzcompany.com/patents.html",
+        "title": "Patents by brand, Kraft Heinz"
+      },
+      {
+        "url": "https://www.fooddive.com/news/kraft-heinz-tgi-fridays-licensing-deal/715203/",
+        "title": "Kraft Heinz and TGI Fridays licensing deal, Food Dive"
+      },
+      {
+        "url": "https://www.kraftheinz.com/hersheys/products/00043000067307-chocolate-ready-to-eat-pudding-cups-snack-with-milk-real-cocoa",
+        "title": "Hershey's pudding cups, Kraft Heinz"
+      },
+      {
+        "url": "https://www.kraftheinz.com/knox/recipes",
+        "title": "Knox recipes, Kraft Heinz"
+      },
+      {
+        "url": "https://www.kraftheinz.com/ihop",
+        "title": "IHOP at home, Kraft Heinz"
+      },
+      {
+        "url": "https://www.kraftheinz.com/pt-BR/hemmer",
+        "title": "Hemmer, Kraft Heinz Brazil"
+      },
+      {
+        "url": "https://www.odt.co.nz/business/kraft-heinz-buys-cerebos-greggs-factory",
+        "title": "Kraft Heinz buys Cerebos Greggs factory, Otago Daily Times"
+      },
+      {
+        "url": "https://www.trendhunter.com/trends/twisted-ranch-dressing",
+        "title": "Twisted Ranch dressings, Trend Hunter"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Kraft",
+        "tier": 10,
+        "aliases": [
+          "kraft foods",
+          "kraft cheese",
+          "kraft sauces",
+          "kraft barbecue sauce",
+          "kraft bbq sauce",
+          "kraft salad dressing",
+          "kraft dressing",
+          "kraft ranch",
+          "kraft mayo",
+          "kraft mayonnaise",
+          "kraft peanut butter",
+          "kraft caramels",
+          "kraft parmesan",
+          "kraft parm",
+          "krafts",
+          "craft",
+          "kraft shredded cheese",
+          "kraft peanut",
+          "parmesan",
+          "parmesan cheese",
+          "kraft grated parmesan",
+          "kraft catalina",
+          "kraft natural cheese",
+          "kraft heinz",
+          "kraft thousand island",
+          "kraft zesty italian",
+          "zesty italian",
+          "kraft italian",
+          "kraft italian dressing",
+          "kraft cheddar",
+          "kraft cheese sticks",
+          "kraft string cheese",
+          "kraft mozzarella",
+          "kraft sandwich spread",
+          "kraft tartar sauce",
+          "kraft caesar",
+          "kraft noodles",
+          "caramels",
+          "shredded cheese"
+        ],
+        "src": [
+          3,
+          1
+        ],
+        "note": "Co-headquartered with Heinz in Chicago and Pittsburgh. The two merged on July 2, 2015."
+      },
+      {
+        "a": "Heinz",
+        "tier": 10,
+        "aliases": [
+          "heinz ketchup",
+          "ketchup",
+          "heinz tomato ketchup",
+          "heinz beans",
+          "heinz baked beans",
+          "heinz mustard",
+          "heinz 57",
+          "heinz gravy",
+          "heinz vinegar",
+          "heinz mayo",
+          "heinz salad cream",
+          "heinz relish",
+          "mayochup",
+          "hines",
+          "heintz",
+          "heinz seed",
+          "catsup",
+          "heinz ranch",
+          "simply heinz",
+          "heinz soup",
+          "57",
+          "57 sauce",
+          "heinz 57 sauce",
+          "salad cream",
+          "beanz",
+          "heinz beanz",
+          "baked beans",
+          "heinz baby food",
+          "heinz pickles",
+          "heinz chili sauce",
+          "chili sauce",
+          "heinz tomato soup",
+          "heinzseed",
+          "squeezme",
+          "heinz bbq sauce",
+          "heinz barbecue sauce",
+          "heinz yellow mustard",
+          "heinz tartar sauce",
+          "heinz 57 ketchup",
+          "heinz hot sauce",
+          "tomato soup",
+          "heinz honey mustard"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Oscar Mayer",
+        "tier": 10,
+        "aliases": [
+          "oscar meyer",
+          "oscar mayer hot dogs",
+          "oscar mayer wieners",
+          "oscar mayer bologna",
+          "oscar mayer bacon",
+          "wienermobile",
+          "weinermobile",
+          "oscar meyers",
+          "hot dog",
+          "bologna",
+          "oscar mayers",
+          "hot dogs",
+          "oscar",
+          "wiener",
+          "weiner",
+          "wieners",
+          "deli fresh",
+          "oscar mayer deli fresh",
+          "lunch meat",
+          "louis rich",
+          "louis rich turkey",
+          "turkey bacon",
+          "oscar mayer turkey bacon",
+          "oscar mayer turkey",
+          "oscar meyer weiners",
+          "oscar mayer weiners",
+          "oscar mayer ham",
+          "deli meat",
+          "cold cuts",
+          "oscar mayer deli meat",
+          "oscar meyer bologna",
+          "oscar meyer hot dogs"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "In 2015 the company said it would move its headquarters from Madison back to Chicago."
+      },
+      {
+        "a": "Kraft Mac & Cheese",
+        "tier": 10,
+        "aliases": [
+          "mac and cheese",
+          "mac",
+          "kraft mac",
+          "kraft macaroni and cheese",
+          "kraft macaroni",
+          "kraft dinner",
+          "kd",
+          "easy mac",
+          "kraft easy mac",
+          "macaroni and cheese",
+          "mac n cheese",
+          "kraft mac n cheese",
+          "powermac",
+          "kraft deluxe",
+          "blue box",
+          "kraft shells",
+          "deluxe mac",
+          "macaroni",
+          "mac and cheese cups"
+        ],
+        "src": [
+          0,
+          1,
+          29
+        ]
+      },
+      {
+        "a": "Philadelphia",
+        "tier": 30,
+        "aliases": [
+          "philadelphia cream cheese",
+          "philly",
+          "kraft cream cheese",
+          "philly cheese",
+          "philly cream cheese",
+          "cream cheese",
+          "philidelphia",
+          "philadelphia cheese",
+          "phili",
+          "philadelphia cheesecake",
+          "philadelphia bagel chips"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Capri Sun",
+        "tier": 30,
+        "aliases": [
+          "caprisun",
+          "capri sun pouches",
+          "capri sonne",
+          "capri suns",
+          "capri son",
+          "juice pouches",
+          "capri",
+          "roarin waters",
+          "juice boxes"
+        ],
+        "src": [
+          0,
+          1,
+          20
+        ],
+        "note": "Invented in West Germany in 1969 as Capri-Sonne. Kraft holds the American license."
+      },
+      {
+        "a": "Jell-O",
+        "tier": 30,
+        "aliases": [
+          "jello",
+          "jell o",
+          "jello pudding",
+          "jellow",
+          "jell o pudding",
+          "jello shots",
+          "jello cups",
+          "jello gelatin",
+          "jello jigglers",
+          "jello pudding cups",
+          "jello mix"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kool-Aid",
+        "tier": 30,
+        "aliases": [
+          "koolaid",
+          "kool aid",
+          "cool aid",
+          "kool aid man",
+          "koolaid man",
+          "kool aid jammers",
+          "kool ade",
+          "jammers",
+          "bursts",
+          "kool aid bursts"
+        ],
+        "src": [
+          0,
+          1,
+          16
+        ],
+        "note": "Invented in Hastings, Nebraska, from a liquid called Fruit Smack."
+      },
+      {
+        "a": "Lunchables",
+        "tier": 30,
+        "aliases": [
+          "lunchable",
+          "lunchibles",
+          "launchables",
+          "lunchables pizza",
+          "oscar mayer lunchables",
+          "lunchable pizza",
+          "dunkables",
+          "lunchables dunkables"
+        ],
+        "src": [
+          0,
+          1,
+          23
+        ],
+        "note": "Test marketed in Eau Claire, Wisconsin and Grand Junction, Colorado in 1987."
+      },
+      {
+        "a": "Velveeta",
+        "tier": 30,
+        "aliases": [
+          "velveta",
+          "velveeta cheese",
+          "velveeta shells",
+          "velveeta shells and cheese",
+          "velvetta",
+          "velveeta mac",
+          "velveeta queso",
+          "velveeta cheese dip"
+        ],
+        "src": [
+          0,
+          1,
+          24
+        ],
+        "note": "Developed in Monroe, New York in 1918. Kraft bought it in 1927."
+      },
+      {
+        "a": "Kraft Singles",
+        "tier": 30,
+        "aliases": [
+          "singles",
+          "american cheese",
+          "kraft slices",
+          "kraft american cheese",
+          "cheese slices",
+          "kraft single",
+          "kraft deli deluxe",
+          "sliced cheese",
+          "kraft cheese singles",
+          "kraft singles cheese"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Planters",
+        "tier": 30,
+        "aliases": [
+          "planters peanuts",
+          "mr peanut",
+          "planters nuts",
+          "planter",
+          "planters cheez balls",
+          "cheez balls",
+          "planters peanut",
+          "planters cheese balls",
+          "peanuts",
+          "nutrition nuts",
+          "planters nutrition",
+          "planters mixed nuts",
+          "planters cashews"
+        ],
+        "src": [
+          3,
+          8,
+          26
+        ],
+        "note": "Sold to Hormel in 2021, Cheez Balls and all."
+      },
+      {
+        "a": "Maxwell House",
+        "tier": 60,
+        "aliases": [
+          "maxwell",
+          "maxwell house coffee",
+          "maxwel house",
+          "maxwell coffee",
+          "maxwell apartment",
+          "maxwell home",
+          "maxwell house instant",
+          "maxwell house instant coffee"
+        ],
+        "src": [
+          0,
+          1,
+          22
+        ],
+        "note": "Briefly rebranded as Maxwell Apartment in 2025, with a 12 month lease of coffee."
+      },
+      {
+        "a": "Miracle Whip",
+        "tier": 60,
+        "aliases": [
+          "miracle wip",
+          "miracel whip",
+          "kraft miracle whip",
+          "miraclewhip",
+          "mircale whip"
+        ],
+        "src": [
+          0,
+          1,
+          17
+        ],
+        "note": "Launched at the 1933 World's Fair in Chicago as a cheaper mayonnaise."
+      },
+      {
+        "a": "Cool Whip",
+        "tier": 30,
+        "aliases": [
+          "coolwhip",
+          "kool whip",
+          "whipped cream",
+          "cool wip",
+          "whipped topping"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ore-Ida",
+        "tier": 30,
+        "aliases": [
+          "oreida",
+          "ore ida",
+          "tater tots",
+          "tater tot",
+          "tots",
+          "ore ida fries",
+          "orida",
+          "ore idaho",
+          "french fries",
+          "frozen fries",
+          "hash browns",
+          "golden crinkles"
+        ],
+        "src": [
+          0,
+          1,
+          25
+        ],
+        "note": "The name is Oregon plus Idaho. The tater tot was made from french fry scraps."
+      },
+      {
+        "a": "Grey Poupon",
+        "tier": 60,
+        "aliases": [
+          "gray poupon",
+          "grey pupon",
+          "grey poupon mustard",
+          "gray pupon",
+          "poupon",
+          "grey poupon dijon"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Bagel Bites",
+        "tier": 60,
+        "aliases": [
+          "bagelbites",
+          "bagel bite",
+          "pizza bagels",
+          "pizza bagel",
+          "bagel bights"
+        ],
+        "src": [
+          0,
+          1,
+          19
+        ],
+        "note": "Invented by two men from Fort Myers, Florida."
+      },
+      {
+        "a": "A.1. Sauce",
+        "tier": 60,
+        "aliases": [
+          "a1",
+          "a 1",
+          "a1 sauce",
+          "a1 steak sauce",
+          "a 1 steak sauce",
+          "steak sauce",
+          "a one",
+          "a1 original sauce",
+          "a one sauce"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Crystal Light",
+        "tier": 60,
+        "aliases": [
+          "crystal lite",
+          "crystal light lemonade",
+          "cristal light",
+          "crystallight",
+          "crystal lights",
+          "crystal light packets"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "MiO",
+        "tier": 60,
+        "aliases": [
+          "mio water",
+          "mio water enhancer",
+          "mio energy",
+          "water enhancer",
+          "mio drops",
+          "mio drink"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Classico",
+        "tier": 60,
+        "aliases": [
+          "classico pasta sauce",
+          "classico sauce",
+          "classico alfredo",
+          "clasico",
+          "classico pesto",
+          "classico marinara"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Stove Top",
+        "tier": 60,
+        "aliases": [
+          "stovetop",
+          "stove top stuffing",
+          "stovetop stuffing",
+          "stuffing",
+          "kraft stove top",
+          "stuffing mix"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Shake 'N Bake",
+        "tier": 60,
+        "aliases": [
+          "shake and bake",
+          "shake n bake",
+          "shaken bake",
+          "shake bake",
+          "kraft shake n bake",
+          "shake and bakes"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jet-Puffed",
+        "tier": 60,
+        "aliases": [
+          "jet puffed",
+          "jet puff",
+          "jetpuffed",
+          "jet puffed marshmallows",
+          "jet puff marshmallows",
+          "marshmallows",
+          "kraft marshmallows",
+          "marshmallow creme"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Claussen",
+        "tier": 60,
+        "aliases": [
+          "claussen pickles",
+          "clausen",
+          "clausen pickles",
+          "klaussen",
+          "pickles",
+          "pickle",
+          "claussen pickle",
+          "claussens"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Country Time",
+        "tier": 60,
+        "aliases": [
+          "country time lemonade",
+          "lemonade",
+          "country time lemonade mix",
+          "countrytime",
+          "country lemonade"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Baker's Chocolate",
+        "tier": 60,
+        "aliases": [
+          "bakers",
+          "bakers chocolate",
+          "baker",
+          "baking chocolate",
+          "bakers baking chocolate",
+          "bakers coconut"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Primal Kitchen",
+        "tier": 60,
+        "aliases": [
+          "primal",
+          "primal kitchen mayo",
+          "primal kitchen dressing",
+          "primal kitchen avocado mayo",
+          "primal kitchen ketchup",
+          "primal kitchens"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Bought in January 2019 for $201 million."
+      },
+      {
+        "a": "Taco Bell At Home",
+        "tier": 60,
+        "aliases": [
+          "taco bell",
+          "taco bell sauce",
+          "taco bell hot sauce",
+          "taco bell taco kit",
+          "taco bell shells",
+          "taco bell grocery",
+          "taco bell queso"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "TGI Fridays",
+        "tier": 60,
+        "aliases": [
+          "tgif",
+          "tgi friday",
+          "tgi fridays frozen",
+          "tgi fridays mozzarella sticks",
+          "fridays",
+          "t g i fridays",
+          "tgi fridays frozen snacks",
+          "tgif frozen"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Cheez Whiz",
+        "tier": 60,
+        "aliases": [
+          "cheese whiz",
+          "cheez wiz",
+          "cheese wiz",
+          "chez whiz",
+          "kraft cheez whiz",
+          "cheezwhiz",
+          "wiz",
+          "whiz"
+        ],
+        "src": [
+          3,
+          2
+        ]
+      },
+      {
+        "a": "Cracker Barrel cheese",
+        "tier": 60,
+        "aliases": [
+          "cracker barrel",
+          "cracker barrel cheddar",
+          "cracker barrel mac and cheese",
+          "crackerbarrel",
+          "cracker barrel mac"
+        ],
+        "src": [
+          7,
+          2
+        ],
+        "note": "The cheese went to Lactalis. The boxed mac is still in the Kraft Heinz catalog."
+      },
+      {
+        "a": "Gevalia",
+        "tier": 60,
+        "aliases": [
+          "gevalia coffee",
+          "gavalia",
+          "gevallia",
+          "givalia",
+          "gevalia kaffe"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "One of seven coffee brands Kraft Heinz agreed to sell in November 2026."
+      },
+      {
+        "a": "Lea & Perrins",
+        "tier": 60,
+        "aliases": [
+          "lea and perrins",
+          "worcestershire sauce",
+          "worcestershire",
+          "lea perrins",
+          "lee and perrins",
+          "worcester sauce",
+          "lea and perrin",
+          "lea and perrins worcestershire",
+          "lea"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Boca Burger",
+        "tier": 60,
+        "aliases": [
+          "boca",
+          "boca burgers",
+          "boca veggie burger",
+          "bocca burger",
+          "veggie burger",
+          "boca foods"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Corn Nuts",
+        "tier": 60,
+        "aliases": [
+          "cornnuts",
+          "corn nut",
+          "cornuts",
+          "corn nuts ranch",
+          "corn nuts barbecue"
+        ],
+        "src": [
+          8,
+          3
+        ],
+        "note": "Went to Hormel in June 2021 in the Planters deal."
+      },
+      {
+        "a": "Tang",
+        "tier": 60,
+        "aliases": [
+          "tang drink",
+          "tang orange drink",
+          "tang powder",
+          "orange tang"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Listed in the Kraft Heinz catalog for Canada."
+      },
+      {
+        "a": "Smart Ones",
+        "tier": 85,
+        "aliases": [
+          "smart one",
+          "smartones",
+          "smart ones frozen meals",
+          "weight watchers smart ones",
+          "ww smart ones"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Weight Watchers",
+        "tier": 85,
+        "aliases": [
+          "ww",
+          "weight watchers from heinz",
+          "weight watcher",
+          "weight watchers meals",
+          "weightwatchers"
+        ],
+        "src": [
+          4,
+          27
+        ]
+      },
+      {
+        "a": "Bull's-Eye",
+        "tier": 85,
+        "aliases": [
+          "bullseye",
+          "bulls eye",
+          "bulls eye bbq sauce",
+          "bullseye bbq sauce",
+          "bulls eye barbecue sauce",
+          "bullseye barbecue",
+          "bulls eye bbq"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "HP Sauce",
+        "tier": 85,
+        "aliases": [
+          "hp",
+          "hp brown sauce",
+          "h p sauce",
+          "hp foods",
+          "houses of parliament sauce"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Sure-Jell",
+        "tier": 85,
+        "aliases": [
+          "surejell",
+          "sure jell",
+          "sure gel",
+          "sure jel",
+          "suregel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Devour",
+        "tier": 85,
+        "aliases": [
+          "devour frozen meals",
+          "devour foods",
+          "devour mac and cheese",
+          "devour frozen",
+          "devoured"
+        ],
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Delimex",
+        "tier": 85,
+        "aliases": [
+          "delimex taquitos",
+          "delimex tamales",
+          "deli mex",
+          "delimex frozen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Just Crack an Egg",
+        "tier": 85,
+        "aliases": [
+          "just crack an egg bowl",
+          "crack an egg",
+          "just crack a egg",
+          "just crack egg",
+          "just add an egg"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sanka",
+        "tier": 85,
+        "aliases": [
+          "sanka coffee",
+          "sanka decaf",
+          "sanca",
+          "senka"
+        ],
+        "src": [
+          9,
+          27
+        ]
+      },
+      {
+        "a": "Yuban",
+        "tier": 85,
+        "aliases": [
+          "yuban coffee",
+          "yubon",
+          "uban",
+          "you ban"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Tassimo",
+        "tier": 85,
+        "aliases": [
+          "tassimo pods",
+          "tassimo coffee",
+          "tasimo",
+          "tassimo t discs",
+          "tassimmo"
+        ],
+        "src": [
+          9,
+          2
+        ]
+      },
+      {
+        "a": "Nabob",
+        "tier": 85,
+        "aliases": [
+          "nabob coffee",
+          "nabob coffee company",
+          "nabobs",
+          "naybob"
+        ],
+        "src": [
+          9,
+          2
+        ]
+      },
+      {
+        "a": "McCafé",
+        "tier": 85,
+        "aliases": [
+          "mccafe coffee",
+          "mc cafe",
+          "mcdonalds coffee",
+          "mccaffe",
+          "mcdonalds mccafe"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Kraft agreed in 2014 to sell the McDonald's coffee in grocery stores."
+      },
+      {
+        "a": "IHOP coffee",
+        "tier": 85,
+        "aliases": [
+          "ihop",
+          "ihop at home",
+          "ihop coffee pods",
+          "international house of pancakes",
+          "ihop syrup"
+        ],
+        "src": [
+          13,
+          43
+        ]
+      },
+      {
+        "a": "O, That's Good!",
+        "tier": 85,
+        "aliases": [
+          "oh thats good",
+          "o thats good",
+          "oprah soup",
+          "oprahs brand",
+          "oprah food",
+          "oprah winfrey soup"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Oprah's supermarket line of soups and mashed potatoes, from a joint venture."
+      },
+      {
+        "a": "Breakstone's",
+        "tier": 85,
+        "aliases": [
+          "breakstone",
+          "breakstones cottage cheese",
+          "breakstones sour cream",
+          "brakestones",
+          "breakstones butter",
+          "temp tee",
+          "temptee",
+          "breakstones temp tee"
+        ],
+        "src": [
+          3,
+          7
+        ]
+      },
+      {
+        "a": "Knudsen",
+        "tier": 85,
+        "aliases": [
+          "knudsen cottage cheese",
+          "knudsen sour cream",
+          "knudson",
+          "knudsens",
+          "nudsen"
+        ],
+        "src": [
+          3,
+          7
+        ]
+      },
+      {
+        "a": "Polly-O",
+        "tier": 85,
+        "aliases": [
+          "pollyo",
+          "polly o",
+          "polly o string cheese",
+          "polly o mozzarella",
+          "poly o"
+        ],
+        "src": [
+          3,
+          7
+        ],
+        "note": "Lactalis had to give it up over monopoly concerns about ricotta."
+      },
+      {
+        "a": "Athenos",
+        "tier": 85,
+        "aliases": [
+          "athenos feta",
+          "athenos hummus",
+          "athenos cheese",
+          "athena feta"
+        ],
+        "src": [
+          3,
+          7
+        ]
+      },
+      {
+        "a": "Wyler's",
+        "tier": 85,
+        "aliases": [
+          "wylers",
+          "wyler",
+          "wylers bouillon",
+          "wilers",
+          "wylers bouillon cubes"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Mrs. Grass",
+        "tier": 85,
+        "aliases": [
+          "mrs grass",
+          "mrs grass soup",
+          "mrs grass noodle soup",
+          "misses grass",
+          "ms grass"
+        ],
+        "src": [
+          2,
+          18
+        ],
+        "note": "Began as a family soup business in Chicago in 1915."
+      },
+      {
+        "a": "Good Seasons",
+        "tier": 85,
+        "aliases": [
+          "good seasons italian dressing",
+          "good season",
+          "good seasons dressing mix",
+          "good seasonings"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Seven Seas",
+        "tier": 85,
+        "aliases": [
+          "seven seas dressing",
+          "7 seas",
+          "seven seas salad dressing",
+          "7 seas dressing",
+          "seven sea"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Knox",
+        "tier": 85,
+        "aliases": [
+          "knox gelatin",
+          "knox gelatine",
+          "knox unflavored gelatin",
+          "nox gelatin"
+        ],
+        "src": [
+          42,
+          27
+        ]
+      },
+      {
+        "a": "Calumet",
+        "tier": 85,
+        "aliases": [
+          "calumet baking powder",
+          "calumet powder",
+          "calumett"
+        ],
+        "src": [
+          21,
+          27
+        ],
+        "note": "Its owner spent the money on a Kentucky horse farm, also named Calumet."
+      },
+      {
+        "a": "Dream Whip",
+        "tier": 85,
+        "aliases": [
+          "dreamwhip",
+          "dream wip",
+          "dream whip topping",
+          "dream whipped topping"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Minute Tapioca",
+        "tier": 85,
+        "aliases": [
+          "minute",
+          "minit",
+          "kraft tapioca",
+          "minit tapioca",
+          "kraft minute tapioca"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Nancy's",
+        "tier": 85,
+        "aliases": [
+          "nancys",
+          "nancys quiche",
+          "nancys petite quiche",
+          "nancy"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Mr. Yoshida's",
+        "tier": 85,
+        "aliases": [
+          "mr yoshidas",
+          "yoshidas",
+          "yoshida",
+          "yoshida sauce",
+          "mr yoshida",
+          "yoshidas teriyaki"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Benihana",
+        "tier": 85,
+        "aliases": [
+          "benihana frozen",
+          "benihanna",
+          "benihana sauce",
+          "benihana at home",
+          "beni hana"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Jack Daniel's sauces",
+        "tier": 85,
+        "aliases": [
+          "jack daniels",
+          "jack daniels bbq sauce",
+          "jack daniels sauce",
+          "jack daniel",
+          "jack daniels barbecue sauce"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "P3",
+        "tier": 85,
+        "aliases": [
+          "p3 protein packs",
+          "p3 snacks",
+          "portable protein pack",
+          "oscar mayer p3",
+          "p 3"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Crave",
+        "tier": 85,
+        "aliases": [
+          "crave frozen meals",
+          "crave frozen",
+          "crave meals",
+          "crave canada"
+        ],
+        "src": [
+          29,
+          2
+        ]
+      },
+      {
+        "a": "ABC",
+        "tier": 85,
+        "aliases": [
+          "abc sauce",
+          "abc sambal",
+          "abc soy sauce",
+          "heinz abc",
+          "abc kecap manis",
+          "abc indonesia"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Wattie's",
+        "tier": 85,
+        "aliases": [
+          "watties",
+          "wattie",
+          "watties nz",
+          "watties tomato sauce",
+          "watties ketchup",
+          "watties new zealand"
+        ],
+        "src": [
+          0,
+          14
+        ],
+        "note": "New Zealand's answer to Heinz, until Heinz paid $565 million for it in 1992."
+      },
+      {
+        "a": "Ethical Bean",
+        "tier": 100,
+        "aliases": [
+          "ethical bean coffee",
+          "ethical beans",
+          "ethical coffee",
+          "ethical bean company"
+        ],
+        "src": [
+          9,
+          2
+        ],
+        "note": "A Vancouver roaster founded in 2003. Its assets were bought in 2018."
+      },
+      {
+        "a": "Hoffman's",
+        "tier": 100,
+        "aliases": [
+          "hoffmans",
+          "hoffman",
+          "hoffmans cheese",
+          "hofmans",
+          "hoffmans super sharp"
+        ],
+        "src": [
+          3,
+          7
+        ]
+      },
+      {
+        "a": "Certo",
+        "tier": 100,
+        "aliases": [
+          "certo pectin",
+          "certo liquid pectin",
+          "serto",
+          "certo fruit pectin"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Hershey's pudding",
+        "tier": 60,
+        "aliases": [
+          "hersheys",
+          "hershey",
+          "hershey pudding",
+          "hersheys pudding cups",
+          "hershey pudding cups",
+          "hersheys smores pudding"
+        ],
+        "src": [
+          41,
+          2
+        ],
+        "note": "Pudding cups only. They are listed in the Kraft Heinz catalog."
+      },
+      {
+        "a": "Momofuku sauces",
+        "tier": 100,
+        "aliases": [
+          "momofuku",
+          "momofuku sauce",
+          "momofuku ssam sauce",
+          "ssam sauce",
+          "david chang sauce"
+        ],
+        "src": [
+          27
+        ]
+      },
+      {
+        "a": "Homebake 425",
+        "tier": 100,
+        "aliases": [
+          "homebake",
+          "home bake",
+          "homebake 425 30",
+          "home bake 425",
+          "homebake frozen"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Poppers",
+        "tier": 100,
+        "aliases": [
+          "heinz poppers",
+          "popper"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Renée's",
+        "tier": 100,
+        "aliases": [
+          "renees",
+          "renees dressing",
+          "renee",
+          "renees gourmet",
+          "rene",
+          "renees caesar"
+        ],
+        "src": [
+          29,
+          2
+        ]
+      },
+      {
+        "a": "Diana Sauce",
+        "tier": 100,
+        "aliases": [
+          "diana",
+          "diana bbq sauce",
+          "dianas",
+          "diana barbecue sauce",
+          "dianna sauce"
+        ],
+        "src": [
+          4,
+          2
+        ]
+      },
+      {
+        "a": "Catelli",
+        "tier": 100,
+        "aliases": [
+          "catelli pasta sauce",
+          "catelli sauce",
+          "cateli",
+          "catelli canada"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Gattuso",
+        "tier": 100,
+        "aliases": [
+          "gattuso pizza sauce",
+          "gatuso",
+          "gattuso sauce",
+          "gattusso"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "MacLaren's Imperial",
+        "tier": 100,
+        "aliases": [
+          "maclaren imperial",
+          "maclarens",
+          "mclarens imperial",
+          "maclarens cheese"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Magic Baking Powder",
+        "tier": 100,
+        "aliases": [
+          "magic",
+          "magic powder",
+          "kraft magic baking powder",
+          "magic baking"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Bird's Custard",
+        "tier": 100,
+        "aliases": [
+          "birds",
+          "birds custard powder",
+          "bird custard"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Pure J.L. Kraft",
+        "tier": 100,
+        "aliases": [
+          "pure jl kraft",
+          "jl kraft",
+          "pure kraft",
+          "james l kraft",
+          "j l kraft"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Amoy",
+        "tier": 100,
+        "aliases": [
+          "amoy soy sauce",
+          "amoy noodles",
+          "amoy sauce",
+          "amoi"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Daddies",
+        "tier": 100,
+        "aliases": [
+          "daddies sauce",
+          "daddies brown sauce",
+          "daddies ketchup",
+          "daddys sauce",
+          "daddy sauce"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Farley's",
+        "tier": 100,
+        "aliases": [
+          "farleys",
+          "farleys rusks",
+          "farley",
+          "farleys baby food"
+        ],
+        "src": [
+          2,
+          27
+        ]
+      },
+      {
+        "a": "Las Chicas",
+        "tier": 100,
+        "aliases": [
+          "las chicas cooking paste",
+          "chicas",
+          "las chicas sauce"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Tingly Ted's",
+        "tier": 100,
+        "aliases": [
+          "tingly teds",
+          "tingly ted",
+          "tingly teds hot sauce",
+          "ed sheeran hot sauce",
+          "tingly sauce"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Bénédicta",
+        "tier": 100,
+        "aliases": [
+          "benedicta",
+          "benedicta mayonnaise",
+          "benedicta sauce",
+          "benedikta"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Just Spices",
+        "tier": 100,
+        "aliases": [
+          "just spice",
+          "justspices",
+          "just spices germany",
+          "just spices mix"
+        ],
+        "src": [
+          3,
+          2
+        ]
+      },
+      {
+        "a": "Brinta",
+        "tier": 100,
+        "aliases": [
+          "brinta cereal",
+          "brinta porridge",
+          "brintapap"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "De Ruijter",
+        "tier": 100,
+        "aliases": [
+          "ruijter",
+          "de ruyter",
+          "de ruijter sprinkles",
+          "de ruijter hagelslag"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Honig",
+        "tier": 100,
+        "aliases": [
+          "honig soup",
+          "honig pasta",
+          "honnig"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Karvan Cévitam",
+        "tier": 100,
+        "aliases": [
+          "karvan cevitam",
+          "karvan",
+          "cevitam",
+          "karvan syrup"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Roosvicee",
+        "tier": 100,
+        "aliases": [
+          "roosvice",
+          "rosvicee",
+          "roosvicee syrup",
+          "roosvicee juice"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Venz",
+        "tier": 100,
+        "aliases": [
+          "venz hagelslag",
+          "venz sprinkles",
+          "vens"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Wijko",
+        "tier": 100,
+        "aliases": [
+          "wijko satay sauce",
+          "wijko satesaus",
+          "wyko",
+          "wiko"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Kwatta",
+        "tier": 100,
+        "aliases": [
+          "kwatta chocolate",
+          "quatta",
+          "kwatta spread",
+          "kwata"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Pudliszki",
+        "tier": 100,
+        "aliases": [
+          "pudliski",
+          "pudlishki",
+          "pudliszki ketchup",
+          "pudlizki"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Orlando",
+        "tier": 100,
+        "aliases": [
+          "orlando tomate frito",
+          "orlando tomato sauce",
+          "orlando spain"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Plasmon",
+        "tier": 100,
+        "aliases": [
+          "plasmon biscuits",
+          "plasmon baby food",
+          "plazmon",
+          "plasmon biscotti"
+        ],
+        "src": [
+          10,
+          3
+        ],
+        "note": "Its Latina factory in Italy made about 1.8 billion biscuits a year. A sale was agreed in 2025."
+      },
+      {
+        "a": "Nipiol",
+        "tier": 100,
+        "aliases": [
+          "nipiol baby food",
+          "nippiol",
+          "nipiol italy"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Dieterba",
+        "tier": 100,
+        "aliases": [
+          "dieterba baby food",
+          "dietherba",
+          "dieterba italy"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Aproten",
+        "tier": 100,
+        "aliases": [
+          "aproten pasta",
+          "aprotein",
+          "aproten low protein"
+        ],
+        "src": [
+          10,
+          3
+        ]
+      },
+      {
+        "a": "BiAglut",
+        "tier": 100,
+        "aliases": [
+          "biaglut",
+          "bi aglut",
+          "biaglut pasta",
+          "biaglut gluten free"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Quero",
+        "tier": 100,
+        "aliases": [
+          "quero brazil",
+          "quero ketchup",
+          "quero tomato sauce",
+          "kero"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Hemmer",
+        "tier": 100,
+        "aliases": [
+          "hemmer brazil",
+          "hemmer mustard",
+          "hemer",
+          "hemmer ketchup"
+        ],
+        "src": [
+          3,
+          44
+        ]
+      },
+      {
+        "a": "Master",
+        "tier": 100,
+        "aliases": [
+          "master soy sauce",
+          "master sauce",
+          "master china",
+          "master brand soy sauce"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Assan Foods",
+        "tier": 100,
+        "aliases": [
+          "assan",
+          "assan turkey",
+          "asan foods",
+          "assan ketchup"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Complan",
+        "tier": 100,
+        "aliases": [
+          "complan drink",
+          "complan india",
+          "complain drink",
+          "complan powder"
+        ],
+        "src": [
+          11
+        ],
+        "note": "Sold to Zydus Wellness in 2019 with Glucon-D."
+      },
+      {
+        "a": "Glucon-D",
+        "tier": 100,
+        "aliases": [
+          "glucond",
+          "glucon d",
+          "glucon",
+          "glucose d"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Sampriti",
+        "tier": 100,
+        "aliases": [
+          "sampriti ghee",
+          "sampriti india"
+        ],
+        "src": [
+          11,
+          4
+        ]
+      },
+      {
+        "a": "Nycil",
+        "tier": 100,
+        "aliases": [
+          "nycil powder",
+          "nicil",
+          "nycil talc",
+          "nysil"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Golden Circle",
+        "tier": 100,
+        "aliases": [
+          "golden circle juice",
+          "golden circle pineapple",
+          "golden circle australia",
+          "goldencircle"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Greenseas",
+        "tier": 100,
+        "aliases": [
+          "greenseas tuna",
+          "green seas",
+          "green seas tuna",
+          "greensea"
+        ],
+        "src": [
+          0,
+          28
+        ]
+      },
+      {
+        "a": "Gravox",
+        "tier": 100,
+        "aliases": [
+          "gravox gravy",
+          "gravocks",
+          "gravox australia"
+        ],
+        "src": [
+          28,
+          2
+        ]
+      },
+      {
+        "a": "Fountain",
+        "tier": 100,
+        "aliases": [
+          "fountain sauce",
+          "fountain tomato sauce",
+          "fountain ketchup",
+          "fountain australia"
+        ],
+        "src": [
+          28,
+          2
+        ]
+      },
+      {
+        "a": "Farex",
+        "tier": 100,
+        "aliases": [
+          "farex baby cereal",
+          "farex cereal",
+          "pharex"
+        ],
+        "src": [
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Plant Proteinz",
+        "tier": 100,
+        "aliases": [
+          "plant proteins",
+          "plantproteinz"
+        ],
+        "src": [
+          28,
+          2
+        ]
+      },
+      {
+        "a": "Cerebos",
+        "tier": 100,
+        "aliases": [
+          "cerebos salt",
+          "cerebos pacific",
+          "cerebros",
+          "cerobos"
+        ],
+        "src": [
+          3,
+          27
+        ]
+      },
+      {
+        "a": "Saxa",
+        "tier": 100,
+        "aliases": [
+          "saxa salt",
+          "saxxa",
+          "saxa australia"
+        ],
+        "src": [
+          27
+        ]
+      },
+      {
+        "a": "Asian Home Gourmet",
+        "tier": 100,
+        "aliases": [
+          "asian gourmet",
+          "asian home",
+          "asian home gourmet paste"
+        ],
+        "src": [
+          27
+        ]
+      },
+      {
+        "a": "Hamper",
+        "tier": 100,
+        "aliases": [
+          "hamper corned beef",
+          "hamper beef",
+          "hamper australia"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Ox & Palm",
+        "tier": 100,
+        "aliases": [
+          "ox and palm",
+          "ox and palm corned beef",
+          "ox palm",
+          "palm and ox"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Original Juice Co.",
+        "tier": 100,
+        "aliases": [
+          "original juice company",
+          "original juice",
+          "original juice co black label",
+          "the original juice co"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Gregg's",
+        "tier": 100,
+        "aliases": [
+          "greggs",
+          "greggs coffee",
+          "gregs",
+          "greggs red ribbon roast"
+        ],
+        "src": [
+          6,
+          2
+        ]
+      },
+      {
+        "a": "Eta",
+        "tier": 100,
+        "aliases": [
+          "eta salads",
+          "eta dressing",
+          "eta peanut butter",
+          "eta mayo",
+          "nutman",
+          "eta nutman"
+        ],
+        "src": [
+          6,
+          2
+        ]
+      },
+      {
+        "a": "F. Whitlock & Sons",
+        "tier": 100,
+        "aliases": [
+          "whitlock",
+          "whitlocks",
+          "whitlock and sons",
+          "f whitlock",
+          "f whitlock sons"
+        ],
+        "src": [
+          6,
+          2
+        ]
+      },
+      {
+        "a": "The Good Taste Company",
+        "tier": 100,
+        "aliases": [
+          "good taste company",
+          "good taste co",
+          "good taste",
+          "good taste dips"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Food in a Minute",
+        "tier": 100,
+        "aliases": [
+          "food in minute",
+          "foodinaminute",
+          "food in a minute nz"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Cats Prefer Chef",
+        "tier": 100,
+        "aliases": [
+          "chef",
+          "chef cat food",
+          "cats prefer chef cat food"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "A New Zealand cat food. Yes, Kraft Heinz."
+      },
+      {
+        "a": "Gourmet Cat",
+        "tier": 100,
+        "aliases": [
+          "gourmet cat food",
+          "gourmet cats",
+          "gormet cat"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "La Bonne Cuisine",
+        "tier": 100,
+        "aliases": [
+          "bonne cuisine",
+          "la bonne cuisine sauce",
+          "bon cuisine"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Villa Mediterranean",
+        "tier": 100,
+        "aliases": [
+          "villa mediterranean dips",
+          "villa mediterranean dip",
+          "villa mediteranean"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Nurture",
+        "tier": 100,
+        "aliases": [
+          "heinz nurture",
+          "nurture baby",
+          "nurture formula",
+          "nurture baby formula"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "PurePet",
+        "tier": 100,
+        "aliases": [
+          "pure pet",
+          "purepet dog food",
+          "pure pets"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Craig's",
+        "tier": 100,
+        "aliases": [
+          "craigs",
+          "craig",
+          "craigs jam",
+          "craigs beans"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Oak",
+        "tier": 100,
+        "aliases": [
+          "oak nz",
+          "oak canned food",
+          "oak foods"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Earth's Best",
+        "tier": 100,
+        "aliases": [
+          "earths best",
+          "earth best",
+          "earths best baby food",
+          "earths best organic"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Champ",
+        "tier": 100,
+        "aliases": [
+          "champ dog food",
+          "champs",
+          "champ pet food",
+          "champ nutri plus",
+          "nutri plus",
+          "nutriplus"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "P'tit Québec",
+        "tier": 100,
+        "aliases": [
+          "ptit quebec",
+          "petit quebec",
+          "p tit quebec",
+          "ptit quebec cheese"
+        ],
+        "src": [
+          31
+        ]
+      },
+      {
+        "a": "aMOOza!",
+        "tier": 100,
+        "aliases": [
+          "amooza",
+          "amooza cheese",
+          "amoza"
+        ],
+        "src": [
+          31
+        ]
+      },
+      {
+        "a": "SmartMade",
+        "tier": 100,
+        "aliases": [
+          "smart made",
+          "smartmade meals",
+          "smart made meals"
+        ],
+        "src": [
+          32
+        ]
+      },
+      {
+        "a": "Umnitsa",
+        "tier": 100,
+        "aliases": [
+          "umnica",
+          "umnitsa baby food"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Sami s Usami",
+        "tier": 100,
+        "aliases": [
+          "sami usami",
+          "sami s usami baby food"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Guanghe",
+        "tier": 100,
+        "aliases": [
+          "guang he",
+          "guanghe bean curd"
+        ],
+        "src": [
+          34,
+          30
+        ]
+      },
+      {
+        "a": "Colorado",
+        "tier": 100,
+        "aliases": [
+          "colorado ketchup",
+          "colorado sauce",
+          "colorado turkey"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Kingtom",
+        "tier": 100,
+        "aliases": [
+          "kingtom ketchup",
+          "king tom"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Oba",
+        "tier": 100,
+        "aliases": [
+          "oba ketchup",
+          "oba turkey"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "BR Spices",
+        "tier": 100,
+        "aliases": [
+          "br spice",
+          "brspices"
+        ],
+        "src": [
+          36
+        ]
+      },
+      {
+        "a": "NotCo",
+        "tier": 85,
+        "aliases": [
+          "not co",
+          "the not company",
+          "notmayo",
+          "not mayo",
+          "notmac and cheese",
+          "kraft notco",
+          "not company",
+          "kraft not mac and cheese"
+        ],
+        "src": [
+          37
+        ],
+        "note": "A joint venture formed in 2022. Its full name is The Kraft Heinz Not Company LLC."
+      },
+      {
+        "a": "Escalon",
+        "tier": 100,
+        "aliases": [
+          "escalon tomatoes",
+          "bonta",
+          "bella rossa",
+          "6 in 1",
+          "6 in one",
+          "six in one",
+          "allegro",
+          "christina",
+          "cristoforo colombo",
+          "bell orto"
+        ],
+        "src": [
+          38,
+          30
+        ]
+      },
+      {
+        "a": "Colliders",
+        "tier": 100,
+        "aliases": [
+          "dessert colliders",
+          "colliders dessert"
+        ],
+        "src": [
+          39
+        ]
+      },
+      {
+        "a": "Twisted Ranch",
+        "tier": 100,
+        "aliases": [
+          "twisted ranch dressing",
+          "twisted ranch sauce"
+        ],
+        "src": [
+          46
+        ]
+      },
+      {
+        "a": "Bisto",
+        "tier": 100,
+        "aliases": [
+          "bisto gravy",
+          "bisto granules"
+        ],
+        "src": [
+          45
+        ]
+      },
+      {
+        "a": "Raro",
+        "tier": 100,
+        "aliases": [
+          "raro drink",
+          "raro nz"
+        ],
+        "src": [
+          45
+        ]
+      },
+      {
+        "a": "Foster Clark's",
+        "tier": 100,
+        "aliases": [
+          "foster clarks",
+          "foster clark",
+          "foster clarks custard"
+        ],
+        "src": [
+          45
+        ]
+      },
+      {
+        "a": "Aunt Bessie's",
+        "tier": 100,
+        "aliases": [
+          "aunt bessies",
+          "aunt bessie",
+          "aunt bessies potatoes"
+        ],
+        "src": [
+          30
+        ],
+        "note": "Heinz sold it under license."
+      },
+      {
+        "a": "Cottee's",
+        "tier": 100,
+        "aliases": [
+          "cottees",
+          "cottee",
+          "cottees cordial"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Rose's",
+        "tier": 100,
+        "aliases": [
+          "roses",
+          "roses lime",
+          "roses marmalade"
+        ],
+        "src": [
+          30
+        ],
+        "note": "Heinz sold it under license."
+      },
+      {
+        "a": "John West",
+        "tier": 100,
+        "aliases": [
+          "john west tuna",
+          "john west salmon"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Ross",
+        "tier": 100,
+        "aliases": [
+          "ross frozen"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Tom Piper",
+        "tier": 100,
+        "aliases": [
+          "tom piper stew"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Winna",
+        "tier": 100,
+        "aliases": [
+          "winna nz"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Hellaby",
+        "tier": 100,
+        "aliases": [
+          "hellabys",
+          "hellaby corned beef"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "SinSin",
+        "tier": 100,
+        "aliases": [
+          "sin sin"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Mum's Own",
+        "tier": 100,
+        "aliases": [
+          "mums own",
+          "mum s own"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Moya Semya",
+        "tier": 100,
+        "aliases": [
+          "moya semia",
+          "moya semya juice"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Picador",
+        "tier": 100,
+        "aliases": [
+          "picador ketchup"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Derevenskoye",
+        "tier": 100,
+        "aliases": [
+          "derevenskoe"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Banquete",
+        "tier": 100,
+        "aliases": [
+          "banquete foods"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Wellington's",
+        "tier": 100,
+        "aliases": [
+          "wellingtons",
+          "wellington"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Today",
+        "tier": 100,
+        "aliases": [
+          "today foods"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Mama's",
+        "tier": 100,
+        "aliases": [
+          "mamas",
+          "mama"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Chef Francisco",
+        "tier": 100,
+        "aliases": [
+          "chef francisco soup",
+          "francisco"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Quality Chef",
+        "tier": 100,
+        "aliases": [
+          "quality chef foods"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Truesoups",
+        "tier": 100,
+        "aliases": [
+          "true soups",
+          "truesoup",
+          "true soup"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Todd's",
+        "tier": 100,
+        "aliases": [
+          "todds",
+          "todd"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Arthur's Fresh",
+        "tier": 100,
+        "aliases": [
+          "arthurs fresh",
+          "arthurs",
+          "arthur"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Bravo",
+        "tier": 100,
+        "aliases": [
+          "bravo sauce"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "PPI",
+        "tier": 100,
+        "aliases": [
+          "p p i"
+        ],
+        "src": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildcard-shel-silverstein",
+    "category": "wildcard",
+    "prompt": "Name a Shel Silverstein book.",
+    "hint": "Whole books, not single poems or songs. Adult ones count.",
+    "rule": "Any book written or drawn by Shel Silverstein and issued under its own title, for children or adults, including posthumous books, cartoon collections, published plays and books co-written with David Mamet. Take Ten and its revised reissue Grab Your Socks! each count. Uncle Shelby's Zoo and Don't Bump the Glump! are one book. The Devil and Billy Markham scores as Oh, Hell!, the book that holds it. His 1969 songbook Dirty Feet counts. Anniversary editions score as the original. Reject single poems, songs, albums, boxed sets, translations, crime anthologies with one story by him, books by others that he only illustrated, and biographies of him.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.shelsilverstein.com/shels-books/",
+        "title": "Shel's Books, ShelSilverstein.com"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shel_Silverstein",
+        "title": "Shel Silverstein, Wikipedia"
+      },
+      {
+        "url": "https://chicagoliteraryhof.org/inductees/profile/shel-silverstein",
+        "title": "Shel Silverstein, Chicago Literary Hall of Fame"
+      },
+      {
+        "url": "https://www.tlbranson.com/shel-silverstein-books-in-order/",
+        "title": "Shel Silverstein Books in Order: Complete Bibliography"
+      },
+      {
+        "url": "https://www.shelsilverstein.com/about-shel/",
+        "title": "About Shel, ShelSilverstein.com"
+      },
+      {
+        "url": "https://www.shelsilverstein.com/9780062479396/runny-babbit-returns/",
+        "title": "Runny Babbit Returns, ShelSilverstein.com"
+      },
+      {
+        "url": "https://www.shelsilverstein.com/9780061493386/dont-bump-the-glump/",
+        "title": "Don't Bump the Glump!, ShelSilverstein.com"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Uncle_Shelby%27s_ABZ_Book",
+        "title": "Uncle Shelby's ABZ Book, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Runny_Babbit",
+        "title": "Runny Babbit, Wikipedia"
+      },
+      {
+        "url": "https://www.dramatists.com/cgi-bin/db/single.asp?key=3258",
+        "title": "An Adult Evening of Shel Silverstein, Dramatists Play Service"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Giving_Tree",
+        "title": "The Giving Tree, Wikipedia"
+      },
+      {
+        "url": "https://www.showlettwestbooks.com/product/sku/A49454",
+        "title": "Dirty Feet, S. Howlett-West Books"
+      }
+    ],
+    "answers": [
+      {
+        "a": "The Giving Tree",
+        "tier": 10,
+        "aliases": [
+          "giving tree",
+          "the tree one",
+          "the tree book",
+          "the tree that gives",
+          "giveing tree",
+          "generous tree",
+          "the apple tree one"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          10
+        ],
+        "note": "An editor at Simon & Schuster turned it down as too sad for children and too simple for adults."
+      },
+      {
+        "a": "Where the Sidewalk Ends",
+        "tier": 10,
+        "aliases": [
+          "sidewalk ends",
+          "the sidewalk ends",
+          "where the sidewalk end",
+          "sidewalk",
+          "when the sidewalk ends",
+          "where the side walk ends",
+          "the sidewalk one",
+          "where the sidewalk stops",
+          "wtse",
+          "the sidewalk book"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "A Light in the Attic",
+        "tier": 30,
+        "aliases": [
+          "light in the attic",
+          "the light in the attic",
+          "attic",
+          "a light in the attick",
+          "lights in the attic",
+          "light in attic",
+          "a light on in the attic",
+          "the attic one",
+          "the attic book"
+        ],
+        "src": [
+          1,
+          2,
+          4
+        ],
+        "note": "The first children's book on the New York Times bestseller list. It stayed for 182 weeks."
+      },
+      {
+        "a": "Falling Up",
+        "tier": 30,
+        "aliases": [
+          "fall up",
+          "falling upward",
+          "falling upwards",
+          "fallin up",
+          "failing up"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "The Missing Piece",
+        "tier": 60,
+        "aliases": [
+          "missing piece",
+          "the missing peice",
+          "missing peace",
+          "the missing pieces",
+          "the lost piece"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Runny Babbit",
+        "tier": 60,
+        "aliases": [
+          "runny babbit a billy sook",
+          "a billy sook",
+          "billy sook",
+          "runny rabbit",
+          "runny babbitt",
+          "bunny rabbit",
+          "runny babit",
+          "the bunny one",
+          "the bunny book",
+          "the rabbit one"
+        ],
+        "src": [
+          1,
+          2,
+          8
+        ],
+        "note": "He worked on it, off and on, for the better part of 20 years."
+      },
+      {
+        "a": "A Giraffe and a Half",
+        "tier": 60,
+        "aliases": [
+          "giraffe and a half",
+          "giraffe",
+          "the giraffe one",
+          "one giraffe and a half",
+          "a girafe and a half",
+          "giraffe and half",
+          "uncle shelbys a giraffe and a half",
+          "the giraffe book"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Every Thing On It",
+        "tier": 60,
+        "aliases": [
+          "everything on it",
+          "every thing on it",
+          "everything on top",
+          "with everything on it",
+          "hot dog with everything on it",
+          "everthing on it"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "The Missing Piece Meets the Big O",
+        "tier": 85,
+        "aliases": [
+          "the big o",
+          "big o",
+          "missing piece meets big o",
+          "missing piece 2",
+          "missing piece sequel",
+          "the missing piece meets the o",
+          "missing piece meets the circle",
+          "missing piece big o"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Lafcadio, the Lion Who Shot Back",
+        "tier": 85,
+        "aliases": [
+          "lafcadio",
+          "the lion who shot back",
+          "lion who shot back",
+          "lafcadio the lion",
+          "lefcadio",
+          "lafcaido",
+          "the lion one",
+          "the lion book",
+          "uncle shelbys story of lafcadio",
+          "lafcadio lion"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "note": "His first children's book, from 1963."
+      },
+      {
+        "a": "Who Wants a Cheap Rhinoceros?",
+        "tier": 85,
+        "aliases": [
+          "cheap rhinoceros",
+          "cheap rhino",
+          "who wants a cheap rhino",
+          "rhinoceros",
+          "rhino",
+          "who wants a rhinoceros",
+          "who wants a cheap rhinocerous",
+          "the rhino book",
+          "the rhino one"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Don't Bump the Glump!",
+        "tier": 85,
+        "aliases": [
+          "dont bump the glump and other fantasies",
+          "bump the glump",
+          "glump",
+          "the glump",
+          "uncle shelbys zoo",
+          "uncle shelbys zoo dont bump the glump and other fantasies",
+          "dont bump the grump",
+          "dont bump the lump",
+          "zoo",
+          "the zoo book"
+        ],
+        "src": [
+          1,
+          2,
+          6
+        ],
+        "note": "His only book in full color."
+      },
+      {
+        "a": "Uncle Shelby's ABZ Book",
+        "tier": 85,
+        "aliases": [
+          "uncle shelby",
+          "uncle shelbys book",
+          "abz",
+          "abz book",
+          "the abz book",
+          "uncle shelbys abz",
+          "uncle shelbys abc book",
+          "uncle shelbys alphabet book",
+          "uncle shelbys abzs",
+          "a primer for tender young minds",
+          "a primer for adults only",
+          "abc",
+          "abc book",
+          "uncle shelbys abc",
+          "the alphabet book"
+        ],
+        "src": [
+          1,
+          2,
+          7
+        ],
+        "note": "An alphabet book for adults. It suggests keeping termites as pets."
+      },
+      {
+        "a": "Runny Babbit Returns",
+        "tier": 85,
+        "aliases": [
+          "runny babbit returns another billy sook",
+          "another billy sook",
+          "runny babbit 2",
+          "runny babbit sequel",
+          "runny rabbit returns",
+          "return of runny babbit"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "41 unpublished poems and drawings from his archives, released in 2017."
+      },
+      {
+        "a": "Different Dances",
+        "tier": 100,
+        "aliases": [
+          "different dance",
+          "different dances 25th anniversary edition",
+          "diffrent dances",
+          "different dancers"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Take Ten",
+        "tier": 100,
+        "aliases": [
+          "take 10",
+          "take ten cartoons",
+          "the army cartoons",
+          "take ten army cartoons"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "note": "His first book, published by the military newspaper Pacific Stars and Stripes."
+      },
+      {
+        "a": "Grab Your Socks!",
+        "tier": 100,
+        "aliases": [
+          "grab your socks",
+          "grab your sock",
+          "grab ur socks",
+          "grab yer socks",
+          "grab the socks"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Now Here's My Plan",
+        "tier": 100,
+        "aliases": [
+          "now heres my plan a book of futilities",
+          "heres my plan",
+          "a book of futilities",
+          "book of futilities",
+          "now here is my plan",
+          "my plan"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "note": "Named for his cartoon of two prisoners shackled to a cell wall."
+      },
+      {
+        "a": "Playboy's Teevee Jeebies",
+        "tier": 100,
+        "aliases": [
+          "teevee jeebies",
+          "tv jeebies",
+          "teevee jeebees",
+          "playboy tv jeebies",
+          "playboys tv jeebies",
+          "tee vee jeebies"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "More Playboy's Teevee Jeebies",
+        "tier": 100,
+        "aliases": [
+          "more teevee jeebies",
+          "more tv jeebies",
+          "teevee jeebies 2",
+          "more playboy tv jeebies",
+          "more playboys tv jeebies"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Playboy's Silverstein Around the World",
+        "tier": 100,
+        "aliases": [
+          "silverstein around the world",
+          "around the world",
+          "shel silverstein around the world",
+          "playboys around the world",
+          "playboy travel book",
+          "playboy around the world"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "Collects the travel cartoons Playboy sent him abroad to draw. Hugh Hefner wrote the foreword."
+      },
+      {
+        "a": "Draw a Skinny Elephant",
+        "tier": 100,
+        "aliases": [
+          "skinny elephant",
+          "the skinny elephant",
+          "draw an elephant",
+          "draw a skinny elefant",
+          "how to draw a skinny elephant",
+          "drawing a skinny elephant"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "An Adult Evening of Shel Silverstein",
+        "tier": 100,
+        "aliases": [
+          "adult evening",
+          "an adult evening",
+          "adult evening of shel silverstein",
+          "an adult evening with shel silverstein",
+          "an evening with shel silverstein",
+          "a night with shel silverstein"
+        ],
+        "src": [
+          3,
+          9
+        ]
+      },
+      {
+        "a": "Shel's Shorts",
+        "tier": 100,
+        "aliases": [
+          "shels shorts",
+          "shel shorts",
+          "shell shorts",
+          "shel silversteins shorts",
+          "shels short plays",
+          "shel shocked",
+          "signs of trouble"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Oh, Hell!",
+        "tier": 100,
+        "aliases": [
+          "oh hell",
+          "oh hell two one act plays",
+          "the devil and billy markham",
+          "devil and billy markham",
+          "billy markham",
+          "aw hell"
+        ],
+        "src": [
+          3
+        ],
+        "note": "Shared with David Mamet. Silverstein's half is The Devil and Billy Markham."
+      },
+      {
+        "a": "Things Change",
+        "tier": 100,
+        "aliases": [
+          "things change a screenplay",
+          "things change screenplay",
+          "thing change",
+          "things changed",
+          "things change script"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "A screenplay he wrote with David Mamet."
+      },
+      {
+        "a": "Dirty Feet",
+        "tier": 100,
+        "aliases": [
+          "dirty feet a collection of songs",
+          "dirty feet a collection of songs by shel silverstein",
+          "dirty feet songbook",
+          "songbook",
+          "song book",
+          "shel silverstein songbook"
+        ],
+        "src": [
+          11
+        ],
+        "note": "A 1969 songbook. A Boy Named Sue is in it."
+      }
+    ]
   }
 ]

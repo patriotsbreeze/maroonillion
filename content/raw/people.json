@@ -22326,5 +22326,5037 @@
         ]
       }
     ]
+  },
+  {
+    "id": "people-obama-medal",
+    "category": "people",
+    "prompt": "Name someone Obama gave the Medal of Freedom.",
+    "hint": "Medals from 2009 to 2017, by our old law lecturer.",
+    "rule": "Accept anyone awarded the Presidential Medal of Freedom by Barack Obama between January 2009 and January 2017, as listed in Table 4 of CRS report R47639 (118 people). Posthumous medals and medals accepted by a relative count. Reject people honored only by another president (Muhammad Ali, Rosa Parks, Aretha Franklin, Hillary Clinton) and people who got other honors from Obama, such as the National Medal of Arts. Obama taught at the Law School from 1992 to 2004.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.everycrsreport.com/files/2024-11-21_R47639_f29b5c319f306c8f4ae36b30236a0b0d3f0e7a74.html",
+        "title": "Presidential Medal of Freedom, Congressional Research Service R47639, Table 4"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Presidential_Medal_of_Freedom_recipients",
+        "title": "List of Presidential Medal of Freedom recipients, Wikipedia"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/president-obama-names-medal-freedom-recipients",
+        "title": "President Obama Names Medal of Freedom Recipients, July 30, 2009"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2010/11/17/president-obama-names-presidential-medal-freedom-recipients",
+        "title": "President Obama Names Presidential Medal of Freedom Recipients, November 17, 2010"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2012/04/26/president-obama-names-presidential-medal-freedom-recipients",
+        "title": "President Obama Names Presidential Medal of Freedom Recipients, April 26, 2012"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/2013/08/08/president-obama-names-presidential-medal-freedom-recipients",
+        "title": "President Obama Names Presidential Medal of Freedom Recipients, August 8, 2013"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/11/10/president-obama-names-recipients-presidential-medal-freedom",
+        "title": "President Obama Names Recipients of the Presidential Medal of Freedom, November 10, 2014"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/11/16/president-obama-names-recipients-presidential-medal-freedom",
+        "title": "President Obama Names Recipients of the Presidential Medal of Freedom, November 16, 2015"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/11/16/president-obama-names-recipients-presidential-medal-freedom",
+        "title": "President Obama Names Recipients of the Presidential Medal of Freedom, November 16, 2016"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2011/02/15/remarks-president-honoring-recipients-2010-medal-freedom",
+        "title": "Remarks by the President Honoring the Recipients of the 2010 Medal of Freedom"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/2012/05/29/remarks-president-presidential-medal-freedom-ceremony",
+        "title": "Remarks by the President at Presidential Medal of Freedom Ceremony, May 29, 2012"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/11/20/remarks-president-presidential-medal-freedom-ceremony",
+        "title": "Remarks by the President at Presidential Medal of Freedom Ceremony, November 20, 2013"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/11/24/remarks-president-presentation-medal-freedom",
+        "title": "Remarks by the President at Presentation of the Medal of Freedom, November 24, 2014"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/11/24/remarks-president-medal-freedom-ceremony",
+        "title": "Remarks by the President at Medal of Freedom Ceremony, November 24, 2015"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/11/22/remarks-president-presentation-presidential-medal-freedom",
+        "title": "Remarks by the President at Presentation of the Presidential Medal of Freedom, November 22, 2016"
+      },
+      {
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2017/01/12/remarks-president-and-vice-president-presentation-medal-freedom-vice",
+        "title": "Remarks in Presentation of the Medal of Freedom to Vice President Joe Biden, January 12, 2017"
+      },
+      {
+        "url": "https://www.law.uchicago.edu/media",
+        "title": "Media Inquiries, University of Chicago Law School (Obama's teaching, 1992 to 2004)"
+      },
+      {
+        "url": "https://www.law.uchicago.edu/news/abner-mikva-51-law-school-clinical-faculty-member-1926-2016",
+        "title": "Abner Mikva, '51, Law School Clinical Faculty Member, UChicago Law"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Oprah Winfrey",
+        "tier": 10,
+        "aliases": [
+          "oprah",
+          "winfrey",
+          "opra",
+          "ophra",
+          "orpah",
+          "oprah winfry"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          11
+        ],
+        "note": "Early bosses told her to go by Susie. Obama said he got the same kind of advice."
+      },
+      {
+        "a": "Michael Jordan",
+        "tier": 10,
+        "aliases": [
+          "jordan",
+          "mj",
+          "air jordan",
+          "micheal jordan",
+          "michael jordon",
+          "his airness"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "Obama introduced him as \"the guy from Space Jam.\""
+      },
+      {
+        "a": "Joe Biden",
+        "tier": 10,
+        "aliases": [
+          "biden",
+          "joseph biden",
+          "joseph r biden jr",
+          "uncle joe",
+          "vice president biden",
+          "president biden",
+          "joesph biden"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "The only Obama medal listed as given with distinction."
+      },
+      {
+        "a": "Ellen DeGeneres",
+        "tier": 30,
+        "aliases": [
+          "ellen",
+          "degeneres",
+          "ellen degenerous",
+          "ellen degeneris",
+          "ellen degenres",
+          "ellen de generes"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Bill Gates",
+        "tier": 30,
+        "aliases": [
+          "william gates",
+          "william h gates",
+          "william henry gates iii",
+          "microsoft guy",
+          "microsoft founder"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "Obama said his opening line to Melinda was asking her out for two weeks from Saturday."
+      },
+      {
+        "a": "Tom Hanks",
+        "tier": 30,
+        "aliases": [
+          "hanks",
+          "thomas hanks",
+          "tom hank",
+          "forrest gump"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Meryl Streep",
+        "tier": 30,
+        "aliases": [
+          "streep",
+          "meryl",
+          "merryl streep",
+          "merrill streep",
+          "meryl streap",
+          "merle streep"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          12
+        ],
+        "note": "Obama told the room there was nothing Michelle or her husband could do about how much he loves her."
+      },
+      {
+        "a": "Stevie Wonder",
+        "tier": 30,
+        "aliases": [
+          "stevie",
+          "wonder",
+          "steve wonder",
+          "little stevie wonder",
+          "stevland morris"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          12
+        ],
+        "note": "Talking Book was the first album Obama bought with his own money."
+      },
+      {
+        "a": "Bruce Springsteen",
+        "tier": 30,
+        "aliases": [
+          "springsteen",
+          "the boss",
+          "bruce",
+          "bruce springstein",
+          "springstien",
+          "bruce springstine"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Stephen Hawking",
+        "tier": 30,
+        "aliases": [
+          "hawking",
+          "hawkings",
+          "steven hawking",
+          "stephen hawkings",
+          "steven hawkings",
+          "professor hawking"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Bob Dylan",
+        "tier": 30,
+        "aliases": [
+          "dylan",
+          "bob dillon",
+          "bob dillan",
+          "dillon",
+          "robert zimmerman",
+          "bob dylon"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Steven Spielberg",
+        "tier": 30,
+        "aliases": [
+          "spielberg",
+          "speilberg",
+          "stephen spielberg",
+          "steven speilberg",
+          "spielburg"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "A phone rang in the middle of Obama's tribute to him."
+      },
+      {
+        "a": "Bill Clinton",
+        "tier": 30,
+        "aliases": [
+          "clinton",
+          "president clinton",
+          "william clinton",
+          "william j clinton",
+          "william jefferson clinton",
+          "bubba"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "John Lewis",
+        "tier": 30,
+        "aliases": [
+          "lewis",
+          "john r lewis",
+          "congressman lewis",
+          "john robert lewis",
+          "congressman john lewis",
+          "representative john lewis"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Maya Angelou",
+        "tier": 30,
+        "aliases": [
+          "angelou",
+          "angelo",
+          "maya angelo",
+          "maya angelu",
+          "maya angelous",
+          "angelu"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          9
+        ],
+        "note": "Obama's sister Maya is named after her."
+      },
+      {
+        "a": "Toni Morrison",
+        "tier": 60,
+        "aliases": [
+          "morrison",
+          "tony morrison",
+          "toni morison",
+          "toni morrisson",
+          "morisson"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Warren Buffett",
+        "tier": 60,
+        "aliases": [
+          "buffett",
+          "buffet",
+          "warren buffet",
+          "warren buffit",
+          "oracle of omaha",
+          "berkshire hathaway guy"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          9
+        ],
+        "note": "Bought his first stock at 11. It promptly fell."
+      },
+      {
+        "a": "Angela Merkel",
+        "tier": 60,
+        "aliases": [
+          "merkel",
+          "angela merkle",
+          "merkle",
+          "chancellor merkel",
+          "german chancellor",
+          "angela markel"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Kareem Abdul-Jabbar",
+        "tier": 60,
+        "aliases": [
+          "kareem",
+          "abdul jabbar",
+          "jabbar",
+          "karim abdul jabbar",
+          "kareem abdul jabar",
+          "lew alcindor",
+          "kareem abdul"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "The NCAA banned the dunk in 1967. Obama: \"it was about Kareem.\""
+      },
+      {
+        "a": "Robert De Niro",
+        "tier": 60,
+        "aliases": [
+          "de niro",
+          "deniro",
+          "bob de niro",
+          "robert dinero",
+          "robert de nero",
+          "bobby de niro",
+          "robert deniro"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Diana Ross",
+        "tier": 60,
+        "aliases": [
+          "ross",
+          "dianna ross",
+          "diane ross",
+          "diana ross and the supremes"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "As a child she sang for family friends, then passed the hat."
+      },
+      {
+        "a": "Barbra Streisand",
+        "tier": 60,
+        "aliases": [
+          "streisand",
+          "barbara streisand",
+          "barbra",
+          "barbara streisan",
+          "barbara strisand",
+          "babs"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "Fans have considered bronzing her used coffee cups, according to Obama."
+      },
+      {
+        "a": "George H. W. Bush",
+        "tier": 60,
+        "aliases": [
+          "george bush",
+          "bush",
+          "george bush sr",
+          "bush senior",
+          "bush sr",
+          "hw bush",
+          "hw",
+          "george hw",
+          "george herbert walker bush",
+          "bush 41",
+          "george bush senior",
+          "papa bush"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Yo-Yo Ma",
+        "tier": 60,
+        "aliases": [
+          "yoyo ma",
+          "ma",
+          "yo yo",
+          "yoyo",
+          "yo yo mah"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          9
+        ],
+        "note": "Obama noted that 16 Grammys put Ma only 14 ahead of him."
+      },
+      {
+        "a": "Ted Kennedy",
+        "tier": 60,
+        "aliases": [
+          "edward kennedy",
+          "edward m kennedy",
+          "teddy kennedy",
+          "senator kennedy",
+          "senator ted kennedy",
+          "ed kennedy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Harvey Milk",
+        "tier": 60,
+        "aliases": [
+          "milk",
+          "harvy milk",
+          "harvey milks",
+          "supervisor milk"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Sandra Day O'Connor",
+        "tier": 60,
+        "aliases": [
+          "oconnor",
+          "sandra day",
+          "sandra oconnor",
+          "justice oconnor",
+          "sandra day oconner",
+          "o connor",
+          "o conner",
+          "sandra day o connor"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Desmond Tutu",
+        "tier": 60,
+        "aliases": [
+          "tutu",
+          "archbishop tutu",
+          "bishop tutu",
+          "bishop desmond tutu",
+          "archbishop desmond tutu",
+          "desmund tutu"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Melinda French Gates",
+        "tier": 60,
+        "aliases": [
+          "melinda gates",
+          "melinda",
+          "melinda french",
+          "melinda ann french",
+          "malinda gates",
+          "bill gates wife"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Frank Gehry",
+        "tier": 60,
+        "aliases": [
+          "gehry",
+          "ghery",
+          "frank gerry",
+          "frank gary",
+          "frank ghery",
+          "frank geary",
+          "frank o gehry"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Gloria Steinem",
+        "tier": 60,
+        "aliases": [
+          "steinem",
+          "steinam",
+          "gloria steinam",
+          "gloria steinham",
+          "gloria stienem",
+          "gloria steinman"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Katherine Johnson",
+        "tier": 60,
+        "aliases": [
+          "katherine g johnson",
+          "kathrine johnson",
+          "catherine johnson",
+          "katharine johnson",
+          "kathryn johnson",
+          "johnson",
+          "hidden figures lady"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "NASA had her double check the computer's math for John Glenn's orbit."
+      },
+      {
+        "a": "Billie Jean King",
+        "tier": 60,
+        "aliases": [
+          "billie jean",
+          "billy jean king",
+          "billie king",
+          "billy jean",
+          "bjk",
+          "billy king"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Bill Russell",
+        "tier": 60,
+        "aliases": [
+          "russell",
+          "russel",
+          "bill russel",
+          "william russell",
+          "william felton russell"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          9
+        ],
+        "note": "Was cut from his junior high basketball team. Won 11 titles with the Celtics."
+      },
+      {
+        "a": "Willie Mays",
+        "tier": 60,
+        "aliases": [
+          "mays",
+          "willy mays",
+          "willie mayes",
+          "say hey kid",
+          "the say hey kid",
+          "willie may"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Yogi Berra",
+        "tier": 60,
+        "aliases": [
+          "berra",
+          "yogi",
+          "yogi bera",
+          "yogi barra",
+          "lawrence berra",
+          "lawrence peter berra"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "Nicknamed Yogi because he sat like one while waiting to bat."
+      },
+      {
+        "a": "Ernie Banks",
+        "tier": 60,
+        "aliases": [
+          "banks",
+          "mr cub",
+          "mister cub",
+          "ernie bank",
+          "erny banks",
+          "ernest banks"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          11
+        ],
+        "note": "Even as a White Sox fan, Obama said he could respect his faith in the Cubs."
+      },
+      {
+        "a": "Madeleine Albright",
+        "tier": 60,
+        "aliases": [
+          "albright",
+          "madeline albright",
+          "madeleine allbright",
+          "madelyn albright",
+          "secretary albright",
+          "all bright"
+        ],
+        "src": [
+          0,
+          1,
+          4,
+          10
+        ],
+        "note": "Saddam Hussein called her a snake, so she wore a serpent pin to Baghdad."
+      },
+      {
+        "a": "Sally Ride",
+        "tier": 60,
+        "aliases": [
+          "ride",
+          "sally k ride",
+          "sally rides",
+          "sallie ride",
+          "dr sally ride"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          11
+        ],
+        "note": "She answered an astronaut ad in the Stanford student newspaper."
+      },
+      {
+        "a": "John Glenn",
+        "tier": 85,
+        "aliases": [
+          "glenn",
+          "john glen",
+          "glen",
+          "senator glenn",
+          "john h glenn",
+          "astronaut john glenn"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Stephen Sondheim",
+        "tier": 60,
+        "aliases": [
+          "sondheim",
+          "steven sondheim",
+          "stephen sondhiem",
+          "sondhiem",
+          "steve sondheim"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          6,
+          12
+        ],
+        "note": "Missed the 2014 ceremony, so he got his medal at the next one."
+      },
+      {
+        "a": "Robert Redford",
+        "tier": 85,
+        "aliases": [
+          "redford",
+          "bob redford",
+          "robert radford",
+          "sundance kid",
+          "robert redferd"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Sidney Poitier",
+        "tier": 85,
+        "aliases": [
+          "poitier",
+          "sydney poitier",
+          "sidney portier",
+          "sidney poiter",
+          "sidney poitiers",
+          "sir sidney poitier"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Dolores Huerta",
+        "tier": 85,
+        "aliases": [
+          "huerta",
+          "delores huerta",
+          "dolores heurta",
+          "doloris huerta",
+          "dolores huerto"
+        ],
+        "src": [
+          0,
+          1,
+          4,
+          10
+        ],
+        "note": "Thought Cesar Chavez was joking when he suggested starting a union."
+      },
+      {
+        "a": "Lorne Michaels",
+        "tier": 60,
+        "aliases": [
+          "michaels",
+          "lorne michael",
+          "lorn michaels",
+          "loren michaels",
+          "lorne",
+          "snl guy",
+          "lorne micheals"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "Jokes that his tombstone should say \"uneven.\""
+      },
+      {
+        "a": "Maya Lin",
+        "tier": 85,
+        "aliases": [
+          "lin",
+          "maya linn",
+          "maya ying lin",
+          "mya lin",
+          "maia lin"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "Her class design for the Vietnam Veterans Memorial got a B+."
+      },
+      {
+        "a": "Daniel Kahneman",
+        "tier": 60,
+        "aliases": [
+          "kahneman",
+          "danny kahneman",
+          "daniel kahnemann",
+          "daniel khaneman",
+          "kahnemen",
+          "daniel kaneman"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Grace Hopper",
+        "tier": 60,
+        "aliases": [
+          "hopper",
+          "admiral hopper",
+          "amazing grace",
+          "grace murray hopper",
+          "grace hoper",
+          "admiral grace hopper"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "John Paul Stevens",
+        "tier": 85,
+        "aliases": [
+          "stevens",
+          "justice stevens",
+          "jp stevens",
+          "john stevens",
+          "john paul stephens",
+          "justice john paul stevens"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Gloria Estefan",
+        "tier": 85,
+        "aliases": [
+          "gloria esteban",
+          "gloria estafan",
+          "gloria estevan",
+          "gloria estephan",
+          "gloria maria estefan"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Tom Brokaw",
+        "tier": 85,
+        "aliases": [
+          "brokaw",
+          "thomas brokaw",
+          "tom brocaw",
+          "tom brokow",
+          "tom brokaw nbc"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Shirley Chisholm",
+        "tier": 85,
+        "aliases": [
+          "chisholm",
+          "shirley chisolm",
+          "chisolm",
+          "shirley chisum",
+          "shirley chisom",
+          "congresswoman chisholm"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "The Brooklyn congresswoman was assigned to the House Agriculture Committee."
+      },
+      {
+        "a": "Ben Bradlee",
+        "tier": 85,
+        "aliases": [
+          "bradlee",
+          "ben bradley",
+          "benjamin bradlee",
+          "benjamin crowninshield bradlee",
+          "ben bradly"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          11
+        ],
+        "note": "His middle name was Crowninshield."
+      },
+      {
+        "a": "James Taylor",
+        "tier": 85,
+        "aliases": [
+          "taylor",
+          "jimmy taylor",
+          "james tayler",
+          "james vernon taylor",
+          "sweet baby james"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Loretta Lynn",
+        "tier": 85,
+        "aliases": [
+          "lynn",
+          "loretta lyn",
+          "loreta lynn",
+          "coal miners daughter",
+          "loretta lin"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          11
+        ],
+        "note": "Won 17 blue ribbons at the local fair for canned vegetables."
+      },
+      {
+        "a": "Bayard Rustin",
+        "tier": 85,
+        "aliases": [
+          "rustin",
+          "bayard ruston",
+          "byard rustin",
+          "baynard rustin",
+          "bayerd rustin"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Alvin Ailey",
+        "tier": 60,
+        "aliases": [
+          "ailey",
+          "alvin aily",
+          "alvin ailey jr",
+          "alvin alley",
+          "alvin aley",
+          "ailey dance guy"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Isabel Allende",
+        "tier": 85,
+        "aliases": [
+          "allende",
+          "isabelle allende",
+          "isabel allenday",
+          "isabella allende",
+          "isabel alende"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Marlo Thomas",
+        "tier": 85,
+        "aliases": [
+          "thomas",
+          "marlow thomas",
+          "that girl",
+          "marla thomas"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Cicely Tyson",
+        "tier": 85,
+        "aliases": [
+          "tyson",
+          "cicily tyson",
+          "cicily tison",
+          "sicily tyson",
+          "cecily tyson",
+          "cicley tyson"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Vin Scully",
+        "tier": 85,
+        "aliases": [
+          "scully",
+          "vince scully",
+          "vin sculley",
+          "vincent scully",
+          "vin skully",
+          "dodgers announcer"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Pat Summitt",
+        "tier": 85,
+        "aliases": [
+          "summitt",
+          "summit",
+          "pat summit",
+          "coach summitt",
+          "patricia summitt",
+          "coach summit"
+        ],
+        "src": [
+          0,
+          1,
+          4,
+          10
+        ],
+        "note": "Said she could fix a tractor, mow hay and chop tobacco, but was known for winning."
+      },
+      {
+        "a": "Dean Smith",
+        "tier": 85,
+        "aliases": [
+          "coach smith",
+          "coach dean smith",
+          "dean e smith",
+          "dean smyth",
+          "unc coach"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Stan Musial",
+        "tier": 85,
+        "aliases": [
+          "musial",
+          "stan the man",
+          "stan musiel",
+          "stan usual",
+          "stanley musial",
+          "stan musual"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          9
+        ],
+        "note": "Asked for a pay cut when he did not play up to his own standards."
+      },
+      {
+        "a": "Chita Rivera",
+        "tier": 85,
+        "aliases": [
+          "rivera",
+          "cheeta rivera",
+          "chita riviera",
+          "cheetah rivera"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Itzhak Perlman",
+        "tier": 85,
+        "aliases": [
+          "perlman",
+          "pearlman",
+          "itzak perlman",
+          "yitzhak perlman",
+          "isaac perlman",
+          "itzhak pearlman",
+          "itzhak perleman"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "Asked for his favorite sound, he said onions sizzling in a pan."
+      },
+      {
+        "a": "Jasper Johns",
+        "tier": 85,
+        "aliases": [
+          "johns",
+          "jasper john",
+          "jaspar johns",
+          "casper johns",
+          "jasper jones"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Shimon Peres",
+        "tier": 85,
+        "aliases": [
+          "peres",
+          "simon peres",
+          "shimon perez",
+          "president peres",
+          "perez",
+          "shimon peris"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Mary Robinson",
+        "tier": 85,
+        "aliases": [
+          "robinson",
+          "mary robison",
+          "president robinson",
+          "mary robinson ireland",
+          "president of ireland"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Muhammad Yunus",
+        "tier": 85,
+        "aliases": [
+          "yunus",
+          "mohammed yunus",
+          "mohammad yunus",
+          "muhammed yunus",
+          "muhammad younis",
+          "microloan guy",
+          "grameen bank guy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Janet Rowley",
+        "tier": 85,
+        "aliases": [
+          "rowley",
+          "janet d rowley",
+          "janet davison rowley",
+          "dr rowley",
+          "janet rowly",
+          "janet rawley"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "A UChicago geneticist, and first to pin a cancer on a chromosome swap."
+      },
+      {
+        "a": "Abner Mikva",
+        "tier": 85,
+        "aliases": [
+          "mikva",
+          "ab mikva",
+          "judge mikva",
+          "abner mikfa",
+          "abner mickva",
+          "abner j mikva"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          17
+        ],
+        "note": "Mentored a young lecturer at the Law School. The lecturer later gave him this medal."
+      },
+      {
+        "a": "Newton Minow",
+        "tier": 100,
+        "aliases": [
+          "minow",
+          "newt minow",
+          "newton n minow",
+          "newt minnow",
+          "newton minnow",
+          "minnow"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "Ran into Barack and Michelle at the movies on their first date."
+      },
+      {
+        "a": "Richard Garwin",
+        "tier": 100,
+        "aliases": [
+          "garwin",
+          "dick garwin",
+          "richard l garwin",
+          "richard garwen",
+          "richard garvin"
+        ],
+        "src": [
+          0,
+          1,
+          8,
+          14
+        ],
+        "note": "This UChicago physicist helped build the hydrogen bomb. He also patented a mussel washer."
+      },
+      {
+        "a": "Robert Solow",
+        "tier": 85,
+        "aliases": [
+          "solow",
+          "bob solow",
+          "robert m solow",
+          "robert solo",
+          "robert sollow",
+          "solo"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          12
+        ],
+        "note": "His dad joked that economists and businessmen do the same thing: deliver papers."
+      },
+      {
+        "a": "Margaret Hamilton",
+        "tier": 85,
+        "aliases": [
+          "margret hamilton",
+          "margaret h hamilton",
+          "margaret hamilton nasa",
+          "margaret hammilton",
+          "margaret heafield hamilton"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Robert Gates",
+        "tier": 85,
+        "aliases": [
+          "bob gates",
+          "robert m gates",
+          "secretary gates",
+          "secretary of defense gates",
+          "defense secretary gates"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Ethel Kennedy",
+        "tier": 85,
+        "aliases": [
+          "ethel",
+          "ethel skakel kennedy",
+          "ethyl kennedy",
+          "ethel skakel",
+          "ethel kenedy",
+          "rfks wife"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          12
+        ],
+        "note": "Dared Obama to do the Ice Bucket Challenge. He wrote a check instead."
+      },
+      {
+        "a": "Emilio Estefan",
+        "tier": 85,
+        "aliases": [
+          "emilio",
+          "emilio estefan jr",
+          "emilio esteban",
+          "emilio estevan",
+          "emilio estafan",
+          "gloria estefans husband"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "Was playing \"Do the Hustle\" on an accordion when Gloria first saw him."
+      },
+      {
+        "a": "Jean Kennedy Smith",
+        "tier": 100,
+        "aliases": [
+          "jean kennedy",
+          "jean smith",
+          "jean ann kennedy",
+          "jeanne kennedy smith",
+          "gene kennedy smith"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Joseph Lowery",
+        "tier": 100,
+        "aliases": [
+          "lowery",
+          "joe lowery",
+          "reverend lowery",
+          "rev lowery",
+          "joseph lowry",
+          "joseph e lowery",
+          "lowry"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "C. T. Vivian",
+        "tier": 100,
+        "aliases": [
+          "vivian",
+          "ct vivian",
+          "cordy tindell vivian",
+          "reverend vivian",
+          "rev vivian",
+          "cordy vivian"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Juliette Gordon Low",
+        "tier": 85,
+        "aliases": [
+          "juliette low",
+          "low",
+          "juliet gordon low",
+          "juliette gordon",
+          "girl scouts founder",
+          "daisy low",
+          "juliet low"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Mario Molina",
+        "tier": 85,
+        "aliases": [
+          "molina",
+          "mario j molina",
+          "mario malina",
+          "dr molina",
+          "ozone guy"
+        ],
+        "src": [
+          0,
+          1,
+          5,
+          11
+        ],
+        "note": "As a kid he ran a chemistry lab out of a bathroom at home."
+      },
+      {
+        "a": "Daniel Inouye",
+        "tier": 100,
+        "aliases": [
+          "inouye",
+          "dan inouye",
+          "senator inouye",
+          "daniel inoue",
+          "daniel k inouye",
+          "inoue",
+          "danny inouye"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Patsy Mink",
+        "tier": 85,
+        "aliases": [
+          "mink",
+          "patsy takemoto mink",
+          "patsy t mink",
+          "patsy minks",
+          "patsy takemoto",
+          "congresswoman mink"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          12
+        ],
+        "note": "Obama was once her constituent."
+      },
+      {
+        "a": "John Dingell",
+        "tier": 100,
+        "aliases": [
+          "dingell",
+          "john dingle",
+          "dingle",
+          "congressman dingell",
+          "john d dingell",
+          "dingel"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Barbara Mikulski",
+        "tier": 100,
+        "aliases": [
+          "mikulski",
+          "senator mikulski",
+          "barb mikulski",
+          "barbara mikulsky",
+          "barbara mukulski",
+          "mikulsky"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Richard Lugar",
+        "tier": 100,
+        "aliases": [
+          "lugar",
+          "dick lugar",
+          "senator lugar",
+          "richard luger",
+          "richard g lugar",
+          "luger"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Jack Kemp",
+        "tier": 100,
+        "aliases": [
+          "kemp",
+          "jack french kemp",
+          "jack kempf",
+          "jack camp",
+          "congressman kemp"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Led the Buffalo Bills to two league titles before he went to Congress."
+      },
+      {
+        "a": "James Chaney",
+        "tier": 100,
+        "aliases": [
+          "chaney",
+          "james earl chaney",
+          "james cheney",
+          "james chany"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Andrew Goodman",
+        "tier": 100,
+        "aliases": [
+          "goodman",
+          "andy goodman",
+          "andrew goodmen",
+          "andrew good man"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Michael Schwerner",
+        "tier": 100,
+        "aliases": [
+          "schwerner",
+          "mickey schwerner",
+          "michael shwerner",
+          "michael schwermer",
+          "mike schwerner"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Sylvia Mendez",
+        "tier": 100,
+        "aliases": [
+          "mendez",
+          "silvia mendez",
+          "sylvia mendes",
+          "mendez v westminster",
+          "silvia mendes"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Gordon Hirabayashi",
+        "tier": 100,
+        "aliases": [
+          "hirabayashi",
+          "gordon hirabiyashi",
+          "gordon k hirabayashi",
+          "hirabayshi",
+          "gordon hirabyashi"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Charlie Sifford",
+        "tier": 100,
+        "aliases": [
+          "sifford",
+          "charles sifford",
+          "charlie siford",
+          "charles luther sifford",
+          "charlie siffert"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Arturo Sandoval",
+        "tier": 100,
+        "aliases": [
+          "sandoval",
+          "arturo sandavol",
+          "arthuro sandoval",
+          "arturo sandobal",
+          "arturo san doval"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Jan Karski",
+        "tier": 100,
+        "aliases": [
+          "karski",
+          "jan karsky",
+          "yan karski",
+          "jan carski",
+          "jan kozielewski"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Bill Foege",
+        "tier": 100,
+        "aliases": [
+          "foege",
+          "william foege",
+          "william h foege",
+          "bill fege",
+          "dr foege",
+          "bill foegy"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "John Doar",
+        "tier": 100,
+        "aliases": [
+          "doar",
+          "john door",
+          "john michael doar",
+          "john dore",
+          "john doer"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "a": "Mildred Dresselhaus",
+        "tier": 100,
+        "aliases": [
+          "dresselhaus",
+          "millie dresselhaus",
+          "mildred dresslehaus",
+          "mildred spiewak dresselhaus",
+          "dresselhouse",
+          "queen of carbon"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          12
+        ],
+        "note": "Her yearbook's tribute: \"Mildred equals brains plus fun.\""
+      },
+      {
+        "a": "Joe Medicine Crow",
+        "tier": 100,
+        "aliases": [
+          "medicine crow",
+          "joseph medicine crow",
+          "chief medicine crow",
+          "joe crow",
+          "joe medicine crow high bird"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Stole fifty horses from the SS, one of the four tasks that made him a war chief."
+      },
+      {
+        "a": "Nancy Brinker",
+        "tier": 100,
+        "aliases": [
+          "brinker",
+          "nancy goodman brinker",
+          "nancy g brinker",
+          "susan g komen founder",
+          "nancy brinkler"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Pedro Jose Greer",
+        "tier": 100,
+        "aliases": [
+          "greer",
+          "pedro greer",
+          "joe greer",
+          "pedro jose greer jr",
+          "dr greer",
+          "pedro grier"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "John H. Adams",
+        "tier": 100,
+        "aliases": [
+          "john adams",
+          "adams",
+          "nrdc founder",
+          "john hamilton adams",
+          "john adams nrdc"
+        ],
+        "src": [
+          0,
+          1,
+          3,
+          9
+        ],
+        "note": "Rolling Stone's line, quoted by Obama: if the planet has a lawyer, this is him."
+      },
+      {
+        "a": "Gerda Weissmann Klein",
+        "tier": 100,
+        "aliases": [
+          "gerda klein",
+          "klein",
+          "gerda weissmann",
+          "gerda weissman klein",
+          "gerda wiseman klein",
+          "gerda weissman"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Tom Little",
+        "tier": 100,
+        "aliases": [
+          "little",
+          "dr tom little",
+          "thomas little",
+          "dr little",
+          "tom litle"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "John Sweeney",
+        "tier": 100,
+        "aliases": [
+          "sweeney",
+          "john j sweeney",
+          "john sweeny",
+          "sweeny",
+          "afl cio president"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Patricia Wald",
+        "tier": 100,
+        "aliases": [
+          "wald",
+          "pat wald",
+          "judge wald",
+          "patricia m wald",
+          "patricia walled",
+          "patricia wall"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Suzan Shown Harjo",
+        "tier": 100,
+        "aliases": [
+          "harjo",
+          "suzan harjo",
+          "susan harjo",
+          "susan shown harjo",
+          "suzanne harjo"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "a": "Edward Roybal",
+        "tier": 100,
+        "aliases": [
+          "roybal",
+          "ed roybal",
+          "edward r roybal",
+          "edward roybol",
+          "congressman roybal",
+          "eddie roybal"
+        ],
+        "src": [
+          0,
+          1,
+          6,
+          12
+        ],
+        "note": "Told Tip O'Neill he wanted a Hispanic Caucus. O'Neill said it could meet in a phone booth."
+      },
+      {
+        "a": "Bonnie Carroll",
+        "tier": 100,
+        "aliases": [
+          "carroll",
+          "bonnie carrol",
+          "bonnie carol",
+          "bonny carroll",
+          "taps founder"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Billy Frank Jr.",
+        "tier": 100,
+        "aliases": [
+          "billy frank",
+          "bill frank",
+          "billie frank",
+          "billy frank junior",
+          "william frank jr"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Lee Hamilton",
+        "tier": 100,
+        "aliases": [
+          "lee h hamilton",
+          "congressman hamilton",
+          "lee hammilton",
+          "lee herbert hamilton",
+          "leigh hamilton"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "William Ruckelshaus",
+        "tier": 100,
+        "aliases": [
+          "ruckelshaus",
+          "bill ruckelshaus",
+          "william d ruckelshaus",
+          "ruckleshaus",
+          "bill ruckleshaus",
+          "william ruckleshaus",
+          "epa guy"
+        ],
+        "src": [
+          0,
+          1,
+          7,
+          13
+        ],
+        "note": "His idea of \"a very good time\": sampling Indiana streams full of dead fish."
+      },
+      {
+        "a": "Minoru Yasui",
+        "tier": 100,
+        "aliases": [
+          "yasui",
+          "min yasui",
+          "minoro yasui",
+          "minoru yasu",
+          "minori yasui"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Elouise Cobell",
+        "tier": 100,
+        "aliases": [
+          "cobell",
+          "eloise cobell",
+          "elouise p cobell",
+          "louise cobell",
+          "elouise cobel",
+          "eloise cobel"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Eduardo Padron",
+        "tier": 100,
+        "aliases": [
+          "padron",
+          "eduardo j padron",
+          "eduardo padrone",
+          "ed padron",
+          "edwardo padron",
+          "miami dade president"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people-chicago-musical",
+    "category": "people",
+    "prompt": "Name a character from Chicago, the musical.",
+    "hint": "Stage or 2002 movie. First names and small parts count.",
+    "rule": "Accept any character in the stage musical Chicago or the 2002 film: named parts, credited roles by title, groups that act as a unit, and fictional people the script only mentions. Roles that differ by version (Go-To-Hell Kitty and Kitty Baxter) are one answer. Reject characters found only in the 1926 play, the 1927 film or Roxie Hart (1942), the real people behind the story, and real celebrities who are only mentioned (Sophie Tucker, Babe Ruth).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_(musical)",
+        "title": "Chicago (musical), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_(2002_film)",
+        "title": "Chicago (2002 film), Wikipedia"
+      },
+      {
+        "url": "https://stageagent.com/shows/musical/1091/chicago/characters",
+        "title": "Characters in Chicago, StageAgent"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/1574-chicago/cast",
+        "title": "Chicago (2002) cast and crew, TMDB"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cell_Block_Tango",
+        "title": "Cell Block Tango, Wikipedia"
+      },
+      {
+        "url": "https://m.playbill.com/production/chicago-46th-street-theatre-vault-0000003096",
+        "title": "Chicago, original 1975 Broadway production, Playbill"
+      },
+      {
+        "url": "https://m.playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074",
+        "title": "Chicago, 1996 Broadway revival, Playbill"
+      },
+      {
+        "url": "https://www.concordtheatricals.co.uk/p/62461/chicago",
+        "title": "Chicago: Teen Edition, Concord Theatricals"
+      },
+      {
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=chicago",
+        "title": "Chicago (2002) dialogue transcript"
+      },
+      {
+        "url": "https://ccpa.cerritos.gov/media/5mlajoaj/chicago-program.pdf",
+        "title": "Chicago national tour program, Cerritos Center"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Roxie Hart",
+        "tier": 10,
+        "aliases": [
+          "roxie",
+          "roxy",
+          "roxy hart",
+          "roxanne",
+          "roxanne hart",
+          "roxi",
+          "rocksy",
+          "roxie heart",
+          "renee zellweger",
+          "zellweger"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "note": "Roxie is short for Roxanne."
+      },
+      {
+        "a": "Velma Kelly",
+        "tier": 10,
+        "aliases": [
+          "velma",
+          "kelly",
+          "vilma",
+          "velma kelley",
+          "vilma kelly",
+          "cicero",
+          "catherine zeta jones",
+          "zeta jones"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Billy Flynn",
+        "tier": 10,
+        "aliases": [
+          "billy",
+          "flynn",
+          "billy flinn",
+          "flinn",
+          "billy flin",
+          "the lawyer",
+          "lawyer",
+          "roxies lawyer",
+          "velmas lawyer",
+          "richard gere",
+          "gere"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "note": "His fee is $5,000. Jerry Orbach played him first."
+      },
+      {
+        "a": "Amos Hart",
+        "tier": 30,
+        "aliases": [
+          "amos",
+          "mr cellophane",
+          "mister cellophane",
+          "cellophane",
+          "cellophane man",
+          "roxies husband",
+          "andy",
+          "aimos",
+          "john c reilly"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "note": "Sings Mister Cellophane. In the movie his wife's lawyer keeps calling him Andy."
+      },
+      {
+        "a": "Matron Mama Morton",
+        "tier": 30,
+        "aliases": [
+          "mama morton",
+          "mama",
+          "morton",
+          "matron",
+          "the matron",
+          "matron morton",
+          "big mama",
+          "momma morton",
+          "mamma morton",
+          "momma",
+          "the warden",
+          "warden",
+          "queen latifah"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Runs the cell block and takes bribes. Also a booking agent."
+      },
+      {
+        "a": "Mary Sunshine",
+        "tier": 30,
+        "aliases": [
+          "mary",
+          "sunshine",
+          "miss sunshine",
+          "ms sunshine",
+          "mary sunshiney",
+          "sob sister",
+          "christine baranski",
+          "baranski"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "In most stage productions she is revealed to be a man at the end."
+      },
+      {
+        "a": "Fred Casely",
+        "tier": 30,
+        "aliases": [
+          "fred",
+          "casely",
+          "fred casley",
+          "casley",
+          "fred caseley",
+          "fred cassidy",
+          "freddy",
+          "furniture salesman",
+          "the furniture guy",
+          "roxies boyfriend",
+          "roxies lover",
+          "dominic west"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Sells furniture. Falsely claims he knows people at the nightclub."
+      },
+      {
+        "a": "Go-To-Hell Kitty",
+        "tier": 60,
+        "aliases": [
+          "kitty",
+          "kitty baxter",
+          "baxter",
+          "miss baxter",
+          "go to hell kitty",
+          "kitty go to hell",
+          "the heiress",
+          "heiress",
+          "pineapple heiress",
+          "lucy liu"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "note": "Go-To-Hell Kitty on stage, Kitty Baxter in the movie. Her mother owns pineapples."
+      },
+      {
+        "a": "The Hunyak",
+        "tier": 60,
+        "aliases": [
+          "hunyak",
+          "hunyack",
+          "honyak",
+          "hunyuk",
+          "hunniak",
+          "katalin",
+          "katalin helinszki",
+          "katalin helinski",
+          "helinszki",
+          "helinski",
+          "katalin hunyak",
+          "uh uh",
+          "not guilty",
+          "the hungarian",
+          "hungarian woman",
+          "hungarian girl",
+          "the ballerina"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "note": "The only English she speaks is not guilty."
+      },
+      {
+        "a": "Mona",
+        "tier": 60,
+        "aliases": [
+          "mona lipschitz",
+          "moana",
+          "mya",
+          "mya harrison",
+          "als girlfriend"
+        ],
+        "src": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Last in line in the Cell Block Tango. Her word is Lipschitz."
+      },
+      {
+        "a": "Liz",
+        "tier": 60,
+        "aliases": [
+          "lizz",
+          "lizzie",
+          "pop",
+          "pop girl",
+          "the gum girl",
+          "susan misner"
+        ],
+        "src": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Her word in the Cell Block Tango is Pop."
+      },
+      {
+        "a": "Annie",
+        "tier": 60,
+        "aliases": [
+          "anny",
+          "annie young",
+          "six",
+          "ani",
+          "the arsenic girl",
+          "denise faye"
+        ],
+        "src": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Her word in the Cell Block Tango is Six, as in six wives."
+      },
+      {
+        "a": "June",
+        "tier": 60,
+        "aliases": [
+          "squish",
+          "squish girl",
+          "deidre goodwin"
+        ],
+        "src": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Her word in the Cell Block Tango is Squish."
+      },
+      {
+        "a": "The Merry Murderesses",
+        "tier": 60,
+        "aliases": [
+          "merry murderesses",
+          "murderesses",
+          "murderess",
+          "cell block girls",
+          "cell block tango girls",
+          "the cell block tango women",
+          "inmates",
+          "inmate",
+          "prisoners",
+          "prisoner"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "a": "Bandleader",
+        "tier": 60,
+        "aliases": [
+          "band leader",
+          "the band leader",
+          "conductor",
+          "master of ceremonies",
+          "emcee",
+          "mc",
+          "narrator",
+          "piano player",
+          "taye diggs"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "Taye Diggs introduces every number in the movie."
+      },
+      {
+        "a": "Martin Harrison",
+        "tier": 85,
+        "aliases": [
+          "harrison",
+          "da",
+          "the da",
+          "district attorney",
+          "assistant district attorney",
+          "prosecutor",
+          "the prosecutor",
+          "da harrison",
+          "mr harrison",
+          "prosecuting attorney",
+          "colm feore"
+        ],
+        "src": [
+          1,
+          2,
+          5,
+          7
+        ],
+        "note": "On stage the prosecutor sometimes doubles as the master of ceremonies."
+      },
+      {
+        "a": "Judge",
+        "tier": 60,
+        "aliases": [
+          "the judge",
+          "your honor",
+          "his honor",
+          "trial judge"
+        ],
+        "src": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "a": "Reporter",
+        "tier": 60,
+        "aliases": [
+          "reporters",
+          "the reporters",
+          "press",
+          "the press",
+          "journalist",
+          "journalists",
+          "newspaper reporter",
+          "gun reporter",
+          "groin reporter",
+          "paparazzi"
+        ],
+        "src": [
+          3,
+          7
+        ],
+        "note": "The movie credits include a Groin Reporter."
+      },
+      {
+        "a": "Jury",
+        "tier": 60,
+        "aliases": [
+          "the jury",
+          "juror",
+          "jurors",
+          "jury foreman",
+          "foreman",
+          "jury member",
+          "jury man"
+        ],
+        "src": [
+          3,
+          6
+        ],
+        "note": "The Broadway revival bills The Jury as a single role."
+      },
+      {
+        "a": "Chorus Dancers",
+        "tier": 60,
+        "aliases": [
+          "dancer",
+          "dancers",
+          "chorus",
+          "ensemble",
+          "chorus girl",
+          "chorus girls",
+          "chorus boy",
+          "fan dancer",
+          "fan dancers",
+          "showgirl",
+          "backup dancer",
+          "backup dancers"
+        ],
+        "src": [
+          0,
+          3,
+          7
+        ]
+      },
+      {
+        "a": "Veronica Kelly",
+        "tier": 60,
+        "aliases": [
+          "veronica",
+          "velmas sister",
+          "the sister",
+          "kelly sister",
+          "the kelly sisters",
+          "ronnie kelly"
+        ],
+        "src": [
+          1,
+          3,
+          4,
+          8
+        ],
+        "note": "The other half of the Kelly Sisters. She and Velma had a double act."
+      },
+      {
+        "a": "Charlie",
+        "tier": 85,
+        "aliases": [
+          "charley",
+          "velmas husband",
+          "charlie kelly"
+        ],
+        "src": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Al Lipschitz",
+        "tier": 60,
+        "aliases": [
+          "alvin lipschitz",
+          "lipschitz",
+          "alvin",
+          "lipshitz",
+          "lipschits",
+          "lipshits",
+          "al",
+          "al lipshitz",
+          "monas boyfriend",
+          "monas husband"
+        ],
+        "src": [
+          1,
+          3,
+          4
+        ],
+        "note": "An artist, and the reason Mona's word is Lipschitz."
+      },
+      {
+        "a": "Bernie",
+        "tier": 60,
+        "aliases": [
+          "berny",
+          "bernie the gum guy",
+          "lizs husband",
+          "liz husband",
+          "gum guy",
+          "gum popper",
+          "the gum chewer"
+        ],
+        "src": [
+          1,
+          3,
+          4
+        ],
+        "note": "Known for one habit: popping his gum."
+      },
+      {
+        "a": "Ezekiel Young",
+        "tier": 85,
+        "aliases": [
+          "ezekiel",
+          "ezekial",
+          "ezekial young",
+          "zeke",
+          "young",
+          "ezekiel yung",
+          "the mormon",
+          "mormon guy",
+          "annies boyfriend",
+          "annies husband"
+        ],
+        "src": [
+          1,
+          3,
+          4
+        ],
+        "note": "From Salt Lake City. Said he was single, had six wives."
+      },
+      {
+        "a": "Wilbur",
+        "tier": 85,
+        "aliases": [
+          "wilber",
+          "wilbert",
+          "wilbur the husband",
+          "junes husband",
+          "wilbor"
+        ],
+        "src": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Sergeant Fogarty",
+        "tier": 85,
+        "aliases": [
+          "fogarty",
+          "sgt fogarty",
+          "officer fogarty",
+          "fogerty",
+          "sergeant fogerty",
+          "detective",
+          "police officer",
+          "policeman",
+          "cop",
+          "the cop",
+          "police",
+          "sergeant"
+        ],
+        "src": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "a": "Harry",
+        "tier": 85,
+        "aliases": [
+          "kittys husband",
+          "kitty baxters husband",
+          "harry baxter"
+        ],
+        "src": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "a": "Aaron",
+        "tier": 85,
+        "aliases": [
+          "aron",
+          "arron",
+          "hunyaks lawyer",
+          "public defender",
+          "court appointed lawyer"
+        ],
+        "src": [
+          2,
+          5,
+          7
+        ],
+        "note": "The Hunyak's court appointed lawyer."
+      },
+      {
+        "a": "Court Clerk",
+        "tier": 85,
+        "aliases": [
+          "clerk",
+          "the clerk",
+          "clerk of the court",
+          "court clark"
+        ],
+        "src": [
+          3,
+          5,
+          7
+        ],
+        "note": "Swears in witnesses with a mumbled blah, blah, truth, truth."
+      },
+      {
+        "a": "Bailiff",
+        "tier": 85,
+        "aliases": [
+          "the bailiff",
+          "baliff",
+          "bailif",
+          "court officer"
+        ],
+        "src": [
+          3,
+          6,
+          9
+        ]
+      },
+      {
+        "a": "Doctor",
+        "tier": 85,
+        "aliases": [
+          "the doctor",
+          "dr",
+          "doc",
+          "physician",
+          "roxies doctor"
+        ],
+        "src": [
+          0,
+          3,
+          6,
+          9
+        ]
+      },
+      {
+        "a": "Nickie",
+        "tier": 85,
+        "aliases": [
+          "nicky",
+          "nikki",
+          "nicki",
+          "chita rivera",
+          "chita"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "Chita Rivera's movie cameo. She was the first Velma on Broadway."
+      },
+      {
+        "a": "Mrs. Borusewicz",
+        "tier": 100,
+        "aliases": [
+          "borusewicz",
+          "mrs borusewitz",
+          "miss borusewicz",
+          "borusewitz",
+          "neighbor",
+          "the neighbor",
+          "roxies neighbor",
+          "nosy neighbor"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "The neighbor across the hall from the Harts."
+      },
+      {
+        "a": "Milkman",
+        "tier": 85,
+        "aliases": [
+          "the milkman",
+          "milk man",
+          "junes milkman"
+        ],
+        "src": [
+          1,
+          4,
+          7
+        ],
+        "note": "June's husband thinks she is seeing him. The song never settles it."
+      },
+      {
+        "a": "Ruth",
+        "tier": 100,
+        "aliases": [
+          "ruthie",
+          "ruth from cell block tango"
+        ],
+        "src": [
+          4
+        ],
+        "note": "First on the list of people Al was seeing."
+      },
+      {
+        "a": "Gladys",
+        "tier": 100,
+        "aliases": [
+          "gladis",
+          "gladdis",
+          "gladyss"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Rosemary",
+        "tier": 100,
+        "aliases": [
+          "rose mary",
+          "rosemarie",
+          "rosmary"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Irving",
+        "tier": 85,
+        "aliases": [
+          "irvin",
+          "erving",
+          "irvine"
+        ],
+        "src": [
+          4
+        ],
+        "note": "The surprise last name on Mona's list."
+      },
+      {
+        "a": "Photographer",
+        "tier": 85,
+        "aliases": [
+          "police photographer",
+          "newspaper photographer",
+          "cameraman",
+          "camera man",
+          "photographers"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Prison Guard",
+        "tier": 85,
+        "aliases": [
+          "guard",
+          "guards",
+          "jail guard",
+          "prison guards",
+          "jailer"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Prison Clerk",
+        "tier": 100,
+        "aliases": [
+          "jail clerk",
+          "prison clark",
+          "jailhouse clerk"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Stage Manager",
+        "tier": 85,
+        "aliases": [
+          "the stage manager",
+          "stagemanager",
+          "backstage manager"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Club Owner",
+        "tier": 100,
+        "aliases": [
+          "nightclub owner",
+          "nightclub manager",
+          "club manager",
+          "onyx manager",
+          "onyx owner"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Newsboy",
+        "tier": 100,
+        "aliases": [
+          "news boy",
+          "paperboy",
+          "paper boy",
+          "newsie"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Newsreel Announcer",
+        "tier": 100,
+        "aliases": [
+          "announcer",
+          "radio announcer",
+          "news announcer",
+          "newsreel narrator"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Auctioneer",
+        "tier": 100,
+        "aliases": [
+          "the auctioneer",
+          "auction guy",
+          "auctioner"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Billy's Assistant",
+        "tier": 100,
+        "aliases": [
+          "billy flynns assistant",
+          "flynns assistant",
+          "lawyers assistant",
+          "billy assistant"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Billy's Secretary",
+        "tier": 100,
+        "aliases": [
+          "secretary",
+          "flynns secretary",
+          "billy flynns secretary",
+          "receptionist",
+          "lawyers secretary"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Harrison's Assistant",
+        "tier": 100,
+        "aliases": [
+          "harrison assistant",
+          "das assistant",
+          "prosecutors assistant"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Hunyak's Husband",
+        "tier": 100,
+        "aliases": [
+          "the hunyaks husband",
+          "hunyak husband",
+          "hungarian husband",
+          "katalins husband"
+        ],
+        "src": [
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Woman Shooter",
+        "tier": 100,
+        "aliases": [
+          "the shooter",
+          "shooter",
+          "woman who shoots her lawyer",
+          "courthouse shooter",
+          "lady shooter"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Bare Woman",
+        "tier": 100,
+        "aliases": [
+          "bare women",
+          "bare woman 1",
+          "bare woman 2",
+          "the mistresses",
+          "mistress",
+          "kittys husbands mistresses",
+          "harrys mistress",
+          "naked woman"
+        ],
+        "src": [
+          1,
+          3
+        ],
+        "note": "The movie credits Bare Woman #1 and Bare Woman #2."
+      },
+      {
+        "a": "Perfume Lady",
+        "tier": 100,
+        "aliases": [
+          "perfume woman",
+          "perfume girl",
+          "the perfume lady"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Sailor",
+        "tier": 100,
+        "aliases": [
+          "the sailor",
+          "navy guy",
+          "sailer"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Acrobat",
+        "tier": 100,
+        "aliases": [
+          "acrobats",
+          "the acrobat",
+          "acrobatic dancer"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Al Capelli",
+        "tier": 100,
+        "aliases": [
+          "capelli",
+          "cappelli",
+          "al cappelli",
+          "the gangster",
+          "gangster",
+          "mobster"
+        ],
+        "src": [
+          8
+        ],
+        "note": "The gangster Roxie dated. It made the papers, and she kept the clipping."
+      },
+      {
+        "a": "Fred Casely's Wife",
+        "tier": 100,
+        "aliases": [
+          "mrs casely",
+          "freds wife",
+          "casely kids",
+          "fred caselys kids",
+          "little caselys",
+          "freds kids"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Mentioned once, along with five little Caselys."
+      },
+      {
+        "a": "Roxie's Baby",
+        "tier": 85,
+        "aliases": [
+          "baby",
+          "the baby",
+          "roxies fake baby",
+          "fake baby",
+          "unborn baby",
+          "roxies child",
+          "roxies kid"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Gets a whole song, Me and My Baby. Does not exist."
+      },
+      {
+        "a": "Henry Glassman",
+        "tier": 100,
+        "aliases": [
+          "glassman",
+          "henry glasman",
+          "agent",
+          "theatrical agent",
+          "talent agent"
+        ],
+        "src": [
+          0
+        ],
+        "note": "An agent who also served as M.C. Cut before Broadway."
+      }
+    ]
+  },
+  {
+    "id": "people-space-jam",
+    "category": "people",
+    "prompt": "Name someone in Space Jam.",
+    "hint": "The 1996 one. Players, Tunes, aliens and actors count.",
+    "rule": "Accept any person or character who appears or is heard in the 1996 film Space Jam: NBA players and coaches, broadcasters, Looney Tunes on the team or in the crowd, Monstars and Nerdlucks, live action roles, and the actors who play or voice them (as aliases). Reject crew, soundtrack artists, and anyone only in the 2021 sequel, such as LeBron James.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Space_Jam",
+        "title": "Space Jam, Wikipedia"
+      },
+      {
+        "url": "https://www.themoviedb.org/movie/2300-space-jam/cast",
+        "title": "Space Jam (1996) cast and crew, TMDB"
+      },
+      {
+        "url": "https://www.spacejam.com/1996/cmp/lineup/badguys.html",
+        "title": "The Bad Guys, official Space Jam site, 1996"
+      },
+      {
+        "url": "https://www.spacejam.com/1996/cmp/lineup/castbios.html",
+        "title": "Cast Bios, official Space Jam site, 1996"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lola_Bunny",
+        "title": "Lola Bunny, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner",
+        "title": "Wile E. Coyote and the Road Runner, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Granny_(Looney_Tunes)",
+        "title": "Granny (Looney Tunes), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Speedy_Gonzales",
+        "title": "Speedy Gonzales, Wikipedia"
+      },
+      {
+        "url": "https://www.spacejam.com/1996/cmp/lineup/zilch.html",
+        "title": "The Nerdluck Zilch, official Space Jam site, 1996"
+      },
+      {
+        "url": "https://www.spacejam.com/1996/cmp/lineup/null.html",
+        "title": "The Nerdluck Null, official Space Jam site, 1996"
+      },
+      {
+        "url": "https://www.spacejam.com/1996/cmp/lineup/void.html",
+        "title": "The Nerdluck Void, official Space Jam site, 1996"
+      },
+      {
+        "url": "https://www.spacejam.com/1996/cmp/lineup/nada.html",
+        "title": "The Nerdluck Nada, official Space Jam site, 1996"
+      },
+      {
+        "url": "https://pt.wikipedia.org/wiki/Space_Jam",
+        "title": "Space Jam, Portuguese Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Barnyard_Dawg",
+        "title": "Barnyard Dawg, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hubie_and_Bertie",
+        "title": "Hubie and Bertie, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Witch_Hazel_(Looney_Tunes)",
+        "title": "Witch Hazel (Looney Tunes), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sniffles_(Merrie_Melodies)",
+        "title": "Sniffles (Merrie Melodies), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Beaky_Buzzard",
+        "title": "Beaky Buzzard, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gossamer_(Looney_Tunes)",
+        "title": "Gossamer (Looney Tunes), Wikipedia"
+      },
+      {
+        "url": "https://it.wikipedia.org/wiki/Michigan_J._Frog",
+        "title": "Michigan J. Frog, Italian Wikipedia"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Michigan_J._Frog",
+        "title": "Michigan J. Frog, Spanish Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters",
+        "title": "List of Looney Tunes and Merrie Melodies characters, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Claude_Cat",
+        "title": "Claude Cat, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Marc_Antony_and_Pussyfoot",
+        "title": "Marc Antony and Pussyfoot, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Goofy_Gophers",
+        "title": "Goofy Gophers, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Miss_Prissy",
+        "title": "Miss Prissy, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Henery_Hawk",
+        "title": "Henery Hawk, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Charlie_Dog",
+        "title": "Charlie Dog, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cecil_Turtle",
+        "title": "Cecil Turtle, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ralph_Wolf_and_Sam_Sheepdog",
+        "title": "Ralph Wolf and Sam Sheepdog, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Penelope_Pussycat",
+        "title": "Penelope Pussycat, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hippety_Hopper",
+        "title": "Hippety Hopper, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sylvester_Jr.",
+        "title": "Sylvester Jr., Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Egghead_Jr.",
+        "title": "Egghead Jr., Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bosko",
+        "title": "Bosko, Wikipedia"
+      },
+      {
+        "url": "https://www.cbr.com/space-jam-original-trivia-facts/",
+        "title": "10 Things You Didn't Know About The Original Space Jam, CBR"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Michael Jordan",
+        "tier": 10,
+        "aliases": [
+          "mj",
+          "jordan",
+          "air jordan",
+          "micheal jordan",
+          "michael jordon",
+          "michael",
+          "his airness"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "His first feature film. The official cast bio lists him as himself."
+      },
+      {
+        "a": "Bugs Bunny",
+        "tier": 10,
+        "aliases": [
+          "bugs",
+          "bug bunny",
+          "bugs buny",
+          "billy west",
+          "the rabbit"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "The official cast bios list him \"as himself\" too, with a 1958 Oscar."
+      },
+      {
+        "a": "Lola Bunny",
+        "tier": 10,
+        "aliases": [
+          "lola",
+          "lola buny",
+          "girl bunny",
+          "kath soucie"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "Space Jam was her first appearance anywhere."
+      },
+      {
+        "a": "Daffy Duck",
+        "tier": 30,
+        "aliases": [
+          "daffy",
+          "daffy the duck",
+          "dafy duck",
+          "dee bradley baker"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Porky Pig",
+        "tier": 30,
+        "aliases": [
+          "porky",
+          "porkey pig",
+          "porky the pig",
+          "bob bergen"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tweety",
+        "tier": 30,
+        "aliases": [
+          "tweety bird",
+          "tweetie",
+          "tweetie bird",
+          "tweety pie",
+          "the yellow bird"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tasmanian Devil",
+        "tier": 30,
+        "aliases": [
+          "taz",
+          "tazmanian devil",
+          "tasmanian",
+          "the taz",
+          "tasmania devil",
+          "tazz"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sylvester",
+        "tier": 60,
+        "aliases": [
+          "sylvester the cat",
+          "silvester",
+          "sylvester cat",
+          "sylvestor",
+          "puddy tat"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Elmer Fudd",
+        "tier": 60,
+        "aliases": [
+          "elmer",
+          "fudd",
+          "elmer fud",
+          "elmur fudd",
+          "elmer the hunter"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Yosemite Sam",
+        "tier": 60,
+        "aliases": [
+          "sam",
+          "yosemite",
+          "yosamite sam",
+          "yosemity sam",
+          "cowboy sam"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Marvin the Martian",
+        "tier": 60,
+        "aliases": [
+          "marvin",
+          "the martian",
+          "marvin martian",
+          "martian"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Foghorn Leghorn",
+        "tier": 60,
+        "aliases": [
+          "foghorn",
+          "leghorn",
+          "the rooster",
+          "fog horn leg horn",
+          "bill farmer"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Road Runner",
+        "tier": 60,
+        "aliases": [
+          "roadrunner",
+          "the roadrunner",
+          "road runer",
+          "beep beep",
+          "meep meep"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Wile E. Coyote",
+        "tier": 60,
+        "aliases": [
+          "wile e coyote",
+          "coyote",
+          "wiley coyote",
+          "wily coyote",
+          "wile coyote",
+          "willy coyote",
+          "wiley e coyote"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Pepé Le Pew",
+        "tier": 60,
+        "aliases": [
+          "pepe le pew",
+          "pepe",
+          "le pew",
+          "pepe la pew",
+          "pepe le pu",
+          "the skunk",
+          "maurice lamarche"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Granny",
+        "tier": 60,
+        "aliases": [
+          "grandma",
+          "granny looney tunes",
+          "tweetys granny",
+          "tweetys owner",
+          "june foray"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ],
+        "note": "Puts on a cheerleader uniform for the Tune Squad."
+      },
+      {
+        "a": "Speedy Gonzales",
+        "tier": 60,
+        "aliases": [
+          "speedy",
+          "speedy gonzalez",
+          "gonzales",
+          "gonzalez",
+          "spedy gonzales"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Bill Murray",
+        "tier": 30,
+        "aliases": [
+          "murray",
+          "bill murry",
+          "bill murphy",
+          "billy murray"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Enters the final game with ten seconds left and the Tune Squad a player short."
+      },
+      {
+        "a": "Charles Barkley",
+        "tier": 30,
+        "aliases": [
+          "barkley",
+          "sir charles",
+          "chuck barkley",
+          "charles barkly",
+          "charles berkley"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Monstars",
+        "tier": 30,
+        "aliases": [
+          "monstars",
+          "monstar",
+          "monsters",
+          "the monsters",
+          "alien",
+          "aliens",
+          "the aliens"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Each one runs on talent stolen from an NBA player."
+      },
+      {
+        "a": "The Nerdlucks",
+        "tier": 60,
+        "aliases": [
+          "nerdlucks",
+          "nerdluck",
+          "nerd lucks",
+          "the little aliens",
+          "small aliens",
+          "tiny aliens"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "They worked at a failing amusement park called Moron Mountain."
+      },
+      {
+        "a": "Swackhammer",
+        "tier": 60,
+        "aliases": [
+          "mr swackhammer",
+          "danny devito",
+          "devito",
+          "danny de vito",
+          "swack hammer",
+          "shwackhammer",
+          "the alien boss"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Danny DeVito, as the boss of an amusement park called Moron Mountain."
+      },
+      {
+        "a": "Stan Podolak",
+        "tier": 60,
+        "aliases": [
+          "stan",
+          "podolak",
+          "wayne knight",
+          "newman",
+          "newman from seinfeld",
+          "stan podolack",
+          "the publicist",
+          "jordans assistant"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Wayne Knight. The official site has to clarify that he is not really called Newman."
+      },
+      {
+        "a": "Larry Bird",
+        "tier": 60,
+        "aliases": [
+          "bird",
+          "larry byrd",
+          "larry legend",
+          "larry burd"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "His big scene is a round of golf with Jordan and Bill Murray."
+      },
+      {
+        "a": "Patrick Ewing",
+        "tier": 60,
+        "aliases": [
+          "ewing",
+          "pat ewing",
+          "patrick ewings",
+          "patric ewing"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Muggsy Bogues",
+        "tier": 60,
+        "aliases": [
+          "muggsy",
+          "bogues",
+          "mugsy bogues",
+          "tyrone bogues",
+          "mugsy",
+          "muggsy bogs",
+          "muggsy boggs"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Shawn Bradley",
+        "tier": 85,
+        "aliases": [
+          "bradley",
+          "sean bradley",
+          "shaun bradley",
+          "the tall white guy"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Larry Johnson",
+        "tier": 85,
+        "aliases": [
+          "johnson",
+          "grandmama",
+          "lj",
+          "larry johnston",
+          "larry jonson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pound",
+        "tier": 85,
+        "aliases": [
+          "the orange one",
+          "orange monstar",
+          "orange nerdluck",
+          "zilch",
+          "darnell suttles",
+          "jocelyn blue"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ],
+        "note": "The official site calls the orange one Zilch instead."
+      },
+      {
+        "a": "Bang",
+        "tier": 85,
+        "aliases": [
+          "the green one",
+          "green monstar",
+          "green nerdluck",
+          "null",
+          "joey camen",
+          "june melby"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "The official site calls the green one Null and has him down as a worrier."
+      },
+      {
+        "a": "Bupkus",
+        "tier": 85,
+        "aliases": [
+          "the purple one",
+          "purple monstar",
+          "purple nerdluck",
+          "bupkis",
+          "bupkiss",
+          "dorian harewood",
+          "catherine reitman"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The small version is voiced by Catherine Reitman, daughter of the producer."
+      },
+      {
+        "a": "Blanko",
+        "tier": 85,
+        "aliases": [
+          "the blue one",
+          "blue monstar",
+          "blue nerdluck",
+          "blanco",
+          "void",
+          "steve kehela",
+          "charity james"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "The official site calls the blue one Void and makes fun of his posture."
+      },
+      {
+        "a": "Nawt",
+        "tier": 85,
+        "aliases": [
+          "the red one",
+          "red monstar",
+          "red nerdluck",
+          "naught",
+          "nada",
+          "tk carter",
+          "colleen wainwright"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ],
+        "note": "The official site calls the red one Nada and has him as the keen one."
+      },
+      {
+        "a": "Juanita Jordan",
+        "tier": 85,
+        "aliases": [
+          "juanita",
+          "theresa randle",
+          "jordans wife",
+          "michael jordans wife",
+          "mjs wife",
+          "teresa randle"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jeffrey Jordan",
+        "tier": 100,
+        "aliases": [
+          "jeffrey",
+          "jeffery jordan",
+          "jeff jordan",
+          "jordans son",
+          "manner washington",
+          "jordans oldest kid",
+          "jordans kids",
+          "michael jordans kids"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Marcus Jordan",
+        "tier": 100,
+        "aliases": [
+          "marcus",
+          "eric gordon",
+          "markus jordan",
+          "jordans younger son"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jasmine Jordan",
+        "tier": 100,
+        "aliases": [
+          "jasmine",
+          "penny bae bridges",
+          "jordans daughter",
+          "jazmin jordan",
+          "jasmin jordan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "James Jordan",
+        "tier": 85,
+        "aliases": [
+          "james r jordan",
+          "jordans dad",
+          "jordans father",
+          "michael jordans dad",
+          "mjs dad",
+          "thom barry",
+          "james jordan sr"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Young Michael Jordan",
+        "tier": 85,
+        "aliases": [
+          "brandon hammond",
+          "kid michael jordan",
+          "little michael jordan",
+          "kid jordan",
+          "young jordan",
+          "young mj",
+          "child michael jordan"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Brandon Hammond, playing Jordan at age ten."
+      },
+      {
+        "a": "Charles the dog",
+        "tier": 100,
+        "aliases": [
+          "jordans dog",
+          "the dog",
+          "jordans bulldog",
+          "frank welker",
+          "charles the bulldog"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The Jordan family bulldog, voiced by Frank Welker."
+      },
+      {
+        "a": "Shaquille O'Neal",
+        "tier": 85,
+        "aliases": [
+          "shaq",
+          "shaquille",
+          "oneal",
+          "shaquile oneal",
+          "shaquille oneil",
+          "shaquille o neal"
+        ],
+        "src": [
+          1,
+          12
+        ],
+        "note": "Seen chasing the ball for Orlando when Jordan returns to the Bulls. Uncredited."
+      },
+      {
+        "a": "Scottie Pippen",
+        "tier": 60,
+        "aliases": [
+          "pippen",
+          "scottie",
+          "scotty pippen",
+          "scottie pippin",
+          "pippin"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Uncredited."
+      },
+      {
+        "a": "Steve Kerr",
+        "tier": 85,
+        "aliases": [
+          "kerr",
+          "steve ker",
+          "steven kerr",
+          "steve curr"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Luc Longley",
+        "tier": 85,
+        "aliases": [
+          "longley",
+          "luke longley",
+          "luc longly",
+          "longly"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bill Wennington",
+        "tier": 100,
+        "aliases": [
+          "wennington",
+          "bill wenington",
+          "bill winnington",
+          "wenington"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Horace Grant",
+        "tier": 85,
+        "aliases": [
+          "horace",
+          "horrace grant",
+          "grant",
+          "horus grant"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Alonzo Mourning",
+        "tier": 85,
+        "aliases": [
+          "mourning",
+          "alonzo",
+          "zo",
+          "alonzo morning",
+          "alonso mourning"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Charles Oakley",
+        "tier": 85,
+        "aliases": [
+          "oakley",
+          "charles oakly",
+          "oak",
+          "charlie oakley"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Danny Ainge",
+        "tier": 85,
+        "aliases": [
+          "ainge",
+          "dan ainge",
+          "danny ange",
+          "danny aing"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "A.C. Green",
+        "tier": 100,
+        "aliases": [
+          "ac green",
+          "a c green",
+          "green",
+          "ac greene"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Vlade Divac",
+        "tier": 85,
+        "aliases": [
+          "vlade",
+          "divac",
+          "vlad divac",
+          "vlade divacs",
+          "vladi divac"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cedric Ceballos",
+        "tier": 100,
+        "aliases": [
+          "ceballos",
+          "cedric",
+          "cedric cebalos",
+          "cedric caballos"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Derek Harper",
+        "tier": 100,
+        "aliases": [
+          "harper",
+          "derrick harper",
+          "derek harpur",
+          "derick harper"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jeff Malone",
+        "tier": 100,
+        "aliases": [
+          "malone",
+          "jeff mallone",
+          "jeffrey malone"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brian Shaw",
+        "tier": 100,
+        "aliases": [
+          "shaw",
+          "bryan shaw",
+          "b shaw"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anthony Miller",
+        "tier": 100,
+        "aliases": [
+          "miller",
+          "pig miller",
+          "antony miller"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sharone Wright",
+        "tier": 100,
+        "aliases": [
+          "sharone",
+          "wright",
+          "sharon wright",
+          "sharrone wright"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Del Harris",
+        "tier": 100,
+        "aliases": [
+          "harris",
+          "coach harris",
+          "lakers coach",
+          "dell harris"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Paul Westphal",
+        "tier": 100,
+        "aliases": [
+          "westphal",
+          "coach westphal",
+          "suns coach",
+          "paul westfall"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ahmad Rashad",
+        "tier": 85,
+        "aliases": [
+          "rashad",
+          "ahmad",
+          "ahmed rashad",
+          "ahmad rashaad"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Jim Rome",
+        "tier": 100,
+        "aliases": [
+          "rome",
+          "jimmy rome",
+          "jim romo"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Patricia Heaton",
+        "tier": 85,
+        "aliases": [
+          "heaton",
+          "patricia heeton",
+          "woman fan",
+          "the mom from everybody loves raymond",
+          "debra from everybody loves raymond"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A fan at a Knicks and Suns game."
+      },
+      {
+        "a": "Dan Castellaneta",
+        "tier": 100,
+        "aliases": [
+          "castellaneta",
+          "dan castellanetta",
+          "homer simpson",
+          "male fan",
+          "fan",
+          "knicks fan",
+          "homer simpsons voice"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A fan at a Knicks and Suns game."
+      },
+      {
+        "a": "Jordan's housekeeper",
+        "tier": 100,
+        "aliases": [
+          "housekeeper",
+          "the housekeeper",
+          "bebe drake",
+          "jordans maid",
+          "the maid",
+          "the nanny"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The psychiatrist",
+        "tier": 100,
+        "aliases": [
+          "psychiatrist",
+          "albert hague",
+          "therapist",
+          "the therapist",
+          "shrink",
+          "psychologist"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The fortune teller",
+        "tier": 100,
+        "aliases": [
+          "female seer",
+          "seer",
+          "linda lutz",
+          "psychic",
+          "the psychic",
+          "medium",
+          "fortune teller"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The doctor",
+        "tier": 100,
+        "aliases": [
+          "doctor",
+          "michael alaimo",
+          "team doctor",
+          "nba doctor",
+          "kent kasper",
+          "the team doctor"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The basketball girl",
+        "tier": 100,
+        "aliases": [
+          "basketball girl",
+          "nicky mccrimmon",
+          "girl playing basketball",
+          "street basketball girl"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Little League girl",
+        "tier": 100,
+        "aliases": [
+          "little league girl",
+          "kelly vint castro",
+          "kelly vint",
+          "little league player",
+          "baseball girl"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The golfer",
+        "tier": 100,
+        "aliases": [
+          "golfer",
+          "william g schilling",
+          "william schilling",
+          "random golfer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The referee",
+        "tier": 100,
+        "aliases": [
+          "referee",
+          "nba referee",
+          "ref",
+          "the ref",
+          "james odonnell",
+          "nba ref"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Charlotte coach",
+        "tier": 100,
+        "aliases": [
+          "charlotte coach",
+          "david ursin",
+          "hornets coach",
+          "charlotte hornets coach"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The NBA commissioner",
+        "tier": 100,
+        "aliases": [
+          "commissioner",
+          "nba commissioner",
+          "douglas robert jackson",
+          "the commissioner"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The umpire",
+        "tier": 100,
+        "aliases": [
+          "umpire",
+          "ump",
+          "andre rosey brown",
+          "rosey brown",
+          "baseball umpire"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Stars catcher",
+        "tier": 100,
+        "aliases": [
+          "stars catcher",
+          "brad william henke",
+          "brad henke",
+          "opposing catcher",
+          "other teams catcher"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The owner's girlfriend",
+        "tier": 100,
+        "aliases": [
+          "owners girlfriend",
+          "connie ray",
+          "barons owners girlfriend",
+          "team owners girlfriend"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Barons manager",
+        "tier": 100,
+        "aliases": [
+          "barons manager",
+          "john roselius",
+          "baseball manager",
+          "birmingham barons manager"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Barons coach",
+        "tier": 100,
+        "aliases": [
+          "barons coach",
+          "joe bays",
+          "baseball coach",
+          "birmingham barons coach"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Barons catcher",
+        "tier": 100,
+        "aliases": [
+          "barons catcher",
+          "charles hoyes",
+          "birmingham barons catcher"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "A Barons player",
+        "tier": 100,
+        "aliases": [
+          "barons player",
+          "baseball player",
+          "barons teammate",
+          "luke torres",
+          "steven shenbaum",
+          "bean miller",
+          "dylan tucker",
+          "birmingham barons player"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The reporter",
+        "tier": 100,
+        "aliases": [
+          "reporter",
+          "michael rothhaar",
+          "journalist",
+          "a reporter",
+          "sports reporter"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The photographer",
+        "tier": 100,
+        "aliases": [
+          "photographer",
+          "amy chance",
+          "a photographer",
+          "cameraman"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The police officer",
+        "tier": 100,
+        "aliases": [
+          "police officer",
+          "barbara anne klein",
+          "cop",
+          "police",
+          "jim wise",
+          "police assistant",
+          "policeman"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Barons owner",
+        "tier": 100,
+        "aliases": [
+          "barons owner",
+          "charles hallahan",
+          "birmingham barons owner",
+          "baseball team owner",
+          "team owner"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Barnyard Dawg",
+        "tier": 100,
+        "aliases": [
+          "barnyard dog",
+          "barn yard dawg",
+          "dawg",
+          "foghorn leghorns dog",
+          "george p dog"
+        ],
+        "src": [
+          0,
+          13
+        ]
+      },
+      {
+        "a": "Hubie and Bertie",
+        "tier": 100,
+        "aliases": [
+          "hubie",
+          "bertie",
+          "hubie and burt",
+          "announcer",
+          "the announcers",
+          "the mice",
+          "announcers"
+        ],
+        "src": [
+          0,
+          1,
+          14
+        ],
+        "note": "Two mice who do the public address announcing for the big game."
+      },
+      {
+        "a": "Chester the Terrier",
+        "tier": 100,
+        "aliases": [
+          "chester",
+          "terrier",
+          "the terrier",
+          "chester the dog"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bull",
+        "tier": 100,
+        "aliases": [
+          "toro",
+          "the bull",
+          "toro the bull",
+          "bully",
+          "el toro"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Witch Hazel",
+        "tier": 85,
+        "aliases": [
+          "hazel",
+          "the witch",
+          "witch",
+          "which hazel",
+          "wich hazel"
+        ],
+        "src": [
+          0,
+          15
+        ]
+      },
+      {
+        "a": "Sniffles",
+        "tier": 100,
+        "aliases": [
+          "sniffles the mouse",
+          "sniffels",
+          "sniffle",
+          "sniffles mouse"
+        ],
+        "src": [
+          0,
+          1,
+          16
+        ],
+        "note": "Plays for the Tune Squad and gets squashed flat by a Monstar."
+      },
+      {
+        "a": "Beaky Buzzard",
+        "tier": 100,
+        "aliases": [
+          "beaky",
+          "buzzard",
+          "the buzzard",
+          "beeky buzzard",
+          "the vulture"
+        ],
+        "src": [
+          17
+        ],
+        "note": "A full member of the Tune Squad."
+      },
+      {
+        "a": "Gossamer",
+        "tier": 85,
+        "aliases": [
+          "the red monster",
+          "gossamer the monster",
+          "red hairy monster",
+          "gossimer",
+          "orange hairy monster",
+          "rudolph"
+        ],
+        "src": [
+          18
+        ],
+        "note": "Watches the big game from the crowd."
+      },
+      {
+        "a": "Michigan J. Frog",
+        "tier": 85,
+        "aliases": [
+          "michigan j frog",
+          "the frog",
+          "singing frog",
+          "frog",
+          "wb frog",
+          "michigan frog",
+          "hello my baby frog"
+        ],
+        "src": [
+          19,
+          20
+        ]
+      },
+      {
+        "a": "Pete Puma",
+        "tier": 100,
+        "aliases": [
+          "puma",
+          "pete the puma",
+          "peter puma",
+          "pete pumma"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "K-9",
+        "tier": 100,
+        "aliases": [
+          "k9",
+          "k 9",
+          "marvins dog",
+          "marvin the martians dog",
+          "martian dog"
+        ],
+        "src": [
+          21
+        ],
+        "note": "Marvin the Martian's dog, in the audience for the big game."
+      },
+      {
+        "a": "Rocky and Mugsy",
+        "tier": 100,
+        "aliases": [
+          "rocky",
+          "mugsy and rocky",
+          "the gangsters",
+          "gangsters",
+          "rocky and muggsy"
+        ],
+        "src": [
+          21
+        ],
+        "note": "Two gangsters, spotted in the film wearing rabbit ears."
+      },
+      {
+        "a": "Claude Cat",
+        "tier": 100,
+        "aliases": [
+          "claude",
+          "claude the cat",
+          "clyde cat",
+          "claud cat"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Marc Antony and Pussyfoot",
+        "tier": 100,
+        "aliases": [
+          "marc antony",
+          "pussyfoot",
+          "mark anthony",
+          "marc anthony",
+          "mark antony",
+          "marc antony and pussy foot"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Goofy Gophers",
+        "tier": 100,
+        "aliases": [
+          "gophers",
+          "the gophers",
+          "mac and tosh",
+          "tosh",
+          "mac",
+          "gopher"
+        ],
+        "src": [
+          24
+        ]
+      },
+      {
+        "a": "Miss Prissy",
+        "tier": 100,
+        "aliases": [
+          "prissy",
+          "the hen",
+          "miss prissy the hen",
+          "foghorns girlfriend"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Henery Hawk",
+        "tier": 100,
+        "aliases": [
+          "henry hawk",
+          "henery",
+          "the chicken hawk",
+          "chicken hawk",
+          "chickenhawk",
+          "little hawk"
+        ],
+        "src": [
+          26
+        ],
+        "note": "A brief cameo in the bleachers."
+      },
+      {
+        "a": "Charlie Dog",
+        "tier": 100,
+        "aliases": [
+          "charlie the dog",
+          "charley dog",
+          "charlie",
+          "charlie d dog"
+        ],
+        "src": [
+          27
+        ],
+        "note": "A crowd extra who still gets to throw the ball to Lola."
+      },
+      {
+        "a": "Cecil Turtle",
+        "tier": 85,
+        "aliases": [
+          "cecil",
+          "turtle",
+          "the turtle",
+          "the tortoise",
+          "cecil the turtle",
+          "tortoise"
+        ],
+        "src": [
+          28
+        ]
+      },
+      {
+        "a": "Sam Sheepdog",
+        "tier": 100,
+        "aliases": [
+          "sheepdog",
+          "the sheepdog",
+          "sam the sheepdog",
+          "ralph and sam",
+          "sheep dog"
+        ],
+        "src": [
+          29
+        ],
+        "note": "In the audience without his coworker, Ralph Wolf."
+      },
+      {
+        "a": "Penelope Pussycat",
+        "tier": 85,
+        "aliases": [
+          "penelope",
+          "pepes girlfriend",
+          "pepe le pews girlfriend",
+          "the black cat",
+          "penelope the cat"
+        ],
+        "src": [
+          30
+        ]
+      },
+      {
+        "a": "Hippety Hopper",
+        "tier": 100,
+        "aliases": [
+          "hippity hopper",
+          "hippety",
+          "the kangaroo",
+          "kangaroo",
+          "hippity hoper",
+          "baby kangaroo"
+        ],
+        "src": [
+          31
+        ]
+      },
+      {
+        "a": "Sylvester Jr.",
+        "tier": 100,
+        "aliases": [
+          "sylvester junior",
+          "sylvester jr",
+          "sylvesters son",
+          "sylvesters kid",
+          "junior"
+        ],
+        "src": [
+          32
+        ]
+      },
+      {
+        "a": "Egghead Jr.",
+        "tier": 100,
+        "aliases": [
+          "egghead",
+          "egghead junior",
+          "egg head jr",
+          "the smart chick",
+          "egghead jr"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Bosko",
+        "tier": 100,
+        "aliases": [
+          "bosco",
+          "bosko the talk ink kid",
+          "portrait of bosko"
+        ],
+        "src": [
+          34,
+          35
+        ],
+        "note": "Only as a portrait on a wall. He starred in the first Looney Tunes cartoon."
+      }
+    ]
   }
 ]

@@ -26284,5 +26284,4378 @@
     ]
    }
   ]
+ },
+ {
+  "id": "academics-national-lab",
+  "category": "academics",
+  "prompt": "Name a Department of Energy national lab.",
+  "hint": "There are 17, all in the U.S. UChicago helps run two.",
+  "rule": "Accept only the 17 laboratories the U.S. Department of Energy lists as its National Laboratories, under current or former names. Reject labs of other agencies or sponsors (NASA's Jet Propulsion Laboratory, MIT Lincoln Laboratory, Frederick National Laboratory for Cancer Research, Naval Research Laboratory, NCAR) and Energy Department sites that are not on that list, such as Hanford, Y-12 and the Nevada site.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.energy.gov/national-laboratories",
+    "title": "National Laboratories, Department of Energy"
+   },
+   {
+    "url": "https://ncses.nsf.gov/resource/master-gov-lists-ffrdc",
+    "title": "Master Government List of Federally Funded R&D Centers, NCSES"
+   },
+   {
+    "url": "https://www.fnal.gov/pub/about/index.html",
+    "title": "About Fermilab"
+   },
+   {
+    "url": "https://www.bnl.gov/about/history/",
+    "title": "Our History, Brookhaven National Laboratory"
+   },
+   {
+    "url": "https://www.energy.gov/science/office-science-national-laboratories",
+    "title": "Office of Science National Laboratories, Department of Energy"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Argonne National Laboratory",
+    "tier": 10,
+    "aliases": [
+     "argonne",
+     "argonne lab",
+     "argonne national lab",
+     "anl",
+     "argone",
+     "argon",
+     "argon national lab",
+     "lemont"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Fermilab",
+    "tier": 10,
+    "aliases": [
+     "fermi",
+     "fermi lab",
+     "fermi national lab",
+     "fermi national accelerator laboratory",
+     "fermi national accelerator lab",
+     "fermi national laboratory",
+     "fnal",
+     "batavia"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "note": "UChicago is a partner in running it. The lab keeps a public bison camera."
+   },
+   {
+    "a": "Los Alamos National Laboratory",
+    "tier": 30,
+    "aliases": [
+     "los alamos",
+     "los alamos lab",
+     "los alamos national lab",
+     "lanl",
+     "alamos",
+     "los alamo",
+     "los almos"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Oak Ridge National Laboratory",
+    "tier": 30,
+    "aliases": [
+     "oak ridge",
+     "oakridge",
+     "oak ridge lab",
+     "oak ridge national lab",
+     "ornl",
+     "oakridge national lab"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Lawrence Livermore National Laboratory",
+    "tier": 30,
+    "aliases": [
+     "lawrence livermore",
+     "livermore",
+     "livermore lab",
+     "lawrence livermore lab",
+     "lawrence livermore national lab",
+     "llnl",
+     "livermore national lab",
+     "livermoor"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lawrence Berkeley National Laboratory",
+    "tier": 30,
+    "aliases": [
+     "berkeley",
+     "berkeley lab",
+     "lawrence berkeley",
+     "lawrence berkeley lab",
+     "lawrence berkeley national lab",
+     "lbnl",
+     "lbl",
+     "berkeley national lab",
+     "berkley",
+     "berkley lab"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "The oldest of the national labs. It dates to 1931."
+   },
+   {
+    "a": "Brookhaven National Laboratory",
+    "tier": 60,
+    "aliases": [
+     "brookhaven",
+     "brook haven",
+     "brookhaven lab",
+     "brookhaven national lab",
+     "bnl",
+     "brookhaven long island"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "note": "A scientist here built an electronic tennis game in 1958."
+   },
+   {
+    "a": "Sandia National Laboratories",
+    "tier": 60,
+    "aliases": [
+     "sandia",
+     "sandia lab",
+     "sandia labs",
+     "sandia national lab",
+     "sandia national labs",
+     "sandia national laboratory",
+     "snl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "SLAC National Accelerator Laboratory",
+    "tier": 60,
+    "aliases": [
+     "slac",
+     "slac national lab",
+     "slac lab",
+     "stanford linear accelerator",
+     "stanford linear accelerator center",
+     "stanford",
+     "stanford accelerator",
+     "stanford lab"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ],
+    "note": "Dropped the name Stanford Linear Accelerator Center in 2008 but kept the initials."
+   },
+   {
+    "a": "Princeton Plasma Physics Laboratory",
+    "tier": 60,
+    "aliases": [
+     "princeton",
+     "princeton plasma",
+     "princeton plasma lab",
+     "princeton plasma physics",
+     "princeton plasma physics lab",
+     "pppl",
+     "plasma physics lab",
+     "princeton lab"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Idaho National Laboratory",
+    "tier": 85,
+    "aliases": [
+     "idaho",
+     "inl",
+     "idaho lab",
+     "idaho national lab",
+     "idaho national engineering laboratory",
+     "idaho national engineering and environmental laboratory",
+     "inel",
+     "ineel",
+     "idaho falls"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pacific Northwest National Laboratory",
+    "tier": 85,
+    "aliases": [
+     "pacific northwest",
+     "pnnl",
+     "pacific northwest lab",
+     "pacific northwest national lab",
+     "pnl",
+     "northwest national lab",
+     "pnw",
+     "pnw national lab"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "National Laboratory of the Rockies",
+    "tier": 85,
+    "aliases": [
+     "nrel",
+     "national renewable energy laboratory",
+     "national renewable energy lab",
+     "renewable energy lab",
+     "nlr",
+     "rockies",
+     "national lab of the rockies",
+     "rockies lab",
+     "rocky mountain national lab"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Was the National Renewable Energy Laboratory until December 1, 2025."
+   },
+   {
+    "a": "Thomas Jefferson National Accelerator Facility",
+    "tier": 85,
+    "aliases": [
+     "jefferson lab",
+     "jlab",
+     "j lab",
+     "jefferson",
+     "thomas jefferson",
+     "thomas jefferson lab",
+     "jefferson national lab",
+     "thomas jefferson national lab",
+     "tjnaf",
+     "cebaf",
+     "jefferson accelerator"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Ames National Laboratory",
+    "tier": 100,
+    "aliases": [
+     "ames",
+     "ames lab",
+     "ames laboratory",
+     "ames national lab",
+     "ames iowa",
+     "iowa state lab"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Savannah River National Laboratory",
+    "tier": 100,
+    "aliases": [
+     "savannah river",
+     "savannah",
+     "srnl",
+     "savannah river lab",
+     "savannah river national lab",
+     "savannah lab",
+     "savanna river",
+     "savanah river"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The only national lab sponsored by the Energy Department's Office of Environmental Management."
+   },
+   {
+    "a": "National Energy Technology Laboratory",
+    "tier": 100,
+    "aliases": [
+     "netl",
+     "national energy technology lab",
+     "energy technology lab",
+     "national energy tech lab",
+     "energy technology laboratory",
+     "energy tech lab",
+     "national energy lab"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Government owned and government operated, with sites in Oregon, Pennsylvania and West Virginia."
+   }
+  ]
+ },
+ {
+  "id": "academics-music-class",
+  "category": "academics",
+  "prompt": "Name a music class or ensemble you can take at UChicago.",
+  "hint": "Any MUSI number in this year's catalog.",
+  "rule": "Accept any course or performance ensemble with a MUSI number anywhere in the 2026-2027 College Catalog: the Music page, its requirement lists, and courses other programs list or cross list under a MUSI number, graduate numbers included. Quarters of a sequence and versions of the same subject count as one answer. Reject music groups with no MUSI number (a cappella groups, pep band, carillon), courses about music with no MUSI number, and past courses that are not in this catalog.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/music/",
+    "title": "Music, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/MediaArtsandDesign/",
+    "title": "Media Arts and Design, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/anthropology/",
+    "title": "Anthropology, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/cinemamediastudies/",
+    "title": "Cinema and Media Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/cognitivescience/",
+    "title": "Cognitive Science, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/genderstudies/",
+    "title": "Gender and Sexuality Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/neareasternlanguagescivilizations/",
+    "title": "Middle Eastern Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/philosophy/",
+    "title": "Philosophy, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/rdin/",
+    "title": "Race, Diaspora, and Indigeneity, College Catalog 2026-2027"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Introduction to World Music",
+    "tier": 10,
+    "aliases": [
+     "world music",
+     "intro to world music",
+     "intro world music",
+     "world music class",
+     "music of the world",
+     "world musics",
+     "musi 10200",
+     "10200"
+    ],
+    "src": [
+     0
+    ],
+    "note": "One of its goals is to redefine what you count as music."
+   },
+   {
+    "a": "Introduction to Western Art Music",
+    "tier": 10,
+    "aliases": [
+     "western art music",
+     "intro to western art music",
+     "western music",
+     "western art",
+     "classical music",
+     "intro to classical music",
+     "music appreciation",
+     "intro western art music",
+     "intro to western music",
+     "intro western music",
+     "musi 10100",
+     "10100"
+    ],
+    "src": [
+     0
+    ],
+    "note": "No background in music required. It counts for the arts Core."
+   },
+   {
+    "a": "University Symphony Orchestra",
+    "tier": 10,
+    "aliases": [
+     "symphony orchestra",
+     "symphony",
+     "orchestra",
+     "uso",
+     "university symphony",
+     "university orchestra",
+     "the orchestra",
+     "symphony orchestera",
+     "uchicago orchestra",
+     "musi 17010",
+     "17010"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It opens each year with a costumed Halloween concert."
+   },
+   {
+    "a": "Music Theory Fundamentals",
+    "tier": 10,
+    "aliases": [
+     "music theory",
+     "theory",
+     "intro to music theory",
+     "music fundamentals",
+     "fundamentals of music theory",
+     "basic music theory",
+     "theory fundamentals",
+     "intro music theory",
+     "musi 14300",
+     "14300"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Music",
+    "tier": 30,
+    "aliases": [
+     "intro to music",
+     "intro music",
+     "introduction to music materials and design",
+     "intro to music materials and design",
+     "materials and design",
+     "introduction to music analysis and criticism",
+     "intro to music analysis and criticism",
+     "analysis and criticism",
+     "music analysis and criticism",
+     "musi 10300",
+     "10300",
+     "musi 10400",
+     "10400"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Two versions. Materials and Design is taught by a working composer."
+   },
+   {
+    "a": "Harmony and Voice Leading",
+    "tier": 30,
+    "aliases": [
+     "harmony",
+     "voice leading",
+     "harmony and voice leading 1",
+     "harmony and voice leading 2",
+     "harmony and voice leading 3",
+     "harmony and voice leading i",
+     "harmony and voice leading ii",
+     "harmony and voice leading iii",
+     "harmony voice leading",
+     "hvl",
+     "harmony class",
+     "music theory 1",
+     "music theory 2",
+     "music theory 3",
+     "theory 1",
+     "theory 2",
+     "harmony 1",
+     "harmony 2",
+     "harmony 3",
+     "musi 15100",
+     "15100",
+     "musi 15200",
+     "15200",
+     "musi 15300",
+     "15300"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Majors take a placement exam on the first day."
+   },
+   {
+    "a": "Music in Western Civilization",
+    "tier": 30,
+    "aliases": [
+     "music civ",
+     "music in western civ",
+     "music and western civilization",
+     "western civ music",
+     "music and euro american cultures",
+     "music and euro american cultures 2",
+     "euro american cultures",
+     "music in civ",
+     "vienna music civ",
+     "paris music civ",
+     "music in western civilisation",
+     "musi 12100",
+     "12100",
+     "musi 12200",
+     "12200",
+     "musi 12101",
+     "12101",
+     "musi 12201",
+     "12201"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A Civ sequence. The catalog sends it to Vienna for Spring 2027."
+   },
+   {
+    "a": "Topics in the History of Western Music",
+    "tier": 30,
+    "aliases": [
+     "music history",
+     "history of music",
+     "history of western music",
+     "western music history",
+     "topics in the history of western music 1",
+     "topics in the history of western music 2",
+     "topics in the history of western music 3",
+     "topics in the history of western music i",
+     "topics in the history of western music ii",
+     "topics in the history of western music iii",
+     "music history survey",
+     "musi 27100",
+     "27100",
+     "musi 27200",
+     "27200",
+     "musi 27300",
+     "27300"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The first quarter covers about 950 years."
+   },
+   {
+    "a": "Jazz Ensemble",
+    "tier": 30,
+    "aliases": [
+     "jazz",
+     "jazz band",
+     "jazz x tet",
+     "jazz xtet",
+     "x tet",
+     "xtet",
+     "jazz combo",
+     "jazz combos",
+     "jazz group",
+     "big band",
+     "jazz music",
+     "musi 17019",
+     "17019",
+     "musi 17021",
+     "17021",
+     "musi 17022",
+     "17022"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "University Chorus",
+    "tier": 30,
+    "aliases": [
+     "chorus",
+     "uchicago chorus",
+     "university choir",
+     "univeristy chorus",
+     "big choir",
+     "choral",
+     "choral music",
+     "choir class",
+     "musi 17000",
+     "17000"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The largest vocal ensemble on campus, with 90 to 120 singers."
+   },
+   {
+    "a": "Listening to K-Pop",
+    "tier": 30,
+    "aliases": [
+     "k pop",
+     "kpop",
+     "k pop class",
+     "kpop class",
+     "listening to kpop",
+     "deep listening to k pop",
+     "deep listening to kpop",
+     "korean pop",
+     "korean pop music",
+     "korean music",
+     "musi 20127",
+     "20127",
+     "musi 30127",
+     "30127"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Fanchants, dance challenges and chart manipulation are all course material."
+   },
+   {
+    "a": "Video Game Music and Sound",
+    "tier": 30,
+    "aliases": [
+     "video game music",
+     "video games",
+     "game music",
+     "videogame music",
+     "video game sound",
+     "video game class",
+     "music in video games",
+     "intro to video game music studies",
+     "video game",
+     "introduction to video game music studies",
+     "musi 24822",
+     "24822"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Menu noises and keyboard clicks count as material."
+   },
+   {
+    "a": "Introduction to Composition",
+    "tier": 30,
+    "aliases": [
+     "composition",
+     "intro to composition",
+     "music composition",
+     "composing",
+     "intro composition",
+     "intro to music composition",
+     "composition 1",
+     "comp",
+     "composition 101",
+     "musi 26100",
+     "26100"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Professional musicians perform the students' exercises."
+   },
+   {
+    "a": "University Chamber Orchestra",
+    "tier": 60,
+    "aliases": [
+     "chamber orchestra",
+     "uco",
+     "uchicago chamber orchestra",
+     "small orchestra",
+     "chamber orchestera",
+     "musi 17011",
+     "17011"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It also plays in the pit for Gilbert and Sullivan."
+   },
+   {
+    "a": "University Wind Ensemble",
+    "tier": 60,
+    "aliases": [
+     "wind ensemble",
+     "uwe",
+     "wind symphony",
+     "concert band",
+     "winds",
+     "band",
+     "wind band",
+     "musi 17012",
+     "17012"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Motet Choir",
+    "tier": 60,
+    "aliases": [
+     "motet",
+     "motets",
+     "motet choir class",
+     "mottet choir",
+     "the motet choir",
+     "motette choir",
+     "musi 17001",
+     "17001"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It takes 28 to 36 singers and goes on tour every second year."
+   },
+   {
+    "a": "Rockefeller Chapel Choir",
+    "tier": 60,
+    "aliases": [
+     "chapel choir",
+     "rockefeller choir",
+     "rockefeller chapel",
+     "rocky choir",
+     "church choir",
+     "rockefeller",
+     "decani",
+     "musi 17003",
+     "17003"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chamber Music Performance",
+    "tier": 60,
+    "aliases": [
+     "chamber music",
+     "chamber music program",
+     "chamber ensemble",
+     "string quartet",
+     "quartet",
+     "chamber",
+     "chamber group",
+     "musi 17026",
+     "17026"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Piano Performance Studio",
+    "tier": 60,
+    "aliases": [
+     "piano",
+     "piano performance",
+     "piano program",
+     "piano lessons",
+     "piano studio",
+     "piano class",
+     "musi 17027",
+     "17027"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Vocal Performance Studio",
+    "tier": 60,
+    "aliases": [
+     "voice",
+     "vocal performance",
+     "vocal studies",
+     "vocal studies program",
+     "voice lessons",
+     "singing",
+     "singing lessons",
+     "vocal studio",
+     "vocal",
+     "voice studio",
+     "musi 17028",
+     "17028"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Percussion Ensemble",
+    "tier": 60,
+    "aliases": [
+     "percussion",
+     "drums",
+     "drumming",
+     "drum ensemble",
+     "percusion ensemble",
+     "perc ensemble",
+     "musi 17029",
+     "17029"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Middle East Music Ensemble",
+    "tier": 60,
+    "aliases": [
+     "middle eastern music ensemble",
+     "middle east ensemble",
+     "middle eastern ensemble",
+     "meme",
+     "middle east orchestra",
+     "arab music ensemble",
+     "musi 17023",
+     "17023"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "South Asian Music Ensemble",
+    "tier": 60,
+    "aliases": [
+     "south asian ensemble",
+     "same",
+     "same ensemble",
+     "south asia music ensemble",
+     "indian music ensemble",
+     "indian ensemble",
+     "musi 17025",
+     "17025"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Women's Ensemble",
+    "tier": 85,
+    "aliases": [
+     "womens choir",
+     "womens chorus",
+     "womens vocal ensemble",
+     "womans ensemble",
+     "women ensemble",
+     "treble choir",
+     "musi 17002",
+     "17002"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Early Music Ensemble",
+    "tier": 85,
+    "aliases": [
+     "early music",
+     "renaissance ensemble",
+     "early music group",
+     "early ensemble",
+     "early music choir",
+     "musi 17020",
+     "17020"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Afro-Cuban Folkloric Ensemble",
+    "tier": 100,
+    "aliases": [
+     "afro cuban ensemble",
+     "afro cuban",
+     "cuban ensemble",
+     "folkloric ensemble",
+     "afro cuban music",
+     "cuban music",
+     "afro cuban drumming",
+     "musi 17013",
+     "17013"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Electronic Music",
+    "tier": 60,
+    "aliases": [
+     "approaches to electronic music",
+     "electronic music approaches to electronic music",
+     "edm",
+     "electronic",
+     "electronic music class",
+     "electronica",
+     "synths",
+     "musi 26718",
+     "26718"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The artists run from David Tudor to Grandmaster Flash."
+   },
+   {
+    "a": "Introduction to Computer Music Programming",
+    "tier": 85,
+    "aliases": [
+     "electronic music introduction to computer music programming",
+     "computer music",
+     "computer music programming",
+     "intro to computer music",
+     "intro to computer music programming",
+     "max msp",
+     "music programming",
+     "musi 26817",
+     "26817",
+     "musi 36817",
+     "36817"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bob Dylan",
+    "tier": 60,
+    "aliases": [
+     "bob dylan words music performance",
+     "dylan",
+     "bob dylan class",
+     "the bob dylan class",
+     "bob dillan",
+     "dylan class",
+     "musi 21026",
+     "21026",
+     "musi 31026",
+     "31026"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The course notes that he is still touring in his 86th year."
+   },
+   {
+    "a": "Eurovision",
+    "tier": 60,
+    "aliases": [
+     "eurovision song contest",
+     "euro vision",
+     "eurovison",
+     "eurovision class",
+     "the eurovision class",
+     "esc",
+     "musi 23509",
+     "23509"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rock",
+    "tier": 60,
+    "aliases": [
+     "rock music",
+     "rock and roll",
+     "rock n roll",
+     "history of rock",
+     "rock class",
+     "rock history",
+     "musi 23804",
+     "23804",
+     "musi 33804",
+     "33804"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Appreciating rock is explicitly not the point."
+   },
+   {
+    "a": "Fandom: Mania Music Methods",
+    "tier": 60,
+    "aliases": [
+     "fandom",
+     "fandoms",
+     "music fandom",
+     "mania music methods",
+     "fans",
+     "fan culture",
+     "stan culture",
+     "fan studies",
+     "swifties",
+     "beatlemania",
+     "beyhive",
+     "musi 20260",
+     "20260",
+     "musi 30260",
+     "30260"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Deadheads, Juggalos, Swifties and the Beyhive all get a mention."
+   },
+   {
+    "a": "Black Country Music",
+    "tier": 60,
+    "aliases": [
+     "country",
+     "country music",
+     "country music class",
+     "black country",
+     "black country musicians",
+     "musi 20827",
+     "20827",
+     "musi 30827",
+     "30827"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bach Yesterday and Today",
+    "tier": 60,
+    "aliases": [
+     "bach",
+     "js bach",
+     "johann sebastian bach",
+     "bach class",
+     "bach then and now",
+     "bach today",
+     "musi 25421",
+     "25421"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cultural Histories of the Blues",
+    "tier": 60,
+    "aliases": [
+     "blues",
+     "the blues",
+     "blues music",
+     "history of the blues",
+     "cultural histories of the blues from the chicago renaissance to sinners",
+     "chicago blues",
+     "sinners",
+     "blues history",
+     "musi 26026",
+     "26026"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The subtitle runs from the Chicago Renaissance to Sinners."
+   },
+   {
+    "a": "Hearing Popular Music",
+    "tier": 60,
+    "aliases": [
+     "popular music",
+     "hearing pop music",
+     "american popular music",
+     "pop song analysis",
+     "analyzing pop music",
+     "musi 25422",
+     "25422"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Issues in Pop Music",
+    "tier": 60,
+    "aliases": [
+     "pop music",
+     "pop music class",
+     "issues in popular music",
+     "pop issues",
+     "pop music issues",
+     "musi 27523",
+     "27523"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Global Pop",
+    "tier": 85,
+    "aliases": [
+     "global pop music",
+     "world pop",
+     "global popular music",
+     "international pop",
+     "musi 20227",
+     "20227"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Divas, Idols, Material Girls",
+    "tier": 60,
+    "aliases": [
+     "divas idols material girls gender and sexuality in music videos",
+     "divas",
+     "music videos",
+     "gender and sexuality in music videos",
+     "material girls",
+     "material girl",
+     "divas and idols",
+     "idols",
+     "pop divas",
+     "music video",
+     "musi 27423",
+     "27423"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Madonna, Beyoncé, Taylor Swift and Aespa all make the description."
+   },
+   {
+    "a": "New Forms in DJing",
+    "tier": 60,
+    "aliases": [
+     "djing",
+     "dj",
+     "dj class",
+     "dj ing",
+     "deejaying",
+     "new forms in dj",
+     "how to dj",
+     "musi 27624",
+     "27624"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Students are asked to invent a new form of DJing."
+   },
+   {
+    "a": "Theories and Aesthetics of Remix",
+    "tier": 85,
+    "aliases": [
+     "remix",
+     "remixes",
+     "remixing",
+     "remix class",
+     "theories of remix",
+     "sampling",
+     "mashups",
+     "aesthetics of remix",
+     "musi 27623",
+     "27623"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The catalog lists memes and shitposts among the topics."
+   },
+   {
+    "a": "Music, Streaming, Aesthetics",
+    "tier": 85,
+    "aliases": [
+     "streaming",
+     "music streaming",
+     "spotify",
+     "music streaming aesthetics",
+     "streaming music",
+     "spotify class",
+     "hyperpop",
+     "musi 27125",
+     "27125",
+     "musi 28726",
+     "28726"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It opens with the 34 versions of one Taylor Swift album."
+   },
+   {
+    "a": "The Broadway Effect",
+    "tier": 60,
+    "aliases": [
+     "broadway",
+     "the broadway effect musicals and the shaping of american culture",
+     "broadway musicals",
+     "musicals",
+     "broadway class",
+     "hamilton",
+     "musi 21880",
+     "21880"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "From Broadway to Bollywood",
+    "tier": 60,
+    "aliases": [
+     "broadway to bollywood",
+     "bollywood",
+     "from broadway to bollywood sound labor and transnational performance",
+     "bollywood music",
+     "bollywood class",
+     "musi 23321",
+     "23321",
+     "musi 33321",
+     "33321"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Making and Meaning in the American Musical",
+    "tier": 85,
+    "aliases": [
+     "the american musical",
+     "american musical",
+     "american musicals",
+     "making and meaning",
+     "history of the american musical",
+     "making meaning in the american musical",
+     "musi 24417",
+     "24417"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Musical Theater Writing",
+    "tier": 60,
+    "aliases": [
+     "introduction to musical theater writing",
+     "intro to musical theater writing",
+     "advanced musical theater writing",
+     "musical theater",
+     "musical theatre",
+     "writing for musical theater",
+     "write a musical",
+     "musical writing",
+     "musical theatre writing",
+     "musi 24422",
+     "24422",
+     "musi 24322",
+     "24322",
+     "musi 34322",
+     "34322"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The intro version ends with students presenting ten minute musicals."
+   },
+   {
+    "a": "Songwriting for Musical Theater",
+    "tier": 60,
+    "aliases": [
+     "songwriting",
+     "song writing",
+     "songwriting class",
+     "songwriting for musicals",
+     "songwriting for musical theatre",
+     "writing songs",
+     "musi 24321",
+     "24321",
+     "musi 34321",
+     "34321"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "New Musical Development",
+    "tier": 85,
+    "aliases": [
+     "new musical development artistic team",
+     "musical development",
+     "new musicals",
+     "new musical",
+     "developing a new musical",
+     "artistic team",
+     "musi 24080",
+     "24080",
+     "musi 24081",
+     "24081"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "(re)Queering the American Musical",
+    "tier": 100,
+    "aliases": [
+     "queering the american musical",
+     "requeering the american musical",
+     "queering the musical",
+     "queer musicals",
+     "queer musical",
+     "gay musicals",
+     "musi 22622",
+     "22622",
+     "musi 32622",
+     "32622"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Co-taught by Erin McKeown, who wrote the music for Miss You Like Hell."
+   },
+   {
+    "a": "Opera Across Media",
+    "tier": 85,
+    "aliases": [
+     "opera in film",
+     "opera and film",
+     "opera on film",
+     "opera and cinema",
+     "opera in movies",
+     "opera media",
+     "musi 25020",
+     "25020"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Opera without Borders",
+    "tier": 100,
+    "aliases": [
+     "opera with no borders",
+     "opera borders",
+     "global opera",
+     "opera around the world",
+     "chinese opera",
+     "opera beyond borders",
+     "musi 24022",
+     "24022",
+     "musi 34022",
+     "34022"
+    ],
+    "src": [
+     3
+    ],
+    "note": "It includes a field trip to a Metropolitan Opera broadcast."
+   },
+   {
+    "a": "Opera as Idea and as Performance",
+    "tier": 85,
+    "aliases": [
+     "opera as idea",
+     "opera as performance",
+     "nussbaum opera",
+     "martha nussbaum opera",
+     "opera idea and performance",
+     "nussbaums opera class",
+     "musi 24416",
+     "24416",
+     "musi 30716",
+     "30716"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Co-taught by Martha Nussbaum and a former head of the Lyric Opera."
+   },
+   {
+    "a": "Opera in the Age of Its Mechanical Reproducibility",
+    "tier": 100,
+    "aliases": [
+     "opera in the age of mechanical reproduction",
+     "opera in the age of mechanical reproducibility",
+     "opera mechanical reproducibility",
+     "magic flute",
+     "the magic flute",
+     "opera in the age",
+     "musi 24517",
+     "24517",
+     "musi 34517",
+     "34517"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Every production studied is of The Magic Flute."
+   },
+   {
+    "a": "Contemporary Opera",
+    "tier": 85,
+    "aliases": [
+     "contemporary opera 1",
+     "contemporary opera i",
+     "contemporary opera ii",
+     "contemporary opera 2",
+     "contemporary opera theory",
+     "contemporary opera performance",
+     "beyond drama",
+     "beyond drama contemporary opera ii",
+     "modern opera",
+     "new opera",
+     "musi 28701",
+     "28701",
+     "musi 28702",
+     "28702",
+     "musi 38701",
+     "38701",
+     "musi 38702",
+     "38702"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Richard Wagner's Ring in Performance",
+    "tier": 85,
+    "aliases": [
+     "richard wagners ring of the nibelung in performance",
+     "wagner",
+     "wagners ring",
+     "ring cycle",
+     "the ring cycle",
+     "richard wagner",
+     "ring of the nibelung",
+     "wagner class",
+     "vagner",
+     "musi 24520",
+     "24520",
+     "musi 32520",
+     "32520"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Composing the Literary Canon",
+    "tier": 100,
+    "aliases": [
+     "composing the literary canon opera and musical theater adaptations from 1607 to today",
+     "literary canon",
+     "opera and musical theater adaptations",
+     "musical adaptations",
+     "hadestown",
+     "opera adaptations",
+     "musi 21027",
+     "21027"
+    ],
+    "src": [
+     0
+    ],
+    "note": "An invitation to rewrite the books you read in Hum."
+   },
+   {
+    "a": "Introduction to the Social and Cultural Study of Music",
+    "tier": 60,
+    "aliases": [
+     "ethnomusicology",
+     "social and cultural study of music",
+     "intro to the social and cultural study of music",
+     "intro to ethnomusicology",
+     "cultural study of music",
+     "ethnomusic",
+     "music and culture",
+     "anthropology of music",
+     "musi 23300",
+     "23300"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music of South Asia",
+    "tier": 60,
+    "aliases": [
+     "south asian music",
+     "indian music",
+     "music of india",
+     "south asia music",
+     "music in south asia",
+     "indian classical music",
+     "musi 23700",
+     "23700",
+     "musi 23706",
+     "23706",
+     "musi 33700",
+     "33700",
+     "musi 33706",
+     "33706"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music and Love in South Asia",
+    "tier": 85,
+    "aliases": [
+     "music and love",
+     "love in south asia",
+     "love and music in south asia",
+     "love and music",
+     "love songs",
+     "musi 27702",
+     "27702",
+     "musi 37702",
+     "37702"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music of the Middle East",
+    "tier": 60,
+    "aliases": [
+     "middle eastern music",
+     "middle east music",
+     "music in the middle east",
+     "arab music",
+     "israeli music",
+     "musi 23410",
+     "23410",
+     "musi 33410",
+     "33410"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Popular Culture in the Middle East and North Africa",
+    "tier": 100,
+    "aliases": [
+     "middle eastern pop culture",
+     "pop culture in the middle east",
+     "popular culture in the middle east",
+     "middle east pop culture",
+     "mena popular culture",
+     "mena pop culture",
+     "musi 23613",
+     "23613"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "The Maqam Chamber Course",
+    "tier": 85,
+    "aliases": [
+     "maqam",
+     "maqam chamber",
+     "maqam class",
+     "advanced maqam analysis",
+     "maqam analysis",
+     "advanced maqam",
+     "makam",
+     "arabic music",
+     "musi 22022",
+     "22022",
+     "musi 22023",
+     "22023",
+     "musi 32022",
+     "32022",
+     "musi 32023",
+     "32023"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Maqam is microtonal. The advanced version includes ear training for it."
+   },
+   {
+    "a": "Music in the Indian Ocean",
+    "tier": 100,
+    "aliases": [
+     "indian ocean",
+     "indian ocean music",
+     "music of the indian ocean",
+     "ocean music",
+     "music and the indian ocean",
+     "musi 23221",
+     "23221",
+     "musi 33221",
+     "33221"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Setting Sound Standards",
+    "tier": 100,
+    "aliases": [
+     "setting sound standards music media and censorship in south asia",
+     "music censorship",
+     "censorship in south asia",
+     "music media and censorship",
+     "music and censorship",
+     "censorship",
+     "musi 23322",
+     "23322"
+    ],
+    "src": [
+     1
+    ],
+    "note": "One case is the old ban on film songs at All India Radio."
+   },
+   {
+    "a": "Introduction to the Musical Folklore of Central Asia",
+    "tier": 100,
+    "aliases": [
+     "musical folklore of central asia",
+     "central asian music",
+     "music of central asia",
+     "musical folklore",
+     "intro to the musical folklore of central asia",
+     "central asian folklore",
+     "central asia music",
+     "musi 23503",
+     "23503",
+     "musi 33503",
+     "33503"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Healing music gets its own topic."
+   },
+   {
+    "a": "Shamans and Oral Poets of Central Asia",
+    "tier": 100,
+    "aliases": [
+     "shamans",
+     "shamans and oral poets",
+     "oral poets",
+     "shamanism",
+     "oral poets of central asia",
+     "shaman",
+     "musi 25906",
+     "25906"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sacred Arts of Tibet",
+    "tier": 100,
+    "aliases": [
+     "sacred arts of tibet a journey through visual art calligraphy musical and culinary traditions",
+     "tibet",
+     "tibetan arts",
+     "tibetan art",
+     "tibetan music",
+     "arts of tibet",
+     "tibetan",
+     "musi 22567",
+     "22567"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The syllabus includes momos and butter tea."
+   },
+   {
+    "a": "Song of Jerusalem",
+    "tier": 100,
+    "aliases": [
+     "jerusalem",
+     "songs of jerusalem",
+     "jerusalem music",
+     "music of jerusalem",
+     "song of jeruselem",
+     "musi 20027",
+     "20027",
+     "musi 30027",
+     "30027"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Folk Musics of the World",
+    "tier": 85,
+    "aliases": [
+     "folk music",
+     "folk",
+     "world folk music",
+     "folk music of the world",
+     "folk musics",
+     "folk songs",
+     "musi 28400",
+     "28400",
+     "musi 38400",
+     "38400"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Listening to Flamenco",
+    "tier": 60,
+    "aliases": [
+     "flamenco",
+     "flamenco music",
+     "flamenco class",
+     "flamengo",
+     "intro to flamenco",
+     "spanish music",
+     "musi 25622",
+     "25622",
+     "musi 35622",
+     "35622"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Taught in winter. Spanish helps but is not required."
+   },
+   {
+    "a": "East Asian Popular Music",
+    "tier": 60,
+    "aliases": [
+     "approaches to east asian popular music",
+     "the circuits of east asian popular music",
+     "circuits of east asian popular music",
+     "east asian pop",
+     "east asian pop music",
+     "j pop",
+     "jpop",
+     "c pop",
+     "cpop",
+     "east asian music",
+     "japanese pop",
+     "asian pop",
+     "japanese music",
+     "chinese music",
+     "musi 10510",
+     "10510",
+     "musi 28009",
+     "28009"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sound and Listening in Modern Chinese Literature",
+    "tier": 100,
+    "aliases": [
+     "sound in chinese literature",
+     "chinese literature",
+     "modern chinese literature",
+     "sound and listening",
+     "sound in modern chinese literature",
+     "listening in chinese literature",
+     "musi 25867",
+     "25867"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Caribbean Music, Performance, and Popular Culture",
+    "tier": 85,
+    "aliases": [
+     "caribbean music performance and popular culture in the age of precarity 1990 to the present",
+     "caribbean music",
+     "caribbean popular culture",
+     "caribbean",
+     "carribean music",
+     "caribbean pop culture",
+     "age of precarity",
+     "caribean music",
+     "musi 26780",
+     "26780",
+     "musi 36780",
+     "36780"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Talking All That Jazz",
+    "tier": 85,
+    "aliases": [
+     "all that jazz",
+     "jazz and religion",
+     "religion and jazz",
+     "talkin all that jazz",
+     "jazz religion",
+     "jazz history",
+     "history of jazz",
+     "musi 28222",
+     "28222"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It follows jazz through American religion. Good music is required listening."
+   },
+   {
+    "a": "Black Noise",
+    "tier": 85,
+    "aliases": [
+     "black noise music media literature",
+     "noise",
+     "noise music",
+     "black noise class",
+     "blacknoise",
+     "musi 10435",
+     "10435"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music of the Black Radical Tradition",
+    "tier": 85,
+    "aliases": [
+     "black radical tradition",
+     "black radical music",
+     "black radical composers",
+     "aacm",
+     "free jazz",
+     "music in the black radical tradition",
+     "musi 25721",
+     "25721"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It covers the AACM, the collective from the South Side."
+   },
+   {
+    "a": "Mapping Black Social Dance",
+    "tier": 85,
+    "aliases": [
+     "mapping black social dance hip hop and house in the community and onstage",
+     "hip hop",
+     "hiphop",
+     "hip hop and house",
+     "house music",
+     "hip hop dance",
+     "black social dance",
+     "house dance",
+     "musi 23620",
+     "23620",
+     "musi 33620",
+     "33620"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "The Master's Tools",
+    "tier": 100,
+    "aliases": [
+     "the masters tools agency and resistance from below",
+     "agency and resistance from below",
+     "masters tools",
+     "resistance from below",
+     "agency and resistance",
+     "musi 29926",
+     "29926",
+     "musi 39926",
+     "39926"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Music and Mind",
+    "tier": 60,
+    "aliases": [
+     "music and the mind",
+     "music psychology",
+     "psychology of music",
+     "music and the brain",
+     "music cognition",
+     "mind and music",
+     "music and brain",
+     "music neuroscience",
+     "music psych",
+     "musi 20719",
+     "20719"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music and Affect",
+    "tier": 100,
+    "aliases": [
+     "affect",
+     "music and emotion",
+     "music and emotions",
+     "music and feelings",
+     "music affect",
+     "musi 43720",
+     "43720"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Music, Sound, Violence",
+    "tier": 100,
+    "aliases": [
+     "music and violence",
+     "music sound and violence",
+     "sound and violence",
+     "violence",
+     "music violence",
+     "musi 23354",
+     "23354"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music in Times of Crisis",
+    "tier": 85,
+    "aliases": [
+     "music and crisis",
+     "music in crisis",
+     "music in a time of crisis",
+     "crisis music",
+     "times of crisis",
+     "music therapy",
+     "musi 25026",
+     "25026"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music and Environment",
+    "tier": 85,
+    "aliases": [
+     "music and the environment",
+     "music and nature",
+     "nature music",
+     "environmental music",
+     "environment and music",
+     "music environment",
+     "musi 24722",
+     "24722"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sound and Environment",
+    "tier": 85,
+    "aliases": [
+     "sound and the environment",
+     "sound environment",
+     "environmental sound",
+     "sound and nature",
+     "environment and sound",
+     "musi 24502",
+     "24502"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sound and the City",
+    "tier": 85,
+    "aliases": [
+     "sound in the city",
+     "sounds of the city",
+     "city sounds",
+     "sound and city",
+     "city sound",
+     "urban sound",
+     "musi 20425",
+     "20425"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Listening in Place",
+    "tier": 85,
+    "aliases": [
+     "listening in place making music documentaries on the south side",
+     "music documentaries",
+     "making music documentaries",
+     "south side music documentaries",
+     "music documentary",
+     "documentaries on the south side",
+     "musi 24026",
+     "24026",
+     "musi 34026",
+     "34026"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Students make short documentaries on sacred communities on the South Side."
+   },
+   {
+    "a": "Writing About Music",
+    "tier": 85,
+    "aliases": [
+     "music writing",
+     "music journalism",
+     "music criticism",
+     "writing on music",
+     "music critic",
+     "write about music",
+     "musi 24525",
+     "24525"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Liner notes and fan reviews count as genres."
+   },
+   {
+    "a": "Reverb",
+    "tier": 85,
+    "aliases": [
+     "reverb theory and history of a sound effect",
+     "reverb class",
+     "theory and history of a sound effect",
+     "echo",
+     "reverberation",
+     "reverb history",
+     "musi 20080",
+     "20080",
+     "musi 30080",
+     "30080"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A whole quarter on one effect, from dub echo to shoegaze."
+   },
+   {
+    "a": "Sonic Sorcery",
+    "tier": 85,
+    "aliases": [
+     "sonic sorcery witches sirens and unruly voices",
+     "witches",
+     "sirens",
+     "witches and sirens",
+     "witches sirens and unruly voices",
+     "witchcraft",
+     "unruly voices",
+     "witch class",
+     "musi 27027",
+     "27027"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Witch trial transcripts are among the sources."
+   },
+   {
+    "a": "Sound and Scandal",
+    "tier": 100,
+    "aliases": [
+     "sound and scandal how media make believe",
+     "lip sync",
+     "lip syncing",
+     "how media make believe",
+     "lip synching",
+     "milli vanilli",
+     "scandal",
+     "musi 28008",
+     "28008"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The topic is lip syncing, from Milli Vanilli to drag."
+   },
+   {
+    "a": "Autoethnography",
+    "tier": 100,
+    "aliases": [
+     "auto ethnography",
+     "autoethnography class",
+     "autoethnografy",
+     "auto ethnographies",
+     "autoethnographies",
+     "musi 25526",
+     "25526",
+     "musi 35526",
+     "35526"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Disability and Design",
+    "tier": 100,
+    "aliases": [
+     "disability",
+     "design and disability",
+     "disability design",
+     "disability studies",
+     "disability justice",
+     "musi 25719",
+     "25719",
+     "musi 35719",
+     "35719"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Human Form in Contemporary Art",
+    "tier": 100,
+    "aliases": [
+     "human form",
+     "the human form",
+     "contemporary art",
+     "human form in art",
+     "human form in contemporary art",
+     "musi 23324",
+     "23324"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Musical Interface",
+    "tier": 100,
+    "aliases": [
+     "the musical interface constraint and creativity",
+     "musical interface",
+     "constraint and creativity",
+     "music interface",
+     "interface",
+     "autotune",
+     "musi 25722",
+     "25722"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Algorithmic Music Online",
+    "tier": 85,
+    "aliases": [
+     "algorithmic music",
+     "algorithm music",
+     "coding music",
+     "music coding",
+     "javascript music",
+     "algorithmic composition",
+     "music algorithms",
+     "musi 22507",
+     "22507"
+    ],
+    "src": [
+     0
+    ],
+    "note": "You need to know some JavaScript."
+   },
+   {
+    "a": "Video Game Music Production and Sound Design",
+    "tier": 85,
+    "aliases": [
+     "video game music production",
+     "game music production",
+     "video game sound design",
+     "game sound design",
+     "make video game music",
+     "game audio",
+     "video game soundtrack",
+     "musi 24820",
+     "24820"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The final project is a soundtrack demo for a game."
+   },
+   {
+    "a": "Sound Design and Technology",
+    "tier": 60,
+    "aliases": [
+     "sound design",
+     "sound design and tech",
+     "theater sound design",
+     "sound tech",
+     "sound technology",
+     "theater sound",
+     "music tech",
+     "music technology",
+     "musi 27810",
+     "27810"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Immersive Sound Design for Live Performance",
+    "tier": 100,
+    "aliases": [
+     "immersive sound design",
+     "immersive sound",
+     "sound design for live performance",
+     "live sound design",
+     "ableton",
+     "live sound",
+     "musi 27850",
+     "27850"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Sonic Arts",
+    "tier": 85,
+    "aliases": [
+     "sonic arts",
+     "sonic art",
+     "intro to sonic arts",
+     "sound art",
+     "sound arts",
+     "intro to sound art",
+     "musi 26251",
+     "26251"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Performing with Sound",
+    "tier": 60,
+    "aliases": [
+     "performance as a laboratory performing with sound",
+     "performance as a laboratory",
+     "performance as laboratory",
+     "sound practices performing with sound",
+     "performance laboratory",
+     "performance lab",
+     "perform with sound",
+     "musi 10500",
+     "10500",
+     "musi 26521",
+     "26521",
+     "musi 36521",
+     "36521"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Composing with Sound",
+    "tier": 85,
+    "aliases": [
+     "sound practices composing with sound",
+     "compose with sound",
+     "sound composition",
+     "composition with sound",
+     "soundscapes",
+     "modular synthesis",
+     "musi 26618",
+     "26618",
+     "musi 36618",
+     "36618"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Composing for Spatial Audio",
+    "tier": 100,
+    "aliases": [
+     "spatial audio",
+     "composing spatial audio",
+     "spatial sound",
+     "surround sound",
+     "composing for spatial sound",
+     "musi 45022",
+     "45022"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Composing for Intermedia",
+    "tier": 100,
+    "aliases": [
+     "intermedia",
+     "intermedia composition",
+     "composing intermedia",
+     "multimedia composition",
+     "composing for multimedia",
+     "musi 45023",
+     "45023"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Advanced Composition",
+    "tier": 60,
+    "aliases": [
+     "advanced composition composing for third coast percussion",
+     "composing for third coast percussion",
+     "third coast percussion",
+     "advanced comp",
+     "composition 2",
+     "percussion writing",
+     "advanced music composition",
+     "musi 26200",
+     "26200",
+     "musi 36200",
+     "36200"
+    ],
+    "src": [
+     0
+    ],
+    "note": "In Winter 2027 students write for Third Coast Percussion."
+   },
+   {
+    "a": "Composition Lessons",
+    "tier": 85,
+    "aliases": [
+     "composition lesson",
+     "private composition lessons",
+     "comp lessons",
+     "composing lessons",
+     "private composition",
+     "private lessons",
+     "musi 24000",
+     "24000"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Seminar: Composition",
+    "tier": 100,
+    "aliases": [
+     "composition seminar",
+     "comp seminar",
+     "seminar in composition",
+     "composers seminar",
+     "composing seminar",
+     "musi 24100",
+     "24100"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Advanced Orchestration",
+    "tier": 85,
+    "aliases": [
+     "orchestration",
+     "orchestrating",
+     "orchestration class",
+     "arranging",
+     "advanced orchestrating",
+     "musi 26625",
+     "26625",
+     "musi 36625",
+     "36625"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Conducting",
+    "tier": 60,
+    "aliases": [
+     "orchestral conducting",
+     "conducting class",
+     "conductor",
+     "conducting orchestra",
+     "how to conduct",
+     "intro to conducting",
+     "musi 21800",
+     "21800",
+     "musi 31800",
+     "31800"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "16th Century Counterpoint",
+    "tier": 60,
+    "aliases": [
+     "counterpoint",
+     "sixteenth century counterpoint",
+     "species counterpoint",
+     "renaissance counterpoint",
+     "counterpoint class",
+     "counter point",
+     "musi 26715",
+     "26715",
+     "musi 36720",
+     "36720"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tonal Analysis",
+    "tier": 85,
+    "aliases": [
+     "tonal analysis 1",
+     "tonal analysis i",
+     "tonal music",
+     "tonal",
+     "tonal music analysis",
+     "musi 21100",
+     "21100",
+     "musi 31100",
+     "31100"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Post Tonal Analysis",
+    "tier": 85,
+    "aliases": [
+     "post tonal",
+     "post tonal music",
+     "atonal music",
+     "posttonal analysis",
+     "atonal analysis",
+     "atonal",
+     "set theory",
+     "musi 25300",
+     "25300",
+     "musi 31300",
+     "31300"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The core of it is a method called set theory."
+   },
+   {
+    "a": "Analysis of Music of the Classical Period",
+    "tier": 85,
+    "aliases": [
+     "classical period",
+     "music of the classical period",
+     "analysis of classical music",
+     "mozart",
+     "haydn",
+     "mozart and haydn",
+     "beethoven",
+     "haydn mozart and beethoven",
+     "classical era music",
+     "musi 25100",
+     "25100",
+     "musi 30809",
+     "30809"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Analysis of Nineteenth-Century Music",
+    "tier": 85,
+    "aliases": [
+     "19th century music",
+     "nineteenth century music",
+     "analysis of 19th century music",
+     "romantic music",
+     "romantic era music",
+     "chopin",
+     "brahms",
+     "musi 25200",
+     "25200",
+     "musi 35200",
+     "35200"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "History and Notation of Music to 1520",
+    "tier": 100,
+    "aliases": [
+     "history and notation of monophonic and polyphonic music to 1520",
+     "medieval music",
+     "renaissance music",
+     "music notation",
+     "notation",
+     "history and notation",
+     "monophonic and polyphonic music",
+     "polyphony",
+     "musi 23400",
+     "23400",
+     "musi 32400",
+     "32400"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Scores and Graphic Performance",
+    "tier": 100,
+    "aliases": [
+     "graphic scores",
+     "graphic score",
+     "scores",
+     "graphic performance",
+     "performance scores",
+     "musi 24118",
+     "24118"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Critique, Resistance, Utopia",
+    "tier": 100,
+    "aliases": [
+     "critique resistance utopia aesthetics for composers in the 20th and 21st century",
+     "aesthetics for composers",
+     "utopia",
+     "aesthetics for composers in the 20th and 21st century",
+     "music aesthetics",
+     "critique",
+     "musi 26525",
+     "26525",
+     "musi 29025",
+     "29025",
+     "musi 39025",
+     "39025"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sight Reading Workshop",
+    "tier": 85,
+    "aliases": [
+     "sight reading",
+     "sightreading",
+     "sight singing",
+     "sight reading class",
+     "site reading",
+     "sightreading workshop",
+     "sight singing workshop",
+     "reading music",
+     "learn to read music",
+     "musi 20025",
+     "20025",
+     "musi 30025",
+     "30025"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It promises to tackle the anxiety as well as the notes."
+   },
+   {
+    "a": "Musicianship Skills",
+    "tier": 85,
+    "aliases": [
+     "musicianship",
+     "ear training",
+     "aural skills",
+     "keyboard skills",
+     "musicianship lab",
+     "music skills",
+     "ear training class",
+     "solfege",
+     "musi 28500",
+     "28500"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It runs all year and pays out its 100 units only at the end."
+   },
+   {
+    "a": "Undergraduate Honors Seminar",
+    "tier": 85,
+    "aliases": [
+     "honors seminar",
+     "music honors seminar",
+     "undergrad honors seminar",
+     "honors music seminar",
+     "honors",
+     "musi 29500",
+     "29500"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Senior Essay or Composition",
+    "tier": 85,
+    "aliases": [
+     "senior essay",
+     "senior composition",
+     "ba thesis",
+     "ba",
+     "thesis",
+     "senior thesis",
+     "ba essay",
+     "music thesis",
+     "music ba",
+     "musi 29900",
+     "29900"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "academics-phd-program",
+  "category": "academics",
+  "prompt": "Name something you can get a PhD in at UChicago.",
+  "hint": "Programs and named tracks count. JDs, MDs, MFAs don't.",
+  "rule": "Accept any program UChicagoGRAD lists with a PhD (joint only included), any PhD program on a division or school page, Booth dissertation areas and joint PhDs, Divinity areas of study, and the tracks or fields a department names for its PhD (Music, Romance Languages, Classics, Middle Eastern Studies). Informal subfields score as their parent program. An admissions pause does not remove a program. Reject fields with only a master's or professional degree (visual arts, environmental science, law, medicine alone), certificates, planned PhDs (Race, Diaspora, and Indigeneity) and closed programs.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://grad.uchicago.edu/admissions/programs/",
+    "title": "Programs, UChicagoGRAD"
+   },
+   {
+    "url": "https://biosciences.uchicago.edu/programs",
+    "title": "PhD Graduate Programs, UChicago Biosciences"
+   },
+   {
+    "url": "https://socialsciences.uchicago.edu/programs-study/doctoral-programs",
+    "title": "Doctoral Programs, Division of the Social Sciences"
+   },
+   {
+    "url": "https://socialsciences.uchicago.edu/programs-study/jointdual-doctoral-programs",
+    "title": "Joint/Dual Doctoral Programs, Division of the Social Sciences"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/academic-programs/degree-programs/doctoral-programs",
+    "title": "Doctoral Programs, Division of the Arts & Humanities"
+   },
+   {
+    "url": "https://physicalsciences.uchicago.edu/academics/",
+    "title": "Academics, Physical Sciences Division"
+   },
+   {
+    "url": "https://www.chicagobooth.edu/phd/dissertation-areas",
+    "title": "Dissertation Areas and Joint PhD Programs, Chicago Booth"
+   },
+   {
+    "url": "https://divinity.uchicago.edu/academics",
+    "title": "Academics, Divinity School"
+   },
+   {
+    "url": "https://divinity.uchicago.edu/PhDprogram",
+    "title": "PhD Program, Divinity School"
+   },
+   {
+    "url": "https://mes.uchicago.edu/graduate/fields-study",
+    "title": "Fields of Study, Middle Eastern Studies"
+   },
+   {
+    "url": "https://rll.uchicago.edu/graduate/graduate-programs",
+    "title": "Graduate Programs, Romance Languages and Literatures"
+   },
+   {
+    "url": "https://pme.uchicago.edu/academics/phd-programs/phd-quantum-science-engineering",
+    "title": "PhD in Quantum Science and Engineering, UChicago PME"
+   },
+   {
+    "url": "https://harris.uchicago.edu/news-events/news/harris-school-public-policy-and-department-political-science-launch-new-political",
+    "title": "New Political Economy PhD Program, Harris School"
+   },
+   {
+    "url": "https://socialthought.uchicago.edu/about",
+    "title": "About, John U. Nef Committee on Social Thought"
+   },
+   {
+    "url": "https://biophysics.uchicago.edu/",
+    "title": "Graduate Program in Biophysical Sciences"
+   },
+   {
+    "url": "https://crownschool.uchicago.edu/admissions/doctoral-admissions",
+    "title": "Doctoral Admissions, Crown Family School"
+   },
+   {
+    "url": "https://harris.uchicago.edu/academics/degrees/phd",
+    "title": "PhD, Harris School of Public Policy"
+   },
+   {
+    "url": "https://chss.uchicago.edu/",
+    "title": "Committee on the Conceptual and Historical Studies of Science"
+   },
+   {
+    "url": "https://humdev.uchicago.edu/",
+    "title": "Department of Comparative Human Development"
+   },
+   {
+    "url": "https://biosciences.uchicago.edu/programs/interdisciplinary-scientist-training-program",
+    "title": "Interdisciplinary Scientist Training Program, UChicago Biosciences"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Economics",
+    "tier": 10,
+    "aliases": [
+     "econ",
+     "economy",
+     "economic",
+     "econ phd",
+     "ecnomics",
+     "macroeconomics",
+     "microeconomics",
+     "booth economics"
+    ],
+    "src": [
+     0,
+     2,
+     6
+    ],
+    "note": "Offered twice: once in the Social Sciences Division and once at Booth."
+   },
+   {
+    "a": "Physics",
+    "tier": 10,
+    "aliases": [
+     "phys",
+     "physic",
+     "theoretical physics",
+     "particle physics",
+     "high energy physics"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Mathematics",
+    "tier": 10,
+    "aliases": [
+     "math",
+     "maths",
+     "pure math",
+     "pure mathematics",
+     "mathmatics"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "History",
+    "tier": 10,
+    "aliases": [
+     "hist",
+     "american history",
+     "european history",
+     "history department"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Chemistry",
+    "tier": 30,
+    "aliases": [
+     "chem",
+     "organic chemistry",
+     "orgo",
+     "physical chemistry",
+     "inorganic chemistry",
+     "chemical biology"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "English Language and Literature",
+    "tier": 30,
+    "aliases": [
+     "english",
+     "english lit",
+     "english literature",
+     "engl"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Computer Science",
+    "tier": 30,
+    "aliases": [
+     "cs",
+     "comp sci",
+     "compsci",
+     "cmsc",
+     "computer sciences",
+     "computing",
+     "artificial intelligence",
+     "ai",
+     "machine learning",
+     "computer systems"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Philosophy",
+    "tier": 30,
+    "aliases": [
+     "phil",
+     "philo",
+     "philosphy",
+     "ethics"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Political Science",
+    "tier": 30,
+    "aliases": [
+     "poli sci",
+     "polisci",
+     "political sciences",
+     "politics",
+     "political theory",
+     "plsc",
+     "government",
+     "american politics",
+     "comparative politics"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Psychology",
+    "tier": 30,
+    "aliases": [
+     "psych",
+     "psyc",
+     "psycology",
+     "cognitive psychology",
+     "social psychology",
+     "developmental psychology"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Sociology",
+    "tier": 30,
+    "aliases": [
+     "soc",
+     "socio",
+     "sociolgy"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Statistics",
+    "tier": 30,
+    "aliases": [
+     "stats",
+     "stat",
+     "statistic"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Anthropology",
+    "tier": 30,
+    "aliases": [
+     "anthro",
+     "anth",
+     "linguistic anthropology",
+     "cultural anthropology",
+     "sociocultural anthropology"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Public Policy",
+    "tier": 30,
+    "aliases": [
+     "policy",
+     "pubpol",
+     "public policy studies",
+     "harris",
+     "harris school",
+     "ppha"
+    ],
+    "src": [
+     0,
+     16
+    ],
+    "note": "Built on microeconomics, econometrics and political economy."
+   },
+   {
+    "a": "Business",
+    "tier": 30,
+    "aliases": [
+     "booth",
+     "business administration",
+     "business school",
+     "management",
+     "booth phd"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "Booth splits it into seven dissertation areas and three joint programs."
+   },
+   {
+    "a": "Astronomy and Astrophysics",
+    "tier": 30,
+    "aliases": [
+     "astronomy",
+     "astrophysics",
+     "astro",
+     "astronomy astrophysics",
+     "cosmology"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Molecular Engineering",
+    "tier": 30,
+    "aliases": [
+     "mol eng",
+     "moleng",
+     "pme",
+     "engineering",
+     "bioengineering",
+     "materials science",
+     "materials engineering",
+     "chemical engineering",
+     "biomedical engineering",
+     "biological engineering"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Neurobiology",
+    "tier": 30,
+    "aliases": [
+     "neuro",
+     "neuroscience",
+     "neurosci",
+     "neuroscience phd",
+     "neurobio"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Data Science",
+    "tier": 30,
+    "aliases": [
+     "ds",
+     "data sci",
+     "datascience",
+     "data"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Cell and Molecular Biology",
+    "tier": 30,
+    "aliases": [
+     "cell biology",
+     "molecular biology",
+     "cell bio",
+     "molecular bio",
+     "mol bio",
+     "cmb",
+     "cellular biology",
+     "cell and molecular bio",
+     "biology",
+     "bio",
+     "biological sciences"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Linguistics",
+    "tier": 60,
+    "aliases": [
+     "ling",
+     "linguistic",
+     "linguist"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Finance",
+    "tier": 60,
+    "aliases": [
+     "fin",
+     "booth finance",
+     "corporate finance",
+     "asset pricing"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Art History",
+    "tier": 60,
+    "aliases": [
+     "arth",
+     "history of art",
+     "art hist",
+     "arthistory"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Music",
+    "tier": 60,
+    "aliases": [
+     "musicology",
+     "muzic",
+     "music department"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Classics",
+    "tier": 60,
+    "aliases": [
+     "classical studies",
+     "classical languages",
+     "classical languages and literatures",
+     "latin",
+     "ancient greek",
+     "greek and latin",
+     "greek"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Religious Studies",
+    "tier": 60,
+    "aliases": [
+     "religion",
+     "divinity",
+     "rel studies",
+     "divinity school",
+     "study of religion",
+     "div school"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "Biochemistry and Molecular Biophysics",
+    "tier": 60,
+    "aliases": [
+     "biochem",
+     "biochemistry",
+     "molecular biophysics",
+     "bmb",
+     "biochemistry and biophysics"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cinema and Media Studies",
+    "tier": 60,
+    "aliases": [
+     "cms",
+     "cinema",
+     "film",
+     "film studies",
+     "cinema studies",
+     "media studies",
+     "movies"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Comparative Literature",
+    "tier": 60,
+    "aliases": [
+     "comp lit",
+     "complit",
+     "comparitive literature",
+     "comparative lit"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Social Work, Social Policy, and Social Administration",
+    "tier": 60,
+    "aliases": [
+     "social work",
+     "crown",
+     "social policy",
+     "crown school",
+     "ssa",
+     "social administration",
+     "social welfare"
+    ],
+    "src": [
+     0,
+     15
+    ],
+    "note": "Crown's doctoral program dates to 1920."
+   },
+   {
+    "a": "Microbiology",
+    "tier": 60,
+    "aliases": [
+     "microbio",
+     "micro bio",
+     "microbes",
+     "bacteriology"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Immunology",
+    "tier": 60,
+    "aliases": [
+     "immuno",
+     "immune system",
+     "imunology"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cancer Biology",
+    "tier": 60,
+    "aliases": [
+     "cancer",
+     "cancer bio",
+     "cancer research",
+     "oncology"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Human Genetics",
+    "tier": 60,
+    "aliases": [
+     "human genetic",
+     "human genes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Genetics, Genomics and Systems Biology",
+    "tier": 60,
+    "aliases": [
+     "genetics",
+     "genomics",
+     "systems biology",
+     "ggsb",
+     "genetics and genomics",
+     "genetics genomics"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ecology and Evolution",
+    "tier": 60,
+    "aliases": [
+     "ecology",
+     "e and e",
+     "eco evo",
+     "ecology evolution",
+     "eco and evo"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Evolutionary Biology",
+    "tier": 60,
+    "aliases": [
+     "evolution",
+     "evo bio",
+     "evolutionary bio",
+     "ceb",
+     "evolutionary"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Computational and Applied Mathematics",
+    "tier": 60,
+    "aliases": [
+     "applied math",
+     "applied mathematics",
+     "cam",
+     "computational math",
+     "camds",
+     "computational and applied math",
+     "computational mathematics",
+     "ccam"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Geophysical Sciences",
+    "tier": 60,
+    "aliases": [
+     "geosci",
+     "geophysics",
+     "geology",
+     "earth science",
+     "geophysical science",
+     "geos",
+     "climate science",
+     "paleontology",
+     "atmospheric science"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Public Health Sciences",
+    "tier": 60,
+    "aliases": [
+     "public health",
+     "epidemiology",
+     "biostatistics",
+     "epi",
+     "biostats",
+     "health services research",
+     "phs"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Covers biostatistics, epidemiology and health services research."
+   },
+   {
+    "a": "Marketing",
+    "tier": 60,
+    "aliases": [
+     "mktg",
+     "booth marketing",
+     "advertising",
+     "marketting"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Accounting",
+    "tier": 60,
+    "aliases": [
+     "accountancy",
+     "acct",
+     "acounting",
+     "accountant"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "One of seven dissertation areas at Booth."
+   },
+   {
+    "a": "Behavioral Science",
+    "tier": 60,
+    "aliases": [
+     "behavioral economics",
+     "behavioral sciences",
+     "behavioural science",
+     "behavioral econ",
+     "decision making",
+     "behavioral sci",
+     "behavioural economics"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Social Thought",
+    "tier": 60,
+    "aliases": [
+     "committee on social thought",
+     "cst",
+     "the committee",
+     "john u nef committee on social thought",
+     "social thoughts"
+    ],
+    "src": [
+     0,
+     2,
+     13
+    ],
+    "note": "Founded in 1941. By its own account, it has no specific subject matter."
+   },
+   {
+    "a": "Theology",
+    "tier": 60,
+    "aliases": [
+     "theo",
+     "theological studies",
+     "god"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Theater and Performance Studies",
+    "tier": 60,
+    "aliases": [
+     "taps",
+     "theater",
+     "theatre",
+     "drama",
+     "performance studies",
+     "theatre and performance studies"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Joint only. You also do a doctorate in a cooperating field, such as Classics."
+   },
+   {
+    "a": "Germanic Studies",
+    "tier": 60,
+    "aliases": [
+     "german",
+     "germanic",
+     "german studies",
+     "german literature",
+     "germanic languages"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Its listed emphases include systems theory and psychoanalysis."
+   },
+   {
+    "a": "East Asian Languages and Civilizations",
+    "tier": 60,
+    "aliases": [
+     "ealc",
+     "east asian studies",
+     "east asian",
+     "east asian languages",
+     "chinese",
+     "japanese",
+     "korean",
+     "east asia"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "China, Japan and Korea, both traditional and modern."
+   },
+   {
+    "a": "South Asian Languages and Civilizations",
+    "tier": 60,
+    "aliases": [
+     "salc",
+     "south asian studies",
+     "south asian",
+     "south asian languages",
+     "sanskrit",
+     "hindi",
+     "south asia",
+     "urdu"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Romance Languages and Literatures",
+    "tier": 60,
+    "aliases": [
+     "rll",
+     "romance languages",
+     "romance language",
+     "romance studies",
+     "romance"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Slavic Languages and Literatures",
+    "tier": 60,
+    "aliases": [
+     "slavic",
+     "russian",
+     "slavic studies",
+     "slavic languages",
+     "russian literature",
+     "polish"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Covers Russian, Polish, Czech, Ukrainian and Balkan literatures."
+   },
+   {
+    "a": "Middle Eastern Studies",
+    "tier": 60,
+    "aliases": [
+     "nelc",
+     "near eastern languages and civilizations",
+     "middle east studies",
+     "middle eastern",
+     "mes",
+     "near eastern studies",
+     "middle east"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Requires 27 courses. You apply through one of its fields, such as Egyptology."
+   },
+   {
+    "a": "Comparative Human Development",
+    "tier": 60,
+    "aliases": [
+     "chd",
+     "human development",
+     "chdv",
+     "comp human development",
+     "comp hd",
+     "human dev"
+    ],
+    "src": [
+     0,
+     2,
+     18
+    ],
+    "note": "Mixes anthropology, psychology, sociology, linguistics and statistics."
+   },
+   {
+    "a": "Political Economy",
+    "tier": 60,
+    "aliases": [
+     "pol econ",
+     "poli econ",
+     "political econ",
+     "polecon",
+     "political economics"
+    ],
+    "src": [
+     0,
+     2,
+     12
+    ],
+    "note": "Run by Harris and Political Science together. It replaced a track in the Harris PhD."
+   },
+   {
+    "a": "International Relations",
+    "tier": 60,
+    "aliases": [
+     "ir",
+     "cir",
+     "intl relations",
+     "international relation",
+     "international affairs"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The degree itself says Political Science."
+   },
+   {
+    "a": "Computational Neuroscience",
+    "tier": 85,
+    "aliases": [
+     "comp neuro",
+     "computational neuro",
+     "cns",
+     "compneuro"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Biophysical Sciences",
+    "tier": 85,
+    "aliases": [
+     "biophysics",
+     "biophys",
+     "biophysical science",
+     "biophysical"
+    ],
+    "src": [
+     0,
+     1,
+     14
+    ],
+    "note": "You need two mentors with different expertise."
+   },
+   {
+    "a": "Quantum Science and Engineering",
+    "tier": 85,
+    "aliases": [
+     "quantum",
+     "quantum engineering",
+     "qse",
+     "quantum science",
+     "quantum computing",
+     "quantum physics",
+     "quantum mechanics"
+    ],
+    "src": [
+     0,
+     11
+    ],
+    "note": "Lives in Pritzker Molecular Engineering, next to the other PhD in Molecular Engineering."
+   },
+   {
+    "a": "Medical Physics",
+    "tier": 85,
+    "aliases": [
+     "med physics",
+     "medical physic",
+     "medphys",
+     "radiation physics"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Integrative Biology",
+    "tier": 85,
+    "aliases": [
+     "integrative bio",
+     "organismal biology",
+     "anatomy",
+     "oba",
+     "organismal biology and anatomy"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The Biosciences Division files it under Darwinian Sciences."
+   },
+   {
+    "a": "Development, Regeneration, and Stem Cell Biology",
+    "tier": 85,
+    "aliases": [
+     "stem cells",
+     "developmental biology",
+     "stem cell biology",
+     "drsb",
+     "development regeneration and stem cell bio",
+     "stem cell",
+     "regeneration"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Conceptual and Historical Studies of Science",
+    "tier": 85,
+    "aliases": [
+     "chss",
+     "history of science",
+     "philosophy of science",
+     "history and philosophy of science",
+     "hps",
+     "conceptual and historical studies",
+     "committee on conceptual and historical studies of science"
+    ],
+    "src": [
+     0,
+     2,
+     17
+    ],
+    "note": "You pick up a master's in a science, math, history or philosophy along the way."
+   },
+   {
+    "a": "Econometrics and Statistics",
+    "tier": 85,
+    "aliases": [
+     "econometrics",
+     "metrics",
+     "econometrics and stats",
+     "booth statistics"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Management Science and Operations Management",
+    "tier": 85,
+    "aliases": [
+     "operations management",
+     "operations",
+     "management science",
+     "operations research",
+     "ops",
+     "supply chain",
+     "managment science"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Financial Economics",
+    "tier": 85,
+    "aliases": [
+     "fin econ",
+     "financial econ",
+     "joint program in financial economics",
+     "finance and economics",
+     "economics and finance"
+    ],
+    "src": [
+     3,
+     6
+    ],
+    "note": "A joint PhD between Economics and Booth, set up in 2006."
+   },
+   {
+    "a": "JD/PhD",
+    "tier": 85,
+    "aliases": [
+     "jd phd",
+     "phd jd",
+     "joint phd jd",
+     "law and phd",
+     "law phd"
+    ],
+    "src": [
+     3,
+     6
+    ],
+    "note": "You apply to the Law School and the PhD program separately."
+   },
+   {
+    "a": "MD/PhD",
+    "tier": 85,
+    "aliases": [
+     "mdphd",
+     "md phd",
+     "mstp",
+     "istp",
+     "mesh",
+     "medical scientist training program",
+     "interdisciplinary scientist training program",
+     "physician scientist"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     19
+    ],
+    "note": "UChicago's MSTP dates to 1967, one of the longest running in the country."
+   },
+   {
+    "a": "Ethnomusicology",
+    "tier": 85,
+    "aliases": [
+     "ethno",
+     "ethnomusic",
+     "ethnomusicolgy",
+     "world music"
+    ],
+    "src": [
+     4
+    ],
+    "note": "One of three degrees the Music department offers."
+   },
+   {
+    "a": "Composition and Sound Practices",
+    "tier": 85,
+    "aliases": [
+     "composition",
+     "music composition",
+     "composing",
+     "sound practices",
+     "composer"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Music History and Theory",
+    "tier": 85,
+    "aliases": [
+     "music theory",
+     "music history",
+     "history of music",
+     "theory of music"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "French and Francophone Studies",
+    "tier": 85,
+    "aliases": [
+     "french",
+     "french studies",
+     "french literature",
+     "francophone studies",
+     "french lit",
+     "francophone"
+    ],
+    "src": [
+     4,
+     10
+    ],
+    "note": "One of three PhD programs inside Romance Languages and Literatures."
+   },
+   {
+    "a": "Hispanic and Luso-Brazilian Studies",
+    "tier": 85,
+    "aliases": [
+     "spanish",
+     "hispanic studies",
+     "portuguese",
+     "spanish literature",
+     "luso brazilian studies",
+     "hispanic",
+     "latin american literature",
+     "spanish lit",
+     "latin american studies"
+    ],
+    "src": [
+     4,
+     10
+    ]
+   },
+   {
+    "a": "Italian Studies",
+    "tier": 85,
+    "aliases": [
+     "italian",
+     "italian literature",
+     "italian lit",
+     "dante"
+    ],
+    "src": [
+     4,
+     10
+    ]
+   },
+   {
+    "a": "Bible",
+    "tier": 85,
+    "aliases": [
+     "bible studies",
+     "biblical studies",
+     "new testament",
+     "hebrew bible",
+     "old testament",
+     "the bible",
+     "hebrew bible and the ancient near east",
+     "scripture"
+    ],
+    "src": [
+     0,
+     7,
+     9
+    ]
+   },
+   {
+    "a": "Islamic Studies",
+    "tier": 85,
+    "aliases": [
+     "islam",
+     "islamic study",
+     "quranic studies",
+     "quran"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Philosophy of Religions",
+    "tier": 85,
+    "aliases": [
+     "philosophy of religion",
+     "religious philosophy",
+     "phil of religion"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "History of Religions",
+    "tier": 85,
+    "aliases": [
+     "history of religion",
+     "religious history",
+     "comparative religion",
+     "world religions"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "History of Christianity",
+    "tier": 85,
+    "aliases": [
+     "christianity",
+     "church history",
+     "christian history",
+     "christian studies"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Jewish Thought and Culture",
+    "tier": 85,
+    "aliases": [
+     "history of judaism",
+     "jewish studies",
+     "judaism",
+     "jewish history",
+     "jewish thought",
+     "judaic studies"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "UChicagoGRAD lists it as History of Judaism."
+   },
+   {
+    "a": "Egyptology",
+    "tier": 85,
+    "aliases": [
+     "egypt",
+     "ancient egypt",
+     "egyptian",
+     "hieroglyphics",
+     "hieroglyphs",
+     "egyptian studies"
+    ],
+    "src": [
+     9
+    ],
+    "note": "A field of study inside Middle Eastern Studies."
+   },
+   {
+    "a": "Near Eastern Art and Archaeology",
+    "tier": 85,
+    "aliases": [
+     "archaeology",
+     "archeology",
+     "near eastern archaeology",
+     "near eastern art",
+     "mesopotamian archaeology"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Arabic Language and Literature",
+    "tier": 85,
+    "aliases": [
+     "arabic",
+     "arabic literature",
+     "arabic studies",
+     "arabic lit"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Molecular Metabolism and Nutrition",
+    "tier": 100,
+    "aliases": [
+     "nutrition",
+     "metabolism",
+     "cmmn",
+     "molecular metabolism",
+     "nutrition science",
+     "diet"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Psychology and Business",
+    "tier": 100,
+    "aliases": [
+     "psych and business",
+     "business and psychology",
+     "joint program in psychology and business",
+     "business psychology"
+    ],
+    "src": [
+     3,
+     6
+    ],
+    "note": "A joint PhD between Psychology and Booth, set up in 2009."
+   },
+   {
+    "a": "Ancient Mediterranean World",
+    "tier": 100,
+    "aliases": [
+     "amw",
+     "pamw",
+     "ancient history",
+     "ancient mediterranean",
+     "ancient mediterranean studies",
+     "greek history",
+     "roman history",
+     "classical history"
+    ],
+    "src": [
+     4
+    ],
+    "note": "One of two PhD tracks in Classics."
+   },
+   {
+    "a": "Religious Ethics",
+    "tier": 100,
+    "aliases": [
+     "rel ethics",
+     "religion and ethics",
+     "theological ethics",
+     "christian ethics"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Buddhist Studies",
+    "tier": 100,
+    "aliases": [
+     "buddhism",
+     "buddhist study",
+     "buddhist",
+     "buddism"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Anthropology and Sociology of Religion",
+    "tier": 100,
+    "aliases": [
+     "anthropology of religion",
+     "sociology of religion",
+     "asr",
+     "sociology and anthropology of religion"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Religion, Literature, and Visual Culture",
+    "tier": 100,
+    "aliases": [
+     "religion and literature",
+     "rlvc",
+     "religion and lit",
+     "religion and visual culture",
+     "religion and art",
+     "visual culture"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Religions in the Americas",
+    "tier": 100,
+    "aliases": [
+     "religions in america",
+     "religion in america",
+     "american religion",
+     "american religious history",
+     "religion in the americas"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Cuneiform Studies",
+    "tier": 100,
+    "aliases": [
+     "cuneiform",
+     "assyriology",
+     "sumerian",
+     "akkadian",
+     "sumerology",
+     "mesopotamia"
+    ],
+    "src": [
+     9
+    ],
+    "note": "One of seven ancient fields in Middle Eastern Studies."
+   },
+   {
+    "a": "Ancient Near Eastern History",
+    "tier": 100,
+    "aliases": [
+     "ancient near east",
+     "ancient near eastern studies",
+     "near eastern history",
+     "ane history"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Comparative Semitics",
+    "tier": 100,
+    "aliases": [
+     "semitics",
+     "semitic languages",
+     "semitic studies",
+     "comparative semitic"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Northwest Semitic Philology",
+    "tier": 100,
+    "aliases": [
+     "northwest semitic",
+     "philology",
+     "nw semitic philology",
+     "aramaic",
+     "ugaritic"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Persian Language and Literature",
+    "tier": 100,
+    "aliases": [
+     "persian",
+     "persian literature",
+     "farsi",
+     "persian studies",
+     "iranian studies"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Ottoman and Turkish Studies",
+    "tier": 100,
+    "aliases": [
+     "turkish",
+     "ottoman",
+     "ottoman studies",
+     "turkish studies",
+     "ottoman history",
+     "ottoman empire"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Modern Hebrew Language and Literature",
+    "tier": 100,
+    "aliases": [
+     "hebrew",
+     "modern hebrew",
+     "hebrew literature",
+     "hebrew studies"
+    ],
+    "src": [
+     9
+    ],
+    "note": "The one modern field in Middle Eastern Studies outside the Islamic world."
+   },
+   {
+    "a": "Islamic Archaeology",
+    "tier": 100,
+    "aliases": [
+     "islamic archeology",
+     "islamic art and archaeology",
+     "archaeology of islam"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Islamic History and Civilization",
+    "tier": 100,
+    "aliases": [
+     "islamic history",
+     "islamic civilization",
+     "islamic civ",
+     "history of islam"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Islamic Thought",
+    "tier": 100,
+    "aliases": [
+     "islamic philosophy",
+     "islamic theology",
+     "islamic thoughts"
+    ],
+    "src": [
+     9
+    ]
+   }
+  ]
  }
 ]

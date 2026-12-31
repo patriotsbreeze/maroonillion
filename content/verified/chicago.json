@@ -28005,5 +28005,3634 @@
         ]
       }
     ]
+  },
+  {
+    "id": "chicago-expressways",
+    "category": "chicago",
+    "prompt": "Name a Chicago-area expressway or tollway.",
+    "hint": "Names or numbers both work.",
+    "rule": "Accept the named expressways, freeways, tollways and bypasses of metropolitan Chicago including northwest Indiana, the toll systems themselves, the interstates and state or US routes signed on them, Lake Shore, Wacker and Ida B. Wells Drives, former names, well known junctions and tunnels, and the best documented planned roads. A number shared by several listed roads is its own answer, or goes with its main road; a number with one road is an alias. Reject ordinary streets and arterials such as Western Avenue, and expressways outside the region.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Roads_and_expressways_in_Chicago",
+        "title": "Roads and expressways in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jane_Byrne_Interchange",
+        "title": "Jane Byrne Interchange, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Edens_Expressway",
+        "title": "Interstate 94 in Illinois (Edens Expressway), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lake_Shore_Drive",
+        "title": "Lake Shore Drive, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Interstate_290_(Illinois)",
+        "title": "Interstate 290 (Illinois), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kingery_Expressway",
+        "title": "Kingery Expressway, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Amstutz_Expressway",
+        "title": "Illinois Route 137 (Amstutz Expressway), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Elgin%E2%80%93O%27Hare_Tollway",
+        "title": "Illinois Route 390 (Elgin-O'Hare Tollway), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Illinois_Tollway",
+        "title": "Illinois State Toll Highway Authority, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Borman_Expressway",
+        "title": "Interstate 94 in Indiana (Borman Expressway), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Crosstown_Expressway_(Chicago)",
+        "title": "Crosstown Expressway (Chicago), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Illiana_Expressway",
+        "title": "Illiana Expressway, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Prairie_Parkway",
+        "title": "Highway revolts in the United States (Prairie Parkway), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Indiana_Toll_Road",
+        "title": "Indiana Toll Road, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ida_B._Wells_Drive",
+        "title": "Ida B. Wells Drive, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wacker_Drive",
+        "title": "Wacker Drive, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Interstate_55_in_Illinois",
+        "title": "Interstate 55 in Illinois, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Illinois_Route_53",
+        "title": "Illinois Route 53, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Skokie_Highway",
+        "title": "U.S. Route 41 in Illinois (Skokie Highway), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Interstate_65_in_Indiana",
+        "title": "Interstate 65 in Indiana, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Interstate_41",
+        "title": "Interstate 41, Wikipedia"
+      },
+      {
+        "url": "https://www.nbcchicago.com/news/local/first-part-of-new-tollway-in-chicago-suburbs-opens/4006876/",
+        "title": "First stretch of I-490 opens in Chicago suburbs, NBC Chicago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Interstate_57",
+        "title": "Interstate 57, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cline_Avenue",
+        "title": "Indiana State Road 912 (Cline Avenue), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kennedy_Expressway",
+        "title": "Kennedy Expressway, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/U.S._Route_12_in_Illinois",
+        "title": "U.S. Route 12 in Illinois, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Illinois_Route_56",
+        "title": "Illinois Route 56, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Illinois_Route_120",
+        "title": "Illinois Route 120, Wikipedia"
+      },
+      {
+        "url": "https://www.frrandp.com/2021/04/il53-120.html",
+        "title": "The Illinois Route 53/120 Project, frrandp.com"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Lake Shore Drive",
+        "tier": 10,
+        "aliases": [
+          "lsd",
+          "dlsd",
+          "lakeshore dr",
+          "lake shore dr",
+          "dusable lsd",
+          "dusable drive",
+          "dusable",
+          "dusable lake shore drive",
+          "lakeshore drive",
+          "lakeshore",
+          "lake shore",
+          "jean baptiste point dusable lake shore drive",
+          "outer drive",
+          "the drive",
+          "leif ericson drive",
+          "leif erikson drive",
+          "leif ericson",
+          "leif erikson",
+          "field boulevard"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "In 1927 the part from the river to 57th Street was signed as Leif Ericson Drive."
+      },
+      {
+        "a": "Dan Ryan Expressway",
+        "tier": 10,
+        "aliases": [
+          "dan ryan",
+          "the ryan",
+          "ryan",
+          "dan ryan freeway",
+          "ryan expressway",
+          "dan rian",
+          "dan rayan",
+          "dan ryan expy",
+          "dan ryan expwy",
+          "dan ryan fwy",
+          "south expressway",
+          "dan ryan highway",
+          "dan ryan hwy",
+          "dan ryan exp"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "I-90",
+        "tier": 10,
+        "aliases": [
+          "i 90",
+          "90",
+          "interstate 90",
+          "i90",
+          "i 90 94",
+          "90 94",
+          "i 90 i 94",
+          "interstate 90 94",
+          "90 and 94",
+          "route 90",
+          "highway 90",
+          "hwy 90",
+          "rt 90",
+          "i 90 expressway"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "I-94",
+        "tier": 10,
+        "aliases": [
+          "i 94",
+          "94",
+          "interstate 94",
+          "i94",
+          "i 94 90",
+          "94 90",
+          "route 94",
+          "highway 94",
+          "hwy 94",
+          "rt 94",
+          "i 94 expressway"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Kennedy Expressway",
+        "tier": 30,
+        "aliases": [
+          "kennedy",
+          "jfk",
+          "jfk expressway",
+          "john f kennedy expressway",
+          "northwest expressway",
+          "kenedy",
+          "kennedy freeway",
+          "kennedy expy",
+          "kennedy expwy",
+          "kennedy fwy",
+          "route 194",
+          "il 194",
+          "illinois 194",
+          "194",
+          "i 194",
+          "rt 194",
+          "highway 194",
+          "hwy 194",
+          "kennedy highway",
+          "kennedy hwy",
+          "kennedy exp",
+          "kennedy 90"
+        ],
+        "src": [
+          0,
+          24
+        ]
+      },
+      {
+        "a": "Eisenhower Expressway (I-290)",
+        "tier": 30,
+        "aliases": [
+          "eisenhower",
+          "eisenhower expressway",
+          "the ike",
+          "ike",
+          "congress expressway",
+          "eisenhauer",
+          "isenhower",
+          "dwight d eisenhower expressway",
+          "i 290",
+          "290",
+          "interstate 290",
+          "i290",
+          "route 290",
+          "highway 290",
+          "hwy 290",
+          "rt 290",
+          "eisenhower expy",
+          "eisenhower expwy",
+          "eisenhower fwy",
+          "ike expy",
+          "ike expwy",
+          "ike fwy",
+          "congress expy",
+          "congress expwy",
+          "congress fwy",
+          "ike expressway",
+          "ike freeway",
+          "eisenhower freeway",
+          "eisenhower extension",
+          "290 extension",
+          "congress freeway",
+          "eisenhower highway",
+          "eisenhower hwy",
+          "eisenhower exp",
+          "ike 290",
+          "eisenhower 290",
+          "i 290 expressway",
+          "290 expressway"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "It was the Congress Expressway until the City Council renamed it in 1964."
+      },
+      {
+        "a": "Stevenson Expressway",
+        "tier": 30,
+        "aliases": [
+          "stevenson",
+          "adlai stevenson",
+          "adlai stevenson expressway",
+          "southwest expressway",
+          "stephenson",
+          "stevensen",
+          "stevenson expy",
+          "stevenson expwy",
+          "stevenson fwy",
+          "stevenson freeway",
+          "stevenson highway",
+          "stevenson hwy",
+          "stevenson exp",
+          "stevenson 55"
+        ],
+        "src": [
+          0,
+          16
+        ],
+        "note": "Opened in 1964 as the Southwest Expressway and renamed the next year."
+      },
+      {
+        "a": "I-55",
+        "tier": 30,
+        "aliases": [
+          "i 55",
+          "55",
+          "interstate 55",
+          "i55",
+          "route 55",
+          "highway 55",
+          "hwy 55",
+          "rt 55"
+        ],
+        "src": [
+          0,
+          16
+        ]
+      },
+      {
+        "a": "Chicago Skyway",
+        "tier": 30,
+        "aliases": [
+          "skyway",
+          "the skyway",
+          "calumet skyway",
+          "chicago sky way",
+          "skyway bridge",
+          "skyway toll bridge"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Edens Expressway",
+        "tier": 60,
+        "aliases": [
+          "edens",
+          "eden expressway",
+          "edens freeway",
+          "edans",
+          "william g edens expressway",
+          "eden",
+          "edens expy",
+          "edens expwy",
+          "edens fwy",
+          "edens parkway",
+          "edens superhighway",
+          "edens highway",
+          "edens hwy",
+          "edens exp",
+          "edens 94"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Chicago's first expressway, opened in 1951 and named for a banker who liked paved roads."
+      },
+      {
+        "a": "Tri-State Tollway (I-294)",
+        "tier": 60,
+        "aliases": [
+          "tri state",
+          "tri state tollway",
+          "tristate",
+          "tristate tollway",
+          "tri state expressway",
+          "i 294",
+          "294",
+          "interstate 294",
+          "i294",
+          "route 294",
+          "highway 294",
+          "hwy 294",
+          "rt 294",
+          "tri state highway",
+          "tristate highway",
+          "tristate expressway",
+          "tri state 294",
+          "294 tollway",
+          "i 294 tollway"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "I-57",
+        "tier": 60,
+        "aliases": [
+          "i 57",
+          "57",
+          "interstate 57",
+          "i57",
+          "dan ryan west leg",
+          "west leg",
+          "dan ryan expressway west leg",
+          "route 57",
+          "highway 57",
+          "hwy 57",
+          "rt 57"
+        ],
+        "src": [
+          0,
+          22
+        ],
+        "note": "The only freeway in the city without a formal name. It used to be the Dan Ryan West Leg."
+      },
+      {
+        "a": "I-80",
+        "tier": 60,
+        "aliases": [
+          "i 80",
+          "80",
+          "interstate 80",
+          "i80",
+          "route 80",
+          "highway 80",
+          "hwy 80",
+          "rt 80"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Jane Byrne Interchange",
+        "tier": 60,
+        "aliases": [
+          "jane byrne",
+          "byrne",
+          "byrne interchange",
+          "circle interchange",
+          "the circle",
+          "spaghetti bowl",
+          "jane burn interchange",
+          "jane byrn",
+          "congress interchange",
+          "spaghetti junction"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The Circle Interchange until 2014. UIC's campus was once named after it."
+      },
+      {
+        "a": "Bishop Ford Freeway",
+        "tier": 60,
+        "aliases": [
+          "bishop ford",
+          "bishop ford expressway",
+          "calumet expressway",
+          "bishop",
+          "bishop ford fwy",
+          "bishop ford highway",
+          "bishop louis henry ford freeway",
+          "the bishop ford",
+          "bishop ford expy",
+          "bishop ford expwy",
+          "calumet expy",
+          "calumet expwy",
+          "calumet fwy",
+          "calumet",
+          "calumet freeway",
+          "bishop ford hwy",
+          "bishop ford 94"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The Calumet Expressway until 1996."
+      },
+      {
+        "a": "Wacker Drive",
+        "tier": 60,
+        "aliases": [
+          "lower wacker",
+          "wacker",
+          "lower lower wacker",
+          "lower lower wacker drive",
+          "upper wacker drive",
+          "lower wacker drive",
+          "upper wacker",
+          "wacker dr",
+          "lower wacker dr"
+        ],
+        "src": [
+          15
+        ],
+        "note": "Below Lower Wacker, some stretches have a third level used for towing and impound."
+      },
+      {
+        "a": "Jane Addams Memorial Tollway",
+        "tier": 60,
+        "aliases": [
+          "jane addams",
+          "addams",
+          "jane addams tollway",
+          "jane adams",
+          "northwest tollway",
+          "addams tollway",
+          "jane addams expressway",
+          "jane addams i 90",
+          "jane addams 90",
+          "i 90 tollway",
+          "90 tollway",
+          "jane addams highway"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Reagan Memorial Tollway (I-88)",
+        "tier": 60,
+        "aliases": [
+          "reagan",
+          "ronald reagan",
+          "reagan tollway",
+          "ronald reagan memorial tollway",
+          "ronald reagan tollway",
+          "reagan memorial tollway",
+          "east west tollway",
+          "regan tollway",
+          "reagan expressway",
+          "i 88",
+          "88",
+          "interstate 88",
+          "i88",
+          "route 88",
+          "highway 88",
+          "hwy 88",
+          "rt 88",
+          "i 88 tollway",
+          "88 tollway"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "US 41",
+        "tier": 60,
+        "aliases": [
+          "route 41",
+          "41",
+          "us 41",
+          "us route 41",
+          "highway 41",
+          "skokie highway",
+          "skokie road",
+          "rt 41",
+          "hwy 41"
+        ],
+        "src": [
+          0,
+          18
+        ]
+      },
+      {
+        "a": "Indiana Toll Road",
+        "tier": 60,
+        "aliases": [
+          "indiana tollway",
+          "indiana toll",
+          "toll road",
+          "indiana east west toll road",
+          "indiana turnpike",
+          "indiana toll rd"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Illinois Tollway",
+        "tier": 60,
+        "aliases": [
+          "illinois toll road",
+          "il tollway",
+          "illinois state tollway",
+          "illinois toll"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Veterans Memorial Tollway (I-355)",
+        "tier": 85,
+        "aliases": [
+          "veterans memorial",
+          "veterans memorial tollway",
+          "veterans",
+          "veterans tollway",
+          "north south tollway",
+          "vets memorial tollway",
+          "i 355",
+          "355",
+          "interstate 355",
+          "i355",
+          "route 355",
+          "highway 355",
+          "hwy 355",
+          "rt 355",
+          "i 355 tollway",
+          "355 tollway"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Ida B. Wells Drive",
+        "tier": 85,
+        "aliases": [
+          "ida b wells",
+          "ida b wells dr",
+          "ida wells drive",
+          "congress parkway",
+          "congress",
+          "ida b wells expressway",
+          "congress pkwy",
+          "ida b wells parkway",
+          "ida wells"
+        ],
+        "src": [
+          14
+        ],
+        "note": "A freeway until Franklin Street, then a city street. It was Congress Parkway until 2018."
+      },
+      {
+        "a": "I-190",
+        "tier": 85,
+        "aliases": [
+          "i 190",
+          "190",
+          "interstate 190",
+          "i190",
+          "ohare expressway",
+          "o hare expressway",
+          "airport expressway",
+          "route 190",
+          "highway 190",
+          "hwy 190",
+          "rt 190"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "I-490",
+        "tier": 85,
+        "aliases": [
+          "i 490",
+          "490",
+          "interstate 490",
+          "i490",
+          "western ohare beltway",
+          "ohare west bypass",
+          "o hare west bypass",
+          "ohare ring road",
+          "route 490",
+          "highway 490",
+          "hwy 490",
+          "rt 490"
+        ],
+        "src": [
+          8,
+          21
+        ],
+        "note": "The first 1.5 miles, in Franklin Park, opened in October 2026."
+      },
+      {
+        "a": "Elgin-O'Hare Tollway (IL 390)",
+        "tier": 85,
+        "aliases": [
+          "elgin ohare",
+          "elgin o hare",
+          "elgin ohare expressway",
+          "elgin o hare expressway",
+          "elgin ohare tollway",
+          "elgin o hare tollway",
+          "i 390",
+          "route 390",
+          "390",
+          "il 390",
+          "illinois 390",
+          "rt 390",
+          "highway 390",
+          "elgin ohare expy",
+          "elgin ohare expwy",
+          "elgin ohare fwy",
+          "hwy 390"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Kingery Expressway",
+        "tier": 85,
+        "aliases": [
+          "kingery",
+          "kingry expressway",
+          "kingery freeway",
+          "robert kingery expressway",
+          "kingary",
+          "kingery expy",
+          "kingery expwy",
+          "kingery fwy"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Three miles long, with one exit."
+      },
+      {
+        "a": "Borman Expressway",
+        "tier": 85,
+        "aliases": [
+          "borman",
+          "frank borman expressway",
+          "bormann expressway",
+          "frank borman",
+          "80 94",
+          "i 80 94",
+          "i 80 i 94",
+          "borman freeway",
+          "borman expy",
+          "borman expwy",
+          "borman fwy"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Barack Obama Presidential Expressway",
+        "tier": 85,
+        "aliases": [
+          "obama",
+          "obama expressway",
+          "barack obama expressway",
+          "obama highway",
+          "barack obama",
+          "obama presidential expressway",
+          "barack obama highway",
+          "obama expy",
+          "obama expwy",
+          "obama fwy"
+        ],
+        "src": [
+          16
+        ],
+        "note": "About 70 miles of I-55, from the Tri-State down to Pontiac."
+      },
+      {
+        "a": "I-65",
+        "tier": 85,
+        "aliases": [
+          "i 65",
+          "65",
+          "interstate 65",
+          "i65",
+          "route 65",
+          "highway 65",
+          "hwy 65",
+          "rt 65"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Illinois Route 53",
+        "tier": 85,
+        "aliases": [
+          "route 53",
+          "53",
+          "il 53",
+          "illinois 53",
+          "rt 53",
+          "highway 53",
+          "53 expressway",
+          "route 53 extension",
+          "rohlwing road",
+          "hwy 53"
+        ],
+        "src": [
+          0,
+          17
+        ],
+        "note": "Extending its freeway into Lake County was argued about for over 40 years."
+      },
+      {
+        "a": "Illinois Route 394",
+        "tier": 85,
+        "aliases": [
+          "route 394",
+          "394",
+          "il 394",
+          "illinois 394",
+          "rt 394",
+          "highway 394",
+          "i 394",
+          "hwy 394"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Amstutz Expressway (IL 137)",
+        "tier": 100,
+        "aliases": [
+          "amstutz",
+          "amstutz expressway",
+          "amstuts",
+          "bobby thompson expressway",
+          "bobby e thompson expressway",
+          "road to nowhere",
+          "route 137",
+          "137",
+          "il 137",
+          "illinois 137",
+          "rt 137",
+          "highway 137",
+          "amstutz expy",
+          "amstutz expwy",
+          "amstutz fwy",
+          "hwy 137"
+        ],
+        "src": [
+          0,
+          6
+        ],
+        "note": "Also known as the road to nowhere. It is in Waukegan."
+      },
+      {
+        "a": "Edens Spur",
+        "tier": 100,
+        "aliases": [
+          "the edens spur",
+          "spur",
+          "edens spur tollway",
+          "eden spur"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Hillside Strangler",
+        "tier": 100,
+        "aliases": [
+          "the hillside strangler",
+          "strangler",
+          "hillside interchange",
+          "hillside bottleneck"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Where I-88 joins the Eisenhower. Seven lanes once squeezed into three."
+      },
+      {
+        "a": "Edens Junction",
+        "tier": 100,
+        "aliases": [
+          "edens kennedy junction",
+          "kennedy edens junction",
+          "the junction",
+          "edens interchange"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Ohio Street connector",
+        "tier": 100,
+        "aliases": [
+          "ohio street feeder",
+          "ohio feeder",
+          "ohio street feeder ramp",
+          "ohio street",
+          "ohio connector",
+          "ohio street ramp"
+        ],
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Kingery Highway (IL 83)",
+        "tier": 100,
+        "aliases": [
+          "kingery highway",
+          "kingery hwy",
+          "busse road",
+          "route 83",
+          "83",
+          "il 83",
+          "illinois 83",
+          "rt 83",
+          "highway 83",
+          "hwy 83"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Elgin Bypass (US 20)",
+        "tier": 100,
+        "aliases": [
+          "elgin bypass",
+          "us 20",
+          "route 20",
+          "20",
+          "us route 20",
+          "highway 20",
+          "hwy 20"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Western Algonquin Bypass (IL 31)",
+        "tier": 100,
+        "aliases": [
+          "algonquin bypass",
+          "western algonquin bypass",
+          "algonquin",
+          "algonquin western bypass",
+          "route 31",
+          "31",
+          "il 31",
+          "illinois 31",
+          "rt 31",
+          "highway 31",
+          "hwy 31"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chicago-Kansas City Expressway (IL 110)",
+        "tier": 100,
+        "aliases": [
+          "ckc",
+          "chicago kansas city expressway",
+          "kansas city expressway",
+          "chicago to kansas city expressway",
+          "route 110",
+          "110",
+          "il 110",
+          "illinois 110",
+          "rt 110",
+          "highway 110",
+          "hwy 110"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "I-39",
+        "tier": 100,
+        "aliases": [
+          "i 39",
+          "39",
+          "interstate 39",
+          "i39",
+          "route 39",
+          "highway 39",
+          "hwy 39",
+          "rt 39"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "I-41",
+        "tier": 100,
+        "aliases": [
+          "i 41",
+          "interstate 41",
+          "i41"
+        ],
+        "src": [
+          20
+        ],
+        "note": "Starts about a mile south of the Wisconsin line, in Russell, and heads for Green Bay."
+      },
+      {
+        "a": "Crosstown Expressway (I-494)",
+        "tier": 100,
+        "aliases": [
+          "crosstown",
+          "crosstown expressway",
+          "cross town expressway",
+          "crosstown freeway",
+          "i 494",
+          "494",
+          "interstate 494",
+          "i494",
+          "route 494",
+          "highway 494",
+          "hwy 494",
+          "rt 494",
+          "crosstown expy",
+          "crosstown expwy",
+          "crosstown fwy"
+        ],
+        "src": [
+          10
+        ],
+        "note": "Planned in the 1960s and 1970s, dropped in 1979, never built."
+      },
+      {
+        "a": "Illiana Expressway",
+        "tier": 100,
+        "aliases": [
+          "illiana",
+          "illiana corridor",
+          "illiana tollway",
+          "iliana expressway",
+          "illianna",
+          "illiana expy",
+          "illiana expwy",
+          "illiana fwy"
+        ],
+        "src": [
+          11
+        ],
+        "note": "A proposed toll road between I-55 and I-65. Shelved in 2015."
+      },
+      {
+        "a": "Prairie Parkway",
+        "tier": 100,
+        "aliases": [
+          "prairie",
+          "prarie parkway",
+          "prairie pkwy",
+          "prairie expressway"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Planned to link I-80 and I-88 out west. Cancelled in the early 2010s."
+      },
+      {
+        "a": "Fox Valley Freeway",
+        "tier": 100,
+        "aliases": [
+          "fox valley",
+          "fox valley expressway",
+          "fox valley tollway"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Local opposition cancelled it in the 1990s."
+      },
+      {
+        "a": "Cline Avenue (SR 912)",
+        "tier": 100,
+        "aliases": [
+          "cline",
+          "cline avenue",
+          "cline ave",
+          "912",
+          "sr 912",
+          "indiana 912",
+          "cline avenue expressway",
+          "cline avenue bridge"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "I-55 Joliet Freeway",
+        "tier": 100,
+        "aliases": [
+          "joliet freeway",
+          "will rogers freeway",
+          "will rogers",
+          "joliet expressway",
+          "will rogers expressway"
+        ],
+        "src": [
+          16
+        ],
+        "note": "The official name of I-55 in DuPage County. It is also the Will Rogers Freeway."
+      },
+      {
+        "a": "US 66",
+        "tier": 85,
+        "aliases": [
+          "us 66",
+          "route 66",
+          "66",
+          "us route 66",
+          "highway 66",
+          "hwy 66",
+          "rt 66",
+          "historic route 66",
+          "historic us 66"
+        ],
+        "src": [
+          16
+        ],
+        "note": "Historic 66 still shares I-55 between Bolingbrook and Indian Head Park."
+      },
+      {
+        "a": "US 6",
+        "tier": 100,
+        "aliases": [
+          "us 6",
+          "route 6",
+          "6",
+          "us route 6",
+          "highway 6",
+          "hwy 6",
+          "rt 6"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "US 12",
+        "tier": 100,
+        "aliases": [
+          "us 12",
+          "route 12",
+          "12",
+          "us route 12",
+          "highway 12",
+          "hwy 12",
+          "rt 12"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "US 51",
+        "tier": 100,
+        "aliases": [
+          "us 51",
+          "route 51",
+          "51",
+          "us route 51",
+          "highway 51",
+          "hwy 51",
+          "rt 51"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Illinois Route 56",
+        "tier": 100,
+        "aliases": [
+          "route 56",
+          "56",
+          "il 56",
+          "illinois 56",
+          "highway 56",
+          "hwy 56",
+          "rt 56"
+        ],
+        "src": [
+          26
+        ],
+        "note": "A freeway for only about four miles, near Sugar Grove and Aurora."
+      },
+      {
+        "a": "Hubbard's Cave",
+        "tier": 100,
+        "aliases": [
+          "hubbards cave",
+          "hubbard cave",
+          "hubbard s cave",
+          "hubbard street tunnel",
+          "hubbard tunnel",
+          "hubbard"
+        ],
+        "src": [
+          24
+        ],
+        "note": "A tunnel on the Kennedy, named for one of the streets above it."
+      },
+      {
+        "a": "Richmond Bypass",
+        "tier": 100,
+        "aliases": [
+          "richmond freeway",
+          "richmond waukegan freeway",
+          "fap 420"
+        ],
+        "src": [
+          28
+        ],
+        "note": "A shelved plan to carry US 12 around Richmond, near the Wisconsin line."
+      },
+      {
+        "a": "Route 120 Bypass",
+        "tier": 100,
+        "aliases": [
+          "120 bypass",
+          "il 120 bypass",
+          "illinois 120 bypass",
+          "grayslake bypass",
+          "route 120",
+          "120",
+          "il 120",
+          "illinois 120",
+          "highway 120",
+          "hwy 120",
+          "rt 120"
+        ],
+        "src": [
+          27,
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicago-millennium-park",
+    "category": "chicago",
+    "prompt": "Name something you can see or do in Millennium Park.",
+    "hint": "What the park itself has or hosts. Not Maggie Daley Park.",
+    "rule": "Accept any artwork, garden, building, bridge, plaza, venue, food spot, facility, recurring event or ordinary visitor activity inside or directly under Millennium Park (Michigan to Columbus, Randolph to Monroe), current as of the 2026 season or winter 2026-27. Generic activities count when they are things the park has, hosts or is described as being used for; quiet lounging (reading, napping, sunbathing) counts as the Great Lawn. Things you would bring yourself (frisbee, snowmen) do not. Reject things in neighboring parks and buildings (Maggie Daley Park's ribbon, climbing wall and mini golf, Buckingham Fountain, the Art Institute's galleries, Christkindlmarket, Lollapalooza, Taste of Chicago), things banned in the park (dogs, bikes, skateboards, drones) and past exhibitions.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Millennium_Park",
+        "title": "Millennium Park, Wikipedia"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html",
+        "title": "Millennium Park, City of Chicago"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_visit.html",
+        "title": "Plan Your Visit, City of Chicago"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_holiday.html",
+        "title": "Millennium Park Holiday Events, City of Chicago"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park10.html",
+        "title": "McCormick Tribune Ice Rink, City of Chicago"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_exhibitions.html",
+        "title": "Millennium Park Exhibitions, City of Chicago"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park6.html",
+        "title": "Attending An Event, City of Chicago"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_private_events.html",
+        "title": "Private Events, City of Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/blog/free-cheap/the-best-free-things-to-do-in-millennium-park-this-summer/",
+        "title": "Millennium Park events this summer, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/parks-outdoors/millennium-park-campus/",
+        "title": "Guide to Millennium Park, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/events/chicago-jazz-festival/",
+        "title": "Chicago Jazz Festival, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/events-and-shows/concerts-and-music/world-music-festival-chicago",
+        "title": "World Music Festival Chicago, Choose Chicago"
+      },
+      {
+        "url": "https://loopchicago.com/?p=10754",
+        "title": "Broadway in Chicago's Free Summer Concert, Loop Chicago"
+      },
+      {
+        "url": "https://ess.org/sonic-pavilion/",
+        "title": "Sonic Pavilion Festival 2026, Experimental Sound Studio"
+      },
+      {
+        "url": "https://www.luriegarden.org/about/garden-features/",
+        "title": "Garden Features, Lurie Garden"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_accessibility.html",
+        "title": "Accessibility, City of Chicago"
+      },
+      {
+        "url": "https://www.millenniumparkfoundation.org/faqs",
+        "title": "FAQs, Millennium Park Foundation"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cloud_Gate",
+        "title": "Cloud Gate, Wikipedia"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/holidays/top-chicago-winter-holiday-traditions/",
+        "title": "Winter holiday traditions, Choose Chicago"
+      },
+      {
+        "url": "https://chi.streetsblog.org/2023/03/24/confirmed-millennium-park-bike-station-will-now-only-serve-cops-instead-of-commuters",
+        "title": "Millennium Park bike station, Streetsblog Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/chicago-music/grant-park-music-festival/",
+        "title": "Grant Park Music Festival, Choose Chicago"
+      },
+      {
+        "url": "https://www.millenniumhallchicago.com/",
+        "title": "Millennium Hall"
+      },
+      {
+        "url": "https://deinospoesia.com/2026/08/17/sunday-in-the-park-with-lyric/",
+        "title": "Sunday in the Park with Lyric, Deinos"
+      }
+    ],
+    "answers": [
+      {
+        "a": "The Bean",
+        "tier": 10,
+        "aliases": [
+          "cloud gate",
+          "bean",
+          "the big bean",
+          "chicago bean",
+          "cloudgate",
+          "anish kapoor sculpture",
+          "omphalos",
+          "the giant bean",
+          "walk under the bean",
+          "see the bean",
+          "touch the bean",
+          "go under the bean",
+          "look at your reflection",
+          "reflection",
+          "mirror",
+          "kapoor",
+          "anish kapoor",
+          "bean sculpture",
+          "bean statue",
+          "shiny bean",
+          "silver bean",
+          "metal bean",
+          "jelly bean",
+          "mirror bean",
+          "look at the bean",
+          "visit the bean",
+          "stand under the bean",
+          "look at yourself",
+          "look at yourself in the bean",
+          "see your reflection",
+          "see my reflection",
+          "bean reflection",
+          "reflections",
+          "kiss the bean",
+          "lick the bean",
+          "hug the bean",
+          "clean the bean",
+          "giant silver bean",
+          "big silver bean",
+          "jellybean",
+          "go to the bean",
+          "go see the bean",
+          "see yourself in the bean",
+          "funhouse mirror",
+          "visit cloud gate",
+          "see cloud gate",
+          "look at my reflection",
+          "under the bean"
+        ],
+        "src": [
+          0,
+          2,
+          17
+        ],
+        "note": "168 steel plates. The dent underneath is called the omphalos, Greek for navel."
+      },
+      {
+        "a": "Ice Skating",
+        "tier": 10,
+        "aliases": [
+          "ice skate",
+          "skating",
+          "skate",
+          "ice rink",
+          "skating rink",
+          "ice skating rink",
+          "mccormick tribune ice rink",
+          "mccormick tribune plaza",
+          "mccormick rink",
+          "go ice skating",
+          "the rink",
+          "mccormick tribune rink",
+          "mccormick tribune ice skating",
+          "millennium park ice rink",
+          "millennium park ice skating rink",
+          "iceskating",
+          "watch ice skating",
+          "ice skating at the bean",
+          "zamboni",
+          "skaters",
+          "millenium park ice rink",
+          "watch skaters",
+          "watch people skate",
+          "skating on ice",
+          "go ice skating with friends",
+          "go skating",
+          "skate with friends"
+        ],
+        "src": [
+          4,
+          0
+        ],
+        "note": "The rink opened in December 2001, before the rest of the park."
+      },
+      {
+        "a": "Summer Music Series",
+        "tier": 10,
+        "aliases": [
+          "concert",
+          "concerts",
+          "free concert",
+          "free concerts",
+          "live music",
+          "see a concert",
+          "go to a concert",
+          "watch a concert",
+          "outdoor concert",
+          "music",
+          "summer concerts",
+          "summer concert series",
+          "millennium park summer music series",
+          "listen to music",
+          "performances",
+          "performance",
+          "hear music",
+          "watch concerts",
+          "see concerts",
+          "concert series",
+          "pritzker concert",
+          "concerts at pritzker",
+          "concert at pritzker",
+          "rock concert",
+          "see a free concert",
+          "go to a concert at pritzker",
+          "pritzker concerts",
+          "music on the lawn",
+          "concerts on the lawn",
+          "concerts in the park",
+          "free concert at pritzker",
+          "free concerts at pritzker",
+          "free music"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Crown Fountain",
+        "tier": 30,
+        "aliases": [
+          "fountain",
+          "the fountain",
+          "face fountain",
+          "the faces",
+          "faces",
+          "spitting fountain",
+          "splash pad",
+          "water fountain faces",
+          "spitting faces",
+          "fountain with faces",
+          "video fountain",
+          "the spitting face fountain",
+          "play in the fountain",
+          "play in the water",
+          "splash in the fountain",
+          "splash",
+          "splash around",
+          "get wet",
+          "cool off",
+          "jaume plensa",
+          "giant faces",
+          "big faces",
+          "watch the faces",
+          "giant screens",
+          "screens",
+          "kids playing",
+          "kids playing in the water",
+          "wade",
+          "waterfall",
+          "water feature",
+          "reflecting pool",
+          "watch the fountain",
+          "sit by the fountain",
+          "face screens",
+          "fountains",
+          "faces spitting water",
+          "wading pool",
+          "swim",
+          "kids splashing",
+          "crown fountains",
+          "splash in the face fountain",
+          "the face thing",
+          "see the fountain",
+          "water fountain",
+          "see the faces"
+        ],
+        "src": [
+          0,
+          2,
+          9
+        ],
+        "note": "Nearly a thousand Chicagoans take turns on the two screens."
+      },
+      {
+        "a": "Jay Pritzker Pavilion",
+        "tier": 30,
+        "aliases": [
+          "pritzker pavilion",
+          "pritzker",
+          "pritzker pavillion",
+          "the pavilion",
+          "bandshell",
+          "band shell",
+          "amphitheater",
+          "outdoor stage",
+          "concert stage",
+          "frank gehry stage",
+          "gehry pavilion",
+          "pritzer pavilion",
+          "the stage",
+          "jay pritzker",
+          "jay pritzker pavillion"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Legally a work of art, not a building. That is how it got around the park's height limits."
+      },
+      {
+        "a": "Lurie Garden",
+        "tier": 30,
+        "aliases": [
+          "lurie",
+          "trees",
+          "see plants",
+          "garden",
+          "gardens",
+          "the garden",
+          "flowers",
+          "plants",
+          "flower garden",
+          "lurie gardens",
+          "look at flowers",
+          "see flowers",
+          "prairie garden",
+          "lury garden",
+          "piet oudolf",
+          "tulips",
+          "smell the flowers",
+          "look at trees",
+          "see trees",
+          "look at plants",
+          "daffodils",
+          "lurie garden flowers",
+          "see the garden",
+          "walk through the garden",
+          "visit the garden",
+          "see the flowers"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Christmas Tree",
+        "tier": 30,
+        "aliases": [
+          "christmas tree lighting",
+          "tree lighting",
+          "tree lighting ceremony",
+          "city christmas tree",
+          "holiday tree",
+          "the tree",
+          "xmas tree",
+          "christmas lights",
+          "christmas",
+          "holiday lights",
+          "chicago christmas tree",
+          "fireworks",
+          "lights",
+          "see the christmas tree",
+          "see christmas lights",
+          "see christmas tree",
+          "see the tree"
+        ],
+        "src": [
+          3,
+          18
+        ]
+      },
+      {
+        "a": "Summer Film Series",
+        "tier": 30,
+        "aliases": [
+          "movie",
+          "movies",
+          "watch movies",
+          "watch a film",
+          "see movies",
+          "watch a movie",
+          "outdoor movies",
+          "free movies",
+          "movie night",
+          "movies in the park",
+          "film",
+          "films",
+          "film series",
+          "millennium park summer film series",
+          "see a movie",
+          "outdoor movie",
+          "movies at pritzker",
+          "film screening",
+          "movie screening",
+          "watch films",
+          "summer movie nights",
+          "summer movie night",
+          "movie nights",
+          "summer movies",
+          "outdoor movie night",
+          "movies on the lawn",
+          "screening",
+          "movie in the park",
+          "see a movie outside",
+          "watch a movie outside",
+          "watch a movie on the lawn",
+          "movie on the lawn"
+        ],
+        "src": [
+          8,
+          9
+        ],
+        "note": "The 2026 lineup had a Rob Reiner double feature: When Harry Met Sally and This Is Spinal Tap."
+      },
+      {
+        "a": "Take Photos",
+        "tier": 30,
+        "aliases": [
+          "take pictures",
+          "take photos of the bean",
+          "take pictures of the bean",
+          "take a picture with the bean",
+          "photos",
+          "pictures",
+          "selfie",
+          "selfies",
+          "take a selfie",
+          "take a picture",
+          "take a photo",
+          "photography",
+          "take pics",
+          "photo shoot",
+          "photoshoot",
+          "bean selfie",
+          "mirror selfie",
+          "take selfies",
+          "bean photo",
+          "bean pic",
+          "bean pics",
+          "photo with the bean",
+          "pictures with the bean",
+          "selfie with the bean",
+          "engagement photos",
+          "graduation photos",
+          "taking photos",
+          "taking pictures",
+          "photo",
+          "picture",
+          "take a video",
+          "instagram",
+          "pics with the bean",
+          "picture with the bean",
+          "bean picture",
+          "bean selfies",
+          "take photos with the bean",
+          "take pictures with the bean",
+          "cloud gate selfie",
+          "tiktok",
+          "make a tiktok",
+          "film a tiktok",
+          "graduation pictures",
+          "prom photos",
+          "prom pictures",
+          "quince photos",
+          "quinceanera photos",
+          "selfie at the bean",
+          "pics at the bean",
+          "pictures at the bean",
+          "photos at the bean",
+          "take pics at the bean"
+        ],
+        "src": [
+          17,
+          0
+        ]
+      },
+      {
+        "a": "Have a Picnic",
+        "tier": 30,
+        "aliases": [
+          "picnic",
+          "picnics",
+          "picnicking",
+          "picknick",
+          "eat lunch outside",
+          "picnic on the lawn"
+        ],
+        "src": [
+          9,
+          6
+        ]
+      },
+      {
+        "a": "Skyline View",
+        "tier": 30,
+        "aliases": [
+          "skyline",
+          "sunset",
+          "watch the sunset",
+          "see the skyline",
+          "the skyline",
+          "view of the skyline",
+          "city view",
+          "views",
+          "chicago skyline",
+          "look at the skyline",
+          "skyscrapers",
+          "see skyscrapers",
+          "look at buildings",
+          "architecture",
+          "city views",
+          "see buildings",
+          "see the city"
+        ],
+        "src": [
+          7,
+          9,
+          8
+        ]
+      },
+      {
+        "a": "Great Lawn",
+        "tier": 30,
+        "aliases": [
+          "lawn",
+          "the lawn",
+          "grass",
+          "sit on the grass",
+          "lie on the grass",
+          "lay on the grass",
+          "lay in the grass",
+          "sit on the lawn",
+          "relax",
+          "chill",
+          "hang out",
+          "lounge",
+          "nap",
+          "lie down",
+          "take a nap",
+          "touch grass",
+          "read a book",
+          "read",
+          "reading",
+          "sleep",
+          "study",
+          "sunbathe",
+          "sunbathing",
+          "tan",
+          "hang out with friends",
+          "meet friends",
+          "lay on the lawn",
+          "sit in the grass",
+          "lay on a blanket",
+          "blanket",
+          "lay out",
+          "sit on the great lawn",
+          "pritzker lawn",
+          "lie on a blanket",
+          "do homework",
+          "meet up with friends",
+          "hang out with your friends",
+          "sit on grass",
+          "lay on the great lawn",
+          "lie in the grass"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Room for 7,000 people, but closed except during events."
+      },
+      {
+        "a": "People Watching",
+        "tier": 60,
+        "aliases": [
+          "people watch",
+          "peoplewatch",
+          "watch people",
+          "see tourists",
+          "tourists",
+          "watch tourists",
+          "look at tourists",
+          "crowds",
+          "people",
+          "kids",
+          "children",
+          "families",
+          "street performers",
+          "street performer",
+          "buskers",
+          "performers",
+          "be a tourist"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Go for a Walk or Run",
+        "tier": 30,
+        "aliases": [
+          "walk",
+          "walking",
+          "run",
+          "running",
+          "jog",
+          "jogging",
+          "go for a run",
+          "stroll",
+          "walk around",
+          "take a walk",
+          "wander",
+          "strolling",
+          "walk through the park",
+          "go for a walk",
+          "go on a walk",
+          "explore",
+          "date",
+          "go on a date",
+          "date night",
+          "first date"
+        ],
+        "src": [
+          0,
+          14
+        ]
+      },
+      {
+        "a": "Sit and Rest",
+        "tier": 60,
+        "aliases": [
+          "sit",
+          "sit down",
+          "sitting",
+          "bench",
+          "benches",
+          "rest",
+          "sit on a bench",
+          "take a break",
+          "chairs",
+          "seats"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Dance",
+        "tier": 60,
+        "aliases": [
+          "dancing",
+          "go dancing",
+          "dance party"
+        ],
+        "src": [
+          6,
+          8
+        ],
+        "note": "The city's event guidelines for the park include the full sentence \"Please dance.\""
+      },
+      {
+        "a": "Summer Workouts",
+        "tier": 60,
+        "aliases": [
+          "yoga",
+          "zumba",
+          "pilates",
+          "workout",
+          "workouts",
+          "work out",
+          "exercise",
+          "kickboxing",
+          "cardio kickboxing",
+          "free yoga",
+          "exercise class",
+          "fitness class",
+          "do yoga",
+          "millennium park summer workouts",
+          "outdoor yoga",
+          "yoga on the lawn",
+          "yoga in the park",
+          "morning yoga",
+          "yoga on the great lawn",
+          "summer yoga",
+          "yoga class",
+          "free workouts",
+          "do yoga on the lawn"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "BP Pedestrian Bridge",
+        "tier": 60,
+        "aliases": [
+          "bp bridge",
+          "gehry bridge",
+          "frank gehry bridge",
+          "snake bridge",
+          "silver bridge",
+          "metal bridge",
+          "curvy bridge",
+          "bridge to maggie daley",
+          "winding bridge",
+          "pedestrian bridge",
+          "bp",
+          "the bp bridge",
+          "walk across the snake bridge",
+          "walk across the bp bridge",
+          "walk on the bp bridge",
+          "cross the bp bridge"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The first bridge Frank Gehry ever got built. It has no handrails."
+      },
+      {
+        "a": "Nichols Bridgeway",
+        "tier": 60,
+        "aliases": [
+          "nichols bridge",
+          "art institute bridge",
+          "bridge to the art institute",
+          "modern wing bridge",
+          "nicholas bridgeway",
+          "renzo piano bridge",
+          "white bridge",
+          "bridge to art institute",
+          "nichols",
+          "nichols bridge way"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Renzo Piano modeled it on the hull of a boat."
+      },
+      {
+        "a": "Chicago Jazz Festival",
+        "tier": 60,
+        "aliases": [
+          "jazz fest",
+          "jazz festival",
+          "jazz",
+          "chicago jazz fest",
+          "jazzfest",
+          "jazz concert",
+          "jazz music",
+          "go to jazz fest",
+          "listen to jazz",
+          "see jazz"
+        ],
+        "src": [
+          10,
+          9
+        ]
+      },
+      {
+        "a": "Chicago Blues Festival",
+        "tier": 60,
+        "aliases": [
+          "blues fest",
+          "blues festival",
+          "blues",
+          "chicago blues fest",
+          "bluesfest",
+          "blues concert",
+          "blues music",
+          "go to blues fest",
+          "listen to blues"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Grant Park Music Festival",
+        "tier": 60,
+        "aliases": [
+          "classical music",
+          "orchestra",
+          "symphony",
+          "grant park orchestra",
+          "classical concert",
+          "grant park symphony",
+          "grant park chorus",
+          "grant park music fest",
+          "symphony concert",
+          "orchestra concert",
+          "gpmf",
+          "grant park festival",
+          "grant park concerts",
+          "hear the orchestra",
+          "listen to classical music",
+          "see the orchestra"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "Free classical music in the parks since the 1930s. It moved here in 2004."
+      },
+      {
+        "a": "Harris Theater",
+        "tier": 60,
+        "aliases": [
+          "harris theatre",
+          "harris",
+          "ballet",
+          "see a ballet",
+          "dance performance",
+          "theater",
+          "theatre",
+          "see a show",
+          "joan w and irving b harris theater",
+          "harris theater for music and dance",
+          "hubbard street",
+          "opera",
+          "see a play",
+          "watch a show"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Mostly underground, to stay within Grant Park's height limits."
+      },
+      {
+        "a": "Millennium Hall",
+        "tier": 30,
+        "aliases": [
+          "restaurant",
+          "restaurants",
+          "eat",
+          "food",
+          "get food",
+          "park grill",
+          "the park grill",
+          "dinner",
+          "lunch",
+          "outdoor dining",
+          "eat food",
+          "get lunch",
+          "burger",
+          "snacks",
+          "get a snack",
+          "buy food",
+          "grab food",
+          "nachos",
+          "park cafe",
+          "eat lunch",
+          "sandwich",
+          "fries",
+          "eat dinner",
+          "eat a sandwich",
+          "get dinner"
+        ],
+        "src": [
+          9,
+          10
+        ]
+      },
+      {
+        "a": "Have a Drink",
+        "tier": 60,
+        "aliases": [
+          "drink",
+          "drinking",
+          "beer",
+          "wine",
+          "alcohol",
+          "get a drink",
+          "drink beer",
+          "drink wine",
+          "bar",
+          "get drunk",
+          "drinks",
+          "grab a beer",
+          "grab a drink",
+          "get a beer",
+          "happy hour"
+        ],
+        "src": [
+          2,
+          6
+        ]
+      },
+      {
+        "a": "Momentum Coffee",
+        "tier": 85,
+        "aliases": [
+          "coffee",
+          "coffee shop",
+          "cafe",
+          "get coffee",
+          "hot chocolate",
+          "hot dog",
+          "hot dogs",
+          "pastries",
+          "smoothie",
+          "drink coffee",
+          "momentum",
+          "eat a hot dog",
+          "get a hot dog",
+          "hot cocoa",
+          "get hot chocolate"
+        ],
+        "src": [
+          2,
+          4
+        ],
+        "note": "Directly under the Bean. Also sells Chicago hot dogs."
+      },
+      {
+        "a": "Casa Bonita",
+        "tier": 85,
+        "aliases": [
+          "tacos",
+          "mexican food",
+          "mexican restaurant",
+          "margarita",
+          "casa bonita pavilion",
+          "margaritas",
+          "get tacos",
+          "eat tacos"
+        ],
+        "src": [
+          6,
+          10
+        ]
+      },
+      {
+        "a": "Public Art at the Boeing Galleries",
+        "tier": 60,
+        "aliases": [
+          "art",
+          "public art",
+          "sculpture",
+          "sculptures",
+          "statue",
+          "statues",
+          "art exhibit",
+          "art exhibits",
+          "art exhibition",
+          "boeing galleries",
+          "boeing gallery",
+          "outdoor art",
+          "art gallery",
+          "art installation",
+          "see art",
+          "look at art",
+          "exhibitions",
+          "boeing",
+          "exhibits",
+          "exhibit",
+          "modern art",
+          "look at the art",
+          "sculpture garden",
+          "interactive art"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Holiday Sing-Along",
+        "tier": 60,
+        "aliases": [
+          "caroling",
+          "carolling",
+          "christmas carols",
+          "carols",
+          "sing",
+          "singing",
+          "sing along",
+          "singalong",
+          "christmas caroling",
+          "caroling at the bean",
+          "holiday singalong",
+          "millennium park holiday sing along",
+          "choir",
+          "caroling at cloud gate",
+          "caroling at millennium park",
+          "holiday caroling"
+        ],
+        "src": [
+          3,
+          9
+        ]
+      },
+      {
+        "a": "Holiday Market",
+        "tier": 60,
+        "aliases": [
+          "christmas market",
+          "xmas market",
+          "millennium park holiday market",
+          "market",
+          "holiday shopping",
+          "craft market"
+        ],
+        "src": [
+          3,
+          9
+        ],
+        "note": "In 2026 it ran for exactly three days in November."
+      },
+      {
+        "a": "Millennium Station",
+        "tier": 60,
+        "aliases": [
+          "metra",
+          "metra station",
+          "train station",
+          "take the metra",
+          "trains",
+          "train",
+          "catch a train",
+          "ride the metra",
+          "metra electric",
+          "catch the metra",
+          "take the train",
+          "metra train",
+          "south shore line"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "The park sits on top of the Metra station and its tracks."
+      },
+      {
+        "a": "Parking Garage",
+        "tier": 60,
+        "aliases": [
+          "parking",
+          "park your car",
+          "garage",
+          "millennium park garage",
+          "underground parking",
+          "millennium garage",
+          "parking lot",
+          "underground garage",
+          "park a car"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The park has 2,218 parking spaces under it."
+      },
+      {
+        "a": "Broadway in Chicago Summer Concert",
+        "tier": 85,
+        "aliases": [
+          "broadway in chicago",
+          "broadway concert",
+          "musicals",
+          "musical theater",
+          "broadway",
+          "broadway show",
+          "broadway in chicago concert",
+          "musical",
+          "show tunes"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Chicago House Music Festival",
+        "tier": 85,
+        "aliases": [
+          "house music",
+          "house music festival",
+          "house music fest",
+          "house fest",
+          "chicago house fest",
+          "dj",
+          "djs",
+          "house festival",
+          "house"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Chicago Gospel Music Festival",
+        "tier": 85,
+        "aliases": [
+          "gospel",
+          "gospel music",
+          "gospel fest",
+          "gospel festival",
+          "gospel music festival",
+          "chicago gospel fest",
+          "gospel choir",
+          "gospel concert"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "World Music Festival",
+        "tier": 85,
+        "aliases": [
+          "world music fest",
+          "world music",
+          "world music festival chicago",
+          "chicago world music festival"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Wrigley Square",
+        "tier": 85,
+        "aliases": [
+          "wrigley",
+          "wrigley plaza",
+          "wrigley square fountain",
+          "wrigley sq"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Millennium Monument",
+        "tier": 85,
+        "aliases": [
+          "peristyle",
+          "columns",
+          "the columns",
+          "greek columns",
+          "pillars",
+          "the pillars",
+          "roman columns",
+          "millenium monument",
+          "colonnade",
+          "donor names",
+          "greek pillars",
+          "doric columns",
+          "monument"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A near full size copy of a peristyle that stood here from 1917 to 1953."
+      },
+      {
+        "a": "Chase Promenade",
+        "tier": 85,
+        "aliases": [
+          "promenade",
+          "chase",
+          "the promenade",
+          "chase promenades",
+          "north promenade",
+          "south promenade",
+          "bank one promenade"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Exelon Pavilions",
+        "tier": 85,
+        "aliases": [
+          "solar panels",
+          "exelon",
+          "exelon pavilion",
+          "solar pavilion",
+          "solar power",
+          "black cubes",
+          "excelon pavilions",
+          "solar buildings",
+          "solar energy"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Four solar boxes, enough to power about 14 efficient houses."
+      },
+      {
+        "a": "Cycle Center",
+        "tier": 85,
+        "aliases": [
+          "mcdonalds cycle center",
+          "bike station",
+          "bike parking",
+          "bike center",
+          "bicycle station",
+          "mcdonalds bike station",
+          "mcdonalds",
+          "bike storage",
+          "millennium park bike station",
+          "bike garage"
+        ],
+        "src": [
+          15,
+          0,
+          19
+        ],
+        "note": "Built for bike commuters. As of 2023 it only served police."
+      },
+      {
+        "a": "Grainger Plaza",
+        "tier": 85,
+        "aliases": [
+          "at and t plaza",
+          "att plaza",
+          "at t plaza",
+          "sbc plaza",
+          "bean plaza",
+          "plaza",
+          "grainger",
+          "cloud gate plaza",
+          "ameritech plaza"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "It opened as SBC Plaza, then became AT&T Plaza."
+      },
+      {
+        "a": "Welcome Center",
+        "tier": 85,
+        "aliases": [
+          "visitor center",
+          "visitors center",
+          "info desk",
+          "information desk",
+          "information center",
+          "lost and found",
+          "visitor centre",
+          "tourist information"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Park Shop",
+        "tier": 85,
+        "aliases": [
+          "gift shop",
+          "souvenirs",
+          "souvenir shop",
+          "buy souvenirs",
+          "shop",
+          "store",
+          "shopping",
+          "merch",
+          "millennium park shop",
+          "gift store"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Restrooms",
+        "tier": 85,
+        "aliases": [
+          "bathroom",
+          "bathrooms",
+          "restroom",
+          "toilet",
+          "toilets",
+          "pee",
+          "use the bathroom",
+          "public bathroom",
+          "washroom",
+          "washrooms",
+          "go to the bathroom",
+          "find a bathroom",
+          "drinking fountain"
+        ],
+        "src": [
+          2,
+          1
+        ]
+      },
+      {
+        "a": "Guided Tour",
+        "tier": 85,
+        "aliases": [
+          "tour",
+          "tours",
+          "sightseeing",
+          "walking tour",
+          "art tour",
+          "public art tour",
+          "take a tour",
+          "public art walking tour",
+          "garden tour",
+          "chicago greeter",
+          "walking tours",
+          "guided tours",
+          "audio tour",
+          "architecture tour",
+          "sightsee"
+        ],
+        "src": [
+          2,
+          8,
+          16
+        ]
+      },
+      {
+        "a": "Weddings and Private Events",
+        "tier": 85,
+        "aliases": [
+          "wedding",
+          "weddings",
+          "get married",
+          "private event",
+          "private events",
+          "corporate event",
+          "wedding photos",
+          "wedding pictures",
+          "wedding reception",
+          "rent it out",
+          "party",
+          "get engaged",
+          "propose",
+          "proposal"
+        ],
+        "src": [
+          7,
+          1
+        ]
+      },
+      {
+        "a": "Security Checkpoint",
+        "tier": 85,
+        "aliases": [
+          "security",
+          "security guard",
+          "security guards",
+          "bag check",
+          "bag search",
+          "get your bag searched",
+          "metal detector",
+          "cops",
+          "police",
+          "go through security"
+        ],
+        "src": [
+          2,
+          6
+        ]
+      },
+      {
+        "a": "Birds and Wildlife",
+        "tier": 85,
+        "aliases": [
+          "birds",
+          "bird watching",
+          "birdwatching",
+          "birding",
+          "wildlife",
+          "bees",
+          "butterflies",
+          "insects",
+          "pigeons",
+          "bugs",
+          "nature",
+          "squirrels",
+          "birdwatch",
+          "butterfly"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Volunteer",
+        "tier": 100,
+        "aliases": [
+          "volunteering",
+          "volunteer at the park",
+          "be a volunteer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Skating Lessons",
+        "tier": 85,
+        "aliases": [
+          "ice skating lessons",
+          "learn to skate",
+          "hockey",
+          "hockey lessons",
+          "skate lessons",
+          "ice hockey",
+          "learn to ice skate",
+          "skating class",
+          "hockey skills"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Free, and the city says spots go within 15 to 30 minutes."
+      },
+      {
+        "a": "Ice Show",
+        "tier": 100,
+        "aliases": [
+          "figure skating",
+          "figure skating show",
+          "skating show",
+          "ice skating show",
+          "watch figure skating"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Reclining Liberty",
+        "tier": 100,
+        "aliases": [
+          "statue of liberty",
+          "lady liberty",
+          "lying down statue of liberty",
+          "liberty statue",
+          "zaq landsberg",
+          "sleeping statue of liberty",
+          "reclining statue of liberty",
+          "liberty lying down",
+          "climb on the statue"
+        ],
+        "src": [
+          5
+        ],
+        "note": "A Statue of Liberty lying down. You are allowed to climb on her until October 2027."
+      },
+      {
+        "a": "Flame of Liberty",
+        "tier": 100,
+        "aliases": [
+          "statue of liberty torch",
+          "liberty torch",
+          "liberty flame",
+          "torch",
+          "flame"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "I Contain Multitudes",
+        "tier": 100,
+        "aliases": [
+          "marinella senatore",
+          "luminaries",
+          "italian luminaries",
+          "light sculpture",
+          "light installation",
+          "luminarie",
+          "senatore"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Seam Boardwalk",
+        "tier": 100,
+        "aliases": [
+          "the seam",
+          "seam",
+          "boardwalk",
+          "lurie garden boardwalk",
+          "dip your feet in the water",
+          "put your feet in the water",
+          "canal",
+          "lurie boardwalk",
+          "lurie garden canal",
+          "dangle your feet in the water"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Shoulder Hedge",
+        "tier": 100,
+        "aliases": [
+          "hedge",
+          "hedges",
+          "the hedge",
+          "big hedge",
+          "bushes",
+          "lurie garden hedge",
+          "big shoulders hedge",
+          "giant hedge"
+        ],
+        "src": [
+          14
+        ],
+        "note": "15 feet high, after Carl Sandburg's \"City of the Big Shoulders.\""
+      },
+      {
+        "a": "Light Plate",
+        "tier": 100,
+        "aliases": [
+          "the light plate",
+          "lurie garden light plate"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Dark Plate",
+        "tier": 100,
+        "aliases": [
+          "the dark plate",
+          "lurie garden dark plate"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Extrusion Plaza",
+        "tier": 100,
+        "aliases": [
+          "the extrusion plaza",
+          "extrusion"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Pavilion Trellis",
+        "tier": 100,
+        "aliases": [
+          "trellis",
+          "the trellis",
+          "speakers",
+          "sound system",
+          "speaker trellis",
+          "steel trellis",
+          "pritzker trellis"
+        ],
+        "src": [
+          2,
+          7,
+          13
+        ]
+      },
+      {
+        "a": "Rooftop Terrace",
+        "tier": 100,
+        "aliases": [
+          "harris rooftop",
+          "harris theater rooftop",
+          "terrace",
+          "rooftop",
+          "harris theater rooftop terrace",
+          "roof terrace"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Sonic Pavilion Festival",
+        "tier": 100,
+        "aliases": [
+          "sonic pavilion",
+          "sonic pavilion fest",
+          "sound art",
+          "experimental music",
+          "experimental sound studio"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Orchestra Rehearsal",
+        "tier": 100,
+        "aliases": [
+          "rehearsal",
+          "rehearsals",
+          "open rehearsal",
+          "watch a rehearsal",
+          "open rehearsals",
+          "watch the orchestra rehearse"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Every rehearsal at the pavilion is open to the public."
+      },
+      {
+        "a": "Music Festival",
+        "tier": 30,
+        "aliases": [
+          "festival",
+          "festivals",
+          "music festivals",
+          "go to a festival",
+          "go to a music festival",
+          "summer festival",
+          "summer festivals",
+          "free festival"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Skate Rental",
+        "tier": 85,
+        "aliases": [
+          "rent skates",
+          "rent ice skates",
+          "skate rentals",
+          "ice skate rental",
+          "skate sharpening",
+          "sharpen skates",
+          "lockers",
+          "locker",
+          "locker rental"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Double Clutch Beer Garden",
+        "tier": 85,
+        "aliases": [
+          "beer garden",
+          "the beer garden",
+          "double clutch",
+          "double clutch brewing",
+          "biergarten",
+          "brewery",
+          "beer hall"
+        ],
+        "src": [
+          9,
+          21
+        ]
+      },
+      {
+        "a": "Napolita",
+        "tier": 85,
+        "aliases": [
+          "pizza",
+          "napolita",
+          "napolita pizzeria",
+          "neapolitan pizza",
+          "get pizza",
+          "eat pizza"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Pizza-Making Class",
+        "tier": 100,
+        "aliases": [
+          "pizza class",
+          "pizza making",
+          "pizza making class",
+          "make pizza",
+          "cooking class",
+          "make a pizza"
+        ],
+        "src": [
+          21,
+          9
+        ]
+      },
+      {
+        "a": "Independence Day Salute",
+        "tier": 85,
+        "aliases": [
+          "4th of july",
+          "fourth of july",
+          "july 4th",
+          "4th of july concert",
+          "fourth of july concert",
+          "independence day",
+          "independence day concert",
+          "july fourth"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Sunday in the Park with Lyric",
+        "tier": 100,
+        "aliases": [
+          "lyric opera",
+          "lyric opera concert",
+          "sunday in the park",
+          "opera concert",
+          "lyric concert"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Green Roof",
+        "tier": 100,
+        "aliases": [
+          "the green roof",
+          "roof garden",
+          "rooftop garden",
+          "roof",
+          "worlds largest green roof"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicago-brown-line",
+    "category": "chicago",
+    "prompt": "Name a Brown Line stop.",
+    "hint": "On today's map, even if closed for construction right now.",
+    "rule": "Any of the 27 stations on the CTA's current Brown Line route diagram, Kimball to the Loop, including State/Lake, which is closed for rebuilding into 2029. The four Loop stops merged into Washington/Wabash and Washington/Wells are accepted as names for those stations. Other long closed stops, and stops served only by other lines, do not count.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.transitchicago.com/brownline/",
+        "title": "Brown Line route diagram and alerts (CTA)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Brown_Line_(CTA)",
+        "title": "Brown Line (CTA) (Wikipedia)"
+      },
+      {
+        "url": "https://www.transitchicago.com/construction-to-begin-in-january-on-new-fully-accessible-statelake-cta-station/",
+        "title": "New State/Lake station construction (CTA)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Washington/Wabash_station",
+        "title": "Washington/Wabash station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Harold_Washington_Library%E2%80%93State/Van_Buren_station",
+        "title": "Harold Washington Library station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/LaSalle/Van_Buren_station",
+        "title": "LaSalle/Van Buren station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Quincy_station_(CTA)",
+        "title": "Quincy station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Francisco_station",
+        "title": "Francisco station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rockwell_station",
+        "title": "Rockwell station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Paulina_station",
+        "title": "Paulina station (Wikipedia)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Belmont",
+        "tier": 10,
+        "aliases": [
+          "belmont ave",
+          "belmont avenue",
+          "belmont and sheffield",
+          "belmont brown line",
+          "boystown",
+          "bellmont",
+          "belmont station",
+          "belmont stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Fullerton",
+        "tier": 10,
+        "aliases": [
+          "fullerton ave",
+          "fullerton avenue",
+          "depaul",
+          "fullerton brown line",
+          "fulerton",
+          "fullertin",
+          "fullerton station",
+          "fullerton stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Merchandise Mart",
+        "tier": 10,
+        "aliases": [
+          "merch mart",
+          "the mart",
+          "mart",
+          "merchandise",
+          "themart",
+          "merchandize mart",
+          "merchendise mart",
+          "merchandise mart station",
+          "merch mart stop",
+          "merchandise mart stop"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The only stop north of the Loop that the 2004 to 2009 rebuild did not touch."
+      },
+      {
+        "a": "Clark/Lake",
+        "tier": 30,
+        "aliases": [
+          "clark and lake",
+          "clark lake",
+          "clark & lake",
+          "clark",
+          "lake and clark",
+          "lake/clark",
+          "clark st",
+          "clark and lake station",
+          "clark lake stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Washington/Wabash",
+        "tier": 30,
+        "aliases": [
+          "washington and wabash",
+          "washington wabash",
+          "wabash and washington",
+          "wabash/washington",
+          "washington & wabash",
+          "randolph/wabash",
+          "randolph and wabash",
+          "randolph wabash",
+          "madison/wabash",
+          "madison and wabash",
+          "madison wabash",
+          "millennium park",
+          "wash/wabash",
+          "wash and wabash",
+          "washington and wabash station",
+          "washington wabash stop"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Opened in August 2017 to replace two stops, Randolph and Madison."
+      },
+      {
+        "a": "Adams/Wabash",
+        "tier": 30,
+        "aliases": [
+          "adams and wabash",
+          "adams wabash",
+          "adams",
+          "wabash and adams",
+          "wabash/adams",
+          "adams & wabash",
+          "art institute",
+          "adams and wabash station",
+          "adams wabash stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "State/Lake",
+        "tier": 30,
+        "aliases": [
+          "state and lake",
+          "state lake",
+          "state & lake",
+          "lake and state",
+          "lake/state",
+          "chicago theatre",
+          "chicago theater",
+          "state and lake station",
+          "state lake stop"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Closed since January 2026 for a full rebuild. The new one is due in 2029."
+      },
+      {
+        "a": "Harold Washington Library-State/Van Buren",
+        "tier": 30,
+        "aliases": [
+          "harold washington library",
+          "harold washington",
+          "library",
+          "hwl",
+          "state/van buren",
+          "state and van buren",
+          "state van buren",
+          "library state van buren",
+          "harold washington library state van buren",
+          "library station",
+          "library stop",
+          "public library",
+          "chicago public library",
+          "hwlc",
+          "cpl",
+          "harold washington library station",
+          "harold washington stop",
+          "harold washington library stop",
+          "washington library",
+          "library van buren"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "A door straight into the library's second floor was planned and never built."
+      },
+      {
+        "a": "Armitage",
+        "tier": 30,
+        "aliases": [
+          "armitage ave",
+          "armitage avenue",
+          "armitage and sheffield",
+          "armatage",
+          "armitidge",
+          "armitage brown line",
+          "armitage station",
+          "armitage stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Southport",
+        "tier": 30,
+        "aliases": [
+          "southport ave",
+          "southport avenue",
+          "southport corridor",
+          "south port",
+          "southport brown line",
+          "southport station",
+          "southport stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Western",
+        "tier": 30,
+        "aliases": [
+          "western ave",
+          "western avenue",
+          "western and lincoln",
+          "western brown line",
+          "western station",
+          "western stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chicago",
+        "tier": 30,
+        "aliases": [
+          "chicago ave",
+          "chicago avenue",
+          "chicago and franklin",
+          "chicago/franklin",
+          "chicago brown line",
+          "chicago station",
+          "chicago stop",
+          "chicago ave station",
+          "chicago ave stop",
+          "chicago avenue station",
+          "chicago l stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kimball",
+        "tier": 30,
+        "aliases": [
+          "kimball ave",
+          "kimball avenue",
+          "kimbal",
+          "kimble",
+          "kimball brown line",
+          "kimball station",
+          "kimball stop"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The end of the line, with its own rail yard next door."
+      },
+      {
+        "a": "Quincy",
+        "tier": 60,
+        "aliases": [
+          "quincy and wells",
+          "quincy/wells",
+          "quincy wells",
+          "quincy st",
+          "willis tower",
+          "sears tower",
+          "quincey",
+          "quincy station",
+          "quincy stop"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ],
+        "note": "Opened in 1897. A 1980s renovation took it back toward its original look."
+      },
+      {
+        "a": "Washington/Wells",
+        "tier": 60,
+        "aliases": [
+          "washington and wells",
+          "washington wells",
+          "washington & wells",
+          "wells and washington",
+          "wells/washington",
+          "randolph/wells",
+          "randolph and wells",
+          "randolph wells",
+          "madison/wells",
+          "madison and wells",
+          "madison wells",
+          "wash/wells",
+          "wash and wells",
+          "washington and wells station",
+          "washington wells stop"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "It replaced two Wells Street stops, one at Randolph and one at Madison."
+      },
+      {
+        "a": "LaSalle/Van Buren",
+        "tier": 60,
+        "aliases": [
+          "lasalle",
+          "la salle",
+          "lasalle and van buren",
+          "lasalle van buren",
+          "la salle van buren",
+          "la salle/van buren",
+          "lasalle st",
+          "lasalle street",
+          "board of trade",
+          "lasalle station",
+          "lasalle stop",
+          "lasalle van buren stop"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "It turns up near the end of Planes, Trains and Automobiles."
+      },
+      {
+        "a": "Sedgwick",
+        "tier": 60,
+        "aliases": [
+          "sedgwick st",
+          "sedgwick street",
+          "old town",
+          "sedgewick",
+          "sedgwick brown line",
+          "sedwick",
+          "sedgwick station",
+          "sedgwick stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Diversey",
+        "tier": 60,
+        "aliases": [
+          "diversey ave",
+          "diversey pkwy",
+          "diversey parkway",
+          "diversy",
+          "diversey brown line",
+          "diversity",
+          "diversey station",
+          "diversey stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Addison",
+        "tier": 60,
+        "aliases": [
+          "addison st",
+          "addison street",
+          "addison brown line",
+          "adison",
+          "addison and lincoln",
+          "addison station",
+          "addison stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Damen",
+        "tier": 60,
+        "aliases": [
+          "damen ave",
+          "damen avenue",
+          "damen brown line",
+          "damon",
+          "damen station",
+          "damen stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Irving Park",
+        "tier": 60,
+        "aliases": [
+          "irving",
+          "irving park road",
+          "irving park rd",
+          "irving pk",
+          "irving park brown line",
+          "irving park station",
+          "irving park stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Montrose",
+        "tier": 85,
+        "aliases": [
+          "montrose ave",
+          "montrose avenue",
+          "montrose brown line",
+          "montross",
+          "montrose station",
+          "montrose stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Wellington",
+        "tier": 85,
+        "aliases": [
+          "wellington ave",
+          "wellington avenue",
+          "wellington brown line",
+          "illinois masonic",
+          "welington",
+          "wellington station",
+          "wellington stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Kedzie",
+        "tier": 85,
+        "aliases": [
+          "kedzie ave",
+          "kedzie avenue",
+          "kedzie brown line",
+          "kedzi",
+          "kedsie",
+          "kedzie station",
+          "kedzie stop"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Paulina",
+        "tier": 85,
+        "aliases": [
+          "paulina st",
+          "paulina street",
+          "paulina brown line",
+          "roscoe village",
+          "pauline",
+          "paulina and lincoln",
+          "paulina station",
+          "paulina stop"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "From 1973 to 1987 it opened on weekdays only, 6:30 in the morning to 6:30 at night."
+      },
+      {
+        "a": "Rockwell",
+        "tier": 100,
+        "aliases": [
+          "rockwell st",
+          "rockwell street",
+          "rockwell brown line",
+          "rockwel",
+          "rockwell station",
+          "rockwell stop"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ],
+        "note": "Heading downtown, it is the last stop at street level before the train climbs a ramp."
+      },
+      {
+        "a": "Francisco",
+        "tier": 100,
+        "aliases": [
+          "francisco ave",
+          "francisco avenue",
+          "francisco brown line",
+          "san francisco",
+          "fransisco",
+          "francisco station",
+          "francisco stop"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ],
+        "note": "It had a mosaic called Commuter Carpet until June 2025."
+      }
+    ]
   }
 ]

@@ -31542,5 +31542,5616 @@
         ]
       }
     ]
+  },
+  {
+    "id": "hydepark-us-worlds-fair-cities",
+    "category": "hydepark",
+    "prompt": "Name a U.S. city that has hosted a World's Fair.",
+    "hint": "Ours was in Jackson Park. Other past world expos count.",
+    "rule": "Accept any U.S. city where an event on Wikipedia's lists of world's fairs (main list or U.S. list, which adds Yorktown 1931) was actually held, plus cities whose past exposition is called a world's fair by a cited source (Cincinnati 1888, Detroit 1889). Jamestown and Hampton Roads count as Norfolk. Reject fairs planned but never held (Washington, Toledo), future or failed bids (Minnesota), state fairs, trade shows, and local industrial expositions (Milwaukee 1881) with no source calling them a world's fair.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_world%27s_fairs",
+        "title": "List of world's fairs, Wikipedia"
+      },
+      {
+        "url": "https://americasbesthistory.com/usworldsfairs.html",
+        "title": "United States World's Fairs, America's Best History"
+      },
+      {
+        "url": "https://americasbesthistory.com/wfcincinnati1888.html",
+        "title": "Cincinnati World's Fair 1888, America's Best History"
+      },
+      {
+        "url": "https://minermuseum.blogspot.com/2016/03/forgotten-worlds-fairs-detroit-1889.html",
+        "title": "Forgotten World's Fairs: Detroit, 1889, Alice T. Miner Museum"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Detroit_International_Exposition_and_Fair_of_1889",
+        "title": "Detroit International Exposition and Fair of 1889, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jamestown_Exposition",
+        "title": "Jamestown Exposition, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1982_World%27s_Fair",
+        "title": "1982 World's Fair, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/HemisFair_%2768",
+        "title": "HemisFair '68, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/AmeriFlora_%2792",
+        "title": "AmeriFlora '92, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Great_Lakes_Exposition",
+        "title": "Great Lakes Exposition, Wikipedia"
+      },
+      {
+        "url": "https://americasbesthistory.com/wfstlouis1904.html",
+        "title": "St. Louis 1904, America's Best History"
+      },
+      {
+        "url": "https://americasbesthistory.com/wfspokane1974.html",
+        "title": "Spokane 1974, America's Best History"
+      },
+      {
+        "url": "https://americasbesthistory.com/wfcharleston1901.html",
+        "title": "Charleston 1901-2, America's Best History"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Template:List_of_world%27s_fairs_in_the_United_States",
+        "title": "List of world's fairs in the United States, Wikipedia"
+      },
+      {
+        "url": "https://cn.worldsfairs.amdigital.co.uk/Documents/Details/Yorktown-Sesquicentennial-1781-1931--historic-handbook/HMLSC_upam_BX20_AMD663",
+        "title": "Yorktown Sesquicentennial 1781-1931, World's Fairs, Adam Matthew Digital"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1984_Louisiana_World_Exposition",
+        "title": "1984 Louisiana World Exposition, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Chicago",
+        "tier": 10,
+        "aliases": [
+          "chi",
+          "chi town",
+          "chitown",
+          "chicago il",
+          "chicago illinois",
+          "chcago",
+          "hyde park",
+          "the windy city",
+          "windy city"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Hosted in 1893, then again in 1933. A third, for 1992, was cancelled."
+      },
+      {
+        "a": "New York City",
+        "tier": 10,
+        "aliases": [
+          "new york",
+          "nyc",
+          "ny",
+          "queens",
+          "flushing",
+          "flushing meadows",
+          "manhattan",
+          "new york new york",
+          "the bronx",
+          "bronx",
+          "brooklyn",
+          "the big apple",
+          "big apple",
+          "staten island",
+          "ny city",
+          "queens ny",
+          "queens new york",
+          "brooklyn ny",
+          "new york ny"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The 1964 fair went ahead without the approval of the world's fair bureau."
+      },
+      {
+        "a": "St. Louis",
+        "tier": 10,
+        "aliases": [
+          "st louis",
+          "saint louis",
+          "stl",
+          "st lous",
+          "st louis missouri",
+          "st louis mo",
+          "saint louis missouri",
+          "st loius",
+          "saint louis mo"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "The 1904 grounds took in today's Washington University."
+      },
+      {
+        "a": "Seattle",
+        "tier": 30,
+        "aliases": [
+          "seattle washington",
+          "seattle wa",
+          "seatle",
+          "seattel",
+          "space needle"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The Space Needle is left over from 1962. The city had already hosted one in 1909."
+      },
+      {
+        "a": "San Francisco",
+        "tier": 30,
+        "aliases": [
+          "sf",
+          "san fran",
+          "frisco",
+          "san francisco california",
+          "san francisco ca",
+          "san fransisco",
+          "treasure island"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Philadelphia",
+        "tier": 30,
+        "aliases": [
+          "philly",
+          "phila",
+          "philadelphia pa",
+          "philadelphia pennsylvania",
+          "philidelphia",
+          "philadephia"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "New Orleans",
+        "tier": 60,
+        "aliases": [
+          "nola",
+          "new orleans louisiana",
+          "new orleans la",
+          "new orlean",
+          "new orleens",
+          "norleans"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "The 1984 mascot was a giant white pelican named Seymour D. Fair."
+      },
+      {
+        "a": "Los Angeles",
+        "tier": 60,
+        "aliases": [
+          "la",
+          "los angeles california",
+          "los angeles ca",
+          "l a",
+          "los angelos",
+          "los angelas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Boston",
+        "tier": 60,
+        "aliases": [
+          "boston massachusetts",
+          "boston ma",
+          "boston mass",
+          "beantown",
+          "bostin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Atlanta",
+        "tier": 60,
+        "aliases": [
+          "atl",
+          "atlanta georgia",
+          "atlanta ga",
+          "hotlanta",
+          "altanta"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "San Diego",
+        "tier": 60,
+        "aliases": [
+          "san diego california",
+          "san diego ca",
+          "balboa park",
+          "sandiego",
+          "san deigo"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Buffalo",
+        "tier": 60,
+        "aliases": [
+          "buffalo new york",
+          "buffalo ny",
+          "bufalo",
+          "buffallo"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Knoxville",
+        "tier": 60,
+        "aliases": [
+          "knoxville tennessee",
+          "knoxville tn",
+          "knox",
+          "knoxvile",
+          "sunsphere"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ],
+        "note": "The 1982 theme was energy. The gold globe on a tower is still there."
+      },
+      {
+        "a": "Detroit",
+        "tier": 60,
+        "aliases": [
+          "detroit michigan",
+          "detroit mi",
+          "motown",
+          "motor city",
+          "detriot",
+          "delray"
+        ],
+        "src": [
+          3,
+          4
+        ],
+        "note": "The 1889 grounds were in Delray, which Detroit annexed only in 1906."
+      },
+      {
+        "a": "San Antonio",
+        "tier": 85,
+        "aliases": [
+          "san antonio texas",
+          "san antonio tx",
+          "san antone",
+          "sanantonio",
+          "san antonia",
+          "hemisfair"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ],
+        "note": "The 1968 fair's dragon character went on to star in H.R. Pufnstuf."
+      },
+      {
+        "a": "Portland",
+        "tier": 85,
+        "aliases": [
+          "portland oregon",
+          "portland or",
+          "pdx",
+          "portland ore",
+          "porland"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dallas",
+        "tier": 85,
+        "aliases": [
+          "dallas texas",
+          "dallas tx",
+          "dalas",
+          "fair park",
+          "big d"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Nashville",
+        "tier": 85,
+        "aliases": [
+          "nashville tennessee",
+          "nashville tn",
+          "nash",
+          "nashvile",
+          "music city"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cleveland",
+        "tier": 85,
+        "aliases": [
+          "cleveland ohio",
+          "cleveland oh",
+          "cle",
+          "cleaveland",
+          "cleavland"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "The second season, in 1937, added water ballet by Billy Rose's Aquacade."
+      },
+      {
+        "a": "Miami",
+        "tier": 85,
+        "aliases": [
+          "miami florida",
+          "miami fl",
+          "miami fla",
+          "maimi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Baltimore",
+        "tier": 85,
+        "aliases": [
+          "baltimore maryland",
+          "baltimore md",
+          "bmore",
+          "balitmore",
+          "baltimor"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Spokane",
+        "tier": 85,
+        "aliases": [
+          "spokane washington",
+          "spokane wa",
+          "spokan",
+          "spokanne",
+          "spocane"
+        ],
+        "src": [
+          0,
+          1,
+          11
+        ],
+        "note": "Expo '74. The Spokane River ran through the site."
+      },
+      {
+        "a": "Omaha",
+        "tier": 85,
+        "aliases": [
+          "omaha nebraska",
+          "omaha ne",
+          "omaha neb",
+          "ohmaha",
+          "omah"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cincinnati",
+        "tier": 85,
+        "aliases": [
+          "cincinnati ohio",
+          "cincinnati oh",
+          "cincy",
+          "cinci",
+          "cincinatti",
+          "cincinati",
+          "cinncinati"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "1888. Eight nations took part, counting the United States."
+      },
+      {
+        "a": "Louisville",
+        "tier": 100,
+        "aliases": [
+          "louisville kentucky",
+          "louisville ky",
+          "louiseville",
+          "lousville",
+          "louieville"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Columbus",
+        "tier": 100,
+        "aliases": [
+          "columbus ohio",
+          "columbus oh",
+          "cbus",
+          "colombus"
+        ],
+        "src": [
+          0,
+          8
+        ],
+        "note": "AmeriFlora '92 was a flower show that cost $95 million."
+      },
+      {
+        "a": "Charleston",
+        "tier": 100,
+        "aliases": [
+          "charleston south carolina",
+          "charleston sc",
+          "charlston",
+          "charelston"
+        ],
+        "src": [
+          0,
+          1,
+          12
+        ],
+        "note": "The 1901 fair drew four nations and 20 states, then went bankrupt."
+      },
+      {
+        "a": "Richmond",
+        "tier": 100,
+        "aliases": [
+          "richmond virginia",
+          "richmond va",
+          "rva",
+          "richmund"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Norfolk",
+        "tier": 100,
+        "aliases": [
+          "jamestown",
+          "hampton roads",
+          "norfolk virginia",
+          "norfolk va",
+          "jamestown virginia",
+          "jamestown va",
+          "sewells point",
+          "norfork"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ],
+        "note": "Billed as Jamestown 1907, but held at Sewell's Point in Norfolk."
+      },
+      {
+        "a": "Long Beach",
+        "tier": 100,
+        "aliases": [
+          "long beach california",
+          "long beach ca",
+          "longbeach",
+          "lbc",
+          "long beech"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Yorktown",
+        "tier": 100,
+        "aliases": [
+          "yorktown virginia",
+          "yorktown va",
+          "yorktowne",
+          "york town",
+          "york town va"
+        ],
+        "src": [
+          13,
+          14
+        ],
+        "note": "A three-day party in 1931 for the 150th anniversary of the Revolutionary War battle."
+      }
+    ]
+  },
+  {
+    "id": "hydepark-medici-menu",
+    "category": "hydepark",
+    "prompt": "Name something on the menu at the Medici.",
+    "hint": "Food or drink, restaurant or bakery. Pizza toppings count.",
+    "rule": "Accept any food, drink, side, topping or add-on that can be ordered from the restaurant, bakery or beverage menus on medici57.com, by its menu name or an ordinary description of it. A broad word such as soup or bread counts as its own answer. Most size, flavor and brand variants are merged. Reject ingredients that only appear inside a dish description, retired dishes and catering platters.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.medici57.com/restaurant",
+        "title": "Restaurant Menus, Medici on 57th"
+      },
+      {
+        "url": "https://www.medici57.com/bakery",
+        "title": "Bakery Menu, Medici on 57th"
+      },
+      {
+        "url": "https://www.medici57.com/beverages",
+        "title": "Beverage Menus, Medici on 57th"
+      },
+      {
+        "url": "https://www.medici57.com/our-story",
+        "title": "Our Story, Medici on 57th"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Pizza",
+        "tier": 10,
+        "aliases": [
+          "pizzas",
+          "thin crust pizza",
+          "thin pizza",
+          "personal pizza",
+          "pizza slice",
+          "medici pizza",
+          "za",
+          "peetza",
+          "pan pizza",
+          "deep dish",
+          "deep dish pizza",
+          "pan crust",
+          "thick crust pizza",
+          "deep dish pan pizza",
+          "slice of pizza",
+          "large pizza",
+          "family pizza",
+          "sausage and pepperoni pizza",
+          "pepperoni and sausage pizza",
+          "small pizza",
+          "medium pizza",
+          "thin crust"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Burger",
+        "tier": 10,
+        "aliases": [
+          "hamburger",
+          "burgers",
+          "medici burger",
+          "angus burger",
+          "beef burger",
+          "plain burger",
+          "burgur",
+          "burger and fries",
+          "burger with fries",
+          "hamburger and fries",
+          "burger w fries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Milkshake",
+        "tier": 10,
+        "aliases": [
+          "shake",
+          "shakes",
+          "milk shake",
+          "malt",
+          "malts",
+          "vanilla shake",
+          "chocolate shake",
+          "strawberry shake",
+          "coffee shake",
+          "chocolate milkshake",
+          "vanilla milkshake",
+          "strawberry milkshake",
+          "coffee milkshake",
+          "chocolate malt",
+          "milkshakes",
+          "choc shake",
+          "strawberry malt",
+          "vanilla malt",
+          "coffee malt",
+          "choc milkshake",
+          "chocolate malted"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Strawberry-Banana Shake",
+        "tier": 85,
+        "aliases": [
+          "strawberry banana shake",
+          "strawberry banana milkshake",
+          "strawberry banana",
+          "banana strawberry shake"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Mocha Shake",
+        "tier": 85,
+        "aliases": [
+          "mocha milkshake",
+          "mocha shakes",
+          "mocha malt"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "French Fries",
+        "tier": 10,
+        "aliases": [
+          "fries",
+          "fry",
+          "french fry",
+          "thin cut fries",
+          "shoestring fries",
+          "potato wedges",
+          "wedges",
+          "side of fries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cheese Pizza",
+        "tier": 30,
+        "aliases": [
+          "just cheese",
+          "plain pizza",
+          "just cheese pizza",
+          "plain cheese pizza",
+          "large cheese pizza",
+          "cheese slice",
+          "cheese pizza slice",
+          "slice of cheese pizza"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The menu calls it Just Cheese and says the name covers it."
+      },
+      {
+        "a": "Pepperoni Pizza",
+        "tier": 30,
+        "aliases": [
+          "pepperoni",
+          "peperoni pizza",
+          "pepperoni topping",
+          "peperoni",
+          "large pepperoni pizza",
+          "pepperoni slice",
+          "pepperoni pizza slice",
+          "slice of pepperoni pizza",
+          "pizza with pepperoni"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sausage Pizza",
+        "tier": 30,
+        "aliases": [
+          "sausage topping",
+          "italian sausage pizza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Garbage Pizza",
+        "tier": 60,
+        "aliases": [
+          "garbage pie",
+          "garbage pan pizza",
+          "supreme pizza",
+          "the garbage pizza",
+          "garbage pizza slice"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Sausage, pepperoni, Canadian bacon, peppers, onion and mushrooms."
+      },
+      {
+        "a": "Spinach Pizza",
+        "tier": 85,
+        "aliases": [
+          "medici spinach",
+          "spinach goat cheese pizza",
+          "goat cheese pizza",
+          "spinach and goat cheese pizza",
+          "spinach goat cheese",
+          "pesto pizza",
+          "goat cheese and spinach pizza",
+          "spinach pan pizza"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Sold two ways: with parmesan and marinara, or with goat cheese and pesto."
+      },
+      {
+        "a": "BBQ Chicken Pizza",
+        "tier": 60,
+        "aliases": [
+          "barbecue chicken pizza",
+          "chicken pizza",
+          "bbq pizza",
+          "barbeque chicken pizza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Margherita Pizza",
+        "tier": 60,
+        "aliases": [
+          "margherita",
+          "margarita pizza",
+          "marg pizza",
+          "margerita pizza",
+          "margharita"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Smoked German Ham Pizza",
+        "tier": 100,
+        "aliases": [
+          "hans smoked german ham",
+          "ham pizza",
+          "german ham pizza",
+          "hans pizza",
+          "smoked ham pizza",
+          "ham and apple pizza",
+          "hans smoked german ham pizza"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Comes with Granny Smith apple and Westphalian ham."
+      },
+      {
+        "a": "Mediterranean Pizza",
+        "tier": 85,
+        "aliases": [
+          "mediterranean",
+          "mediteranean pizza",
+          "medditeranean pizza",
+          "olive pizza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Other Veggie Pizza Topping",
+        "tier": 60,
+        "aliases": [
+          "veggie pizza",
+          "vegetable pizza",
+          "onion",
+          "onions",
+          "red onion",
+          "white onion",
+          "green pepper",
+          "green peppers",
+          "bell pepper",
+          "red pepper",
+          "peppers",
+          "black olives",
+          "green olives",
+          "olives",
+          "black olive",
+          "green olive",
+          "olive",
+          "jalapeno",
+          "jalapenos",
+          "garlic",
+          "tomato",
+          "tomatoes",
+          "fresh tomato",
+          "sun dried tomato",
+          "sun dried tomatoes",
+          "spinach",
+          "broccoli",
+          "basil",
+          "pesto",
+          "bbq sauce",
+          "barbecue sauce",
+          "vegetables",
+          "veggies",
+          "roasted veggies",
+          "roasted vegetables"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Giardiniera",
+        "tier": 85,
+        "aliases": [
+          "giardinera",
+          "hot giardiniera",
+          "jardiniere",
+          "giardiniera pizza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Artichoke Hearts",
+        "tier": 85,
+        "aliases": [
+          "artichoke",
+          "artichokes",
+          "artichoke heart",
+          "artichoke pizza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pineapple",
+        "tier": 60,
+        "aliases": [
+          "pineapple pizza",
+          "pineapple topping",
+          "hawaiian pizza",
+          "hawaiian",
+          "ham and pineapple pizza"
+        ],
+        "src": [
+          0
+        ],
+        "note": "On the pizza topping list, and it costs extra."
+      },
+      {
+        "a": "Mushroom",
+        "tier": 60,
+        "aliases": [
+          "mushrooms",
+          "mushroom pizza",
+          "mushroom topping"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Other Meat Pizza Topping",
+        "tier": 60,
+        "aliases": [
+          "meat pizza",
+          "meat lovers pizza",
+          "bacon pizza",
+          "shrimp pizza",
+          "westphalian ham",
+          "ham"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Anchovies",
+        "tier": 85,
+        "aliases": [
+          "anchovy",
+          "anchovy pizza",
+          "anchovies pizza"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cheese by the Kind",
+        "tier": 60,
+        "aliases": [
+          "cheese",
+          "cheddar",
+          "swiss",
+          "american cheese",
+          "mozzarella",
+          "pepper jack",
+          "gouda",
+          "provolone",
+          "goat cheese",
+          "asiago",
+          "feta",
+          "smoked gouda",
+          "swiss cheese",
+          "cheddar cheese",
+          "fresh mozzarella",
+          "bleu cheese",
+          "blue cheese",
+          "chihuahua cheese",
+          "parmesan",
+          "cream cheese"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gluten Free or Vegan Pizza",
+        "tier": 85,
+        "aliases": [
+          "gluten free crust",
+          "gf pizza",
+          "gluten free pizza crust",
+          "gluten free crust pizza",
+          "vegan pizza",
+          "vegan cheese pizza",
+          "dairy free pizza",
+          "dairy free cheese",
+          "vegan cheese",
+          "gluten free pizza",
+          "vegan pizza crust",
+          "gluten free",
+          "vegan crust"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Baked Goat Cheese",
+        "tier": 85,
+        "aliases": [
+          "goat cheese appetizer",
+          "goat cheese dip",
+          "baked goats cheese",
+          "baked chevre",
+          "goat cheese marinara",
+          "baked goat cheese appetizer"
+        ],
+        "src": [
+          0
+        ],
+        "note": "You are asked to allow 15 minutes for it."
+      },
+      {
+        "a": "Appetizer",
+        "tier": 60,
+        "aliases": [
+          "appetizers",
+          "apps",
+          "starter",
+          "starters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Guacamole and Chips",
+        "tier": 60,
+        "aliases": [
+          "guac",
+          "guacamole",
+          "chips and guac",
+          "guac and chips",
+          "chips and guacamole",
+          "tortilla chips",
+          "chips and salsa",
+          "salsa",
+          "guac n chips",
+          "chips n guac"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hummus",
+        "tier": 85,
+        "aliases": [
+          "humus",
+          "hummus and pita",
+          "hummus plate",
+          "houmous",
+          "pita and hummus",
+          "pita bread",
+          "pita",
+          "hummous"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fried Calamari",
+        "tier": 60,
+        "aliases": [
+          "calamari",
+          "squid",
+          "fried squid",
+          "calimari",
+          "calamari rings",
+          "fried calimari"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Quesadilla",
+        "tier": 60,
+        "aliases": [
+          "quesadillas",
+          "cheese quesadilla",
+          "chicken quesadilla",
+          "steak quesadilla",
+          "shrimp quesadilla",
+          "quesidilla",
+          "cheese quesadillas",
+          "kesadilla",
+          "veggie quesadilla"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chili Cheddar Fries",
+        "tier": 60,
+        "aliases": [
+          "chili cheese fries",
+          "chili fries",
+          "cheese fries",
+          "loaded fries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Garlic Bread",
+        "tier": 60,
+        "aliases": [
+          "cheesy garlic bread",
+          "garlic toast",
+          "garlic bread with cheese",
+          "garlic breads"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Onion Rings",
+        "tier": 60,
+        "aliases": [
+          "onion ring",
+          "rings",
+          "o rings",
+          "beer battered onion rings"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Soup",
+        "tier": 30,
+        "aliases": [
+          "soups",
+          "soup of the day",
+          "bowl of soup",
+          "cup of soup"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Moroccan Ragout",
+        "tier": 85,
+        "aliases": [
+          "ragout",
+          "moroccan stew",
+          "ragu",
+          "moroccan ragu",
+          "morrocan ragout",
+          "lentil stew",
+          "lentil soup",
+          "moroccan soup",
+          "stew"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Medici's own site cites it as proof this is not really an Italian restaurant."
+      },
+      {
+        "a": "Chili",
+        "tier": 60,
+        "aliases": [
+          "chilli",
+          "bowl of chili",
+          "meat chili",
+          "chili con carne",
+          "beef chili"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Grilled Veggie Chili",
+        "tier": 85,
+        "aliases": [
+          "veggie chili",
+          "vegetarian chili",
+          "vegetable chili"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fidel's Chicken Soup",
+        "tier": 85,
+        "aliases": [
+          "chicken soup",
+          "fidels",
+          "fidels soup",
+          "chicken and rice soup",
+          "chicken rice soup",
+          "fidel chicken soup"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Lima beans, corn, peas and rice are all in there."
+      },
+      {
+        "a": "Salad",
+        "tier": 30,
+        "aliases": [
+          "salads",
+          "house salad",
+          "side salad",
+          "mixed green salad",
+          "garden salad",
+          "mixed greens",
+          "steak salad",
+          "salmon salad",
+          "shrimp salad",
+          "grilled chicken salad",
+          "spinach salad"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Caesar Salad",
+        "tier": 60,
+        "aliases": [
+          "caesar",
+          "ceasar salad",
+          "cesar salad",
+          "ceasar",
+          "chicken caesar salad",
+          "chicken caesar",
+          "cesar",
+          "side caesar",
+          "side caesar salad"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ensalata Kimba",
+        "tier": 100,
+        "aliases": [
+          "kimba",
+          "kimba salad",
+          "ensalada kimba",
+          "insalata kimba",
+          "apple salad",
+          "apple pecan salad",
+          "ensalata"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Apple, bleu cheese and pecans over romaine."
+      },
+      {
+        "a": "Garbage Salad",
+        "tier": 60,
+        "aliases": [
+          "the garbage salad",
+          "garbage salads"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chopped Salad",
+        "tier": 85,
+        "aliases": [
+          "chop salad",
+          "chopped chicken salad",
+          "chicken bacon salad"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Southwest Salad",
+        "tier": 85,
+        "aliases": [
+          "southwestern salad",
+          "south west salad",
+          "southwest chicken salad"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Salad Dressing",
+        "tier": 85,
+        "aliases": [
+          "dressing",
+          "balsamic pesto vinaigrette",
+          "vinaigrette",
+          "balsamic vinaigrette",
+          "mustard vinaigrette",
+          "bleu cheese dressing",
+          "blue cheese dressing",
+          "white french",
+          "white french dressing",
+          "ranch",
+          "ranch dressing",
+          "balsamic",
+          "caesar dressing",
+          "house dressing",
+          "side of ranch"
+        ],
+        "src": [
+          0
+        ],
+        "note": "White French is one of four house dressings. Think ranch."
+      },
+      {
+        "a": "Coleslaw",
+        "tier": 85,
+        "aliases": [
+          "slaw",
+          "cole slaw",
+          "cilantro coleslaw",
+          "cole slaw side"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Potato Salad",
+        "tier": 85,
+        "aliases": [
+          "potatoe salad",
+          "side of potato salad",
+          "potato salads"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Potato Chips",
+        "tier": 85,
+        "aliases": [
+          "chips",
+          "bag of chips",
+          "side of chips",
+          "crisps"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sandwich",
+        "tier": 30,
+        "aliases": [
+          "sandwiches",
+          "deli sandwich",
+          "sandwhich",
+          "sammie",
+          "sammy",
+          "sub",
+          "hoagie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Steak Sandwich",
+        "tier": 85,
+        "aliases": [
+          "steak sandwhich",
+          "steak sub",
+          "sirloin sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cajun Mahi Mahi Sandwich",
+        "tier": 100,
+        "aliases": [
+          "mahi mahi",
+          "mahi mahi sandwich",
+          "fish sandwich",
+          "mahi",
+          "grilled cajun mahi mahi sandwich",
+          "cajun mahi mahi"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fried Chicken Sandwich",
+        "tier": 60,
+        "aliases": [
+          "chicken sandwich",
+          "crispy chicken sandwich",
+          "crispy fried chicken sandwich",
+          "spicy chicken sandwich",
+          "fried chicken"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Reuben",
+        "tier": 60,
+        "aliases": [
+          "reuben sandwich",
+          "ruben",
+          "rueben",
+          "ruben sandwich",
+          "corned beef sandwich",
+          "corned beef",
+          "rueben sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "BLAT",
+        "tier": 60,
+        "aliases": [
+          "blt",
+          "b l a t",
+          "b l t",
+          "blt with avocado",
+          "bacon lettuce tomato",
+          "bacon lettuce avocado tomato",
+          "blat sandwich",
+          "blt sandwich"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The A is avocado."
+      },
+      {
+        "a": "Cajun Chicken Pita",
+        "tier": 100,
+        "aliases": [
+          "chicken pita",
+          "grilled cajun chicken pita",
+          "cajun chicken",
+          "pita sandwich",
+          "chicken pita sandwich",
+          "grilled chicken pita"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Grilled Cheese",
+        "tier": 30,
+        "aliases": [
+          "medici grilled cheese",
+          "grilled cheese sandwich",
+          "grill cheese",
+          "grilled cheeses",
+          "pesto grilled cheese"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Has tomato and pesto in it, on semolina sesame bread."
+      },
+      {
+        "a": "Cubano",
+        "tier": 85,
+        "aliases": [
+          "cuban",
+          "cuban sandwich",
+          "cubano sandwich",
+          "cubana",
+          "roast pork sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Arrabbiata Sandwich",
+        "tier": 100,
+        "aliases": [
+          "arrabbiata",
+          "arabiata",
+          "arrabiata",
+          "arrabiatta",
+          "arrabbiata sub"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Capicola, pepperoni and sopressata on ciabatta."
+      },
+      {
+        "a": "Roast Beef on Rye",
+        "tier": 85,
+        "aliases": [
+          "roast beef",
+          "roast beef sandwich",
+          "rost beef",
+          "roast beef rye"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "California Wrap",
+        "tier": 85,
+        "aliases": [
+          "wrap",
+          "cali wrap",
+          "veggie wrap",
+          "turkey wrap",
+          "wraps",
+          "california veggie wrap"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hans' Favorite",
+        "tier": 85,
+        "aliases": [
+          "hans favorite",
+          "hanss favorite",
+          "hans sandwich",
+          "ham and swiss sandwich",
+          "ham sandwich",
+          "ham and cheese sandwich",
+          "ham and cheese",
+          "hans favourite",
+          "ham n cheese"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Westphalian ham and Swiss on a croissant."
+      },
+      {
+        "a": "Chicken Salad Croissant",
+        "tier": 85,
+        "aliases": [
+          "chicken salad",
+          "chicken salad sandwich",
+          "chicken croissant",
+          "chicken salad croissants"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Manchego Fig Baguette",
+        "tier": 100,
+        "aliases": [
+          "manchego fig",
+          "fig sandwich",
+          "manchego",
+          "manchego sandwich",
+          "fig and manchego",
+          "manchego and fig",
+          "fig baguette",
+          "fig jam sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Napoli Sub",
+        "tier": 100,
+        "aliases": [
+          "napoli",
+          "prosciutto sandwich",
+          "napoli sandwich",
+          "prosciutto",
+          "prosciutto sub"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Veggie Sandwich",
+        "tier": 85,
+        "aliases": [
+          "vegetable sandwich",
+          "vegetarian sandwich",
+          "veggie sub",
+          "veggie sandwhich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Italian Sub",
+        "tier": 85,
+        "aliases": [
+          "italian",
+          "italian sandwich",
+          "mortadella",
+          "italian deli sandwich",
+          "italian hoagie"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Turkey Sandwich",
+        "tier": 60,
+        "aliases": [
+          "cranberry turkey",
+          "turkey cranberry",
+          "turkey and brie",
+          "turkey brie",
+          "turkey cranberry sandwich",
+          "turkey",
+          "turkey baguette",
+          "cranberry turkey sandwich"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cajun Turkey",
+        "tier": 100,
+        "aliases": [
+          "cajun turkey sandwich",
+          "cajun turkey baguette",
+          "spicy turkey sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tuna Salad Croissant",
+        "tier": 85,
+        "aliases": [
+          "tuna salad",
+          "tuna",
+          "tuna sandwich",
+          "tuna croissant",
+          "tuna salad sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fresh Mozz Sandwich",
+        "tier": 100,
+        "aliases": [
+          "fresh mozz",
+          "caprese",
+          "caprese sandwich",
+          "mozzarella sandwich",
+          "mozz sandwich",
+          "mozz",
+          "tomato mozzarella sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bacon Bleu Cheese Burger",
+        "tier": 85,
+        "aliases": [
+          "bacon bleu burger",
+          "blue cheese burger",
+          "bleu cheese burger",
+          "bacon blue cheese burger",
+          "bacon burger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chili Cheddar Burger",
+        "tier": 85,
+        "aliases": [
+          "chili burger",
+          "chili cheeseburger",
+          "chili cheese burger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cajun Blackened Burger",
+        "tier": 100,
+        "aliases": [
+          "cajun burger",
+          "blackened burger",
+          "cajun blackened cheeseburger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cheeseburger",
+        "tier": 30,
+        "aliases": [
+          "cheese burger",
+          "cheeseburgers",
+          "cheeze burger",
+          "cheddar burger",
+          "swiss burger",
+          "swiss cheeseburger",
+          "gouda burger",
+          "american cheeseburger",
+          "provolone burger",
+          "pepper jack burger",
+          "cheeseburger and fries",
+          "cheeseburger with fries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Garbage Burger",
+        "tier": 60,
+        "aliases": [
+          "the garbage burger",
+          "bacon cheeseburger",
+          "garbage burgers",
+          "bacon and cheese burger"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Cheddar, bacon, sauteed onions and jalapenos."
+      },
+      {
+        "a": "Reuben Burger",
+        "tier": 100,
+        "aliases": [
+          "ruben burger",
+          "rueben burger",
+          "sauerkraut burger"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Same menu also sells a regular Reuben."
+      },
+      {
+        "a": "Stroganoff Burger",
+        "tier": 100,
+        "aliases": [
+          "stroganoff",
+          "beef stroganoff burger",
+          "stroganof burger",
+          "mushroom burger",
+          "stroganov burger",
+          "sour cream burger",
+          "beef stroganoff"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Sour cream, sauteed mushrooms and onions."
+      },
+      {
+        "a": "Beyond Burger",
+        "tier": 60,
+        "aliases": [
+          "beyond",
+          "vegan burger",
+          "beyond meat",
+          "beyond meat burger",
+          "plant based burger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Black Bean Burger",
+        "tier": 60,
+        "aliases": [
+          "spicy black bean burger",
+          "bean burger",
+          "veggie burger",
+          "vegetarian burger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Salmon Burger",
+        "tier": 85,
+        "aliases": [
+          "salmon burgers",
+          "fish burger",
+          "salmon sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Turkey Burger",
+        "tier": 85,
+        "aliases": [
+          "turkey burgers",
+          "chipotle turkey burger",
+          "turky burger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Steak and Fries",
+        "tier": 60,
+        "aliases": [
+          "steak",
+          "steak frites",
+          "sirloin",
+          "steak with fries",
+          "sirloin steak"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Comes under a mushroom bourbon reduction."
+      },
+      {
+        "a": "Chicken Fingers",
+        "tier": 60,
+        "aliases": [
+          "chicken tenders",
+          "chicken fingers and fries",
+          "tenders",
+          "chicken strips",
+          "tendies",
+          "chicken tenders and fries",
+          "chix tenders",
+          "chicken tender",
+          "chicken finger",
+          "chicken and fries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hot Dog",
+        "tier": 85,
+        "aliases": [
+          "hotdog",
+          "beef dog",
+          "quarter pound beef dog",
+          "quarter pound hot dog",
+          "quarter pound dog"
+        ],
+        "src": [
+          0
+        ],
+        "note": "It arrives on ciabatta."
+      },
+      {
+        "a": "Pasta",
+        "tier": 30,
+        "aliases": [
+          "pastas",
+          "noodles",
+          "pasta dish"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pesto Chicken Pasta",
+        "tier": 85,
+        "aliases": [
+          "pesto pasta",
+          "chicken pesto pasta",
+          "chicken pasta",
+          "pesto chicken",
+          "chicken pesto",
+          "pesto fettuccine"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lasagna",
+        "tier": 85,
+        "aliases": [
+          "meat lasagna",
+          "lasagne",
+          "lasanga",
+          "lasagnia",
+          "beef lasagna"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "BBQ Chicken",
+        "tier": 85,
+        "aliases": [
+          "barbecue chicken",
+          "half chicken",
+          "roast chicken",
+          "bbq half chicken",
+          "chicken",
+          "barbeque chicken",
+          "roasted chicken",
+          "bbq"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Grilled Salmon",
+        "tier": 85,
+        "aliases": [
+          "salmon",
+          "salmon entree",
+          "salmon dinner",
+          "salmon filet",
+          "fish"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shrimp and Calamari Pasta",
+        "tier": 85,
+        "aliases": [
+          "shrimp pasta",
+          "seafood pasta",
+          "spicy shrimp and calamari pasta",
+          "linguine",
+          "calamari pasta",
+          "shrimp linguine",
+          "seafood linguine"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sauteed Garlic Shrimp",
+        "tier": 85,
+        "aliases": [
+          "shrimp",
+          "garlic shrimp",
+          "grilled shrimp",
+          "side of shrimp",
+          "prawns"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Grilled Chicken Breast",
+        "tier": 85,
+        "aliases": [
+          "grilled chicken",
+          "chicken breast",
+          "side of chicken"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Farfalle with Spicy Sausage",
+        "tier": 100,
+        "aliases": [
+          "farfalle",
+          "bowtie pasta",
+          "sausage pasta",
+          "bow tie pasta",
+          "farfalle pasta",
+          "farfalle pasta with spicy sausage",
+          "spicy sausage pasta"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fettuccine Alfredo",
+        "tier": 85,
+        "aliases": [
+          "alfredo",
+          "fettucini alfredo",
+          "fettuccine",
+          "fettucine alfredo",
+          "chicken alfredo",
+          "alfredo pasta",
+          "fettucini",
+          "fettuccini alfredo",
+          "shrimp alfredo",
+          "chicken fettuccine alfredo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eggs",
+        "tier": 30,
+        "aliases": [
+          "egg",
+          "scrambled eggs",
+          "fried eggs",
+          "fried egg",
+          "eggs espresso",
+          "espresso eggs",
+          "poached eggs",
+          "sunny side up eggs",
+          "over easy eggs",
+          "egg whites",
+          "sunny side up",
+          "scrambled egg",
+          "poached egg",
+          "eggs any style",
+          "two eggs",
+          "scrambled",
+          "egg white"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Scrambled without oil in the espresso machine, for over fifty years."
+      },
+      {
+        "a": "Breakfast Plate #1, #2 or #3",
+        "tier": 85,
+        "aliases": [
+          "breakfast 1",
+          "breakfast 2",
+          "breakfast 3",
+          "breakfast number 1",
+          "breakfast number 2",
+          "breakfast number 3",
+          "two egg breakfast",
+          "breakfast plate",
+          "breakfast platter",
+          "american breakfast",
+          "eggs and bacon",
+          "bacon and eggs",
+          "breakfast",
+          "breakfast special",
+          "pancakes and bacon",
+          "pancakes and eggs",
+          "eggs and toast",
+          "eggs and pancakes",
+          "eggs and sausage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Huevos Rancheros",
+        "tier": 85,
+        "aliases": [
+          "huevos",
+          "huevos ranchero",
+          "ranchero eggs",
+          "juevos rancheros",
+          "rancheros"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Breakfast Burrito",
+        "tier": 60,
+        "aliases": [
+          "burrito",
+          "egg burrito",
+          "brunch burrito",
+          "chorizo burrito",
+          "chorizo"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Omelet",
+        "tier": 30,
+        "aliases": [
+          "omelette",
+          "omlette",
+          "omlet",
+          "omelets",
+          "build your own omelet",
+          "byo omelet",
+          "omelettes",
+          "cheese omelet",
+          "mushroom omelet",
+          "bacon omelet",
+          "spinach omelet",
+          "egg white omelet",
+          "cheddar omelet",
+          "ham omelet",
+          "mushroom omelette",
+          "bacon omelette",
+          "spinach omelette",
+          "egg white omelette",
+          "ham and cheese omelet",
+          "ham and cheese omelette",
+          "cheese omelette"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Smoked Salmon Omelet",
+        "tier": 85,
+        "aliases": [
+          "salmon omelet",
+          "smoked salmon omelette",
+          "salmon omelette",
+          "lox omelet"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mexican Omelet",
+        "tier": 100,
+        "aliases": [
+          "mexican omelette",
+          "chorizo omelet",
+          "chorizo omelette"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Omelet Lorraine",
+        "tier": 100,
+        "aliases": [
+          "omelette lorraine",
+          "lorraine",
+          "lorraine omelet",
+          "lorraine omelette",
+          "spinach bacon omelet"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Spinach, bacon and cream cheese."
+      },
+      {
+        "a": "Veggie Omelet",
+        "tier": 85,
+        "aliases": [
+          "veggie omelette",
+          "vegetable omelet",
+          "vegetarian omelet",
+          "vegetable omelette"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "French Toast",
+        "tier": 30,
+        "aliases": [
+          "challah french toast",
+          "french toasts",
+          "challa french toast",
+          "frenchtoast"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Made with the bakery's own challah."
+      },
+      {
+        "a": "Cinnamon Roll French Toast",
+        "tier": 85,
+        "aliases": [
+          "cinnamon french toast",
+          "cinnamon raisin french toast",
+          "cinnamon bun french toast"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pancakes",
+        "tier": 30,
+        "aliases": [
+          "pancake",
+          "flapjacks",
+          "single pancake",
+          "hotcakes",
+          "short stack",
+          "chocolate chip pancakes",
+          "chocolate pancakes",
+          "choc chip pancakes",
+          "chocolate chip pancake",
+          "chocolate pancake",
+          "blueberry pancakes",
+          "blueberry pancake",
+          "blueberries pancakes",
+          "berry pancakes"
+        ],
+        "src": [
+          0
+        ],
+        "note": "You can order exactly one, listed as Single Pancake."
+      },
+      {
+        "a": "Eggs Benedict",
+        "tier": 60,
+        "aliases": [
+          "benedict",
+          "eggs benny",
+          "eggs benedicts",
+          "egg benedict",
+          "benny",
+          "bene"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eggs Salmon Benedict",
+        "tier": 85,
+        "aliases": [
+          "salmon benedict",
+          "smoked salmon benedict",
+          "lox benedict",
+          "eggs royale",
+          "salmon eggs benedict",
+          "salmon benny"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eggs Florentine",
+        "tier": 85,
+        "aliases": [
+          "florentine",
+          "spinach benedict",
+          "egg florentine",
+          "florentine benedict",
+          "eggs florentine benedict"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Medici's site admits Florence is not a strong influence on the food."
+      },
+      {
+        "a": "Lox Bagel",
+        "tier": 60,
+        "aliases": [
+          "lox",
+          "bagel and lox",
+          "lox and bagel",
+          "lox plate",
+          "smoked salmon",
+          "smoked salmon bagel",
+          "salmon bagel",
+          "bagel with lox",
+          "lox and cream cheese"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kirsten's Favorite",
+        "tier": 100,
+        "aliases": [
+          "kirstens favorite",
+          "kirsten favorite",
+          "kirsten",
+          "bacon bagel",
+          "kirstens",
+          "jalapeno cream cheese bagel",
+          "kristens favorite",
+          "jalapeno cream cheese"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Bacon, tomato and jalapeno cream cheese on a bagel."
+      },
+      {
+        "a": "Veggie Bagel",
+        "tier": 85,
+        "aliases": [
+          "vegetable bagel",
+          "hummus bagel",
+          "veggie bagel sandwich",
+          "bagel with hummus"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Granola Parfait",
+        "tier": 85,
+        "aliases": [
+          "parfait",
+          "yogurt parfait",
+          "yogurt",
+          "granola",
+          "yoghurt",
+          "yogurt and granola"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Oatmeal",
+        "tier": 85,
+        "aliases": [
+          "oat meal",
+          "porridge",
+          "oats",
+          "bowl of oatmeal"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Egg Sandwich",
+        "tier": 60,
+        "aliases": [
+          "breakfast sandwich",
+          "egg sandwich 1",
+          "egg sandwich 2",
+          "bacon egg and cheese",
+          "egg and cheese",
+          "bec",
+          "egg and cheese sandwich",
+          "build your own egg sandwich",
+          "byo egg sammie",
+          "egg sammie",
+          "morning sammie",
+          "breakfast sandwhich",
+          "egg bagel",
+          "fried egg sandwich",
+          "egg and cheese bagel",
+          "bacon egg and cheese bagel",
+          "bacon egg and cheese croissant"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bacon",
+        "tier": 60,
+        "aliases": [
+          "side of bacon",
+          "bacon strips",
+          "canadian bacon"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sausage",
+        "tier": 85,
+        "aliases": [
+          "pork sausage",
+          "chicken sausage",
+          "amys chicken sausage",
+          "veggie sausage",
+          "vegetarian sausage",
+          "breakfast sausage",
+          "sausage links",
+          "sausage patties",
+          "sausages",
+          "meatless sausage",
+          "sausage patty",
+          "meatless veggie sausage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Toast",
+        "tier": 60,
+        "aliases": [
+          "medici toast",
+          "toasted bread",
+          "gluten free toast",
+          "buttered toast",
+          "rye toast"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "English Muffin",
+        "tier": 85,
+        "aliases": [
+          "english muffins",
+          "toasted english muffin",
+          "egg muffin"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Breakfast Potatoes",
+        "tier": 85,
+        "aliases": [
+          "potatoes",
+          "hash browns",
+          "home fries",
+          "hashbrowns",
+          "potato",
+          "homefries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fresh Fruit",
+        "tier": 85,
+        "aliases": [
+          "fruit",
+          "fruit cup",
+          "fruit bowl",
+          "fruit salad",
+          "berries",
+          "bowl of fruit",
+          "mixed berries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bagel",
+        "tier": 30,
+        "aliases": [
+          "bagels",
+          "plain bagel",
+          "sesame bagel",
+          "poppy bagel",
+          "cinnamon raisin bagel",
+          "bagel with cream cheese",
+          "poppy seed bagel",
+          "bagel and cream cheese",
+          "raisin bagel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Biscuit",
+        "tier": 85,
+        "aliases": [
+          "biscuits",
+          "buttermilk biscuit",
+          "biscuit and butter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Croissant",
+        "tier": 30,
+        "aliases": [
+          "croissants",
+          "plain croissant",
+          "crossaint",
+          "croisant",
+          "butter croissant",
+          "crossiant",
+          "cruasan"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chocolate Croissant",
+        "tier": 30,
+        "aliases": [
+          "pain au chocolat",
+          "chocolate croissants",
+          "choc croissant",
+          "chocolate crossaint",
+          "chocolate crossiant"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Filled with Callebaut bittersweet chocolate."
+      },
+      {
+        "a": "Almond Croissant",
+        "tier": 60,
+        "aliases": [
+          "almond croissants",
+          "almond crossaint",
+          "almond crossiant"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Apple Croissant",
+        "tier": 60,
+        "aliases": [
+          "apple cinnamon croissant",
+          "apple croissants",
+          "cinnamon apple croissant"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ham and Cheese Croissant",
+        "tier": 60,
+        "aliases": [
+          "ham croissant",
+          "ham and swiss croissant",
+          "ham cheese croissant",
+          "ham and cheese croissants",
+          "ham and swiss",
+          "ham n cheese croissant"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Spinach and Feta Croissant",
+        "tier": 60,
+        "aliases": [
+          "spinach croissant",
+          "spinach feta croissant",
+          "spinach and cheese croissant",
+          "feta croissant",
+          "spin and feta croissant"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Turkey and Cheddar Croissant",
+        "tier": 85,
+        "aliases": [
+          "turkey croissant",
+          "turkey cheddar croissant",
+          "turkey and cheese croissant"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cinnamon Roll",
+        "tier": 60,
+        "aliases": [
+          "cinnamon raisin roll",
+          "cinnamon bun",
+          "cinnamon rolls",
+          "cinnamon buns",
+          "cinnamon raisin rolls",
+          "cinammon roll",
+          "sticky bun"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The bakery calls them almost world famous. Two kinds of raisins."
+      },
+      {
+        "a": "Muffin",
+        "tier": 30,
+        "aliases": [
+          "muffins",
+          "blueberry muffin",
+          "muffin of the day",
+          "muffin du jour",
+          "muffins du jour",
+          "chocolate chip muffin"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Carrot Muffin",
+        "tier": 85,
+        "aliases": [
+          "carrot muffins",
+          "carrot cake muffin",
+          "carot muffin"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Same batter as the carrot cake, minus frosting, so it is breakfast."
+      },
+      {
+        "a": "Fruit Turnover",
+        "tier": 85,
+        "aliases": [
+          "turnover",
+          "turnovers",
+          "apple turnover",
+          "fresh fruit turnover",
+          "cherry turnover"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Fruit Tart",
+        "tier": 85,
+        "aliases": [
+          "tart",
+          "tarts",
+          "fresh fruit tart",
+          "fruit tarts",
+          "berry tart"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Pastry",
+        "tier": 30,
+        "aliases": [
+          "pastries",
+          "dessert",
+          "desserts",
+          "sweet treats",
+          "sweets",
+          "baked goods",
+          "sweet treat"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bread",
+        "tier": 30,
+        "aliases": [
+          "breads",
+          "loaf of bread",
+          "bread of the day",
+          "sourdough",
+          "sourdough bread",
+          "white bread",
+          "white pan",
+          "baton",
+          "white pan and baton"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Baguette",
+        "tier": 60,
+        "aliases": [
+          "baguettes",
+          "french bread",
+          "asiago baguette",
+          "bagette",
+          "baggette"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Challah",
+        "tier": 60,
+        "aliases": [
+          "challa",
+          "challah bread",
+          "raisin challah",
+          "golden raisin challah",
+          "hallah"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Baked Tuesdays and Fridays only."
+      },
+      {
+        "a": "Ciabatta",
+        "tier": 85,
+        "aliases": [
+          "ciabattas",
+          "olive ciabatta",
+          "ciabatta bread",
+          "ciabata",
+          "chibatta"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Cinnamon Raisin Bread",
+        "tier": 85,
+        "aliases": [
+          "cinnamon raisin pan",
+          "raisin bread",
+          "cinnamon bread",
+          "cinnamon raisin toast",
+          "cinnamon toast"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cranberry Walnut Bread",
+        "tier": 85,
+        "aliases": [
+          "cranberry walnut",
+          "cranberry bread",
+          "walnut bread",
+          "cranberry walnut loaf"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Herb Fougasse",
+        "tier": 100,
+        "aliases": [
+          "fougasse",
+          "fougas",
+          "fugasse",
+          "herb bread"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Saturdays only, with rosemary, parsley and thyme."
+      },
+      {
+        "a": "Levain",
+        "tier": 100,
+        "aliases": [
+          "levain bread",
+          "levain loaf",
+          "pain au levain",
+          "country sourdough",
+          "peasant bread",
+          "dark sourdough"
+        ],
+        "src": [
+          1
+        ],
+        "note": "A dark sourdough baked only Thursdays and Saturdays."
+      },
+      {
+        "a": "Potato Bun",
+        "tier": 85,
+        "aliases": [
+          "potato buns",
+          "burger bun",
+          "medici potato bun",
+          "hamburger bun",
+          "bun",
+          "buns",
+          "potato roll"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Multigrain Bread",
+        "tier": 85,
+        "aliases": [
+          "multigrain",
+          "multi grain bread",
+          "multigrain toast",
+          "whole grain bread",
+          "multi grain",
+          "multigrain raisin bread"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The version with raisins was Hans's absolute favorite."
+      },
+      {
+        "a": "Rye Bread",
+        "tier": 85,
+        "aliases": [
+          "rye",
+          "onion rye",
+          "onion rye bread",
+          "caraway rye"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Semolina Bread",
+        "tier": 100,
+        "aliases": [
+          "semolina",
+          "semolina ring",
+          "semolina sesame",
+          "sesame semolina",
+          "sesame bread",
+          "semolina sesame bread"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Soft Pretzel",
+        "tier": 60,
+        "aliases": [
+          "pretzel",
+          "pretzels",
+          "soft pretzels",
+          "pretzal",
+          "salted pretzel"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Whole Wheat Bread",
+        "tier": 85,
+        "aliases": [
+          "whole wheat",
+          "wheat bread",
+          "whole wheat toast",
+          "wheat toast",
+          "country wheat bread",
+          "country wheat",
+          "country bread",
+          "country loaf"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Apple Pie",
+        "tier": 60,
+        "aliases": [
+          "pie",
+          "gracies apple pie",
+          "mini apple pie",
+          "apple pies",
+          "gracies",
+          "apple pie a la mode",
+          "apple pie with ice cream"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Listed as Gracie's, with a shortbread crust."
+      },
+      {
+        "a": "Bread Pudding",
+        "tier": 85,
+        "aliases": [
+          "bread puding",
+          "raisin bread pudding",
+          "challah bread pudding"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Carrot Cake",
+        "tier": 60,
+        "aliases": [
+          "carrot cakes",
+          "carot cake",
+          "cake",
+          "cakes",
+          "slice of cake"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cheesecake",
+        "tier": 60,
+        "aliases": [
+          "cheese cake",
+          "cheesecakes",
+          "strawberry cheesecake",
+          "strawberries",
+          "sweetened strawberries"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Chocolate Cheesecake",
+        "tier": 85,
+        "aliases": [
+          "chocolate cheese cake",
+          "choc cheesecake"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Pecan Pie",
+        "tier": 85,
+        "aliases": [
+          "mini pecan pie",
+          "pecan pies",
+          "southern pecan pie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Vaguely Reminiscent",
+        "tier": 100,
+        "aliases": [
+          "vaguely reminiscent pie",
+          "mocha cream pie",
+          "mocha pie",
+          "chocolate cream pie",
+          "vaguely reminiscant",
+          "vaguely remniscent"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A mocha cream pie. The menu does not say what it is reminiscent of."
+      },
+      {
+        "a": "Cookie Skillet",
+        "tier": 85,
+        "aliases": [
+          "skillet cookie",
+          "pizookie",
+          "cookie skillets",
+          "warm cookie",
+          "cookie with ice cream"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Brownie Sundae",
+        "tier": 60,
+        "aliases": [
+          "brownie sunday",
+          "sundae",
+          "sundaes",
+          "hot fudge sundae",
+          "ice cream sundae",
+          "strawberry sundae",
+          "sunday",
+          "fudge sundae",
+          "hot fudge",
+          "hot fudge brownie sundae"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Garbage Sundae",
+        "tier": 85,
+        "aliases": [
+          "garbage sunday",
+          "garbage ice cream",
+          "garbage sundaes"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ice Cream",
+        "tier": 30,
+        "aliases": [
+          "icecream",
+          "ice cream cone",
+          "scoop of ice cream",
+          "vanilla ice cream",
+          "chocolate ice cream",
+          "strawberry ice cream",
+          "coffee ice cream",
+          "a la mode",
+          "ice cream scoop",
+          "rainbow sherbet",
+          "sherbet",
+          "sherbert",
+          "rainbow sherbert",
+          "sorbet",
+          "rainbow sorbet",
+          "vanilla",
+          "chocolate",
+          "strawberry"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Rice Krispie Treat",
+        "tier": 60,
+        "aliases": [
+          "rice crispy treat",
+          "rice crispy treats",
+          "rice krispies treat",
+          "rice krispies",
+          "rice crispies",
+          "rice krispie treats",
+          "krispie treat",
+          "rice crispie treat",
+          "rice krispy",
+          "rice krispy treat",
+          "rice krispy treats"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Brownie",
+        "tier": 60,
+        "aliases": [
+          "brownies",
+          "walnut brownie",
+          "walnut brownies",
+          "chocolate brownie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Chocolate Chip Cookie",
+        "tier": 30,
+        "aliases": [
+          "cookies",
+          "chocolate chip cookies",
+          "choc chip cookie",
+          "cooky",
+          "chocolate cookie",
+          "cookie",
+          "chocolate chip"
+        ],
+        "src": [
+          1
+        ],
+        "note": "There is also a chocolate walnut one."
+      },
+      {
+        "a": "Chocolate Walnut Cookie",
+        "tier": 85,
+        "aliases": [
+          "chocolate walnut cookies",
+          "walnut cookie",
+          "walnut cookies"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Garbage Cookie",
+        "tier": 100,
+        "aliases": [
+          "garbage cookies",
+          "oatmeal cookie",
+          "oatmeal raisin cookie",
+          "kitchen sink cookie",
+          "oatmeal raisin",
+          "white chocolate cookie"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Two chocolates, oatmeal, raisins and craisins."
+      },
+      {
+        "a": "Jelly Shortbread",
+        "tier": 100,
+        "aliases": [
+          "shortbread",
+          "shortbread cookie",
+          "jelly cookie",
+          "jam cookie",
+          "shortbread cookies"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Almond Horn",
+        "tier": 100,
+        "aliases": [
+          "almond horns",
+          "almond cookie",
+          "almond cookies",
+          "almond crescent",
+          "horns",
+          "horn"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Grandma's Cake",
+        "tier": 100,
+        "aliases": [
+          "grandmas cake",
+          "grandma cake",
+          "pound cake",
+          "poundcake",
+          "grandmothers cake",
+          "grandmas pound cake"
+        ],
+        "src": [
+          1
+        ],
+        "note": "The bakery compares it to pound cake, with extras it does not name."
+      },
+      {
+        "a": "Banana Pudding",
+        "tier": 85,
+        "aliases": [
+          "pudding",
+          "banana pudding cup",
+          "bananna pudding",
+          "nana pudding"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Built on Nilla Wafers."
+      },
+      {
+        "a": "Coffee",
+        "tier": 30,
+        "aliases": [
+          "coffees",
+          "drip coffee",
+          "black coffee",
+          "medici blend coffee",
+          "medici blend",
+          "decaf",
+          "iced coffee",
+          "decaf coffee",
+          "cofee",
+          "hot coffee"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The cup is bottomless."
+      },
+      {
+        "a": "Latte",
+        "tier": 30,
+        "aliases": [
+          "cafe latte",
+          "lattes",
+          "iced latte",
+          "caffe latte",
+          "vanilla latte",
+          "caramel latte",
+          "hazelnut latte"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Cafe au Lait",
+        "tier": 85,
+        "aliases": [
+          "au lait",
+          "coffee au lait",
+          "cafe ole",
+          "coffee with milk",
+          "cafe o lait"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Cappuccino",
+        "tier": 60,
+        "aliases": [
+          "cappucino",
+          "capuccino",
+          "capucino",
+          "cappuccinos",
+          "cap"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Espresso",
+        "tier": 60,
+        "aliases": [
+          "expresso",
+          "espresso shot",
+          "double espresso",
+          "shot of espresso",
+          "espressos",
+          "decaf espresso"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Americano",
+        "tier": 60,
+        "aliases": [
+          "caffe americano",
+          "cafe americano",
+          "americanos"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Mocha",
+        "tier": 60,
+        "aliases": [
+          "medici mocha",
+          "cafe mocha",
+          "mochas",
+          "mocca",
+          "moca",
+          "iced mocha"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Topped with chocolate ice cream."
+      },
+      {
+        "a": "Chocolaccino",
+        "tier": 100,
+        "aliases": [
+          "chocolacino",
+          "chocolatino",
+          "chocolate cappuccino",
+          "choccolaccino",
+          "chocolachino"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "This one has espresso. The Chocafe uses coffee."
+      },
+      {
+        "a": "Chocafe",
+        "tier": 100,
+        "aliases": [
+          "choc cafe",
+          "chococafe",
+          "choco cafe",
+          "chocolate coffee",
+          "chocafes"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Hot Chocolate",
+        "tier": 30,
+        "aliases": [
+          "hot cocoa",
+          "cocoa",
+          "classic hot chocolate",
+          "hot choc",
+          "hotchocolate",
+          "mexicana hot chocolate",
+          "mexican hot chocolate",
+          "mexicana hot cocoa",
+          "mexican hot choc",
+          "mexican cocoa"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Tea",
+        "tier": 30,
+        "aliases": [
+          "hot tea",
+          "green tea",
+          "black tea",
+          "herbal tea",
+          "loose leaf tea",
+          "benjamin tea",
+          "benjamin teas",
+          "teas",
+          "peppermint tea",
+          "mint tea",
+          "chamomile tea",
+          "chamomile"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Chai Latte",
+        "tier": 60,
+        "aliases": [
+          "chai",
+          "chai tea",
+          "chai tea latte",
+          "masala chai",
+          "iced chai"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Hot Cider",
+        "tier": 85,
+        "aliases": [
+          "cider",
+          "apple cider",
+          "hot apple cider",
+          "spiced cider",
+          "warm cider"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Lemonade",
+        "tier": 30,
+        "aliases": [
+          "fresh lemonade",
+          "lemonades",
+          "limonade",
+          "fresh squeezed lemonade",
+          "strawberry lemonade",
+          "strawberry lemonades",
+          "strawberry lemon ade",
+          "blueberry lemonade",
+          "blueberry lemonades",
+          "blueberry lemon ade"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Himbeersaft Lemonade",
+        "tier": 85,
+        "aliases": [
+          "raspberry lemonade",
+          "himbersaft lemonade",
+          "bluehaven himbeersaft lemonade",
+          "rasberry lemonade",
+          "bluehaven himbeersaft",
+          "gin lemonade"
+        ],
+        "src": [
+          2
+        ],
+        "note": "The menu's name for lemonade with raspberry syrup."
+      },
+      {
+        "a": "Vodka Lemonade",
+        "tier": 85,
+        "aliases": [
+          "hard lemonade",
+          "spiked lemonade",
+          "boozy lemonade",
+          "boozie lemonade",
+          "vodka lemonades"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Arnold Palmer",
+        "tier": 60,
+        "aliases": [
+          "iced tea",
+          "ice tea",
+          "arnie palmer",
+          "arnold palmers",
+          "half and half",
+          "iced tea lemonade",
+          "lemonade iced tea"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Tipsy Palmer",
+        "tier": 100,
+        "aliases": [
+          "tipsy arnold palmer",
+          "spiked arnold palmer",
+          "vodka arnold palmer",
+          "tipsy palmers",
+          "hard arnold palmer"
+        ],
+        "src": [
+          2
+        ],
+        "note": "An Arnold Palmer with vodka in it."
+      },
+      {
+        "a": "Orange Juice",
+        "tier": 60,
+        "aliases": [
+          "oj",
+          "fresh squeezed orange juice",
+          "juice",
+          "o j",
+          "fresh orange juice",
+          "fresh squeezed oj",
+          "fresh oj",
+          "fresh squeezed juice"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Soda",
+        "tier": 30,
+        "aliases": [
+          "coke",
+          "coca cola",
+          "pop",
+          "diet coke",
+          "coke zero",
+          "sprite",
+          "sodas",
+          "soft drink",
+          "cola",
+          "coke cola",
+          "soda pop",
+          "root beer",
+          "rootbeer",
+          "mug root beer",
+          "mug",
+          "mug rootbeer"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "San Pellegrino",
+        "tier": 85,
+        "aliases": [
+          "pellegrino",
+          "san pelligrino",
+          "limonata",
+          "aranciata",
+          "pelligrino",
+          "orange soda",
+          "lemon soda",
+          "sparkling water",
+          "sparkling lemon",
+          "sparkling orange"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Root Beer Float",
+        "tier": 60,
+        "aliases": [
+          "float",
+          "rootbeer float",
+          "ice cream float",
+          "floats",
+          "coke float",
+          "ice cream soda",
+          "orange float",
+          "sprite float",
+          "strawberry float",
+          "chocolate float",
+          "vanilla float"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Grenadine Float",
+        "tier": 100,
+        "aliases": [
+          "grenadine",
+          "pomegranate float",
+          "grenadine soda",
+          "pomegranate soda"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Pomegranate soda, and the scoop is rainbow sherbet."
+      },
+      {
+        "a": "Himbeersaft",
+        "tier": 100,
+        "aliases": [
+          "himbeersaft float",
+          "himbersaft",
+          "raspberry float",
+          "raspberry soda",
+          "frozen yogurt",
+          "froyo",
+          "himbeersaft soda",
+          "raspberry frozen yogurt"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Raspberry twice: once as soda, once as frozen yogurt."
+      },
+      {
+        "a": "Orzata",
+        "tier": 100,
+        "aliases": [
+          "orzata float",
+          "orgeat",
+          "almond soda",
+          "orzatta",
+          "almond float"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The soda is almond. The scoop is chocolate."
+      },
+      {
+        "a": "Fudge Banana Nut Shake",
+        "tier": 100,
+        "aliases": [
+          "fudge banana nut",
+          "banana shake",
+          "banana nut shake",
+          "fudge banana shake",
+          "banana milkshake",
+          "banana fudge shake",
+          "fudge banana nut milkshake"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Mexicana Shake",
+        "tier": 60,
+        "aliases": [
+          "mexicana",
+          "mexican chocolate shake",
+          "mexicana milkshake",
+          "mexican shake",
+          "mexican milkshake",
+          "mexican chocolate milkshake",
+          "cinnamon shake"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Mexicana Veracruz",
+        "tier": 100,
+        "aliases": [
+          "veracruz",
+          "vera cruz",
+          "mexicana vera cruz",
+          "rum shake",
+          "rum milkshake",
+          "coffee rum shake"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Kentucky Snow Cone",
+        "tier": 100,
+        "aliases": [
+          "snow cone",
+          "snowcone",
+          "kentucky snowcone",
+          "bourbon shake",
+          "bourbon milkshake",
+          "kentucky sno cone"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Contains no snow cone. It is vanilla ice cream and bourbon."
+      },
+      {
+        "a": "Booze in Your Milkshake",
+        "tier": 85,
+        "aliases": [
+          "rum",
+          "white rum",
+          "coffee rum",
+          "coffee liqueur",
+          "bourbon",
+          "liquor",
+          "spiked shake",
+          "spiked milkshake",
+          "boozy shake",
+          "boozy milkshake",
+          "boozie shake",
+          "boozie milkshake",
+          "alcoholic milkshake"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Four of the regular shakes have a liquor add-on."
+      },
+      {
+        "a": "Southside Joe",
+        "tier": 100,
+        "aliases": [
+          "the southside joe",
+          "south side joe",
+          "irish coffee",
+          "bourbon coffee",
+          "spiked coffee"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Medici's coffee with bourbon and whipped cream."
+      },
+      {
+        "a": "Beer",
+        "tier": 60,
+        "aliases": [
+          "beers",
+          "draft beer",
+          "craft beer",
+          "ipa",
+          "lager",
+          "tap beer",
+          "allagash",
+          "allagash white",
+          "oberon",
+          "bells oberon",
+          "daisy cutter",
+          "half acre daisy cutter",
+          "half acre",
+          "zombie dust",
+          "3 floyds zombie dust",
+          "three floyds",
+          "guinness draught",
+          "revolution",
+          "cold time",
+          "revolution cold time",
+          "weihenstephaner",
+          "hefeweizen",
+          "hard cider",
+          "guava cider",
+          "ace guava cider",
+          "guinness",
+          "guiness",
+          "draught beer",
+          "wheat beer",
+          "pale ale",
+          "stout"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Wine",
+        "tier": 60,
+        "aliases": [
+          "red wine",
+          "white wine",
+          "rose",
+          "rose wine",
+          "pinot noir",
+          "pinot grigio",
+          "cabernet",
+          "cabernet sauvignon",
+          "sauvignon blanc",
+          "chardonnay",
+          "sangiovese",
+          "glass of wine",
+          "wines",
+          "red blend",
+          "prosecco",
+          "sparkling wine",
+          "prosseco",
+          "bubbly"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Bloody Mary",
+        "tier": 60,
+        "aliases": [
+          "medici bloody mary",
+          "bloody marys",
+          "bloody maries",
+          "bloody mary cocktail"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mimosa",
+        "tier": 60,
+        "aliases": [
+          "mimosas",
+          "mimossa",
+          "brunch mimosa"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "White Peach Breeze",
+        "tier": 100,
+        "aliases": [
+          "peach breeze",
+          "peach cocktail",
+          "peach breeze cocktail",
+          "vodka peach"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Blueberry Margarita",
+        "tier": 85,
+        "aliases": [
+          "blueberry marg",
+          "marg",
+          "margs",
+          "margaritas",
+          "margarita cocktail",
+          "margarita"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Paloma",
+        "tier": 85,
+        "aliases": [
+          "palomas",
+          "tequila paloma",
+          "grapefruit cocktail",
+          "tequila grapefruit"
+        ],
+        "src": [
+          2
+        ],
+        "note": "The menu lists summer vibes as an ingredient."
+      },
+      {
+        "a": "Flavored Syrup",
+        "tier": 85,
+        "aliases": [
+          "syrup",
+          "syrups",
+          "caramel syrup",
+          "hazelnut syrup",
+          "vanilla syrup",
+          "irish cream",
+          "cherry lime",
+          "blood orange",
+          "blood orange lemonade",
+          "cherry lime lemonade",
+          "peach lemonade",
+          "white peach lemonade",
+          "flavor shot",
+          "hazelnut",
+          "caramel",
+          "ruby red grapefruit",
+          "almond syrup",
+          "raspberry syrup",
+          "lime",
+          "lime syrup",
+          "almond",
+          "raspberry",
+          "vanilla bean syrup",
+          "ruby red",
+          "white peach",
+          "syrup flavors",
+          "grapefruit",
+          "grapefruit syrup"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Flavors run from Irish Cream to Ruby Red Grapefruit."
+      },
+      {
+        "a": "Avocado or Cream on Top",
+        "tier": 85,
+        "aliases": [
+          "avo",
+          "side of avocado",
+          "avacado",
+          "sliced avocado",
+          "sour cream",
+          "side of sour cream",
+          "sour creme",
+          "sourcream",
+          "whipped cream",
+          "whip cream",
+          "whip",
+          "whipped creme",
+          "rum whipped cream",
+          "avocado"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Skewers",
+        "tier": 100,
+        "aliases": [
+          "skewer",
+          "side of skewers",
+          "grilled skewers",
+          "kebab",
+          "skewer side"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Oatmeal Topping",
+        "tier": 100,
+        "aliases": [
+          "brown sugar",
+          "raisins",
+          "pecans",
+          "bananas",
+          "banana",
+          "mixed raisins",
+          "oatmeal toppings",
+          "sliced banana"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cocktail",
+        "tier": 60,
+        "aliases": [
+          "cocktails",
+          "mixed drink",
+          "boozy drink",
+          "mixed drinks",
+          "alcohol",
+          "vodka",
+          "gin",
+          "tequila"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hydepark-park-monuments",
+    "category": "hydepark",
+    "prompt": "Name a statue, mural or fountain in a park near campus.",
+    "hint": "Any park around Hyde Park. Obama Center art counts.",
+    "rule": "Accept any named statue, sculpture, monument, mural, mosaic, art installation or fountain now in a public park in or next to Hyde Park: Jackson Park (with all art at the Obama Presidential Center), Washington Park (with outdoor art on the DuSable museum grounds), the Midway, Promontory Point, Nichols, Bixler, Harold Washington, Drexel Square and the small parks and public gardens of Kenwood, Woodlawn and Oakland, plus the lakefront in Burnham Park from the Burnham Wildlife Corridor south. Title, subject, nickname or an artist who fits one answer. Reject works that are gone, plaques, drinking fountains, splash pads, building ornament, viaduct murals and campus art outside a park.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/",
+        "title": "Art at the Center (Obama Foundation)"
+      },
+      {
+        "url": "https://www.fieldmuseum.org/blog/cultural-trail-chicagos-south-lakefront",
+        "title": "A Cultural Trail on Chicago's South Lakefront (Field Museum)"
+      },
+      {
+        "url": "https://chicago.suntimes.com/art/2026/07/09/art-is-all-around-you-at-the-obama-presidential-center",
+        "title": "Art is all around you at the Obama Presidential Center (Chicago Sun-Times)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/statue-republic",
+        "title": "Statue of the Republic (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-fountain-time",
+        "title": "Fountain of Time (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-george-park",
+        "title": "Washington Park (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/carl-von-linne-monument",
+        "title": "Carl von Linne Monument (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/sky-landing-artwork",
+        "title": "Sky Landing (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/57th-street-underpass-mural-artwork",
+        "title": "57th Street Underpass Mural (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/thomas-garrigue-masaryk-monument",
+        "title": "Thomas Garrigue Masaryk Monument (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-drexel-fountain",
+        "title": "Drexel Fountain (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-george-washington-monument",
+        "title": "George Washington Monument (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/david-wallach-memorial-fountain",
+        "title": "David Wallach Memorial Fountain (Chicago Park District)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/bending-the-arc/",
+        "title": "Bending the Arc (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/torch-song/",
+        "title": "Torch Song (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/uprising-of-the-sun/",
+        "title": "Uprising of the Sun (Obama Foundation)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/nichols-bird-peace-artwork",
+        "title": "Nichols Bird of Peace (Chicago Park District)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/seeing-through-the-universe/",
+        "title": "Seeing Through the Universe (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/book-bird/",
+        "title": "Book Bird (Obama Foundation)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-gotthold-ephraim-lessing-monument",
+        "title": "Gotthold Ephraim Lessing Monument (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-harold-ecstasy-artwork",
+        "title": "Ecstasy (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/mermaid-artwork",
+        "title": "Mermaid (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/cheney-goode-memorial",
+        "title": "Cheney-Goode Memorial (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/fishing-eagle-artwork",
+        "title": "Fishing Eagle (Chicago Park District)"
+      },
+      {
+        "url": "https://secretchicago.com/tree-sculpture-jackson-park/",
+        "title": "New tree sculpture in Jackson Park (Secret Chicago)"
+      },
+      {
+        "url": "https://www.openstreetmap.org/node/7855493481",
+        "title": "Mother Peace (OpenStreetMap)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-spirit-dusable-series-artwork",
+        "title": "Spirit of DuSable Series (Chicago Park District)"
+      },
+      {
+        "url": "https://chicago.suntimes.com/art/2026/08/07/other-washingtons-amanda-williams-public-art-project-monument-george",
+        "title": "Other Washingtons (Chicago Sun-Times)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/nichols-south-fountain",
+        "title": "Nichols South Fountain (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/nichols-north-fountain",
+        "title": "Nichols North Fountain (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/phil-richman-memorial-fountain",
+        "title": "Phil Richman Memorial Fountain (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/heron-artwork",
+        "title": "Heron (Chicago Park District)"
+      },
+      {
+        "url": "https://www.openstreetmap.org/node/4345327378",
+        "title": "Flock (OpenStreetMap)"
+      },
+      {
+        "url": "https://www.openstreetmap.org/node/4345333488",
+        "title": "Leap (OpenStreetMap)"
+      },
+      {
+        "url": "https://www.chicagosculpture.org/sculpture-in-the-parks-galleries/chicago-park-district-2026",
+        "title": "2026 Sculpture in the Parks (Chicago Sculpture International)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/ghost-tree-artwork",
+        "title": "Ghost Tree (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/emergence-11-artwork",
+        "title": "Emergence #11 (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-elegant-beauty-artwork",
+        "title": "Elegant Beauty (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-unconditional-love-artwork",
+        "title": "Unconditional Love (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-peculiar-people-artwork",
+        "title": "Peculiar People (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-mosaic-artwork",
+        "title": "Washington Mosaic (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-playground-art",
+        "title": "Washington Playground Art (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/woodlawn-heroes-artwork",
+        "title": "Woodlawn Heroes (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/feed-your-child-truth-artwork",
+        "title": "Feed Your Child the Truth (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/restoration-artwork",
+        "title": "Restoration (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/sankofa-earth-artwork",
+        "title": "Sankofa for the Earth (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/set-stone-artwork",
+        "title": "Set in Stone (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/la-ronda-parakata-artwork",
+        "title": "La Ronda Parakata (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/caracol-artwork",
+        "title": "Caracol (Chicago Park District)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/you-are-beautiful-artwork",
+        "title": "You Are Beautiful (Chicago Park District)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/quintessence/",
+        "title": "Quintessence (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/the-hem-of-heaven/",
+        "title": "The Hem of Heaven (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/broken-crowd-the-presidents-audience/",
+        "title": "Broken Crowd (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/pass-it-forward/",
+        "title": "Pass It Forward (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/city-of-the-big-shoulders/",
+        "title": "City of the Big Shoulders (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/hope/",
+        "title": "HOPE (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/receive/",
+        "title": "Receive (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/this-land-shared-sky/",
+        "title": "This Land, Shared Sky (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/sky-of-hope/",
+        "title": "Sky of Hope (Obama Foundation)"
+      },
+      {
+        "url": "https://www.obama.org/visit/campus/art-collection/durative/",
+        "title": "Durative (Obama Foundation)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/burnham-wildlife-corridor",
+        "title": "Burnham Wildlife Corridor (Chicago Park District)"
+      },
+      {
+        "url": "https://www.wbez.org/arts/2026/07/02/milton-mizenburg-artist-pocket-garden-oakland-southeast-side",
+        "title": "Pocket garden is testament to Milton Mizenburg Jr. (WBEZ)"
+      },
+      {
+        "url": "https://southsideweekly.com/best-jolly-green-giant-green-lady-sculpture/",
+        "title": "Green Lady Sculpture (South Side Weekly)"
+      },
+      {
+        "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2014/may/mayor-emanuel--park-district-and-chicago-sculpture-international0.html",
+        "title": "Chicago Tree Project announcement (City of Chicago)"
+      },
+      {
+        "url": "https://www.chicagoparkdistrict.com/parks-facilities/brooks-gwendolyn-park",
+        "title": "Brooks (Gwendolyn) Park (Chicago Park District)"
+      },
+      {
+        "url": "https://chicagostudies.uchicago.edu/bronzeville/bronzeville-gwendolyn-brooks-memorial",
+        "title": "Gwendolyn Brooks Memorial (UChicago Chicago Studies)"
+      },
+      {
+        "url": "https://chicagoliteraryhof.org/literary_chicago_map/landmark/gwendolyn-brooks-the-oracle-of-bronzeville",
+        "title": "Gwendolyn Brooks: The Oracle of Bronzeville (Chicago Literary Hall of Fame)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Statue of the Republic",
+        "tier": 10,
+        "aliases": [
+          "golden lady",
+          "the golden lady",
+          "gold lady",
+          "golden statue",
+          "gold statue",
+          "statue of republic",
+          "the republic",
+          "republic statue",
+          "world's fair statue",
+          "golden woman",
+          "golden girl",
+          "big gold lady",
+          "big mary",
+          "jackson park statue",
+          "gold lady statue",
+          "golden lady statue",
+          "big gold statue",
+          "gold woman",
+          "daniel chester french republic",
+          "gold statue jackson park",
+          "jackson park gold statue",
+          "gold lady jackson park"
+        ],
+        "src": [
+          3
+        ],
+        "note": "The 1893 original was 65 feet tall and gilded plaster. This one is 24 feet and bronze."
+      },
+      {
+        "a": "Fountain of Time",
+        "tier": 10,
+        "aliases": [
+          "time",
+          "time fountain",
+          "father time",
+          "taft fountain",
+          "lorado taft",
+          "lorado taft fountain",
+          "fountain of time statue",
+          "taft",
+          "the time fountain"
+        ],
+        "src": [
+          4,
+          5
+        ],
+        "note": "Father Time watches one hundred people go by."
+      },
+      {
+        "a": "Carl von Linne Monument",
+        "tier": 30,
+        "aliases": [
+          "linnaeus",
+          "linnaeus statue",
+          "carl linnaeus",
+          "linneaus",
+          "linne",
+          "carl von linne",
+          "von linne",
+          "linne statue",
+          "carl linnaeus statue",
+          "linnaeus monument",
+          "linneus",
+          "linnaeus midway statue",
+          "linnaeus midway monument",
+          "botanist",
+          "swedish botanist",
+          "botanist statue"
+        ],
+        "src": [
+          6
+        ],
+        "note": "It stood in Lincoln Park until 1976, then moved in time for a visit by the King of Sweden."
+      },
+      {
+        "a": "Sky Landing",
+        "tier": 30,
+        "aliases": [
+          "yoko ono",
+          "yoko ono sculpture",
+          "skylanding",
+          "lotus",
+          "lotus petals",
+          "lotus sculpture",
+          "yoko ono statue",
+          "yoko ono petals",
+          "steel petals",
+          "yoko ono lotus",
+          "yoko ono lotus petals",
+          "yoko ono lotus sculpture",
+          "lotus flower",
+          "petals",
+          "wooded island sculpture",
+          "japanese garden sculpture",
+          "yoko ono thing",
+          "yoko ono flowers"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Yoko Ono's twelve lotus petals, each 12 feet tall."
+      },
+      {
+        "a": "Obama statue",
+        "tier": 30,
+        "aliases": [
+          "obamas",
+          "the obamas",
+          "obama sculpture",
+          "barack and michelle",
+          "barack and michelle statue",
+          "michelle obama statue",
+          "barack obama statue",
+          "statue of the obamas",
+          "obamas statue",
+          "barack obama",
+          "michelle obama",
+          "studioeis"
+        ],
+        "src": [
+          2
+        ],
+        "note": "It weighs 1,200 pounds and waves, based on photos from Inauguration Day 2009."
+      },
+      {
+        "a": "57th Street underpass murals",
+        "tier": 30,
+        "aliases": [
+          "57th street underpass mural",
+          "57th street underpass",
+          "underpass mural",
+          "underpass murals",
+          "underpass mosaic",
+          "underpass mosaics",
+          "57th street mural",
+          "57th street mosaic",
+          "57th street tunnel",
+          "57th street beach mural",
+          "57th street beach tunnel",
+          "beach tunnel mural",
+          "tunnel mural",
+          "57th street tunnel mural",
+          "57th st tunnel mural",
+          "57th st underpass"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Masaryk Monument",
+        "tier": 60,
+        "aliases": [
+          "masaryk",
+          "masaryk memorial",
+          "masaryk statue",
+          "knight statue",
+          "knight",
+          "knight on a horse",
+          "midway knight",
+          "thomas masaryk",
+          "tomas masaryk",
+          "thomas garrigue masaryk monument",
+          "masarik",
+          "blanik knight",
+          "knight on horseback",
+          "knight horse statue",
+          "knight midway statue",
+          "midway monument knight",
+          "polasek masaryk",
+          "albin polasek masaryk",
+          "knight statue midway"
+        ],
+        "src": [
+          9
+        ],
+        "note": "Not a portrait of Masaryk. It is a knight said to sleep inside a Bohemian mountain."
+      },
+      {
+        "a": "Drexel Fountain",
+        "tier": 60,
+        "aliases": [
+          "drexel",
+          "drexel square fountain",
+          "drexel boulevard fountain",
+          "drexel square",
+          "francis drexel statue",
+          "francis drexel",
+          "drexel statue",
+          "drexel memorial fountain",
+          "fountain on drexel"
+        ],
+        "src": [
+          10
+        ],
+        "note": "The oldest existing public sculpture in any of Chicago's parks."
+      },
+      {
+        "a": "George Washington Monument",
+        "tier": 60,
+        "aliases": [
+          "george washington",
+          "george washington statue",
+          "washington statue",
+          "washington monument",
+          "washington on a horse",
+          "washington park statue",
+          "washington",
+          "george washington on a horse",
+          "general washington",
+          "washington horse statue",
+          "man on a horse washington",
+          "washington on horse",
+          "george washington on horse",
+          "daniel chester french washington"
+        ],
+        "src": [
+          11
+        ],
+        "note": "A replica. The first one was unveiled in Paris in 1900."
+      },
+      {
+        "a": "David Wallach Memorial Fountain",
+        "tier": 60,
+        "aliases": [
+          "wallach fountain",
+          "david wallach fountain",
+          "promontory point fountain",
+          "the point fountain",
+          "point fountain",
+          "deer fountain",
+          "fawn fountain",
+          "deer statue",
+          "fawn",
+          "wallach",
+          "fountain at the point",
+          "fawn statue",
+          "fountain for man and beast",
+          "david wallach",
+          "deer",
+          "bambi",
+          "deer at the point",
+          "point deer",
+          "deer at promontory point"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Paid for by the will of a man who died in 1894. Sculptors were hired in the 1930s."
+      },
+      {
+        "a": "Bending the Arc",
+        "tier": 60,
+        "aliases": [
+          "martin puryear",
+          "puryear",
+          "the arc",
+          "arc",
+          "obama center arc",
+          "arch",
+          "the arch",
+          "obama arch",
+          "john lewis sculpture",
+          "arc sculpture",
+          "arc of justice",
+          "john lewis plaza",
+          "john lewis",
+          "bending arc"
+        ],
+        "src": [
+          13,
+          2
+        ],
+        "note": "It began as a 34 foot wooden beam that Martin Puryear carved by hand."
+      },
+      {
+        "a": "Torch Song",
+        "tier": 60,
+        "aliases": [
+          "alison saar",
+          "saar",
+          "torch lady",
+          "women's garden statue",
+          "womens garden sculpture",
+          "torch",
+          "lady with torch",
+          "women's garden sculpture",
+          "torch statue"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Uprising of the Sun",
+        "tier": 60,
+        "aliases": [
+          "julie mehretu",
+          "mehretu",
+          "obama stained glass",
+          "stained glass",
+          "obama center window",
+          "stained glass window",
+          "obama window"
+        ],
+        "src": [
+          15
+        ],
+        "note": "35 glass panels stretching more than eight stories."
+      },
+      {
+        "a": "Bird of Peace",
+        "tier": 60,
+        "aliases": [
+          "nichols park bird",
+          "the egg",
+          "egg",
+          "egg sculpture",
+          "egg statue",
+          "bird statue nichols park",
+          "cosmo campoli",
+          "campoli",
+          "birds of peace",
+          "guarding the nest",
+          "nichols bird of peace",
+          "peace bird",
+          "nichols park sculpture",
+          "nichols park statue",
+          "egg in nichols park",
+          "nichols park egg",
+          "nichols egg",
+          "big egg",
+          "big egg statue"
+        ],
+        "src": [
+          16
+        ],
+        "note": "Sculptor Cosmo Campoli kept it at home in Hyde Park for years first."
+      },
+      {
+        "a": "Seeing Through the Universe",
+        "tier": 85,
+        "aliases": [
+          "maya lin",
+          "water terrace fountain",
+          "obama fountain",
+          "obama center fountain",
+          "maya lin fountain",
+          "maya lin sculpture",
+          "ann dunham fountain",
+          "ann dunham water terrace",
+          "water terrace",
+          "ann dunham",
+          "ann dunham water garden",
+          "water garden"
+        ],
+        "src": [
+          17
+        ],
+        "note": "Two granite forms by Maya Lin that stand for the Obamas."
+      },
+      {
+        "a": "Book Bird",
+        "tier": 85,
+        "aliases": [
+          "richard hunt",
+          "hunt",
+          "richard hunt sculpture",
+          "library bird",
+          "obama library sculpture",
+          "bookbird",
+          "bird and book"
+        ],
+        "src": [
+          18
+        ],
+        "note": "One of the final works of Richard Hunt, based on a design from 1985."
+      },
+      {
+        "a": "Lessing Monument",
+        "tier": 85,
+        "aliases": [
+          "lessing",
+          "gotthold ephraim lessing",
+          "gotthold lessing",
+          "lessing statue",
+          "gotthold ephraim lessing monument",
+          "ephraim lessing",
+          "polasek lessing",
+          "albin polasek lessing"
+        ],
+        "src": [
+          19
+        ],
+        "note": "First proposed for the Wooded Island, which the Park District wanted to keep natural."
+      },
+      {
+        "a": "Ecstasy",
+        "tier": 85,
+        "aliases": [
+          "harold washington park sculpture",
+          "harold washington park fountain",
+          "ferrari",
+          "virginio ferrari",
+          "model yacht basin",
+          "ecstacy",
+          "extasy",
+          "harold washington park statue",
+          "yacht basin sculpture"
+        ],
+        "src": [
+          20
+        ],
+        "note": "By Virginio Ferrari, who made it at UChicago's Midway Studios in 1974."
+      },
+      {
+        "a": "Mermaid",
+        "tier": 85,
+        "aliases": [
+          "the mermaid",
+          "mermaid statue",
+          "mermaid sculpture",
+          "oakwood beach mermaid",
+          "limestone mermaid",
+          "mermaid rock",
+          "stone mermaid",
+          "lake mermaid"
+        ],
+        "src": [
+          21
+        ],
+        "note": "Carved in secret over two weeks in 1986. The artists were named in 2000."
+      },
+      {
+        "a": "Cheney-Goode Memorial",
+        "tier": 85,
+        "aliases": [
+          "cheney goode",
+          "midway sundial",
+          "sundial",
+          "cheney",
+          "goode memorial",
+          "midway bench",
+          "cheney good memorial",
+          "sun dial",
+          "big sundial",
+          "the big sundial"
+        ],
+        "src": [
+          22
+        ],
+        "note": "A limestone bench and sundial for two women who served in the state legislature."
+      },
+      {
+        "a": "Fishing Eagle",
+        "tier": 85,
+        "aliases": [
+          "eagle",
+          "eagle statue",
+          "eagle sculpture",
+          "wooden eagle",
+          "eagle carving",
+          "eagle tree",
+          "jim long eagle",
+          "eagle in jackson park",
+          "jackson park eagle"
+        ],
+        "src": [
+          23
+        ],
+        "note": "Carved with a chainsaw in two weeks."
+      },
+      {
+        "a": "Mother Peace",
+        "tier": 85,
+        "aliases": [
+          "green lady",
+          "the green lady",
+          "transformation",
+          "gary keenan",
+          "mother peace statue",
+          "tree lady",
+          "tree woman",
+          "mother peace tree",
+          "green lady statue"
+        ],
+        "src": [
+          24,
+          25,
+          62
+        ],
+        "note": "Also called the Green Lady. The artist had not settled on a name when it went up."
+      },
+      {
+        "a": "Spirit of DuSable sculptures",
+        "tier": 85,
+        "aliases": [
+          "spirit of dusable",
+          "the spirit of dusable",
+          "dusable statue",
+          "dusable sculpture",
+          "dusable museum sculpture",
+          "dusable",
+          "dusable garden",
+          "dusable sculpture garden",
+          "jean baptiste pointe dusable",
+          "dusable museum statue"
+        ],
+        "src": [
+          26
+        ]
+      },
+      {
+        "a": "Gwendolyn Brooks: The Oracle of Bronzeville",
+        "tier": 85,
+        "aliases": [
+          "gwendolyn brooks",
+          "gwendolyn brooks statue",
+          "gwendolyn brooks bust",
+          "gwendolyn brooks memorial",
+          "gwendolyn brooks sculpture",
+          "gwendolyn brooks monument",
+          "brooks",
+          "brooks statue",
+          "brooks bust",
+          "brooks park statue",
+          "oracle of bronzeville",
+          "the oracle of bronzeville",
+          "gwendolyn brooks park",
+          "margot mcmahon brooks"
+        ],
+        "src": [
+          64,
+          65,
+          66
+        ],
+        "note": "She sits near a small porch like the one where she wrote as a child."
+      },
+      {
+        "a": "Other Washingtons",
+        "tier": 85,
+        "aliases": [
+          "amanda williams",
+          "washington flags",
+          "other washington",
+          "washington banners",
+          "the other washingtons"
+        ],
+        "src": [
+          27
+        ],
+        "note": "40 flags and banners around George, for Harold, Denzel, Kerry, Dinah and others."
+      },
+      {
+        "a": "Spinning Water Fountain",
+        "tier": 85,
+        "aliases": [
+          "nichols park fountain",
+          "nichols south fountain",
+          "nichols fountain",
+          "nichols park south fountain",
+          "gary wojcik",
+          "spinning fountain"
+        ],
+        "src": [
+          28
+        ],
+        "note": "It does not spin."
+      },
+      {
+        "a": "Nichols North Fountain",
+        "tier": 100,
+        "aliases": [
+          "nichols park north fountain",
+          "nichols garden fountain",
+          "formal garden fountain",
+          "nichols park garden fountain"
+        ],
+        "src": [
+          29
+        ]
+      },
+      {
+        "a": "Phil Richman Memorial Fountain",
+        "tier": 100,
+        "aliases": [
+          "bixler park fountain",
+          "bixler fountain",
+          "phil richman",
+          "richman fountain",
+          "bixler",
+          "bixler playlot fountain",
+          "phil richman fountain"
+        ],
+        "src": [
+          30
+        ],
+        "note": "Named for the publicist of the 57th Street Art Fair, whose idea it was."
+      },
+      {
+        "a": "Heron",
+        "tier": 100,
+        "aliases": [
+          "ol blue",
+          "blue heron",
+          "heron statue",
+          "heron sculpture",
+          "heron carving",
+          "old blue",
+          "jim long heron"
+        ],
+        "src": [
+          31
+        ],
+        "note": "The artist calls it Ol' Blue. It has a fish in its beak."
+      },
+      {
+        "a": "Nichols Park wolf",
+        "tier": 100,
+        "aliases": [
+          "wolf",
+          "the wolf",
+          "wolf statue",
+          "wolf sculpture",
+          "wolf carving",
+          "wooden wolf",
+          "jim long wolf"
+        ],
+        "src": [
+          31
+        ],
+        "note": "Picked over a heron because Nichols is a dog friendly park."
+      },
+      {
+        "a": "Flock",
+        "tier": 100,
+        "aliases": [
+          "margot mcmahon flock",
+          "flock sculpture",
+          "owls and songbirds",
+          "owl tree"
+        ],
+        "src": [
+          32,
+          63
+        ]
+      },
+      {
+        "a": "Leap",
+        "tier": 100,
+        "aliases": [
+          "leap sculpture",
+          "leap statue"
+        ],
+        "src": [
+          33
+        ]
+      },
+      {
+        "a": "Standing Together",
+        "tier": 100,
+        "aliases": [
+          "brian monaghan",
+          "monaghan",
+          "fieldhouse sculpture",
+          "jackson park fieldhouse sculpture"
+        ],
+        "src": [
+          34
+        ]
+      },
+      {
+        "a": "Ghost Tree",
+        "tier": 100,
+        "aliases": [
+          "allison svoboda",
+          "svoboda",
+          "ghost tree sculpture",
+          "the ghost tree"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Emergence #11",
+        "tier": 100,
+        "aliases": [
+          "emergence",
+          "emergence 11",
+          "eric stephenson",
+          "emergence number 11"
+        ],
+        "src": [
+          36
+        ]
+      },
+      {
+        "a": "Elegant Beauty",
+        "tier": 100,
+        "aliases": [
+          "luxon karise",
+          "karise",
+          "elegant beauty sculpture"
+        ],
+        "src": [
+          37
+        ]
+      },
+      {
+        "a": "Unconditional Love",
+        "tier": 100,
+        "aliases": [
+          "lameck bonjisi",
+          "bonjisi",
+          "unconditional love sculpture"
+        ],
+        "src": [
+          38
+        ]
+      },
+      {
+        "a": "Peculiar People",
+        "tier": 100,
+        "aliases": [
+          "washington park gym mural",
+          "washington park mural",
+          "washington park fieldhouse mural",
+          "peculiar people mural"
+        ],
+        "src": [
+          39
+        ],
+        "note": "At its center, a toddler in a diaper plays a giant tuba."
+      },
+      {
+        "a": "Washington Park fieldhouse mosaic",
+        "tier": 100,
+        "aliases": [
+          "washington mosaic",
+          "washington park mosaic",
+          "fieldhouse mosaic",
+          "stairwell mosaic",
+          "evelyn henton"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Washington Park playground art",
+        "tier": 100,
+        "aliases": [
+          "washington playground art",
+          "playground mosaic",
+          "playground art",
+          "playground mosaics",
+          "washington park playground"
+        ],
+        "src": [
+          41
+        ]
+      },
+      {
+        "a": "Woodlawn Heroes",
+        "tier": 100,
+        "aliases": [
+          "harris park mural",
+          "woodlawn heroes mural",
+          "woodlawn mural",
+          "harriet harris park mural"
+        ],
+        "src": [
+          42
+        ]
+      },
+      {
+        "a": "Feed Your Child the Truth",
+        "tier": 100,
+        "aliases": [
+          "ma houston mural",
+          "jessie ma houston",
+          "houston park mural",
+          "ma houston",
+          "bernard williams",
+          "feed your child the truth mural"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "Restoration",
+        "tier": 100,
+        "aliases": [
+          "restoration sculpture",
+          "mizenburg restoration",
+          "milton mizenburg restoration",
+          "mizenburg bronze"
+        ],
+        "src": [
+          44
+        ]
+      },
+      {
+        "a": "Mizenburg wood sculptures",
+        "tier": 100,
+        "aliases": [
+          "oakland museum",
+          "oakland museum and garden",
+          "oakland sculpture garden",
+          "totem",
+          "totems",
+          "totem pole",
+          "totem poles",
+          "mizenburg totems",
+          "mizenburg sculptures",
+          "milton mizenburg sculptures"
+        ],
+        "src": [
+          61
+        ],
+        "note": "Four painted wood pieces stand in a line in a pocket garden at 41st Place and Lake Park."
+      },
+      {
+        "a": "Sankofa for the Earth",
+        "tier": 100,
+        "aliases": [
+          "sankofa",
+          "sankofa bird",
+          "sankofa sculpture",
+          "sankofa earth",
+          "dorian sylvain sankofa"
+        ],
+        "src": [
+          45,
+          1
+        ]
+      },
+      {
+        "a": "Bronzewood",
+        "tier": 100,
+        "aliases": [
+          "bronze wood",
+          "bronzewood gathering space"
+        ],
+        "src": [
+          60
+        ]
+      },
+      {
+        "a": "Set in Stone",
+        "tier": 100,
+        "aliases": [
+          "scholar's rock",
+          "scholars rock",
+          "chinese rock",
+          "scholar rock"
+        ],
+        "src": [
+          46,
+          1
+        ]
+      },
+      {
+        "a": "La Ronda Parakata",
+        "tier": 100,
+        "aliases": [
+          "la ronda",
+          "parakata",
+          "butterfly sculpture",
+          "monarch sculpture",
+          "butterfly ring",
+          "ronda parakata",
+          "butterfly",
+          "butterflies"
+        ],
+        "src": [
+          47,
+          1
+        ]
+      },
+      {
+        "a": "Caracol",
+        "tier": 100,
+        "aliases": [
+          "snail",
+          "shell",
+          "conch",
+          "spiral",
+          "caracol sculpture",
+          "the snail"
+        ],
+        "src": [
+          48,
+          1
+        ]
+      },
+      {
+        "a": "You Are Beautiful",
+        "tier": 100,
+        "aliases": [
+          "you are beautiful sign",
+          "youarebeautiful",
+          "matthew hoffman",
+          "you're beautiful"
+        ],
+        "src": [
+          49
+        ]
+      },
+      {
+        "a": "Quintessence",
+        "tier": 100,
+        "aliases": [
+          "jay heikes",
+          "heikes",
+          "obama stars",
+          "quintessence stars"
+        ],
+        "src": [
+          50
+        ]
+      },
+      {
+        "a": "The Hem of Heaven",
+        "tier": 100,
+        "aliases": [
+          "hem of heaven",
+          "nekisha durrett",
+          "durrett",
+          "harriet tubman shawl",
+          "tubman shawl",
+          "harriet tubman sculpture"
+        ],
+        "src": [
+          51
+        ],
+        "note": "Thousands of handmade tiles, after a shawl worn by Harriet Tubman."
+      },
+      {
+        "a": "Broken Crowd",
+        "tier": 100,
+        "aliases": [
+          "rashid johnson",
+          "broken men",
+          "the presidents audience",
+          "broken crowd the presidents audience",
+          "rashid johnson mosaic"
+        ],
+        "src": [
+          52,
+          2
+        ]
+      },
+      {
+        "a": "Pass It Forward",
+        "tier": 100,
+        "aliases": [
+          "home court mural",
+          "sam kirk",
+          "basketball court mural",
+          "obama gym mural",
+          "pass it foward",
+          "dorian sylvain mural",
+          "basketball mural"
+        ],
+        "src": [
+          53
+        ]
+      },
+      {
+        "a": "City of the Big Shoulders",
+        "tier": 100,
+        "aliases": [
+          "city of big shoulders",
+          "mark bradford",
+          "bradford",
+          "big shoulders"
+        ],
+        "src": [
+          54
+        ]
+      },
+      {
+        "a": "HOPE",
+        "tier": 100,
+        "aliases": [
+          "jack pierson",
+          "hope sign",
+          "hope sculpture",
+          "pierson",
+          "hope letters"
+        ],
+        "src": [
+          55
+        ]
+      },
+      {
+        "a": "Receive",
+        "tier": 100,
+        "aliases": [
+          "kiki smith",
+          "moon and stars",
+          "moon sculpture",
+          "recieve"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "This Land, Shared Sky",
+        "tier": 100,
+        "aliases": [
+          "nick cave",
+          "marie watt",
+          "this land",
+          "shared sky",
+          "nick cave sculpture"
+        ],
+        "src": [
+          57
+        ]
+      },
+      {
+        "a": "Sky of Hope",
+        "tier": 100,
+        "aliases": [
+          "idris khan",
+          "sky room ceiling",
+          "skyroom ceiling"
+        ],
+        "src": [
+          58
+        ]
+      },
+      {
+        "a": "Durative",
+        "tier": 100,
+        "aliases": [
+          "lorna simpson"
+        ],
+        "src": [
+          59
+        ]
+      },
+      {
+        "a": "Reading Circles/Weaving Dreams/Seeding Futures",
+        "tier": 100,
+        "aliases": [
+          "reading circles",
+          "weaving dreams",
+          "seeding futures",
+          "aliza nisenbaum",
+          "nisenbaum",
+          "obama library mural",
+          "library mural"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Obamas: Springing Forth",
+        "tier": 100,
+        "aliases": [
+          "springing forth",
+          "njideka akunyili crosby",
+          "akunyili crosby",
+          "obama portrait"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Resistance Reverb: Movements 1",
+        "tier": 100,
+        "aliases": [
+          "resistance reverb",
+          "lava thomas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Weary Blues",
+        "tier": 100,
+        "aliases": [
+          "lindsay adams",
+          "the weary blues"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "In Seven Days",
+        "tier": 100,
+        "aliases": [
+          "in seven days...",
+          "nicola green",
+          "in 7 days"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "All Together",
+        "tier": 100,
+        "aliases": [
+          "all together jules julien"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Balance of Power",
+        "tier": 100,
+        "aliases": [
+          "balance of power",
+          "the balance of power jules julien"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "OPC Benches",
+        "tier": 100,
+        "aliases": [
+          "norman teague",
+          "obama benches",
+          "obama center benches"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Still Holding the Scent of Flowers",
+        "tier": 100,
+        "aliases": [
+          "scent of flowers",
+          "maria magdalena campos pons",
+          "campos pons"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Yet With a Steady Beat",
+        "tier": 100,
+        "aliases": [
+          "steady beat",
+          "jeffrey gibson"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Freedom Riders",
+        "tier": 100,
+        "aliases": [
+          "jenny holzer",
+          "holzer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "The Cool Blue Wind",
+        "tier": 100,
+        "aliases": [
+          "cool blue wind",
+          "carrie mae weems",
+          "weems"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "To See What They Could See",
+        "tier": 100,
+        "aliases": [
+          "theaster gates",
+          "american vista",
+          "to see what they could see and american vista",
+          "gates"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hidden Reflection",
+        "tier": 100,
+        "aliases": [
+          "hugo mccloud"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tafari",
+        "tier": 100,
+        "aliases": [
+          "kate capshaw",
+          "tafari portrait",
+          "tafari painting"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Memory Landscape",
+        "tier": 100,
+        "aliases": [
+          "spencer finch",
+          "memory landscape nairobi chicago honolulu jakarta",
+          "obama tile wall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Be the Change!",
+        "tier": 100,
+        "aliases": [
+          "be the change",
+          "tyanna buie",
+          "tyanna j buie"
+        ],
+        "src": [
+          0
+        ]
+      }
+    ]
   }
 ]

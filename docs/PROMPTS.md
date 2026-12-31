@@ -3,7 +3,7 @@
 The seven prompts for each day, without the answers. Day 0 is the set for testers; day 1 is Tuesday, January 5, 2027.
 The order inside a day is by category here. From day 2 on, the game shuffles it.
 
-The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 24 they start to repeat.
+The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 27 they start to repeat.
 
 ## Day 0: for testers, before launch
 
@@ -254,3 +254,33 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 - **Hyde Park:** Name a place, sport or sight in Jackson Park.
 - **Chicago:** Name a Lolla headliner since it moved to Chicago.
 - **Wild card:** Name a Mortal Kombat fighter.
+
+## Day 25: Friday, January 29, 2027
+
+- **Campus:** Name a quad, courtyard, garden or field on campus.
+- **Academics:** Name a Department of Energy national lab.
+- **Lore:** Name a character from an Indiana Jones movie.
+- **People:** Name someone Obama gave the Medal of Freedom.
+- **Hyde Park:** Name a U.S. city that has hosted a World's Fair.
+- **Chicago:** Name a Chicago-area expressway or tollway.
+- **Wild card:** Name a country with a consulate in Chicago.
+
+## Day 26: Saturday, January 30, 2027
+
+- **Campus:** Name something that lives at Botany Pond.
+- **Academics:** Name a music class or ensemble you can take at UChicago.
+- **Lore:** Name a Kurt Vonnegut book.
+- **People:** Name a character from Chicago, the musical.
+- **Hyde Park:** Name something on the menu at the Medici.
+- **Chicago:** Name something you can see or do in Millennium Park.
+- **Wild card:** Name a Kraft Heinz brand.
+
+## Day 27: Sunday, January 31, 2027
+
+- **Campus:** Name a building where UChicago holds classes.
+- **Academics:** Name something you can get a PhD in at UChicago.
+- **Lore:** Name something named after Enrico Fermi.
+- **People:** Name someone in Space Jam.
+- **Hyde Park:** Name a statue, mural or fountain in a park near campus.
+- **Chicago:** Name a Brown Line stop.
+- **Wild card:** Name a Shel Silverstein book.
