@@ -4,7 +4,7 @@ import { flushSync } from "react-dom";
 import houseList from "@content/verified/houses.json"; // the only content file the browser may have
 import { ApiError, get, post, type Ask, type Recap, type Reply, type Reveal, type Start, type Status } from "@/lib/api";
 import { MAX_SCORE, SECONDS } from "@/lib/rules";
-import { change, isOurs, load, setSpace, stats, type Save, type SavedPick } from "@/lib/save";
+import { change, isOurs, load, record, setSpace, stats, type Owed, type Save, type SavedPick } from "@/lib/save";
 import { play, setMuted } from "@/lib/sound";
 import { statusAt } from "@/lib/status";
 import { dayFromNumber } from "@/lib/time";
@@ -66,7 +66,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
   const fails = useRef(0), retryAt = useRef(0), tries = useRef(0), again = useRef<ReturnType<typeof setTimeout>>(undefined);
   const heard = useRef<{ at: number; now: number; tick: number }>(null), known = useRef(status); // what the server last said about the time, and the status on screen
   const flying = useRef(""), queued = useRef(""); // the guess being checked, and one typed in the meantime
-  const board = useRef<{ token: string; reply: Promise<Recap> }>(null), paying = useRef(false), slips = useRef(0), payAgain = useRef<ReturnType<typeof setTimeout>>(undefined), shown = useRef("");
+  const board = useRef<{ token: string; reply: Promise<Recap> }>(null), paying = useRef(new Set<string>()), slips = useRef(0), payAgain = useRef<ReturnType<typeof setTimeout>>(undefined), shown = useRef("");
   textNow.current = text; known.current = status;
 
   const keep = useCallback((s: Save) => { mine.current = s; setSave(s); }, []);
@@ -82,7 +82,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
   const apply = useCallback((s: Status) => {
     // Preview runs are kept apart, so testing never uses up a real day.
     if (setSpace(s.preview ? "preview" : "live")) { if (mine.current) leave(); mine.current = null; }
-    const x = load(mine.current); keep(x); setMuted(x.muted); setStatus(s);
+    const x = load(mine.current); keep(x); setMuted(x.muted); known.current = s; setStatus(s);
   }, [keep, leave]);
   /** The server's time, as far as we can tell. It may run late but never early, even if somebody sets the phone's clock. */
   const serverTime = useCallback(() => Math.min(Date.now() + skew.current, heard.current ? heard.current.now + performance.now() - heard.current.tick : Infinity), []);
@@ -91,28 +91,32 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
    * Sends a finished daily run to the board. The run stays owed in the save until the server has it, so a crowd, a dead
    * connection or a closed page cannot cost anybody their place.
    */
-  const pay = useCallback((o: NonNullable<Save["owed"]>) => {
-    clearTimeout(payAgain.current); paying.current = true;
-    const settled = () => { slips.current = 0; update((s) => (s.owed?.token === o.token ? { ...s, owed: null } : s)); };
-    const later = () => { payAgain.current = setTimeout(() => payUp(), Math.min(60, 5 * 3 ** slips.current++) * (0.6 + Math.random() * 0.8) * 1000); };
+  const pay = useCallback((o: Owed) => {
+    paying.current.add(o.token);
+    const settled = (r?: Recap) => {
+      slips.current = 0;
+      update((s) => (s.owed.some((x) => x.token === o.token) ? { ...s, owed: s.owed.filter((x) => x.token !== o.token), days: r ? record(s.days, o.day, r.score, r.picks) : s.days } : s));
+    };
+    const later = () => { clearTimeout(payAgain.current); payAgain.current = setTimeout(() => payUp(), Math.min(60, 5 * 3 ** slips.current++) * (0.6 + Math.random() * 0.8) * 1000); };
     const reply = post<Recap>("finish", { token: o.token, name: o.name, house: o.house });
     if (board.current?.token !== o.token) board.current = { token: o.token, reply };
     reply.then((r) => {
-      paying.current = false;
+      paying.current.delete(o.token);
       if (r.saved === false) return later();
-      settled();
+      settled(r); if (board.current?.token === o.token) board.current = { token: o.token, reply }; // the first reply may have had no standing
       if (shown.current === o.token) setRecap((x) => x && { ...x, standing: r.standing });
     }, (e) => {
-      paying.current = false; if (board.current?.reply === reply) board.current = null;
-      if (e instanceof ApiError && e.status < 500 && e.status !== 429) settled(); else later(); // a run the server refuses is never going to count
+      paying.current.delete(o.token); if (board.current?.reply === reply) board.current = null;
+      // A run the game itself refuses is never going to count. Any other no may come from a firewall on the way.
+      if (e instanceof ApiError && /^(bad_token|unfinished|bad_request)$/.test(e.code)) settled(); else later();
     });
     return reply;
   }, [update]);
-  const payUp = useCallback(() => { const o = mine.current?.owed; if (o && !paying.current) void pay(o).catch(() => {}); }, [pay]);
+  const payUp = useCallback(() => { for (const o of mine.current?.owed ?? []) if (!paying.current.has(o.token)) void pay(o).catch(() => {}); }, [pay]);
   const toBoard = useCallback((token: string, day: number) => {
     if (board.current?.token === token) return board.current.reply;
-    const s = mine.current, o = s?.owed?.token === token ? s.owed : { token, day, name: s?.name ?? "", house: s?.house ?? "" };
-    update((x) => ({ ...x, owed: o }));
+    const s = mine.current, o = s?.owed.find((x) => x.token === token) ?? { token, day, name: s?.name ?? "", house: s?.house ?? "" };
+    update((x) => ({ ...x, owed: [...x.owed.filter((y) => y.token !== token), o] }));
     return pay(o);
   }, [pay, update]);
 
@@ -122,6 +126,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
       const s = await get<Status>("status");
       heard.current = { at: Date.now(), now: s.now, tick: performance.now() }; skew.current = s.now - Date.now();
       apply(s); setDown(""); tries.current = 0; payUp();
+      return s;
     } catch (e) {
       setDown(errorText(e));
       // Wait longer each time, and not all at the same moment as everybody else.
@@ -179,7 +184,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
   const doneToday = save?.days[today]?.ranked ? save.days[today] : null;
   const early = today < 1; // before launch, day 0 is what there is to play
 
-  const unfinished = save?.live?.mode === "daily" && save.live.day === today - 1 ? save.live.day : null; // can be day 0
+  const unfinished = save?.live?.mode === "daily" && save.live.day === today - 1 && !save.days[today - 1]?.ranked ? save.live.day : null; // can be day 0
 
   /** first: the question came along with the reply to start. */
   const fetchPrompt = useCallback(async (tok: string, m: Mode, d: number, done: SavedPick[], first?: Ask) => {
@@ -196,10 +201,10 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
   const timeLeft = useCallback(() => Math.max(0, Math.min(ends.current - performance.now(), endsWall.current - Date.now())), []);
 
   const finishRun = useCallback(async (tok: string, m: Mode, d: number) => {
-    const me = run.current, r = await (m === "daily" ? toBoard(tok, d) : post<Recap>("finish", { token: tok }));
-    if (m !== "warmup") update((x) => ({
+    const me = run.current, who = mine.current?.player, r = await (m === "daily" ? toBoard(tok, d) : post<Recap>("finish", { token: tok }));
+    if (m !== "warmup" && who === mine.current?.player) update((x) => ({
       ...x, live: null,
-      days: x.days[d]?.ranked ? x.days : { ...x.days, [d]: { score: r.score, picks: r.picks, ranked: m === "daily", at: Date.now() } },
+      days: m === "daily" ? record(x.days, d, r.score, r.picks) : x.days[d]?.ranked ? x.days : { ...x.days, [d]: { score: r.score, picks: r.picks, ranked: false, at: Date.now() } },
     }));
     if (me !== run.current) return;
     shown.current = tok; setRecap(r); setPicks(r.picks); setPhase("done"); play("done");
@@ -228,10 +233,13 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
       const r = await open().catch(async (e) => {
         if (m !== "daily" || !(e instanceof ApiError) || e.code !== "locked") throw e;
         await new Promise((ok) => setTimeout(ok, 700)); // at midnight a server can be a moment behind, so ask once more
+        const s = await refresh();
         if (me !== run.current) throw e;
+        if (s && s.today < want) return null; // this browser's clock is ahead
         return open();
       });
       if (me !== run.current) return;
+      if (!r) return void requestAnimationFrame(() => { prime.current?.blur(); startButton.current?.focus(); }); // the card has the right day now, so the player can choose again
       setDay(r.day); setPicks(r.picks);
       if ("done" in r) {
         setRecap(r); setPhase("done");
@@ -241,7 +249,8 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
       if (r.index >= r.total) await finishRun(r.token, m, r.day); else await fetchPrompt(r.token, m, r.day, r.picks, r.ask);
     } catch (e) {
       if (me !== run.current) return;
-      setProblem(errorText(e)); setPhase("home"); if (e instanceof ApiError && e.code === "locked") void refresh();
+      const locked = e instanceof ApiError && e.code === "locked";
+      setProblem(locked && known.current.live ? "That day is not open yet. Try again in a moment." : errorText(e)); setPhase("home"); if (locked) void refresh();
       requestAnimationFrame(() => { if (document.activeElement === prime.current) startButton.current?.focus(); });
     } finally { if (me === run.current) lock(""); }
   }, [today, fetchPrompt, finishRun, update, refresh, lock]);
@@ -250,7 +259,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
   const send = useCallback(async (guess: string, giveUp = false, second = false): Promise<void> => {
     if (phase !== "ask" || !ask || (!giveUp && !guess.trim())) return;
     if (busy.current) { if (!giveUp && guess !== flying.current) queued.current = guess; return; }
-    const me = run.current;
+    const me = run.current, who = mine.current?.player;
     let wrong = false;
     lock(giveUp && !timedOut.current ? "skip" : "go"); skipped.current = giveUp && !timedOut.current; flying.current = guess;
     try {
@@ -272,8 +281,11 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
       const hit = r, all = [...picks, { prompt: ask.prompt, answer: hit.answer, points: hit.points }];
       // Keep the answer even if the player went home before the reply came.
       if (mode !== "warmup") update((s) => (me === run.current || (s.live?.mode === mode && s.live.day === day) ? { ...s, live: { token: hit.token, day, mode, picks: all } } : s));
-      // The last answer finishes the run. Tell the board now, since not everybody presses the last button.
-      if (mode === "daily" && all.length >= ask.total) void toBoard(hit.token, day).catch(() => {});
+      // The last answer finishes the run. Write it down and tell the board now, since not everybody presses the last button.
+      if (mode === "daily" && all.length >= ask.total && who === mine.current?.player) {
+        update((s) => ({ ...s, days: record(s.days, day, all.reduce((n, p) => n + p.points, 0), all) }));
+        void toBoard(hit.token, day).catch(() => {});
+      }
       if (me !== run.current) return;
       setOut(hit); setToken(hit.token); setPicks(all); setClose(null); setNote(""); setPhase("reveal");
       shownAt.current = performance.now(); play(hit.result === "hit" ? hit.points : "out");
@@ -327,6 +339,12 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
   }, [phase, next, sheet]);
 
   const submit = (e: FormEvent) => { e.preventDefault(); if (phase === "reveal") void next(); else if (!close) void send(text); else if (performance.now() - closeAt.current > 350) void send(close); };
+  /** Opens today's results from the card. If the player left before seeing them, the run is still there and the rest comes in from the server. */
+  const look = () => {
+    const l = save?.live, tok = l?.mode === "daily" && l.day === today ? l.token : "";
+    setToken(tok); setMode("daily"); setDay(today); setPicks(doneToday?.picks ?? []); setRecap(null); setPhase("done");
+    if (tok) void finishRun(tok, "daily", today).catch(() => {});
+  };
   const home = () => { leave(); void refresh(); };
   // On the results screen, start a screen reader at the score.
   useEffect(() => { if (phase === "done") result.current?.focus({ preventScroll: true }); }, [phase]);
@@ -384,7 +402,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
               <>
                 <p className="opens">{early ? `Day 0: ${doneToday.score} points. Day 1 opens in` : `Today: ${doneToday.score} points. Next one in`}</p>
                 <Countdown to={status.nextAt} skew={skew.current} />
-                <button type="button" className="go" onClick={() => { setToken(""); setMode("daily"); setDay(today); setPicks(doneToday.picks); setRecap(null); setPhase("done"); }}>{early ? "See your run" : <>See today&apos;s run</>}</button>
+                <button type="button" className="go" onClick={look}>{early ? "See your run" : <>See today&apos;s run</>}</button>
               </>
             ) : (
               <>

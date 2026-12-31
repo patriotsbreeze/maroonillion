@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { post } from "@/lib/api";
-import { load } from "@/lib/save";
+import { load, record } from "@/lib/save";
 
 describe("what the browser gets", () => {
   // Follows every import, also a lazy one, from each file that says "use client".
@@ -59,6 +59,14 @@ describe("sending", () => {
 
 it("a save from before runs could be owed still loads", () => {
   vi.stubGlobal("localStorage", { getItem: () => JSON.stringify({ player: "abcdefgh-1", name: "Ash", days: {} }), setItem: () => {} });
-  expect(load()).toMatchObject({ name: "Ash", owed: null, live: null });
+  expect(load()).toMatchObject({ name: "Ash", owed: [], live: null });
   vi.unstubAllGlobals();
+});
+
+it("a day is written down once, and the same run only adds to it", () => {
+  const a = { prompt: "p", answer: "x", points: 60 }, first = record({}, 0, 60, [a]);
+  expect(first[0]).toMatchObject({ score: 60, ranked: true });
+  expect(record(first, 0, 60, [{ ...a, best: "y" }])[0]).toEqual({ ...first[0], picks: [{ ...a, best: "y" }] });
+  expect(record(first, 0, 100, [{ ...a, answer: "z", points: 100 }])).toBe(first); // another run on the same day
+  expect(record({ 0: { ...first[0], ranked: false, score: 100 } }, 0, 60, [a])[0]).toMatchObject({ score: 60, ranked: true }); // a replay gives way
 });

@@ -33,7 +33,11 @@ for (let i = 0; i < 7; i++) {
   if (best) { await page.fill(".guess", best.a.toUpperCase()); await page.keyboard.press("Enter"); total += best.tier; } else await page.click(".link");
   await page.waitForSelector(".game[data-phase=reveal]");
   ok((await page.textContent(".answer")) === (best?.a ?? "Skipped"), `reveal ${best?.tier ?? "skip"}`);
-  await page.waitForTimeout(500); await page.keyboard.press("Enter");
+  await page.waitForTimeout(500);
+  if (i === 6 && size === "phone") { // leaves before the results
+    await page.click(".bar .icon >> nth=0"); await page.waitForSelector(".start .count");
+    ok((await page.locator(".who").count()) === 0, "the last answer finishes the day"); await page.click(".start .go");
+  } else await page.keyboard.press("Enter");
 }
 await page.waitForSelector(".game[data-phase=done]");
 if (zero) {
