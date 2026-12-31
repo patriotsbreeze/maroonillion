@@ -1,28 +1,10 @@
 // Films every clip a cut needs. CLIPS=<dir> [K=2 for 4K] node capture/shots.mjs --cut day0 --fmt wide [--only ten,walk]
-import { camera as open, close, BOARD } from "./rig.mjs"; import { CUTS, T, ONE, TWO, WORLDS } from "../cuts.js";
+import { close, BOARD } from "./rig.mjs"; import { camera as cam, begin as take, at, type, reel, set, PLAY_TALL, PLAY_WIDE } from "./moves.mjs"; import { CUTS, T, ONE, TWO, WORLDS } from "../cuts.js";
 const o = Object.fromEntries(process.argv.slice(2).join(" ").split("--").filter(Boolean).map((s) => s.trim().split(/ +/)));
 const cut = o.cut ?? "day0", fmt = o.fmt ?? "wide", tall = fmt === "tall", k = Number(process.env.K ?? 1), D = CUTS[cut], name = (s) => `${cut}-${fmt}-${s}`;
 const film = { wide: { w: 960, h: 540, dpr: 2 * k }, tall: { w: 432, h: 768, dpr: 2.5 * k } }[fmt], bare = tall ? { w: 540, h: 960, dpr: 2 * k } : film;
-// Browser zoom on the card, and the small print and buttons that nobody can read at this size taken away. The words and the scene are the game's own.
-const camera = (x) => open({ base: `http://localhost:${D.site}`, epoch: D.site === 3201 ? "2026-12-31T15:00:00Z" : undefined, ...x });
-const base = ".bar,.hud,.rail,.hint,.src,.deeper,.should,.fact,.ask>.meta,.versions{display:none!important}.prompt{text-wrap:wrap!important}[data-phase=reveal] .ask form{position:absolute!important;opacity:0!important;bottom:0}[data-phase=reveal] .ask{min-height:0}";
-const play = base + (tall ? ".game{height:556px!important}.play{padding-bottom:0!important}.ask .go{font-size:26px}[data-theme] .prompt{font-size:36px!important;text-wrap:balance!important}[data-theme][data-phase=reveal] .prompt{font-size:26px!important}[data-theme] .answer{font-size:42px!important}[data-theme] .verdict .tier{font-size:25px}[data-theme] .verdict .tier b{font-size:64px!important;line-height:.8}.close{font-size:26px!important}.guess{font-size:30px!important;height:62px!important}"
-  : ".ask{zoom:1.25;width:672px!important}[data-theme] .prompt{text-wrap:balance!important}.play{padding-bottom:16px!important}[data-theme] .verdict .tier b{font-size:85px!important;line-height:.55}[data-theme] .answer{font-size:47px!important}.close{font-size:32px!important}[data-theme] .verdict .tier{font-size:27px}");
-const at = async (c, clip, f) => { const n = f - c.shot; if (n < 0) throw new Error(`${clip} is late by ${-n}`); await c.frames(n); c.shot = f; };
-/** Types so that the last letter lands `end` frames into the shot. */
-async function type(c, text, from, end) {
-  await at(c, "type", from); c.mark("type"); const step = (end - from) / text.length;
-  for (let i = 0; i < text.length; i++) { const wob = i && i < text.length - 1 ? Math.round(Math.sin(i * 7.3) * step * 0.3) : 0; await at(c, "key", Math.max(c.shot, Math.round(from + step * i) + wob)); await c.page.keyboard.type(text[i]); c.mark(`key.${i}`); }
-  await at(c, "typed", end);
-}
-async function begin(before) {
-  const c = await camera({ ...film, css: play }); await c.until(".go"); await c.frames(20);
-  await c.click(".start .go"); await c.until("[data-phase=ask] .prompt");
-  for (const g of before) { await c.frames(4); await c.page.fill(".guess", g); await c.enter(); await c.frames(3); if (await c.page.locator(".close").count()) { await c.frames(26); await c.enter(); } if (await c.page.locator(".nope").count()) throw new Error(`not a clean hit: ${g}`); await c.until(".verdict"); await c.frames(400); await c.enter("next"); await c.until("[data-phase=ask] .prompt"); }
-  await c.frames(42); return c; // the scene settles above the new card
-}
-const reel = async (v, size, panel, pos = 0) => { const c = await camera({ ...size, url: `/reel?v=${v}&pos=${pos}` }); await c.until("canvas.stage"); await c.page.evaluate((p) => { const e = document.querySelector("#panel"); e.style.left = p[0] + "px"; e.style.top = p[1] + "px"; e.style.width = p[2] + "px"; e.style.height = p[3] + "px"; }, panel); await c.frames(60); return c; };
-const set = (c, x) => c.page.evaluate((x) => window.__reel(x), x);
+const camera = (x) => cam({ site: D.site, ...x });
+const begin = (before) => take(before, { size: film, css: tall ? PLAY_TALL : PLAY_WIDE, site: D.site });
 const SHOTS = {
   /** The obvious answer. */
   async one() {
@@ -45,7 +27,7 @@ const SHOTS = {
     const from = D.rarePos, n = T.sun - T.walk, c = await reel("kuvia", bare, tall ? [0, 484, 540, 476] : [0, 500, 960, 40], from); await c.roll(name("walk"));
     // On a tall screen the game puts an elm in front when the ground is low, and its top is cut flat. Stay above that, then tilt down for the sunrise.
     const run = n - 2, top = (700 - from) / (run - 45); let p = from; // up to speed in 40 frames, down again in 50, and there as the bells start
-    for (let i = 0; i < T.worlds - T.walk; i++) { p = Math.min(700, p + top * Math.max(0, Math.min(1, (i + 1) / 40, (run - i) / 50))); await set(c, { pos: i >= run ? 700 : Math.round(p * 100) / 100 }); if (tall && p > 668) await c.page.evaluate(() => { document.querySelector("#panel").style.top = "600px"; }); await c.frames(1); }
+    for (let i = 0; i < T.worlds - T.walk; i++) { p = Math.min(700, p + top * Math.max(0, Math.min(1, (i + 1) / 40, (run - i) / 50))); await set(c, { pos: i >= run ? 700 : Math.round(p * 100) / 100 }); if (tall && p > 690) await c.page.evaluate(() => { document.querySelector("#panel").style.top = "600px"; }); await c.frames(1); }
     await c.cut(); await c.done();
   },
   /** The same sunrise, composed to sit above the end card. */

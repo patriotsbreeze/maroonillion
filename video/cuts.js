@@ -19,7 +19,7 @@ export const CUTS = {
     tryBefore: [], obvious: "the reg", rare: "southern asia", rarePos: 100,
     turnBefore: ["ida noyes", "medieval studies", "james angell", "stephen smale", "hyatt place bar"],
     share: { title: "Maroonillion #1", low: 70, max: 700, n: 7 },
-    end: ["New questions every midnight.", "Seven a day. 25 seconds each."],
+    end: ["New questions every midnight.", "Seven a day. 25 seconds each."], endTall: ["New questions", "every midnight."],
   },
 };
 /** Frames at 60 a second. 120 beats a minute, so a beat is 30 frames and every cut lands on one. */

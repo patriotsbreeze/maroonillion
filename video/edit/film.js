@@ -4,25 +4,25 @@ import { CUTS, T, ONE, TWO, WORLDS } from "../cuts.js";
 const D = CUTS[CUT], N = (s) => `${CUT}-${FMT}-${s}`; export const frames = T.stop;
 const GEM = { 10: C.t10, 30: C.t30, 60: C.t60, 85: C.t85, 100: C.t100 };
 /** Sizes by font pixel. Capitals are 15 pixels high. */
-const BIG = jersey(6), MID = jersey(5), SUB = jersey(4), FINE = jersey(3);
+export const BIG = jersey(6), MID = jersey(5), SUB = jersey(4), FINE = jersey(3);
 
 // ---- Paper ----
 /** A paper label with one or more lines. x is the left edge, or the middle when mid is set. pop is frames since it appeared. */
-function label(lines, x, y, { font = MID, px = 5, mid = false, pop = 99, fill = C.paper, color = C.ink, lip = C.paper2, w: fixed = 0 } = {}) {
+export function label(lines, x, y, { font = MID, px = 5, mid = false, pop = 99, fill = C.paper, color = C.ink, lip = C.paper2, w: fixed = 0 } = {}) {
   lines = [lines].flat(); const w = snap(Math.max(fixed, ...lines.map((l) => width(l, font))) + px * 14), lh = px * 21, h = lines.length * lh + px * 7, X = snap(mid ? x - w / 2 : x), d = pop < 2 ? 16 : pop < 4 ? 8 : 0;
   card(X, y + d, Math.round(w), h, { fill, lip }); lines.forEach((l, i) => text(l, mid ? X + w / 2 : X + px * 7, y + d + px * 20 + i * lh, { font, color, align: mid ? "center" : "left" })); return { x: X, y, w, h };
 }
-const gem = (x, y, s, tier) => { rect(x, y, s, s, C.night); rect(x + 8, y + 8, s - 16, s - 16, GEM[tier]); rect(x + 8, y + 8, s - 16, 8, "#ffffff55"); };
+export const gem = (x, y, s, tier) => { rect(x, y, s, s, C.night); rect(x + 8, y + 8, s - 16, s - 16, GEM[tier]); rect(x + 8, y + 8, s - 16, 8, "#ffffff55"); };
 /** The largest name that leaves clear air before the number. */
-const room = (name, pts, { w, px, num, tag = true }) => { for (; px > 3; px--) if ((tag ? 60 + px * 9 : 36) + width(name, jersey(px)) + 44 + width(String(pts), jersey(num)) + 36 <= w) break; return px; };
+export const room = (name, pts, { w, px, num, tag = true }) => { for (; px > 3; px--) if ((tag ? 60 + px * 9 : 36) + width(name, jersey(px)) + 44 + width(String(pts), jersey(num)) + 36 <= w) break; return px; };
 /** An answer and what it is worth. num is the font pixel of the number. */
-function plate(x, y, w, h, name, pts, { px = 6, num = 10, d = 0, hot = false, tag = true } = {}) {
+export function plate(x, y, w, h, name, pts, { px = 6, num = 10, d = 0, hot = false, tag = true } = {}) {
   y += d; px = room(name, pts, { w, px, num, tag }); card(x, y, w, h, { fill: hot ? "#fff2d2" : C.paper, lip: hot ? "#ffdc9c" : C.paper2 }); const s = px * 9;
   if (tag) gem(x + 32, Math.round(y + h / 2 - s / 2 - 4), s, pts); text(name, tag ? x + 32 + s + 28 : x + 36, Math.round(y + h / 2 + px * 7.5 - 6), { font: jersey(px), color: C.ink }); text(String(pts), x + w - 36, Math.round(y + h / 2 + num * 7.5 - 6), { font: jersey(num), color: C.ink, align: "right" });
 }
 /** The share squares, drawn as pixels so that they look the same on every phone. */
 const FIRE = ["....r....", "...rr....", "...ror.r.", ".r.roorr.", ".rroyoor.", "rroyyyor.", "royyyyyor", "royywyyor", ".royyyor."];
-function square(x, y, p, kind) {
+export function square(x, y, p, kind) {
   if (kind === "fire") { const c = { r: "#c42f3b", o: "#f2772d", y: "#ffb52e", w: "#fff2c0" }; FIRE.forEach((row, j) => [...row].forEach((k, i) => c[k] && rect(x + i * p, y + j * p, p, p, c[k]))); return; }
   rect(x + p, y, 7 * p, 9 * p, "#8d95b8"); rect(x, y + p, 9 * p, 7 * p, "#8d95b8"); rect(x + p, y + p, 7 * p, 7 * p, "#f7f4ff"); rect(x + p, y + 7 * p, 7 * p, p, "#cdd2e6");
 }
@@ -39,9 +39,9 @@ async function halves(n, seam) {
   await clip(N("hookR"), n); if (seam > 0) await within(0, 0, seam, H, () => clip(N("hookL"), n, { x: 820, to: [0, 0, 960, H] }));
   if (seam > -24) { rect(seam - 32, 0, 64, H, C.night); knitCol(seam - 24, 0, 48, H); }
 }
-const knitRow = (x, y, w, h) => { rect(x, y, w, h, C.yarn); for (let i = x; i < x + w; i += 8) for (let j = 0; j < h; j += 8) if (((i / 8) + (j / 8)) % 4 === 0) rect(i, y + j, 8, 8, C.yarn2); for (let i = 60; i < w; i += 160) flake(x + i, y + h / 2 - 12, 8); };
-const knitCol = (x, y, w, h) => { rect(x, y, w, h, C.yarn); for (let j = 0; j < h; j += 8) for (let i = 0; i < w; i += 8) if (((i / 8) + (j / 8)) % 4 === 0) rect(x + i, y + j, 8, 8, C.yarn2); for (let j = 60; j < h; j += 160) flake(x + w / 2 - 12, y + j, 8); };
-const flake = (x, y, p) => { rect(x + p, y, p, p * 3, C.flake); rect(x, y + p, p * 3, p, C.flake); };
+export const knitRow = (x, y, w, h) => { rect(x, y, w, h, C.yarn); for (let i = x; i < x + w; i += 8) for (let j = 0; j < h; j += 8) if (((i / 8) + (j / 8)) % 4 === 0) rect(i, y + j, 8, 8, C.yarn2); for (let i = 60; i < w; i += 160) flake(x + i, y + h / 2 - 12, 8); };
+export const knitCol = (x, y, w, h) => { rect(x, y, w, h, C.yarn); for (let j = 0; j < h; j += 8) for (let i = 0; i < w; i += 8) if (((i / 8) + (j / 8)) % 4 === 0) rect(x + i, y + j, 8, 8, C.yarn2); for (let j = 60; j < h; j += 160) flake(x + w / 2 - 12, y + j, 8); };
+export const flake = (x, y, p) => { rect(x + p, y, p, p * 3, C.flake); rect(x, y + p, p * 3, p, C.flake); };
 
 const RULE = ["The obvious answer", "is the worst one."], TURN = 60;
 async function hook(n) {
@@ -53,7 +53,7 @@ async function hook(n) {
   if (n < TURN) label(q, W / 2, q.length > 1 ? 32 : 40, { mid: true, font: q.length > 1 ? MID : BIG, px: q.length > 1 ? 5 : 6 }); else label(RULE, W / 2, 32, { mid: true, font: MID, px: 5, pop: n - TURN });
   const num = room(high, 100, { w: 832, px: 6, num: 11, tag: false }) < 5 ? 9 : 11, px = room(high, 100, { w: 832, px: 6, num, tag: false }); plate(56, 796, 832, 228, low, 10, { px, num, tag: false }); plate(1032, 796, 832, 228, high, 100, { px, num, hot: true, tag: false });
 }
-const fitPx = (s, w, px) => { while (px > 3 && width(s, jersey(px)) > w) px--; return px; }, fit = (s, w, px) => jersey(fitPx(s, w, px));
+export const fitPx = (s, w, px) => { while (px > 3 && width(s, jersey(px)) > w) px--; return px; }, fit = (s, w, px) => jersey(fitPx(s, w, px));
 
 async function ladder(n, i) {
   const seam = SEAM - i * 64; await halves(n, Math.max(-64, seam)); const L = D.ladder;
@@ -76,7 +76,7 @@ async function two(i) { await clip(N("two"), i); if (i < TWO.ask) spot("Same que
 async function walk(i) {
   await clip(N("walk"), i); if (i >= 15 && i < 210) label(TALL ? ["Points walk you", "across campus."] : "Points walk you across campus.", W / 2, TALL ? 296 : 72, { mid: true, font: MID, px: 5, pop: i - 15 });
 }
-function slip(x, y, w, h, { title, kind, n, score, max, at }) {
+export function slip(x, y, w, h, { title, kind, n, score, max, at }) {
   card(x, y, w, h); text(title, x + 44, y + 84, { font: FINE, color: C.dim }); const p = 11, s = p * 9 + p;
   for (let k = 0; k < n; k++) square(x + 44 + k * s, y + 120, p, kind);
   text(`${score}`, x + 44, y + h - 116, { font: jersey(8), color: C.ink }); const sw = width(`${score}`, jersey(8)); text(`/${max}`, x + 44 + sw + 12, y + h - 116, { font: SUB, color: C.dim }); text(`At: ${at}`, x + 44, y + h - 40, { font: FINE, color: C.ink });
@@ -104,11 +104,11 @@ async function worlds(i) {
   await clip(N(v), i - from); card(x, y, w, h); text(SAY[v], W / 2, y + 100, { font: jersey(px), color: C.ink, align: "center" }); text(`/?v=${v}`, W / 2, y + 170, { font: FINE, color: C.accent, align: "center" });
 }
 async function turn(i) { await clip(N("turn"), i); spot("Your turn.", i, TALL ? {} : { font: BIG, px: 6 }); }
-async function end(i) {
+export async function end(i) {
   await clip(N("end"), i); const [a, b] = D.end, small = "Unofficial student project. Not affiliated with the University of Chicago or Krillion.";
   if (TALL) {
     card(80, 144, 920, 688, { band: 48 }); text("maroonillion", W / 2, 328, { font: jersey(6), color: C.ink, align: "center" }); text(".vercel.app", W / 2, 454, { font: jersey(6), color: C.ink, align: "center" });
-    text(a, W / 2, 580, { font: fit(a, 840, 4), color: C.accent, align: "center" }); text(b, W / 2, 664, { font: FINE, color: C.ink, align: "center" }); text("Unofficial student project. Not affiliated", W / 2, 740, { font: jersey(2), color: C.dim, align: "center" }); text("with the University of Chicago or Krillion.", W / 2, 792, { font: jersey(2), color: C.dim, align: "center" }); return;
+    if (D.endTall) D.endTall.forEach((l, j) => text(l, W / 2, 568 + j * 88, { font: SUB, color: C.accent, align: "center" })); else { text(a, W / 2, 580, { font: fit(a, 840, 4), color: C.accent, align: "center" }); text(b, W / 2, 664, { font: FINE, color: C.ink, align: "center" }); } text("Unofficial student project. Not affiliated", W / 2, 740, { font: jersey(2), color: C.dim, align: "center" }); text("with the University of Chicago or Krillion.", W / 2, 792, { font: jersey(2), color: C.dim, align: "center" }); return;
   }
   card(72, 470, 1776, 556, { band: 56 }); text("maroonillion.vercel.app", W / 2, 680, { font: jersey(7), color: C.ink, align: "center" }); text(a, W / 2, 806, { font: jersey(5), color: C.accent, align: "center" }); text(b, W / 2, 902, { font: jersey(4), color: C.ink, align: "center" }); text(small, W / 2, 984, { font: jersey(2), color: C.dim, align: "center" });
 }
