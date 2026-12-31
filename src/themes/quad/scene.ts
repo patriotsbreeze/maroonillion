@@ -1,5 +1,5 @@
 import { blit, clamp, dither, ease, hash, lerp, px as dot, rect, type Ctx, type Sprite } from "@/pixel/kit";
-import type { Frame, Station } from "../types";
+import type { Baking, Frame, Station } from "../types";
 import { text } from "./font";
 import { ashFrame, asleep, bits, fireWings, person, sitting, type AshLook, type Face } from "./folk";
 import { blanket, car, sail, trainCar } from "./build";
@@ -11,8 +11,8 @@ import { buildWorld, distAt, H, LAKE, LENGTH, placeAt, POND, W } from "./world";
 const SHOT = [[164, 34, 0, 0], [100, 58, 0, 0], [142, 26, 0, 0], [166, 10, 0, 0], [172, 9, -34, 30], [108, 66, 60, 58], [140, 26, 0, 0], [120, 66, -24, -8]];
 const EMBER = ["#ff8a2b", P.y2, P.y3, P.r2], LEAF = [P.o2, P.y2, P.r2, P.y1, P.r1];
 
-export function overworld(stations: Station[]): (c: Ctx, f: Frame) => void {
-  const world = buildWorld(), B = bits(), { T, things } = world;
+export function* overworld(stations: Station[]): Baking {
+  const world = yield* buildWorld(), B = bits(), { T, things } = world;
   const rug = [blanket(38, 24, P.r2, P.r3), blanket(34, 20, P.blue, P.w2), blanket(32, 18, P.y1, P.y2)], pile = leafPile(4, 28);
   const boats = [sail(P.M, P.W, 36), sail(P.blue, P.y3, 26), sail(P.g1, P.r3, 20), sail(P.b1, P.W, 30)], train = [trainCar(true), trainCar(false)];
   const board = hangingSign(), beast = [monster(0), monster(1)];

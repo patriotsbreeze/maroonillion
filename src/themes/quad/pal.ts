@@ -1,18 +1,7 @@
 import { hash, type Ctx, type Sprite } from "@/pixel/kit";
+import { P } from "./colors";
+export { P };
 
-/** The whole overworld uses these. Afternoon sun from the left: lights go cream and gold, shadows go plum. */
-export const P = {
-  K: "#2e1b2b", plum: "#594158",
-  l1: "#8a7583", l2: "#b7a196", l3: "#dcc8a8", l4: "#f7ebcd",
-  r0: "#6b2437", r1: "#9e3839", r2: "#c85f43", r3: "#ea9259",
-  o2: "#ee9234", y1: "#d7862c", y2: "#f3bb42", y3: "#ffe58c",
-  g0: "#2f4c43", g1: "#4f7443", g2: "#78994a", g3: "#96b250", g4: "#b6c965",
-  s0: "#373c5a", s1: "#546a88", s2: "#8097a8",
-  w1: "#3b7a9e", w2: "#5da5bf", w3: "#a9dcd8",
-  p1: "#c5a27a", p2: "#e3c996",
-  b0: "#573730", b1: "#925c3d",
-  skin: "#f4c59d", skin2: "#a56a49", M: "#8c1a2d", W: "#fffaf0", blue: "#3f5da6",
-} as const;
 export type Ramp = readonly [string, string, string, string];
 export const RED: Ramp = [P.r0, P.r1, P.r2, P.r3];
 export const SLATE: Ramp = [P.s0, P.s1, P.s2, "#a9b6b6"];
@@ -29,14 +18,14 @@ export function baked(w: number, h: number, draw: (c: Ctx) => void): Sprite {
 /** Adds a one pixel dark edge around everything drawn so far. The lit side gets a softer colour. */
 export function outline(s: Sprite, dark: string = P.K, lit: string = P.plum): Sprite {
   const c = s.img.getContext("2d")!, { w, h } = s, im = c.getImageData(0, 0, w, h), a = im.data;
-  const on = (x: number, y: number) => x >= 0 && y >= 0 && x < w && y < h && a[(y * w + x) * 4 + 3] > 0;
-  const put: [number, number, string][] = [];
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (!on(x, y)) {
-    if (on(x - 1, y) || on(x, y - 1)) put.push([x, y, dark]);
-    else if (on(x + 1, y) || on(x, y + 1)) put.push([x, y, lit]);
+  const px = new Uint32Array(a.buffer), pack = (hex: string) => { const n = parseInt(hex.slice(1), 16); return (255 << 24 | (n & 255) << 16 | (n >> 8 & 255) << 8 | n >> 16) >>> 0; }, dk = pack(dark), lt = pack(lit);
+  const put: number[] = [];
+  for (let y = 0, i = 0; y < h; y++) for (let x = 0; x < w; x++, i++) if (a[i * 4 + 3] === 0) {
+    if ((x > 0 && a[i * 4 - 1] > 0) || (y > 0 && a[(i - w) * 4 + 3] > 0)) put.push(i, dk);
+    else if ((x < w - 1 && a[i * 4 + 7] > 0) || (y < h - 1 && a[(i + w) * 4 + 3] > 0)) put.push(i, lt);
   }
-  for (const [x, y, col] of put) D(c, x, y, col);
-  const img = document.createElement("canvas"); img.width = w; img.height = h; img.getContext("2d")!.drawImage(s.img, 0, 0); // back to a normal canvas for fast drawing
+  for (let k = 0; k < put.length; k += 2) px[put[k]] = put[k + 1];
+  const img = document.createElement("canvas"); img.width = w; img.height = h; img.getContext("2d")!.putImageData(im, 0, 0); // a normal canvas for fast drawing
   return { img, w, h };
 }
 type Blob = { x: number; y: number; r: number };

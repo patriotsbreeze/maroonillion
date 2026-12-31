@@ -1,36 +1,48 @@
 import { ash, type AshMood } from "@/pixel/ash";
 import { baked, blit, clamp, dither, ease, hash, lerp, mix, px, rect, type Ctx, type Sprite } from "@/pixel/kit";
-import type { Frame } from "../types";
+import type { Baking, Frame } from "../types";
 import { Art, type Ink } from "./art";
 import { cast, Tint } from "./cast";
 import { city, downtown, LAKE, roofs } from "./far";
 import { named, SKY } from "./palette";
-import { build, DOWN, GAP } from "./places";
+import { build, DOWN, GAP, reach } from "./places";
 import { spruce } from "./stone";
 
 const STEP = GAP / 100;
 
+/** A picture made pixel by pixel. Writing the pixels directly is many times faster than one fillRect each. */
+const plot = (w: number, h: number, at: (dot: (x: number, y: number, color: string) => void) => void): Sprite => baked(w, h, (c) => {
+  const im = c.createImageData(w, h), out = new Uint32Array(im.data.buffer), seen = new Map<string, number>();
+  at((x, y, color) => { let v = seen.get(color); if (v === undefined) { const n = parseInt(color.slice(1), 16); v = (255 << 24 | (n & 255) << 16 | (n >> 8 & 255) << 8 | n >> 16) >>> 0; seen.set(color, v); } out[y * w + x] = v; });
+  c.putImageData(im, 0, 0);
+});
+const lazy = <T,>(make: () => T) => { let v: T | undefined; return () => (v ??= make()); };
+/** The same for work with pauses in it: step() does one part and says if there is more, get() does all that is left. */
+const parts = <T,>(work: Generator<void, T>) => {
+  let v: T | undefined; const step = () => { if (v === undefined) { const r = work.next(); if (r.done) v = r.value; } return v === undefined; };
+  return { step, get: () => { while (step()); return v!; } };
+};
+
 /** One hour's sky, 64 wide so it tiles with the dither pattern. */
-const skyStrip = (k: number, SKY_H: number): Sprite => baked(64, SKY_H, (c) => {
+const skyStrip = (k: number, SKY_H: number): Sprite => plot(64, SKY_H, (dot) => {
   for (let y = 0; y < SKY_H; y++) {
     const v = (y / SKY_H) * 8 - 0.5, i = clamp(Math.floor(v), 0, 6), f = clamp((v - i - 0.5) * 1.9 + 0.5);
-    rect(c, 0, y, 64, 1, SKY[k][i]);
-    if (f > 0) for (let x = 0; x < 64; x++) if (dither(x, y, f)) px(c, x, y, SKY[k][i + 1]);
+    for (let x = 0; x < 64; x++) dot(x, y, SKY[k][f > 0 && dither(x, y, f) ? i + 1 : i]);
   }
 });
 /** Stepped, dithered pool of light. Drawn with "lighter". */
-const pool = (r: number, squash: number, tones: string[]) => baked(r * 2 + 1, Math.round(r * 2 * squash) + 1, (c) => {
+const pool = (r: number, squash: number, tones: string[]) => plot(r * 2 + 1, Math.round(r * 2 * squash) + 1, (dot) => {
   const h = Math.round(r * squash);
   for (let y = -h; y <= h; y++) for (let x = -r; x <= r; x++) {
     const v = (1 - Math.hypot(x / r, y / (h + 0.01))) * tones.length; if (v <= 0) continue;
-    const i = Math.floor(v), on = dither(x + r, y + h, v - i) ? i : i - 1; if (on >= 0) px(c, x + r, y + h, tones[Math.min(on, tones.length - 1)]);
+    const i = Math.floor(v), on = dither(x + r, y + h, v - i) ? i : i - 1; if (on >= 0) dot(x + r, y + h, tones[Math.min(on, tones.length - 1)]);
   }
 });
 const SUN_R = 28;
-const makeSun = () => baked(SUN_R * 2 + 1, SUN_R * 2 + 1, (c) => {
+const makeSun = () => plot(SUN_R * 2 + 1, SUN_R * 2 + 1, (dot) => {
   for (let y = -SUN_R; y <= SUN_R; y++) for (let x = -SUN_R; x <= SUN_R; x++) if (x * x + y * y <= SUN_R * SUN_R + 8) {
     const v = (y + SUN_R) / (SUN_R * 2) * 3, i = Math.min(3, Math.floor(v) + (dither(x + 40, y + 40, v % 1) ? 1 : 0));
-    px(c, x + SUN_R, y + SUN_R, ["#fffdee", "#fff6c4", "#ffe98f", "#ffd45e"][i]);
+    dot(x + SUN_R, y + SUN_R, ["#fffdee", "#fff6c4", "#ffe98f", "#ffd45e"][i]);
   }
 });
 
@@ -126,14 +138,22 @@ function elmTree(): Tint {
 /** One red bird in the elm, the only thing awake. */
 const cardinal = () => { const a = new Art(14, 12, 6, 11); a.rows(-6, -10, ["......r.....", ".....rr.....", "....rrRr....", "....rkkRoo..", "...rrkkRo...", "..rrrrRR....", ".rdrrRRR....", "rrddrRR.....", "rr.dd.......", "r..b.b......"], { r: "#a01c2f", R: "#d84a50", d: "#7a0f22", k: "#1c1224", o: "#f0a03a", b: "#4b3226" }); return new Tint(a); };
 
-export function kuviaScene() {
-  const strips = new Map<number, Sprite[]>(), town = new Tint(city()), mid = new Tint(roofs()), lake = water(), cloud = clouds(), near = front(), metra = train(), birds = firebird(), loop = new Tint(downtown()), elm = elmTree(), red = cardinal();
-  const places = Array.from({ length: 8 }, (_, i) => { const p = build(i); return { lamps: p.lamps, naps: p.naps, art: new Tint(p.art), back: p.back && new Tint(p.back), reach: [p.left, p.left + p.art.w] }; });
+export function* kuviaScene(): Baking {
+  // Everything is drawn the first time it is needed. What comes later in the walk is made ahead of time, below.
+  const strips = new Map<number, Sprite[]>(), town = lazy(() => new Tint(city())), lake = lazy(water), cloud = lazy(clouds), near = lazy(front), metra = lazy(train), birds = lazy(firebird), loop = lazy(() => new Tint(downtown())), elm = lazy(elmTree), red = lazy(cardinal);
+  const places = Array.from({ length: 8 }, (_, i) => ({ reach: reach(i), ...parts((function* () { const p = yield* build(i); return { lamps: p.lamps, naps: p.naps, art: new Tint(p.art), back: p.back && new Tint(p.back) }; })()) }));
   const who = cast();
-  const sunDisc = makeSun(), glow = pool(30, 1, ["#170d06", "#2a1809", "#4a2c0e"]), ground = pool(40, 0.36, ["#1f1206", "#3a220a", "#5e3a10"]), halo = pool(96, 1, ["#140a06", "#1e100a", "#2c190c", "#3d2410"]), blaze = pool(72, 1, ["#120d04", "#241a08", "#3c2c10", "#5a4418"]);
-  let G = 0, fx = 0, seen = -1, bump = 0;
+  const sunDisc = lazy(makeSun), glow = pool(30, 1, ["#170d06", "#2a1809", "#4a2c0e"]), ground = pool(40, 0.36, ["#1f1206", "#3a220a", "#5e3a10"]), halo = lazy(() => pool(96, 1, ["#140a06", "#1e100a", "#2c190c", "#3d2410"])), blaze = lazy(() => pool(72, 1, ["#120d04", "#241a08", "#3c2c10", "#5a4418"]));
+  let ahead: (number | (() => unknown))[] | undefined; // numbers are places
+  let G = 0, fx = 0, seen = -1, bump = -1;
   const joined = who.parade.map(() => -1);
-  const queue: (() => void)[] = [];
+  const queue: (() => boolean | void)[] = [];
+  /** Lines up a drawing to be recoloured for hour q. Answers true if there was nothing to do. */
+  const later = (get: () => Tint | undefined, q: number) => queue.push(() => { const l = get(); if (!l || l.has(q)) return true; l.key(q); });
+  // The home screen first.
+  yield; const mid = new Tint(yield* roofs());
+  while (places[0].step()) yield;
+  for (const get of [town, () => mid, cloud, near, () => places[0].get().art]) { yield; get(); yield; get().key(0); }
 
   return (c: Ctx, f: Frame) => {
     const { w, h, pos, calm } = f, t = Math.max(0, f.t), d = clamp(pos / 100, 0, 7), P = pos * STEP, p = f.panel;
@@ -149,9 +169,10 @@ export function kuviaScene() {
 
     // 1. Sky, stars, moon, sun, clouds.
     const k = Math.min(6, Math.floor(d)), fr = d - k, sy = hz + 1 - SKY_H;
-    let skies = strips.get(SKY_H); if (!skies) strips.set(SKY_H, (skies = SKY.map((_, q) => skyStrip(q, SKY_H))));
+    let skies = strips.get(SKY_H); if (!skies) strips.set(SKY_H, (skies = []));
+    const sky = (q: number) => (skies[q] ??= skyStrip(q, SKY_H));
     if (sy > 0) rect(c, 0, 0, w, sy, mix(SKY[k][0], SKY[k + 1][0], fr));
-    for (const [s, al] of [[skies[k], 1], [skies[k + 1], fr]] as const) if (al > 0.004) { c.globalAlpha = al; for (let x = 0; x < w; x += 64) blit(c, s, x, sy); }
+    for (const [q, al] of [[k, 1], [k + 1, fr]] as const) if (al > 0.004) { c.globalAlpha = al; for (let x = 0; x < w; x += 64) blit(c, sky(q), x, sy); }
     c.globalAlpha = 1;
     const starry = clamp(1 - (d - 1.5) / 3.6);
     if (starry > 0) for (let i = 0; i < (w * hz) / 420; i++) {
@@ -162,31 +183,31 @@ export function kuviaScene() {
       if (b < 0.045 || (tw && b < 0.2)) { c.fillStyle = "#8f9fd4"; c.fillRect(x - 1, Math.floor(y), 3, 1); c.fillRect(x, Math.floor(y) - 1, 1, 3); c.fillStyle = "#fffbe8"; c.fillRect(x, Math.floor(y), 1, 1); }
     }
     const up = ease((d - 6.15) / 0.85), risen = up * 40 + (f.phase === "done" && !calm ? Math.min(6, f.since * 0.5) : 0), sx = Math.round(fx + clamp(w * 0.27, 62, 96)), sunY = Math.round(hz + 30 - risen);
-    if (d > 3.6 && up < 1) { c.globalCompositeOperation = "lighter"; c.globalAlpha = clamp((d - 3.6) / 2.6) * (1 - up); blit(c, halo, sx - 96, sunY - 96); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; }
-    cloud.draw(c, -((P * 0.06 + (calm ? 0 : t * 0.7)) % 620), hz - 112, d); cloud.draw(c, 620 - ((P * 0.06 + (calm ? 0 : t * 0.7)) % 620), hz - 112, d);
+    if (d > 3.6 && up < 1) { c.globalCompositeOperation = "lighter"; c.globalAlpha = clamp((d - 3.6) / 2.6) * (1 - up); blit(c, halo(), sx - 96, sunY - 96); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; }
+    cloud().draw(c, -((P * 0.06 + (calm ? 0 : t * 0.7)) % 620), hz - 112, d); cloud().draw(c, 620 - ((P * 0.06 + (calm ? 0 : t * 0.7)) % 620), hz - 112, d);
     if (d < 5) moon(c, Math.round(fx + (w > h ? 92 : 74) - d * 24), Math.round((w > h ? Math.max(34, hz - 88) : Math.max(f.phase === "home" ? 100 : 66, hz - 116)) + d * 13), clamp(((w > h ? 3 : 5) - d) / (w > h ? 0.7 : 1.2)));
-    if (up > 0) { c.globalCompositeOperation = "lighter"; c.globalAlpha = up; blit(c, blaze, sx - 72, sunY - 72); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; blit(c, sunDisc, sx - SUN_R, sunY - SUN_R); }
+    if (up > 0) { c.globalCompositeOperation = "lighter"; c.globalAlpha = up; blit(c, blaze(), sx - 72, sunY - 72); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; blit(c, sunDisc(), sx - SUN_R, sunY - SUN_R); }
     if (d < 4 && !calm) plane(c, t, w, hz);
 
     // 2 and 3. Horizon city, the lake, then the rest of campus.
-    town.draw(c, -P * 0.18 - 160 * clamp(d - 5.6) , hz, d);
-    if (d > 5) loop.draw(c, fx - 66 + (7 * GAP - P) * 0.18, hz, d);
+    town().draw(c, -P * 0.18 - 160 * clamp(d - 5.6) , hz, d);
+    if (d > 5) loop().draw(c, fx - 66 + (7 * GAP - P) * 0.18, hz, d);
     rect(c, 0, hz, w, g - hz, mix(mix(named("fa0", k), named("fa0", k + 1), fr), "#101030", 0.12));
     // The lake starts where the tracks end.
     const coast = Math.round(cx + 6.5 * GAP);
     if (coast < w) {
       c.save(); c.beginPath(); c.rect(coast, 0, w - coast, h); c.clip();
-      for (let x = -((P * 0.3) % 320); x < w; x += 320) lake.draw(c, x, hz, d);
+      for (let x = -((P * 0.3) % 320); x < w; x += 320) lake().draw(c, x, hz, d);
       if (up > 0.05) glitter(c, t, sx, hz, g - hz, up, calm);
       c.restore();
     }
     if (coast > 0) { c.save(); c.beginPath(); c.rect(0, 0, coast, h); c.clip(); mid.draw(c, -P * 0.45, g - 12, d); c.restore(); }
 
     // 4. The walk itself.
-    const inView = places.map((q, i) => ({ q, x: cx + i * GAP, i })).filter(({ q, x }) => x + q.reach[1] > 0 && x + q.reach[0] < w);
+    const inView = places.map((q, i) => ({ q, x: cx + i * GAP, i })).filter(({ q, x }) => x + q.reach[1] > 0 && x + q.reach[0] < w).map((v) => ({ ...v, q: v.q.get() }));
     for (const { q, x, i } of inView) {
       if (q.back) q.back.draw(c, x, g, d);
-      if (i === 6) { const run = (t * 74) % 1100; c.save(); c.beginPath(); c.rect(x - 196, 0, 385, h); c.clip(); metra.draw(c, x + run - 460, g - 64, d); if (!calm && hash(Math.floor(t * 12), 5) > 0.86 && run < 540) rect(c, x + run - 460 + 107, g - 93, 2, 2, "#d8ecff"); c.restore(); }
+      if (i === 6) { const run = (t * 74) % 1100; c.save(); c.beginPath(); c.rect(x - 196, 0, 385, h); c.clip(); metra().draw(c, x + run - 460, g - 64, d); if (!calm && hash(Math.floor(t * 12), 5) > 0.86 && run < 540) rect(c, x + run - 460 + 107, g - 93, 2, 2, "#d8ecff"); c.restore(); }
       q.art.draw(c, x, g, d);
     }
     if (g + DOWN < h) rect(c, 0, g + DOWN, w, h - g - DOWN, mix(named("wa1", k), named("wa1", k + 1), fr));
@@ -242,17 +263,28 @@ export function kuviaScene() {
     const wind = clamp(1 - Math.abs(d - 5) / 0.8);
     if (wind > 0 && !calm) for (let i = 0; i < 46 * wind; i++) { const L = 5 + hash(i, 1) * 16, x = w + 30 - ((t * (90 + hash(i, 2) * 90) + hash(i, 3) * 900) % (w + 60)), y = g - 40 + hash(i, 4) * 70 + Math.sin(t * 2 + i) * 2; rect(c, x, y, L, 1, i % 3 ? "#e9b9cf" : "#fbe3dc"); }
     flakes(c, t, w, h, clamp(1 - (d - 3) / 3.4) * 0.5, P, d);
-    const nx = -((P * 1.5 + 880) % 900), ny = (f.phase === "home" && w > h ? h - 3 : Math.max(h, g + 112)) + Math.round(clamp(d - 5.6) * 60); if (d < 6.6) { near.draw(c, nx, ny, d); if (nx + 900 < w) near.draw(c, nx + 900, ny, d); }
+    const nx = -((P * 1.5 + 880) % 900), ny = (f.phase === "home" && w > h ? h - 3 : Math.max(h, g + 112)) + Math.round(clamp(d - 5.6) * 60); if (d < 6.6) { near().draw(c, nx, ny, d); if (nx + 900 < w) near().draw(c, nx + 900, ny, d); }
     if (w < h && f.phase !== "home" && f.phase !== "done" && g > 235) {
       const by = Math.round(Math.max(84, hz - 172)), step = GAP * 1.2;
-      for (let i = Math.max(0, Math.floor(d) - 1); i <= Math.min(5, d + 2); i++) { const X = (i & 1 ? w + 15 : -15) + i * step - P * 1.2; if (X > -290 && X < w + 290) { elm.draw(c, X, by, d); if (!(i & 1)) red.draw(c, X + 80, by + 4 + (calm || t % 5 > 0.3 ? 0 : -1), d); } }
+      for (let i = Math.max(0, Math.floor(d) - 1); i <= Math.min(5, d + 2); i++) { const X = (i & 1 ? w + 15 : -15) + i * step - P * 1.2; if (X > -290 && X < w + 290) { elm().draw(c, X, by, d); if (!(i & 1)) red().draw(c, X + 80, by + 4 + (calm || t % 5 > 0.3 ? 0 : -1), d); } }
     }
     if (d > 6) motes(c, t, w, g, d - 6, calm);
 
-    // Recolour what is needed next, one drawing at a time, while nothing moves.
-    if (!moving && s > 0.4) {
-      if (!queue.length && bump !== f.target) { bump = f.target; const b = Math.floor(d); for (let i = b - 1; i <= b + 3; i++) for (let q = b; q <= Math.min(7, b + 2); q++) { const pl = places[i]; if (pl) { if (!pl.art.has(q)) queue.push(() => pl.art.key(q)); if (pl.back && !pl.back.has(q)) queue.push(() => pl.back!.key(q)); } if (i === b) for (const l of [mid, town, cloud, near, lake]) if (!l.has(q)) queue.push(() => l.key(q)); } }
-      queue.shift()?.();
+    // Make what comes later in the walk, one part per frame, also on the way: a player can walk off as soon as there is a picture.
+    // Then recolour what is needed next, one drawing at a time, while nothing moves.
+    const tall = w < h; // only tall screens have room for the elm
+    ahead ??= [1, ...(tall ? [elm] : []), 2, loop, ...(tall ? [red] : []), 3, birds, halo, 4, lake, 5, metra, 6, sunDisc, blaze, 7];
+    const a = ahead[0];
+    if (a !== undefined) { if (typeof a === "number" ? !places[a].step() : (a(), true)) ahead.shift(); }
+    else if (!moving && s > 0.4) {
+      if (!queue.length && bump !== f.target) {
+        bump = f.target; const b = Math.floor(d);
+        for (let i = b - 1; i <= b + 3; i++) for (let q = b; q <= Math.min(7, b + 2); q++) {
+          const pl = places[i]; if (pl) { later(() => pl.get().art, q); later(() => pl.get().back, q); }
+          if (i === b) { queue.push(() => { if (skies[q]) return true; sky(q); }); for (const l of [() => mid, town, cloud, near, lake, ...(tall ? [elm, red] : []), ...(b > 3 ? [loop, metra] : [])]) later(l, q); }
+        }
+      }
+      while (queue.length && queue.shift()!()); // skip what is there already
     }
   };
 
@@ -308,10 +340,10 @@ export function kuviaScene() {
   }
   function bird(c: Ctx, ax: number, g: number, fx: number, s: number, calm: boolean) {
     const u = calm ? 1 : ease(clamp((s - 0.1) / 1.5)), tx = fx + 36, ty = Math.max(80, g - 78), X = lerp(ax, tx, u) - Math.sin(u * Math.PI) * 52 + (calm ? 0 : Math.sin(s * 0.9) * 8 * u), Y = lerp(g - 20, ty, u) + (calm ? 0 : Math.sin(s * 1.8) * 4 * u);
-    c.globalCompositeOperation = "lighter"; c.globalAlpha = 0.95 * u; blit(c, halo, X - 96, Y - 96); c.globalAlpha = u; blit(c, ground, X - 40, g - 13); c.globalAlpha = 1; c.globalCompositeOperation = "source-over";
+    c.globalCompositeOperation = "lighter"; c.globalAlpha = 0.95 * u; blit(c, halo(), X - 96, Y - 96); c.globalAlpha = u; blit(c, ground, X - 40, g - 13); c.globalAlpha = 1; c.globalCompositeOperation = "source-over";
     // Sparks trail off the tail and go out in the snow.
     for (let i = 0; i < 60; i++) { const b = (hash(i, 1) * 2.4 + s) % 2.4, q = b / 2.4, bx = X - 70 + hash(i, 2) * 84 - q * 14 + Math.sin(b * 3 + i) * 4, by = Y + 6 + hash(i, 4) * 8 + q * q * (g - Y); if (u < 0.5 && i > 20) continue; const z = q < 0.45 && i % 3 === 0 ? 2 : 1; rect(c, bx, by, z, z, q < 0.3 ? "#fff0a6" : q < 0.6 ? "#ffb03a" : "#e0562c"); }
-    if (u > 0.1) blit(c, birds[Math.floor(s * (calm ? 0 : 5)) % 4], X - 92, Y - 66);
+    if (u > 0.1) blit(c, birds()[Math.floor(s * (calm ? 0 : 5)) % 4], X - 92, Y - 66);
   }
   function flakes(c: Ctx, t: number, w: number, h: number, amount: number, P: number, d: number) {
     const n = Math.floor(((w * h) / 700) * amount); const col = d < 3 ? ["#c9d8f4", "#8fa3d2"] : ["#ffe9ec", "#c9a6cc"];

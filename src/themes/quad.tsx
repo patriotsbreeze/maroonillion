@@ -1,6 +1,5 @@
 import "./quad.css";
 import { Portrait } from "./quad/portrait";
-import { overworld } from "./quad/scene";
 import type { Station, Theme } from "./types";
 
 const stations: Station[] = [
@@ -25,6 +24,6 @@ export const quad: Theme = {
     "A wrong guess costs time and nothing else. Your first right answer locks in.",
     "Points move Ash along the map, from Cobb Gate to the lake. One run a day, new prompts at midnight Chicago time.",
   ],
-  scene: () => overworld(stations),
+  scene: () => import("./quad/scene").then((m) => m.overworld(stations)),
   extra: ({ phase, points, score }) => <Portrait phase={phase} points={points} score={score} area={stations.filter((s) => score >= s.at).at(-1)!.name} />,
 };
