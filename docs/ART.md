@@ -7,7 +7,8 @@ student with real pixel-art skill made it for friends.
 
 ## How it fits together
 - `src/themes/<id>.tsx` exports one `Theme` (see `src/themes/types.ts`). `scene()` is called once: bake
-  sprites there. It returns `draw(ctx, frame)`, called 60 times a second. Read the comments in types.ts.
+  sprites there. It gives back `draw(ctx, frame)`, called 60 times a second. Load the art with `import()` and
+  bake in slices (a generator that yields), so that the page never freezes. Read the comments in types.ts.
 - `src/themes/<id>.css` restyles the interface. Scope every rule under `[data-theme="<id>"]`.
   `src/app/base.css` holds the structure and the CSS variables to override. Markup is in
   `src/components/Game.tsx`, mirrored in `src/components/Studio.tsx`.

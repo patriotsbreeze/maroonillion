@@ -70,7 +70,7 @@ if (part === "load") {
       await d.send("Network.emulateNetworkConditions", { offline: false, latency: 150, downloadThroughput: 1.6e6 / 8, uploadThroughput: 75e4 / 8 });
       await d.send("Emulation.setCPUThrottlingRate", { rate: 4 });
       const t = performance.now(); await page.goto(`${base}/${v}`, { waitUntil: "commit" });
-      await page.waitForSelector(".start .go", { timeout: 30000 }); const ready = performance.now() - t; await page.waitForTimeout(800);
+      await page.waitForSelector(".start .go:enabled", { timeout: 30000 }); const ready = performance.now() - t; await page.waitForTimeout(800);
       const m = await page.evaluate(() => new Promise((ok) => { let lcp = 0; new PerformanceObserver((l) => { for (const e of l.getEntries()) lcp = e.startTime; }).observe({ type: "largest-contentful-paint", buffered: true });
         setTimeout(() => ok({ fcp: performance.getEntriesByName("first-contentful-paint")[0]?.startTime ?? 0, lcp, long: performance.getEntriesByType("longtask").length }), 100); }));
       got.push({ ready, fcp: m.fcp, lcp: m.lcp, kb: total / 1024, n, js: (size.Script ?? 0) / 1024, css: (size.Stylesheet ?? 0) / 1024, font: (size.Font ?? 0) / 1024 }); await c.close();
