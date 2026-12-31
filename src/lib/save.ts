@@ -7,6 +7,8 @@ export type Save = {
   live: { token: string; day: number; mode: "daily" | "archive"; picks: SavedPick[] } | null;
   /** Finished runs that the board has not confirmed yet. They are sent again until it has. */
   owed: Owed[];
+  /** The finished day 0 run, until its player has said what they thought of it. */
+  day0?: string;
 };
 export type Owed = { token: string; day: number; name: string; house: string };
 let space = "live";

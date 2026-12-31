@@ -19,7 +19,7 @@ ul, ol { list-style: none; padding: 0; }
 
 .game { position: fixed; inset: 0; height: var(--vvh, 100dvh); display: grid; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-[tabindex="-1"]:focus { outline: 0; }
+main [tabindex="-1"]:focus { outline: 0; }
 .game > section { grid-area: 1 / 1; position: relative; min-height: 0; }
 .bar { position: absolute; inset: 0 0 auto; z-index: 5; display: flex; gap: 8px; align-items: center; padding: max(12px, env(safe-area-inset-top)) 14px 0; }
 .bar .gap { flex: 1; }
@@ -68,7 +68,7 @@ ul, ol { list-style: none; padding: 0; }
 .prompt { font: 400 clamp(26px, 4.4vw, 34px)/1.08 var(--ui); text-wrap: balance; }
 .hint { color: var(--dim); font-size: 18px; margin-top: -6px; }
 .guess { width: 100%; height: 54px; font-size: 24px; padding: 0 14px; background: #fff; border: var(--edge) solid var(--line); border-radius: 0; }
-.guess:read-only { position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px; padding: 0; }
+main .guess:read-only { position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px; padding: 0; }
 .nope { color: #a31621; font-size: 19px; } .close { font-size: 20px; } .close button { display: inline; text-align: left; text-decoration: underline; color: var(--accent); }
 html[data-keys] .ask:has(.nope, .close) .hint { display: none; }
 [data-shake="0"] { animation: shake-a 0.25s steps(5); } [data-shake="1"] { animation: shake-b 0.25s steps(5); }
@@ -134,7 +134,7 @@ html[data-keys] .ask:has(.nope, .close) .hint { display: none; }
 /* A phone on its side, or a zoomed laptop window: let the page scroll and give the card the room. */
 @media (max-height: 480px) {
   .home, .play { overflow: hidden auto; }
-  .game .home { padding-top: 60px; justify-content: flex-start; } .game .home .logo { font-size: clamp(36px, 8vw, 56px); } .game .home .tag { display: none; } .game .home .start { margin-top: 10px; }
+  main.game .home { padding-top: 60px; justify-content: flex-start; } main.game .home .logo { font-size: clamp(36px, 8vw, 56px); } main.game .home .tag { display: none; } main.game .home .start { margin-top: 10px; } main.game .start:has(.who) .opens { font-size: clamp(13px, 2.1vw, 18px); }
   .play { justify-content: safe flex-end; }
 }
 @media (prefers-reduced-motion: reduce) {

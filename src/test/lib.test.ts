@@ -115,7 +115,7 @@ describe("schedule", () => {
 describe("names", () => {
   it("cleans", () => {
     expect(cleanName("  Ash   <b> ")).toBe("Ash b");
-    expect(cleanName("")).toBeNull();
+    expect(cleanName("")).toBeNull(); expect(cleanName("\u3164\u115F")).toBeNull(); expect(cleanName("fu\u3164ck")).toBe("Anonymous Maroon");
     expect(cleanName("sh1t head")).toBe("Anonymous Maroon");
     for (const n of ["Dickens", "Harshit", "Nazir", "Yamashita", "Slutsky", "Kikelomo", "Josh Itzkowitz", "Zoë", "李明"]) expect(cleanName(n)).toBe(n);
     for (const n of ["ni99er", "niqqer", "nıgger", "fu\u0441k", "asshole", "KKK", "f a g", "n i g g e r"]) expect(cleanName(n), n).toBe("Anonymous Maroon");

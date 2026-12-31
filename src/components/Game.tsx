@@ -62,7 +62,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
 
   const page = useRef<HTMLElement>(null), panel = useRef<HTMLDivElement>(null), input = useRef<HTMLInputElement>(null), prime = useRef<HTMLInputElement>(null), barFill = useRef<HTMLElement>(null), startButton = useRef<HTMLButtonElement>(null), nextButton = useRef<HTMLButtonElement>(null), result = useRef<HTMLHeadingElement>(null);
   const ends = useRef(0), endsWall = useRef(0), busy = useRef(false), shownAt = useRef(0), skew = useRef(0), timedOut = useRef(false), textNow = useRef("");
-  const mine = useRef<Save | null>(null), run = useRef(0), skipped = useRef(false), closeAt = useRef(0), sharing = useRef(false);
+  const mine = useRef<Save | null>(null), run = useRef(0), skipped = useRef(false), closeAt = useRef(0), closeTo = useRef(""), sharing = useRef(false);
   const fails = useRef(0), retryAt = useRef(0), tries = useRef(0), again = useRef<ReturnType<typeof setTimeout>>(undefined);
   const heard = useRef<{ at: number; now: number; tick: number }>(null), known = useRef(status); // what the server last said about the time, and the status on screen
   const flying = useRef(""), queued = useRef(""); // the guess being checked, and one typed in the meantime
@@ -194,7 +194,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
     fails.current = 0; retryAt.current = 0; skipped.current = false; queued.current = "";
     setAsk(a); setToken(a.token); setText(""); setClose(null); setNote(""); setOut(null); setMissed([]); setSent([]);
     ends.current = performance.now() + a.left; endsWall.current = Date.now() + a.left; timedOut.current = false; shownAt.current = performance.now();
-    setLeft(Math.ceil(a.left / 1000)); setPhase("ask");
+    setLeft(Math.ceil(a.left / 1000)); setSheet(null); setPhase("ask"); // no sheet over a question while its clock runs
   }, [update]);
 
   /** Milliseconds left. The first clock can stop while a phone sleeps and the second can be changed, so believe the lower one. */
@@ -203,7 +203,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
   const finishRun = useCallback(async (tok: string, m: Mode, d: number) => {
     const me = run.current, who = mine.current?.player, r = await (m === "daily" ? toBoard(tok, d) : post<Recap>("finish", { token: tok }));
     if (m !== "warmup" && who === mine.current?.player) update((x) => ({
-      ...x, live: null,
+      ...x, live: null, ...(m === "daily" && d === 0 ? { day0: tok } : {}),
       days: m === "daily" ? record(x.days, d, r.score, r.picks) : x.days[d]?.ranked ? x.days : { ...x.days, [d]: { score: r.score, picks: r.picks, ranked: false, at: Date.now() } },
     }));
     if (me !== run.current) return;
@@ -271,7 +271,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
           if (me !== run.current) return;
           play("miss"); wrong = true;
           const drop = () => { if (!second) setClose(null); }; // a suggestion that nobody had time to read stays
-          if (r.result === "close") { setClose(r.suggestion); setNote(""); closeAt.current = performance.now(); }
+          if (r.result === "close") { setClose(r.suggestion); setNote(""); closeAt.current = performance.now(); closeTo.current = guess; }
           else if (r.many) { drop(); setNote(`More than one answer fits “${brief(guess.trim())}”. Be more specific.`); setShake((n) => n + 1); }
           else { drop(); setMissed((x) => [...new Set([...x, guess.trim()])].slice(-3)); setNote(`“${brief(guess.trim())}” is not on our list. Try another.`); setShake((n) => n + 1); if (textNow.current === guess) input.current?.select(); }
           return;
@@ -298,7 +298,8 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
       if (me === run.current) {
         lock("");
         const q = queued.current; queued.current = "";
-        if (q && wrong && timeLeft() > 0) void send(q, false, true);
+        // At zero the clock sends what is in the box. If that is something else by now, this one was still entered in time and goes first.
+        if (q && wrong && (timeLeft() > 0 || q.trim() !== textNow.current.trim())) void send(q, false, true);
       }
     }
   }, [ask, day, mode, phase, picks, token, update, lock, timeLeft, toBoard]);
@@ -338,11 +339,14 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
     addEventListener("keydown", f); return () => removeEventListener("keydown", f);
   }, [phase, next, sheet]);
 
-  const submit = (e: FormEvent) => { e.preventDefault(); if (phase === "reveal") void next(); else if (!close) void send(text); else if (performance.now() - closeAt.current > 350) void send(close); };
+  const accept = () => { if (close && performance.now() - closeAt.current > 350) void send(close); };
+  /** Enter takes a suggestion only while the guess it was for is still in the box. */
+  const submit = (e: FormEvent) => { e.preventDefault(); if (phase === "reveal") void next(); else if (!close || (text.trim() && text !== closeTo.current)) void send(text); else accept(); };
   /** Opens today's results from the card. If the player left before seeing them, the run is still there and the rest comes in from the server. */
   const look = () => {
     const l = save?.live, tok = l?.mode === "daily" && l.day === today ? l.token : "";
-    setToken(tok); setMode("daily"); setDay(today); setPicks(doneToday?.picks ?? []); setRecap(null); setPhase("done");
+    leave(); // a run that is still loading must not open over this one
+    setToken(tok || (today === 0 && save?.day0) || ""); setMode("daily"); setDay(today); setPicks(doneToday?.picks ?? []); setRecap(null); setPhase("done");
     if (tok) void finishRun(tok, "daily", today).catch(() => {});
   };
   const home = () => { leave(); void refresh(); };
@@ -406,7 +410,11 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
               </>
             ) : (
               <>
-                {early && <p className="opens">Day 0 is open. Day 1 is Tuesday, January 5</p>}
+                {early && <>
+                  <p className="opens" suppressHydrationWarning>Day 0 is open. Day 1 is Tuesday, January 5</p>
+                  {/* A copy of the page made before midnight may still be served for some minutes after it. */}
+                  <script dangerouslySetInnerHTML={{ __html: `if(Date.now()>=${status.launchAt})document.currentScript.previousElementSibling.hidden=true` }} />
+                </>}
                 {/* All of this is in the page before the save is loaded, so nothing can be typed or pressed until then. */}
                 <div className="who">
                   <label>Name<input value={save?.name ?? ""} disabled={!save} maxLength={16} placeholder="For the board" autoComplete="off"
@@ -458,7 +466,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
               <input ref={input} className="guess" value={text} readOnly={phase === "reveal"} aria-label="Your answer" aria-describedby="prompt hint" placeholder="Your answer" enterKeyHint={phase === "reveal" ? "next" : "go"}
                 autoCorrect="off" autoCapitalize="off" spellCheck={false} maxLength={80} autoFocus
                 onChange={(e) => { setText(e.target.value); setClose(null); setNote(""); }} />
-              {close && <p className="close" role="status">Did you mean <button type="submit" onMouseDown={keepFocus}>{close}</button>?</p>}
+              {close && <p className="close" role="status">Did you mean <button type="button" onMouseDown={keepFocus} onClick={accept}>{close}</button>?</p>}
               {note && <p className="nope" role="status">{note}</p>}
               <div className="row">
                 {phase === "ask" ? <>
@@ -488,7 +496,7 @@ export function Game({ theme, switcher, pass, guess }: { theme: Theme; switcher?
             </ol>
             {recap?.standing && recap.standing.players > 1 && <p className="fact">You are {recap.standing.above + 1} of {recap.standing.players} so far.</p>}
             {problem && <p className="problem" role="alert">{problem}</p>}
-            {day === 0 && mode === "daily" && token && <Feedback token={token} />}
+            {day === 0 && mode === "daily" && token && <Feedback token={token} onSent={() => update((s) => ({ ...s, day0: undefined }))} />}
             <div className="row">
               <button type="button" className="go" onClick={() => void share()}>{copied ? "Copied" : "Share"}</button>
               {mode === "daily" && <button type="button" className="chip" onClick={() => setSheet("board")}>Board</button>}

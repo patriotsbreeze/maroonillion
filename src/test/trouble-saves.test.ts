@@ -24,6 +24,21 @@ describe("a database in trouble", () => {
     expect(fake.count()).toEqual({ GetItem: 1, TransactWriteItems: 1, UpdateItem: 7, Query: 1 }); // the seven are the tallies, counted after the reply
     expect((await board(null, false)).top).toEqual([{ name: "Ash", house: null, score }]);
   });
+  it("puts the player on the board although their first start was lost and their second was refused", async () => {
+    fake.table.clear(); const store = db.__store = new DynamoStore("t"), player = someone(), first = await begin({ player, first: true }); // the reply never came
+    vi.spyOn(store, "openRun").mockRejectedValueOnce(new Error("refused"));
+    const second = await begin({ player, first: true }); expect(open(second.token)!.id).toBe(open(first.token)!.id);
+    expect(open((await begin({ player: someone() })).token)!.id).not.toBe(open(first.token)!.id);
+    const token = await play(player); expect(await finish({ token, name: "Ash" })).toMatchObject({ saved: true });
+    expect((await board(null, false)).top.map((x) => x.name)).toEqual(["Ash"]);
+  });
+  it("does not give a new clock when the write that started it was lost", async () => {
+    fake.table.clear(); const store = db.__store = new DynamoStore("t");
+    vi.spyOn(store, "openRun").mockRejectedValueOnce(new Error("refused"));
+    const s = await begin({ player: someone(), first: true }); expect(s.ask!.left).toBe(25000);
+    vi.setSystemTime(LIVE + 20000);
+    expect((await ask({ token: s.ask!.token })).left).toBeLessThanOrEqual(5000);
+  });
   it("tries to save after the reply in the pause too, when nobody is waiting", async () => {
     const s = new FileStore(null); db.__store = s; const token = await play(someone());
     vi.spyOn(s, "finish").mockRejectedValueOnce(new Error("gone"));

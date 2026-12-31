@@ -54,15 +54,15 @@ function Bench({ q, theme }: { q: Record<string, string>; theme: Theme }) {
             {extra}
             <div className="meta"><span>No. 1 · {index + 1} of 7</span><span className="cat">Hyde Park</span></div>
             {phase === "ask" && <div className="time"><i style={{ transform: "scaleX(0.6)" }} /><b>15</b></div>}
-            <h2 className="prompt">Name a Metra Electric stop between downtown and Hyde Park.</h2>
-            {phase === "ask" && <p className="hint">Current stations only.</p>}
+            <h2 className="prompt">Name a planet that is farther from the Sun than the Earth.</h2>
+            {phase === "ask" && <p className="hint">Dwarf planets do not count.</p>}
             {phase === "reveal" && (
               <div className="verdict" data-tier={tier}>
-                <p className="answer">{tier ? "McCormick Place" : "Time's up"}</p>
+                <p className="answer">{tier ? "Saturn" : "Time's up"}</p>
                 <p className="tier"><i className="gem" />{theme.tiers[tier]}<b>+{tier}</b></p>
-                {tier > 0 && <p className="fact">The platform sits underneath the convention center.</p>}
-                <p className="deeper">Deeper cut: <b>18th Street</b> (100)</p>
-                {tier > 0 && <a className="src" href="#">Source: Metra station list</a>}
+                {tier > 0 && <p className="fact">It is light enough that it would float in water.</p>}
+                <p className="deeper">Deeper cut: <b>Neptune</b> (100)</p>
+                {tier > 0 && <a className="src" href="#">Source: List of planets</a>}
               </div>
             )}
             <form>
@@ -77,7 +77,7 @@ function Bench({ q, theme }: { q: Record<string, string>; theme: Theme }) {
         <section className="end"><div className="card done" ref={panel}>
           {extra}<p className="meta"><span>No. 1</span><span>01/05</span></p>
           <h2 className="total"><b>{pos}</b><small>/ 700</small></h2><p className="landed">{here.name}</p><p className="fact">{here.line}</p>
-          <ol className="picks">{points.map((p, i) => <li key={i} data-tier={p}><i className="gem" /><span><small>Name a UChicago library.</small>{p ? "Eckhart Library" : "No answer"}{p < 100 && <em>Rarest: Yerkes Observatory Library</em>}</span><b>{p}</b></li>)}</ol>
+          <ol className="picks">{points.map((p, i) => <li key={i} data-tier={p}><i className="gem" /><span><small>Name a planet.</small>{p ? "Saturn" : "No answer"}{p < 100 && <em>Rarest: Neptune</em>}</span><b>{p}</b></li>)}</ol>
           <div className="row"><button className="go">Share</button><button className="chip">Board</button><button className="chip">{theme.words.again}</button></div>
         </div></section>
       )}

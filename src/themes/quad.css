@@ -145,3 +145,9 @@
   html[data-keys] [data-theme="quad"] .ask:has(.nope, .close) .time { grid-column: 1 / -1; }
 }
 @media (max-width: 720px) { html[data-keys] [data-theme="quad"][data-phase="reveal"] .ask :is(.face, .battle) { display: none; } }
+/* Day 0: the feedback box goes above the buttons, across the card */
+@media (min-width: 721px) {
+  [data-theme="quad"] .done > .feedback { grid-column: 1 / -1; grid-row: 8; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; padding: 4px 0 6px; border: 0; } [data-theme="quad"] form.feedback > .fact { max-width: 9.5em; line-height: 1.05; } [data-theme="quad"] .feedback > .nope { grid-column: 1 / -1; } [data-theme="quad"] .feels button { padding-inline: 12px; white-space: nowrap; }
+  [data-theme="quad"] .done:has(> .feedback) > .row { grid-row: 9; }
+}
+[data-theme="quad"] .done .meta span:first-child { flex: none; }

@@ -10,7 +10,7 @@ import { CATEGORY_LABEL, GRACE_MS, SECONDS } from "./rules";
 import { glance, soft, store, type Store } from "./store";
 import { statusAt } from "./status";
 import { addDays, chicagoMidnight, dayFromNumber } from "./time";
-import { open, seal, type Run } from "./token";
+import { dailyId, open, seal, type Run } from "./token";
 
 export class GameError extends Error {
   constructor(public status: number, public code: string) { super(code); }
@@ -47,6 +47,7 @@ export async function start(body: Record<string, unknown>, preview: boolean) {
   if (mode === "archive" && !(Number.isInteger(day) && day >= 0 && day < st.today)) throw new GameError(400, "bad_day");
 
   const run: Run = { id: randomUUID(), mode, day, player, i: 0, s: null, p: [], ...(st.preview ? { pre: true } : {}) };
+  if (mode === "daily") run.id = dailyId(boardDay(run), player);
   const prompts = promptsFor(run), first = body.first === true;
   if (first) prepare(prompts[0].answers); // before the clock starts
   const t = now();
@@ -87,7 +88,7 @@ export async function ask(body: Record<string, unknown>) {
 async function show(run: Run, t: number, clock?: number) {
   const prompts = promptsFor(run), prompt = prompts[run.i];
   let began = clock ?? run.s ?? t;
-  if (run.mode === "daily" && clock === undefined) began = await soft((s) => s.startPick(runKey(run), run.i, tallyKey(run, prompt), t), began);
+  if (run.mode === "daily" && clock === undefined) began = await soft((s) => s.startPick(runKey(run), run.i, tallyKey(run, prompt), began), began);
   const sent = now();
   if (began === t) began = sent; // this call started the clock, so the wait for the database is not the player's time
   run.s = began;
@@ -199,7 +200,7 @@ export async function report(body: Record<string, unknown>) {
 
 /** What a tester thought of day 0. One each: sending it again replaces it. */
 export async function feedback(body: Record<string, unknown>) {
-  const run = open(body.token), text = String(body.text ?? "").replace(/\s+/g, " ").trim().slice(0, 300);
+  const run = open(body.token), text = String(body.text ?? "").replace(/[\s\p{Cc}\p{Bidi_Control}]+/gu, " ").trim().slice(0, 300);
   if (!run || run.mode !== "daily" || run.day !== 0 || run.i < promptsFor(run).length || !text) throw new GameError(400, "bad_feedback");
   // Say so if it was not kept, so that the player can send it again.
   if (!(await soft(async (s) => { await s.feedback(run.player, text, now()); return true; }, false))) throw new GameError(503, "server");
