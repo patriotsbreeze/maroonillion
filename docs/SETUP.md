@@ -13,13 +13,14 @@ that asks what they thought. It gives nothing away about day 1. To play day 1 ea
 goes back to the public view. Preview runs have their own board and never touch real scores.
 
 ## Where things are
+- [CODE.md](CODE.md): a map of the code, and the rules that keep it fair, fast and up. Read it before changing code.
 - `content/verified/*.json`: the prompts and answers, with sources. Read [CONTENT.md](CONTENT.md) before editing.
   Day 1 asks the first prompt in each file, day 2 the second, and so on, so reorder a file to plan a day.
 - Answers never reach the browser before you answer. `src/lib/game.ts` judges on the server and keeps the clock.
 - A run travels as a signed token, so the game still works if the database is down. One DynamoDB table
   holds the board, House Cup, "x% said this", and guesses that players say should have counted. `src/lib/dynamo.ts` lists what is in it.
 - Stats, streaks, name, house and an unfinished run are saved in the player's browser.
-- `src/themes/`: the versions. `DEFAULT_THEME` in `src/themes/index.ts` is what the public sees (Kuvia).
+- `src/themes/`: the versions. `DEFAULT_THEME` in `src/themes/names.ts` is what the public sees (Kuvia).
   The others stay reachable at `/?v=descent`, `/?v=elevator` and `/?v=quad`, but only preview visitors get buttons for them.
   [ART.md](ART.md) is the art brief, and `/studio?v=descent&pos=400&phase=reveal&tier=100` freezes any moment.
 
