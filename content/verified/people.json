@@ -118816,5 +118816,5974 @@
     ]
    }
   ]
+ },
+ {
+  "id": "people-mean-girls",
+  "category": "people",
+  "prompt": "Name a character from Mean Girls.",
+  "hint": "One name, not a whole clique. Any movie, or the musical.",
+  "rule": "Accept anyone credited with a name or a distinct role, or named in the dialogue as part of the story, in Mean Girls (2004), Mean Girls 2 (2011), the stage musical or the 2024 film. Off-screen people such as Mr. Duvall's nephew count, and so do small credited groups and Regina's dog. A role that was renamed between versions is one answer. Reject actors' names (except Megan Thee Stallion, who plays herself), the Plastics as a group, celebrities who are only mentioned, cafeteria clique labels such as the cool Asians or JV jocks, and background credits such as Dancer, Marching Band, Teacher, Student, Extra, Asian Nerd, Kid in Classroom, Dodge ball or Party crew.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.themoviedb.org/movie/10625-mean-girls/cast",
+    "title": "Mean Girls (2004), Cast & Crew, TMDB"
+   },
+   {
+    "url": "https://www.themoviedb.org/movie/673593-mean-girls/cast",
+    "title": "Mean Girls (2024), Cast & Crew, TMDB"
+   },
+   {
+    "url": "https://www.themoviedb.org/movie/51481-mean-girls-2/cast",
+    "title": "Mean Girls 2 (2011), Cast & Crew, TMDB"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mean_Girls",
+    "title": "Mean Girls, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mean_Girls_(2024_film)",
+    "title": "Mean Girls (2024 film), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mean_Girls_(musical)",
+    "title": "Mean Girls (musical), Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mean_Girls_2",
+    "title": "Mean Girls 2, Wikipedia"
+   },
+   {
+    "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mean-girls",
+    "title": "Mean Girls (2004) dialogue transcript"
+   },
+   {
+    "url": "https://www.broadwayinhollywood.com/assets/doc/MeanGirlsPlaybillPantages-dd14a8202b.pdf",
+    "title": "Mean Girls national tour program, Pantages Theatre"
+   },
+   {
+    "url": "https://www.cinemablend.com/movies/story-behind--glen-coco-ended-up-in-mean-girls",
+    "title": "How the actor who played Glen Coco ended up in Mean Girls, CinemaBlend"
+   },
+   {
+    "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mean-girls-2",
+    "title": "Mean Girls 2 (2011) dialogue transcript"
+   },
+   {
+    "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mean-girls-2024",
+    "title": "Mean Girls (2024) dialogue transcript"
+   },
+   {
+    "url": "https://www.mtishows.com/full-cast-info/19244012",
+    "title": "Mean Girls, full cast information, Music Theatre International"
+   },
+   {
+    "url": "https://www.allmovie.com/movie/mean-girls-2-am4166/cast-crew",
+    "title": "Mean Girls 2 (2011), cast and crew, AllMovie"
+   },
+   {
+    "url": "https://www.metacritic.com/movie/mean-girls/credits/",
+    "title": "Mean Girls (2004), credits, Metacritic"
+   },
+   {
+    "url": "https://www.cinemablend.com/new/How-Mean-Girls-Got-Dog-Chew-Amy-Poehler-Nipple-68057.html",
+    "title": "How Mean Girls filmed the scene with the dog, CinemaBlend"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Regina George",
+    "tier": 10,
+    "aliases": [
+     "regina",
+     "regina g",
+     "rejina george",
+     "rejina",
+     "queen bee",
+     "regena george"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5,
+     7
+    ],
+    "note": "Rumor has it her hair is insured for $10,000."
+   },
+   {
+    "a": "Cady Heron",
+    "tier": 10,
+    "aliases": [
+     "cady",
+     "caddy",
+     "katie heron",
+     "cady herron",
+     "kady heron",
+     "caty heron",
+     "africa girl",
+     "young cady",
+     "cadie",
+     "caddy heron"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5,
+     7
+    ],
+    "note": "Moves to Evanston because her mom gets tenure at Northwestern."
+   },
+   {
+    "a": "Gretchen Wieners",
+    "tier": 30,
+    "aliases": [
+     "gretchen",
+     "gretchen weiners",
+     "gretchen wiener",
+     "gretchen winners",
+     "grechen",
+     "gretchin",
+     "wieners",
+     "weiners"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5,
+     7
+    ],
+    "note": "Heir to Toaster Strudel. By the end she has joined the Cool Asians."
+   },
+   {
+    "a": "Karen Smith",
+    "tier": 10,
+    "aliases": [
+     "karen",
+     "karen shetty",
+     "shetty",
+     "karen shetti",
+     "karin smith",
+     "weather girl"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     4,
+     5
+    ],
+    "note": "Karen Shetty in the 2024 film. She ends the original as the school's weather girl."
+   },
+   {
+    "a": "Janis Ian",
+    "tier": 30,
+    "aliases": [
+     "janis",
+     "janice",
+     "janice ian",
+     "janis sarkisian",
+     "sarkisian",
+     "janis imiike",
+     "janis imi ike",
+     "imiike",
+     "janis lan"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     4,
+     5
+    ],
+    "note": "Has three last names: Ian in 2004, Sarkisian on stage, 'Imi'ike in 2024."
+   },
+   {
+    "a": "Damian Leigh",
+    "tier": 30,
+    "aliases": [
+     "damian",
+     "damien",
+     "damian hubbard",
+     "damien hubbard",
+     "damien leigh",
+     "hubbard",
+     "damon",
+     "too gay to function"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5,
+     14
+    ],
+    "note": "Just Damian in the 2004 credits. Hubbard in the musical and the 2024 film."
+   },
+   {
+    "a": "Aaron Samuels",
+    "tier": 30,
+    "aliases": [
+     "aaron",
+     "arron samuels",
+     "aron samuels",
+     "erin samuels",
+     "samuels",
+     "aaron samuel",
+     "regina's ex",
+     "cady's boyfriend",
+     "cadys boyfriend"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5,
+     7
+    ],
+    "note": "Ends up at Northwestern, so Cady still sees him on weekends."
+   },
+   {
+    "a": "Glen Coco",
+    "tier": 30,
+    "aliases": [
+     "glenn coco",
+     "glen cocco",
+     "glenn cocco",
+     "glen",
+     "glenn",
+     "coco",
+     "glen cocoa",
+     "you go glen coco"
+    ],
+    "src": [
+     0,
+     7,
+     9
+    ],
+    "note": "Four candy canes, zero lines. The actor stayed on set after a failed audition."
+   },
+   {
+    "a": "Ms. Norbury",
+    "tier": 30,
+    "aliases": [
+     "norbury",
+     "sharon norbury",
+     "mrs norbury",
+     "miss norbury",
+     "norberry",
+     "ms norberry",
+     "tina fey's character",
+     "math teacher",
+     "calculus teacher"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5,
+     7
+    ],
+    "note": "The only man who calls her house is Randy from Chase Visa."
+   },
+   {
+    "a": "Kevin Gnapoor",
+    "tier": 30,
+    "aliases": [
+     "kevin g",
+     "kevin",
+     "kevin ganatra",
+     "ganatra",
+     "gnapoor",
+     "kevin napoor",
+     "kevin ganapoor",
+     "kg",
+     "kev"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     4,
+     7,
+     11
+    ],
+    "note": "The G is silent, per his own rap. In 2024 he is Kevin Ganatra."
+   },
+   {
+    "a": "Mr. Duvall",
+    "tier": 30,
+    "aliases": [
+     "principal duvall",
+     "duvall",
+     "ron duvall",
+     "principal",
+     "the principal",
+     "mr duval",
+     "duval",
+     "mr devall",
+     "principal duval"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3,
+     6
+    ],
+    "note": "Tim Meadows plays him in all three movies."
+   },
+   {
+    "a": "Mrs. George",
+    "tier": 30,
+    "aliases": [
+     "regina's mom",
+     "reginas mother",
+     "june george",
+     "regina george's mom",
+     "amy poehler's character",
+     "cool mom",
+     "ms george",
+     "regina mom"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Coach Carr",
+    "tier": 60,
+    "aliases": [
+     "carr",
+     "coach car",
+     "coach kar",
+     "gym teacher",
+     "coach",
+     "health teacher",
+     "pe teacher",
+     "coach karr"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "note": "Jon Hamm took over the whistle in 2024."
+   },
+   {
+    "a": "Mrs. Heron",
+    "tier": 60,
+    "aliases": [
+     "cady's mom",
+     "cadys mother",
+     "betsy heron",
+     "ms heron",
+     "cady mom",
+     "cady heron's mom",
+     "betsy"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5
+    ],
+    "note": "On stage, one actress plays her, Mrs. George and Ms. Norbury."
+   },
+   {
+    "a": "Mr. Heron",
+    "tier": 60,
+    "aliases": [
+     "cady's dad",
+     "cadys father",
+     "chip heron",
+     "cady dad",
+     "chip",
+     "cady heron's dad"
+    ],
+    "src": [
+     0,
+     3,
+     8
+    ]
+   },
+   {
+    "a": "Shane Oman",
+    "tier": 60,
+    "aliases": [
+     "shane",
+     "shane omen",
+     "oman",
+     "shane o'man",
+     "shane ohman",
+     "shayne oman"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "note": "Voted Spring Fling King."
+   },
+   {
+    "a": "Trang Pak",
+    "tier": 60,
+    "aliases": [
+     "trang",
+     "trang pack",
+     "trang park",
+     "trang pac",
+     "tran pak",
+     "trang pham",
+     "pham",
+     "trang fam"
+    ],
+    "src": [
+     0,
+     7,
+     11
+    ],
+    "note": "Trang Pham in the 2024 film."
+   },
+   {
+    "a": "Jason",
+    "tier": 60,
+    "aliases": [
+     "jason weems",
+     "weems",
+     "gretchen's boyfriend",
+     "gretchens boyfriend",
+     "jayson"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     12,
+     11
+    ],
+    "note": "Just Jason in the 2004 credits. Jason Weems on stage and in the 2024 film."
+   },
+   {
+    "a": "Crying Girl",
+    "tier": 60,
+    "aliases": [
+     "she doesn't even go here girl",
+     "girl who doesn't go here",
+     "doesn't even go here",
+     "she doesnt even go here",
+     "rainbows and smiles girl",
+     "girl who doesn't even go here",
+     "too many feelings girl",
+     "cake girl",
+     "rainbow cake girl"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Shows up at the gym apology session without being a student there."
+   },
+   {
+    "a": "Kylie George",
+    "tier": 60,
+    "aliases": [
+     "kylie",
+     "regina's sister",
+     "reginas little sister",
+     "regina's little sister",
+     "kiley george",
+     "kiley",
+     "regina sister"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Amber D'Alessio",
+    "tier": 60,
+    "aliases": [
+     "amber",
+     "amber dalessio",
+     "amber d alessio",
+     "d'alessio",
+     "hot dog girl",
+     "amber delessio",
+     "amber dallesio"
+    ],
+    "src": [
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Dawn Schweitzer",
+    "tier": 60,
+    "aliases": [
+     "dawn",
+     "dawn schweizer",
+     "schweitzer",
+     "dawn switzer",
+     "dawn shweitzer"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Kristen Hadley",
+    "tier": 85,
+    "aliases": [
+     "kristen",
+     "kristin hadley",
+     "hadley",
+     "kristen hadly",
+     "kirsten hadley"
+    ],
+    "src": [
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Kristen Hadley's Boyfriend",
+    "tier": 85,
+    "aliases": [
+     "kristen's boyfriend",
+     "kristens boyfriend",
+     "kristin hadley's boyfriend",
+     "hadley's boyfriend"
+    ],
+    "src": [
+     0,
+     3,
+     7
+    ],
+    "note": "Known only for where he is going to sit."
+   },
+   {
+    "a": "Taylor Wedell",
+    "tier": 85,
+    "aliases": [
+     "wedell",
+     "taylor weddell",
+     "taylor wedel",
+     "taylor waddell"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Mrs. Wedell",
+    "tier": 85,
+    "aliases": [
+     "taylor wedell's mom",
+     "taylor's mom",
+     "taylors mother",
+     "ms wedell",
+     "mrs weddell",
+     "taylor wedell's mother"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Caroline Krafft",
+    "tier": 85,
+    "aliases": [
+     "caroline",
+     "caroline kraft",
+     "krafft",
+     "kraft",
+     "marymount girl",
+     "carolyn krafft",
+     "miss krafft",
+     "ms krafft",
+     "miss kraft",
+     "ms kraft"
+    ],
+    "src": [
+     0,
+     1,
+     7,
+     11
+    ],
+    "note": "The Marymount mathlete in the sudden death round."
+   },
+   {
+    "a": "Mr. George",
+    "tier": 85,
+    "aliases": [
+     "regina's dad",
+     "reginas father",
+     "regina dad",
+     "regina george's dad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Joan the Secretary",
+    "tier": 85,
+    "aliases": [
+     "joan",
+     "the secretary",
+     "secretary",
+     "mr duvall's secretary",
+     "school secretary"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Sun Jin Dinh",
+    "tier": 85,
+    "aliases": [
+     "sun jin",
+     "sun jin din",
+     "dinh",
+     "sunjin dinh",
+     "sun gin dinh"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Emma Gerber",
+    "tier": 85,
+    "aliases": [
+     "emma",
+     "gerber",
+     "emma gerbert",
+     "emma gurber"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Cady praises her hairdo in the Spring Fling speech."
+   },
+   {
+    "a": "Jessica Lopez",
+    "tier": 85,
+    "aliases": [
+     "jessica",
+     "jess lopez",
+     "jessica lopes"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Wears the dress that Cady calls amazing in her Spring Fling speech."
+   },
+   {
+    "a": "Lea Edwards",
+    "tier": 85,
+    "aliases": [
+     "lea",
+     "leah edwards",
+     "leah",
+     "lea edward"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Bethany Byrd",
+    "tier": 85,
+    "aliases": [
+     "bethany",
+     "bethany bird",
+     "byrd",
+     "bethanie byrd",
+     "beth byrd"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tim Pak",
+    "tier": 85,
+    "aliases": [
+     "mathlete tim pak",
+     "tim pack",
+     "tim park",
+     "tim the mathlete",
+     "tim"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Caitlyn Caussin",
+    "tier": 85,
+    "aliases": [
+     "kaitlyn caussin",
+     "caitlin caussin",
+     "caussin",
+     "kaitlyn",
+     "caitlyn",
+     "caitlin",
+     "caitlyn causin"
+    ],
+    "src": [
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Seth Mosakowski",
+    "tier": 85,
+    "aliases": [
+     "seth",
+     "karen's cousin",
+     "karens cousin",
+     "mosakowski",
+     "karen's first cousin",
+     "seth mosakowsky",
+     "seth moskowski"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A good kisser, says Karen. Also her first cousin."
+   },
+   {
+    "a": "Taylor Zimmerman",
+    "tier": 85,
+    "aliases": [
+     "zimmerman",
+     "taylor zimmermann",
+     "taylor zimerman",
+     "taylor zimmermen"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Gets two candy canes. Glen Coco gets four."
+   },
+   {
+    "a": "Randy from Chase Visa",
+    "tier": 85,
+    "aliases": [
+     "randy",
+     "randy from chase",
+     "chase visa guy",
+     "chase visa randy"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Susan from Planned Parenthood",
+    "tier": 100,
+    "aliases": [
+     "susan",
+     "susan planned parenthood",
+     "planned parenthood lady"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Nfume",
+    "tier": 85,
+    "aliases": [
+     "nfumi",
+     "cady's first crush",
+     "cadys first crush",
+     "n'fume",
+     "mfume",
+     "cady's crush when she was 5",
+     "cady's crush in africa",
+     "cadys crush in africa"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Cady's only crush before Aaron, from when she was five."
+   },
+   {
+    "a": "Kyle",
+    "tier": 85,
+    "aliases": [
+     "regina's first boyfriend",
+     "reginas first boyfriend",
+     "kyle from indiana",
+     "regina's middle school boyfriend"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Regina dated him in eighth grade, until he moved to Indiana."
+   },
+   {
+    "a": "Anfernee",
+    "tier": 100,
+    "aliases": [
+     "mr duvall's nephew",
+     "duvall's nephew",
+     "anfernee duvall",
+     "anthony",
+     "principal duvall's nephew",
+     "anferny"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Mr. Duvall's nephew. Do not call him Anthony."
+   },
+   {
+    "a": "Chris Eisel",
+    "tier": 100,
+    "aliases": [
+     "chris",
+     "eisel",
+     "chris eisle",
+     "chris isel",
+     "halloween party host"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Hosts the Halloween party."
+   },
+   {
+    "a": "Mr. Wieners",
+    "tier": 100,
+    "aliases": [
+     "gretchen's dad",
+     "gretchens father",
+     "toaster strudel guy",
+     "inventor of toaster strudel",
+     "mr weiners",
+     "toaster strudel inventor",
+     "gretchen dad"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Never on screen. Invented Toaster Strudel."
+   },
+   {
+    "a": "Giselle Sgro",
+    "tier": 100,
+    "aliases": [
+     "giselle",
+     "gisele sgro",
+     "sgro",
+     "gizelle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mathletes Moderator",
+    "tier": 85,
+    "aliases": [
+     "mathlete moderator",
+     "mathletes quizmaster",
+     "quizmaster",
+     "quiz master",
+     "math competition host",
+     "mathletes host",
+     "moderator",
+     "lindsay lohan's cameo"
+    ],
+    "src": [
+     0,
+     1,
+     4,
+     8
+    ],
+    "note": "In 2024 it is Lindsay Lohan, the original Cady."
+   },
+   {
+    "a": "Marymount Captain",
+    "tier": 100,
+    "aliases": [
+     "captain of marymount",
+     "marymount mathlete",
+     "marymount boy",
+     "marymount team captain"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Junior Plastics",
+    "tier": 60,
+    "aliases": [
+     "junior plastic",
+     "jr plastics",
+     "baby plastics",
+     "new plastics",
+     "freshman plastics",
+     "the junior plastics"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "The freshman sequel. Cady imagines them meeting a school bus."
+   },
+   {
+    "a": "Homeschooled Boys",
+    "tier": 85,
+    "aliases": [
+     "homeschooled boy",
+     "homeschool boy",
+     "homeschool kids",
+     "homeschooled kids",
+     "home schooled boys",
+     "home schooled kid",
+     "remington rifle kid"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "They teach that on the third day God made a Remington rifle for fighting dinosaurs."
+   },
+   {
+    "a": "Spelling Girl",
+    "tier": 85,
+    "aliases": [
+     "spelling bee girl",
+     "xylocarp girl",
+     "spelling bee kid",
+     "xylocarp",
+     "homeschooled girl"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Her word is xylocarp."
+   },
+   {
+    "a": "Michigan Girl",
+    "tier": 85,
+    "aliases": [
+     "girl from michigan",
+     "new girl from michigan",
+     "i'm from michigan",
+     "im from michigan girl"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Gets welcomed all the way from Africa. She is from Michigan."
+   },
+   {
+    "a": "Farting Guy",
+    "tier": 100,
+    "aliases": [
+     "farting boy",
+     "fart guy",
+     "he farts a lot",
+     "guy who farts",
+     "fart boy"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Huge Guy",
+    "tier": 100,
+    "aliases": [
+     "huge boy",
+     "the huge guy",
+     "big guy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Short Girl",
+    "tier": 100,
+    "aliases": [
+     "the short girl",
+     "shorty girl"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "African Warrior",
+    "tier": 100,
+    "aliases": [
+     "the african warrior",
+     "warrior"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Animal Dancers",
+    "tier": 100,
+    "aliases": [
+     "animal dancer",
+     "the animal dancers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kissing Girls",
+    "tier": 100,
+    "aliases": [
+     "kissing girl",
+     "girls kissing",
+     "the kissing girls"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Skater Girls",
+    "tier": 100,
+    "aliases": [
+     "skater girl",
+     "the skater girls"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jock Girl",
+    "tier": 100,
+    "aliases": [
+     "jock girls",
+     "the jock girl",
+     "girl jock"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wannabe",
+    "tier": 100,
+    "aliases": [
+     "wannabes",
+     "plastic wannabe",
+     "the wannabe"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Salesperson",
+    "tier": 100,
+    "aliases": [
+     "saleswoman",
+     "sales lady",
+     "saleslady",
+     "dress store lady",
+     "1 3 5 store lady",
+     "store clerk",
+     "sears lady"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "Her shop only carries sizes 1, 3 and 5. She suggests Sears."
+   },
+   {
+    "a": "Chemistry Teacher",
+    "tier": 100,
+    "aliases": [
+     "chem teacher",
+     "science teacher"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "English Teacher",
+    "tier": 100,
+    "aliases": [
+     "the english teacher",
+     "english class teacher"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "History Teacher",
+    "tier": 100,
+    "aliases": [
+     "the history teacher",
+     "history class teacher"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Music Teacher",
+    "tier": 100,
+    "aliases": [
+     "the music teacher",
+     "choir teacher"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "German Teacher",
+    "tier": 100,
+    "aliases": [
+     "the german teacher",
+     "german class teacher"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Madame Park",
+    "tier": 85,
+    "aliases": [
+     "ms park",
+     "french teacher",
+     "mme park",
+     "madam park",
+     "mrs park",
+     "ashley park's character"
+    ],
+    "src": [
+     1,
+     4
+    ],
+    "note": "The French teacher. Ashley Park was Broadway's original Gretchen."
+   },
+   {
+    "a": "Mr. Rapp",
+    "tier": 85,
+    "aliases": [
+     "rapp",
+     "mr rap",
+     "literature teacher",
+     "lit teacher"
+    ],
+    "src": [
+     1,
+     4
+    ],
+    "note": "The 2024 film's literature teacher. Its Regina is played by Reneé Rapp."
+   },
+   {
+    "a": "Megan Thee Stallion",
+    "tier": 85,
+    "aliases": [
+     "megan the stallion",
+     "meg thee stallion",
+     "megan thee stalion",
+     "megan"
+    ],
+    "src": [
+     1,
+     4
+    ],
+    "note": "Plays herself, in a social media montage."
+   },
+   {
+    "a": "Jacob Zheng",
+    "tier": 100,
+    "aliases": [
+     "jacob",
+     "zheng",
+     "jacob zeng",
+     "jacob the mathlete"
+    ],
+    "src": [
+     1,
+     4
+    ],
+    "note": "A 2024 Mathlete, played by Ben Wang."
+   },
+   {
+    "a": "Sonja Aquino",
+    "tier": 100,
+    "aliases": [
+     "sonja",
+     "sonia aquino",
+     "aquino",
+     "sonja acquino",
+     "sonya aquino"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Grace Porter",
+    "tier": 100,
+    "aliases": [
+     "grace",
+     "gracie porter"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Rachel Hamilton",
+    "tier": 100,
+    "aliases": [
+     "rachel",
+     "rachael hamilton",
+     "hamilton"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Matthew Richmond",
+    "tier": 100,
+    "aliases": [
+     "matthew",
+     "matt richmond"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Christian Wiggins",
+    "tier": 100,
+    "aliases": [
+     "christian",
+     "wiggins",
+     "chris wiggins"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Lizzie Thurman",
+    "tier": 100,
+    "aliases": [
+     "lizzie",
+     "lizzy thurman",
+     "thurman",
+     "liz thurman",
+     "lizzie therman",
+     "therman"
+    ],
+    "src": [
+     1,
+     12
+    ]
+   },
+   {
+    "a": "Sophie Kawachi",
+    "tier": 100,
+    "aliases": [
+     "sophie",
+     "sofie kawachi",
+     "kawachi",
+     "sophie kawaci"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "M. Obo",
+    "tier": 100,
+    "aliases": [
+     "obo",
+     "mr obo",
+     "m obo"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "V. Bowling",
+    "tier": 100,
+    "aliases": [
+     "bowling",
+     "v bowling"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "S. Martin",
+    "tier": 100,
+    "aliases": [
+     "s martin"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Martin J.",
+    "tier": 100,
+    "aliases": [
+     "martin j",
+     "martin the mathlete"
+    ],
+    "src": [
+     8
+    ],
+    "note": "A named part in the stage show's touring program."
+   },
+   {
+    "a": "Tyler K.",
+    "tier": 100,
+    "aliases": [
+     "tyler k",
+     "tyler kimble",
+     "tyler the mathlete"
+    ],
+    "src": [
+     8,
+     12
+    ]
+   },
+   {
+    "a": "Art Students",
+    "tier": 100,
+    "aliases": [
+     "art student",
+     "art freaks",
+     "art freak"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Teary Girl",
+    "tier": 100,
+    "aliases": [
+     "the teary girl",
+     "tearful girl"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Tiny Boy",
+    "tier": 100,
+    "aliases": [
+     "tiny kid",
+     "the tiny boy"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Rude Girl",
+    "tier": 100,
+    "aliases": [
+     "the rude girl",
+     "mean rude girl"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Burnout Friend",
+    "tier": 100,
+    "aliases": [
+     "burnout",
+     "burnouts",
+     "the burnouts"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Theater Boy",
+    "tier": 100,
+    "aliases": [
+     "theatre boy",
+     "theater kid",
+     "theatre kid",
+     "theater kids"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Band Freaks",
+    "tier": 100,
+    "aliases": [
+     "band freak",
+     "band geeks",
+     "band geek",
+     "band kids"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Choir Girls",
+    "tier": 100,
+    "aliases": [
+     "choir girl",
+     "choir kids",
+     "the choir girls"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Longboarders",
+    "tier": 100,
+    "aliases": [
+     "longboarder",
+     "long boarder",
+     "longboard girl"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Social Media Friends",
+    "tier": 100,
+    "aliases": [
+     "social media friend",
+     "tiktok friends",
+     "influencers"
+    ],
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Jo Mitchell",
+    "tier": 85,
+    "aliases": [
+     "jo",
+     "joe mitchell",
+     "joanna mitchell",
+     "jo mitchel",
+     "young jo",
+     "little jo",
+     "johanna mitchell"
+    ],
+    "src": [
+     2,
+     6,
+     13
+    ],
+    "note": "The mechanically gifted lead of Mean Girls 2."
+   },
+   {
+    "a": "Mandi Weatherly",
+    "tier": 85,
+    "aliases": [
+     "mandi",
+     "mandy weatherly",
+     "mandy",
+     "weatherly",
+     "mandi weatherley",
+     "young mandi"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "The head Plastic in Mean Girls 2."
+   },
+   {
+    "a": "Abby Hanover",
+    "tier": 85,
+    "aliases": [
+     "abby",
+     "abbie hanover",
+     "abbey hanover",
+     "abby hannover",
+     "young abby",
+     "abby scabby"
+    ],
+    "src": [
+     2,
+     6,
+     10
+    ]
+   },
+   {
+    "a": "Chastity Meyer",
+    "tier": 100,
+    "aliases": [
+     "chastity",
+     "chastity meyers",
+     "chastity myer",
+     "chasity meyer"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Hope Plotkin",
+    "tier": 100,
+    "aliases": [
+     "hope",
+     "plotkin",
+     "hope plotkins"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "A Plastic from Mean Girls 2 who is terrified of germs."
+   },
+   {
+    "a": "Tyler Adams",
+    "tier": 100,
+    "aliases": [
+     "tyler a",
+     "mandi's stepbrother",
+     "mandis stepbrother",
+     "jo's boyfriend"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Quinn Shinn",
+    "tier": 100,
+    "aliases": [
+     "quinn",
+     "quin shinn",
+     "quinn shin",
+     "shinn"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "School paper reporter. Ends Mean Girls 2 in charge of the Plastics."
+   },
+   {
+    "a": "Nick Zimmer",
+    "tier": 100,
+    "aliases": [
+     "nick",
+     "big z",
+     "nick big z zimmer",
+     "mandi's boyfriend",
+     "mandis boyfriend"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Elliott Gold",
+    "tier": 100,
+    "aliases": [
+     "elliott",
+     "elliot gold",
+     "elliot",
+     "eliot gold",
+     "elliott the nerd"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Rod Mitchell",
+    "tier": 100,
+    "aliases": [
+     "rod",
+     "jo's dad",
+     "jos father",
+     "mr mitchell"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "Rebuilds NASCAR engines."
+   },
+   {
+    "a": "Sidney Hanover",
+    "tier": 100,
+    "aliases": [
+     "sidney",
+     "abby's dad",
+     "abbys father",
+     "mr hanover",
+     "sydney hanover"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Ilene Hanover",
+    "tier": 100,
+    "aliases": [
+     "ilene",
+     "abby's mom",
+     "abbys mother",
+     "mrs hanover",
+     "eileen hanover"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Mr. Giamatti",
+    "tier": 100,
+    "aliases": [
+     "giamatti",
+     "shop teacher",
+     "mr giamati",
+     "mr giammati"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Mr. Winkle",
+    "tier": 100,
+    "aliases": [
+     "winkle",
+     "mr winkel"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Violet",
+    "tier": 100,
+    "aliases": [
+     "violett"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Ling",
+    "tier": 100,
+    "aliases": [],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "May",
+    "tier": 100,
+    "aliases": [
+     "mae"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Coco Chanel",
+    "tier": 100,
+    "aliases": [
+     "coco channel",
+     "chanel"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Credited in Mean Girls 2 to a performer called Lil Bit."
+   },
+   {
+    "a": "Front Desk Secretary",
+    "tier": 100,
+    "aliases": [
+     "front desk lady",
+     "front desk woman"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Bouncer",
+    "tier": 100,
+    "aliases": [
+     "the bouncer",
+     "party bouncer"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Cafeteria Girl",
+    "tier": 100,
+    "aliases": [
+     "lunch girl",
+     "the cafeteria girl"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Rugby Girl",
+    "tier": 100,
+    "aliases": [
+     "the rugby girl",
+     "rugby player"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Fifth Year Senior",
+    "tier": 100,
+    "aliases": [
+     "5th year senior",
+     "super senior"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Karate Girl",
+    "tier": 100,
+    "aliases": [
+     "the karate girl",
+     "karate kid"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Marwan Jitla",
+    "tier": 100,
+    "aliases": [
+     "marwan",
+     "jitla"
+    ],
+    "src": [
+     12
+    ],
+    "note": "A Mathlete in the stage show."
+   },
+   {
+    "a": "Alyssa",
+    "tier": 100,
+    "aliases": [
+     "alissa",
+     "alysa"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Haley Fralenger",
+    "tier": 100,
+    "aliases": [
+     "haley",
+     "fralenger",
+     "hailey fralenger",
+     "hayley fralenger"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Miss Rockwell",
+    "tier": 100,
+    "aliases": [
+     "rockwell",
+     "ms rockwell",
+     "mrs rockwell"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Shelby",
+    "tier": 100,
+    "aliases": [
+     "shelbie"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Timmy",
+    "tier": 100,
+    "aliases": [
+     "timmy the tapper"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Nana Joan",
+    "tier": 100,
+    "aliases": [
+     "regina's nana",
+     "regina's grandma"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Amy Hall",
+    "tier": 100,
+    "aliases": [
+     "amy"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Jimmy",
+    "tier": 100,
+    "aliases": [
+     "jimmie"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Mike",
+    "tier": 100,
+    "aliases": [
+     "mike from shop class",
+     "circular saw guy"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Mr. Buck",
+    "tier": 100,
+    "aliases": [
+     "buck"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Stage Manager Kid",
+    "tier": 100,
+    "aliases": [
+     "stage manager"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Lion",
+    "tier": 100,
+    "aliases": [
+     "the lion"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Kyle's Friends",
+    "tier": 100,
+    "aliases": [
+     "kyle's friend",
+     "kyles friends"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Debate Team",
+    "tier": 100,
+    "aliases": [
+     "debate kids",
+     "debate team kid"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "The Jock",
+    "tier": 100,
+    "aliases": [
+     "jock",
+     "male jock"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Delivery Man",
+    "tier": 100,
+    "aliases": [
+     "delivery guy",
+     "delivery boy"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Police Officer",
+    "tier": 100,
+    "aliases": [
+     "cop",
+     "police",
+     "policeman",
+     "police officer 1"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Soccer Player",
+    "tier": 100,
+    "aliases": [
+     "soccer guy",
+     "soccer boy"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Dancing Guy at Party",
+    "tier": 100,
+    "aliases": [
+     "dancing guy",
+     "party dancing guy"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Janet",
+    "tier": 100,
+    "aliases": [
+     "janette"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Halloween Army Girl",
+    "tier": 100,
+    "aliases": [
+     "army girl",
+     "girl in army costume"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Upscale Shopper",
+    "tier": 100,
+    "aliases": [
+     "shopper"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Regina's Dog",
+    "tier": 85,
+    "aliases": [
+     "reginas dog",
+     "mrs george's dog",
+     "george family dog",
+     "chihuahua",
+     "the dog",
+     "dog",
+     "regina's chihuahua"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Laura",
+    "tier": 100,
+    "aliases": [
+     "lora"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Soona",
+    "tier": 100,
+    "aliases": [
+     "suna"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Mathletes",
+    "tier": 60,
+    "aliases": [
+     "mathlete",
+     "the mathletes",
+     "north shore mathletes",
+     "math team"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Dance Team",
+    "tier": 100,
+    "aliases": [
+     "dance team girl",
+     "dance team kid"
+    ],
+    "src": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "people-egot",
+  "category": "people",
+  "prompt": "Name an EGOT winner.",
+  "hint": "An Emmy, Grammy, Oscar and Tony. Honorary awards count.",
+  "rule": "Accept any individual, living or dead, who has won all four of the Emmy, Grammy, Oscar (Academy Award) and Tony as of December 2026. Any type of Emmy counts (Primetime, Daytime, Sports) and so do honorary or special awards. That is 28 people: 22 with four competitive awards and 6 who need an honorary one. Reject people with only three (Lin-Manuel Miranda, Cynthia Erivo, Hugh Jackman, Dolly Parton, Oprah Winfrey, Glenn Close), people who were only nominated for all four, and companies or fictional characters.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/EGOT",
+    "title": "EGOT, Wikipedia"
+   },
+   {
+    "url": "https://abc7.com/story/emmys-2026-has-egot-is-close/19812278/",
+    "title": "Emmys 2026: Who has an EGOT and who is close?, ABC7"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mike_Nichols",
+    "title": "Mike Nichols, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Quincy_Jones",
+    "title": "Quincy Jones, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Jennifer Hudson",
+    "tier": 10,
+    "aliases": [
+     "jhud",
+     "j hud",
+     "jenifer hudson",
+     "jen hudson",
+     "hudson",
+     "jennifer hudsen"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Her Emmy is a Daytime one, for an interactive production called Baba Yaga."
+   },
+   {
+    "a": "Whoopi Goldberg",
+    "tier": 10,
+    "aliases": [
+     "whoopi",
+     "whoopie goldberg",
+     "whoopie",
+     "woopi goldberg",
+     "whoopy",
+     "goldberg",
+     "woopi"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "John Legend",
+    "tier": 10,
+    "aliases": [
+     "legend",
+     "jon legend",
+     "john legand",
+     "john ledgend"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "His Tony is for Jitney, the revival of a play. Not a musical."
+   },
+   {
+    "a": "Elton John",
+    "tier": 30,
+    "aliases": [
+     "elton",
+     "sir elton john",
+     "sir elton",
+     "alton john",
+     "elton jon",
+     "elton jhon"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A concert at Dodger Stadium finally got him the Emmy, in 2024."
+   },
+   {
+    "a": "Viola Davis",
+    "tier": 30,
+    "aliases": [
+     "viola",
+     "davis",
+     "violet davis",
+     "voila davis"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Her Grammy is for reading her own book out loud."
+   },
+   {
+    "a": "Steven Spielberg",
+    "tier": 30,
+    "aliases": [
+     "spielberg",
+     "speilberg",
+     "stephen spielberg",
+     "steven speilberg",
+     "steven spielburg",
+     "spielburg"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "His early Emmys came from Tiny Toon Adventures and Animaniacs."
+   },
+   {
+    "a": "Andrew Lloyd Webber",
+    "tier": 30,
+    "aliases": [
+     "lloyd webber",
+     "loyd webber",
+     "andrew loyd weber",
+     "andrew lloyd weber",
+     "webber",
+     "weber",
+     "alw",
+     "lord lloyd webber",
+     "sir andrew lloyd webber",
+     "lord andrew lloyd webber",
+     "andrew webber"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rita Moreno",
+    "tier": 30,
+    "aliases": [
+     "rita",
+     "moreno",
+     "rita morena",
+     "rita marino"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Won an Emmy for one episode of The Muppet Show."
+   },
+   {
+    "a": "Barbra Streisand",
+    "tier": 30,
+    "aliases": [
+     "barbara streisand",
+     "barbra",
+     "streisand",
+     "barbara streisan",
+     "barbra streisend",
+     "babs",
+     "streisand barbra",
+     "barbara"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mel Brooks",
+    "tier": 60,
+    "aliases": [
+     "brooks",
+     "mel brook",
+     "melvin brooks",
+     "mel broks",
+     "mel"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Audrey Hepburn",
+    "tier": 60,
+    "aliases": [
+     "audrey",
+     "hepburn",
+     "audry hepburn",
+     "audrey hepburne",
+     "aubrey hepburn"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "James Earl Jones",
+    "tier": 60,
+    "aliases": [
+     "james earl",
+     "james jones",
+     "j e jones",
+     "james earl jone"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Quincy Jones",
+    "tier": 60,
+    "aliases": [
+     "quincy",
+     "quincey jones",
+     "quincy delight jones",
+     "quincy jone"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Born on the South Side. He won 28 Grammys before we even count the special one."
+   },
+   {
+    "a": "Robert Lopez",
+    "tier": 60,
+    "aliases": [
+     "bobby lopez",
+     "bob lopez",
+     "lopez",
+     "robert lopes",
+     "rob lopez"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The only person to win all four at least twice in competition."
+   },
+   {
+    "a": "Alan Menken",
+    "tier": 60,
+    "aliases": [
+     "menken",
+     "allan menken",
+     "allen menken",
+     "alan menkin",
+     "alan mencken"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Also has a Razzie, for a song in Newsies."
+   },
+   {
+    "a": "Benj Pasek",
+    "tier": 60,
+    "aliases": [
+     "pasek",
+     "benji pasek",
+     "ben pasek",
+     "benjamin pasek",
+     "pasek and paul",
+     "benj pasick",
+     "benj",
+     "benji",
+     "benj pasek and justin paul"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Justin Paul",
+    "tier": 60,
+    "aliases": [
+     "paul",
+     "justin pual",
+     "justin paul of pasek and paul",
+     "paul justin"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Liza Minnelli",
+    "tier": 60,
+    "aliases": [
+     "liza",
+     "minnelli",
+     "liza minelli",
+     "minelli",
+     "liza manelli",
+     "lisa minnelli",
+     "liza with a z"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Has a Razzie too, for Rent-a-Cop and Arthur 2."
+   },
+   {
+    "a": "Tim Rice",
+    "tier": 85,
+    "aliases": [
+     "rice",
+     "sir tim rice",
+     "timothy rice",
+     "tim rise",
+     "tim",
+     "sir tim"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harry Belafonte",
+    "tier": 85,
+    "aliases": [
+     "belafonte",
+     "harry bellafonte",
+     "harry belefonte",
+     "bellafonte"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mike Nichols",
+    "tier": 85,
+    "aliases": [
+     "nichols",
+     "michael nichols",
+     "mike nichol",
+     "mike nicholls",
+     "mike nickels"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Enrolled at UChicago as a pre-med in 1950. He later called college paradise."
+   },
+   {
+    "a": "Richard Rodgers",
+    "tier": 85,
+    "aliases": [
+     "rodgers",
+     "richard rogers",
+     "rogers",
+     "dick rodgers",
+     "richard rodger",
+     "rodgers and hammerstein",
+     "rogers and hammerstein"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The first, in 1962. One Tony thanked him for moving the orchestra onstage."
+   },
+   {
+    "a": "Marvin Hamlisch",
+    "tier": 85,
+    "aliases": [
+     "hamlisch",
+     "marvin hamlish",
+     "hamlish",
+     "marvin hamlich",
+     "marvin hamlin"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Won three Oscars in 1974 alone."
+   },
+   {
+    "a": "Scott Rudin",
+    "tier": 85,
+    "aliases": [
+     "rudin",
+     "scot rudin",
+     "scott ruden",
+     "scott rubin"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Helen Hayes",
+    "tier": 100,
+    "aliases": [
+     "hayes",
+     "helen hays",
+     "hellen hayes",
+     "helen haze"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "John Gielgud",
+    "tier": 100,
+    "aliases": [
+     "gielgud",
+     "sir john gielgud",
+     "john gielgood",
+     "john gilgud",
+     "gilgud",
+     "john guilgud"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Finished the set at 87."
+   },
+   {
+    "a": "Jonathan Tunick",
+    "tier": 100,
+    "aliases": [
+     "tunick",
+     "jonathan tunic",
+     "johnathan tunick",
+     "john tunick",
+     "jonathan tunik"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "An orchestrator. The Tony that finished his set was for Titanic, the musical."
+   },
+   {
+    "a": "Frank Marshall",
+    "tier": 100,
+    "aliases": [
+     "marshall",
+     "frank marshal",
+     "frank marshell",
+     "franklin marshall"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Finished in four years, the fastest of anyone. His Emmy is a Sports Emmy."
+   }
+  ]
+ },
+ {
+  "id": "people-ferris-bueller",
+  "category": "people",
+  "prompt": "Name a character from Ferris Bueller's Day Off.",
+  "hint": "No name? Say their job or what they do.",
+  "rule": "Accept any person or animal in the 1986 film that is credited, seen or heard in a distinct role, or mentioned in the dialogue as part of the story, including names Ferris invents or borrows and family members who stay off screen. Unnamed roles count by job or description. Also accept the mannequin in Ferris's bed, and the two younger Bueller children who exist only in the shooting script. Reject other script-only roles, characters created for the 1990 TV series, real people who are only mentioned (Stevie Wonder, John Lennon), and other objects such as the Ferrari.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ferris_Bueller%27s_Day_Off",
+    "title": "Ferris Bueller's Day Off, Wikipedia"
+   },
+   {
+    "url": "https://www.themoviedb.org/movie/9377-ferris-bueller-s-day-off/cast",
+    "title": "Ferris Bueller's Day Off cast and crew, TMDB"
+   },
+   {
+    "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=ferris-buellers-day-off",
+    "title": "Ferris Bueller's Day Off dialogue transcript"
+   },
+   {
+    "url": "https://archive.org/details/ferris-buellers-day-off-1986-script",
+    "title": "Ferris Bueller's Day Off shooting script, July 24, 1985, Internet Archive"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/summary.html",
+    "title": "Ferris Bueller's Day Off summary, Shmoop"
+   },
+   {
+    "url": "https://screenrant.com/hidden-details-ferris-buellers-day-off/",
+    "title": "Behind the scenes facts about Ferris Bueller's Day Off, ScreenRant"
+   },
+   {
+    "url": "https://en.wikiquote.org/wiki/Ferris_Bueller%27s_Day_Off",
+    "title": "Ferris Bueller's Day Off, Wikiquote"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-1-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 1 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-8-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 8 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-9-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 9 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-10-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 10 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-11-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 11 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-12-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 12 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-15-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 15 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-16-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 16 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/ferris-buellers-day-off/scene-17-summary.html",
+    "title": "Ferris Bueller's Day Off, scene 17 summary, Shmoop"
+   },
+   {
+    "url": "https://www.mentalfloss.com/entertainment/movies/15-fun-facts-about-ferris-buellers-day",
+    "title": "Fun facts about Ferris Bueller's Day Off, Mental Floss"
+   },
+   {
+    "url": "https://iamnotastalker.com/2017/02/06/the-ferris-buellers-day-off-race-home-locations",
+    "title": "Ferris Bueller's Day Off race home locations, IAMNOTASTALKER"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Ferris Bueller",
+    "tier": 10,
+    "aliases": [
+     "ferris",
+     "bueller",
+     "farris bueller",
+     "feris",
+     "ferris buller",
+     "ferris beuller",
+     "ferris buehler",
+     "matthew broderick",
+     "beuller",
+     "narrator",
+     "main character"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Absent nine times this semester, until he hacks the school computer and makes it two."
+   },
+   {
+    "a": "Cameron Frye",
+    "tier": 10,
+    "aliases": [
+     "cameron",
+     "cam",
+     "cameron fry",
+     "frye",
+     "camron",
+     "ferris's best friend",
+     "best friend",
+     "the best friend",
+     "alan ruck",
+     "ferris bueller's best friend",
+     "ferris's friend",
+     "ferris friend",
+     "cam frye",
+     "ferris bff",
+     "bff"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Alan Ruck was 29 when he played this high school senior."
+   },
+   {
+    "a": "Sloane Peterson",
+    "tier": 10,
+    "aliases": [
+     "sloane",
+     "sloan",
+     "sloan peterson",
+     "slone",
+     "ferris's girlfriend",
+     "girlfriend",
+     "the girlfriend",
+     "mia sara",
+     "cheerleader",
+     "ferris bueller's girlfriend",
+     "ferris gf",
+     "gf",
+     "ferris gf sloane",
+     "ferriss gf"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Ed Rooney",
+    "tier": 30,
+    "aliases": [
+     "rooney",
+     "mr rooney",
+     "principal rooney",
+     "principal",
+     "the principal",
+     "edward rooney",
+     "dean rooney",
+     "dean of students",
+     "dean",
+     "the dean",
+     "ed",
+     "vice principal",
+     "edward r rooney",
+     "principle rooney",
+     "principle",
+     "assistant principal",
+     "uncle ed",
+     "intruder",
+     "burglar"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Not the principal. He is the Dean of Students."
+   },
+   {
+    "a": "Jeanie Bueller",
+    "tier": 30,
+    "aliases": [
+     "jeanie",
+     "jeannie",
+     "jeannie bueller",
+     "jean bueller",
+     "jean",
+     "jeanne",
+     "genie",
+     "ferris's sister",
+     "ferris sister",
+     "sister",
+     "the sister",
+     "shauna",
+     "jennifer grey",
+     "janie",
+     "jeany",
+     "jenny",
+     "ferris bueller's sister"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Tells the boy at the police station that a lot of guys call her Shauna."
+   },
+   {
+    "a": "Economics Teacher",
+    "tier": 30,
+    "aliases": [
+     "teacher",
+     "the teacher",
+     "econ teacher",
+     "economics professor",
+     "history teacher",
+     "ben stein",
+     "boring teacher",
+     "bueller bueller teacher",
+     "anyone anyone",
+     "anyone anyone guy",
+     "monotone teacher",
+     "attendance teacher",
+     "roll call teacher",
+     "guy who says bueller",
+     "bueller guy",
+     "bueller teacher"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The tariff lecture was not in the script. Ben Stein improvised it."
+   },
+   {
+    "a": "Abe Froman",
+    "tier": 30,
+    "aliases": [
+     "froman",
+     "abe",
+     "abe frohman",
+     "abe froeman",
+     "sausage king",
+     "the sausage king of chicago",
+     "sausage king of chicago",
+     "abe fromen",
+     "sausage guy",
+     "sausage man"
+    ],
+    "src": [
+     2,
+     4
+    ],
+    "note": "The Sausage King of Chicago. Ferris borrows his name to get a lunch table."
+   },
+   {
+    "a": "Katie Bueller",
+    "tier": 30,
+    "aliases": [
+     "mrs bueller",
+     "ferris's mom",
+     "ferris mom",
+     "ferris's mother",
+     "mom",
+     "mother",
+     "the mom",
+     "katie",
+     "katy bueller",
+     "jeanie's mom",
+     "ms bueller",
+     "joyce bueller",
+     "parents",
+     "ferris's parents",
+     "joyce",
+     "realtor",
+     "real estate agent",
+     "mom bueller",
+     "mother bueller",
+     "ferris bueller's mom",
+     "ferris bueller's parents",
+     "mom and dad",
+     "ferris mom and dad",
+     "ferris parents",
+     "jeanie's mother"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Loses a real estate deal picking up her daughter from the police station."
+   },
+   {
+    "a": "Tom Bueller",
+    "tier": 30,
+    "aliases": [
+     "mr bueller",
+     "ferris's dad",
+     "ferris dad",
+     "ferris's father",
+     "dad",
+     "father",
+     "the dad",
+     "tom",
+     "jeanie's dad",
+     "dad bueller",
+     "father bueller",
+     "ferris bueller's dad"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Grace",
+    "tier": 60,
+    "aliases": [
+     "grace wheelberg",
+     "secretary",
+     "the secretary",
+     "school secretary",
+     "rooney's secretary",
+     "receptionist",
+     "edie mcclurg",
+     "rooney's assistant",
+     "the receptionist",
+     "secretary grace",
+     "front desk lady",
+     "lady at the front desk",
+     "office lady"
+    ],
+    "src": [
+     0,
+     1,
+     5
+    ],
+    "note": "Edie McClurg made up many of her own lines, including the one about a righteous dude."
+   },
+   {
+    "a": "Garth Volbeck",
+    "tier": 60,
+    "aliases": [
+     "garth",
+     "volbeck",
+     "charlie sheen",
+     "boy in police station",
+     "police station guy",
+     "guy at the police station",
+     "drug guy",
+     "druggie",
+     "boy at the police station",
+     "delinquent",
+     "charlie sheen's character",
+     "garth volbek",
+     "drug addict",
+     "drug dealer",
+     "guy in jail",
+     "juvenile delinquent",
+     "the delinquent",
+     "stoner",
+     "punk",
+     "bad boy",
+     "junkie",
+     "leather jacket guy",
+     "jeanie's boyfriend",
+     "jeanie's crush",
+     "guy in police station",
+     "guy at police station",
+     "guy who kisses jeanie",
+     "guy jeanie kisses",
+     "guy jeanie makes out with"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     13,
+     14
+    ],
+    "note": "The film never says his name. It only appears in the script."
+   },
+   {
+    "a": "Garage Attendant",
+    "tier": 60,
+    "aliases": [
+     "parking attendant",
+     "valet",
+     "the valet",
+     "parking garage guy",
+     "garage guy",
+     "parking guy",
+     "parking lot attendant",
+     "valet guy",
+     "valets",
+     "parking attendants",
+     "garage attendants",
+     "sam and victor",
+     "sam",
+     "victor",
+     "car thief",
+     "garage guys",
+     "parking guys",
+     "parking lot guys",
+     "car thieves",
+     "joyriders",
+     "valet drivers",
+     "parking garage dudes",
+     "parking garage guys",
+     "parking garage workers",
+     "garage worker",
+     "guys who steal the car",
+     "guys who took the car"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A spinoff about the two valets was announced in 2022 and scrapped in 2025."
+   },
+   {
+    "a": "Attendant's Co-Pilot",
+    "tier": 85,
+    "aliases": [
+     "co pilot",
+     "copilot",
+     "other valet",
+     "second valet",
+     "the other garage attendant",
+     "other parking attendant",
+     "garage attendant's friend",
+     "other garage guy",
+     "second garage attendant",
+     "valet's friend"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Maitre D'",
+    "tier": 60,
+    "aliases": [
+     "maitre d",
+     "maitre de",
+     "mater d",
+     "matre d",
+     "maitred",
+     "chez quis maitre d",
+     "snooty waiter",
+     "restaurant host",
+     "host",
+     "the host",
+     "restaurant guy",
+     "snooty maitre d",
+     "restaurant manager",
+     "maitre dee",
+     "guy who works at the fancy restaurant",
+     "guy at the restaurant",
+     "fancy restaurant guy",
+     "snooty restaurant guy",
+     "fancy restaurant host",
+     "rude restaurant guy",
+     "guy who yells at them at the restaurant",
+     "mean restaurant guy"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Works at Chez Quis and weeps for the future."
+   },
+   {
+    "a": "Morris Frye",
+    "tier": 60,
+    "aliases": [
+     "cameron's dad",
+     "cameron's father",
+     "camerons dad",
+     "mr frye",
+     "morris",
+     "cameron dad",
+     "mr fry",
+     "cameron's parents"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Spent three years restoring the Ferrari. Wipes it with a diaper."
+   },
+   {
+    "a": "The Buellers' Dog",
+    "tier": 60,
+    "aliases": [
+     "rottweiler",
+     "dog",
+     "the dog",
+     "ferris's dog",
+     "rottweiler dog",
+     "rotweiler",
+     "guard dog",
+     "bueller dog",
+     "family dog",
+     "pet dog",
+     "rottweiller"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Gets knocked out by a flowerpot. Wakes up in time for Rooney."
+   },
+   {
+    "a": "Florence Sparrow",
+    "tier": 85,
+    "aliases": [
+     "school nurse",
+     "the school nurse",
+     "florence",
+     "nurse sparrow",
+     "sparrow",
+     "mrs sparrow",
+     "nurse",
+     "school nurse lady"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The school nurse who tells Sloane the fake news about her grandmother."
+   },
+   {
+    "a": "Singing Nurse",
+    "tier": 85,
+    "aliases": [
+     "singing telegram",
+     "singing telegram nurse",
+     "sexy nurse",
+     "telegram nurse",
+     "singing telegram girl",
+     "singing telegram lady",
+     "the singing telegram",
+     "strippergram",
+     "nurse at the door",
+     "hot nurse",
+     "telegram lady",
+     "fake nurse",
+     "stripper",
+     "stripper nurse",
+     "candygram",
+     "singing nurse lady",
+     "nurse who sings"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bus Driver",
+    "tier": 85,
+    "aliases": [
+     "school bus driver",
+     "the bus driver",
+     "bus lady",
+     "lady bus driver"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Picks up Rooney during the end credits."
+   },
+   {
+    "a": "Girl on Bus",
+    "tier": 85,
+    "aliases": [
+     "gummi bear girl",
+     "gummy bear girl",
+     "girl on the bus",
+     "bus girl",
+     "gummy bear",
+     "gummy bear kid",
+     "girl on the school bus",
+     "gummi bear",
+     "bus kid",
+     "kid on bus",
+     "nerd girl",
+     "nerdy girl",
+     "nerd",
+     "girl with glasses",
+     "kid with gummy bears",
+     "girl w gummy bears",
+     "girl with gummy bears"
+    ],
+    "src": [
+     1,
+     2,
+     15
+    ],
+    "note": "Her gummi bears have been in her pocket. They are warm and soft."
+   },
+   {
+    "a": "Boy on Bus",
+    "tier": 100,
+    "aliases": [
+     "boy on the bus",
+     "nervous boy on bus",
+     "nervous boy",
+     "save ferris binder kid",
+     "kid with save ferris binder",
+     "guy on bus"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "English Teacher",
+    "tier": 85,
+    "aliases": [
+     "mr nolan",
+     "nolan",
+     "sloane's teacher",
+     "literature teacher",
+     "irony teacher",
+     "sloane's english teacher",
+     "del close"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "His class is on the uses of irony."
+   },
+   {
+    "a": "Simone",
+    "tier": 85,
+    "aliases": [
+     "simone adamly",
+     "no problem whatsoever girl",
+     "31 flavors girl",
+     "girl in economics class",
+     "no problem whatsoever",
+     "simone from class",
+     "kristy swanson",
+     "girl who says he's sick"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "Her source is her best friend's sister's boyfriend's brother's girlfriend."
+   },
+   {
+    "a": "George Peterson",
+    "tier": 60,
+    "aliases": [
+     "sloane's dad",
+     "sloane's father",
+     "mr peterson",
+     "sloanes dad",
+     "sloane dad",
+     "george",
+     "mr petersen",
+     "fake dad",
+     "sloane's parents"
+    ],
+    "src": [
+     2,
+     6
+    ],
+    "note": "Cameron does his voice on the phone. Ferris impersonates him at the curb."
+   },
+   {
+    "a": "Sloane's Grandmother",
+    "tier": 85,
+    "aliases": [
+     "sloane's grandma",
+     "grandma",
+     "grandmother",
+     "dead grandmother",
+     "dead grandma",
+     "the grandmother",
+     "sloanes grandma"
+    ],
+    "src": [
+     0,
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Pizza Man",
+    "tier": 85,
+    "aliases": [
+     "pizza guy",
+     "pizza parlor guy",
+     "pizza place guy",
+     "pizza joint owner",
+     "pizza shop owner",
+     "pizzeria guy",
+     "the pizza guy",
+     "pizza cook"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Asked who is winning at zero to zero, he says the Bears. It is a baseball game."
+   },
+   {
+    "a": "Girl in Pizza Joint",
+    "tier": 85,
+    "aliases": [
+     "arcade girl",
+     "girl at the arcade",
+     "girl rooney thinks is ferris",
+     "video game girl",
+     "pizza girl",
+     "girl in the pizza place",
+     "girl playing video games",
+     "girl who spits on rooney",
+     "arcade kid",
+     "girl at the pizza place",
+     "lady who spits on rooney",
+     "woman who spits on rooney"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Flower Deliveryman",
+    "tier": 85,
+    "aliases": [
+     "flower guy",
+     "flower delivery guy",
+     "delivery man",
+     "flower delivery man",
+     "delivery guy",
+     "flower man",
+     "florist",
+     "louie anderson",
+     "flower delivery person",
+     "flower boy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Police Officer",
+    "tier": 60,
+    "aliases": [
+     "cop",
+     "cops",
+     "police",
+     "the cops",
+     "policeman",
+     "police officers",
+     "officer",
+     "police officer in station",
+     "traffic cop",
+     "cop who pulls over jeanie",
+     "policewoman",
+     "desk sergeant",
+     "dispatcher",
+     "police dispatcher",
+     "911 operator",
+     "cop at the station",
+     "cop at the police station",
+     "station cop"
+    ],
+    "src": [
+     1,
+     0
+    ]
+   },
+   {
+    "a": "Economics Student",
+    "tier": 60,
+    "aliases": [
+     "econ student",
+     "student in economics class",
+     "sleeping student",
+     "drooling student",
+     "economics students",
+     "kid in class",
+     "bored student",
+     "classmate",
+     "drooling kid",
+     "kid asleep in class",
+     "student",
+     "students",
+     "sleeping kid",
+     "drooling guy",
+     "guy sleeping in class",
+     "kid sleeping in class",
+     "sleeping guy",
+     "bubble gum girl",
+     "girl chewing gum",
+     "girl blowing a bubble"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Shermerite",
+    "tier": 85,
+    "aliases": [
+     "shermerites",
+     "shermer student",
+     "shermer high student",
+     "high school student",
+     "shermer high school student",
+     "shermer kid",
+     "save ferris guy",
+     "save ferris kid",
+     "save ferris",
+     "kidney collector",
+     "kid collecting money",
+     "schoolmate",
+     "save ferris girl",
+     "donation kid",
+     "kid with the can"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "They are collecting money to buy Ferris a new kidney."
+   },
+   {
+    "a": "Freshman",
+    "tier": 100,
+    "aliases": [
+     "freshmen",
+     "freshman on the phone",
+     "summer school kid",
+     "freshman kid",
+     "phone kid",
+     "kid on the phone",
+     "the freshman",
+     "pay phone kid",
+     "freshman boy",
+     "kid on pay phone"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Girl on Trampoline",
+    "tier": 85,
+    "aliases": [
+     "trampoline girl",
+     "trampoline kid",
+     "girl on the trampoline",
+     "kid on the trampoline",
+     "little girl on trampoline",
+     "trampoline"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Backyard Sunbathers",
+    "tier": 85,
+    "aliases": [
+     "sunbathers",
+     "sunbather",
+     "sunbathing girls",
+     "sunbathing girl",
+     "neighbor",
+     "neighbors",
+     "the neighbors",
+     "girls in bikinis",
+     "bikini girls",
+     "tanning girls",
+     "girls sunbathing"
+    ],
+    "src": [
+     14,
+     17
+    ],
+    "note": "Racing home, Ferris still finds time to introduce himself."
+   },
+   {
+    "a": "TV Broadcaster",
+    "tier": 85,
+    "aliases": [
+     "harry caray",
+     "harry carey",
+     "cubs announcer",
+     "announcer",
+     "baseball announcer",
+     "sportscaster",
+     "sports announcer",
+     "harry carry",
+     "harry caray's voice",
+     "wrigley announcer",
+     "wrigley field announcer"
+    ],
+    "src": [
+     1,
+     0
+    ],
+    "note": "The voice is Harry Caray, calling a June 1985 Cubs game against the Braves."
+   },
+   {
+    "a": "Man Running Between Cabs",
+    "tier": 100,
+    "aliases": [
+     "guy running between cabs",
+     "man between cabs",
+     "john hughes",
+     "guy between cabs",
+     "john hughes cameo",
+     "man in traffic",
+     "guy in traffic"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "John Hughes himself, in his last appearance on screen."
+   },
+   {
+    "a": "Cab Driver",
+    "tier": 85,
+    "aliases": [
+     "taxi driver",
+     "cabbie",
+     "cabdriver",
+     "taxi guy",
+     "cab guy",
+     "cabby",
+     "yuri"
+    ],
+    "src": [
+     3,
+     4
+    ],
+    "note": "In the script his name is Yuri and he has been in America for one year."
+   },
+   {
+    "a": "Tow Truck Driver",
+    "tier": 85,
+    "aliases": [
+     "tow truck guy",
+     "tow guy",
+     "tow driver",
+     "guy who tows rooney's car",
+     "tow truck man",
+     "tow truck"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Businessman",
+    "tier": 85,
+    "aliases": [
+     "businessmen",
+     "dave",
+     "tom's coworker",
+     "ferris's dad's coworker",
+     "business man",
+     "ferris's dad's client",
+     "tom's client",
+     "man in suit",
+     "coworker",
+     "toms boss"
+    ],
+    "src": [
+     1,
+     2,
+     9
+    ]
+   },
+   {
+    "a": "Men's Room Attendant",
+    "tier": 100,
+    "aliases": [
+     "bathroom attendant",
+     "restroom attendant",
+     "mens room guy",
+     "bathroom guy",
+     "washroom attendant",
+     "toilet attendant"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Balloon Man",
+    "tier": 100,
+    "aliases": [
+     "balloon guy",
+     "balloon delivery guy",
+     "man with balloons",
+     "guy with balloons",
+     "balloons guy"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Pumpkin Head",
+    "tier": 100,
+    "aliases": [
+     "pumpkinhead",
+     "pumpkin guy",
+     "pumpkin",
+     "pumpkin head guy",
+     "pumkin head"
+    ],
+    "src": [
+     1
+    ],
+    "note": "A real credit. Played by Paul Manzanero."
+   },
+   {
+    "a": "Politician at Parade",
+    "tier": 100,
+    "aliases": [
+     "politician",
+     "parade politician",
+     "mayor",
+     "the mayor",
+     "politicians",
+     "alderman",
+     "governor",
+     "the governor",
+     "grand marshal"
+    ],
+    "src": [
+     1,
+     0
+    ]
+   },
+   {
+    "a": "Minister at Parade",
+    "tier": 100,
+    "aliases": [
+     "minister",
+     "priest",
+     "ministers",
+     "parade minister",
+     "pastor",
+     "reverend"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Parade Dancers",
+    "tier": 85,
+    "aliases": [
+     "dancer",
+     "dancers",
+     "float girls",
+     "girls on the float",
+     "backup dancers",
+     "parade dancer",
+     "women on the float",
+     "float dancers",
+     "german girls",
+     "girls on float",
+     "parade singers",
+     "backup singers",
+     "float women",
+     "german dancers",
+     "old ladies in lederhosen"
+    ],
+    "src": [
+     1,
+     3,
+     12
+    ]
+   },
+   {
+    "a": "Marching Band",
+    "tier": 85,
+    "aliases": [
+     "parade band",
+     "marching band member",
+     "band",
+     "the band",
+     "band members",
+     "marching bands"
+    ],
+    "src": [
+     3,
+     12
+    ]
+   },
+   {
+    "a": "Parade Spectator",
+    "tier": 85,
+    "aliases": [
+     "parade crowd",
+     "parade goer",
+     "crowd",
+     "parade watchers",
+     "people at the parade",
+     "parade spectators",
+     "parade people",
+     "parade goers",
+     "parade extra",
+     "parade participant",
+     "baby"
+    ],
+    "src": [
+     1,
+     12
+    ]
+   },
+   {
+    "a": "Gym Teacher",
+    "tier": 85,
+    "aliases": [
+     "pe teacher",
+     "coach",
+     "gym coach",
+     "phys ed teacher",
+     "the gym teacher"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Gym Class Students",
+    "tier": 100,
+    "aliases": [
+     "gym students",
+     "gym student",
+     "gym class",
+     "gym class kids",
+     "joggers",
+     "jogger",
+     "kids in gym class",
+     "gym kids"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Car Guy",
+    "tier": 100,
+    "aliases": [
+     "the car guy",
+     "guy in car",
+     "man in car",
+     "guy with car"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Man on MTV",
+    "tier": 100,
+    "aliases": [
+     "mtv guy",
+     "mtv man",
+     "guy on mtv",
+     "mtv vj",
+     "guy on tv",
+     "man on tv"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Museum School Kids",
+    "tier": 85,
+    "aliases": [
+     "museum kids",
+     "kids at the museum",
+     "art institute kids",
+     "little kids",
+     "school kids",
+     "kids holding hands",
+     "field trip kids",
+     "children at the museum",
+     "kids at the art institute",
+     "kids on field trip"
+    ],
+    "src": [
+     11,
+     3
+    ],
+    "note": "The script had them at the Museum of Science and Industry."
+   },
+   {
+    "a": "Vermont Family",
+    "tier": 85,
+    "aliases": [
+     "vermont people",
+     "family from vermont",
+     "the vermont people",
+     "people from vermont",
+     "home buyers",
+     "vermont couple",
+     "house buyers",
+     "katie's clients",
+     "ferris's mom's client",
+     "ferris's mom's clients",
+     "mom's clients",
+     "real estate clients"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Katie was going to spend the commission on a car for Ferris."
+   },
+   {
+    "a": "Cameron's Mom",
+    "tier": 85,
+    "aliases": [
+     "cameron's mother",
+     "mrs frye",
+     "camerons mom",
+     "mrs fry",
+     "cameron mom"
+    ],
+    "src": [
+     2
+    ],
+    "note": "In Decatur during the film. Cameron is sorry that she is coming back."
+   },
+   {
+    "a": "Sloane's Mom",
+    "tier": 100,
+    "aliases": [
+     "sloane's mother",
+     "mrs peterson",
+     "sloanes mom",
+     "sloane mom",
+     "mrs petersen"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Sergeant Peterson",
+    "tier": 100,
+    "aliases": [
+     "sgt peterson",
+     "sargent peterson",
+     "sergeant petersen",
+     "sergeant",
+     "fake cop",
+     "sgt petersen"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Mrs. Hagel",
+    "tier": 100,
+    "aliases": [
+     "hagel",
+     "mrs hagle",
+     "ms hagel",
+     "mrs hegel",
+     "jeanie's teacher",
+     "miss hagel"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Jeanie's teacher. She is expecting Jeanie in class and does not get her."
+   },
+   {
+    "a": "Adams",
+    "tier": 100,
+    "aliases": [
+     "mr adams",
+     "adams from roll call"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Adamly",
+    "tier": 100,
+    "aliases": [
+     "adamley",
+     "adamlee",
+     "adam lee"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Adamowski",
+    "tier": 100,
+    "aliases": [
+     "adamowsky",
+     "adamowlsky",
+     "adamofsky",
+     "adamovsky"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Adamson",
+    "tier": 100,
+    "aliases": [
+     "adamsen",
+     "adamson from roll call"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Adler",
+    "tier": 100,
+    "aliases": [
+     "adler from roll call",
+     "addler"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Anderson",
+    "tier": 100,
+    "aliases": [
+     "andersen",
+     "anderson from roll call"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Last name on the roll call before Bueller. Has to be called twice."
+   },
+   {
+    "a": "Todd Bueller",
+    "tier": 100,
+    "aliases": [
+     "todd",
+     "ferris's brother",
+     "ferris brother",
+     "little brother",
+     "ferris's little brother",
+     "brother"
+    ],
+    "src": [
+     3,
+     0
+    ],
+    "note": "Ferris's little brother in the shooting script. Not in the finished film."
+   },
+   {
+    "a": "Kimberly Bueller",
+    "tier": 100,
+    "aliases": [
+     "kimberly",
+     "ferris's little sister",
+     "little sister",
+     "kimberley",
+     "kim bueller",
+     "younger sister"
+    ],
+    "src": [
+     3,
+     0
+    ]
+   },
+   {
+    "a": "Waiter",
+    "tier": 85,
+    "aliases": [
+     "waiters",
+     "chez quis waiter",
+     "server",
+     "restaurant waiter"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Detective",
+    "tier": 100,
+    "aliases": [
+     "police detective",
+     "detective at the station",
+     "cop who talks to katie"
+    ],
+    "src": [
+     14
+    ],
+    "note": "Tells Katie that everyone at the station is pulling for Ferris."
+   },
+   {
+    "a": "Construction Worker",
+    "tier": 85,
+    "aliases": [
+     "construction workers",
+     "dancing construction worker",
+     "construction guy",
+     "builder"
+    ],
+    "src": [
+     12,
+     16
+    ],
+    "note": "A real worker who started dancing and got caught on camera."
+   },
+   {
+    "a": "Window Washer",
+    "tier": 100,
+    "aliases": [
+     "window washers",
+     "window cleaner",
+     "dancing window washer"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Stock Trader",
+    "tier": 100,
+    "aliases": [
+     "traders",
+     "trader",
+     "stock traders",
+     "stock broker",
+     "stockbroker",
+     "brokers",
+     "floor trader"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Cameron makes fun of their hand signals at the Board of Trade."
+   },
+   {
+    "a": "Baseball Player",
+    "tier": 85,
+    "aliases": [
+     "baseball players",
+     "batter",
+     "pitcher",
+     "cubs player",
+     "ballplayer",
+     "cubs",
+     "chicago cubs"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Man at the Grill",
+    "tier": 100,
+    "aliases": [
+     "bbq man",
+     "bbq guy",
+     "grill guy",
+     "man grilling",
+     "dad grilling",
+     "barbecue guy",
+     "guy grilling"
+    ],
+    "src": [
+     14,
+     17
+    ],
+    "note": "Ferris steals his drink on the run home."
+   },
+   {
+    "a": "Backyard Picnickers",
+    "tier": 100,
+    "aliases": [
+     "picnickers",
+     "picnic family",
+     "people at the picnic table",
+     "family eating outside",
+     "people having a picnic"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Old Lady Driver",
+    "tier": 100,
+    "aliases": [
+     "old lady",
+     "old woman",
+     "old lady driving",
+     "slow driver",
+     "little old lady",
+     "lady in the car",
+     "slow lady driver",
+     "old lady in the car",
+     "lady who blocks his dad"
+    ],
+    "src": [
+     14,
+     17
+    ],
+    "note": "Blocks Tom's car while Ferris sprints home."
+   },
+   {
+    "a": "Garth's Sister",
+    "tier": 100,
+    "aliases": [
+     "delinquent's sister",
+     "charlie sheen's sister"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Carlton Brothers",
+    "tier": 100,
+    "aliases": [
+     "carlton",
+     "the carltons",
+     "mortician",
+     "undertaker",
+     "funeral home",
+     "carlton brothers mortuary",
+     "funeral director"
+    ],
+    "src": [
+     2
+    ],
+    "note": "The mortuary that Rooney reaches when he calls about the dead grandmother."
+   },
+   {
+    "a": "Radio Announcer",
+    "tier": 100,
+    "aliases": [
+     "radio dj",
+     "dj",
+     "weatherman",
+     "radio host",
+     "radio guy",
+     "weather man"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Mannequin in the Bed",
+    "tier": 100,
+    "aliases": [
+     "mannequin",
+     "dummy",
+     "the dummy",
+     "ferris dummy",
+     "dummy in bed",
+     "fake ferris"
+    ],
+    "src": [
+     8,
+     0
+    ],
+    "note": "Snores through the stereo. Fools Ferris's mom."
+   }
+  ]
+ },
+ {
+  "id": "people-home-alone",
+  "category": "people",
+  "prompt": "Name a character from Home Alone.",
+  "hint": "First movie only. No name? Say their job.",
+  "rule": "Accept any person or animal in the 1990 film who is credited, seen in a distinct role, or mentioned in the dialogue as part of the story, including people who never appear and the characters of Angels with Filthy Souls. Unnamed roles count by job or description. The furnace, the fake party guests (mannequins, Michael Jordan cutout), and the Grinch and Mr. Potter from the TV also count, and so do the McCallisters, the burglars or the polka band as a group. Reject characters who appear only in the sequels (Pigeon Lady, Mr. Duncan, the Plaza staff).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.themoviedb.org/movie/771-home-alone/cast",
+    "title": "Home Alone (1990), Cast & Crew, TMDB"
+   },
+   {
+    "url": "https://www.gradesaver.com/home-alone/wikipedia/introduction",
+    "title": "Home Alone, Wikipedia article hosted by GradeSaver"
+   },
+   {
+    "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=home-alone",
+    "title": "Home Alone (1990) dialogue transcript"
+   },
+   {
+    "url": "https://en.wikiquote.org/wiki/Home_Alone",
+    "title": "Home Alone, Wikiquote"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/cast.html",
+    "title": "Home Alone cast, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-6-summary.html",
+    "title": "Home Alone scene 6 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-7-summary.html",
+    "title": "Home Alone scene 7 summary, Shmoop"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/scene-10-summary.html",
+    "title": "Home Alone scene 10 summary, Shmoop"
+   },
+   {
+    "url": "https://www.aol.com/articles/50-surprisingly-true-facts-home-210000944.html",
+    "title": "50 facts about Home Alone, AOL"
+   },
+   {
+    "url": "https://www.buzzfeed.com/terripous/youre-what-the-french-like-to-call-les-incompetent",
+    "title": "24 things about Home Alone, BuzzFeed"
+   },
+   {
+    "url": "https://www.mentalfloss.com/holidays/christmas/25-things-you-might-not-know-about-home-alone",
+    "title": "25 things about Home Alone, Mental Floss"
+   },
+   {
+    "url": "https://www.shmoop.com/study-guides/home-alone/kevins-relatives.html",
+    "title": "Kevin's Other Relatives, Shmoop"
+   },
+   {
+    "url": "https://www.allmovie.com/movie/home-alone-am6702/cast-crew",
+    "title": "Home Alone (1990), Cast and Crew, AllMovie"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Kevin McCallister",
+    "tier": 10,
+    "aliases": [
+     "kevin",
+     "kev",
+     "kevin mcallister",
+     "kevin mccalister",
+     "macaulay culkin",
+     "mccauley culkin",
+     "main character",
+     "the kid",
+     "kevin macallister",
+     "boy",
+     "little boy",
+     "home alone kid",
+     "home alone boy",
+     "main kid"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Eight years old. Cleans out Buzz's life savings and shoplifts a toothbrush."
+   },
+   {
+    "a": "Harry",
+    "tier": 10,
+    "aliases": [
+     "harry lyme",
+     "harry lime",
+     "harry the burglar",
+     "joe pesci",
+     "short robber",
+     "short burglar",
+     "fake cop",
+     "gold tooth guy",
+     "harry wet bandits",
+     "short one",
+     "short guy"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "Robert De Niro was considered for the part before Joe Pesci got it."
+   },
+   {
+    "a": "Marv",
+    "tier": 10,
+    "aliases": [
+     "marvin",
+     "marv murchins",
+     "marv merchants",
+     "daniel stern",
+     "tall robber",
+     "tall burglar",
+     "marve",
+     "marv the burglar",
+     "tall one",
+     "tall guy"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "Harry calls him Marvin while naming this house the silver tuna."
+   },
+   {
+    "a": "The Wet Bandits",
+    "tier": 30,
+    "aliases": [
+     "robber guy",
+     "the bad guy",
+     "wet bandits",
+     "wet bandit",
+     "harry and marv",
+     "marv and harry",
+     "the robbers",
+     "robbers",
+     "robber",
+     "burglars",
+     "burglar",
+     "the bandits",
+     "bandits",
+     "thieves",
+     "the bad guys",
+     "sticky bandits",
+     "thief",
+     "crook",
+     "crooks",
+     "criminal",
+     "criminals",
+     "bad guy",
+     "two robbers",
+     "two burglars",
+     "intruders",
+     "intruder",
+     "home invaders",
+     "villains",
+     "villain",
+     "burglar guys",
+     "robber guys"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Marv leaves the water running as a calling card. The police use it to count their houses."
+   },
+   {
+    "a": "The McCallister Family",
+    "tier": 30,
+    "aliases": [
+     "mccallisters",
+     "mccallister",
+     "mccalister",
+     "mccalisters",
+     "mcallister",
+     "mcallisters",
+     "macallister",
+     "macallisters",
+     "family",
+     "the family",
+     "kevins family",
+     "kevin's family",
+     "mccallister family",
+     "siblings",
+     "kevin's siblings",
+     "mccallister kids"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Buzz McCallister",
+    "tier": 30,
+    "aliases": [
+     "brother",
+     "kevins brother",
+     "kevin's brother",
+     "buzz",
+     "kevin's older brother",
+     "kevins older brother",
+     "older brother",
+     "big brother",
+     "oldest brother",
+     "kevin's oldest brother",
+     "buz",
+     "buzz mcallister",
+     "devin ratray",
+     "mean brother"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Kate McCallister",
+    "tier": 30,
+    "aliases": [
+     "kate",
+     "kevin's mom",
+     "kevins mom",
+     "kevin's mother",
+     "mom",
+     "mother",
+     "the mom",
+     "mrs mccallister",
+     "catherine o'hara",
+     "parents",
+     "kevin's parents",
+     "mum",
+     "kevin's mum",
+     "kevins mum",
+     "kevins parents",
+     "mrs mcallister",
+     "mother of kevin",
+     "mom of kevin"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Peter McCallister",
+    "tier": 30,
+    "aliases": [
+     "peter",
+     "pete",
+     "kevin's dad",
+     "kevins dad",
+     "kevin's father",
+     "dad",
+     "father",
+     "the dad",
+     "mr mccallister",
+     "john heard",
+     "mr mcallister"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Old Man Marley",
+    "tier": 30,
+    "aliases": [
+     "kevins neighbor",
+     "kevin's neighbor",
+     "kevins neighbour",
+     "marley",
+     "old man",
+     "mr marley",
+     "old man marly",
+     "south bend shovel slayer",
+     "shovel slayer",
+     "the shovel guy",
+     "scary neighbor",
+     "old neighbor",
+     "the neighbor",
+     "neighbor",
+     "shovel man",
+     "snow shovel guy",
+     "salt guy",
+     "salt man",
+     "roberts blossom",
+     "robert blossom",
+     "next door neighbor",
+     "old man next door",
+     "marley the neighbor",
+     "snow shoveler",
+     "shovel neighbor",
+     "neighbor with the shovel",
+     "guy with the shovel",
+     "creepy neighbor",
+     "creepy old man",
+     "shovel killer",
+     "shovel murderer",
+     "serial killer",
+     "murderer",
+     "old guy with shovel",
+     "old man with shovel",
+     "old guy",
+     "old man with the shovel"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Not in the original script. Director Chris Columbus added him in a rewrite."
+   },
+   {
+    "a": "Fuller McCallister",
+    "tier": 30,
+    "aliases": [
+     "fuller",
+     "bed wetter",
+     "bedwetter",
+     "cousin fuller",
+     "kieran culkin",
+     "pepsi kid",
+     "the kid who wets the bed",
+     "kid who wets the bed",
+     "cousin",
+     "cousins",
+     "the cousins",
+     "kevin's cousin",
+     "kevins cousin",
+     "kevins cousins",
+     "kevin's cousins",
+     "youngest cousin",
+     "kevin's little cousin",
+     "little cousin",
+     "pepsi cousin",
+     "cousin who pees the bed",
+     "kid who pees the bed"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     10
+    ],
+    "note": "Kieran Culkin's first film role. He is told to go easy on the Pepsi."
+   },
+   {
+    "a": "Uncle Frank",
+    "tier": 30,
+    "aliases": [
+     "frank",
+     "frank mccallister",
+     "kevin's uncle",
+     "kevins uncle",
+     "cheap uncle",
+     "mean uncle",
+     "the uncle",
+     "uncle",
+     "frank mcallister",
+     "uncle frank mcallister",
+     "uncle frank mccallister",
+     "angry uncle"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Written for Kelsey Grammer, who was not available."
+   },
+   {
+    "a": "Pizza Boy",
+    "tier": 30,
+    "aliases": [
+     "pizza",
+     "pizza dude",
+     "pizza guy",
+     "pizza man",
+     "pizza delivery guy",
+     "pizza delivery boy",
+     "pizza delivery man",
+     "little nero's guy",
+     "little neros",
+     "little nero",
+     "delivery guy",
+     "delivery boy",
+     "delivery man",
+     "delivery driver",
+     "pizza driver"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ],
+    "note": "Ten pizzas come to $122.50, plus tip."
+   },
+   {
+    "a": "Gus Polinski",
+    "tier": 60,
+    "aliases": [
+     "gus",
+     "polinski",
+     "john candy",
+     "polka guy",
+     "polka man",
+     "polka king",
+     "polka king of the midwest",
+     "gus polinsky",
+     "gus palinski",
+     "the polka king",
+     "polka band leader",
+     "mr polinski"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "John Candy shot the part in one day and was paid $414."
+   },
+   {
+    "a": "Megan McCallister",
+    "tier": 60,
+    "aliases": [
+     "sister",
+     "older sister",
+     "kevins sister",
+     "kevin's sister",
+     "megan",
+     "meghan",
+     "meagan",
+     "megan mcallister",
+     "kevin's oldest sister",
+     "kevins oldest sister",
+     "oldest sister",
+     "kevin's older sister"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     10
+    ],
+    "note": "Hillary Wolf later made the US Olympic judo team, in 1996 and 2000."
+   },
+   {
+    "a": "Linnie McCallister",
+    "tier": 60,
+    "aliases": [
+     "linnie",
+     "linny",
+     "lynnie",
+     "linney",
+     "les incompetents girl",
+     "lindsey mccallister",
+     "linnie mcallister",
+     "little sister",
+     "younger sister",
+     "youngest sister"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Tells Kevin he is what the French call les incompetents."
+   },
+   {
+    "a": "Jeff McCallister",
+    "tier": 60,
+    "aliases": [
+     "jeff",
+     "jeffrey mccallister",
+     "jeffrey",
+     "geoff",
+     "jeff mcallister",
+     "middle brother",
+     "other brother"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Heather McCallister",
+    "tier": 60,
+    "aliases": [
+     "heather",
+     "heather mcallister",
+     "head count girl",
+     "headcount girl",
+     "cousin heather",
+     "girl who counts heads"
+    ],
+    "src": [
+     0,
+     1,
+     4,
+     2
+    ],
+    "note": "Counts eleven kids. One of them is the neighbor."
+   },
+   {
+    "a": "Aunt Leslie",
+    "tier": 60,
+    "aliases": [
+     "kevins aunt",
+     "kevin's aunt",
+     "leslie",
+     "leslie mccallister",
+     "uncle frank's wife",
+     "uncle franks wife",
+     "frank's wife",
+     "aunt lesley",
+     "lesley",
+     "aunt",
+     "auntie"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Mitch Murphy",
+    "tier": 60,
+    "aliases": [
+     "mitch",
+     "murphy",
+     "neighbor kid",
+     "the neighbor kid",
+     "neighbor boy",
+     "kid across the street",
+     "annoying neighbor kid",
+     "murphy kid",
+     "nosy neighbor kid"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Off to Florida by way of Missouri, to pick up his grandma."
+   },
+   {
+    "a": "Santa",
+    "tier": 60,
+    "aliases": [
+     "santa claus",
+     "fake santa",
+     "mall santa",
+     "the santa",
+     "santa guy",
+     "santa impersonator",
+     "parking ticket santa",
+     "tic tac santa",
+     "drunk santa",
+     "drunken santa",
+     "kris kringle",
+     "kriss kringle",
+     "santa actor"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     12
+    ],
+    "note": "Chris Farley auditioned for this part and did not get it."
+   },
+   {
+    "a": "Buzz's Tarantula",
+    "tier": 60,
+    "aliases": [
+     "tarantula",
+     "the tarantula",
+     "spider",
+     "the spider",
+     "buzz's spider",
+     "buzzs tarantula",
+     "axl",
+     "axel",
+     "pet tarantula",
+     "pet spider"
+    ],
+    "src": [
+     2,
+     7,
+     8
+    ],
+    "note": "A real tarantula. Daniel Stern had to have it on his face."
+   },
+   {
+    "a": "Buzz's Girlfriend",
+    "tier": 60,
+    "aliases": [
+     "buzzs girlfriend",
+     "buzz girlfriend",
+     "girlfriend",
+     "woof",
+     "buzz's gf",
+     "girl in the photo"
+    ],
+    "src": [
+     2,
+     8,
+     9
+    ],
+    "note": "The photo is the art director's son, so no actual girl got woofed at."
+   },
+   {
+    "a": "Johnny",
+    "tier": 60,
+    "aliases": [
+     "gangster 1",
+     "johnny from angels with filthy souls",
+     "keep the change ya filthy animal",
+     "filthy animal guy",
+     "gangster",
+     "the gangster",
+     "movie gangster",
+     "gangster johnny",
+     "angels with filthy souls guy",
+     "tommy gun guy",
+     "jonny",
+     "angels with filthy souls",
+     "mobster",
+     "mobsters"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The actors for Johnny and Snakes were first cast the other way around."
+   },
+   {
+    "a": "Police Officer",
+    "tier": 60,
+    "aliases": [
+     "ice rink cop",
+     "mall cop",
+     "security guard",
+     "cop",
+     "cops",
+     "the cops",
+     "police",
+     "the police",
+     "policeman",
+     "officer",
+     "officer 1",
+     "officer 2",
+     "the cop",
+     "policemen",
+     "police officers",
+     "hockey rink cop"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Michael Jordan Cutout",
+    "tier": 60,
+    "aliases": [
+     "michael jordan",
+     "jordan",
+     "mj",
+     "cardboard michael jordan",
+     "michael jordan cardboard cutout",
+     "cardboard cutout",
+     "cardboard jordan"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Works Kevin's fake party alongside a mannequin."
+   },
+   {
+    "a": "The Furnace",
+    "tier": 60,
+    "aliases": [
+     "furnace",
+     "basement furnace",
+     "scary furnace",
+     "basement monster",
+     "furnace monster",
+     "the basement",
+     "boiler"
+    ],
+    "src": [
+     6,
+     9
+    ],
+    "note": "Operated by two guys with strings and flashlights."
+   },
+   {
+    "a": "Snakes",
+    "tier": 85,
+    "aliases": [
+     "gangster 2",
+     "snake",
+     "gangster snakes",
+     "snakes from angels with filthy souls",
+     "the other gangster",
+     "snakes the gangster",
+     "snaykes",
+     "snakes gangster"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Kenosha Kickers",
+    "tier": 85,
+    "aliases": [
+     "kenosha kickers",
+     "polka band",
+     "the polka band",
+     "the band",
+     "gus's band",
+     "polka guys",
+     "kenosha kicker",
+     "polka players",
+     "musicians",
+     "musician",
+     "accordion player",
+     "clarinet player",
+     "band member"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Sold 623 copies, by Gus's count. Very big in Sheboygan."
+   },
+   {
+    "a": "Marley's Granddaughter",
+    "tier": 85,
+    "aliases": [
+     "marleys granddaughter",
+     "granddaughter",
+     "old man marley's granddaughter",
+     "choir girl",
+     "red haired girl",
+     "marley's grandkid",
+     "little red haired girl",
+     "church girl",
+     "girl in the choir",
+     "girl in the church"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Marley's Son",
+    "tier": 85,
+    "aliases": [
+     "marleys son",
+     "old man marley's son",
+     "the estranged son",
+     "old man marleys son",
+     "marley's family",
+     "old man marley's family"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Tracy McCallister",
+    "tier": 85,
+    "aliases": [
+     "tracy",
+     "tracey",
+     "cousin tracy",
+     "tracie",
+     "tracy mcallister"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Rod McCallister",
+    "tier": 85,
+    "aliases": [
+     "rod",
+     "cousin rod",
+     "rodney",
+     "rod mcallister"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Uncle Rob",
+    "tier": 85,
+    "aliases": [
+     "rob",
+     "rob mccallister",
+     "paris uncle",
+     "uncle in paris",
+     "uncle robert",
+     "robert mccallister"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ],
+    "note": "The whole trip is to visit him, and he does not get a single line."
+   },
+   {
+    "a": "Aunt Georgette",
+    "tier": 85,
+    "aliases": [
+     "georgette",
+     "georgette mccallister",
+     "uncle rob's wife",
+     "uncle robs wife",
+     "rob's wife",
+     "aunt georgete"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Checkout Girl",
+    "tier": 85,
+    "aliases": [
+     "check out girl",
+     "cashier",
+     "grocery store cashier",
+     "grocery cashier",
+     "checkout lady",
+     "checkout clerk",
+     "supermarket cashier",
+     "grocery store lady",
+     "store cashier",
+     "grocery store worker",
+     "cashier lady",
+     "grocery store clerk",
+     "cashier girl",
+     "cashier woman",
+     "register lady"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Santa's Elf",
+    "tier": 85,
+    "aliases": [
+     "elf",
+     "the elf",
+     "santas elf",
+     "elf girl",
+     "santa's helper",
+     "elf lady"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ],
+    "note": "Took the last of the candy canes home to her boyfriend."
+   },
+   {
+    "a": "Drugstore Clerk",
+    "tier": 85,
+    "aliases": [
+     "drug store clerk",
+     "pharmacist",
+     "toothbrush lady",
+     "pharmacy lady",
+     "drugstore lady",
+     "pharmacy clerk",
+     "toothbrush store lady",
+     "drugstore cashier",
+     "clerk",
+     "store clerk",
+     "shop clerk",
+     "sales clerk",
+     "shopkeeper",
+     "toothbrush girl"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Irene",
+    "tier": 85,
+    "aliases": [
+     "old lady at airport",
+     "old lady at the airport",
+     "woman in airport",
+     "airport lady",
+     "old woman at the airport",
+     "old couple",
+     "old couple at the airport",
+     "earrings lady",
+     "lady with the ticket",
+     "airport woman",
+     "old lady",
+     "old woman"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Offered two first class tickets, a ring, a watch, a translator, $500 and earrings for her seat."
+   },
+   {
+    "a": "Ed",
+    "tier": 85,
+    "aliases": [
+     "man in airport",
+     "irene's husband",
+     "old man at the airport",
+     "old man at airport",
+     "old guy at the airport",
+     "edward",
+     "man at the airport",
+     "airport man"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Officer Balzak",
+    "tier": 85,
+    "aliases": [
+     "balzak",
+     "larry balzak",
+     "sergeant balzak",
+     "balzac",
+     "sergeant balzac",
+     "officer balzac",
+     "larry",
+     "donut cop",
+     "family crisis intervention guy",
+     "donut guy"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Family Crisis Intervention. Promptly transfers Kate back to the police."
+   },
+   {
+    "a": "Rose",
+    "tier": 85,
+    "aliases": [
+     "police operator",
+     "dispatcher",
+     "police dispatcher",
+     "911 operator",
+     "911 dispatcher",
+     "operator",
+     "rose the dispatcher",
+     "police lady",
+     "police woman",
+     "policewoman",
+     "female cop"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Scranton Ticket Agent",
+    "tier": 85,
+    "aliases": [
+     "scranton agent",
+     "scranton guy",
+     "scranton airline guy",
+     "scranton airport guy",
+     "scranton ticket guy",
+     "ticket agent"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ],
+    "note": "Offers Kate a hotel room twice. She wanted a plane."
+   },
+   {
+    "a": "French Ticket Agent",
+    "tier": 85,
+    "aliases": [
+     "french agent",
+     "paris ticket agent",
+     "french airport lady",
+     "hope davis",
+     "paris airport lady",
+     "french airline lady",
+     "paris agent",
+     "ticket lady"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Airport Van Driver",
+    "tier": 85,
+    "aliases": [
+     "van driver",
+     "airport driver",
+     "driver",
+     "van drivers",
+     "shuttle driver",
+     "airport drivers",
+     "the van driver",
+     "airport shuttle driver",
+     "bus driver"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Flight Attendant",
+    "tier": 85,
+    "aliases": [
+     "stewardess",
+     "flight attendants",
+     "air hostess",
+     "plane lady",
+     "airplane lady",
+     "flight stewardess",
+     "flight crew"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "The Mannequins",
+    "tier": 85,
+    "aliases": [
+     "mannequin",
+     "mannequins",
+     "party mannequins",
+     "the mannequin",
+     "manequin",
+     "fake party guests",
+     "dummies",
+     "manikin"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Brooke McCallister",
+    "tier": 85,
+    "aliases": [
+     "brook",
+     "brooke",
+     "cousin brooke",
+     "brook mccallister",
+     "cousin brook"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ]
+   },
+   {
+    "a": "The Family Dog",
+    "tier": 85,
+    "aliases": [
+     "dog",
+     "the dog",
+     "kevin's dog",
+     "the mccallisters' dog",
+     "mccallister dog",
+     "mccallisters dog",
+     "kevins dog"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Mentioned once, on its way to a kennel."
+   },
+   {
+    "a": "Sondra McCallister",
+    "tier": 100,
+    "aliases": [
+     "sondra",
+     "sandra",
+     "cousin sondra",
+     "saundra",
+     "sandra mccallister"
+    ],
+    "src": [
+     0,
+     1,
+     11
+    ]
+   },
+   {
+    "a": "Steffan McCallister",
+    "tier": 100,
+    "aliases": [
+     "steffan",
+     "stefan",
+     "stephan",
+     "steven mccallister",
+     "steffen",
+     "cousin steffan",
+     "stephen"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Unnamed Little Cousins",
+    "tier": 100,
+    "aliases": [
+     "little cousins",
+     "little girl cousin",
+     "unnamed cousin"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Acey",
+    "tier": 100,
+    "aliases": [
+     "ac",
+     "a c",
+     "a.c.",
+     "acey from angels with filthy souls",
+     "acy",
+     "acie",
+     "ace"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Never seen. Johnny says he is upstairs taking a bath."
+   },
+   {
+    "a": "Herb",
+    "tier": 100,
+    "aliases": [
+     "herb the drugstore clerk",
+     "herb the clerk",
+     "herb the pharmacist",
+     "herbert",
+     "herb from the drugstore"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Jimmy the Stock Boy",
+    "tier": 100,
+    "aliases": [
+     "jimmy",
+     "stock boy",
+     "stockboy",
+     "jim",
+     "store employee",
+     "kid who chases kevin",
+     "jimmie"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Store Manager",
+    "tier": 100,
+    "aliases": [
+     "store owner",
+     "shop owner",
+     "the store manager",
+     "manager",
+     "drugstore manager",
+     "shop manager",
+     "store guy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Officer Devereux",
+    "tier": 100,
+    "aliases": [
+     "devereux",
+     "officer devereaux",
+     "devereaux",
+     "deveroux",
+     "officer deveroux",
+     "deverux"
+    ],
+    "src": [
+     0,
+     4,
+     8
+    ],
+    "note": "Tells the family to count their kids again."
+   },
+   {
+    "a": "Lineman",
+    "tier": 100,
+    "aliases": [
+     "electricity guy",
+     "phone guy",
+     "power line guy",
+     "power guy",
+     "electrician",
+     "repairman",
+     "phone repairman",
+     "electric company guy",
+     "line man",
+     "power company guy",
+     "telephone guy"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Says the power is fixed but the phones will take a couple of days."
+   },
+   {
+    "a": "French Woman on the Phone",
+    "tier": 100,
+    "aliases": [
+     "french woman",
+     "french lady",
+     "payphone lady",
+     "pay phone lady",
+     "lady on the phone",
+     "french phone lady",
+     "woman on the payphone",
+     "french lady on the phone"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "French Gate Agent",
+    "tier": 100,
+    "aliases": [
+     "gate agent",
+     "paris gate agent",
+     "gate attendant",
+     "the gate agent"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Airline Counter Person",
+    "tier": 100,
+    "aliases": [
+     "airport agent",
+     "airline agent",
+     "airline counter lady",
+     "counter person",
+     "airline worker",
+     "airport worker",
+     "airline employee",
+     "counter lady",
+     "airport employee",
+     "airport staff"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Girl at the Airport",
+    "tier": 100,
+    "aliases": [
+     "girl at airport",
+     "airport girl",
+     "quinn culkin",
+     "little girl at the airport"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Woman with Baby on the Plane",
+    "tier": 100,
+    "aliases": [
+     "woman with baby",
+     "lady with baby",
+     "mom with baby",
+     "woman with a baby",
+     "woman with baby on flight to paris",
+     "baby on the plane",
+     "lady with a baby"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Pilot",
+    "tier": 85,
+    "aliases": [
+     "pilot",
+     "captain",
+     "the captain",
+     "airplane pilot",
+     "plane pilot",
+     "airline pilot"
+    ],
+    "src": [
+     2,
+     12
+    ]
+   },
+   {
+    "a": "The Murphys",
+    "tier": 100,
+    "aliases": [
+     "murphys",
+     "murphy family",
+     "mitch's parents",
+     "mr murphy",
+     "mrs murphy",
+     "mitch's mom",
+     "mitch's dad",
+     "murphy's answering machine",
+     "answering machine",
+     "mitch murphy's parents"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Mitch Murphy's Grandma",
+    "tier": 100,
+    "aliases": [
+     "mitch's grandma",
+     "murphy's grandma",
+     "mitch murphys grandma",
+     "mitchs grandma",
+     "mitch's grandmother"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Stosh",
+    "tier": 100,
+    "aliases": [
+     "stosh from home alone",
+     "stash",
+     "stoch",
+     "stosch"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Joe the Polka Player",
+    "tier": 100,
+    "aliases": [
+     "joe",
+     "joe from the polka band",
+     "joe the polka guy",
+     "polka joe"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Forgets his kids' names half the time, says Gus."
+   },
+   {
+    "a": "Ziggy",
+    "tier": 100,
+    "aliases": [
+     "ziggy from the polka band",
+     "zigy",
+     "ziggie",
+     "ziggy the polka player"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Has never even met his kid, says Gus."
+   },
+   {
+    "a": "Eddie",
+    "tier": 100,
+    "aliases": [
+     "eddy",
+     "eddie from the polka band",
+     "eddie the polka player",
+     "eddy the polka player"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Gus's Wife",
+    "tier": 100,
+    "aliases": [
+     "guss wife",
+     "gus polinski's wife",
+     "mrs polinski",
+     "gus wife"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Gus's Kid",
+    "tier": 100,
+    "aliases": [
+     "guss kid",
+     "gus's son",
+     "funeral parlor kid",
+     "funeral home kid",
+     "gus polinski's son",
+     "kid left at the funeral parlor",
+     "kid at the funeral home"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Left at a funeral parlor all day. Started talking again after six or seven weeks."
+   },
+   {
+    "a": "Van Rental Guy",
+    "tier": 100,
+    "aliases": [
+     "guy in the yellow jacket",
+     "yellow jacket guy",
+     "budget guy",
+     "rental car guy",
+     "van rental man",
+     "car rental guy",
+     "budget rental guy"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Marley's Daughter-in-Law",
+    "tier": 100,
+    "aliases": [
+     "marleys daughter in law",
+     "marley's daughter in law",
+     "old man marley's daughter in law",
+     "marley's son's wife"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "The Church Choir",
+    "tier": 100,
+    "aliases": [
+     "choir",
+     "church choir",
+     "choir kids",
+     "choir singers",
+     "carolers",
+     "the choir",
+     "choir boy",
+     "choir boys",
+     "church singers",
+     "singers"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Trish",
+    "tier": 100,
+    "aliases": [
+     "trish mccallister",
+     "tricia",
+     "trisha",
+     "patricia",
+     "montreal girl",
+     "trish from montreal"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Off to Montreal, where her family is. Mentioned once and never again."
+   },
+   {
+    "a": "Aunt Laura",
+    "tier": 100,
+    "aliases": [
+     "laura",
+     "aunt lora",
+     "laura and arthur"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Childhood trips went to her place, by station wagon."
+   },
+   {
+    "a": "Uncle Arthur",
+    "tier": 100,
+    "aliases": [
+     "arthur",
+     "uncle art",
+     "uncle author"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Kevin's Grandparents",
+    "tier": 100,
+    "aliases": [
+     "grandparents",
+     "kevins grandparents",
+     "kevin's grandma",
+     "kevin's grandpa",
+     "kevin's grandmother",
+     "kevin's grandfather",
+     "grandma",
+     "grandpa"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "They always send clothes. Last year it was a sweater with a bird on it."
+   },
+   {
+    "a": "Dinosaur Pajamas Kid",
+    "tier": 100,
+    "aliases": [
+     "kevin's friend",
+     "kevins friend",
+     "kevin's friend with the dinosaur pajamas",
+     "dinosaur pajamas",
+     "dinosaur pajama kid",
+     "kid with dinosaur pajamas"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Got nailed over the pajama rumor, according to Kevin."
+   },
+   {
+    "a": "Bag Boy",
+    "tier": 85,
+    "aliases": [
+     "bagger",
+     "grocery bagger",
+     "grocery bag boy",
+     "bagging guy"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Airline Passenger",
+    "tier": 85,
+    "aliases": [
+     "passenger",
+     "passengers",
+     "airline passengers",
+     "airport traveler",
+     "traveler",
+     "travelers",
+     "airport patron",
+     "people at the airport",
+     "plane passenger",
+     "plane passengers",
+     "airplane passenger"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "The Grinch",
+    "tier": 85,
+    "aliases": [
+     "grinch",
+     "mr grinch"
+    ],
+    "src": [
+     2
+    ],
+    "note": "His song is playing while Harry and Marv close in on the house."
+   },
+   {
+    "a": "Mr. Potter",
+    "tier": 100,
+    "aliases": [
+     "potter",
+     "henry potter",
+     "henry f potter"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Supermarket Shopper",
+    "tier": 100,
+    "aliases": [
+     "shopper",
+     "shopper in supermarket",
+     "customer",
+     "grocery shopper"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Kid at the Airport",
+    "tier": 100,
+    "aliases": [
+     "kid at airport",
+     "airport kid",
+     "boy at the airport"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Sailor at the Airport",
+    "tier": 100,
+    "aliases": [
+     "sailor",
+     "sailor in ohare airport",
+     "navy guy"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Polka Van Driver",
+    "tier": 100,
+    "aliases": [
+     "driver of the polka van"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "The Elf's Boyfriend",
+    "tier": 100,
+    "aliases": [
+     "elfs boyfriend",
+     "elf boyfriend",
+     "santa's elf's boyfriend"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   }
+  ]
  }
 ]

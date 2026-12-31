@@ -558,5 +558,3941 @@
    {"a": "Fossil Lab", "tier": 100, "aliases": ["the fossil lab", "sereno lab", "fossil lab washington park"], "src": [0], "note": "Out near Garfield Boulevard, on the map's inset."},
    {"a": "Toyota Technological Institute", "tier": 100, "aliases": ["ttic", "toyota", "tti"], "src": [0]}
   ]
+ },
+ {
+  "id": "campus-gym-stuff",
+  "category": "campus",
+  "prompt": "Name something you can use at Ratner or Crown.",
+  "hint": "Machines, weights, courts, rooms, classes, loaner gear.",
+  "rule": "Accept any space, court, class, program, service, locker or loaner gear that UChicago Athletics lists inside the Ratner Athletics Center or Henry Crown Field House, plus the standard equipment that makes up what those pages list as cardio equipment, free weights, selectorized machines and functional training equipment. The named machines and small gear are accepted as standard members of those categories, using general references and other campus gyms for comparison; UChicago publishes no item by item inventory. Reject outdoor facilities (Stagg Field, the outdoor track and tennis courts), varsity only items such as the three meter boards, food and drink, and fixtures that no source mentions, such as water fountains.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/ratner.aspx",
+    "title": "Gerald Ratner Athletics Center, UChicago Athletics"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/henry-crown.aspx",
+    "title": "Henry Crown Field House, UChicago Athletics"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/pool.aspx",
+    "title": "Myers-McLoraine Pool, UChicago Athletics"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/facilities-memberships.aspx",
+    "title": "Memberships, lockers and equipment rentals, UChicago Athletics"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/7/9/open-recreation-schedules.aspx",
+    "title": "Open Recreation Schedules, UChicago Athletics"
+   },
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1UHLZ4CXS6NMRb2dHlODBm0mf7kgdBHDlG-Q0-ZE69oE/htmlview",
+    "title": "FitChicago Weekly Class Schedule, Winter 2027"
+   },
+   {
+    "url": "https://docs.google.com/spreadsheets/d/15m0IGXTTWvHp71oFVmnbmRnbfsA__wYP6j9HrqotfGY/htmlview",
+    "title": "Open recreation space schedules, UChicago Athletics"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2026/9/24/personal-training-2.0.aspx",
+    "title": "Personal Training, FitChicago"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2026/9/24/fitness-trainers-and-staff.aspx",
+    "title": "Fitness Staff, FitChicago"
+   },
+   {
+    "url": "https://athletics.uchicago.edu/sports/2023/6/12/community-access.aspx",
+    "title": "Community Memberships and Offerings, UChicago Athletics"
+   },
+   {
+    "url": "https://chicagomaroon.com/9150/news/exercise/",
+    "title": "Exercise, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagomaroon.com/2601/news/field-house-updates-weight-rooms/",
+    "title": "Field House updates weight rooms, Chicago Maroon"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_weight_training_exercises",
+    "title": "List of weight training exercises, with standard machines, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Functional_training",
+    "title": "Functional training, with standard equipment, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Power_rack",
+    "title": "Power rack, Wikipedia"
+   },
+   {
+    "url": "https://www.isu.edu/recwell/facilities/fitness-areas/",
+    "title": "Comparison: what a campus gym stocks, Idaho State University"
+   },
+   {
+    "url": "https://www.umsl.edu/campusrecreation/facilityinfo/fitnessequipment.html",
+    "title": "Comparison: what a campus gym stocks, UMSL"
+   },
+   {
+    "url": "https://www.utc.edu/enrollment-management-and-student-affairs/campus-recreation/fitness/equipment",
+    "title": "Comparison: what a campus gym stocks, UT Chattanooga"
+   },
+   {
+    "url": "https://coastal.edu/recreation/facilities/strengthcardioequipment",
+    "title": "Comparison: campus gym machine list, Coastal Carolina University"
+   },
+   {
+    "url": "https://chicagomaroon.com/15788/sports/o-issue-2012-fitness/",
+    "title": "O-Issue 2012: Fitness, Chicago Maroon"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Treadmill",
+    "tier": 10,
+    "aliases": [
+     "treadmills",
+     "tredmill",
+     "treadmil",
+     "running machine",
+     "tread",
+     "cardio machine",
+     "cardio machines",
+     "cardio"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Swimming Pool",
+    "tier": 10,
+    "aliases": [
+     "pool",
+     "the pool",
+     "swimming",
+     "swim",
+     "lap pool",
+     "lap swim",
+     "lap lane",
+     "swim lanes",
+     "myers mcloraine pool",
+     "myers mcloraine",
+     "olympic pool",
+     "ratner pool"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "50 meters by 25 yards, with a movable bulkhead so two things can happen at once."
+   },
+   {
+    "a": "Basketball Court",
+    "tier": 10,
+    "aliases": [
+     "basketball",
+     "basketballs",
+     "basketball courts",
+     "bball court",
+     "bball",
+     "hoops",
+     "basketball hoop",
+     "basket ball court",
+     "borrow a basketball"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ],
+    "note": "If 10 people are waiting, your group is asked to rotate off after 30 minutes."
+   },
+   {
+    "a": "Free Weights",
+    "tier": 10,
+    "aliases": [
+     "weights",
+     "free weight",
+     "weight",
+     "lifting weights",
+     "weight lifting",
+     "weightlifting"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Weight Room",
+    "tier": 30,
+    "aliases": [
+     "fitness center",
+     "weight rooms",
+     "weights room",
+     "gym",
+     "the gym",
+     "delgiorno fitness center",
+     "bernard delgiorno fitness center",
+     "lifting room"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Ratner's is the Bernard J. DelGiorno Fitness Center. It takes up two floors plus the rotunda."
+   },
+   {
+    "a": "Weight Machines",
+    "tier": 30,
+    "aliases": [
+     "weight machine",
+     "machines",
+     "selectorized machines",
+     "resistance machines",
+     "strength machines",
+     "lifting machines",
+     "nautilus",
+     "pin machines"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dumbbells",
+    "tier": 30,
+    "aliases": [
+     "dumbbell",
+     "dumbell",
+     "dumbells",
+     "dumb bells",
+     "hand weights",
+     "db"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "Barbell",
+    "tier": 30,
+    "aliases": [
+     "barbells",
+     "olympic bar",
+     "barbel",
+     "bar bell",
+     "deadlift bar",
+     "squat bar",
+     "ez bar",
+     "curl bar"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "Bench Press",
+    "tier": 30,
+    "aliases": [
+     "bench",
+     "weight bench",
+     "benches",
+     "benchpress",
+     "bench press machine",
+     "incline bench",
+     "flat bench",
+     "adjustable bench"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Squat Rack",
+    "tier": 30,
+    "aliases": [
+     "squat racks",
+     "power rack",
+     "squat cage",
+     "power cage",
+     "rack",
+     "racks",
+     "squats",
+     "squat",
+     "half rack"
+    ],
+    "src": [
+     0,
+     14
+    ]
+   },
+   {
+    "a": "Elliptical",
+    "tier": 30,
+    "aliases": [
+     "ellipticals",
+     "eliptical",
+     "elliptical machine",
+     "elliptical trainer",
+     "eliptical machine",
+     "cross trainer",
+     "arc trainer"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Exercise Bike",
+    "tier": 30,
+    "aliases": [
+     "bike",
+     "bikes",
+     "stationary bike",
+     "stationary bikes",
+     "bicycle",
+     "spin bike",
+     "recumbent bike",
+     "upright bike",
+     "exercise bikes",
+     "cycling machine",
+     "exercise bicycle",
+     "stationary bicycle"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Ratner lists both kinds: upright, and recumbent for people who like a backrest."
+   },
+   {
+    "a": "Rowing Machine",
+    "tier": 30,
+    "aliases": [
+     "rower",
+     "rowers",
+     "rowing machines",
+     "erg",
+     "ergs",
+     "row machine",
+     "rowing",
+     "ergometer",
+     "rowing ergometer",
+     "indoor rower"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Indoor Track",
+    "tier": 30,
+    "aliases": [
+     "track",
+     "running track",
+     "the track",
+     "crown track",
+     "indoor running track",
+     "200 meter track",
+     "running",
+     "jogging track"
+    ],
+    "src": [
+     1
+    ],
+    "note": "200 meters around, on the second floor of Crown. The varsity team holds winter meets on it."
+   },
+   {
+    "a": "Locker Room",
+    "tier": 30,
+    "aliases": [
+     "locker rooms",
+     "changing room",
+     "changing rooms",
+     "bathroom",
+     "restroom",
+     "toilet"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Stair Climber",
+    "tier": 30,
+    "aliases": [
+     "stairmaster",
+     "stair master",
+     "stairmaster machine",
+     "step mill",
+     "stepmill",
+     "step mills",
+     "stepper",
+     "steppers",
+     "stair machine",
+     "stairs machine",
+     "stair stepper",
+     "stairclimber",
+     "step machine"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Ratner's page says step mills. Crown's says steppers."
+   },
+   {
+    "a": "Lockers",
+    "tier": 60,
+    "aliases": [
+     "locker",
+     "day locker",
+     "day use locker",
+     "permanent locker",
+     "day lockers",
+     "rental locker"
+    ],
+    "src": [
+     3,
+     0
+    ],
+    "note": "Day lockers are bring your own lock. A permanent one at Ratner is $150 a year for students."
+   },
+   {
+    "a": "Squash Court",
+    "tier": 60,
+    "aliases": [
+     "squash",
+     "squash courts",
+     "squosh court",
+     "crown squash courts"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Crown has five, American sized but painted with international lines too."
+   },
+   {
+    "a": "Racquetball Court",
+    "tier": 60,
+    "aliases": [
+     "racquetball",
+     "racquetball courts",
+     "racketball",
+     "racketball court",
+     "raquetball",
+     "raquetball court",
+     "racquet ball"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Volleyball Court",
+    "tier": 60,
+    "aliases": [
+     "volleyball",
+     "volleyball courts",
+     "volleyball net",
+     "volleyballs",
+     "volley ball court",
+     "vball court"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Indoor Soccer Court",
+    "tier": 60,
+    "aliases": [
+     "indoor soccer",
+     "soccer",
+     "futsal",
+     "futsal court",
+     "soccer court",
+     "indoor soccer field",
+     "soccer ball",
+     "soccer balls",
+     "soccer goal"
+    ],
+    "src": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Indoor Tennis Court",
+    "tier": 60,
+    "aliases": [
+     "tennis court",
+     "tennis",
+     "tennis courts",
+     "indoor tennis",
+     "crown tennis courts"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Badminton Court",
+    "tier": 85,
+    "aliases": [
+     "badminton",
+     "badminton courts",
+     "badmitton",
+     "badmitton court",
+     "badminton net"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Officially goes in the Auxiliary Gym, along with four other sports."
+   },
+   {
+    "a": "Dance Studio",
+    "tier": 60,
+    "aliases": [
+     "dance room",
+     "dance",
+     "studio",
+     "ratner dance studio",
+     "multipurpose dance studio",
+     "yoga studio",
+     "yoga room",
+     "kendo",
+     "karate",
+     "aikido"
+    ],
+    "src": [
+     0,
+     4,
+     6
+    ],
+    "note": "The schedule this January also has kendo, Shotokan karate and aikido in it."
+   },
+   {
+    "a": "Yoga Class",
+    "tier": 60,
+    "aliases": [
+     "yoga",
+     "yoga classes",
+     "beginner yoga",
+     "intermediate yoga",
+     "restorative yoga",
+     "chair yoga",
+     "free yoga"
+    ],
+    "src": [
+     5
+    ],
+    "note": "The first one of the day starts at 7:05 AM."
+   },
+   {
+    "a": "Diving Board",
+    "tier": 60,
+    "aliases": [
+     "diving boards",
+     "dive board",
+     "diving",
+     "springboard",
+     "one meter board",
+     "1 meter diving board",
+     "diving well"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "You get the one meter boards. The three meter ones are for varsity only."
+   },
+   {
+    "a": "Lat Pulldown",
+    "tier": 60,
+    "aliases": [
+     "lat pull down",
+     "lat pulldown machine",
+     "lat machine",
+     "pulldown",
+     "pulldown machine",
+     "pull down machine",
+     "lat pull"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Leg Press",
+    "tier": 60,
+    "aliases": [
+     "leg press machine",
+     "legpress",
+     "leg machine"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Cable Machine",
+    "tier": 60,
+    "aliases": [
+     "cables",
+     "cable machines",
+     "cable",
+     "pulley machine",
+     "cable crossover",
+     "cable tower",
+     "functional trainer",
+     "cable station",
+     "pulleys"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "Smith Machine",
+    "tier": 60,
+    "aliases": [
+     "smith",
+     "smiths machine",
+     "smith rack",
+     "smith machines"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Pull-up Bar",
+    "tier": 60,
+    "aliases": [
+     "pull up bar",
+     "pullup bar",
+     "pull ups",
+     "chin up bar",
+     "chinup bar",
+     "pull up",
+     "pullup",
+     "pull up bars",
+     "chin ups"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Leg Extension Machine",
+    "tier": 60,
+    "aliases": [
+     "leg extension",
+     "leg extensions",
+     "quad extension",
+     "quad machine",
+     "knee extension"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Leg Curl Machine",
+    "tier": 85,
+    "aliases": [
+     "leg curl",
+     "leg curls",
+     "hamstring curl",
+     "hamstring curls",
+     "hamstring machine",
+     "lying leg curl",
+     "seated leg curl"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Chest Press Machine",
+    "tier": 60,
+    "aliases": [
+     "chest press",
+     "chest machine",
+     "machine chest press",
+     "seated chest press"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "Shoulder Press Machine",
+    "tier": 85,
+    "aliases": [
+     "shoulder press",
+     "shoulder machine",
+     "overhead press",
+     "overhead press machine",
+     "military press"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Pec Deck",
+    "tier": 85,
+    "aliases": [
+     "pec dec",
+     "pec fly",
+     "pec fly machine",
+     "chest fly",
+     "chest fly machine",
+     "fly machine",
+     "pec machine",
+     "butterfly machine"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Hip Abductor Machine",
+    "tier": 85,
+    "aliases": [
+     "hip abductor",
+     "hip adductor",
+     "hip abduction",
+     "hip adduction",
+     "abductor",
+     "adductor",
+     "abductor machine",
+     "adductor machine",
+     "hip machine",
+     "thigh machine",
+     "inner thigh machine",
+     "outer thigh machine"
+    ],
+    "src": [
+     0,
+     18
+    ]
+   },
+   {
+    "a": "Seated Row Machine",
+    "tier": 85,
+    "aliases": [
+     "seated row",
+     "cable row",
+     "seated cable row",
+     "back row",
+     "back machine",
+     "machine row"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Assisted Pull-up Machine",
+    "tier": 85,
+    "aliases": [
+     "assisted pull up",
+     "assisted pull up machine",
+     "assisted pullup",
+     "assisted dip machine",
+     "assisted dip",
+     "chin up machine",
+     "pull up machine"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "Dip Bars",
+    "tier": 85,
+    "aliases": [
+     "dips",
+     "dip bar",
+     "dip station",
+     "parallel bars",
+     "dip machine",
+     "parallel dip bars"
+    ],
+    "src": [
+     0,
+     12,
+     16
+    ]
+   },
+   {
+    "a": "Calf Raise Machine",
+    "tier": 85,
+    "aliases": [
+     "calf raise",
+     "calf raises",
+     "calf machine",
+     "seated calf raise",
+     "standing calf raise"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Hack Squat",
+    "tier": 85,
+    "aliases": [
+     "hack squat machine",
+     "hack squats",
+     "hacksquat",
+     "squat machine"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Ab Machine",
+    "tier": 85,
+    "aliases": [
+     "crunch machine",
+     "ab crunch",
+     "ab crunch machine",
+     "abs machine",
+     "abdominal machine",
+     "ab bench",
+     "crunches"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Back Extension Bench",
+    "tier": 85,
+    "aliases": [
+     "back extension",
+     "back extension machine",
+     "hyperextension",
+     "hyperextension bench",
+     "roman chair",
+     "lower back machine"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Preacher Curl Bench",
+    "tier": 85,
+    "aliases": [
+     "preacher curl",
+     "preacher bench",
+     "bicep curl machine",
+     "biceps curl machine",
+     "bicep machine",
+     "curl machine",
+     "bicep curl",
+     "biceps curl"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Triceps Extension Machine",
+    "tier": 85,
+    "aliases": [
+     "tricep extension",
+     "triceps extension",
+     "tricep machine",
+     "triceps machine",
+     "tricep pushdown",
+     "triceps pushdown"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Lateral Raise Machine",
+    "tier": 100,
+    "aliases": [
+     "lateral raise",
+     "lateral raises",
+     "lat raise machine",
+     "side raise machine"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "T-Bar Row",
+    "tier": 100,
+    "aliases": [
+     "t bar",
+     "t bar row machine",
+     "tbar row",
+     "t bar machine"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Trap Bar",
+    "tier": 100,
+    "aliases": [
+     "hex bar",
+     "trapbar",
+     "hexbar",
+     "hexagonal bar"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Weight Plates",
+    "tier": 60,
+    "aliases": [
+     "plates",
+     "plate",
+     "45s",
+     "45 pound plate",
+     "weight plate",
+     "bumper plates",
+     "bumpers"
+    ],
+    "src": [
+     0,
+     16,
+     17
+    ]
+   },
+   {
+    "a": "Exercise Mat",
+    "tier": 60,
+    "aliases": [
+     "mat",
+     "mats",
+     "yoga mat",
+     "yoga mats",
+     "ab mat",
+     "floor mat",
+     "stretching mat",
+     "workout mat",
+     "gym mat",
+     "stretching area"
+    ],
+    "src": [
+     10,
+     15
+    ]
+   },
+   {
+    "a": "Kettlebells",
+    "tier": 60,
+    "aliases": [
+     "kettlebell",
+     "kettle bell",
+     "kettle bells",
+     "kettleball",
+     "kettlebal"
+    ],
+    "src": [
+     1,
+     13
+    ]
+   },
+   {
+    "a": "Medicine Ball",
+    "tier": 60,
+    "aliases": [
+     "medicine balls",
+     "med ball",
+     "med balls",
+     "slam ball",
+     "slam balls",
+     "weighted ball",
+     "wall ball"
+    ],
+    "src": [
+     1,
+     13
+    ]
+   },
+   {
+    "a": "Resistance Bands",
+    "tier": 60,
+    "aliases": [
+     "resistance band",
+     "bands",
+     "band",
+     "exercise bands",
+     "stretch bands",
+     "stretchy bands"
+    ],
+    "src": [
+     1,
+     13
+    ]
+   },
+   {
+    "a": "Exercise Ball",
+    "tier": 85,
+    "aliases": [
+     "exercise balls",
+     "stability ball",
+     "swiss ball",
+     "yoga ball",
+     "physioball",
+     "physio ball",
+     "balance ball"
+    ],
+    "src": [
+     1,
+     13
+    ]
+   },
+   {
+    "a": "Bosu Ball",
+    "tier": 85,
+    "aliases": [
+     "bosu",
+     "bosu balls",
+     "half ball",
+     "balance board",
+     "balance trainer"
+    ],
+    "src": [
+     1,
+     15,
+     17
+    ]
+   },
+   {
+    "a": "Battle Ropes",
+    "tier": 85,
+    "aliases": [
+     "battle rope",
+     "ropes",
+     "rope",
+     "battling ropes",
+     "heavy ropes"
+    ],
+    "src": [
+     1,
+     13,
+     17
+    ]
+   },
+   {
+    "a": "TRX Straps",
+    "tier": 85,
+    "aliases": [
+     "trx",
+     "trx bands",
+     "suspension trainer",
+     "suspension straps",
+     "trx training",
+     "suspension system"
+    ],
+    "src": [
+     1,
+     8,
+     13
+    ],
+    "note": "One of the FitChicago trainers lists TRX as a specialty."
+   },
+   {
+    "a": "Foam Roller",
+    "tier": 60,
+    "aliases": [
+     "foam rollers",
+     "roller",
+     "foam rolling",
+     "foamroller"
+    ],
+    "src": [
+     1,
+     15,
+     17
+    ]
+   },
+   {
+    "a": "Jump Rope",
+    "tier": 85,
+    "aliases": [
+     "jump ropes",
+     "jumprope",
+     "skipping rope",
+     "jumping rope"
+    ],
+    "src": [
+     1,
+     15,
+     17
+    ]
+   },
+   {
+    "a": "Plyo Box",
+    "tier": 85,
+    "aliases": [
+     "plyo boxes",
+     "box jump",
+     "box jumps",
+     "jump box",
+     "plyometric box",
+     "box jump box"
+    ],
+    "src": [
+     1,
+     15,
+     17
+    ]
+   },
+   {
+    "a": "Racquet to Borrow",
+    "tier": 85,
+    "aliases": [
+     "racquet",
+     "racket",
+     "rackets",
+     "racquets",
+     "squash racket",
+     "squash racquet",
+     "racquetball racquet",
+     "racquetball racket",
+     "squash ball",
+     "squash balls",
+     "racket rental"
+    ],
+    "src": [
+     3
+    ],
+    "note": "Crown lends squash and racquetball gear against your UCID. Ratner lends basketballs only."
+   },
+   {
+    "a": "Handball Court",
+    "tier": 85,
+    "aliases": [
+     "handball",
+     "handball courts",
+     "hand ball court",
+     "hand ball"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Wallyball Court",
+    "tier": 100,
+    "aliases": [
+     "wallyball",
+     "wally ball",
+     "wallyball courts",
+     "walleyball",
+     "wallyball net"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Crown's two racquetball courts are fitted out for it."
+   },
+   {
+    "a": "Batting Cage",
+    "tier": 85,
+    "aliases": [
+     "batting cages",
+     "baseball cage",
+     "hitting cage",
+     "battingcage"
+    ],
+    "src": [
+     4
+    ],
+    "note": "In Crown, at the west end of the big turf room."
+   },
+   {
+    "a": "Martial Arts Room",
+    "tier": 85,
+    "aliases": [
+     "martial arts",
+     "martial arts studio",
+     "dojo",
+     "karate room",
+     "crown martial arts room"
+    ],
+    "src": [
+     4,
+     6
+    ],
+    "note": "The smaller east side of Crown's green turf room. The wall between them is a curtain."
+   },
+   {
+    "a": "Multi-Purpose Room",
+    "tier": 85,
+    "aliases": [
+     "multipurpose room",
+     "turf room",
+     "turf",
+     "indoor turf",
+     "astroturf",
+     "astroturf room",
+     "mp room",
+     "green turf",
+     "turf area"
+    ],
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Multi-Purpose Court",
+    "tier": 85,
+    "aliases": [
+     "multipurpose court",
+     "court",
+     "courts",
+     "multi purpose courts",
+     "indoor court"
+    ],
+    "src": [
+     1,
+     0
+    ]
+   },
+   {
+    "a": "Wrestling Mat",
+    "tier": 100,
+    "aliases": [
+     "wrestling",
+     "wrestling room",
+     "wrestling mats",
+     "wrestling practice room"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Competition Gym",
+    "tier": 85,
+    "aliases": [
+     "competition gymnasium",
+     "main gym",
+     "ratner gym",
+     "varsity gym",
+     "comp gym",
+     "big gym",
+     "bleachers"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Seats 1,658. When nobody is competing it becomes two rec courts."
+   },
+   {
+    "a": "Auxiliary Gym",
+    "tier": 85,
+    "aliases": [
+     "aux gym",
+     "auxiliary gymnasium",
+     "auxillary gym",
+     "auxilary gym",
+     "side gym",
+     "small gym"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Functional Training Room",
+    "tier": 100,
+    "aliases": [
+     "functional training",
+     "functional room",
+     "functional fitness room",
+     "functional training area"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Cardio Hallway",
+    "tier": 100,
+    "aliases": [
+     "cardio hall",
+     "crown cardio hallway",
+     "cardio room",
+     "cardio area",
+     "hallway"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Crown's own page calls it a hallway. Treadmills, ellipticals, rowers and steppers."
+   },
+   {
+    "a": "Rotunda",
+    "tier": 100,
+    "aliases": [
+     "cardio rotunda",
+     "ratner rotunda",
+     "the rotunda",
+     "rotonda"
+    ],
+    "src": [
+     0,
+     10
+    ],
+    "note": "The Maroon once reported cardio machines up here being reserved in 15 minute blocks."
+   },
+   {
+    "a": "Crown Balcony",
+    "tier": 100,
+    "aliases": [
+     "balcony",
+     "upper level balcony",
+     "hcfh balcony",
+     "the balcony"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Family Locker Room",
+    "tier": 100,
+    "aliases": [
+     "family locker rooms",
+     "family changing room",
+     "east family locker room",
+     "west family locker room"
+    ],
+    "src": [
+     3,
+     6
+    ],
+    "note": "Ratner has an east one and a west one, each with its own posted schedule."
+   },
+   {
+    "a": "Family Swim",
+    "tier": 100,
+    "aliases": [
+     "family swim time",
+     "kids swim",
+     "shallow end",
+     "family pool"
+    ],
+    "src": [
+     2
+    ],
+    "note": "When the shallow end goes to the kids and the one meter boards open."
+   },
+   {
+    "a": "Meeting Room",
+    "tier": 100,
+    "aliases": [
+     "meeting rooms",
+     "classroom",
+     "classrooms",
+     "conference room",
+     "class room"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Athletics Hall of Fame",
+    "tier": 100,
+    "aliases": [
+     "hall of fame",
+     "hof",
+     "heisman trophy",
+     "heisman",
+     "trophy case",
+     "trophies",
+     "the heisman"
+    ],
+    "src": [
+     0,
+     10
+    ],
+    "note": "The 1935 Heisman Trophy is in here."
+   },
+   {
+    "a": "TV",
+    "tier": 85,
+    "aliases": [
+     "tvs",
+     "television",
+     "televisions",
+     "cardio theatre",
+     "cardio theater",
+     "tv screens"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "Shower",
+    "tier": 60,
+    "aliases": [
+     "showers",
+     "hot shower",
+     "shower room"
+    ],
+    "src": [
+     11
+    ],
+    "note": "In Ratner's first year the Maroon listed shower curtains among the late arrivals."
+   },
+   {
+    "a": "Scale",
+    "tier": 85,
+    "aliases": [
+     "scales",
+     "weighing scale",
+     "weight scale",
+     "body scale"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Sauna",
+    "tier": 85,
+    "aliases": [
+     "saunas",
+     "steam room",
+     "sona",
+     "suana"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Personal Trainer",
+    "tier": 85,
+    "aliases": [
+     "personal training",
+     "trainer",
+     "trainers",
+     "personal trainers",
+     "pt",
+     "fitness coach"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Ten private sessions cost $600, and you need a $30 fitness assessment first."
+   },
+   {
+    "a": "Fitness Assessment",
+    "tier": 100,
+    "aliases": [
+     "fitness test",
+     "body composition test",
+     "body fat test",
+     "fitness evaluation",
+     "assessment"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Swim Lessons",
+    "tier": 85,
+    "aliases": [
+     "swimming lessons",
+     "swim lesson",
+     "swim school",
+     "swim class",
+     "swimming class",
+     "diving lessons",
+     "community swim school"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Your teacher is a UChicago student. Five one on one lessons cost $150."
+   },
+   {
+    "a": "Group Fitness Class",
+    "tier": 60,
+    "aliases": [
+     "fitness class",
+     "fitness classes",
+     "exercise class",
+     "workout class",
+     "group exercise",
+     "fitchicago",
+     "fit chicago",
+     "classes",
+     "class",
+     "group fitness",
+     "pilates",
+     "pilates class",
+     "zumba",
+     "zumba class",
+     "spin class",
+     "cycling class"
+    ],
+    "src": [
+     5,
+     8
+    ]
+   },
+   {
+    "a": "HIIT Class",
+    "tier": 85,
+    "aliases": [
+     "hiit",
+     "hit class",
+     "high intensity interval training",
+     "hiit classes",
+     "interval training"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Cardio Kickboxing",
+    "tier": 85,
+    "aliases": [
+     "kickboxing",
+     "kickboxing class",
+     "kick boxing",
+     "cardio kickboxing class",
+     "boxing class"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Wednesdays at 8:30 in the morning, in the dance studio."
+   },
+   {
+    "a": "Boot Camp",
+    "tier": 100,
+    "aliases": [
+     "bootcamp",
+     "boot camp class",
+     "bootcamp class",
+     "fitness boot camp"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Strength Training Class",
+    "tier": 100,
+    "aliases": [
+     "strength class",
+     "strength training",
+     "lifting class",
+     "strength training classes"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Yoga Sculpt",
+    "tier": 100,
+    "aliases": [
+     "sculpt",
+     "yoga sculpt class",
+     "sculpt class",
+     "sculpt yoga"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Torso Rotation Machine",
+    "tier": 100,
+    "aliases": [
+     "torso rotation",
+     "torso twist",
+     "ab twist machine",
+     "oblique machine",
+     "torso machine"
+    ],
+    "src": [
+     0,
+     18
+    ]
+   },
+   {
+    "a": "Hip Thrust Machine",
+    "tier": 85,
+    "aliases": [
+     "hip thrust",
+     "hip thrusts",
+     "glute drive",
+     "glute machine",
+     "glute bridge machine"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "Lifting Platform",
+    "tier": 85,
+    "aliases": [
+     "platform",
+     "deadlift platform",
+     "deadlift",
+     "deadlifts",
+     "deadlifting",
+     "olympic platform",
+     "lifting platforms"
+    ],
+    "src": [
+     0,
+     1,
+     15
+    ]
+   },
+   {
+    "a": "Punching Bag",
+    "tier": 85,
+    "aliases": [
+     "heavy bag",
+     "boxing bag",
+     "punching bags",
+     "speed bag",
+     "kick bag",
+     "bag"
+    ],
+    "src": [
+     1,
+     15
+    ]
+   },
+   {
+    "a": "Ab Roller",
+    "tier": 100,
+    "aliases": [
+     "ab wheel",
+     "ab rollers",
+     "abs roller"
+    ],
+    "src": [
+     1,
+     15
+    ]
+   },
+   {
+    "a": "Yoga Block",
+    "tier": 100,
+    "aliases": [
+     "yoga blocks",
+     "block",
+     "blocks",
+     "foam block"
+    ],
+    "src": [
+     5,
+     15
+    ]
+   },
+   {
+    "a": "Mirror",
+    "tier": 85,
+    "aliases": [
+     "mirrors",
+     "the mirrors",
+     "wall mirror",
+     "gym mirror",
+     "mirror selfie"
+    ],
+    "src": [
+     19
+    ],
+    "note": "The Maroon's 2012 gym guide says Ratner has them everywhere."
+   },
+   {
+    "a": "Intramurals",
+    "tier": 85,
+    "aliases": [
+     "intramural",
+     "intramural sports",
+     "im sports",
+     "ims",
+     "intramural games",
+     "dodgeball"
+    ],
+    "src": [
+     1,
+     19
+    ],
+    "note": "In 2012 Crown had Monday Night Dodgeball, with Wallace House bringing the balls."
+   }
+  ]
+ },
+ {
+  "id": "campus-game-console",
+  "category": "campus",
+  "prompt": "Name a video game console the library has games for.",
+  "hint": "UChicago's library. Handhelds count, computers don't.",
+  "rule": "Any console or handheld on the UChicago Library games guide's list of consoles, or in the console column of the Crerar video games spreadsheet that the guide links. Regional names (Mega Drive, Mega-CD, Famicom, PC Engine) and hardware revisions (DSi, New 3DS, Switch Lite) count as the same console. Reject computers, phones, VR headsets, and consoles on neither list, such as Neo Geo, 3DO or Atari 7800.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://guides.lib.uchicago.edu/games/videogames",
+    "title": "Games Collections at UChicago, Library Guides"
+   },
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1MbBq9df0TKRznc_5bdgLRT3wZkn-LUSqCv8F-L_Exdo/edit?usp=sharing",
+    "title": "List of Video Games (Updated August 2025), UChicago Library"
+   },
+   {
+    "url": "https://guides.lib.uchicago.edu/games/history",
+    "title": "History of the Video Game Collection, Library Guides"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Nintendo Switch",
+    "tier": 10,
+    "aliases": [
+     "switch",
+     "the switch",
+     "switch 1",
+     "switch oled",
+     "switch lite",
+     "nintendo switch lite",
+     "nintendo switch oled",
+     "nintedo switch",
+     "original switch"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The library's Switch games include Untitled Goose Game, Balatro and Stardew Valley."
+   },
+   {
+    "a": "Xbox",
+    "tier": 10,
+    "aliases": [
+     "original xbox",
+     "x box",
+     "microsoft xbox",
+     "xbox original",
+     "og xbox",
+     "first xbox",
+     "xbox 1st gen"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "PlayStation",
+    "tier": 10,
+    "aliases": [
+     "playstation 1",
+     "ps1",
+     "psx",
+     "ps one",
+     "sony playstation",
+     "play station",
+     "original playstation",
+     "ps 1",
+     "sony playstation 1",
+     "ps"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "PlayStation 5",
+    "tier": 10,
+    "aliases": [
+     "ps5",
+     "ps 5",
+     "sony playstation 5",
+     "play station 5",
+     "playstation five",
+     "ps5 pro"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Nintendo Wii",
+    "tier": 30,
+    "aliases": [
+     "wii",
+     "the wii",
+     "wi",
+     "wii console",
+     "wii mini"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Wii Sports and Wii Sports Resort are both on the Crerar game list."
+   },
+   {
+    "a": "PlayStation 4",
+    "tier": 30,
+    "aliases": [
+     "ps4",
+     "ps 4",
+     "sony playstation 4",
+     "play station 4",
+     "playstation four",
+     "ps4 pro"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Xbox 360",
+    "tier": 30,
+    "aliases": [
+     "360",
+     "microsoft xbox 360",
+     "x box 360",
+     "xbox360",
+     "xbox three sixty"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Nintendo 64",
+    "tier": 30,
+    "aliases": [
+     "n64",
+     "n 64",
+     "nintendo64",
+     "nintendo sixty four",
+     "64"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Nintendo DS",
+    "tier": 30,
+    "aliases": [
+     "ds",
+     "nintendo dsi",
+     "dsi",
+     "ds lite",
+     "nintendo ds lite",
+     "dsi xl",
+     "nds"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Nintendo 3DS",
+    "tier": 30,
+    "aliases": [
+     "3ds",
+     "new nintendo 3ds",
+     "new 3ds",
+     "3ds xl",
+     "2ds",
+     "nintendo 2ds",
+     "new 3ds xl",
+     "nintendo 3ds xl"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Game Boy",
+    "tier": 30,
+    "aliases": [
+     "gameboy",
+     "nintendo game boy",
+     "original game boy",
+     "nintendo gameboy",
+     "gb",
+     "game boy pocket",
+     "gamboy",
+     "original gameboy"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The game list has Pokemon Red, Blue and Yellow, plus three separate entries for Tetris."
+   },
+   {
+    "a": "Nintendo GameCube",
+    "tier": 30,
+    "aliases": [
+     "gamecube",
+     "game cube",
+     "nintendo game cube",
+     "ngc",
+     "gcn",
+     "the cube",
+     "gamcube"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "PlayStation 2",
+    "tier": 60,
+    "aliases": [
+     "ps2",
+     "ps 2",
+     "sony playstation 2",
+     "play station 2",
+     "playstation two",
+     "ps2 slim"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The August 2025 list has more games for this than for any other console."
+   },
+   {
+    "a": "PlayStation 3",
+    "tier": 60,
+    "aliases": [
+     "ps3",
+     "ps 3",
+     "sony playstation 3",
+     "play station 3",
+     "playstation three",
+     "ps3 slim"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Xbox One",
+    "tier": 60,
+    "aliases": [
+     "xbox 1",
+     "microsoft xbox one",
+     "xb1",
+     "xbone",
+     "xbox one s",
+     "xbox one x",
+     "x box one"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Nintendo Switch 2",
+    "tier": 60,
+    "aliases": [
+     "switch 2",
+     "the switch 2",
+     "switch two",
+     "nintendo switch two",
+     "ns2"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wii U",
+    "tier": 60,
+    "aliases": [
+     "nintendo wii u",
+     "wiiu",
+     "wii you",
+     "nintendo wiiu"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Nintendo Entertainment System",
+    "tier": 60,
+    "aliases": [
+     "nes",
+     "original nintendo",
+     "famicom",
+     "nintendo famicom",
+     "family computer",
+     "n e s",
+     "nintendo nes",
+     "regular nintendo"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The list also has one Japanese Famicom cartridge from 1985, Door Door."
+   },
+   {
+    "a": "Super Nintendo",
+    "tier": 60,
+    "aliases": [
+     "snes",
+     "super nintendo entertainment system",
+     "super nes",
+     "super famicom",
+     "s nes",
+     "super nintendo system",
+     "super nintedo"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Super Metroid once got its own anniversary exhibit at the Reg."
+   },
+   {
+    "a": "Game Boy Advance",
+    "tier": 60,
+    "aliases": [
+     "gba",
+     "gameboy advance",
+     "nintendo game boy advance",
+     "game boy advance sp",
+     "gba sp",
+     "gameboy advance sp",
+     "gameboy advanced",
+     "game boy advanced"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "PlayStation Portable",
+    "tier": 60,
+    "aliases": [
+     "psp",
+     "sony psp",
+     "sony playstation portable",
+     "play station portable",
+     "playstation psp",
+     "psp go"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sega Genesis",
+    "tier": 60,
+    "aliases": [
+     "genesis",
+     "mega drive",
+     "sega mega drive",
+     "megadrive",
+     "sega megadrive",
+     "gensis",
+     "sega gensis"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Xbox Series X",
+    "tier": 60,
+    "aliases": [
+     "xbox series s",
+     "series x",
+     "series s",
+     "xbox series",
+     "xbox series x s",
+     "xbox series x and s",
+     "microsoft xbox series x",
+     "xsx"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "PlayStation Vita",
+    "tier": 85,
+    "aliases": [
+     "ps vita",
+     "vita",
+     "psvita",
+     "sony playstation vita",
+     "sony vita",
+     "psv",
+     "playstation vita slim"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Game Boy Color",
+    "tier": 85,
+    "aliases": [
+     "gbc",
+     "gameboy color",
+     "nintendo game boy color",
+     "gameboy colour",
+     "game boy colour",
+     "color game boy"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Atari 2600",
+    "tier": 85,
+    "aliases": [
+     "2600",
+     "atari vcs",
+     "atari video computer system",
+     "original atari",
+     "atari2600",
+     "atari twenty six hundred"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The library's Atari cartridges include E.T. and Pitfall."
+   },
+   {
+    "a": "Sega Dreamcast",
+    "tier": 85,
+    "aliases": [
+     "dreamcast",
+     "dream cast",
+     "sega dream cast",
+     "dreamcaste"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The game list includes a web browser on disc, SegaNet and all."
+   },
+   {
+    "a": "Sega Saturn",
+    "tier": 85,
+    "aliases": [
+     "saturn",
+     "sega satern",
+     "saturn console",
+     "sega saturne"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Sega Game Gear",
+    "tier": 85,
+    "aliases": [
+     "game gear",
+     "gamegear",
+     "sega gamegear",
+     "gg"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Virtual Boy",
+    "tier": 85,
+    "aliases": [
+     "nintendo virtual boy",
+     "virtualboy",
+     "nintendo virtualboy",
+     "virtual boi",
+     "vb"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Mario's Tennis is one of eight on the August 2025 game list."
+   },
+   {
+    "a": "Sega Master System",
+    "tier": 100,
+    "aliases": [
+     "master system",
+     "sms",
+     "sega mastersystem",
+     "sega mark iii",
+     "mastersystem"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Sega CD",
+    "tier": 100,
+    "aliases": [
+     "sega mega cd",
+     "mega cd",
+     "megacd",
+     "segacd",
+     "genesis cd",
+     "sega genesis cd"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The holdings include Kris Kross: Make My Video."
+   },
+   {
+    "a": "Sega 32X",
+    "tier": 100,
+    "aliases": [
+     "32x",
+     "sega super 32x",
+     "super 32x",
+     "genesis 32x",
+     "sega genesis 32x",
+     "mega drive 32x",
+     "sega mega drive 32x"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The August 2025 list has exactly one game for it, Knuckles' Chaotix."
+   },
+   {
+    "a": "Sega Pico",
+    "tier": 100,
+    "aliases": [
+     "pico",
+     "sega pico computer",
+     "kids computer pico",
+     "pico sega"
+    ],
+    "src": [
+     1
+    ],
+    "note": "One of its three listed games is Tails and the Music Maker."
+   },
+   {
+    "a": "Atari Jaguar",
+    "tier": 100,
+    "aliases": [
+     "jaguar",
+     "jag",
+     "atari jag",
+     "jaguar atari",
+     "atari jagaur"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Atari Lynx",
+    "tier": 100,
+    "aliases": [
+     "lynx",
+     "atari links",
+     "lynx atari",
+     "atari linx"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "ColecoVision",
+    "tier": 100,
+    "aliases": [
+     "coleco vision",
+     "coleco",
+     "calecovision",
+     "collecovision",
+     "colico vision"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The library owns the games, but the Weston Game Lab has no working console for them."
+   },
+   {
+    "a": "Intellivision",
+    "tier": 100,
+    "aliases": [
+     "mattel intellivision",
+     "intelivision",
+     "intelevision",
+     "intellavision",
+     "intellivison"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Magnavox Odyssey 2",
+    "tier": 100,
+    "aliases": [
+     "odyssey 2",
+     "odyssey2",
+     "magnavox odyssey",
+     "odyssey",
+     "odessey 2",
+     "magnavox odyssey two",
+     "magnavox",
+     "oddysey 2"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Nearly every title on its cartridges ends in an exclamation point, even Pocket Billiards!"
+   },
+   {
+    "a": "TurboGrafx-16",
+    "tier": 100,
+    "aliases": [
+     "turbografx",
+     "turbo grafx",
+     "turbografx 16",
+     "turbographics 16",
+     "turbo graphics 16",
+     "turbographx",
+     "pc engine",
+     "tg16",
+     "turbo graphics"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "campus-since-2000",
+  "category": "campus",
+  "prompt": "Name a UChicago building that opened in 2000 or later.",
+  "hint": "New builds in or near Hyde Park. The hospital counts.",
+  "rule": "Accept any building newly built and opened between January 2000 and January 2027 in or near Hyde Park and Woodlawn that the University or UChicago Medicine owns, houses students in, helped build, or lists on its campus map, including dorms, dining halls, garages, plants, Lab Schools and hospital buildings. A substantial new wing with its own entrance counts. Reject older buildings that were renovated or converted (Keller Center, Saieh Hall, Neubauer Collegium, McGiffert House, Suzuki Center, Arts Incubator, Green Line Performing Arts Center, Searle, 6045 S. Kenwood), buildings opened before 2000 (Duchossois Center, 1996), buildings not open yet (AbbVie Foundation Cancer Pavilion, April 2027; IonQ Center), sites outside the area, and the Obama Presidential Center, which is not the University's.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://architecture.uchicago.edu/locations/joe_and_rika_mansueto_library",
+    "title": "Joe and Rika Mansueto Library, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/campus_north",
+    "title": "Campus North Residential Commons, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/max_palevsky_residential_commons",
+    "title": "Max Palevsky Residential Commons, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/charles_m._harper_center",
+    "title": "Charles M. Harper Center, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/reva_and_david_logan_center_for_the_arts",
+    "title": "Reva and David Logan Center for the Arts, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/gerald_ratner_athletics_center",
+    "title": "Gerald Ratner Athletics Center, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/william_eckhardt_research_center",
+    "title": "William Eckhardt Research Center, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/david_rubenstein_forum",
+    "title": "David Rubenstein Forum, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/gordon_center_for_integrative_science",
+    "title": "Gordon Center for Integrative Science, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/center_for_care_and_discovery1",
+    "title": "Center for Care and Discovery, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/knapp_center_for_biomedical_discovery",
+    "title": "Knapp Center for Biomedical Discovery, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/harper_court",
+    "title": "Harper Court, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/university_of_chicago_press_building",
+    "title": "University of Chicago Press Building, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/chicago_theological_seminary",
+    "title": "Chicago Theological Seminary, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/south_campus_chiller_plant",
+    "title": "South Campus Chiller Plant, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/west_campus_combined_utility_plant",
+    "title": "West Campus Combined Utility Plant, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/earl_shapiro_hall",
+    "title": "Earl Shapiro Hall, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/gordon_parks_arts_hall",
+    "title": "Gordon Parks Arts Hall, Architecture at the University of Chicago"
+   },
+   {
+    "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/7/4088/files/2025/01/UC_11x17-Print-Directory-Map_2024.pdf",
+    "title": "University of Chicago Directory Map 2024"
+   },
+   {
+    "url": "https://housing.uchicago.edu/residence-life/residential-commons/woodlawn-commons/",
+    "title": "Woodlawn Residential Commons, Housing & Residence Life"
+   },
+   {
+    "url": "https://annualreport2008.uchicago.edu/investment-in-facilities",
+    "title": "Investment in Facilities, UChicago Annual Report 2008"
+   },
+   {
+    "url": "https://annualreport2009.uchicago.edu/completed-projects/",
+    "title": "Completed Projects, UChicago Annual Report 2009"
+   },
+   {
+    "url": "https://annualreport2008.uchicago.edu/west-and-main-campus-projects",
+    "title": "West and Main Campus Projects, UChicago Annual Report 2008"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/comer/about-us/our-history",
+    "title": "Comer Children's Hospital History, UChicago Medicine"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=37672",
+    "title": "\"We Call It The Study\", Chicago Maroon"
+   },
+   {
+    "url": "https://www.chicagomaroon.com/article/2017/7/17/vue-53-new-housing-option/",
+    "title": "Vue53 Will Be New Housing Option, Chicago Maroon"
+   },
+   {
+    "url": "https://polsky.uchicago.edu/2025/09/17/hyde-park-labs-uchicago-science-incubator-add-to-growing-ecosystem-for-founders-on-the-south-side/",
+    "title": "Hyde Park Labs and UChicago Science Incubator, Polsky Center"
+   },
+   {
+    "url": "https://wellness.uchicago.edu/about/student-wellness-center",
+    "title": "The Student Wellness Center, UChicago Student Wellness"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/long-and-strange-lives-enrico-fermis-accelerator-building-university-chicago",
+    "title": "The long and strange lives of Enrico Fermi's accelerator building, UChicago News"
+   },
+   {
+    "url": "https://sustainability.uchicago.edu/2024/02/14/memoprojectwinter2024",
+    "title": "Molecular Engineering Modulars interview, UChicago Sustainability"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/university-opens-new-child-care-center-campus",
+    "title": "University opens new child care center on campus, UChicago News"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=25412",
+    "title": "UChicago Charter Schools Opens New Woodlawn Campus, Chicago Maroon"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/ceremony-adult-emergency-department-marks-milestone-uchicago-medicine",
+    "title": "Ceremony for adult emergency department, UChicago News"
+   },
+   {
+    "url": "https://claycorp.com/project/university-of-chicago-medical-center-west-campus-center-for-care-and-discovery-parking-garage",
+    "title": "Center for Care and Discovery Parking Garage, Clayco"
+   },
+   {
+    "url": "https://bklarchitecture.com/?p=13783",
+    "title": "Campus South Mixed-Use Facility, bKL Architecture"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=10994",
+    "title": "University community airs campus parking frustrations, Chicago Maroon, March 2003"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=4779",
+    "title": "Ice skating on the Midway remains valued pastime, Chicago Maroon"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Chicago_Laboratory_Schools",
+    "title": "University of Chicago Laboratory Schools, Wikipedia"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/forefront/news/2007/december/ronald-mcdonald-house-charities-of-chicagoland-and-northwest-indiana-celebrates-grand-opening-of-ron",
+    "title": "Grand opening of Ronald McDonald House, UChicago Medicine"
+   },
+   {
+    "url": "https://citizennewspapergroup.com/news/2022/jul/20/friend-health-opens-woodlawn",
+    "title": "Friend Health Opens in Woodlawn, Citizen Newspaper Group"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Mansueto Library",
+    "tier": 10,
+    "aliases": [
+     "mansueto",
+     "the egg",
+     "the dome",
+     "joe and rika mansueto library",
+     "manseuto",
+     "mansuetto",
+     "manswetto",
+     "glass dome"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Books sit in racks 50 feet high, underground. Robotic cranes fetch them."
+   },
+   {
+    "a": "Campus North Residential Commons",
+    "tier": 10,
+    "aliases": [
+     "campus north",
+     "north",
+     "cn",
+     "north campus",
+     "campus north dorm",
+     "baker",
+     "baker dining commons",
+     "baker dining hall",
+     "frank and laura baker dining commons"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Woodlawn Residential Commons",
+    "tier": 10,
+    "aliases": [
+     "woodlawn",
+     "woodlawn commons",
+     "wrc",
+     "woodlawn dorm",
+     "woodlawn dining commons",
+     "woodlawn dining hall",
+     "woodlawn residential and dining commons"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Max Palevsky Residential Commons",
+    "tier": 30,
+    "aliases": [
+     "max p",
+     "maxp",
+     "max palevsky",
+     "palevsky",
+     "max pal",
+     "max",
+     "max east",
+     "max west",
+     "max central",
+     "pavlesky",
+     "palevski"
+    ],
+    "src": [
+     2
+    ],
+    "note": "The architect picked the brightest brick he could find. It shows."
+   },
+   {
+    "a": "Harper Center (Booth)",
+    "tier": 30,
+    "aliases": [
+     "booth",
+     "booth school of business",
+     "harper center",
+     "charles m harper center",
+     "booth school",
+     "business school",
+     "chicago booth",
+     "booth harper center"
+    ],
+    "src": [
+     3,
+     20
+    ],
+    "note": "It opened in September 2004 and got its name in 2007."
+   },
+   {
+    "a": "Logan Center for the Arts",
+    "tier": 30,
+    "aliases": [
+     "logan",
+     "logan center",
+     "logan arts center",
+     "reva and david logan center",
+     "reva and david logan center for the arts",
+     "logan tower",
+     "logen"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Ratner Athletics Center",
+    "tier": 30,
+    "aliases": [
+     "ratner",
+     "gerald ratner athletics center",
+     "ratner gym",
+     "the gym",
+     "gym",
+     "ratner center",
+     "rat",
+     "ratner athletic center",
+     "gerald ratner"
+    ],
+    "src": [
+     5
+    ],
+    "note": "The roof hangs from cables on five masts, each 100 feet up at the peak."
+   },
+   {
+    "a": "Renee Granville-Grossman Residential Commons",
+    "tier": 30,
+    "aliases": [
+     "south",
+     "south campus",
+     "renee",
+     "rgg",
+     "granville grossman",
+     "south campus residence hall",
+     "renee granville grossman",
+     "cathey",
+     "cathey dining commons",
+     "cathy",
+     "cathey dining hall",
+     "campus south",
+     "south campus dorm"
+    ],
+    "src": [
+     21,
+     18
+    ]
+   },
+   {
+    "a": "Eckhardt Research Center",
+    "tier": 30,
+    "aliases": [
+     "erc",
+     "eckhardt",
+     "william eckhardt research center",
+     "eckhart research center",
+     "pme",
+     "pme building",
+     "molecular engineering building",
+     "pritzker school of molecular engineering"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Rubenstein Forum",
+    "tier": 30,
+    "aliases": [
+     "rubenstein",
+     "david rubenstein forum",
+     "the forum",
+     "rubinstein forum",
+     "rubinstein",
+     "rubenstein center",
+     "david rubenstein"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Gordon Center for Integrative Science",
+    "tier": 60,
+    "aliases": [
+     "gcis",
+     "gordon center",
+     "gordon",
+     "ellen and melvin gordon center",
+     "integrative science",
+     "gordon center for integrative sciences"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Center for Care and Discovery",
+    "tier": 60,
+    "aliases": [
+     "ccd",
+     "the hospital",
+     "new hospital",
+     "center for care and discovery hospital",
+     "uchicago hospital",
+     "care and discovery",
+     "new hospital pavilion",
+     "sky lobby"
+    ],
+    "src": [
+     9
+    ],
+    "note": "The largest building on campus, at more than a million square feet."
+   },
+   {
+    "a": "Comer Children's Hospital",
+    "tier": 60,
+    "aliases": [
+     "comer",
+     "childrens hospital",
+     "children's hospital",
+     "comer hospital",
+     "comer childrens",
+     "comer center",
+     "comer center for children and specialty care",
+     "comer er"
+    ],
+    "src": [
+     23,
+     22
+    ]
+   },
+   {
+    "a": "Knapp Center for Biomedical Discovery",
+    "tier": 60,
+    "aliases": [
+     "kcbd",
+     "knapp",
+     "knapp center",
+     "gwen and jules knapp center",
+     "biomedical discovery",
+     "knapp biomedical"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "The Study hotel",
+    "tier": 60,
+    "aliases": [
+     "study",
+     "study hotel",
+     "the study at university of chicago",
+     "study at uchicago",
+     "the hotel",
+     "truth be told",
+     "campus hotel"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Vue53",
+    "tier": 60,
+    "aliases": [
+     "vue",
+     "vue 53",
+     "view 53",
+     "vue53 apartments",
+     "the vue"
+    ],
+    "src": [
+     25
+    ],
+    "note": "Target took the ground floor before the College took any of the rooms."
+   },
+   {
+    "a": "Harper Court",
+    "tier": 60,
+    "aliases": [
+     "harper ct",
+     "harper court tower",
+     "5235 s harper court",
+     "hyatt",
+     "hyatt place",
+     "harper court building",
+     "harpers court"
+    ],
+    "src": [
+     11
+    ],
+    "note": "The university president and the mayor cut the ribbon together in November 2013."
+   },
+   {
+    "a": "Student Wellness Center",
+    "tier": 60,
+    "aliases": [
+     "wellness center",
+     "wellness",
+     "student health",
+     "swc",
+     "student health center",
+     "uchicago student wellness",
+     "health center",
+     "student wellness"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Hyde Park Labs",
+    "tier": 85,
+    "aliases": [
+     "hpl",
+     "hyde park lab",
+     "science incubator",
+     "uchicago science incubator",
+     "5207 s harper",
+     "hyde park labs building"
+    ],
+    "src": [
+     26
+    ]
+   },
+   {
+    "a": "Gordon Parks Arts Hall",
+    "tier": 85,
+    "aliases": [
+     "gordon parks",
+     "gordon parks hall",
+     "lab school arts building",
+     "lab schools arts hall",
+     "parks arts hall",
+     "gordon park"
+    ],
+    "src": [
+     17
+    ],
+    "note": "The hallway lights look random. They follow the Fibonacci sequence."
+   },
+   {
+    "a": "Earl Shapiro Hall",
+    "tier": 85,
+    "aliases": [
+     "earl shapiro",
+     "shapiro",
+     "shapiro hall",
+     "esh",
+     "lab school early childhood building",
+     "lab school stony island"
+    ],
+    "src": [
+     16
+    ],
+    "note": "A Lab Schools building with playgrounds on the roof."
+   },
+   {
+    "a": "University of Chicago Press Building",
+    "tier": 85,
+    "aliases": [
+     "press building",
+     "press",
+     "uchicago press",
+     "the press",
+     "university press",
+     "1427 e 60th",
+     "graham school"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Chicago Theological Seminary",
+    "tier": 85,
+    "aliases": [
+     "cts",
+     "theological seminary",
+     "the seminary",
+     "seminary",
+     "new theological seminary",
+     "1407 e 60th"
+    ],
+    "src": [
+     13
+    ],
+    "note": "Its lantern tower echoes a parish church in England called Boston Stump."
+   },
+   {
+    "a": "South Campus Chiller Plant",
+    "tier": 85,
+    "aliases": [
+     "chiller plant",
+     "chiller",
+     "south chiller plant",
+     "the chiller plant",
+     "chilling plant",
+     "south campus utility plant",
+     "cooling plant"
+    ],
+    "src": [
+     14,
+     21
+    ],
+    "note": "By Helmut Jahn, who also did Mansueto. This one cools water."
+   },
+   {
+    "a": "West Campus Combined Utility Plant",
+    "tier": 100,
+    "aliases": [
+     "west campus utility plant",
+     "west utility plant",
+     "utility plant",
+     "west campus plant",
+     "combined utility plant",
+     "wccup"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "UChicago Charter School, Woodlawn Campus",
+    "tier": 85,
+    "aliases": [
+     "charter school",
+     "uchicago charter school",
+     "uchicago charter",
+     "woodlawn charter",
+     "ucw",
+     "charter",
+     "woodlawn charter school",
+     "university of chicago charter school"
+    ],
+    "src": [
+     31
+    ]
+   },
+   {
+    "a": "High Bay Research Building",
+    "tier": 100,
+    "aliases": [
+     "high bay",
+     "highbay",
+     "high bay building",
+     "high bay research facility",
+     "high bay lab"
+    ],
+    "src": [
+     28,
+     18
+    ],
+    "note": "Built to take over from Enrico Fermi's old accelerator building."
+   },
+   {
+    "a": "Molecular Engineering Modular Offices",
+    "tier": 100,
+    "aliases": [
+     "modular offices",
+     "memo",
+     "the modulars",
+     "pme trailers",
+     "pme modulars",
+     "molecular engineering trailers",
+     "trailers",
+     "molecular engineering modulars"
+    ],
+    "src": [
+     29
+    ],
+    "note": "Eighteen modular units on a parking lot across from Stagg Field."
+   },
+   {
+    "a": "UChicago Child Development Center",
+    "tier": 100,
+    "aliases": [
+     "child development center",
+     "daycare",
+     "day care",
+     "child care center",
+     "childcare center",
+     "bright horizons",
+     "child development drexel",
+     "child development stony",
+     "child development center stony island",
+     "child development center drexel"
+    ],
+    "src": [
+     30,
+     18
+    ]
+   },
+   {
+    "a": "Campus North (Ellis) Garage",
+    "tier": 85,
+    "aliases": [
+     "ellis garage",
+     "campus north garage",
+     "north garage",
+     "ellis north parking",
+     "ellis parking garage",
+     "campus north parking",
+     "55th and ellis garage",
+     "ellis parking"
+    ],
+    "src": [
+     35,
+     18
+    ]
+   },
+   {
+    "a": "Kimbark South Garage",
+    "tier": 100,
+    "aliases": [
+     "kimbark garage",
+     "kimbark parking",
+     "kimbark south parking",
+     "campus south mixed use facility",
+     "campus south multi use facility",
+     "kimbark south parking garage"
+    ],
+    "src": [
+     34,
+     18
+    ]
+   },
+   {
+    "a": "61st and Drexel Building",
+    "tier": 100,
+    "aliases": [
+     "drexel garage",
+     "drexel south parking",
+     "61st and drexel",
+     "ucpd",
+     "ucpd headquarters",
+     "police station",
+     "6054 s drexel",
+     "safety and security",
+     "human resources",
+     "drexel parking",
+     "campus police",
+     "campus south parking",
+     "61st and drexel mixed use building"
+    ],
+    "src": [
+     21,
+     18
+    ],
+    "note": "A thousand parking spots, the campus police and Human Resources, all in one."
+   },
+   {
+    "a": "Adult ER and Parking B",
+    "tier": 85,
+    "aliases": [
+     "er",
+     "emergency room",
+     "emergency department",
+     "adult emergency department",
+     "trauma center",
+     "ed",
+     "parking b",
+     "parking b garage",
+     "hospital garage",
+     "medical campus garage",
+     "hospital parking garage",
+     "adult er",
+     "adult emergency room"
+    ],
+    "src": [
+     32,
+     33,
+     18
+    ]
+   },
+   {
+    "a": "Midway ice rink building",
+    "tier": 85,
+    "aliases": [
+     "midway rink",
+     "ice rink",
+     "skating rink",
+     "midway skating rink",
+     "warming house",
+     "rink",
+     "midway ice rink",
+     "midway plaisance ice rink",
+     "ice skating rink"
+    ],
+    "src": [
+     36,
+     18
+    ],
+    "note": "Finished in February 2001. The roof is an observation deck."
+   },
+   {
+    "a": "Kovler Gymnasium",
+    "tier": 100,
+    "aliases": [
+     "kovler gym",
+     "kovler",
+     "lab school gym",
+     "lab schools gym",
+     "kovler gymnasium lab school"
+    ],
+    "src": [
+     37,
+     18
+    ]
+   },
+   {
+    "a": "Ronald McDonald House",
+    "tier": 100,
+    "aliases": [
+     "ronald mcdonald",
+     "ronald mcdonald house near comer",
+     "mcdonald house",
+     "ronald macdonald house"
+    ],
+    "src": [
+     38,
+     18
+    ]
+   },
+   {
+    "a": "Friend Health Center, Woodlawn",
+    "tier": 100,
+    "aliases": [
+     "friend health",
+     "friend family health center",
+     "friend health woodlawn",
+     "friend family health",
+     "friend clinic"
+    ],
+    "src": [
+     39,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "id": "campus-reynolds-club",
+  "category": "campus",
+  "prompt": "Name a spot in the Reynolds Club.",
+  "hint": "Any room, office, food or landmark. Mandel and tower count.",
+  "rule": "Accept any room, office, resident program, food vendor or fixed landmark in the Reynolds Club at 5706 S. University Ave. as of January 2027, counting Mandel Hall, Mitchell Tower, Hutchinson Commons and Hutchinson Courtyard as part of it. Accept basic parts of the building (lobby, basement, stairs, elevator, bathrooms). Hutch vendors without their own entry, including recent ones, count as Another Hutch food stall. Reject offices based in Ida Noyes (Career Advancement, the Maroon, the Pub, Doc Films) and loose objects such as chairs.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://studentcenters.uchicago.edu/reynolds-club/",
+    "title": "Reynolds Club, Student Centers"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/building-neighbors/",
+    "title": "Building Partners, Student Centers"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/cafes/",
+    "title": "Student-Run Coffee Shops, Student Centers"
+   },
+   {
+    "url": "https://leadership.uchicago.edu/about-us/history-mission/",
+    "title": "History & Mission, Center for Leadership and Involvement"
+   },
+   {
+    "url": "https://leadership.uchicago.edu/registered-student-organizations/resources-available-to-a-recognized-student-organization/student-activities-center/",
+    "title": "Student Activities Center, Center for Leadership and Involvement"
+   },
+   {
+    "url": "https://leadership.uchicago.edu/about-us/staff-advisors/",
+    "title": "Staff/Advisors, Center for Leadership and Involvement"
+   },
+   {
+    "url": "https://leadership.uchicago.edu/rso-frequently-asked-questions/",
+    "title": "RSO Frequently Asked Questions, Center for Leadership and Involvement"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/?p=901",
+    "title": "Contact Us, Student Centers"
+   },
+   {
+    "url": "https://studentcenters.uchicago.edu/files/2019/04/Marketplace-Diagram-24i72cv.pdf",
+    "title": "Marketplace diagram, Student Centers"
+   },
+   {
+    "url": "https://ut.uchicago.edu/locations/fxk",
+    "title": "Francis X. Kinahan Theater, University Theater"
+   },
+   {
+    "url": "https://chicagopresents.uchicago.edu/mandel-hall-accessibility",
+    "title": "Mandel Hall Accessibility, UChicago Presents"
+   },
+   {
+    "url": "https://magazine.uchicago.edu/0408/features",
+    "title": "University of Chicago Magazine, August 2004"
+   },
+   {
+    "url": "https://college.uchicago.edu/about/traditions",
+    "title": "Unique Traditions, The College"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/university-chicago-dedicates-new-bells-campus",
+    "title": "University of Chicago dedicates new bells on campus, UChicago News"
+   },
+   {
+    "url": "https://csl.uchicago.edu/about/students-staff-and-program-profiles/monumental-women-project",
+    "title": "Monumental Women Project, Campus and Student Life"
+   },
+   {
+    "url": "https://news.uchicago.edu/story/collaborative-arts-and-science-program-stage-comes-uchicago",
+    "title": "STAGE comes to UChicago, UChicago News"
+   },
+   {
+    "url": "https://csl.uchicago.edu/news/article/pret-a-manger-at-uchicago",
+    "title": "Pret A Manger at UChicago, Campus and Student Life"
+   },
+   {
+    "url": "https://chicagomaroon.com/43991/artsandculture/crowning-the-best-restaurant-at-hutch/",
+    "title": "Crowning the Best Restaurant at Hutch, Chicago Maroon"
+   },
+   {
+    "url": "https://chicagomaroon.com/?s=hutch",
+    "title": "Hutch stories, including Hutch Opens New Beverages Shop (March 2026), Chicago Maroon"
+   },
+   {
+    "url": "https://csl.uchicago.edu/life-on-campus/uchicago-dining",
+    "title": "UChicago Dining, Campus and Student Life"
+   },
+   {
+    "url": "https://whpk.org/about",
+    "title": "About, WHPK"
+   },
+   {
+    "url": "https://architecture.uchicago.edu/locations/tower_group_mitchell_tower_hutchinson_commons_reynolds_club_mandel_hall/",
+    "title": "Tower Group, Architecture at the University of Chicago"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Pret A Manger",
+    "tier": 10,
+    "aliases": [
+     "pret",
+     "prets",
+     "pret a manager",
+     "c shop",
+     "cshop",
+     "einsteins",
+     "einstein bagels"
+    ],
+    "src": [
+     1,
+     16
+    ],
+    "note": "Opened in 2017 in the old Einstein Bros. Bagels space."
+   },
+   {
+    "a": "Hutchinson Commons",
+    "tier": 10,
+    "aliases": [
+     "hutch",
+     "hutchinson",
+     "hutch commons",
+     "hutchison",
+     "hutchinson hall",
+     "dining hall",
+     "cafeteria",
+     "food court",
+     "shake day",
+     "dollar shakes",
+     "milkshakes",
+     "harry potter room",
+     "portraits"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hallowed Grounds",
+    "tier": 30,
+    "aliases": [
+     "hallowed",
+     "hg",
+     "hallowed ground",
+     "halloweds",
+     "hollowed grounds",
+     "hallowed cafe",
+     "student coffee shop",
+     "coffee shop",
+     "cafe"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ],
+    "note": "This room was once a smaller dining hall called the Commons Cafe."
+   },
+   {
+    "a": "Mandel Hall",
+    "tier": 30,
+    "aliases": [
+     "mandel",
+     "leon mandel hall",
+     "mandell hall",
+     "mandal hall",
+     "concert hall",
+     "auditorium",
+     "orchestra"
+    ],
+    "src": [
+     10,
+     21
+    ],
+    "note": "Built as a chapel and assembly hall. Renovated in 2013."
+   },
+   {
+    "a": "McCormick Tribune Lounge",
+    "tier": 30,
+    "aliases": [
+     "mctrib",
+     "mc trib",
+     "mctrib lounge",
+     "mccormick lounge",
+     "tribune lounge",
+     "mccormick",
+     "first floor lounge",
+     "couches",
+     "couch"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The University seal",
+    "tier": 30,
+    "aliases": [
+     "seal",
+     "floor seal",
+     "reynolds club seal",
+     "gold seal",
+     "the seal on the floor",
+     "school seal",
+     "crest"
+    ],
+    "src": [
+     11,
+     12
+    ],
+    "note": "In 1919 the Maroon warned that stepping on it could get you thrown in Botany Pond."
+   },
+   {
+    "a": "Bathrooms",
+    "tier": 30,
+    "aliases": [
+     "bathroom",
+     "restroom",
+     "restrooms",
+     "toilet",
+     "toilets",
+     "washroom",
+     "mens room",
+     "womens room"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "Hutchinson Courtyard",
+    "tier": 60,
+    "aliases": [
+     "hutch courtyard",
+     "courtyard",
+     "hutchinson quad",
+     "hutch quad",
+     "the courtyard",
+     "patio",
+     "picnic tables"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Seats 1,000 theater style, the most of any Reynolds Club space."
+   },
+   {
+    "a": "Mitchell Tower",
+    "tier": 60,
+    "aliases": [
+     "tower",
+     "bell tower",
+     "belltower",
+     "the tower",
+     "clock tower",
+     "john j mitchell tower",
+     "mitchel tower"
+    ],
+    "src": [
+     3,
+     13
+    ],
+    "note": "Modeled on a 1509 tower at Magdalen College, Oxford."
+   },
+   {
+    "a": "WHPK",
+    "tier": 60,
+    "aliases": [
+     "radio station",
+     "whpk radio",
+     "campus radio",
+     "88.5",
+     "whpk 88.5",
+     "radio",
+     "wphk",
+     "record library"
+    ],
+    "src": [
+     1,
+     20
+    ],
+    "note": "It has more than 40,000 records and broadcasts from a bell tower."
+   },
+   {
+    "a": "FXK Theater",
+    "tier": 60,
+    "aliases": [
+     "fxk",
+     "francis x kinahan theater",
+     "kinahan",
+     "kinahan theater",
+     "francis x kinahan",
+     "third floor theater",
+     "university theater",
+     "reynolds club theater",
+     "ut",
+     "theater",
+     "theatre"
+    ],
+    "src": [
+     0,
+     9
+    ],
+    "note": "Named in 1993 after a professor of English."
+   },
+   {
+    "a": "Center for Leadership and Involvement",
+    "tier": 60,
+    "aliases": [
+     "cli",
+     "center for leadership",
+     "leadership and involvement",
+     "orcsa",
+     "cli office",
+     "rso office",
+     "rso offices",
+     "student activities office"
+    ],
+    "src": [
+     1,
+     6
+    ]
+   },
+   {
+    "a": "Marketplace",
+    "tier": 60,
+    "aliases": [
+     "market place",
+     "reynolds club marketplace",
+     "the marketplace",
+     "rso tables",
+     "tabling",
+     "tables",
+     "tabling area",
+     "main hallway",
+     "hallway"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "South Lounge",
+    "tier": 60,
+    "aliases": [
+     "south lounge reynolds",
+     "second floor lounge",
+     "upstairs lounge",
+     "2nd floor lounge",
+     "s lounge"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lobby",
+    "tier": 60,
+    "aliases": [
+     "entrance",
+     "foyer",
+     "front entrance",
+     "entryway",
+     "57th street entrance",
+     "main entrance",
+     "atrium",
+     "front door"
+    ],
+    "src": [
+     10,
+     11
+    ]
+   },
+   {
+    "a": "Basement",
+    "tier": 60,
+    "aliases": [
+     "lower level",
+     "the basement",
+     "downstairs",
+     "reynolds basement",
+     "reynolds club basement"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stairs",
+    "tier": 60,
+    "aliases": [
+     "staircase",
+     "stairwell",
+     "stairway",
+     "steps",
+     "staircases"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Kabob-It",
+    "tier": 60,
+    "aliases": [
+     "kabobit",
+     "kabob it",
+     "kebab it",
+     "kabob",
+     "kebab place",
+     "mediterranean place"
+    ],
+    "src": [
+     17
+    ],
+    "note": "The Maroon ranked it the best restaurant at Hutch in 2024."
+   },
+   {
+    "a": "Paks",
+    "tier": 60,
+    "aliases": [
+     "pak",
+     "mr paks",
+     "paks sushi",
+     "sushi place",
+     "sushi",
+     "poke",
+     "poke place"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Noodles Etc",
+    "tier": 60,
+    "aliases": [
+     "noodles",
+     "noodle place",
+     "noodles etcetera",
+     "noodle",
+     "noodles etc hutch"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Saffron",
+    "tier": 60,
+    "aliases": [
+     "safron",
+     "indian place",
+     "saffron hutch",
+     "indian food"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "The Sip Lab",
+    "tier": 60,
+    "aliases": [
+     "siplab",
+     "sip lab boba",
+     "boba",
+     "boba place",
+     "bubble tea"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Another Hutch food stall",
+    "tier": 60,
+    "aliases": [
+     "food stall",
+     "hutch stall",
+     "cheesies",
+     "little bettys",
+     "little betty",
+     "little bettys smokehouse",
+     "bbq place",
+     "barbecue",
+     "phoenix grill",
+     "asada",
+     "burger place"
+    ],
+    "src": [
+     17,
+     19
+    ],
+    "note": "The University counts five local vendors in Hutch."
+   },
+   {
+    "a": "Student Activities Center",
+    "tier": 85,
+    "aliases": [
+     "sac",
+     "activities center",
+     "student activities",
+     "printer",
+     "printers",
+     "room 001",
+     "rc 001"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Reynolds Club Advising Center",
+    "tier": 85,
+    "aliases": [
+     "advising center",
+     "student advising center",
+     "rso advising",
+     "rso advisors",
+     "advisors",
+     "advising",
+     "rso advising office"
+    ],
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Elevator",
+    "tier": 85,
+    "aliases": [
+     "lift",
+     "elevators",
+     "the lift"
+    ],
+    "src": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": "Mitchell Tower bells",
+    "tier": 85,
+    "aliases": [
+     "bells",
+     "chimes",
+     "tower bells",
+     "change ringing bells",
+     "palmer bells",
+     "alice freeman palmer bells",
+     "bell"
+    ],
+    "src": [
+     13
+    ],
+    "note": "The original 1908 bells still hang there. Ten newer ones are lighter."
+   },
+   {
+    "a": "Georgiana Simpson bust",
+    "tier": 85,
+    "aliases": [
+     "simpson bust",
+     "bust",
+     "georgiana simpson",
+     "statue",
+     "georgiana rose simpson",
+     "bust of georgiana simpson",
+     "simpson"
+    ],
+    "src": [
+     13,
+     14
+    ],
+    "note": "Two students campaigned for it. It was unveiled in November 2017."
+   },
+   {
+    "a": "Basement conference rooms",
+    "tier": 85,
+    "aliases": [
+     "conference room",
+     "conference rooms",
+     "meeting room",
+     "meeting rooms",
+     "conference room 010",
+     "conference room 002a",
+     "room 010",
+     "room 002a"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "STAGE",
+    "tier": 100,
+    "aliases": [
+     "stage lab",
+     "stage center",
+     "stage theater",
+     "first floor theater",
+     "science theater",
+     "black box theater",
+     "black box",
+     "stage theatre"
+    ],
+    "src": [
+     1,
+     15
+    ],
+    "note": "A molecular engineering lab that makes theater."
+   },
+   {
+    "a": "Info desk",
+    "tier": 100,
+    "aliases": [
+     "information desk",
+     "front desk",
+     "help desk",
+     "reception",
+     "welcome desk"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Student Centers office",
+    "tier": 100,
+    "aliases": [
+     "student centers",
+     "main office",
+     "student center office",
+     "room 003a",
+     "building manager",
+     "rso storage",
+     "facilities office"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Financial Operations Office",
+    "tier": 100,
+    "aliases": [
+     "finance office",
+     "rso finance office",
+     "financial operations",
+     "room 006",
+     "reimbursement office",
+     "rso finances",
+     "financial office"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Hutchinson Servery",
+    "tier": 100,
+    "aliases": [
+     "servery",
+     "hutch servery",
+     "hutch kitchen",
+     "kitchen",
+     "serving line"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
  }
 ]

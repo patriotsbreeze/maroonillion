@@ -5620,5 +5620,6804 @@
       }
     ],
     "checked": "2026-12-21"
+  },
+  {
+    "id": "chicago-blue-line",
+    "category": "chicago",
+    "prompt": "Name a Blue Line stop.",
+    "hint": "Open now. Stops that share a name count once.",
+    "rule": "Any station now open on the CTA Blue Line, O'Hare to Forest Park, per the CTA's route diagram: 33 stations, 31 names, since Western and Harlem each appear twice. Closed stations (Kostner, Central, which is due to reopen by 2031) and former Blue Line stops now on the Pink Line do not count.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.transitchicago.com/blueline/",
+        "title": "Blue Line route diagram (CTA)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Chicago_%22L%22_stations",
+        "title": "List of Chicago \"L\" stations (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Blue_Line_(CTA)",
+        "title": "Blue Line (CTA) (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/LaSalle_station_(CTA)",
+        "title": "LaSalle station (Wikipedia)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rosemont_station_(CTA)",
+        "title": "Rosemont station (Wikipedia)"
+      },
+      {
+        "url": "https://www.wbez.org/transportation/2026/12/01/blue-lines-logan-square-station-to-get-facelift-cta-says",
+        "title": "Logan Square station to get overhaul (WBEZ)"
+      },
+      {
+        "url": "https://www.transitchicago.com/-racine-blue-line-main-stationhouse-reopens-with-accessibility-improvements-and-vivid-public-artwork-/",
+        "title": "Racine Blue Line stationhouse reopens (CTA)"
+      }
+    ],
+    "answers": [
+      {
+        "a": "O'Hare",
+        "tier": 10,
+        "aliases": [
+          "ohare",
+          "o hare",
+          "ohare airport",
+          "o'hare airport",
+          "airport",
+          "ord",
+          "o'hare international airport",
+          "the airport",
+          "oharre",
+          "ohare blue line",
+          "ohair",
+          "ohare international",
+          "o hare international",
+          "ord stop",
+          "ord station",
+          "ohare terminal",
+          "o'hare terminal",
+          "airport blue line",
+          "ohare airport blue line",
+          "ohare stop",
+          "ohare station"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The end of the line. The station opened in September 1984."
+      },
+      {
+        "a": "Logan Square",
+        "tier": 10,
+        "aliases": [
+          "logan",
+          "logan sq",
+          "logan square blue line",
+          "logan squre",
+          "logan blue line",
+          "logan square stop"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "note": "A new canopy and gazebo are on the way. Work was due to start Dec. 10, 2026."
+      },
+      {
+        "a": "Jackson",
+        "tier": 10,
+        "aliases": [
+          "jackson blvd",
+          "jackson boulevard",
+          "jackson and dearborn",
+          "jackson/dearborn",
+          "jackson blue line",
+          "jackson st",
+          "jackson street",
+          "jackson stop",
+          "jackson station"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Clark/Lake",
+        "tier": 30,
+        "aliases": [
+          "clark and lake",
+          "clark lake",
+          "clark & lake",
+          "clark",
+          "lake and clark",
+          "lake/clark",
+          "clark st",
+          "clark lake blue line",
+          "clark and lake blue line",
+          "clark blue line",
+          "clark n lake"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Six L lines stop here, more than anywhere else on the Blue Line."
+      },
+      {
+        "a": "Damen",
+        "tier": 30,
+        "aliases": [
+          "wicker park",
+          "damen ave",
+          "damen avenue",
+          "wicker",
+          "damon",
+          "damen blue line",
+          "wicker park blue line",
+          "north and damen",
+          "damen wicker park",
+          "wicker park damen",
+          "damen stop"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "In Wicker Park. It opened in May 1895."
+      },
+      {
+        "a": "Washington",
+        "tier": 30,
+        "aliases": [
+          "washington and dearborn",
+          "washington/dearborn",
+          "washington st",
+          "washington street",
+          "washington blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Monroe",
+        "tier": 30,
+        "aliases": [
+          "monroe st",
+          "monroe street",
+          "monroe and dearborn",
+          "monroe/dearborn",
+          "munroe",
+          "monroe blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Chicago",
+        "tier": 30,
+        "aliases": [
+          "chicago ave",
+          "chicago avenue",
+          "chicago and milwaukee",
+          "chicago/milwaukee",
+          "chicago blue line",
+          "chicago station",
+          "chicago stop",
+          "chicago ave station",
+          "chicago blue line stop",
+          "chicago blue line station",
+          "chicago avenue stop"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "UIC-Halsted",
+        "tier": 30,
+        "aliases": [
+          "uic",
+          "halsted",
+          "uic halsted",
+          "halsted uic",
+          "university of illinois chicago",
+          "halstead",
+          "uic halstead",
+          "greektown",
+          "uic blue line",
+          "halsted blue line",
+          "uic halsted blue line",
+          "halsted st",
+          "peoria",
+          "uic stop",
+          "uic station",
+          "uic halsted stop"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Belmont",
+        "tier": 30,
+        "aliases": [
+          "belmont ave",
+          "belmont avenue",
+          "belmont blue line",
+          "belmont and kimball",
+          "bellmont"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Addison",
+        "tier": 60,
+        "aliases": [
+          "addison st",
+          "addison street",
+          "addison blue line",
+          "adison"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Not the Wrigley Field one. This Addison is in an expressway median."
+      },
+      {
+        "a": "Division",
+        "tier": 60,
+        "aliases": [
+          "division st",
+          "division street",
+          "division and milwaukee",
+          "division/milwaukee",
+          "polish triangle",
+          "division blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Grand",
+        "tier": 60,
+        "aliases": [
+          "grand ave",
+          "grand avenue",
+          "grand and milwaukee",
+          "grand/milwaukee",
+          "grand blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Western",
+        "tier": 60,
+        "aliases": [
+          "western ave",
+          "western avenue",
+          "western o'hare branch",
+          "western ohare",
+          "western o hare",
+          "western forest park",
+          "western forest park branch",
+          "western and milwaukee",
+          "western congress",
+          "western blue line",
+          "bucktown",
+          "bucktown blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Two stations with one name, one on each branch. They count once."
+      },
+      {
+        "a": "California",
+        "tier": 60,
+        "aliases": [
+          "california ave",
+          "california avenue",
+          "california and milwaukee",
+          "california/milwaukee",
+          "cali",
+          "californa",
+          "california blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Jefferson Park",
+        "tier": 60,
+        "aliases": [
+          "jefferson",
+          "jeff park",
+          "jefferson park transit center",
+          "jefferson pk",
+          "jefferson park metra",
+          "jefferson park blue line",
+          "jeff park blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Forest Park",
+        "tier": 60,
+        "aliases": [
+          "forest",
+          "forest park terminal",
+          "des plaines",
+          "desplaines",
+          "forest pk",
+          "forrest park",
+          "forest park blue line",
+          "forest park transit center",
+          "des plaines ave"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The other end of the line, in its own suburb."
+      },
+      {
+        "a": "Clinton",
+        "tier": 60,
+        "aliases": [
+          "union station",
+          "clinton st",
+          "clinton street",
+          "clinton blue line",
+          "greyhound",
+          "union station blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The stop for Union Station and the intercity bus station."
+      },
+      {
+        "a": "LaSalle",
+        "tier": 60,
+        "aliases": [
+          "la salle",
+          "lasalle street",
+          "lasalle st",
+          "lasalle and congress",
+          "lasalle congress",
+          "lasal",
+          "lasalle blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Once called Congress Terminal."
+      },
+      {
+        "a": "Rosemont",
+        "tier": 60,
+        "aliases": [
+          "rosemont station",
+          "rosemount",
+          "river road",
+          "rosemont il",
+          "rosemont illinois",
+          "rosemont blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "note": "Formerly River Road."
+      },
+      {
+        "a": "Irving Park",
+        "tier": 60,
+        "aliases": [
+          "irving",
+          "irving park road",
+          "irving park rd",
+          "irving pk",
+          "irving park blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Oak Park",
+        "tier": 60,
+        "aliases": [
+          "oak park ave",
+          "oak park avenue",
+          "oak pk",
+          "oak park blue line",
+          "oakpark",
+          "oak park station",
+          "oak park stop",
+          "oak park ave station",
+          "oak park avenue stop"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Illinois Medical District",
+        "tier": 60,
+        "aliases": [
+          "imd",
+          "medical district",
+          "medical center",
+          "illinois medical",
+          "il medical district",
+          "rush",
+          "medical",
+          "imd blue line",
+          "medical district blue line",
+          "illinois medical district blue line",
+          "med district",
+          "rush hospital",
+          "imd stop",
+          "imd station",
+          "medical district stop"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Racine",
+        "tier": 85,
+        "aliases": [
+          "racine ave",
+          "racine avenue",
+          "racine blue line",
+          "racene",
+          "loomis"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "note": "The rebuilt stationhouse reopened in October 2025 with an elevator."
+      },
+      {
+        "a": "Montrose",
+        "tier": 85,
+        "aliases": [
+          "montrose ave",
+          "montrose avenue",
+          "montrose blue line",
+          "mayfair"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Harlem",
+        "tier": 85,
+        "aliases": [
+          "harlem ave",
+          "harlem avenue",
+          "harlem o'hare branch",
+          "harlem ohare",
+          "harlem o hare",
+          "harlem forest park",
+          "harlem forest park branch",
+          "harlem congress",
+          "harlem higgins",
+          "harlem blue line"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Two Harlems on one line, one near each end. They count once."
+      },
+      {
+        "a": "Pulaski",
+        "tier": 85,
+        "aliases": [
+          "pulaski rd",
+          "pulaski road",
+          "pulaski blue line",
+          "polaski",
+          "pulasky"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Cicero",
+        "tier": 85,
+        "aliases": [
+          "cicero ave",
+          "cicero avenue",
+          "cicero blue line",
+          "cisero"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The avenue, not the suburb. The station is in Chicago."
+      },
+      {
+        "a": "Austin",
+        "tier": 85,
+        "aliases": [
+          "austin blvd",
+          "austin boulevard",
+          "austin blue line",
+          "austen"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The station is in Oak Park, not the Austin neighborhood."
+      },
+      {
+        "a": "Cumberland",
+        "tier": 100,
+        "aliases": [
+          "cumberland ave",
+          "cumberland avenue",
+          "cumberland blue line",
+          "cumberlin",
+          "cumberland rd"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Kedzie-Homan",
+        "tier": 100,
+        "aliases": [
+          "kedzie",
+          "homan",
+          "kedzie homan",
+          "homan kedzie",
+          "kedzie ave",
+          "kedzi",
+          "kedzie and homan",
+          "kedzie blue line",
+          "kedzie homan blue line",
+          "homan square"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicago-foods",
+    "category": "chicago",
+    "prompt": "Name a food or drink Chicago is known for.",
+    "hint": "Dishes, candy, beer, brands. Just not restaurants.",
+    "rule": "Accept a dish, snack, sweet, condiment, packaged food or drink that a cited guide presents as a Chicago specialty or favorite, or that was created, first sold or made famous in the Chicago area, or that is a leading product of a food or drink brand founded, headquartered or long made in the Chicago area, as stated on a cited page. The toppings of a Chicago-style hot dog count. Invention need not be proven and long gone products count. Reject restaurants as such, although a restaurant's signature item counts, and reject foods with no particular Chicago claim.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cuisine_of_Chicago",
+        "title": "Cuisine of Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Culture_of_Chicago",
+        "title": "Culture of Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cuisine_of_the_Midwestern_United_States",
+        "title": "Cuisine of the Midwestern United States, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_food_manufacturers_of_Chicago",
+        "title": "List of food manufacturers of Chicago, Wikipedia"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/food-drink/20-things-to-eat-in-chicago",
+        "title": "20 things to eat in Chicago, Choose Chicago"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/restaurants/eat-like-a-local-in-chicago",
+        "title": "17 ways to eat like a local in Chicago, Time Out"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/blog/21-foods-you-didnt-realize-youd-miss-when-you-left-chicago-033116",
+        "title": "21 foods you'd miss when you left Chicago, Time Out"
+      },
+      {
+        "url": "https://www.wbez.org/curious-city/2015/09/02/beyond-deep-dish-exploring-chicagos-other-native-foods",
+        "title": "Beyond deep dish: Chicago's other native foods, WBEZ"
+      },
+      {
+        "url": "https://www.mentalfloss.com/food/15-foods-invented-or-perfected-chicago-besides-deep-dish-pizza",
+        "title": "15 Foods Invented in Chicago Besides Deep Dish Pizza, Mental Floss"
+      },
+      {
+        "url": "https://thetakeout.com/12-foods-and-1-unpleasant-tasting-liqueur-forever-syn-1798259810",
+        "title": "12 Foods (And 1 Liqueur) Forever Synonymous With Chicago, The Takeout"
+      },
+      {
+        "url": "https://drloihjournal.blogspot.com/2019/12/chicago-style-foods-explained.html",
+        "title": "41 Chicago-Style foods explained, Digital Research Library of Illinois History Journal"
+      },
+      {
+        "url": "https://www.cozymeal.com/magazine/chicago-foods",
+        "title": "22 Famous Chicago Foods, Cozymeal"
+      },
+      {
+        "url": "https://www.2foodtrippers.com/iconic-chicago-desserts/",
+        "title": "7 Iconic Chicago Desserts, 2foodtrippers"
+      },
+      {
+        "url": "https://www.buzzfeed.com/jesseszewczyk/famous-chicago-foods",
+        "title": "Anyone Who Grew Up Around Chicago Ate These 14 Foods, BuzzFeed"
+      },
+      {
+        "url": "https://www.mashed.com/1244238/classic-chicago-foods-need-try-before-you-die",
+        "title": "12 Classic Chicago Foods, Mashed"
+      },
+      {
+        "url": "https://www.purewow.com/food/iconic-chicago-dishes-to-try",
+        "title": "23 Iconic Chicago Dishes, PureWow"
+      },
+      {
+        "url": "https://mag.uchicago.edu/arts-humanities/city-big-sandwiches",
+        "title": "City of the big sandwiches, University of Chicago Magazine"
+      },
+      {
+        "url": "https://www.nbcchicago.com/news/local/the-food-guy-made-in-chicago-highlights-hometown-bites/3139458/",
+        "title": "Made in Chicago Highlights Hometown Bites, NBC Chicago"
+      },
+      {
+        "url": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/dishes-that-define-illinois/",
+        "title": "Iconic Illinois Foods, Enjoy Illinois"
+      },
+      {
+        "url": "https://tastingtable.com/1657843/famous-chicago-foods-available-online",
+        "title": "How To Eat Like A Local Chicago Foodie, Tasting Table"
+      },
+      {
+        "url": "https://www.madeinchicagomuseum.com/category/confectionery",
+        "title": "Confectionery, Made-in-Chicago Museum"
+      },
+      {
+        "url": "https://loopchicago.com/in-the-loop/sweet-home-chicago-celebrating-chicagos-candy-history",
+        "title": "Celebrating Chicago's Candy History, Chicago Loop Alliance"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ferrara_Candy_Company",
+        "title": "Ferrara Candy Company, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Curtiss_Candy_Company",
+        "title": "Curtiss Candy Company, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fannie_May",
+        "title": "Fannie May, Wikipedia"
+      },
+      {
+        "url": "https://www.wbez.org/stories/13-chicago-inventions-and-firsts/6dfefc70-22bf-454a-9ced-ca5b09eb1973",
+        "title": "13 Chicago inventions and firsts, WBEZ"
+      },
+      {
+        "url": "https://www.wbez.org/curious-city/2023/07/06/why-is-malort-popular-in-chicago",
+        "title": "Why is Malort popular in Chicago, WBEZ"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Green_River_(soft_drink)",
+        "title": "Green River (soft drink), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Goose_Island_Brewery",
+        "title": "Goose Island Brewery, Wikipedia"
+      },
+      {
+        "url": "https://www.pastemagazine.com/drink/craft-beer/the-craft-beer-guide-to-chicago",
+        "title": "The Craft Beer Guide To Chicago, Paste"
+      },
+      {
+        "url": "https://www.wbez.org/stories/filberts-old-time-draft-root-beer/ffae89ab-204c-4e72-807c-7a711c95a6ab",
+        "title": "Filbert's Old Time Draft Root Beer, WBEZ"
+      },
+      {
+        "url": "https://www.wbez.org/stories/steak-and-lemonade-what-are-the-origins-of-this-chicago-food-combo/b29e0872-cf8d-4c56-bd83-f703be156de3",
+        "title": "Steak And Lemonade: What Are The Origins, WBEZ"
+      },
+      {
+        "url": "https://www.saveur.com/food/marios-italian-lemonade-chicago/",
+        "title": "1950s Italian Lemonade Stand, Saveur"
+      },
+      {
+        "url": "https://www.tastingtable.com/2238605/best-portillos-menu-item-chocolate-cake-shake/",
+        "title": "Portillo's chocolate cake shake, Tasting Table"
+      },
+      {
+        "url": "https://www.tastingtable.com/1970102/who-invented-milkshake-walgreens",
+        "title": "The First Milkshake Was Blended At A Walgreens, Tasting Table"
+      },
+      {
+        "url": "https://www.wbez.org/food-drink/2025/03/15/chicago-cocktails-book-nicole-schnitzler-drinks-recipes",
+        "title": "Chicago Cocktails book, WBEZ"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Miller_Lite",
+        "title": "Miller Lite, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jays_Foods",
+        "title": "Jays Foods, Wikipedia"
+      },
+      {
+        "url": "https://chicago.citycast.fm/best/chicago-candy-capital-of-the-world",
+        "title": "The Best Chicago Candies From the Former Candy Capital of the World, City Cast Chicago"
+      },
+      {
+        "url": "https://chicago.citycast.fm/food-drink/chicago-best-snacks",
+        "title": "The Best Snacks Made in Chicago, City Cast Chicago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nabisco",
+        "title": "Nabisco, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wrigley_Company",
+        "title": "Wrigley Company, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dove_Bar",
+        "title": "Dove Bar, Wikipedia"
+      },
+      {
+        "url": "https://better.net/?p=133851",
+        "title": "7 Chicago Food Brands That Have Swept the Nation, Better"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rxbar",
+        "title": "RXBAR, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Intelligentsia_Coffee_%26_Tea",
+        "title": "Intelligentsia Coffee, Wikipedia"
+      },
+      {
+        "url": "https://drloihjournal.blogspot.com/2017/11/history-of-the-maurice-lenell-cooky-company-chicago.html",
+        "title": "History of the Maurice Lenell Cooky Company, Digital Research Library of Illinois History Journal"
+      },
+      {
+        "url": "https://www.wbez.org/culture/2013/06/12/chicago-food-and-drink-destinations-the-intangible-cultural-heritage-list",
+        "title": "27 best places to eat and drink in Chicago, WBEZ"
+      },
+      {
+        "url": "https://legallysociable.com/tag/frito-lay/",
+        "title": "Frito-Lay, Legally Sociable"
+      },
+      {
+        "url": "https://blockclubchicago.org/2018/07/17/chicagos-10-oldest-hot-dog-stands-have-stayed-within-families-for-decades/",
+        "title": "Chicago's 10 oldest hot dog stands, Block Club Chicago"
+      },
+      {
+        "url": "https://tastingtable.com/1649474/the-walnut-room-history-chicago",
+        "title": "The History Of Chicago's Oldest Department Store Restaurant, Tasting Table"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kraft_Foods",
+        "title": "Kraft Foods, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Quaker_Oats_Company",
+        "title": "Quaker Oats Company, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "title": "McDonald's, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Whoppers",
+        "title": "Whoppers, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ovaltine",
+        "title": "Ovaltine, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tootsie_Roll_Industries",
+        "title": "Tootsie Roll Industries, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mars_Inc.",
+        "title": "Mars Inc., Wikipedia"
+      },
+      {
+        "url": "https://spoonuniversity.com/school/syracuse/the-abcs-of-the-most-iconic-chicago-food/",
+        "title": "The ABCs of the most iconic Chicago food, Spoon University"
+      },
+      {
+        "url": "https://el-milagro.com/",
+        "title": "El Milagro Tortillas"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Deep dish pizza",
+        "tier": 10,
+        "aliases": [
+          "deep dish",
+          "pizza",
+          "chicago style pizza",
+          "chicago pizza",
+          "pan pizza",
+          "deepdish",
+          "deep dish piza",
+          "lou malnatis",
+          "pequods",
+          "unos",
+          "pizzeria uno",
+          "chicago deep dish",
+          "pequods pizza",
+          "lou malnatis pizza",
+          "cheese pizza",
+          "pepperoni pizza",
+          "ginos east",
+          "ginos",
+          "ginos east pizza",
+          "pizza pie",
+          "pequods deep dish",
+          "lou malnatis deep dish"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "Said to have first appeared on the menu at Pizzeria Uno in 1943."
+      },
+      {
+        "a": "Chicago-style hot dog",
+        "tier": 10,
+        "aliases": [
+          "hot dog",
+          "hot dogs",
+          "chicago dog",
+          "hotdog",
+          "chicago hot dog",
+          "vienna beef",
+          "char dog",
+          "glizzy",
+          "depression dog",
+          "vienna sausage",
+          "vienna beef hot dog",
+          "cheddar char dog",
+          "superdawg",
+          "vienna dogs",
+          "vienna dog",
+          "portillos hot dog",
+          "chicago dogs",
+          "chicago hot dogs",
+          "chicago style dog",
+          "chicago style hot dogs",
+          "vienna beef dogs",
+          "vienna",
+          "hotdog no ketchup",
+          "hot dog no ketchup",
+          "no ketchup hot dog"
+        ],
+        "src": [
+          0,
+          4,
+          47
+        ]
+      },
+      {
+        "a": "Italian beef",
+        "tier": 10,
+        "aliases": [
+          "italian beef sandwich",
+          "beef sandwich",
+          "beef",
+          "italian beef sandwhich",
+          "cheesy beef",
+          "the bear sandwich",
+          "hot beef",
+          "dipped beef",
+          "als beef",
+          "als italian beef",
+          "mr beef",
+          "italian beef with giardiniera",
+          "italian beef dipped",
+          "portillos beef",
+          "portillos italian beef",
+          "johnnies beef",
+          "italian beefs",
+          "beefs",
+          "roast beef",
+          "roast beef sandwich",
+          "italian beef hot and wet",
+          "italian beef hot",
+          "italian beef wet"
+        ],
+        "src": [
+          0,
+          4,
+          18
+        ],
+        "note": "Became the official state sandwich of Illinois in May 2026."
+      },
+      {
+        "a": "Tavern-style pizza",
+        "tier": 30,
+        "aliases": [
+          "tavern style",
+          "thin crust pizza",
+          "thin crust",
+          "tavern pizza",
+          "party cut pizza",
+          "square cut pizza",
+          "cracker crust pizza",
+          "bar pizza",
+          "chicago thin crust",
+          "chicago tavern pizza",
+          "sausage pizza"
+        ],
+        "src": [
+          0,
+          5,
+          47
+        ],
+        "note": "Cut into squares, not wedges. The usual Chicago topping is sausage."
+      },
+      {
+        "a": "Stuffed pizza",
+        "tier": 60,
+        "aliases": [
+          "stuffed crust pizza",
+          "stuffed deep dish",
+          "giordanos",
+          "giordanos pizza",
+          "stuffed spinach pizza",
+          "giordanos stuffed pizza",
+          "giordanos stuffed"
+        ],
+        "src": [
+          1,
+          10
+        ]
+      },
+      {
+        "a": "Double decker pizza",
+        "tier": 100,
+        "aliases": [
+          "double decker",
+          "double crust pizza",
+          "two layer pizza"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Pizza puff",
+        "tier": 60,
+        "aliases": [
+          "pizza puffs",
+          "pizza pocket",
+          "iltaco",
+          "puff pizza",
+          "pizzapuff"
+        ],
+        "src": [
+          0,
+          7,
+          10
+        ],
+        "note": "Its maker, Iltaco, began as the Illinois Tamale Company."
+      },
+      {
+        "a": "Maxwell Street Polish",
+        "tier": 30,
+        "aliases": [
+          "polish sausage",
+          "polish",
+          "maxwell street",
+          "maxwell polish",
+          "kielbasa",
+          "polish dog",
+          "maxwell st polish",
+          "polish dogs",
+          "polish hot dog",
+          "polish hot dogs"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Jibarito",
+        "tier": 30,
+        "aliases": [
+          "jibaritos",
+          "jibarito sandwich",
+          "plantain sandwich",
+          "hibarito",
+          "jibaro",
+          "jabarito"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Flattened fried plantains do the job of the bread."
+      },
+      {
+        "a": "Gyros",
+        "tier": 30,
+        "aliases": [
+          "gyro",
+          "gyros sandwich",
+          "giro",
+          "yeero",
+          "greek gyro",
+          "gyro meat",
+          "kronos gyros",
+          "kronos"
+        ],
+        "src": [
+          0,
+          7,
+          9
+        ]
+      },
+      {
+        "a": "Flaming saganaki",
+        "tier": 60,
+        "aliases": [
+          "saganaki",
+          "flaming cheese",
+          "opa cheese",
+          "fried cheese",
+          "flaming saghanaki",
+          "greek cheese",
+          "cheese on fire"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Lit tableside at the Parthenon in Greektown from 1968."
+      },
+      {
+        "a": "Giardiniera",
+        "tier": 30,
+        "aliases": [
+          "giardinera",
+          "hot giardiniera",
+          "hot peppers",
+          "jardinera",
+          "pickled peppers",
+          "giardinara",
+          "giardiniera peppers",
+          "giardinera peppers",
+          "giardinara peppers"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Mild sauce",
+        "tier": 30,
+        "aliases": [
+          "mild sause",
+          "harolds mild sauce",
+          "chicken sauce",
+          "mild"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Barbecue sauce, ketchup and hot sauce, more or less."
+      },
+      {
+        "a": "Fried chicken",
+        "tier": 30,
+        "aliases": [
+          "harolds chicken",
+          "harolds",
+          "harolds fried chicken",
+          "chicken",
+          "chicken wings",
+          "fried chicken with mild sauce",
+          "wings",
+          "harolds wings",
+          "lemon pepper wings"
+        ],
+        "src": [
+          5,
+          11
+        ]
+      },
+      {
+        "a": "Rib tips",
+        "tier": 60,
+        "aliases": [
+          "ribs",
+          "barbecue",
+          "bbq",
+          "bbq ribs",
+          "barbecue ribs",
+          "chicago barbecue",
+          "tips",
+          "baby back ribs",
+          "chicago style barbecue",
+          "chicago style bbq"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Often cooked in an aquarium smoker, an indoor pit with glass sides."
+      },
+      {
+        "a": "Hot links",
+        "tier": 85,
+        "aliases": [
+          "hot link",
+          "bbq links",
+          "links",
+          "barbecue sausage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Steak",
+        "tier": 30,
+        "aliases": [
+          "steaks",
+          "chicago steak",
+          "steakhouse steak",
+          "t bone",
+          "prime rib",
+          "ribeye",
+          "filet",
+          "filet mignon"
+        ],
+        "src": [
+          5,
+          4,
+          11
+        ]
+      },
+      {
+        "a": "Corned beef",
+        "tier": 60,
+        "aliases": [
+          "corned beef sandwich",
+          "corned beef and cabbage",
+          "mannys corned beef",
+          "reuben",
+          "corn beef"
+        ],
+        "src": [
+          4,
+          19
+        ],
+        "note": "Manny's has been a city institution since 1942."
+      },
+      {
+        "a": "Cheeseburger",
+        "tier": 60,
+        "aliases": [
+          "burger",
+          "hamburger",
+          "burgers",
+          "au cheval burger",
+          "cheezborger",
+          "billy goat burger",
+          "billy goat cheeseburger",
+          "smash burger"
+        ],
+        "src": [
+          4,
+          11
+        ]
+      },
+      {
+        "a": "Big baby",
+        "tier": 85,
+        "aliases": [
+          "big baby burger",
+          "the big baby",
+          "nickys big baby",
+          "bigbaby",
+          "double cheeseburger"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "A Southwest Side double cheeseburger, probably born at Nicky's in Gage Park."
+      },
+      {
+        "a": "Francheezie",
+        "tier": 85,
+        "aliases": [
+          "francheesie",
+          "franchezie",
+          "bacon wrapped hot dog",
+          "cheese stuffed hot dog",
+          "francheesy"
+        ],
+        "src": [
+          0,
+          10
+        ],
+        "note": "A hot dog with cheese, wrapped in bacon and deep fried."
+      },
+      {
+        "a": "Mother-in-law",
+        "tier": 85,
+        "aliases": [
+          "mother in law sandwich",
+          "mother in laws",
+          "tamale hot dog",
+          "tamale on a bun",
+          "tamale sandwich"
+        ],
+        "src": [
+          0,
+          7,
+          16
+        ],
+        "note": "A tamale in a hot dog bun with chili. Anthony Bourdain was a fan."
+      },
+      {
+        "a": "Gym shoe",
+        "tier": 85,
+        "aliases": [
+          "jim shoe",
+          "gym shoe sandwich",
+          "jim shoe sandwich",
+          "gym shoo",
+          "jim shoo"
+        ],
+        "src": [
+          0,
+          5,
+          7
+        ],
+        "note": "Corned beef, roast beef and gyro meat on one roll."
+      },
+      {
+        "a": "Sweet steak",
+        "tier": 85,
+        "aliases": [
+          "sweet steak sandwich",
+          "sweet steak supreme",
+          "chicago cheesesteak",
+          "taurus flavors"
+        ],
+        "src": [
+          5,
+          16
+        ],
+        "note": "First served at Taurus Flavors on the South Side in 1971."
+      },
+      {
+        "a": "Steak and lemonade",
+        "tier": 85,
+        "aliases": [
+          "steak n lemonade",
+          "steak & lemonade",
+          "babas steak and lemonade",
+          "steak lemonade"
+        ],
+        "src": [
+          31
+        ]
+      },
+      {
+        "a": "Breaded steak sandwich",
+        "tier": 85,
+        "aliases": [
+          "breaded steak",
+          "ricobenes",
+          "ricobenes breaded steak",
+          "fried steak sandwich"
+        ],
+        "src": [
+          0,
+          10,
+          19
+        ]
+      },
+      {
+        "a": "Pepper and egg sandwich",
+        "tier": 85,
+        "aliases": [
+          "pepper and egg",
+          "peppers and eggs",
+          "egg and pepper",
+          "pepper egg sandwich"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "A meatless order for Lent, credited to Italian home cooks."
+      },
+      {
+        "a": "Pork chop sandwich",
+        "tier": 85,
+        "aliases": [
+          "porkchop sandwich",
+          "pork chop",
+          "bone in pork chop sandwich",
+          "pork chops"
+        ],
+        "src": [
+          0,
+          17
+        ],
+        "note": "Served with the bone still in. You eat around it."
+      },
+      {
+        "a": "The Freddy",
+        "tier": 100,
+        "aliases": [
+          "freddy",
+          "freddy sandwich",
+          "freddie"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Believed to be named after its inventor's son."
+      },
+      {
+        "a": "Italian sausage",
+        "tier": 60,
+        "aliases": [
+          "italian sausage sandwich",
+          "sausage",
+          "sausage and peppers",
+          "sausages"
+        ],
+        "src": [
+          2,
+          0
+        ]
+      },
+      {
+        "a": "Combo",
+        "tier": 60,
+        "aliases": [
+          "beef and sausage combo",
+          "italian combo",
+          "beef combo",
+          "beef and sausage",
+          "combo sandwich"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gravy bread",
+        "tier": 100,
+        "aliases": [
+          "gravy bread sandwich",
+          "bread and gravy",
+          "gravy sandwich"
+        ],
+        "src": [
+          10
+        ],
+        "note": "An Italian beef with no beef."
+      },
+      {
+        "a": "Fry sandwich",
+        "tier": 100,
+        "aliases": [
+          "french fry sandwich",
+          "fries sandwich"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Loretta sandwich",
+        "tier": 100,
+        "aliases": [
+          "loretta",
+          "lorettas sandwich",
+          "sarkis loretta"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Onion brick",
+        "tier": 100,
+        "aliases": [
+          "hackneys onion brick",
+          "french fried onion brick",
+          "onion rings",
+          "onion loaf",
+          "fried onion brick"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Matzah brei",
+        "tier": 100,
+        "aliases": [
+          "matzo brei",
+          "fried matzah",
+          "fried matzo",
+          "matzo brie"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Tamales",
+        "tier": 60,
+        "aliases": [
+          "tamale",
+          "corn roll tamale",
+          "tamale guy",
+          "hot tamale",
+          "hot tamales",
+          "tamale boat",
+          "chicago tamale"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "The hot dog stand kind is machine extruded and wrapped in paper."
+      },
+      {
+        "a": "Tacos",
+        "tier": 60,
+        "aliases": [
+          "taco",
+          "street tacos",
+          "taco al pastor",
+          "al pastor",
+          "mexican food",
+          "birria tacos",
+          "birria"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Carnitas",
+        "tier": 85,
+        "aliases": [
+          "carnitas tacos",
+          "pork carnitas",
+          "carnitas uruapan"
+        ],
+        "src": [
+          6,
+          4
+        ]
+      },
+      {
+        "a": "Jerk taco",
+        "tier": 85,
+        "aliases": [
+          "jerk tacos",
+          "jerk chicken taco",
+          "jerk taco man"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Elote",
+        "tier": 60,
+        "aliases": [
+          "elotes",
+          "street corn",
+          "mexican street corn",
+          "corn",
+          "corn on the cob"
+        ],
+        "src": [
+          10,
+          13
+        ]
+      },
+      {
+        "a": "Chicken Vesuvio",
+        "tier": 60,
+        "aliases": [
+          "vesuvio",
+          "chicken vesuvius",
+          "chicken vesuvio with potatoes"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Shrimp DeJonghe",
+        "tier": 85,
+        "aliases": [
+          "shrimp de jonghe",
+          "dejonghe",
+          "shrimp dejong",
+          "shrimp de jong",
+          "garlic shrimp"
+        ],
+        "src": [
+          0,
+          10
+        ]
+      },
+      {
+        "a": "Fried shrimp",
+        "tier": 85,
+        "aliases": [
+          "shrimp",
+          "shrimp shack shrimp",
+          "fried shrimps"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Smoked fish",
+        "tier": 85,
+        "aliases": [
+          "smoked shrimp",
+          "calumet fisheries",
+          "smoked salmon",
+          "smoked trout",
+          "smoked seafood",
+          "smoked chub"
+        ],
+        "src": [
+          11,
+          15
+        ],
+        "note": "Calumet Fisheries has sold it on the Far South Side since 1948."
+      },
+      {
+        "a": "Mostaccioli",
+        "tier": 85,
+        "aliases": [
+          "mostacholi",
+          "baked mostaccioli",
+          "mostacioli",
+          "pasta"
+        ],
+        "src": [
+          0,
+          13
+        ]
+      },
+      {
+        "a": "Jerk chicken egg rolls",
+        "tier": 100,
+        "aliases": [
+          "jerk chicken egg roll",
+          "jerk egg roll",
+          "jerk egg rolls"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Peanut butter egg rolls",
+        "tier": 100,
+        "aliases": [
+          "egg rolls",
+          "egg roll",
+          "peanut butter egg roll",
+          "eggrolls"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Akutagawa",
+        "tier": 100,
+        "aliases": [
+          "akutagawa plate",
+          "the akutagawa",
+          "rice and gravy"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Burger, bean sprouts and eggs, named for a regular at a Wrigleyville diner."
+      },
+      {
+        "a": "Gam pong chicken",
+        "tier": 85,
+        "aliases": [
+          "gam pong gi",
+          "gampong chicken",
+          "gam pong wings",
+          "gam pong chicken wings",
+          "lollipop wings",
+          "korean fried chicken"
+        ],
+        "src": [
+          7,
+          17
+        ]
+      },
+      {
+        "a": "Pierogi",
+        "tier": 30,
+        "aliases": [
+          "pierogies",
+          "perogies",
+          "pierogis",
+          "perogi",
+          "polish dumplings"
+        ],
+        "src": [
+          5,
+          13,
+          11
+        ]
+      },
+      {
+        "a": "Peking duck",
+        "tier": 85,
+        "aliases": [
+          "beijing duck",
+          "sun wah duck",
+          "roast duck",
+          "duck"
+        ],
+        "src": [
+          11,
+          15
+        ]
+      },
+      {
+        "a": "Mapo tofu",
+        "tier": 100,
+        "aliases": [
+          "mapo doufu",
+          "ma po tofu",
+          "lao sze chuan mapo tofu"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Bacon-wrapped dates",
+        "tier": 85,
+        "aliases": [
+          "bacon wrapped dates",
+          "stuffed dates",
+          "avec dates",
+          "chorizo stuffed dates",
+          "dates"
+        ],
+        "src": [
+          11,
+          14
+        ]
+      },
+      {
+        "a": "Bing bread",
+        "tier": 100,
+        "aliases": [
+          "parachute bing bread",
+          "bing"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Butter chicken calzone",
+        "tier": 100,
+        "aliases": [
+          "naan calzone",
+          "butter chicken calzones",
+          "calzone"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Chicken pot pie",
+        "tier": 85,
+        "aliases": [
+          "pot pie",
+          "walnut room pot pie",
+          "mrs herings chicken pot pie",
+          "mrs hering pot pie",
+          "mrs herings pot pie"
+        ],
+        "src": [
+          4,
+          50
+        ],
+        "note": "The recipe goes back to 1890, before the Walnut Room itself opened in 1907."
+      },
+      {
+        "a": "Bratwurst",
+        "tier": 85,
+        "aliases": [
+          "brats",
+          "brat",
+          "beer and brats",
+          "german sausage"
+        ],
+        "src": [
+          4
+        ]
+      },
+      {
+        "a": "Wiener schnitzel",
+        "tier": 85,
+        "aliases": [
+          "schnitzel",
+          "berghoff schnitzel",
+          "weiner schnitzel"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Neon green relish",
+        "tier": 60,
+        "aliases": [
+          "relish",
+          "green relish",
+          "chicago relish",
+          "neon relish",
+          "sweet pickle relish"
+        ],
+        "src": [
+          1,
+          0
+        ]
+      },
+      {
+        "a": "Sport peppers",
+        "tier": 60,
+        "aliases": [
+          "sport pepper",
+          "sports peppers",
+          "hot dog peppers"
+        ],
+        "src": [
+          10,
+          0
+        ]
+      },
+      {
+        "a": "Celery salt",
+        "tier": 85,
+        "aliases": [
+          "celery",
+          "celery seasoning",
+          "cellery salt"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Poppy seed bun",
+        "tier": 85,
+        "aliases": [
+          "poppy seed buns",
+          "poppyseed bun",
+          "poppy seed hot dog bun",
+          "hot dog bun",
+          "bun",
+          "buns",
+          "hot dog buns"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Flamin' Hot Cheetos",
+        "tier": 60,
+        "aliases": [
+          "hot cheetos",
+          "flamin hots",
+          "flaming hots",
+          "flaming hot cheetos",
+          "flamin hot",
+          "flaming hot",
+          "hot chips",
+          "cheetos",
+          "hot cheetos with cheese",
+          "cheetos and cheese",
+          "hot chips with cheese",
+          "flaming hots with cheese"
+        ],
+        "src": [
+          7,
+          48
+        ],
+        "note": "Test marketed in Chicago, Detroit and Houston from August 1990."
+      },
+      {
+        "a": "Pickle with a candy cane",
+        "tier": 100,
+        "aliases": [
+          "peppermint pickle",
+          "peppermint stick pickle",
+          "pickle and peppermint",
+          "peppermint stick",
+          "pickle peppermint"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Potato chips",
+        "tier": 60,
+        "aliases": [
+          "jays",
+          "jays potato chips",
+          "chips",
+          "jays chips"
+        ],
+        "src": [
+          25,
+          37,
+          13
+        ],
+        "note": "Jays dropped its old name, Mrs. Japp's, in the 1940s."
+      },
+      {
+        "a": "Popcorn",
+        "tier": 30,
+        "aliases": [
+          "garrett popcorn",
+          "garretts",
+          "chicago mix",
+          "garrett mix",
+          "garretts popcorn",
+          "caramel and cheese popcorn",
+          "cheese popcorn",
+          "caramel popcorn",
+          "caramel corn",
+          "caramelcrisp",
+          "chicago popcorn",
+          "chicago mix popcorn",
+          "cheese corn",
+          "nuts on clark",
+          "o ke doke",
+          "okedoke",
+          "o ke doke popcorn",
+          "garrett",
+          "chicago style popcorn",
+          "cheese and caramel popcorn",
+          "caramel cheese popcorn"
+        ],
+        "src": [
+          0,
+          4,
+          12,
+          37
+        ],
+        "note": "Garrett customers mixed cheese and caramel themselves before it hit the menu in 1977."
+      },
+      {
+        "a": "Cracker Jack",
+        "tier": 60,
+        "aliases": [
+          "cracker jacks",
+          "crackerjack",
+          "crackerjacks",
+          "caramel corn and peanuts"
+        ],
+        "src": [
+          8,
+          7,
+          9
+        ]
+      },
+      {
+        "a": "Brownie",
+        "tier": 60,
+        "aliases": [
+          "brownies",
+          "chocolate brownie",
+          "palmer house brownie",
+          "palmer house brownies"
+        ],
+        "src": [
+          0,
+          4,
+          18
+        ],
+        "note": "Made at the Palmer House for the 1893 World's Fair, with an apricot glaze."
+      },
+      {
+        "a": "Rainbow cone",
+        "tier": 30,
+        "aliases": [
+          "rainbow cones",
+          "original rainbow cone",
+          "rainbow ice cream",
+          "ice cream",
+          "ice cream cone",
+          "sherbet"
+        ],
+        "src": [
+          0,
+          4,
+          11,
+          12
+        ],
+        "note": "The ice cream is sliced and stacked, not scooped."
+      },
+      {
+        "a": "Cheesecake",
+        "tier": 30,
+        "aliases": [
+          "elis cheesecake",
+          "elis",
+          "eli's",
+          "cheese cake",
+          "chicago cheesecake",
+          "chicago style cheesecake",
+          "cheesecake elis"
+        ],
+        "src": [
+          4,
+          19
+        ],
+        "note": "The White Sox marked their 2005 World Series win with a 500 pound Eli's."
+      },
+      {
+        "a": "Paczki",
+        "tier": 60,
+        "aliases": [
+          "paczkis",
+          "punchki",
+          "poonchki",
+          "ponchki",
+          "pazcki",
+          "polish donuts",
+          "packzi"
+        ],
+        "src": [
+          12,
+          13
+        ],
+        "note": "In Chicago they get their own holiday, on Fat Tuesday."
+      },
+      {
+        "a": "Doughnuts",
+        "tier": 60,
+        "aliases": [
+          "donuts",
+          "donut",
+          "doughnut",
+          "do rite donuts",
+          "doughnut vault",
+          "stans donuts",
+          "old fashioned donut"
+        ],
+        "src": [
+          11,
+          6,
+          15
+        ]
+      },
+      {
+        "a": "Cinnamon rolls",
+        "tier": 85,
+        "aliases": [
+          "cinnamon roll",
+          "ann sather cinnamon rolls",
+          "cinnamon buns",
+          "ann sather",
+          "swedish cinnamon rolls",
+          "ann sather cinnamon roll"
+        ],
+        "src": [
+          4,
+          11
+        ]
+      },
+      {
+        "a": "Atomic cake",
+        "tier": 85,
+        "aliases": [
+          "atomic",
+          "atomic cakes",
+          "banana chocolate yellow cake",
+          "webers atomic cake"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "Three cakes in one: banana, chocolate and yellow."
+      },
+      {
+        "a": "Chocolate cake",
+        "tier": 60,
+        "aliases": [
+          "portillos chocolate cake",
+          "portillos cake",
+          "cake",
+          "mayo chocolate cake"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "New look coffee cake",
+        "tier": 100,
+        "aliases": [
+          "new look",
+          "new look cake",
+          "coffee cake",
+          "pecan coffee cake"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Lemon fluff cake",
+        "tier": 100,
+        "aliases": [
+          "lemon fluff",
+          "lemon cake",
+          "wolfs lemon fluff"
+        ],
+        "src": [
+          12
+        ],
+        "note": "Riders on an Evergreen Park parade float chant its name."
+      },
+      {
+        "a": "Chicago brick ice cream",
+        "tier": 100,
+        "aliases": [
+          "chicago brick",
+          "brick ice cream",
+          "ice cream brick"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bananamana",
+        "tier": 100,
+        "aliases": [
+          "banana mana",
+          "banana pudding",
+          "mr allens banana mana"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Taffy grapes",
+        "tier": 85,
+        "aliases": [
+          "taffy grape",
+          "caramel grapes",
+          "candy grapes"
+        ],
+        "src": [
+          17
+        ]
+      },
+      {
+        "a": "Affy Tapple",
+        "tier": 85,
+        "aliases": [
+          "affy tapples",
+          "caramel apple",
+          "caramel apples",
+          "taffy apple",
+          "taffy apples",
+          "candy apple"
+        ],
+        "src": [
+          10
+        ],
+        "note": "Named so it would be listed first in the candy section of the phone book."
+      },
+      {
+        "a": "Twinkies",
+        "tier": 60,
+        "aliases": [
+          "twinkie",
+          "hostess twinkie",
+          "twinkys",
+          "twinky"
+        ],
+        "src": [
+          8,
+          9,
+          7
+        ],
+        "note": "Named after a billboard for Twinkle Toe Shoes."
+      },
+      {
+        "a": "Frozen custard",
+        "tier": 85,
+        "aliases": [
+          "custard",
+          "custard cone"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Gelato",
+        "tier": 85,
+        "aliases": [
+          "black dog gelato",
+          "goat cheese cashew caramel gelato",
+          "goat cheese gelato"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Puppy chow",
+        "tier": 85,
+        "aliases": [
+          "muddy buddies",
+          "puppy chow snack",
+          "chex puppy chow"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Mexican pastries",
+        "tier": 85,
+        "aliases": [
+          "pan dulce",
+          "concha",
+          "conchas",
+          "mexican bread",
+          "mexican sweet bread"
+        ],
+        "src": [
+          6,
+          7
+        ]
+      },
+      {
+        "a": "Sara Lee desserts",
+        "tier": 85,
+        "aliases": [
+          "sara lee",
+          "sara lee cake",
+          "pound cake",
+          "frozen cake",
+          "frozen cheesecake",
+          "sara lee pound cake"
+        ],
+        "src": [
+          8,
+          25,
+          3
+        ],
+        "note": "The brand is named after the founder's daughter."
+      },
+      {
+        "a": "Hot fudge sundae",
+        "tier": 85,
+        "aliases": [
+          "sundae",
+          "margies sundae",
+          "banana split",
+          "margies candies",
+          "sundaes"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Frango mints",
+        "tier": 60,
+        "aliases": [
+          "frango",
+          "frangos",
+          "mint chocolates",
+          "marshall fields mints",
+          "frango mint"
+        ],
+        "src": [
+          21,
+          10,
+          20
+        ],
+        "note": "Created in Seattle, then made for decades at Marshall Field's."
+      },
+      {
+        "a": "Fannie May chocolates",
+        "tier": 60,
+        "aliases": [
+          "fannie may",
+          "fanny may",
+          "pixies",
+          "pixie",
+          "mint meltaways",
+          "chocolate",
+          "chocolates",
+          "trinidad",
+          "trinidads"
+        ],
+        "src": [
+          24,
+          21
+        ]
+      },
+      {
+        "a": "Tootsie Roll",
+        "tier": 60,
+        "aliases": [
+          "tootsie rolls",
+          "tootsie pop",
+          "tootsie pops",
+          "tootsie",
+          "tootsierolls",
+          "frooties"
+        ],
+        "src": [
+          21,
+          3,
+          39
+        ]
+      },
+      {
+        "a": "Chewing gum",
+        "tier": 60,
+        "aliases": [
+          "gum",
+          "wrigley gum",
+          "wrigleys gum",
+          "juicy fruit",
+          "spearmint gum",
+          "doublemint",
+          "wrigleys",
+          "wrigleys spearmint",
+          "wrigley",
+          "orbit",
+          "orbit gum",
+          "bubble gum",
+          "extra gum",
+          "big red",
+          "winterfresh",
+          "5 gum",
+          "hubba bubba",
+          "doublemint gum",
+          "juicy fruit gum"
+        ],
+        "src": [
+          8,
+          9,
+          41
+        ],
+        "note": "Wrigley first gave gum away to help sell baking powder."
+      },
+      {
+        "a": "Lemonheads",
+        "tier": 85,
+        "aliases": [
+          "lemonhead",
+          "lemon heads",
+          "lemon head",
+          "ferrara",
+          "ferrara candy",
+          "ferrara pan",
+          "ferrara pan candy"
+        ],
+        "src": [
+          9,
+          22
+        ]
+      },
+      {
+        "a": "Red Hots",
+        "tier": 85,
+        "aliases": [
+          "redhots",
+          "cinnamon candy",
+          "red hot candy"
+        ],
+        "src": [
+          9,
+          22
+        ]
+      },
+      {
+        "a": "Atomic Fireball",
+        "tier": 85,
+        "aliases": [
+          "atomic fireballs",
+          "fireballs",
+          "fireball candy",
+          "fireball"
+        ],
+        "src": [
+          9,
+          22
+        ]
+      },
+      {
+        "a": "Boston Baked Beans",
+        "tier": 100,
+        "aliases": [
+          "boston baked beans candy",
+          "candy coated peanuts"
+        ],
+        "src": [
+          9,
+          20
+        ],
+        "note": "Despite the name, a candy from the Ferrara company of Chicago."
+      },
+      {
+        "a": "Brach's candy",
+        "tier": 85,
+        "aliases": [
+          "brachs",
+          "brach",
+          "candy corn",
+          "brachs candy corn"
+        ],
+        "src": [
+          21,
+          20
+        ]
+      },
+      {
+        "a": "Snickers",
+        "tier": 60,
+        "aliases": [
+          "snickers bar",
+          "snicker",
+          "mars candy"
+        ],
+        "src": [
+          20,
+          21
+        ]
+      },
+      {
+        "a": "Milky Way",
+        "tier": 85,
+        "aliases": [
+          "milky way bar",
+          "milkyway",
+          "milky ways"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "3 Musketeers",
+        "tier": 85,
+        "aliases": [
+          "three musketeers",
+          "musketeers",
+          "3 musketeers bar"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Baby Ruth",
+        "tier": 85,
+        "aliases": [
+          "baby ruth bar",
+          "babe ruth bar",
+          "baby ruths"
+        ],
+        "src": [
+          23,
+          20
+        ]
+      },
+      {
+        "a": "Butterfinger",
+        "tier": 85,
+        "aliases": [
+          "butterfingers",
+          "butter finger",
+          "butterfinger bar"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Oh Henry!",
+        "tier": 100,
+        "aliases": [
+          "oh henry",
+          "oh henry bar",
+          "o henry"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Turtles",
+        "tier": 100,
+        "aliases": [
+          "turtle candy",
+          "demets turtles",
+          "chocolate turtles",
+          "turtle"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Milk Duds",
+        "tier": 100,
+        "aliases": [
+          "milk dud",
+          "milkduds"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Andes mints",
+        "tier": 100,
+        "aliases": [
+          "andes",
+          "andes candies",
+          "andes chocolate mints",
+          "andes mint"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Bit-O-Honey",
+        "tier": 100,
+        "aliases": [
+          "bit o honey",
+          "bit of honey"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "World's Finest Chocolate",
+        "tier": 100,
+        "aliases": [
+          "worlds finest",
+          "fundraiser chocolate",
+          "fundraiser chocolate bars",
+          "school fundraiser chocolate"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Red Vines",
+        "tier": 100,
+        "aliases": [
+          "red vine",
+          "licorice",
+          "super ropes",
+          "redvines"
+        ],
+        "src": [
+          2,
+          20
+        ]
+      },
+      {
+        "a": "Kraft cheese",
+        "tier": 60,
+        "aliases": [
+          "kraft",
+          "processed cheese",
+          "american cheese",
+          "kraft singles",
+          "kraft mac and cheese",
+          "mac and cheese",
+          "cheese",
+          "velveeta",
+          "cheez whiz",
+          "macaroni and cheese",
+          "kraft macaroni",
+          "kraft macaroni and cheese",
+          "mac n cheese"
+        ],
+        "src": [
+          2,
+          3,
+          51
+        ]
+      },
+      {
+        "a": "Miracle Whip",
+        "tier": 100,
+        "aliases": [
+          "miraclewhip",
+          "mayo",
+          "salad dressing"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Quaker oatmeal",
+        "tier": 85,
+        "aliases": [
+          "quaker oats",
+          "oatmeal",
+          "oats",
+          "quaker",
+          "granola bars",
+          "chewy bars",
+          "quaker chewy bars"
+        ],
+        "src": [
+          3,
+          52
+        ]
+      },
+      {
+        "a": "Oscar Mayer wieners",
+        "tier": 100,
+        "aliases": [
+          "oscar mayer",
+          "oscar meyer",
+          "bologna",
+          "oscar mayer hot dogs",
+          "lunchables",
+          "oscar mayer hot dog",
+          "oscar mayer wiener",
+          "oscar mayer bologna"
+        ],
+        "src": [
+          25,
+          3,
+          51
+        ]
+      },
+      {
+        "a": "Keebler cookies",
+        "tier": 100,
+        "aliases": [
+          "keebler",
+          "keebler elves cookies",
+          "fudge stripes"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Sweet Baby Ray's",
+        "tier": 85,
+        "aliases": [
+          "sweet baby rays",
+          "barbecue sauce",
+          "bbq sauce",
+          "baby rays"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Morton Salt",
+        "tier": 85,
+        "aliases": [
+          "mortons salt",
+          "salt",
+          "table salt",
+          "mortons"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Cream of Wheat",
+        "tier": 100,
+        "aliases": [
+          "creme of wheat",
+          "wheat porridge"
+        ],
+        "src": [
+          8,
+          4
+        ]
+      },
+      {
+        "a": "Shredded Wheat",
+        "tier": 100,
+        "aliases": [
+          "shreaded wheat",
+          "shredded wheat cereal",
+          "cereal"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Malört",
+        "tier": 10,
+        "aliases": [
+          "malort",
+          "jeppsons malort",
+          "jeppsons",
+          "mallort",
+          "malord",
+          "malort shot"
+        ],
+        "src": [
+          0,
+          26,
+          18
+        ],
+        "note": "Its bitterness comes from wormwood, the same ingredient found in absinthe."
+      },
+      {
+        "a": "Chicago Handshake",
+        "tier": 60,
+        "aliases": [
+          "handshake",
+          "malort and old style",
+          "beer and a shot",
+          "shot and a beer",
+          "old style and malort"
+        ],
+        "src": [
+          26
+        ],
+        "note": "A shot of Malört with an Old Style."
+      },
+      {
+        "a": "Old Style",
+        "tier": 60,
+        "aliases": [
+          "old style beer",
+          "oldstyle",
+          "heilemans old style",
+          "old styles",
+          "old style lager"
+        ],
+        "src": [
+          0,
+          26
+        ],
+        "note": "It was brewed in La Crosse, Wisconsin."
+      },
+      {
+        "a": "Goose Island beer",
+        "tier": 30,
+        "aliases": [
+          "goose island",
+          "312",
+          "goose island 312",
+          "312 beer",
+          "honkers ale",
+          "312 wheat ale",
+          "goose island ipa",
+          "matilda",
+          "312 urban wheat"
+        ],
+        "src": [
+          28,
+          0
+        ]
+      },
+      {
+        "a": "Bourbon County Stout",
+        "tier": 85,
+        "aliases": [
+          "bourbon county",
+          "bcbs",
+          "bourbon county brand stout",
+          "bourbon stout",
+          "barrel aged stout"
+        ],
+        "src": [
+          28
+        ],
+        "note": "Goose Island releases it every year in late November."
+      },
+      {
+        "a": "Craft beer",
+        "tier": 30,
+        "aliases": [
+          "beer",
+          "ipa",
+          "craft beers",
+          "local beer",
+          "microbrews",
+          "lager",
+          "pipeworks",
+          "off color"
+        ],
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "a": "Anti-Hero IPA",
+        "tier": 85,
+        "aliases": [
+          "anti hero",
+          "antihero",
+          "revolution beer",
+          "revolution",
+          "revolution anti hero"
+        ],
+        "src": [
+          29
+        ]
+      },
+      {
+        "a": "Daisy Cutter",
+        "tier": 85,
+        "aliases": [
+          "daisy cutter pale ale",
+          "half acre",
+          "half acre beer",
+          "half acre daisy cutter"
+        ],
+        "src": [
+          29
+        ]
+      },
+      {
+        "a": "Koval whiskey",
+        "tier": 100,
+        "aliases": [
+          "koval",
+          "whiskey",
+          "whisky",
+          "koval bourbon",
+          "bourbon"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cohasset Punch",
+        "tier": 100,
+        "aliases": [
+          "cohasset",
+          "cohassett punch",
+          "cohasset punch liqueur"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Invented by Chicago bartenders in the 1890s, gone by the late 1980s, back since 2024."
+      },
+      {
+        "a": "Chicago cocktail",
+        "tier": 100,
+        "aliases": [
+          "the chicago",
+          "brandy cocktail",
+          "chicago cocktails"
+        ],
+        "src": [
+          35,
+          10
+        ]
+      },
+      {
+        "a": "South Side cocktail",
+        "tier": 100,
+        "aliases": [
+          "southside",
+          "south side",
+          "southside cocktail",
+          "southside fizz"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Old Fashioned",
+        "tier": 100,
+        "aliases": [
+          "old fashioned cocktail",
+          "an old fashioned",
+          "oldfashioned"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Green River soda",
+        "tier": 85,
+        "aliases": [
+          "green river",
+          "green river pop",
+          "green soda",
+          "lime soda",
+          "green pop",
+          "soda",
+          "pop"
+        ],
+        "src": [
+          27
+        ],
+        "note": "Invented in Iowa. A Chicago brewing company bought the recipe in 1919."
+      },
+      {
+        "a": "Root beer",
+        "tier": 85,
+        "aliases": [
+          "filberts",
+          "filberts root beer",
+          "rootbeer",
+          "root beer float"
+        ],
+        "src": [
+          30
+        ],
+        "note": "Filbert's of Bridgeport started making its draft root beer in 1926."
+      },
+      {
+        "a": "Canfield's soda",
+        "tier": 100,
+        "aliases": [
+          "canfields",
+          "canfields diet chocolate fudge",
+          "diet chocolate fudge soda",
+          "canfield"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Italian lemonade",
+        "tier": 60,
+        "aliases": [
+          "italian ice",
+          "marios italian lemonade",
+          "lemonade",
+          "marios",
+          "lemon ice",
+          "shaved ice"
+        ],
+        "src": [
+          4,
+          32
+        ],
+        "note": "Mario's stand on Taylor Street dates to 1954."
+      },
+      {
+        "a": "Chocolate cake shake",
+        "tier": 60,
+        "aliases": [
+          "cake shake",
+          "portillos cake shake",
+          "portillos shake",
+          "portillos chocolate cake shake",
+          "portillos milkshake",
+          "chocolate shake"
+        ],
+        "src": [
+          33,
+          6
+        ]
+      },
+      {
+        "a": "Malted milkshake",
+        "tier": 85,
+        "aliases": [
+          "malt",
+          "malted",
+          "milkshake",
+          "malted milk",
+          "chocolate malt",
+          "milkshakes"
+        ],
+        "src": [
+          34
+        ],
+        "note": "First blended at a Walgreens soda fountain in 1922."
+      },
+      {
+        "a": "Iced coffee",
+        "tier": 85,
+        "aliases": [
+          "coffee",
+          "dark matter coffee",
+          "dark matter",
+          "chocolate city coffee"
+        ],
+        "src": [
+          6
+        ]
+      },
+      {
+        "a": "Candy",
+        "tier": 30,
+        "aliases": [
+          "chicago candy",
+          "candies",
+          "sweets"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "Pickle spear",
+        "tier": 60,
+        "aliases": [
+          "pickle",
+          "pickles",
+          "dill pickle",
+          "dill pickle spear",
+          "dill pickles"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Yellow mustard",
+        "tier": 60,
+        "aliases": [
+          "mustard"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Tomato",
+        "tier": 85,
+        "aliases": [
+          "tomatoes",
+          "tomato slices",
+          "tomato wedges"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Onions",
+        "tier": 85,
+        "aliases": [
+          "onion",
+          "chopped onions",
+          "white onions",
+          "grilled onions"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "French fries",
+        "tier": 60,
+        "aliases": [
+          "fries",
+          "cheese fries",
+          "hot dog stand fries",
+          "chili cheese fries"
+        ],
+        "src": [
+          49,
+          47
+        ]
+      },
+      {
+        "a": "M&M's",
+        "tier": 60,
+        "aliases": [
+          "m&ms",
+          "mms",
+          "m and ms",
+          "m and m",
+          "m&m",
+          "mnms"
+        ],
+        "src": [
+          38,
+          3
+        ]
+      },
+      {
+        "a": "Skittles",
+        "tier": 85,
+        "aliases": [
+          "skittle"
+        ],
+        "src": [
+          38,
+          41
+        ]
+      },
+      {
+        "a": "Starburst",
+        "tier": 85,
+        "aliases": [
+          "starbursts"
+        ],
+        "src": [
+          41
+        ]
+      },
+      {
+        "a": "Twix",
+        "tier": 85,
+        "aliases": [
+          "twix bar"
+        ],
+        "src": [
+          57
+        ]
+      },
+      {
+        "a": "Life Savers",
+        "tier": 100,
+        "aliases": [
+          "lifesavers",
+          "life saver",
+          "lifesaver"
+        ],
+        "src": [
+          41
+        ]
+      },
+      {
+        "a": "Altoids",
+        "tier": 100,
+        "aliases": [
+          "altoid",
+          "altoids mints"
+        ],
+        "src": [
+          41
+        ]
+      },
+      {
+        "a": "Mars bar",
+        "tier": 100,
+        "aliases": [
+          "mars bars",
+          "mars toasted almond bar"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Junior Mints",
+        "tier": 100,
+        "aliases": [
+          "junior mint"
+        ],
+        "src": [
+          38
+        ]
+      },
+      {
+        "a": "Blow Pops",
+        "tier": 100,
+        "aliases": [
+          "blow pop",
+          "charms blow pop",
+          "blowpop"
+        ],
+        "src": [
+          38
+        ]
+      },
+      {
+        "a": "Dots candy",
+        "tier": 100,
+        "aliases": [
+          "dots"
+        ],
+        "src": [
+          38
+        ]
+      },
+      {
+        "a": "Sugar Daddy",
+        "tier": 100,
+        "aliases": [
+          "sugar daddies"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "Charleston Chew",
+        "tier": 100,
+        "aliases": [
+          "charleston chews"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "Nerds",
+        "tier": 100,
+        "aliases": [
+          "nerds candy",
+          "nerds gummy clusters"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "SweeTarts",
+        "tier": 100,
+        "aliases": [
+          "sweet tarts",
+          "sweet tart"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Laffy Taffy",
+        "tier": 100,
+        "aliases": [
+          "laffy taffies"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Trolli gummies",
+        "tier": 100,
+        "aliases": [
+          "trolli",
+          "gummy worms",
+          "sour gummy worms"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Black Forest gummies",
+        "tier": 100,
+        "aliases": [
+          "black forest",
+          "gummy bears"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Jelly Belly",
+        "tier": 100,
+        "aliases": [
+          "jelly beans",
+          "jelly belly beans"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Everlasting Gobstopper",
+        "tier": 100,
+        "aliases": [
+          "gobstopper",
+          "gobstoppers",
+          "everlasting gobstoppers"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Jaw Busters",
+        "tier": 100,
+        "aliases": [
+          "jawbreaker",
+          "jawbreakers",
+          "jawbusters",
+          "jaw breakers"
+        ],
+        "src": [
+          22,
+          38
+        ]
+      },
+      {
+        "a": "Whoppers",
+        "tier": 100,
+        "aliases": [
+          "whoppers candy",
+          "malted milk balls",
+          "malt balls"
+        ],
+        "src": [
+          54
+        ],
+        "note": "Production left Chicago for Robinson, Illinois, in the early 1990s."
+      },
+      {
+        "a": "Oreos",
+        "tier": 85,
+        "aliases": [
+          "oreo",
+          "oreo cookies",
+          "nabisco",
+          "nabisco cookies"
+        ],
+        "src": [
+          40,
+          3
+        ],
+        "note": "Nabisco's Chicago bakery has been called the largest in the world."
+      },
+      {
+        "a": "Ritz crackers",
+        "tier": 100,
+        "aliases": [
+          "ritz",
+          "ritz cracker"
+        ],
+        "src": [
+          39,
+          40
+        ]
+      },
+      {
+        "a": "Chips Ahoy!",
+        "tier": 100,
+        "aliases": [
+          "chips ahoy",
+          "chips ahoy cookies"
+        ],
+        "src": [
+          39,
+          40
+        ]
+      },
+      {
+        "a": "Triscuits",
+        "tier": 100,
+        "aliases": [
+          "triscuit"
+        ],
+        "src": [
+          39,
+          40
+        ]
+      },
+      {
+        "a": "Wheat Thins",
+        "tier": 100,
+        "aliases": [
+          "wheat thin"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Fig Newtons",
+        "tier": 100,
+        "aliases": [
+          "fig newton"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Animal crackers",
+        "tier": 100,
+        "aliases": [
+          "animal cracker",
+          "barnums animal crackers"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Nilla Wafers",
+        "tier": 100,
+        "aliases": [
+          "nilla wafer",
+          "vanilla wafers"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Teddy Grahams",
+        "tier": 100,
+        "aliases": [
+          "teddy graham"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Vitner's chips",
+        "tier": 85,
+        "aliases": [
+          "vitners",
+          "vitners potato chips",
+          "crunchy kurls"
+        ],
+        "src": [
+          39
+        ]
+      },
+      {
+        "a": "Dove Bar",
+        "tier": 85,
+        "aliases": [
+          "dove",
+          "dove bars",
+          "dove chocolate"
+        ],
+        "src": [
+          2,
+          42
+        ],
+        "note": "It came out of a candy and ice cream shop on Pulaski in 1956."
+      },
+      {
+        "a": "SkinnyPop",
+        "tier": 85,
+        "aliases": [
+          "skinny pop",
+          "skinny pop popcorn"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "Lifeway Kefir",
+        "tier": 100,
+        "aliases": [
+          "kefir",
+          "lifeway"
+        ],
+        "src": [
+          43
+        ],
+        "note": "Its founder started out making it in his Skokie home in 1986."
+      },
+      {
+        "a": "Azteca tortillas",
+        "tier": 100,
+        "aliases": [
+          "azteca",
+          "tortillas",
+          "tortilla"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "Home Run Inn frozen pizza",
+        "tier": 85,
+        "aliases": [
+          "home run inn",
+          "home run inn pizza",
+          "frozen pizza"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "RXBAR",
+        "tier": 85,
+        "aliases": [
+          "rx bar",
+          "rxbars",
+          "rx bars"
+        ],
+        "src": [
+          44
+        ],
+        "note": "The company behind it was called Chicago Bar Co."
+      },
+      {
+        "a": "Miller Lite",
+        "tier": 100,
+        "aliases": [
+          "meister brau",
+          "meister brau lite",
+          "lite beer",
+          "miller"
+        ],
+        "src": [
+          36
+        ],
+        "note": "It grew out of Meister Brau Lite, a Chicago brewer's 1967 beer."
+      },
+      {
+        "a": "Intelligentsia coffee",
+        "tier": 85,
+        "aliases": [
+          "intelligentsia"
+        ],
+        "src": [
+          45
+        ]
+      },
+      {
+        "a": "Maurice Lenell cookies",
+        "tier": 100,
+        "aliases": [
+          "maurice lenell",
+          "pinwheel cookies",
+          "pinwheels"
+        ],
+        "src": [
+          46
+        ]
+      },
+      {
+        "a": "Pastrami sandwich",
+        "tier": 85,
+        "aliases": [
+          "pastrami",
+          "mannys pastrami",
+          "pastrami on rye"
+        ],
+        "src": [
+          15,
+          19
+        ]
+      },
+      {
+        "a": "Cupcakes",
+        "tier": 100,
+        "aliases": [
+          "cupcake",
+          "sweet mandy bs"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Garbage salad",
+        "tier": 100,
+        "aliases": [
+          "gene and georgetti garbage salad"
+        ],
+        "src": [
+          47
+        ],
+        "note": "The Gene & Georgetti version comes with shrimp and salami."
+      },
+      {
+        "a": "Apple pancake",
+        "tier": 85,
+        "aliases": [
+          "apple pancakes",
+          "pancakes",
+          "pancake",
+          "walker bros apple pancake",
+          "walker brothers pancakes"
+        ],
+        "src": [
+          58
+        ]
+      },
+      {
+        "a": "McDonald's Big Mac",
+        "tier": 85,
+        "aliases": [
+          "big mac",
+          "mcdonalds",
+          "mcdonalds fries",
+          "mcnuggets",
+          "chicken mcnuggets",
+          "mcdonalds burger",
+          "happy meal",
+          "shamrock shake",
+          "mcflurry",
+          "quarter pounder",
+          "mcdouble",
+          "big macs"
+        ],
+        "src": [
+          53
+        ],
+        "note": "McDonald's moved its headquarters to the West Loop in 2018."
+      },
+      {
+        "a": "Cap'n Crunch",
+        "tier": 100,
+        "aliases": [
+          "capn crunch",
+          "captain crunch"
+        ],
+        "src": [
+          52
+        ]
+      },
+      {
+        "a": "Life cereal",
+        "tier": 100,
+        "aliases": [
+          "life"
+        ],
+        "src": [
+          52
+        ]
+      },
+      {
+        "a": "Aunt Jemima pancake mix",
+        "tier": 100,
+        "aliases": [
+          "aunt jemima",
+          "pearl milling company",
+          "pancake mix"
+        ],
+        "src": [
+          52
+        ]
+      },
+      {
+        "a": "Gatorade",
+        "tier": 100,
+        "aliases": [
+          "gatorades"
+        ],
+        "src": [
+          52
+        ]
+      },
+      {
+        "a": "Jell-O",
+        "tier": 100,
+        "aliases": [
+          "jello",
+          "jell o"
+        ],
+        "src": [
+          51
+        ]
+      },
+      {
+        "a": "Kool-Aid",
+        "tier": 100,
+        "aliases": [
+          "kool aid",
+          "koolaid"
+        ],
+        "src": [
+          51
+        ]
+      },
+      {
+        "a": "Philadelphia cream cheese",
+        "tier": 100,
+        "aliases": [
+          "cream cheese",
+          "philadelphia",
+          "philly cream cheese"
+        ],
+        "src": [
+          51
+        ]
+      },
+      {
+        "a": "Ovaltine",
+        "tier": 100,
+        "aliases": [
+          "ovaltine mix"
+        ],
+        "src": [
+          55
+        ],
+        "note": "Its American factory was in suburban Villa Park until 1988."
+      },
+      {
+        "a": "Runts",
+        "tier": 100,
+        "aliases": [
+          "runt"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Now and Later",
+        "tier": 100,
+        "aliases": [
+          "now and laters",
+          "now n later"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Turano bread",
+        "tier": 100,
+        "aliases": [
+          "turano",
+          "italian bread",
+          "bread"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "El Milagro tortillas",
+        "tier": 85,
+        "aliases": [
+          "el milagro",
+          "milagro tortillas",
+          "tortilla chips"
+        ],
+        "src": [
+          59
+        ]
+      },
+      {
+        "a": "Fun Dip",
+        "tier": 100,
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Pixy Stix",
+        "tier": 100,
+        "aliases": [
+          "pixie sticks"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Bottle Caps candy",
+        "tier": 100,
+        "aliases": [
+          "bottle caps"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Sno-Caps",
+        "tier": 100,
+        "aliases": [
+          "sno caps",
+          "snow caps"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Super Bubble",
+        "tier": 100,
+        "aliases": [
+          "super bubble gum"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "100 Grand",
+        "tier": 100,
+        "aliases": [
+          "100 grand bar"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Crunch bar",
+        "tier": 100,
+        "aliases": [
+          "crunch",
+          "nestle crunch"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Raisinets",
+        "tier": 100,
+        "aliases": [
+          "raisinet"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Dubble Bubble",
+        "tier": 100,
+        "aliases": [
+          "double bubble"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "Sugar Babies",
+        "tier": 100,
+        "aliases": [
+          "sugar baby"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "Razzles",
+        "tier": 100,
+        "aliases": [
+          "razzle"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "Fruit Stripe gum",
+        "tier": 100,
+        "aliases": [
+          "fruit stripe"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Spree candy",
+        "tier": 100,
+        "aliases": [
+          "spree"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Chunky bar",
+        "tier": 100,
+        "aliases": [
+          "chunky"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Chuckles",
+        "tier": 100,
+        "aliases": [
+          "chuckle"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Jujyfruits",
+        "tier": 100,
+        "aliases": [
+          "jujyfruit",
+          "jujubes"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Goobers",
+        "tier": 100,
+        "aliases": [
+          "goober"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "Lorna Doone cookies",
+        "tier": 100,
+        "aliases": [
+          "lorna doone",
+          "lorna doones"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Premium saltines",
+        "tier": 100,
+        "aliases": [
+          "saltines",
+          "saltine crackers"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Maxwell House coffee",
+        "tier": 100,
+        "aliases": [
+          "maxwell house"
+        ],
+        "src": [
+          51
+        ]
+      },
+      {
+        "a": "Cry Baby gum",
+        "tier": 100,
+        "aliases": [
+          "cry baby",
+          "crybaby"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "Oaxacan mole",
+        "tier": 100,
+        "aliases": [
+          "mole",
+          "frontera grill mole"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Obama cake",
+        "tier": 100,
+        "aliases": [
+          "brown sugar bakery obama cake"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Bourbon pecan pie",
+        "tier": 100,
+        "aliases": [
+          "pecan pie",
+          "pie"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Churros",
+        "tier": 85,
+        "aliases": [
+          "churro",
+          "xoco churros"
+        ],
+        "src": [
+          58
+        ]
+      },
+      {
+        "a": "Wrigley Field nachos",
+        "tier": 85,
+        "aliases": [
+          "nachos",
+          "nacho",
+          "helmet nachos",
+          "ballpark nachos"
+        ],
+        "src": [
+          58
+        ]
+      },
+      {
+        "a": "Grilled cheese",
+        "tier": 85,
+        "aliases": [
+          "grilled cheese sandwich",
+          "cheesies",
+          "cheesies grilled cheese"
+        ],
+        "src": [
+          58
+        ]
+      },
+      {
+        "a": "Magic beans",
+        "tier": 100,
+        "aliases": [
+          "girl and the goat magic beans"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Caramel cake",
+        "tier": 85,
+        "aliases": [
+          "brown sugar bakery caramel cake",
+          "brown sugar bakery",
+          "caramel layer cake"
+        ],
+        "src": [
+          19
+        ]
+      },
+      {
+        "a": "Mr. G sub",
+        "tier": 100,
+        "aliases": [
+          "mr g",
+          "italian sub",
+          "sub sandwich",
+          "jp graziano",
+          "jp graziano sub",
+          "mr g sandwich",
+          "italian sub sandwich"
+        ],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Frozen hot chocolate",
+        "tier": 100,
+        "aliases": [
+          "hot chocolate",
+          "bombobar hot chocolate"
+        ],
+        "src": [
+          58
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicago-president-streets",
+    "category": "chicago",
+    "prompt": "Name a U.S. president who shares a last name with a Chicago street.",
+    "hint": "City limits only. Expressways yes, honorary signs no.",
+    "rule": "Accept any U.S. president whose last name is the name of an official street, avenue, drive, road, place, boulevard or expressway inside Chicago city limits, whoever it was named for. Presidents who share a last name are one answer. Reject honorary brown signs and proposals (Obama), suburban roads, highways named only outside the city (the Reagan tollway, the Obama stretch of I-55), and parks, schools or stations with no matching street (McKinley, Truman). No official street matches Tyler, Buchanan, McKinley, Coolidge, Hoover, Truman, Carter, Reagan, Bush, Obama, Trump or Biden.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://data.cityofchicago.org/resource/i6bp-fvbx.json?$limit=5000",
+        "title": "Chicago Street Names, City of Chicago Data Portal"
+      },
+      {
+        "url": "https://data.cityofchicago.org/resource/pr57-gg9e.json?$select=distinct%20street_nam,pre_dir,street_typ&$limit=9000",
+        "title": "Street Center Lines, City of Chicago Data Portal"
+      },
+      {
+        "url": "https://www.chipublib.org/blogs/post/what-happened-to-tyler-street/",
+        "title": "What Happened to Tyler Street?, Chicago Public Library"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Chicago_placename_etymologies",
+        "title": "List of Chicago placename etymologies, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kennedy_Expressway",
+        "title": "Kennedy Expressway, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Roosevelt_Road",
+        "title": "Roosevelt Road, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Interstate_55_in_Illinois",
+        "title": "Interstate 55 in Illinois, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Washington",
+        "tier": 10,
+        "aliases": [
+          "george washington",
+          "washington street",
+          "washington boulevard",
+          "president washington",
+          "g washington",
+          "gw",
+          "washingtin",
+          "washington st",
+          "washington blvd",
+          "pres washington"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Jackson",
+        "tier": 30,
+        "aliases": [
+          "andrew jackson",
+          "jackson boulevard",
+          "jackson drive",
+          "president jackson",
+          "andy jackson",
+          "old hickory",
+          "jackson street",
+          "jackson blvd",
+          "jackson dr",
+          "jackson st",
+          "pres jackson"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Lincoln",
+        "tier": 10,
+        "aliases": [
+          "abraham lincoln",
+          "abe lincoln",
+          "lincoln avenue",
+          "honest abe",
+          "abe",
+          "president lincoln",
+          "lincon",
+          "lincoln ave",
+          "lincoln street",
+          "pres lincoln"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Lincoln Avenue used to be Little Fort Road, after the town that is now Waukegan."
+      },
+      {
+        "a": "Roosevelt",
+        "tier": 10,
+        "aliases": [
+          "theodore roosevelt",
+          "teddy roosevelt",
+          "franklin roosevelt",
+          "franklin d roosevelt",
+          "franklin delano roosevelt",
+          "fdr",
+          "tr",
+          "roosevelt road",
+          "teddy",
+          "rosevelt",
+          "roosavelt",
+          "president roosevelt",
+          "roosevelt rd",
+          "roosevelt st",
+          "roosevelt drive",
+          "roosevelt dr",
+          "theodore",
+          "pres roosevelt"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "note": "Roosevelt Road was 12th Street until 1919. It honors Theodore."
+      },
+      {
+        "a": "Adams",
+        "tier": 30,
+        "aliases": [
+          "john adams",
+          "john quincy adams",
+          "adams street",
+          "quincy",
+          "quincy adams",
+          "jqa",
+          "quincy street",
+          "j q adams",
+          "president adams",
+          "adams st",
+          "quincy st",
+          "john q adams",
+          "pres adams"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "note": "Quincy Street is named for John Quincy Adams, so the family has two."
+      },
+      {
+        "a": "Jefferson",
+        "tier": 30,
+        "aliases": [
+          "thomas jefferson",
+          "jefferson street",
+          "tom jefferson",
+          "president jefferson",
+          "jeferson",
+          "jeffersen",
+          "jefferson st",
+          "thomas",
+          "pres jefferson"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Madison",
+        "tier": 30,
+        "aliases": [
+          "james madison",
+          "madison street",
+          "madison park",
+          "president madison",
+          "maddison",
+          "jimmy madison",
+          "madison st",
+          "pres madison"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Monroe",
+        "tier": 30,
+        "aliases": [
+          "james monroe",
+          "monroe street",
+          "monroe drive",
+          "president monroe",
+          "munroe",
+          "monro",
+          "monroe st",
+          "pres monroe"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Kennedy",
+        "tier": 30,
+        "aliases": [
+          "john f kennedy",
+          "jfk",
+          "john kennedy",
+          "kennedy expressway",
+          "the kennedy",
+          "john fitzgerald kennedy",
+          "kenedy",
+          "jack kennedy",
+          "president kennedy",
+          "kennedy expy",
+          "jfk expressway",
+          "pres kennedy",
+          "kennedy highway",
+          "kennedy hwy",
+          "kennedy freeway"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "The City Council renamed the Northwest Expressway for him in November 1963."
+      },
+      {
+        "a": "Garfield",
+        "tier": 30,
+        "aliases": [
+          "james garfield",
+          "james a garfield",
+          "garfield boulevard",
+          "president garfield",
+          "garfeild",
+          "garfield blvd",
+          "garfield ave",
+          "pres garfield"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Van Buren",
+        "tier": 60,
+        "aliases": [
+          "martin van buren",
+          "van buren street",
+          "vanburen",
+          "van buran",
+          "van burin",
+          "martin vanburen",
+          "president van buren",
+          "van buren st",
+          "martin",
+          "pres van buren"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Harrison",
+        "tier": 60,
+        "aliases": [
+          "william henry harrison",
+          "benjamin harrison",
+          "harrison street",
+          "ben harrison",
+          "william harrison",
+          "harison",
+          "president harrison",
+          "harrison st",
+          "pres harrison"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Eisenhower",
+        "tier": 60,
+        "aliases": [
+          "dwight eisenhower",
+          "dwight d eisenhower",
+          "ike",
+          "eisenhower expressway",
+          "the eisenhower",
+          "the ike",
+          "isenhower",
+          "eisenhour",
+          "eisenhauer",
+          "president eisenhower",
+          "ike expressway",
+          "eisenhower expy",
+          "dwight",
+          "pres eisenhower",
+          "eisenhower highway",
+          "eisenhower hwy",
+          "eisenhower freeway"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Grant",
+        "tier": 60,
+        "aliases": [
+          "ulysses grant",
+          "ulysses s grant",
+          "grant place",
+          "us grant",
+          "u s grant",
+          "ulysses",
+          "general grant",
+          "president grant",
+          "grant pl",
+          "grant st",
+          "grant street",
+          "pres grant"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The city once had several Grant Streets. What survives is Grant Place, two blocks long."
+      },
+      {
+        "a": "Clinton",
+        "tier": 60,
+        "aliases": [
+          "bill clinton",
+          "clinton street",
+          "william clinton",
+          "william jefferson clinton",
+          "president clinton",
+          "clinten",
+          "clinton st",
+          "pres clinton"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Clinton Street is really for DeWitt Clinton."
+      },
+      {
+        "a": "Wilson",
+        "tier": 60,
+        "aliases": [
+          "woodrow wilson",
+          "wilson avenue",
+          "woodrow",
+          "president wilson",
+          "wilson drive",
+          "willson",
+          "wilson ave",
+          "wilson dr",
+          "pres wilson"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Wilson Avenue is really for John P. Wilson, a lawyer."
+      },
+      {
+        "a": "Cleveland",
+        "tier": 60,
+        "aliases": [
+          "grover cleveland",
+          "cleveland avenue",
+          "grover",
+          "president cleveland",
+          "cleavland",
+          "cleveland ave",
+          "cleveland st",
+          "pres cleveland"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Polk",
+        "tier": 85,
+        "aliases": [
+          "james polk",
+          "james k polk",
+          "polk street",
+          "president polk",
+          "poke",
+          "pollk",
+          "polk st",
+          "pres polk"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Taylor",
+        "tier": 60,
+        "aliases": [
+          "zachary taylor",
+          "taylor street",
+          "zach taylor",
+          "president taylor",
+          "zachary",
+          "zack taylor",
+          "taylor st",
+          "pres taylor"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Ford",
+        "tier": 85,
+        "aliases": [
+          "gerald ford",
+          "ford avenue",
+          "gerald r ford",
+          "jerry ford",
+          "president ford",
+          "bishop ford",
+          "bishop ford expressway",
+          "ford city drive",
+          "ford ave",
+          "ford city",
+          "gerald",
+          "pres ford"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Johnson",
+        "tier": 85,
+        "aliases": [
+          "lyndon johnson",
+          "lyndon b johnson",
+          "lbj",
+          "andrew johnson",
+          "johnson road",
+          "lyndon baines johnson",
+          "jonson",
+          "johnston",
+          "president johnson",
+          "johnson rd",
+          "johnson st",
+          "johnson street",
+          "lyndon",
+          "pres johnson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Nixon",
+        "tier": 85,
+        "aliases": [
+          "richard nixon",
+          "nixon avenue",
+          "richard m nixon",
+          "tricky dick",
+          "dick nixon",
+          "nickson",
+          "nixen",
+          "president nixon",
+          "nixon ave",
+          "richard",
+          "pres nixon"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Nixon Avenue is one block long, the 6500 block north."
+      },
+      {
+        "a": "Hayes",
+        "tier": 85,
+        "aliases": [
+          "rutherford b hayes",
+          "rutherford hayes",
+          "hayes drive",
+          "hayes avenue",
+          "rutherford",
+          "hays",
+          "haze",
+          "president hayes",
+          "hayes dr",
+          "hayes ave",
+          "pres hayes"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pierce",
+        "tier": 85,
+        "aliases": [
+          "franklin pierce",
+          "pierce avenue",
+          "president pierce",
+          "peirce",
+          "pearce",
+          "pierce street",
+          "pierce ave",
+          "pierce st",
+          "pres pierce"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Two developers named Pierce put it on the map for themselves."
+      },
+      {
+        "a": "Fillmore",
+        "tier": 85,
+        "aliases": [
+          "millard fillmore",
+          "fillmore street",
+          "millard",
+          "filmore",
+          "president fillmore",
+          "millard filmore",
+          "fillmore st",
+          "pres fillmore"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Arthur",
+        "tier": 100,
+        "aliases": [
+          "chester arthur",
+          "chester a arthur",
+          "arthur avenue",
+          "chester",
+          "chester alan arthur",
+          "president arthur",
+          "aurthur",
+          "arthur ave",
+          "pres arthur"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Taft",
+        "tier": 100,
+        "aliases": [
+          "william howard taft",
+          "taft avenue",
+          "william taft",
+          "howard taft",
+          "president taft",
+          "w h taft",
+          "william h taft",
+          "taft ave",
+          "pres taft"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Taft Avenue covers only the 4100 to 4400 stretch north."
+      },
+      {
+        "a": "Harding",
+        "tier": 100,
+        "aliases": [
+          "warren harding",
+          "warren g harding",
+          "harding avenue",
+          "president harding",
+          "warren",
+          "hardin",
+          "harding ave",
+          "pres harding"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicago-museums",
+    "category": "chicago",
+    "prompt": "Name a Chicago museum outside UChicago.",
+    "hint": "In the city. Zoo, aquarium and recent closures count.",
+    "rule": "Accept any museum, or museum-like public institution that a cited museum guide lists (house museum, planetarium, aquarium, zoo, conservatory, art center, historical society, exhibiting library or archive), with a site inside Chicago city limits, open now or closed since January 2024. Branded walk-through attractions that call themselves museums count, and so do temporary city branches. Touring or online Chicago museums that Wikipedia's list names count. Museums announced for fall 2026 or already giving public tours count. Robie House counts because the Frank Lloyd Wright Trust operates it. Reject museums on campus or run by UChicago (Smart, ISAC, Renaissance Society, Mindworks), suburban museums (Block, Toby Jug, Gichigamiin, Brookfield Zoo), museums closed before 2024, museums still only planned, plain galleries and art studios, museums that moved out of the city before 2024 (Chicago Athenaeum), and single exhibitions inside another museum.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_museums_and_cultural_institutions_in_Chicago",
+        "title": "List of museums and cultural institutions in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Category:Museums_in_Chicago",
+        "title": "Category: Museums in Chicago, Wikipedia"
+      },
+      {
+        "url": "https://www.choosechicago.com/things-to-do/museums-culture/",
+        "title": "Chicago museums and culture, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/museums-art/free-museums-in-chicago/",
+        "title": "Free museums in Chicago, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/museums-art/12-unique-museums-locals-love/",
+        "title": "12 unique museums locals love, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/meeting-planners/plan-your-chicago-meeting/chicago-meeting-ideas/arts-and-culture-guide-to-chicago-for-meeting-attendees/",
+        "title": "Arts and culture guide to Chicago, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/architecture-and-history/chicagos-historic-house-museums/",
+        "title": "Chicago's historic house museums, Choose Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/articles/tours-and-attractions/free-chicago-museums-attractions/",
+        "title": "Free Chicago museums and attractions, Choose Chicago"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/attractions/best-chicago-museums-top-institutions-to-visit-in-chicago",
+        "title": "26 best Chicago museums to visit in 2026, Time Out"
+      },
+      {
+        "url": "https://museumhack.com/museums-in-chicago/",
+        "title": "Museums in Chicago: The Complete List, Museum Hack"
+      },
+      {
+        "url": "https://whichmuseum.co.uk/place/chicago-2731/best-museums",
+        "title": "Top 50 museums in Chicago (December 2026), WhichMuseum"
+      },
+      {
+        "url": "https://whichmuseum.co.uk/place/chicago-2731/history",
+        "title": "History museums in Chicago, WhichMuseum"
+      },
+      {
+        "url": "https://www.chicagoculturalalliance.org/core-members/",
+        "title": "Core members, Chicago Cultural Alliance"
+      },
+      {
+        "url": "https://chicago.citycast.fm/best/unique-museums-chicago",
+        "title": "Museums You May Not Know in Chicago, City Cast Chicago"
+      },
+      {
+        "url": "https://www.wndrmuseum.com/",
+        "title": "WNDR Museum"
+      },
+      {
+        "url": "https://abc7chicago.com/post/wndr-museum-chicagos-west-loop-close-month/19701792/",
+        "title": "WNDR Museum in Chicago to close next month, ABC7"
+      },
+      {
+        "url": "https://www.depaul.edu/news/dpam-2026",
+        "title": "DePaul Art Museum to stop operations in June of 2026, DePaul University"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/news/the-chicago-hip-hop-heritage-museum-will-officially-close-121825",
+        "title": "The Chicago Hip Hop Heritage Museum will officially close, Time Out"
+      },
+      {
+        "url": "https://www.ilholocaustmuseum.org/",
+        "title": "Illinois Holocaust Museum & Education Center"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/news/inside-emotion-air-is-the-balloon-museums-chicago-exhibition-worth-the-hype-102925",
+        "title": "Inside EmotionAir, Time Out"
+      },
+      {
+        "url": "https://www.nbcchicago.com/news/local/pritzker-military-museum-library-closing-chicago-location-moving-to-wisconsin/3351106/",
+        "title": "Pritzker Military Museum & Library closing Chicago location, NBC Chicago"
+      },
+      {
+        "url": "https://www.museumoficecream.com/chicago/",
+        "title": "Museum of Ice Cream Chicago"
+      },
+      {
+        "url": "https://www.museumofillusions.com/chicago/",
+        "title": "Museum of Illusions Chicago"
+      },
+      {
+        "url": "https://www.choosechicago.com/listing/the-medieval-torture-museum/",
+        "title": "The Medieval Torture Museum, Choose Chicago"
+      },
+      {
+        "url": "https://www.colorfactory.co/locations/chicago",
+        "title": "Color Factory Chicago"
+      },
+      {
+        "url": "https://www.npr.org/2023/01/19/1149977756/what-to-know-about-the-chicago-museum-of-post-rock-and-industrial-music",
+        "title": "Chicago's new industrial rock museum, NPR World Cafe"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/art/chicago-gamespace",
+        "title": "Chicago Gamespace, Time Out"
+      },
+      {
+        "url": "https://www.timeout.com/chicago/museums/the-insect-asylum",
+        "title": "The Insect Asylum, Time Out"
+      },
+      {
+        "url": "https://buttonmuseum.org/",
+        "title": "Busy Beaver Button Museum"
+      },
+      {
+        "url": "https://loyolaphoenix.com/2023/10/from-leather-to-live-insects-four-unconventional-chicago-museums/",
+        "title": "Four Unconventional Chicago Museums, The Loyola Phoenix"
+      },
+      {
+        "url": "https://firemuseumofgreaterchicago.com/",
+        "title": "Fire Museum of Greater Chicago"
+      },
+      {
+        "url": "https://www.cbsnews.com/chicago/news/ribbon-cut-for-new-chicago-board-of-trade-museum/",
+        "title": "Ribbon cut for new Chicago Board of Trade Museum, CBS Chicago"
+      },
+      {
+        "url": "https://abc7chicago.com/post/dave-plier-gives-abc7-tour-revitalized-museum-broadcast-communications-west-loop-chicago/18144506/",
+        "title": "Tour of revitalized Museum of Broadcast Communications, ABC7"
+      },
+      {
+        "url": "https://www.hydeparkhistory.org/",
+        "title": "Hyde Park Historical Society"
+      },
+      {
+        "url": "https://www.pullman-museum.org/ihaccr/sechsAboutUs.html",
+        "title": "Southeast Chicago Historical Society"
+      },
+      {
+        "url": "https://openhousechicago.org/sites/rec6nI12XYk5wTP3S",
+        "title": "Ridge Historical Society, Open House Chicago"
+      },
+      {
+        "url": "https://gravefacemuseum.com/",
+        "title": "Graveface Museum"
+      },
+      {
+        "url": "https://wrightwood659.org/",
+        "title": "Wrightwood 659"
+      },
+      {
+        "url": "https://www.climateactionmuseum.org/",
+        "title": "Climate Action Museum"
+      },
+      {
+        "url": "https://www.cbsnews.com/chicago/news/weirdest-museums-in-chicago",
+        "title": "Weirdest Museums In Chicago, CBS Chicago"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Adler_Planetarium",
+        "title": "Adler Planetarium, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Children%27s_Museum",
+        "title": "Chicago Children's Museum, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Museum_of_Science_and_Industry_(Chicago)",
+        "title": "Museum of Science and Industry, Wikipedia"
+      },
+      {
+        "url": "https://www.nps.gov/pull/planyourvisit/index.htm",
+        "title": "Plan Your Visit, Pullman National Historical Park"
+      },
+      {
+        "url": "https://blockclubchicago.org/2026/09/10/little-village-arch-mojo-museum-aspire-center-honored-for-preservation-efforts/",
+        "title": "MOJO Museum honored for preservation, Block Club Chicago"
+      },
+      {
+        "url": "https://blockclubchicago.org/2026/10/12/heres-what-to-see-in-bronzeville-and-kenwood-during-open-house-chicago/",
+        "title": "Bronzeville and Kenwood during Open House Chicago, Block Club Chicago"
+      },
+      {
+        "url": "https://blockclubchicago.org/2026/10/16/chicago-sewing-museum-opens-in-avondale-with-100-sewing-machines-through-the-ages/",
+        "title": "Chicago sewing museum opens in Avondale, Block Club Chicago"
+      },
+      {
+        "url": "https://www.chicagofairtrade.org/museum",
+        "title": "Chicago Fair Trade Museum"
+      },
+      {
+        "url": "https://blockclubchicago.org/2024/08/26/chicago-fair-trade-museum-opens-in-uptown-to-teach-and-showcase/",
+        "title": "Chicago Fair Trade Museum opens in Uptown, Block Club Chicago"
+      },
+      {
+        "url": "https://blockclubchicago.org/2024/12/17/play-street-museum-an-interactive-childrens-space-opens-in-south-loop/",
+        "title": "Play Street Museum opens in South Loop, Block Club Chicago"
+      },
+      {
+        "url": "https://blockclubchicago.org/2026/08/14/museum-that-will-house-little-italys-columbus-statue-readies-for-opening-as-taylor-st-fest-kicks-off/",
+        "title": "Little Italy museum readies for opening, Block Club Chicago"
+      },
+      {
+        "url": "https://chicago.suntimes.com/other-views/2026/10/07/christopher-columbus-italian-american-pride-indigenous-native-chicago-selena-fragassi",
+        "title": "Column on Italian American pride, Chicago Sun-Times"
+      },
+      {
+        "url": "https://www.preservationchicago.org/chicago-blues-museum-presents-unsung-austin-west-side-stories-opened-june-2025/",
+        "title": "Chicago Blues Museum presents Unsung Austin, Preservation Chicago"
+      },
+      {
+        "url": "https://www.fuzzymemories.tv/",
+        "title": "FuzzyMemories.TV, The Museum of Classic Chicago Television"
+      },
+      {
+        "url": "https://blockclubchicago.org/2026/06/30/leather-archives-museum-in-rogers-park-kicks-off-2-million-renovation/",
+        "title": "Leather Archives renovation, Block Club Chicago"
+      },
+      {
+        "url": "https://chicago.citycast.fm/best/klaremont-kollections-auction",
+        "title": "Klairmont Kollections auction, City Cast Chicago"
+      },
+      {
+        "url": "https://www.bridgehousemuseum.org/",
+        "title": "McCormick Bridgehouse & Chicago River Museum"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/DANK_Haus_German_American_Cultural_Center",
+        "title": "DANK Haus German American Cultural Center, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Art Institute of Chicago",
+        "tier": 10,
+        "aliases": [
+          "art institute",
+          "chicago art museum",
+          "museum of art",
+          "aic",
+          "artic",
+          "art museum",
+          "chicago art institute",
+          "the art institute",
+          "art insitute",
+          "art institute of chi",
+          "art inst",
+          "art inst of chicago"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Field Museum",
+        "tier": 10,
+        "aliases": [
+          "field",
+          "field museum of chicago",
+          "the field",
+          "field museum of natural history",
+          "natural history museum",
+          "sue the t rex",
+          "dinosaur museum",
+          "feild museum"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Griffin Museum of Science and Industry",
+        "tier": 10,
+        "aliases": [
+          "msi",
+          "science and industry museum",
+          "museum of science and industry chicago",
+          "museum of science and industry",
+          "science and industry",
+          "griffin msi",
+          "griffin museum",
+          "science museum",
+          "museum of science",
+          "museum of science & industry",
+          "u 505",
+          "museum of sci and industry",
+          "sci and industry",
+          "sci and industry museum"
+        ],
+        "src": [
+          2,
+          42,
+          8
+        ],
+        "note": "In the 1893 fair's Palace of Fine Arts. The Griffin name dates to May 2024."
+      },
+      {
+        "a": "Shedd Aquarium",
+        "tier": 10,
+        "aliases": [
+          "shedd",
+          "aquarium",
+          "the shedd",
+          "john g shedd aquarium",
+          "shed",
+          "shed aquarium",
+          "sheds aquarium"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Adler Planetarium",
+        "tier": 30,
+        "aliases": [
+          "adler",
+          "planetarium",
+          "the adler",
+          "alder planetarium",
+          "alder",
+          "planetarium museum"
+        ],
+        "src": [
+          0,
+          2,
+          40
+        ],
+        "note": "Opened May 1930, the first planetarium in the United States."
+      },
+      {
+        "a": "Museum of Contemporary Art",
+        "tier": 30,
+        "aliases": [
+          "mca",
+          "mca chicago",
+          "contemporary art museum",
+          "contemporary art",
+          "museum of contemporary art chicago",
+          "modern art museum",
+          "museum of modern art",
+          "museum of contemp art"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Obama Presidential Center",
+        "tier": 30,
+        "aliases": [
+          "obama center",
+          "obama",
+          "obama museum",
+          "obama library",
+          "barack obama presidential center",
+          "obama presidential library",
+          "opc",
+          "obama presidential museum",
+          "obama presidential center museum"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ],
+        "note": "The museum tower is 225 feet tall."
+      },
+      {
+        "a": "Chicago History Museum",
+        "tier": 30,
+        "aliases": [
+          "history museum",
+          "chicago historical society",
+          "chicago history",
+          "chm",
+          "museum of chicago history"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "DuSable Black History Museum",
+        "tier": 30,
+        "aliases": [
+          "dusable",
+          "dusable museum",
+          "dusable museum of african american history",
+          "dusable black history museum and education center",
+          "black history museum",
+          "african american museum",
+          "african american history museum",
+          "du sable",
+          "du sable museum",
+          "dusabel"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Lincoln Park Zoo",
+        "tier": 30,
+        "aliases": [
+          "zoo",
+          "lp zoo",
+          "lpzoo",
+          "the zoo",
+          "lincoln zoo"
+        ],
+        "src": [
+          0,
+          10
+        ]
+      },
+      {
+        "a": "National Museum of Mexican Art",
+        "tier": 30,
+        "aliases": [
+          "mexican art museum",
+          "mexican american museum",
+          "national museum of mexican arts",
+          "mexican museum",
+          "nmma",
+          "museum of mexican art",
+          "mexican art",
+          "pilsen museum",
+          "mexican fine arts center museum",
+          "mexican museum pilsen",
+          "mexican museum in pilsen",
+          "mexican art museum pilsen"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Chicago Cultural Center",
+        "tier": 60,
+        "aliases": [
+          "cultural center",
+          "ccc",
+          "the cultural center",
+          "chicago culture center"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Chicago Architecture Center",
+        "tier": 60,
+        "aliases": [
+          "architecture center",
+          "cac",
+          "architecture museum",
+          "chicago architecture foundation",
+          "chicago architecture museum",
+          "architecture foundation"
+        ],
+        "src": [
+          0,
+          8
+        ]
+      },
+      {
+        "a": "Chicago Children's Museum",
+        "tier": 60,
+        "aliases": [
+          "childrens museum",
+          "children's museum",
+          "kids museum",
+          "navy pier childrens museum",
+          "children museum"
+        ],
+        "src": [
+          0,
+          41
+        ],
+        "note": "At Navy Pier since 1995. It started out in two library hallways."
+      },
+      {
+        "a": "Museum of Ice Cream",
+        "tier": 60,
+        "aliases": [
+          "ice cream museum",
+          "ice cream",
+          "moic",
+          "museum of icecream",
+          "icecream museum"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "Peggy Notebaert Nature Museum",
+        "tier": 60,
+        "aliases": [
+          "notebaert",
+          "nature museum",
+          "peggy notebaert",
+          "notebaert nature museum",
+          "butterfly museum",
+          "chicago academy of sciences",
+          "notebart",
+          "peggy notebart nature museum",
+          "notebart nature museum",
+          "peggy",
+          "butterfly haven"
+        ],
+        "src": [
+          0,
+          2,
+          8,
+          9
+        ],
+        "note": "Best known for its live butterfly house."
+      },
+      {
+        "a": "Museum of Contemporary Photography",
+        "tier": 60,
+        "aliases": [
+          "mocp",
+          "photography museum",
+          "contemporary photography",
+          "museum of photography",
+          "photo museum",
+          "columbia college museum"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "American Writers Museum",
+        "tier": 60,
+        "aliases": [
+          "writers museum",
+          "american writers",
+          "awm",
+          "writer museum",
+          "american writer museum",
+          "literature museum"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Money Museum",
+        "tier": 60,
+        "aliases": [
+          "federal reserve museum",
+          "fed money museum",
+          "federal reserve bank museum",
+          "chicago fed money museum",
+          "federal reserve money museum",
+          "federal reserve bank of chicago money museum",
+          "chicago fed",
+          "money",
+          "federal reserve",
+          "fed museum"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ],
+        "note": "Visitors leave with a bag of shredded cash."
+      },
+      {
+        "a": "International Museum of Surgical Science",
+        "tier": 60,
+        "aliases": [
+          "surgical science museum",
+          "surgery museum",
+          "surgical museum",
+          "museum of surgical science",
+          "surgical science",
+          "imss",
+          "museum of surgery",
+          "medical museum"
+        ],
+        "src": [
+          0,
+          8,
+          39
+        ],
+        "note": "Has an Austrian amputation saw from about 1500 with a reversible blade."
+      },
+      {
+        "a": "Jane Addams Hull-House Museum",
+        "tier": 60,
+        "aliases": [
+          "hull house",
+          "jane addams",
+          "jane addams hull house",
+          "hull house museum",
+          "jane addams house",
+          "jane adams",
+          "jane adams hull house",
+          "jane addams museum"
+        ],
+        "src": [
+          0,
+          3,
+          6
+        ]
+      },
+      {
+        "a": "Robie House",
+        "tier": 30,
+        "aliases": [
+          "frederick c robie house",
+          "frank lloyd wright house",
+          "frederick robie house",
+          "flw house",
+          "robie",
+          "roby house",
+          "frank lloyd wright"
+        ],
+        "src": [
+          0,
+          6,
+          8
+        ],
+        "note": "Run by the Frank Lloyd Wright Trust. Wright called it a cornerstone of modern architecture."
+      },
+      {
+        "a": "Museum of Illusions",
+        "tier": 60,
+        "aliases": [
+          "illusions museum",
+          "illusion museum",
+          "moi",
+          "museum of illusion",
+          "illusions"
+        ],
+        "src": [
+          22
+        ]
+      },
+      {
+        "a": "WNDR Museum",
+        "tier": 60,
+        "aliases": [
+          "wndr",
+          "wonder museum",
+          "wonder",
+          "the wonder museum",
+          "wndr museum chicago"
+        ],
+        "src": [
+          14,
+          15
+        ],
+        "note": "Opened in 2018 and closed in September 2026."
+      },
+      {
+        "a": "DePaul Art Museum",
+        "tier": 60,
+        "aliases": [
+          "depaul museum",
+          "depaul",
+          "dpam",
+          "depaul university art museum",
+          "de paul art museum"
+        ],
+        "src": [
+          0,
+          16
+        ],
+        "note": "DePaul ended its operations on June 30, 2026."
+      },
+      {
+        "a": "Hyde Park Art Center",
+        "tier": 60,
+        "aliases": [
+          "hpac",
+          "hyde park arts center",
+          "hyde park art"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ],
+        "note": "A free art center with about 20 rotating exhibitions a year."
+      },
+      {
+        "a": "Newberry Library",
+        "tier": 60,
+        "aliases": [
+          "newberry",
+          "the newberry",
+          "newbury library",
+          "newbury",
+          "newberry museum"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Driehaus Museum",
+        "tier": 60,
+        "aliases": [
+          "driehaus",
+          "richard h driehaus museum",
+          "richard driehaus museum",
+          "nickerson mansion",
+          "dreihaus",
+          "dreihaus museum",
+          "nickerson house",
+          "drihaus"
+        ],
+        "src": [
+          0,
+          2,
+          6,
+          8
+        ],
+        "note": "The Gilded Age mansion was nicknamed the Marble Palace."
+      },
+      {
+        "a": "Skydeck Museum",
+        "tier": 60,
+        "aliases": [
+          "willis tower",
+          "sears tower",
+          "skydeck",
+          "willis tower skydeck",
+          "sears tower museum",
+          "willis tower museum",
+          "sears tower skydeck",
+          "willis tower skydeck museum"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Comes free with a Skydeck ticket. You see it before the 103rd floor."
+      },
+      {
+        "a": "Garfield Park Conservatory",
+        "tier": 60,
+        "aliases": [
+          "garfield conservatory",
+          "garfield park",
+          "garfield park conservatory museum"
+        ],
+        "src": [
+          0,
+          9,
+          10
+        ]
+      },
+      {
+        "a": "Lincoln Park Conservatory",
+        "tier": 60,
+        "aliases": [
+          "lincoln conservatory",
+          "lp conservatory"
+        ],
+        "src": [
+          0,
+          9,
+          10
+        ]
+      },
+      {
+        "a": "Chinese American Museum of Chicago",
+        "tier": 60,
+        "aliases": [
+          "chinese american museum",
+          "chinese museum",
+          "chinatown museum",
+          "camoc",
+          "chinese american"
+        ],
+        "src": [
+          0,
+          7,
+          5
+        ]
+      },
+      {
+        "a": "National Museum of Puerto Rican Arts and Culture",
+        "tier": 60,
+        "aliases": [
+          "puerto rican museum",
+          "puerto rican arts and culture",
+          "museum of puerto rican arts and culture",
+          "nmprac",
+          "puerto rico museum",
+          "puerto rican art museum",
+          "puerto rican arts museum",
+          "national puerto rican museum"
+        ],
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Medieval Torture Museum",
+        "tier": 85,
+        "aliases": [
+          "torture museum",
+          "torture",
+          "medieval museum",
+          "museum of torture",
+          "mideval torture museum",
+          "midevil torture museum",
+          "medieval torture"
+        ],
+        "src": [
+          23,
+          11
+        ]
+      },
+      {
+        "a": "Color Factory",
+        "tier": 85,
+        "aliases": [
+          "colour factory",
+          "color factory chicago",
+          "color museum",
+          "the color factory"
+        ],
+        "src": [
+          24,
+          10
+        ],
+        "note": "Its green ball pit covers 2,600 square feet and has two slides."
+      },
+      {
+        "a": "Balloon Museum",
+        "tier": 85,
+        "aliases": [
+          "balloon",
+          "balloons museum",
+          "emotionair",
+          "emotion air",
+          "museum of balloons",
+          "baloon museum"
+        ],
+        "src": [
+          19
+        ],
+        "note": "Its Avondale show filled a studio with nearly 20 giant balloon installations."
+      },
+      {
+        "a": "Leather Archives and Museum",
+        "tier": 85,
+        "aliases": [
+          "leather museum",
+          "leather archives",
+          "leather archive",
+          "la&m",
+          "kink museum",
+          "bdsm museum",
+          "leather",
+          "fetish museum",
+          "sex museum"
+        ],
+        "src": [
+          0,
+          13,
+          29,
+          54
+        ],
+        "note": "Closed for a $2.2 million renovation, with reopening planned for May 2027."
+      },
+      {
+        "a": "Chicago Sports Museum",
+        "tier": 85,
+        "aliases": [
+          "sports museum",
+          "sports",
+          "harry carays museum",
+          "chicago sports",
+          "harry caray sports museum"
+        ],
+        "src": [
+          0,
+          2,
+          8
+        ],
+        "note": "Holds the remains of the Steve Bartman ball."
+      },
+      {
+        "a": "National Hellenic Museum",
+        "tier": 85,
+        "aliases": [
+          "hellenic museum",
+          "greek museum",
+          "greektown museum",
+          "hellenic",
+          "greek american museum"
+        ],
+        "src": [
+          0,
+          12,
+          10
+        ]
+      },
+      {
+        "a": "National Public Housing Museum",
+        "tier": 85,
+        "aliases": [
+          "public housing museum",
+          "housing museum",
+          "nphm",
+          "public housing"
+        ],
+        "src": [
+          0,
+          2,
+          8,
+          13
+        ],
+        "note": "Fills the last surviving building of the Jane Addams Homes."
+      },
+      {
+        "a": "National Veterans Art Museum",
+        "tier": 85,
+        "aliases": [
+          "veterans museum",
+          "veterans art museum",
+          "nvam",
+          "vietnam veterans art museum",
+          "veteran art museum",
+          "vietnam museum"
+        ],
+        "src": [
+          0,
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "a": "Intuit Art Museum",
+        "tier": 85,
+        "aliases": [
+          "intuit",
+          "outsider art museum",
+          "intuit center for intuitive and outsider art",
+          "center for intuitive and outsider art",
+          "intuit museum",
+          "outsider art",
+          "folk art museum"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Museum of Broadcast Communications",
+        "tier": 85,
+        "aliases": [
+          "broadcast museum",
+          "mbc",
+          "broadcasting museum",
+          "tv museum",
+          "television museum",
+          "radio museum",
+          "radio hall of fame",
+          "museum of broadcasting",
+          "museum of broadcast"
+        ],
+        "src": [
+          0,
+          32
+        ],
+        "note": "Reopened in the West Loop with a replica of Johnny Carson's desk."
+      },
+      {
+        "a": "Pullman National Historical Park",
+        "tier": 85,
+        "aliases": [
+          "pullman",
+          "pullman museum",
+          "pullman national monument",
+          "pullman visitor center",
+          "pullman factory",
+          "pullman historic site",
+          "pullman park"
+        ],
+        "src": [
+          43,
+          11
+        ]
+      },
+      {
+        "a": "A. Philip Randolph Pullman Porter Museum",
+        "tier": 85,
+        "aliases": [
+          "pullman porter museum",
+          "a philip randolph museum",
+          "porter museum",
+          "philip randolph museum",
+          "pullman porters",
+          "national a philip randolph pullman porter museum",
+          "randolph museum",
+          "a philip randolph"
+        ],
+        "src": [
+          0,
+          10
+        ]
+      },
+      {
+        "a": "Polish Museum of America",
+        "tier": 85,
+        "aliases": [
+          "polish museum",
+          "polish american museum",
+          "pma"
+        ],
+        "src": [
+          0,
+          12,
+          10
+        ]
+      },
+      {
+        "a": "Swedish American Museum",
+        "tier": 85,
+        "aliases": [
+          "swedish museum",
+          "andersonville museum",
+          "swedish american museum center",
+          "swedish american",
+          "childrens museum of immigration"
+        ],
+        "src": [
+          0,
+          12
+        ]
+      },
+      {
+        "a": "Ukrainian National Museum",
+        "tier": 85,
+        "aliases": [
+          "ukrainian museum",
+          "ukraine museum",
+          "ukranian museum",
+          "ukranian national museum",
+          "ukrainian village museum"
+        ],
+        "src": [
+          0,
+          12,
+          10
+        ]
+      },
+      {
+        "a": "Ukrainian Institute of Modern Art",
+        "tier": 85,
+        "aliases": [
+          "uima",
+          "ukrainian modern art",
+          "ukranian institute of modern art",
+          "ukrainian art museum",
+          "ukrainian institute",
+          "ukrainian modern art museum"
+        ],
+        "src": [
+          0,
+          12,
+          9
+        ]
+      },
+      {
+        "a": "Bronzeville Children's Museum",
+        "tier": 85,
+        "aliases": [
+          "bronzeville museum",
+          "bronzeville",
+          "bronzeville kids museum",
+          "african american childrens museum"
+        ],
+        "src": [
+          0,
+          12,
+          10
+        ]
+      },
+      {
+        "a": "Loyola University Museum of Art",
+        "tier": 85,
+        "aliases": [
+          "luma",
+          "loyola museum",
+          "loyola art museum",
+          "loyola"
+        ],
+        "src": [
+          0,
+          3,
+          10
+        ]
+      },
+      {
+        "a": "Glessner House",
+        "tier": 85,
+        "aliases": [
+          "glessner",
+          "glessner house museum",
+          "john j glessner house",
+          "glesner house",
+          "glessner museum"
+        ],
+        "src": [
+          0,
+          5,
+          9
+        ]
+      },
+      {
+        "a": "Clarke House Museum",
+        "tier": 85,
+        "aliases": [
+          "clarke house",
+          "clarke ford house",
+          "henry b clarke house",
+          "clark house",
+          "clarke",
+          "oldest house in chicago"
+        ],
+        "src": [
+          0,
+          3,
+          6
+        ],
+        "note": "Built in 1836. It has survived a fire and two moves."
+      },
+      {
+        "a": "McCormick Bridgehouse and Chicago River Museum",
+        "tier": 85,
+        "aliases": [
+          "bridgehouse museum",
+          "river museum",
+          "chicago river museum",
+          "bridge museum",
+          "mccormick bridgehouse",
+          "bridgehouse",
+          "bridge house museum",
+          "bridgehouse and chicago river museum",
+          "mccormick museum"
+        ],
+        "src": [
+          0,
+          13,
+          7,
+          56
+        ],
+        "note": "Five stories tall, inside a bridge tower, and closed for the winter."
+      },
+      {
+        "a": "Chicago Maritime Museum",
+        "tier": 85,
+        "aliases": [
+          "maritime museum",
+          "boat museum",
+          "ship museum",
+          "maritime",
+          "canoe museum",
+          "chicago maritime"
+        ],
+        "src": [
+          0,
+          4
+        ],
+        "note": "About 6,000 pieces, canoes included."
+      },
+      {
+        "a": "Insect Asylum",
+        "tier": 85,
+        "aliases": [
+          "bug museum",
+          "insect museum",
+          "taxidermy museum",
+          "the insect asylum",
+          "bug asylum",
+          "insects"
+        ],
+        "src": [
+          27,
+          13
+        ],
+        "note": "Runs classes in butterfly pinning and owl pellet dissection."
+      },
+      {
+        "a": "The Flip",
+        "tier": 85,
+        "aliases": [
+          "pinball museum",
+          "the flip pinball museum",
+          "flip",
+          "pinball",
+          "flip museum"
+        ],
+        "src": [
+          8
+        ],
+        "note": "Every pinball machine in the collection can be played."
+      },
+      {
+        "a": "Museum of Post Punk and Industrial Music",
+        "tier": 85,
+        "aliases": [
+          "post punk museum",
+          "punk museum",
+          "industrial music museum",
+          "museum of post punk",
+          "punk rock museum",
+          "post punk and industrial music museum",
+          "mopp",
+          "industrial museum"
+        ],
+        "src": [
+          25
+        ]
+      },
+      {
+        "a": "Willie Dixon's Blues Heaven",
+        "tier": 85,
+        "aliases": [
+          "blues heaven",
+          "chess records",
+          "blues museum",
+          "willie dixon",
+          "blues heaven foundation",
+          "willie dixons blues heaven foundation",
+          "chess records museum"
+        ],
+        "src": [
+          5,
+          13,
+          11
+        ],
+        "note": "Inside the old Chess Records building."
+      },
+      {
+        "a": "Walt Disney Birthplace",
+        "tier": 85,
+        "aliases": [
+          "disney house",
+          "walt disney house",
+          "disney birthplace",
+          "disney museum",
+          "walt disney museum",
+          "walt disney birthplace house",
+          "walt disneys birthplace",
+          "disney"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "A house in Hermosa. The family left for Missouri when he was four."
+      },
+      {
+        "a": "Illinois Holocaust Museum",
+        "tier": 85,
+        "aliases": [
+          "holocaust museum",
+          "illinois holocaust museum and education center",
+          "experience360",
+          "holocaust",
+          "experience 360",
+          "holocaust museum skokie",
+          "skokie holocaust museum"
+        ],
+        "src": [
+          18,
+          12
+        ],
+        "note": "The main museum is in Skokie. The downtown branch ran through December 31, 2026."
+      },
+      {
+        "a": "Pritzker Military Museum",
+        "tier": 85,
+        "aliases": [
+          "pritzker military museum and library",
+          "military museum",
+          "pritzker",
+          "pritzker museum",
+          "pritzker military library",
+          "war museum",
+          "army museum",
+          "pritzker library"
+        ],
+        "src": [
+          20,
+          10
+        ],
+        "note": "Announced in 2024 that it was leaving Michigan Avenue for Wisconsin."
+      },
+      {
+        "a": "Design Museum of Chicago",
+        "tier": 85,
+        "aliases": [
+          "design museum",
+          "chicago design museum",
+          "museum of design"
+        ],
+        "src": [
+          0,
+          9,
+          10
+        ]
+      },
+      {
+        "a": "Irish American Heritage Center",
+        "tier": 85,
+        "aliases": [
+          "irish museum",
+          "irish american museum",
+          "irish heritage center",
+          "irish center",
+          "iahc"
+        ],
+        "src": [
+          0,
+          12,
+          10
+        ]
+      },
+      {
+        "a": "Wrightwood 659",
+        "tier": 85,
+        "aliases": [
+          "wrightwood",
+          "659 wrightwood",
+          "659"
+        ],
+        "src": [
+          2,
+          37,
+          9
+        ],
+        "note": "The Lincoln Park building was designed by Tadao Ando."
+      },
+      {
+        "a": "Poetry Foundation",
+        "tier": 85,
+        "aliases": [
+          "poetry museum",
+          "the poetry foundation",
+          "poetry"
+        ],
+        "src": [
+          9,
+          7
+        ]
+      },
+      {
+        "a": "Charnley-Persky House",
+        "tier": 85,
+        "aliases": [
+          "charnley house",
+          "charnley",
+          "persky house",
+          "charnley persky",
+          "charnley persky house museum",
+          "james charnley house"
+        ],
+        "src": [
+          0,
+          2,
+          6
+        ]
+      },
+      {
+        "a": "South Side Community Art Center",
+        "tier": 85,
+        "aliases": [
+          "sscac",
+          "south side art center",
+          "southside community art center",
+          "south side community arts center"
+        ],
+        "src": [
+          0,
+          12
+        ]
+      },
+      {
+        "a": "Stony Island Arts Bank",
+        "tier": 85,
+        "aliases": [
+          "arts bank",
+          "stony island art bank",
+          "rebuild foundation",
+          "theaster gates",
+          "stony island bank",
+          "art bank",
+          "stoney island arts bank"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Hyde Park Historical Society",
+        "tier": 85,
+        "aliases": [
+          "hyde park history museum",
+          "hphs",
+          "hyde park historical society museum",
+          "hyde park museum"
+        ],
+        "src": [
+          11,
+          33
+        ],
+        "note": "Housed in an 1893 cable car station."
+      },
+      {
+        "a": "Fire Museum of Greater Chicago",
+        "tier": 85,
+        "aliases": [
+          "fire museum",
+          "chicago fire museum",
+          "firefighter museum",
+          "firehouse museum",
+          "fire department museum",
+          "great chicago fire museum",
+          "firefighting museum"
+        ],
+        "src": [
+          30,
+          11
+        ]
+      },
+      {
+        "a": "Chicago Gamespace",
+        "tier": 85,
+        "aliases": [
+          "video game museum",
+          "game museum",
+          "gamespace",
+          "vga gallery",
+          "arcade museum",
+          "videogame museum",
+          "game space"
+        ],
+        "src": [
+          26
+        ]
+      },
+      {
+        "a": "Graveface Museum",
+        "tier": 85,
+        "aliases": [
+          "graveface",
+          "oddities museum",
+          "grave face museum"
+        ],
+        "src": [
+          13,
+          36
+        ]
+      },
+      {
+        "a": "Balzekas Museum of Lithuanian Culture",
+        "tier": 85,
+        "aliases": [
+          "balzekas",
+          "lithuanian museum",
+          "balzekas museum",
+          "museum of lithuanian culture",
+          "lithuanian culture museum"
+        ],
+        "src": [
+          0,
+          12,
+          9
+        ]
+      },
+      {
+        "a": "Heritage Museum of Asian Art",
+        "tier": 100,
+        "aliases": [
+          "asian art museum",
+          "heritage museum",
+          "asian museum",
+          "museum of asian art"
+        ],
+        "src": [
+          4,
+          12
+        ],
+        "note": "Its collection includes Chinese snuff bottles and Neolithic pottery."
+      },
+      {
+        "a": "National Cambodian Heritage Museum",
+        "tier": 100,
+        "aliases": [
+          "cambodian museum",
+          "cambodian american heritage museum",
+          "cambodia museum",
+          "cambodian heritage museum"
+        ],
+        "src": [
+          3,
+          12
+        ]
+      },
+      {
+        "a": "Haitian American Museum of Chicago",
+        "tier": 100,
+        "aliases": [
+          "haitian museum",
+          "haitian american museum",
+          "hamoc",
+          "haiti museum"
+        ],
+        "src": [
+          0,
+          12,
+          9
+        ]
+      },
+      {
+        "a": "DANK Haus",
+        "tier": 100,
+        "aliases": [
+          "dank haus german american cultural center",
+          "german museum",
+          "dank",
+          "dankhaus",
+          "german american cultural center",
+          "dank house",
+          "german american museum"
+        ],
+        "src": [
+          0,
+          12,
+          9,
+          57
+        ],
+        "note": "DANK is an acronym for the German American National Congress."
+      },
+      {
+        "a": "Busy Beaver Button Museum",
+        "tier": 100,
+        "aliases": [
+          "button museum",
+          "busy beaver",
+          "busy beaver button company",
+          "pin museum",
+          "museum of buttons"
+        ],
+        "src": [
+          28,
+          29,
+          10
+        ],
+        "note": "Holds more than 9,000 pinback buttons, in a working button company."
+      },
+      {
+        "a": "Ed Paschke Art Center",
+        "tier": 100,
+        "aliases": [
+          "paschke",
+          "ed paschke",
+          "paschke art center",
+          "ed paschke museum",
+          "paschke museum"
+        ],
+        "src": [
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Edgewater Historical Society",
+        "tier": 100,
+        "aliases": [
+          "edgewater museum",
+          "edgewater history museum",
+          "edgewater",
+          "edgewater historical society and museum"
+        ],
+        "src": [
+          0,
+          9,
+          11
+        ]
+      },
+      {
+        "a": "Norwood Park Historical Society",
+        "tier": 100,
+        "aliases": [
+          "noble seymour crippen house",
+          "norwood park museum",
+          "norwood park",
+          "norwood park historical society museum",
+          "crippen house"
+        ],
+        "src": [
+          0,
+          9,
+          10
+        ]
+      },
+      {
+        "a": "Rogers Park/West Ridge Historical Society",
+        "tier": 100,
+        "aliases": [
+          "rogers park historical society",
+          "west ridge historical society",
+          "rogers park museum",
+          "rogers park history museum"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ridge Historical Society",
+        "tier": 100,
+        "aliases": [
+          "beverly museum",
+          "graver driscoll house",
+          "beverly historical society",
+          "morgan park museum"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Southeast Chicago Historical Museum",
+        "tier": 100,
+        "aliases": [
+          "southeast chicago historical society",
+          "southeast side museum",
+          "james p fitzgibbons memorial museum",
+          "calumet park museum",
+          "southeast museum",
+          "steel museum"
+        ],
+        "src": [
+          34
+        ]
+      },
+      {
+        "a": "Chicago Hip Hop Heritage Museum",
+        "tier": 100,
+        "aliases": [
+          "hip hop museum",
+          "hip hop heritage museum",
+          "rap museum",
+          "hiphop museum",
+          "chhhm",
+          "chicago hip hop museum"
+        ],
+        "src": [
+          17
+        ],
+        "note": "Ran out of a Bronzeville greystone for four and a half years."
+      },
+      {
+        "a": "Chicago Board of Trade Building Museum",
+        "tier": 100,
+        "aliases": [
+          "board of trade museum",
+          "chicago board of trade",
+          "board of trade",
+          "cbot",
+          "cbot museum",
+          "trading museum",
+          "chicago board of trade museum"
+        ],
+        "src": [
+          31
+        ],
+        "note": "It fills a formerly vacant shop in the lobby."
+      },
+      {
+        "a": "Chicago Brand Museum",
+        "tier": 100,
+        "aliases": [
+          "brand museum",
+          "museum of brands",
+          "branding museum",
+          "marketing museum",
+          "advertising museum"
+        ],
+        "src": [
+          5
+        ],
+        "note": "It treats corporate marketing as nostalgia."
+      },
+      {
+        "a": "Climate Action Museum",
+        "tier": 100,
+        "aliases": [
+          "climate museum",
+          "climate change museum",
+          "climate action"
+        ],
+        "src": [
+          3,
+          38
+        ]
+      },
+      {
+        "a": "Klairmont Kollections",
+        "tier": 100,
+        "aliases": [
+          "car museum",
+          "klairmont",
+          "klairmont collections",
+          "auto museum",
+          "classic car museum",
+          "automobile museum",
+          "clairmont collections"
+        ],
+        "src": [
+          13,
+          55
+        ],
+        "note": "Its remaining cars went up for auction in September 2025."
+      },
+      {
+        "a": "Emil Bach House",
+        "tier": 100,
+        "aliases": [
+          "bach house",
+          "emil bach",
+          "the bach house"
+        ],
+        "src": [
+          6
+        ],
+        "note": "One of Frank Lloyd Wright's last small house commissions."
+      },
+      {
+        "a": "South Asia Institute",
+        "tier": 100,
+        "aliases": [
+          "south asian museum",
+          "south asia museum",
+          "south asian institute",
+          "sai"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Spertus Institute",
+        "tier": 100,
+        "aliases": [
+          "spertus",
+          "jewish museum",
+          "spertus museum",
+          "spertus institute for jewish learning and leadership",
+          "spertus jewish museum"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Arts Club of Chicago",
+        "tier": 100,
+        "aliases": [
+          "arts club",
+          "the arts club",
+          "art club"
+        ],
+        "src": [
+          0,
+          9,
+          10
+        ]
+      },
+      {
+        "a": "Graham Foundation",
+        "tier": 100,
+        "aliases": [
+          "graham",
+          "madlener house",
+          "graham foundation for advanced studies in the fine arts"
+        ],
+        "src": [
+          0,
+          9
+        ]
+      },
+      {
+        "a": "Gerber/Hart Library and Archives",
+        "tier": 100,
+        "aliases": [
+          "gerber hart",
+          "gerber hart library",
+          "lgbt museum",
+          "lgbtq museum",
+          "gay museum",
+          "gerber hart archives"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Lithuanian Research and Studies Center",
+        "tier": 100,
+        "aliases": [
+          "lithuanian research center",
+          "lithuanian archives"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Made in Chicago Museum",
+        "tier": 100,
+        "aliases": [
+          "made in chicago",
+          "manufacturing museum"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Vegan Museum",
+        "tier": 100,
+        "aliases": [
+          "vegetarian museum",
+          "vegan",
+          "national vegetarian museum"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "City Gallery at the Historic Water Tower",
+        "tier": 85,
+        "aliases": [
+          "water tower",
+          "city gallery",
+          "chicago water tower",
+          "water tower gallery",
+          "historic water tower"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Harold Washington Library",
+        "tier": 85,
+        "aliases": [
+          "harold washington library center",
+          "harold washington",
+          "chicago public library",
+          "cpl"
+        ],
+        "src": [
+          7,
+          9
+        ]
+      },
+      {
+        "a": "Muddy Waters MOJO Museum",
+        "tier": 85,
+        "aliases": [
+          "mojo museum",
+          "mojo",
+          "muddy waters",
+          "muddy waters museum",
+          "muddy waters house",
+          "muddy waters home"
+        ],
+        "src": [
+          44,
+          45
+        ],
+        "note": "In the Kenwood two-flat, built in 1891, where the blues star lived."
+      },
+      {
+        "a": "Sewing Do Museum",
+        "tier": 100,
+        "aliases": [
+          "sewing museum",
+          "chicago sewing museum",
+          "sewing machine museum",
+          "sewing do",
+          "sewing"
+        ],
+        "src": [
+          46
+        ],
+        "note": "Opened in October 2026 with 100 sewing machines."
+      },
+      {
+        "a": "Chicago Fair Trade Museum",
+        "tier": 100,
+        "aliases": [
+          "fair trade museum",
+          "fair trade"
+        ],
+        "src": [
+          47,
+          48
+        ]
+      },
+      {
+        "a": "Play Street Museum",
+        "tier": 100,
+        "aliases": [
+          "play street",
+          "playstreet",
+          "playstreet museum"
+        ],
+        "src": [
+          49
+        ]
+      },
+      {
+        "a": "Florence Scala Italian American Museum",
+        "tier": 100,
+        "aliases": [
+          "florence scala museum",
+          "florence scala",
+          "italian american museum",
+          "italian museum",
+          "little italy museum",
+          "florence scala chicago italian american museum"
+        ],
+        "src": [
+          50,
+          51
+        ]
+      },
+      {
+        "a": "Chicago Blues Museum",
+        "tier": 100,
+        "aliases": [
+          "austin town hall",
+          "unsung austin"
+        ],
+        "src": [
+          52
+        ]
+      },
+      {
+        "a": "Bronzeville Historical Society",
+        "tier": 100,
+        "aliases": [
+          "bronzeville history museum"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Museum of Classic Chicago Television",
+        "tier": 100,
+        "aliases": [
+          "classic chicago television",
+          "fuzzymemories",
+          "fuzzy memories",
+          "fuzzy memories tv",
+          "classic tv museum"
+        ],
+        "src": [
+          0,
+          53
+        ]
+      }
+    ]
   }
 ]

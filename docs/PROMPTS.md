@@ -3,7 +3,7 @@
 The seven prompts for each day, without the answers. Day 0 is the set for testers; day 1 is Tuesday, January 5, 2027.
 The order inside a day is by category here. From day 2 on, the game shuffles it.
 
-The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 10 they start to repeat.
+The order of prompts in each `content/verified/<category>.json` file is the calendar: day n uses the nth prompt in each file. After day 14 they start to repeat.
 
 ## Day 0: for testers, before launch
 
@@ -114,3 +114,43 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 - **Hyde Park:** Name a state with its own building at the 1893 World's Fair.
 - **Chicago:** Name something on a Chicago-style hot dog.
 - **Wild card:** Name a dead or ancient language UChicago teaches.
+
+## Day 11: Friday, January 15, 2027
+
+- **Campus:** Name something you can use at Ratner or Crown.
+- **Academics:** Name a person or character with a UChicago class about them.
+- **Lore:** Name a yoga pose.
+- **People:** Name a character from Mean Girls.
+- **Hyde Park:** Name a US president with his own library or museum.
+- **Chicago:** Name a Blue Line stop.
+- **Wild card:** Name a McDonald's character.
+
+## Day 12: Saturday, January 16, 2027
+
+- **Campus:** Name a video game console the library has games for.
+- **Academics:** Name a math class at UChicago.
+- **Lore:** Name a word in UChicago's fight song.
+- **People:** Name an EGOT winner.
+- **Hyde Park:** Name a grade school or high school in or next to Hyde Park.
+- **Chicago:** Name a food or drink Chicago is known for.
+- **Wild card:** Name a Walt Disney Animation Studios movie.
+
+## Day 13: Sunday, January 17, 2027
+
+- **Campus:** Name a UChicago building that was built in 2000 or later.
+- **Academics:** Name an animal or monster in a UChicago class title.
+- **Lore:** Name something you'd hear on Carl Sagan's record for aliens.
+- **People:** Name a character from Ferris Bueller's Day Off.
+- **Hyde Park:** Name a chain with a location in Hyde Park.
+- **Chicago:** Name a U.S. president who shares a last name with a Chicago street.
+- **Wild card:** Name a Jackbox party game.
+
+## Day 14: Monday, January 18, 2027
+
+- **Campus:** Name a spot in the Reynolds Club.
+- **Academics:** Name a computer science class at UChicago.
+- **Lore:** Name a religious holiday you could miss class for.
+- **People:** Name a character from Home Alone.
+- **Hyde Park:** Name something you can order at Valois.
+- **Chicago:** Name a Chicago museum outside UChicago.
+- **Wild card:** Name a Dungeons & Dragons class.

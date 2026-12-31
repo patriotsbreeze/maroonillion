@@ -22122,5 +22122,6196 @@
     ],
     "hint": "Extinct, ancient or medieval. Taught or read in class",
     "checked": "2026-12-21"
+  },
+  {
+    "id": "wildcard-mcdonaldland",
+    "category": "wildcard",
+    "prompt": "Name a McDonald's character.",
+    "hint": "Past or present, ads, cartoons or games. HQ is in Chicago.",
+    "rule": "Accept any mascot or fictional character McDonald's made or used to represent itself: McDonaldland residents, earlier and later mascots, Cactus Buddy, mascots of McDonald's Japan, the WcDonald's anime cast, the named Halloween pail faces, the named cast of The Wacky Adventures of Ronald McDonald, and named characters from its video games. Groups count once, and any member scores as the group. Reject menu items that were never characters, licensed Happy Meal toys (Minions, Mario), real people and actors, parodies, and unnamed video game enemies.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/McDonaldland",
+        "title": "McDonaldland, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Wacky_Adventures_of_Ronald_McDonald",
+        "title": "The Wacky Adventures of Ronald McDonald, Wikipedia"
+      },
+      {
+        "url": "https://www.historyoasis.com/post/mcdonalds-mascots",
+        "title": "McDonald's Mascots Over the Years, History Oasis"
+      },
+      {
+        "url": "https://www.thedailymeal.com/1475517/mcdonalds-characters-who-are-grimace-cosmc",
+        "title": "McDonald's Characters, Daily Meal"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mac_Tonight",
+        "title": "Mac Tonight, Wikipedia"
+      },
+      {
+        "url": "https://www.thedailymeal.com/1341691/mcdonalds-grimace-lore-didnt-know-needed",
+        "title": "The McDonald's Grimace Lore You Didn't Know You Needed, Daily Meal"
+      },
+      {
+        "url": "https://www.snopes.com/fact-check/mcdonalds-phil-a-o-fish/",
+        "title": "Did McDonald's Ads Once Feature 'Phil A. O'Fish'?, Snopes"
+      },
+      {
+        "url": "https://www.thedailymeal.com/under-golden-arches-mcdonald-s-logos-through-years",
+        "title": "McDonald's Logos Through the Years, Daily Meal"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/M.C._Kids",
+        "title": "M.C. Kids, Wikipedia"
+      },
+      {
+        "url": "https://abc7ny.com/post/mcdonaldland-meal-brings-back-classic-mcdonalds-characters-special-shake-collectibles/17466703/",
+        "title": "Nostalgic McDonaldland Meal brings back classic characters, ABC7 New York"
+      },
+      {
+        "url": "https://abc7ny.com/post/mcdonalds-happy-meals-adult-mcnuggets/12347331/",
+        "title": "Toys from McDonald's Happy Meal for adults, ABC7 New York"
+      },
+      {
+        "url": "https://soranews24.com/2024/10/24/mcdonalds-japan-debuts-new-anime-girl-mascot-character-with-incredibly-long-name/",
+        "title": "McDonald's Japan debuts new anime girl mascot, SoraNews24"
+      },
+      {
+        "url": "https://content.time.com/time/quotes/0,26174,1918246,00.html",
+        "title": "Mr. James and McDonald's Japan, TIME"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ronald_McDonald",
+        "title": "Ronald McDonald, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Happy_Meal",
+        "title": "Happy Meal, Wikipedia"
+      },
+      {
+        "url": "https://nbclosangeles.com/the-scene/mcdonalds-mcnugget-buddies-kerwin-frost-box-how-to-get/3281706",
+        "title": "McNugget Buddies are returning, NBC Los Angeles"
+      },
+      {
+        "url": "https://www.chowhound.com/1949958/mcdonaldland-characters-mcdonalds-history-nostalgia",
+        "title": "McDonaldland: The Rise, Fall, and Resurgence, Chowhound"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/McDonald%27s",
+        "title": "McDonald's, Wikipedia"
+      },
+      {
+        "url": "https://epicstream.com/article/who-are-wcdonalds-anime-characters",
+        "title": "Who Are WcDonald's Anime Characters, Epicstream"
+      },
+      {
+        "url": "https://toybook.com/frankie-the-fish-hits-retail-shelves/",
+        "title": "Frankie the Fish Hits Retail Shelves, The Toy Book"
+      },
+      {
+        "url": "https://abcnews.go.com/food/story/halloween-happy-meal-pails-return-mcdonalds-nostalgic-collectible-91676657",
+        "title": "Halloween Happy Meal pails return, ABC News"
+      },
+      {
+        "url": "https://www.tastingtable.com/1984518/mcdonalds-boo-buckets-past/",
+        "title": "McDonald's Boo Buckets of the past, Tasting Table"
+      },
+      {
+        "url": "https://www.thetakeout.com/1809826/what-happened-mcdonalds-uncle-ogrimacey/",
+        "title": "What Happened to Uncle O'Grimacey, The Takeout"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E3%83%A9%E3%83%B3%E3%83%89",
+        "title": "McDonaldland, Japanese Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Ronald McDonald",
+        "tier": 10,
+        "aliases": [
+          "ronald",
+          "ronald mcdonalds",
+          "the clown",
+          "clown",
+          "clown guy",
+          "mcdonalds clown",
+          "donald mcdonald",
+          "ronald macdonald",
+          "ronald mcd"
+        ],
+        "src": [
+          0,
+          13
+        ],
+        "note": "Went by Donald McDonald in Japan until October 2026."
+      },
+      {
+        "a": "Grimace",
+        "tier": 10,
+        "aliases": [
+          "the purple guy",
+          "purple guy",
+          "purple monster",
+          "evil grimace",
+          "grimmace",
+          "grimis",
+          "grimus",
+          "purple blob",
+          "grimace shake guy",
+          "purple thing",
+          "purple dude"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Debuted with four arms, all of them for stealing drinks."
+      },
+      {
+        "a": "Hamburglar",
+        "tier": 10,
+        "aliases": [
+          "hamburgler",
+          "hamburgular",
+          "ham burglar",
+          "hamburger thief",
+          "hamburger burglar",
+          "burger thief",
+          "lone jogger",
+          "burglar",
+          "the robber",
+          "robble robble"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Birdie the Early Bird",
+        "tier": 30,
+        "aliases": [
+          "birdie",
+          "birdy",
+          "the bird",
+          "early bird",
+          "bird",
+          "birdy the early bird",
+          "bird girl",
+          "yellow bird",
+          "bird lady",
+          "chicken lady"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Hatched to sell breakfast. Officially a poor flyer."
+      },
+      {
+        "a": "Mayor McCheese",
+        "tier": 30,
+        "aliases": [
+          "mccheese",
+          "the mayor",
+          "mayor",
+          "mayor mc cheese",
+          "mr mccheese",
+          "major mccheese",
+          "mayor cheese",
+          "cheeseburger mayor",
+          "mayor mccheeze",
+          "cheeseburger guy",
+          "cheeseburger head",
+          "mayor mccheeseburger"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "The creators of H.R. Pufnstuf sued over the resemblance, and won."
+      },
+      {
+        "a": "Fry Kids",
+        "tier": 30,
+        "aliases": [
+          "fry",
+          "fry guys",
+          "fry guy",
+          "fry kid",
+          "fry girls",
+          "fry girl",
+          "fry friends",
+          "french fry goblins",
+          "gobblins",
+          "goblins",
+          "the fries",
+          "fry people",
+          "french fry guys",
+          "fry monsters",
+          "pom poms",
+          "fry gobblins",
+          "french fry gobblins",
+          "fry goblins",
+          "fry boys"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Introduced as Gobblins. Legs, no arms, somehow still stole fries."
+      },
+      {
+        "a": "McNugget Buddies",
+        "tier": 30,
+        "aliases": [
+          "mcnuggets",
+          "nugget buddies",
+          "mcnugget buddy",
+          "the nuggets",
+          "nuggets",
+          "chicken nuggets",
+          "chicken mcnuggets",
+          "nugget guys",
+          "mcnugget",
+          "waffutu",
+          "uptown moe",
+          "don bernice",
+          "brrrick",
+          "darla",
+          "kerwin frost mcnugget buddies",
+          "nugget",
+          "kerwin frost",
+          "mcnugget people",
+          "chicken nugget guys"
+        ],
+        "src": [
+          0,
+          3,
+          15
+        ]
+      },
+      {
+        "a": "Officer Big Mac",
+        "tier": 60,
+        "aliases": [
+          "big mac",
+          "officer mac",
+          "the cop",
+          "big mac cop",
+          "police officer",
+          "constable big mac",
+          "officer bigmac",
+          "mcdonalds cop",
+          "big mac police",
+          "policeman",
+          "police",
+          "sheriff",
+          "burger cop",
+          "officer mcdonald"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Playgrounds had a climb in jail shaped like him."
+      },
+      {
+        "a": "Happy the Happy Meal Box",
+        "tier": 60,
+        "aliases": [
+          "happy",
+          "happy meal box",
+          "happy meal",
+          "happy meal guy",
+          "happy box",
+          "happy meal mascot",
+          "the box",
+          "red box"
+        ],
+        "src": [
+          0,
+          2,
+          14
+        ],
+        "note": "Critics of his 2014 US debut found him too frightening."
+      },
+      {
+        "a": "Mac Tonight",
+        "tier": 60,
+        "aliases": [
+          "moon man",
+          "moon guy",
+          "the moon",
+          "moon head",
+          "moon",
+          "mac tonite",
+          "mack tonight",
+          "mac the moon",
+          "piano moon",
+          "moon face",
+          "mr moon"
+        ],
+        "src": [
+          4,
+          3
+        ],
+        "note": "Crescent moon in sunglasses at a piano. The first performer was Doug Jones."
+      },
+      {
+        "a": "CosMc",
+        "tier": 60,
+        "aliases": [
+          "cosmcs",
+          "cosmic",
+          "cosmac",
+          "the alien",
+          "alien",
+          "cos mc",
+          "cosmck",
+          "cosmc the alien",
+          "alien guy",
+          "spaceman"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Came from CosMcland to take food. Later got a drinks chain named for him."
+      },
+      {
+        "a": "Captain Crook",
+        "tier": 60,
+        "aliases": [
+          "the captain",
+          "captain",
+          "captain cook",
+          "captain hook",
+          "the pirate",
+          "pirate",
+          "capt crook",
+          "crook",
+          "pirate guy"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Steals Filet-O-Fish. Also translated for the Hamburglar."
+      },
+      {
+        "a": "Speedee",
+        "tier": 60,
+        "aliases": [
+          "speedy",
+          "speedie",
+          "speede",
+          "speedee the chef",
+          "burger head chef",
+          "hamburger chef",
+          "speedee chef"
+        ],
+        "src": [
+          2,
+          3,
+          17
+        ],
+        "note": "The mascot before Ronald. He still stands on the sign in Downey, California."
+      },
+      {
+        "a": "Uncle O'Grimacey",
+        "tier": 60,
+        "aliases": [
+          "uncle ogrimacy",
+          "grimaces uncle",
+          "ogrimacey",
+          "o grimacey",
+          "uncle grimace",
+          "green grimace",
+          "uncle o grimace",
+          "irish grimace",
+          "shamrock grimace",
+          "shamrock shake guy",
+          "uncle grimacey",
+          "leprechaun"
+        ],
+        "src": [
+          0,
+          3,
+          5
+        ]
+      },
+      {
+        "a": "The Professor",
+        "tier": 85,
+        "aliases": [
+          "professor",
+          "mad professor",
+          "the scientist",
+          "scientist",
+          "the inventor",
+          "mad scientist",
+          "mcdonaldland professor",
+          "mcdonalds professor"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Built a Psychedelic Electronic Hamburger Machine. It made pumpkins."
+      },
+      {
+        "a": "Happy Meal Gang",
+        "tier": 85,
+        "aliases": [
+          "food buddies",
+          "happy meal guys",
+          "happy meal hamburger",
+          "happy meal fries",
+          "happy meal drink",
+          "talking happy meal",
+          "singing hamburger"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sundae",
+        "tier": 85,
+        "aliases": [
+          "ronalds dog",
+          "ronald mcdonald dog",
+          "the dog",
+          "dog",
+          "sunday",
+          "sundae the dog",
+          "sundae dog",
+          "ronald mcdonalds dog"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Ronald's dog. Pessimistic by design."
+      },
+      {
+        "a": "Iam Hungry",
+        "tier": 85,
+        "aliases": [
+          "i am hungry",
+          "im hungry",
+          "iam",
+          "vp of snacking",
+          "vice president of snacking",
+          "green fuzzball",
+          "hungry"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Vice President of Snacking, a title he gave himself."
+      },
+      {
+        "a": "Cactus Buddy",
+        "tier": 85,
+        "aliases": [
+          "cactus",
+          "cactus plant flea market guy",
+          "cactus guy",
+          "cpfm guy",
+          "cactus plant flea market",
+          "the cactus",
+          "cpfm"
+        ],
+        "src": [
+          10,
+          14
+        ]
+      },
+      {
+        "a": "Aunt Millie",
+        "tier": 85,
+        "aliases": [
+          "millie",
+          "aunt milly",
+          "grimaces aunt millie",
+          "auntie millie",
+          "milly"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Aunt Tillie",
+        "tier": 85,
+        "aliases": [
+          "tillie",
+          "aunt tilly",
+          "grimaces aunt tillie",
+          "auntie tillie",
+          "tilly"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Grandma Winky",
+        "tier": 85,
+        "aliases": [
+          "winky",
+          "grimaces grandma",
+          "grandma grimace",
+          "grandmother winky",
+          "grimaces grandmother",
+          "granny winky"
+        ],
+        "src": [
+          5,
+          16
+        ],
+        "note": "Named in the press release for Grimace's birthday."
+      },
+      {
+        "a": "Apple Pie Tree",
+        "tier": 85,
+        "aliases": [
+          "apple pie trees",
+          "pie tree",
+          "the tree",
+          "talking tree",
+          "talking trees",
+          "apple tree",
+          "trees",
+          "pie trees"
+        ],
+        "src": [
+          9,
+          16,
+          23
+        ]
+      },
+      {
+        "a": "Hamburger Patch",
+        "tier": 100,
+        "aliases": [
+          "burger patch",
+          "the hamburger patch",
+          "hamburger plants",
+          "hamburgers in the patch",
+          "talking hamburgers"
+        ],
+        "src": [
+          9,
+          16,
+          23
+        ]
+      },
+      {
+        "a": "Phil A. O'Fish",
+        "tier": 100,
+        "aliases": [
+          "phil a o fish",
+          "phil ofish",
+          "phil",
+          "filet o fish guy",
+          "phil o fish"
+        ],
+        "src": [
+          6
+        ],
+        "note": "A cod in a boater hat selling fish. Snopes had to confirm he was real."
+      },
+      {
+        "a": "Archy",
+        "tier": 100,
+        "aliases": [
+          "archie",
+          "archy mcdonald",
+          "archie mcdonald",
+          "the arches guy",
+          "arch guy",
+          "golden arches guy"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Early mascot with the arches across his midsection."
+      },
+      {
+        "a": "Bernice",
+        "tier": 100,
+        "aliases": [
+          "bernie",
+          "burnice",
+          "berniece",
+          "script eater",
+          "bernice the creature"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A 1992 creature who ate a commercial's script."
+      },
+      {
+        "a": "The Vulture",
+        "tier": 100,
+        "aliases": [
+          "vulture",
+          "the buzzard",
+          "buzzard",
+          "unnamed vulture"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Monotone, and never given a name."
+      },
+      {
+        "a": "Mike the Microphone",
+        "tier": 100,
+        "aliases": [
+          "mike",
+          "microphone",
+          "mic",
+          "mike the mic",
+          "mike microphone",
+          "the microphone"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Captain Crook's parrot",
+        "tier": 100,
+        "aliases": [
+          "parrot",
+          "the parrot",
+          "captains parrot",
+          "pirate parrot",
+          "crooks parrot"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Mick and Mack",
+        "tier": 100,
+        "aliases": [
+          "mick",
+          "mack",
+          "mc kids",
+          "mckids",
+          "global gladiators",
+          "m c kids",
+          "mack and mick"
+        ],
+        "src": [
+          8
+        ]
+      },
+      {
+        "a": "Mr. James",
+        "tier": 100,
+        "aliases": [
+          "mister james",
+          "james",
+          "mr james japan",
+          "japanese mr james"
+        ],
+        "src": [
+          12
+        ],
+        "note": "McDonald's Japan, 2009. His bio said he was a 43 year old from Ohio."
+      },
+      {
+        "a": "Imadakedabuchitabemi",
+        "tier": 100,
+        "aliases": [
+          "dabuchi",
+          "imadake",
+          "dabuchi girl",
+          "tabemi",
+          "imadake dabuchi tabemi",
+          "double cheeseburger girl",
+          "dabuchi tabemi",
+          "tsukimi tabemi",
+          "imadake tsukimi tabemi",
+          "tsukimi girl"
+        ],
+        "src": [
+          11
+        ],
+        "note": "McDonald's Japan, 2024. The whole name is an ad for double cheeseburgers."
+      },
+      {
+        "a": "Japanese anime crew girl",
+        "tier": 100,
+        "aliases": [
+          "anime crew girl",
+          "anime worker",
+          "japanese crew girl",
+          "2016 anime girl"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Tika",
+        "tier": 100,
+        "aliases": [
+          "tika the girl",
+          "teeka",
+          "tikka"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Franklin",
+        "tier": 100,
+        "aliases": [
+          "franklin quizzical",
+          "frank",
+          "franklyn",
+          "far flung phantom",
+          "phantom head"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Dr. Quizzical",
+        "tier": 100,
+        "aliases": [
+          "quizzical",
+          "doctor quizzical",
+          "franklins dad",
+          "dr quizical"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "One-Eyed Sally",
+        "tier": 100,
+        "aliases": [
+          "sally",
+          "one eyed sally pirate",
+          "pirate sally",
+          "captain sally"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Blather",
+        "tier": 100,
+        "aliases": [
+          "blather the pirate",
+          "first mate blather",
+          "blathers"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "King Gunga",
+        "tier": 100,
+        "aliases": [
+          "king gonga",
+          "gonga",
+          "gunga",
+          "king grimace",
+          "king of the grimaces",
+          "king of grimaces",
+          "grimaces brother"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Professor Pinchworm",
+        "tier": 100,
+        "aliases": [
+          "pinchworm",
+          "thaddeus pinchworm",
+          "thaddeus j pinchworm",
+          "professor thaddeus j pinchworm",
+          "birthday world guy"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Scotty",
+        "tier": 100,
+        "aliases": [
+          "sundaes cousin",
+          "scotty the dog",
+          "scottie",
+          "cousin scotty"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Simon the Loch Ness Monster",
+        "tier": 100,
+        "aliases": [
+          "simon",
+          "loch ness monster",
+          "nessie",
+          "mcdonaldland loch monster",
+          "loch monster"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Stiles",
+        "tier": 100,
+        "aliases": [
+          "styles",
+          "dr stiles",
+          "professor stiles"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Pip",
+        "tier": 100,
+        "aliases": [
+          "pip the assistant",
+          "pipp",
+          "stiles assistant"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "King Murray",
+        "tier": 100,
+        "aliases": [
+          "murray",
+          "murray the king",
+          "king murry"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Org",
+        "tier": 100,
+        "aliases": [
+          "org the alien",
+          "orgs mom",
+          "orgs dad",
+          "orgg"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The McSplorer",
+        "tier": 100,
+        "aliases": [
+          "mcsplorer",
+          "mc splorer",
+          "mcexplorer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Halloween Pail Trio",
+        "tier": 85,
+        "aliases": [
+          "mcboo",
+          "mcpunkn",
+          "mcpunkin",
+          "mcpumpkin",
+          "mcgoblin",
+          "mcwitch",
+          "mcghost",
+          "boo buckets",
+          "boo bucket",
+          "halloween buckets",
+          "halloween bucket",
+          "halloween pails",
+          "pumpkin bucket"
+        ],
+        "src": [
+          20,
+          21
+        ],
+        "note": "McBoo, McPunk'n and McGoblin, faces of the pails since the 1980s."
+      },
+      {
+        "a": "Frankie the Fish",
+        "tier": 85,
+        "aliases": [
+          "frankie",
+          "singing fish",
+          "talking fish",
+          "wall fish",
+          "fish on the wall",
+          "give me back that filet o fish",
+          "gimme back that filet o fish"
+        ],
+        "src": [
+          19
+        ],
+        "note": "The mechanical singing fish from the 2009 Filet-O-Fish ad."
+      },
+      {
+        "a": "WcDonald's Crew",
+        "tier": 100,
+        "aliases": [
+          "wcdonalds",
+          "wcdonalds characters",
+          "wcdonalds anime characters",
+          "midnight",
+          "burg",
+          "flurry",
+          "wcdizer 3000",
+          "wcdizer",
+          "mitero",
+          "hashirune",
+          "mia",
+          "kazuki",
+          "shizuru",
+          "carm",
+          "yarutokya",
+          "yaruzo",
+          "wakudon",
+          "wicke",
+          "demi",
+          "shiori",
+          "mei",
+          "kenja",
+          "mayor william",
+          "bev",
+          "mr bev",
+          "quart sr"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Grimabeth",
+        "tier": 100,
+        "aliases": [
+          "grimaces mom",
+          "grimaces mother"
+        ],
+        "src": [
+          22
+        ],
+        "note": "Grimace's mother."
+      },
+      {
+        "a": "Louie",
+        "tier": 100,
+        "aliases": [
+          "grimaces dad",
+          "grimaces father",
+          "louie grimace"
+        ],
+        "src": [
+          22
+        ],
+        "note": "Grimace's father."
+      },
+      {
+        "a": "Gumon",
+        "tier": 100,
+        "aliases": [
+          "gumon donald land",
+          "gmon"
+        ],
+        "src": [
+          23
+        ]
+      },
+      {
+        "a": "Henry H. Burglar II",
+        "tier": 100,
+        "aliases": [
+          "henry h burglar",
+          "henry burglar",
+          "hamburglars ancestor",
+          "cowboy hamburglar"
+        ],
+        "src": [
+          1
+        ],
+        "note": "Hamburglar's Wild West ancestor."
+      },
+      {
+        "a": "The Blue Planet",
+        "tier": 100,
+        "aliases": [
+          "blue planet"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "The Pink Planet",
+        "tier": 100,
+        "aliases": [
+          "pink planet"
+        ],
+        "src": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildcard-disney-animated",
+    "category": "wildcard",
+    "prompt": "Name a Walt Disney Animation Studios movie.",
+    "hint": "Full-length, already out. No Pixar, no Goofy Movie.",
+    "rule": "Accept the 65 feature films released by Walt Disney Animation Studios and its earlier names, from Snow White (1937) to Hexed (November 2026). A same-titled remake counts as the title. A well-known segment of a 1940s or 1977 package film counts as that film. Reject Pixar, Disneytoon and other-studio films (A Goofy Movie, The Nightmare Before Christmas), straight-to-video sequels, live-action hybrids (Mary Poppins, Song of the South), shorts, and films not yet released (Frozen 3, Clay).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://disneyanimation.com/films/",
+        "title": "Feature Films, Walt Disney Animation Studios"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Animation_Studios_films",
+        "title": "List of Walt Disney Animation Studios films, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walt_Disney_Animation_Studios",
+        "title": "Walt Disney Animation Studios, Wikipedia"
+      },
+      {
+        "url": "https://www.wbez.org/arts/2011/12/05/110-years-ago-today-where-the-disney-story-began",
+        "title": "110 years ago today: where the Disney story began, WBEZ"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Rescuers",
+        "title": "The Rescuers, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Make_Mine_Music",
+        "title": "Make Mine Music, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Melody_Time",
+        "title": "Melody Time, Wikipedia"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Frozen",
+        "tier": 10,
+        "aliases": [
+          "frozen 1",
+          "frozen one",
+          "elsa",
+          "frozn",
+          "elsa and anna",
+          "let it go movie",
+          "frozen 2013"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Lion King",
+        "tier": 10,
+        "aliases": [
+          "lion king",
+          "lionking",
+          "simba",
+          "the lion king 1994",
+          "lion king 1994",
+          "loin king"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Moana",
+        "tier": 10,
+        "aliases": [
+          "moanna",
+          "mohana",
+          "vaiana",
+          "moana 1",
+          "moana 2016"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tangled",
+        "tier": 30,
+        "aliases": [
+          "rapunzel",
+          "tangeld",
+          "tangled 2010",
+          "repunzel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Little Mermaid",
+        "tier": 30,
+        "aliases": [
+          "little mermaid",
+          "ariel",
+          "mermaid",
+          "little mermade",
+          "tlm"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Took Oscars for its score and for Under the Sea."
+      },
+      {
+        "a": "Aladdin",
+        "tier": 30,
+        "aliases": [
+          "aladin",
+          "alladin",
+          "alladdin",
+          "aladdin 1992",
+          "genie"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Beauty and the Beast",
+        "tier": 30,
+        "aliases": [
+          "beauty and beast",
+          "batb",
+          "beauty & the beast",
+          "belle",
+          "beuty and the beast",
+          "beauty n the beast"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Nominated for Best Picture, and three of its songs were up for the same Oscar."
+      },
+      {
+        "a": "Mulan",
+        "tier": 30,
+        "aliases": [
+          "mulan 1998",
+          "moulan",
+          "milan",
+          "fa mulan"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cinderella",
+        "tier": 30,
+        "aliases": [
+          "cinderela",
+          "cindarella",
+          "cinderella 1950",
+          "cindrella"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Snow White and the Seven Dwarfs",
+        "tier": 30,
+        "aliases": [
+          "snow white",
+          "snowwhite",
+          "snow white and the 7 dwarfs",
+          "snow white and the seven dwarves",
+          "seven dwarfs",
+          "snow white and 7 dwarves",
+          "snow white and seven dwarfs",
+          "snow white 7 dwarfs",
+          "sno white",
+          "dwarfs"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "Walt, born on Tripp Avenue in Chicago, got one Oscar plus seven tiny ones for it."
+      },
+      {
+        "a": "Zootopia",
+        "tier": 30,
+        "aliases": [
+          "zootropolis",
+          "zutopia",
+          "zootopia 1",
+          "judy hopps",
+          "zootopia 2016"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Encanto",
+        "tier": 30,
+        "aliases": [
+          "encanta",
+          "encanto 2021",
+          "bruno",
+          "we dont talk about bruno",
+          "incanto"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lilo & Stitch",
+        "tier": 30,
+        "aliases": [
+          "lilo and stitch",
+          "lilo",
+          "stitch",
+          "lilo stitch",
+          "lelo and stitch",
+          "lilo n stitch",
+          "ohana"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Frozen 2",
+        "tier": 30,
+        "aliases": [
+          "frozen ii",
+          "frozen two",
+          "frozen part 2",
+          "frozen sequel"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Its song Into the Unknown got an Oscar nomination. It lost."
+      },
+      {
+        "a": "Moana 2",
+        "tier": 30,
+        "aliases": [
+          "moana two",
+          "moana ii",
+          "moana part 2",
+          "moana sequel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Zootopia 2",
+        "tier": 30,
+        "aliases": [
+          "zootopia two",
+          "zootopia ii",
+          "zootropolis 2",
+          "zootopia sequel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Sleeping Beauty",
+        "tier": 60,
+        "aliases": [
+          "aurora",
+          "sleeping beuty",
+          "briar rose"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Peter Pan",
+        "tier": 60,
+        "aliases": [
+          "peterpan",
+          "peter pan 1953",
+          "neverland"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bambi",
+        "tier": 60,
+        "aliases": [
+          "bamby",
+          "bambie",
+          "bambi 1942"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Dumbo",
+        "tier": 60,
+        "aliases": [
+          "dumbo the flying elephant",
+          "dumbo 1941",
+          "dumboo",
+          "flying elephant"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Pinocchio",
+        "tier": 60,
+        "aliases": [
+          "pinochio",
+          "pinnochio",
+          "pinocio",
+          "pinnocchio",
+          "pinocchio 1940"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Won the Oscar for When You Wish Upon a Star."
+      },
+      {
+        "a": "Alice in Wonderland",
+        "tier": 60,
+        "aliases": [
+          "alice",
+          "alice and wonderland",
+          "alice in wonder land",
+          "alice in wonderland 1951"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Jungle Book",
+        "tier": 60,
+        "aliases": [
+          "jungle book",
+          "mowgli",
+          "baloo",
+          "jungle book 1967"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "One Hundred and One Dalmatians",
+        "tier": 60,
+        "aliases": [
+          "101 dalmatians",
+          "101 dalmations",
+          "101",
+          "dalmatians",
+          "dalmations",
+          "hundred and one dalmatians",
+          "101 dalmation",
+          "one hundred one dalmatians",
+          "pongo",
+          "a hundred and one dalmatians",
+          "dalmation"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The scratchy lines come from photocopying the drawings straight onto cels."
+      },
+      {
+        "a": "Hercules",
+        "tier": 60,
+        "aliases": [
+          "herc",
+          "hercales",
+          "hurcules",
+          "herculese",
+          "hercules 1997"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Tarzan",
+        "tier": 60,
+        "aliases": [
+          "tarzen",
+          "tarzan 1999",
+          "tarzan of the apes"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Phil Collins won an Oscar for this."
+      },
+      {
+        "a": "Pocahontas",
+        "tier": 60,
+        "aliases": [
+          "pocahantas",
+          "pocohontas",
+          "pocahontis",
+          "pocohantas"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Princess and the Frog",
+        "tier": 60,
+        "aliases": [
+          "princess and the frog",
+          "princess and frog",
+          "tiana",
+          "princess tiana",
+          "the frog princess",
+          "princess frog"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "It underperformed, so Rapunzel was retitled Tangled."
+      },
+      {
+        "a": "Big Hero 6",
+        "tier": 60,
+        "aliases": [
+          "big hero six",
+          "baymax",
+          "big hero",
+          "bh6"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Wreck-It Ralph",
+        "tier": 60,
+        "aliases": [
+          "wreck it ralph",
+          "wreckit ralph",
+          "wreck it ralph 1",
+          "recket ralph",
+          "reck it ralph",
+          "vanellope",
+          "wreck it ralf"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Emperor's New Groove",
+        "tier": 60,
+        "aliases": [
+          "emperors new groove",
+          "emperor's new groove",
+          "kuzco",
+          "new groove",
+          "kronk",
+          "emperors new grove",
+          "emporers new groove",
+          "emperors groove",
+          "kuzko"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Winnie the Pooh",
+        "tier": 60,
+        "aliases": [
+          "pooh",
+          "winnie",
+          "winnie pooh",
+          "pooh bear",
+          "whinnie the pooh",
+          "winnie the pooh 2011",
+          "winny the pooh"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lady and the Tramp",
+        "tier": 60,
+        "aliases": [
+          "lady and tramp",
+          "lady & the tramp",
+          "lady and the champ",
+          "lady tramp"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Hunchback of Notre Dame",
+        "tier": 60,
+        "aliases": [
+          "hunchback of notre dame",
+          "hunchback",
+          "quasimodo",
+          "notre dame",
+          "hunch back of notre dame"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Raya and the Last Dragon",
+        "tier": 60,
+        "aliases": [
+          "raya",
+          "last dragon",
+          "raya and the dragon",
+          "raya last dragon",
+          "riya and the last dragon"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Wish",
+        "tier": 60,
+        "aliases": [
+          "wish 2023",
+          "disney wish",
+          "asha"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Ralph Breaks the Internet",
+        "tier": 60,
+        "aliases": [
+          "wreck it ralph 2",
+          "ralph breaks internet",
+          "wreck it ralph two",
+          "ralph wrecks the internet",
+          "ralph 2",
+          "wreck it ralph breaks the internet"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Aristocats",
+        "tier": 60,
+        "aliases": [
+          "aristocats",
+          "aristocrats",
+          "the aristocrats",
+          "aristicats",
+          "aristo cats"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "The last film project Walt Disney approved himself."
+      },
+      {
+        "a": "Robin Hood",
+        "tier": 60,
+        "aliases": [
+          "robinhood",
+          "robin hood 1973",
+          "fox robin hood",
+          "robbin hood"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Cut costs by reusing animation from earlier Disney films."
+      },
+      {
+        "a": "Fantasia",
+        "tier": 60,
+        "aliases": [
+          "fantasia 1940",
+          "fantazia",
+          "phantasia",
+          "sorcerers apprentice",
+          "the sorcerer's apprentice",
+          "fantasia 1",
+          "rite of spring",
+          "night on bald mountain",
+          "dance of the hours",
+          "nutcracker suite"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bolt",
+        "tier": 60,
+        "aliases": [
+          "bolt the dog",
+          "disney bolt",
+          "bolt 2008",
+          "american dog"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Its working title was American Dog."
+      },
+      {
+        "a": "Chicken Little",
+        "tier": 60,
+        "aliases": [
+          "chicken litle",
+          "the sky is falling",
+          "chiken little"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Disney's first fully computer-animated feature. Critics panned it."
+      },
+      {
+        "a": "The Fox and the Hound",
+        "tier": 60,
+        "aliases": [
+          "fox and the hound",
+          "fox and hound",
+          "fox & the hound",
+          "the fox and hound",
+          "tod and copper"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Brother Bear",
+        "tier": 85,
+        "aliases": [
+          "brotherbear",
+          "brother bears",
+          "kenai",
+          "bother bear"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Atlantis: The Lost Empire",
+        "tier": 85,
+        "aliases": [
+          "atlantis",
+          "the lost empire",
+          "atlantis lost empire",
+          "lost city of atlantis",
+          "milo thatch",
+          "milo"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Treasure Planet",
+        "tier": 85,
+        "aliases": [
+          "treasureplanet",
+          "treasure island in space",
+          "treasure planet 2002",
+          "tresure planet"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Treasure Island in space. It led to a $74 million write-down."
+      },
+      {
+        "a": "Meet the Robinsons",
+        "tier": 85,
+        "aliases": [
+          "the robinsons",
+          "robinsons",
+          "meet the robinson",
+          "wilbur robinson"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Sword in the Stone",
+        "tier": 85,
+        "aliases": [
+          "sword in the stone",
+          "sword in stone",
+          "sword and the stone",
+          "merlin",
+          "king arthur"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Rescuers",
+        "tier": 85,
+        "aliases": [
+          "rescuers",
+          "the rescurers",
+          "rescuers 1",
+          "bernard and bianca",
+          "rescuers 1977"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "note": "The top film of 1977 in France, ahead of Star Wars."
+      },
+      {
+        "a": "The Great Mouse Detective",
+        "tier": 85,
+        "aliases": [
+          "great mouse detective",
+          "mouse detective",
+          "basil of baker street",
+          "basil the great mouse detective",
+          "mouse sherlock holmes",
+          "basil"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "It began life as Basil of Baker Street."
+      },
+      {
+        "a": "Oliver & Company",
+        "tier": 85,
+        "aliases": [
+          "oliver and company",
+          "oliver and co",
+          "oliver",
+          "oliver & co",
+          "oliver company"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Opened the same day as The Land Before Time and beat it in the U.S."
+      },
+      {
+        "a": "Strange World",
+        "tier": 85,
+        "aliases": [
+          "strange worlds",
+          "strangeworld",
+          "a strange world",
+          "strange world 2022"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hexed",
+        "tier": 85,
+        "aliases": [
+          "hex",
+          "hexxed",
+          "hexed 2026"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Out since November 25, 2026. A teenager finds a witch realm called Hexe."
+      },
+      {
+        "a": "Dinosaur",
+        "tier": 85,
+        "aliases": [
+          "dinosaurs",
+          "dinosaur 2000",
+          "the dinosaur movie",
+          "disney dinosaur",
+          "aladar"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Computer-made dinosaurs in front of real filmed landscapes."
+      },
+      {
+        "a": "The Black Cauldron",
+        "tier": 85,
+        "aliases": [
+          "black cauldron",
+          "black caldron",
+          "the black caldron",
+          "black couldron",
+          "the cauldron"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Cost $44 million, made $21 million, put the animation department in jeopardy."
+      },
+      {
+        "a": "Home on the Range",
+        "tier": 85,
+        "aliases": [
+          "home on range",
+          "home on the ranch",
+          "home of the range",
+          "the cow movie"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Once called Sweating Bullets."
+      },
+      {
+        "a": "Fantasia 2000",
+        "tier": 85,
+        "aliases": [
+          "fantasia two thousand",
+          "fantasia 2",
+          "fantasia two",
+          "fantasia sequel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Rescuers Down Under",
+        "tier": 85,
+        "aliases": [
+          "rescuers down under",
+          "rescuers 2",
+          "the rescuers 2",
+          "rescuers in australia",
+          "down under"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Disney's first animated feature sequel."
+      },
+      {
+        "a": "The Many Adventures of Winnie the Pooh",
+        "tier": 85,
+        "aliases": [
+          "many adventures of winnie the pooh",
+          "many adventures",
+          "adventures of winnie the pooh",
+          "the many adventures of pooh",
+          "winnie the pooh 1977",
+          "winnie the pooh and the honey tree",
+          "winnie the pooh and the blustery day",
+          "blustery day",
+          "honey tree",
+          "winnie the pooh and tigger too",
+          "tigger too"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Adventures of Ichabod and Mr. Toad",
+        "tier": 100,
+        "aliases": [
+          "ichabod and mr toad",
+          "ichabod",
+          "mr toad",
+          "legend of sleepy hollow",
+          "sleepy hollow",
+          "wind in the willows",
+          "ichabod crane",
+          "mister toad",
+          "adventures of ichabod"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Three Caballeros",
+        "tier": 100,
+        "aliases": [
+          "three caballeros",
+          "3 caballeros",
+          "caballeros",
+          "the 3 caballeros",
+          "three cabaleros",
+          "tres caballeros",
+          "los tres caballeros"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Saludos Amigos",
+        "tier": 100,
+        "aliases": [
+          "saludos",
+          "saludo amigos",
+          "saludos amigo",
+          "saludas amigos",
+          "lake titicaca",
+          "el gaucho goofy"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Built from shorts inspired by a 1941 goodwill trip to Latin America."
+      },
+      {
+        "a": "Make Mine Music",
+        "tier": 100,
+        "aliases": [
+          "make my music",
+          "make mine musical",
+          "casey at the bat",
+          "peter and the wolf",
+          "make me music",
+          "willie the whale",
+          "johnnie fedora",
+          "martins and the coys",
+          "casey at bat"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "Fun and Fancy Free",
+        "tier": 100,
+        "aliases": [
+          "fun & fancy free",
+          "fun and fancy",
+          "fancy free",
+          "mickey and the beanstalk",
+          "bongo",
+          "fun fancy free"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Part of it is based on a Sinclair Lewis story about a bear."
+      },
+      {
+        "a": "Melody Time",
+        "tier": 100,
+        "aliases": [
+          "melody times",
+          "johnny appleseed",
+          "pecos bill",
+          "little toot",
+          "melodytime",
+          "once upon a wintertime",
+          "bumble boogie",
+          "blame it on the samba"
+        ],
+        "src": [
+          0,
+          1,
+          6
+        ],
+        "note": "Packs in Johnny Appleseed, Pecos Bill and Little Toot."
+      }
+    ]
+  },
+  {
+    "id": "wildcard-jackbox-games",
+    "category": "wildcard",
+    "prompt": "Name a Jackbox party game.",
+    "hint": "Not a whole pack. Sequels count as the original.",
+    "rule": "Accept any party game made by Jackbox Games that is out by January 2027: every game inside the Party Packs 1 to 12, the Naughty Pack and the Party Starter, plus its standalone party games. A sequel, remaster or spinoff counts as the original game (Fibbage 4 is Fibbage, Dirty Drawful is Drawful), and a Survey Scramble mode such as Hilo counts as Survey Scramble. Reject the names of packs and bundles, the studio's solo mobile apps (Clone Booth, Word Puttz), games it only published (My Arms Are Longer Now) and the Jellyvision era quiz licenses.",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.jackboxgames.com/games",
+        "title": "Games, Jackbox Games"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Jackbox_Party_Pack",
+        "title": "The Jackbox Party Pack, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jackbox_Games",
+        "title": "Jackbox Games, Wikipedia"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/packs/the-jackbox-party-pack-12",
+        "title": "The Jackbox Party Pack 12, Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/trivia-murder-party-3",
+        "title": "Trivia Murder Party 3, Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/fakin-it-xl",
+        "title": "Fakin' It XL, Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/ydkj-classic",
+        "title": "YDKJ Classic, Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/the-jackbox-party-pack-2/bidiots",
+        "title": "Bidiots, Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/the-jackbox-party-pack-5/zeeple-dome",
+        "title": "Zeeple Dome, Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/the-jackbox-party-pack-2/bomb-corp",
+        "title": "Bomb Corp., Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/the-jackbox-party-pack-9/quixort",
+        "title": "Quixort, Jackbox Games"
+      },
+      {
+        "url": "https://www.jackboxgames.com/games/the-jackbox-survey-scramble",
+        "title": "The Jackbox Survey Scramble, Jackbox Games"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Quiplash",
+        "tier": 10,
+        "aliases": [
+          "quip lash",
+          "quiplash 2",
+          "quiplash 3",
+          "quiplash xl",
+          "quiplash 2 interlashional",
+          "interlashional",
+          "quiplas",
+          "quiplsh",
+          "quiplash 1",
+          "quiplash two",
+          "quiplash three",
+          "jackbox quiplash"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Crowdfunded in 2015. It asked for $15,000 and got over $30,000."
+      },
+      {
+        "a": "Drawful",
+        "tier": 10,
+        "aliases": [
+          "drawful 2",
+          "drawful animate",
+          "dirty drawful",
+          "drawfull",
+          "draw full",
+          "drawful 1",
+          "draw ful",
+          "drawful two",
+          "jackbox drawful"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The original gave you one color. The sequel sprang for two."
+      },
+      {
+        "a": "Fibbage",
+        "tier": 10,
+        "aliases": [
+          "fibbage xl",
+          "fibbage 2",
+          "fibbage 3",
+          "fibbage 4",
+          "fibage",
+          "fibbage enough about you",
+          "enough about you",
+          "fibbidge",
+          "fibbage 1",
+          "fibbige",
+          "fibbage two",
+          "fibbage three",
+          "fibbage four",
+          "jackbox fibbage"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Trivia Murder Party",
+        "tier": 30,
+        "aliases": [
+          "tmp",
+          "trivia murder party 2",
+          "trivia murder party 3",
+          "murder party",
+          "murder trivia",
+          "tmp2",
+          "tmp 2",
+          "tmp3",
+          "tmp 3",
+          "trivia murder",
+          "murder trivia party",
+          "trivia party",
+          "trivia murder party two",
+          "trivia murder party three",
+          "tmp1",
+          "jackbox trivia murder party",
+          "trivia murdr party"
+        ],
+        "src": [
+          0,
+          1,
+          4
+        ],
+        "note": "The third one is set at a summer camp called Camp Mass Acres."
+      },
+      {
+        "a": "Tee K.O.",
+        "tier": 30,
+        "aliases": [
+          "tko",
+          "tee ko",
+          "t ko",
+          "teeko",
+          "tee ko 2",
+          "tee k o 2",
+          "tko 2",
+          "t shirt game",
+          "tshirt game",
+          "shirt game",
+          "the shirt one",
+          "tee knockout",
+          "tea ko",
+          "tee ko two",
+          "jackbox tee ko",
+          "jackbox tko"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "You can order the shirts for real afterward."
+      },
+      {
+        "a": "Fakin' It",
+        "tier": 30,
+        "aliases": [
+          "fakin it",
+          "faking it",
+          "fakin it xl",
+          "fakin it all night long",
+          "faking it xl",
+          "faking it all night long",
+          "fake it",
+          "fakin",
+          "fakin it 2",
+          "the faker",
+          "all night long"
+        ],
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "a": "You Don't Know Jack",
+        "tier": 30,
+        "aliases": [
+          "ydkj",
+          "you dont know jack 2015",
+          "you dont know jack full stream",
+          "full stream",
+          "ydkj classic",
+          "you don t know jack",
+          "dont know jack",
+          "ydkj full stream",
+          "ydkj 2015",
+          "you dont know jack party",
+          "ydkj party",
+          "ydkj 2011",
+          "ydkj 2012",
+          "you dont know jack 2011",
+          "headrush",
+          "you dont know jack headrush",
+          "ydkj headrush",
+          "you dont know jack the ride",
+          "ydkj the ride",
+          "ydkj vol 1",
+          "ydkj vol 2",
+          "ydkj vol 3",
+          "ydkj vol 4",
+          "ydkj 2",
+          "ydkj 3",
+          "ydkj sports",
+          "ydkj movies",
+          "ydkj television",
+          "ydkj offline",
+          "5th dementia",
+          "fifth dementia",
+          "lost gold",
+          "louder faster funnier",
+          "ydkj facebook",
+          "ydkj 5",
+          "ydkj 6",
+          "ydkj vol 5",
+          "ydkj vol 6",
+          "ydkj volume 1",
+          "ydkj volume 2",
+          "ydkj volume 3",
+          "ydkj volume 4",
+          "ydkj volume 6",
+          "ydkj volume 5"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "note": "The Chicago studio has made these since 1995, when it was called Jellyvision."
+      },
+      {
+        "a": "Mad Verse City",
+        "tier": 30,
+        "aliases": [
+          "rap battle",
+          "the rap one",
+          "rap game",
+          "robot rap",
+          "mad verse",
+          "madverse city",
+          "mad vers city",
+          "rap battle game",
+          "robot rap battle",
+          "mad city",
+          "rapping robots"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A text to speech voice performs your verses for you."
+      },
+      {
+        "a": "Push the Button",
+        "tier": 60,
+        "aliases": [
+          "push button",
+          "press the button",
+          "the spaceship one",
+          "push da button",
+          "spaceship game",
+          "ptb"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Patently Stupid",
+        "tier": 60,
+        "aliases": [
+          "patently stupid inventions",
+          "invention game",
+          "patent game",
+          "the invention one",
+          "patent stupid",
+          "patiently stupid",
+          "inventions",
+          "shark tank game"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Guesspionage",
+        "tier": 60,
+        "aliases": [
+          "guess pionage",
+          "guessionage",
+          "guespionage",
+          "guesspionnage",
+          "percentage game",
+          "guess the percentage",
+          "guess espionage",
+          "guessplonage"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Survive the Internet",
+        "tier": 60,
+        "aliases": [
+          "survive internet",
+          "surviving the internet",
+          "internet game",
+          "the internet one",
+          "sti",
+          "survive the web"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Job Job",
+        "tier": 60,
+        "aliases": [
+          "jobjob",
+          "job interview game",
+          "the interview one",
+          "job",
+          "interview game",
+          "job game",
+          "the job one"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Split the Room",
+        "tier": 60,
+        "aliases": [
+          "split room",
+          "splitting the room",
+          "split the vote",
+          "split a room",
+          "divide the room"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Joke Boat",
+        "tier": 60,
+        "aliases": [
+          "jokeboat",
+          "the joke one",
+          "joke game",
+          "joke ship",
+          "the boat one",
+          "comedy boat",
+          "jokes boat"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Champ'd Up",
+        "tier": 60,
+        "aliases": [
+          "champd up",
+          "champed up",
+          "champ up",
+          "champ d up",
+          "champs up",
+          "chomped up",
+          "champion game",
+          "chump d up",
+          "champt up"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Blather 'Round",
+        "tier": 60,
+        "aliases": [
+          "blather round",
+          "blather around",
+          "blatherround",
+          "blather",
+          "blather rounds",
+          "blabber round",
+          "blather all round"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Monster Seeking Monster",
+        "tier": 60,
+        "aliases": [
+          "monsters seeking monsters",
+          "monster dating game",
+          "monster dating",
+          "msm",
+          "the monster one",
+          "monster game",
+          "monster seeks monster",
+          "monster looking for monster"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Talking Points",
+        "tier": 60,
+        "aliases": [
+          "talking point",
+          "powerpoint game",
+          "slideshow game",
+          "the powerpoint one",
+          "talk points"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "You give a speech over slides you have never seen."
+      },
+      {
+        "a": "Dictionarium",
+        "tier": 60,
+        "aliases": [
+          "dictionary game",
+          "the dictionary one",
+          "dictionary",
+          "dictionarum",
+          "dictionairium",
+          "dictionareum"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Earwax",
+        "tier": 60,
+        "aliases": [
+          "ear wax",
+          "sound effects game",
+          "sound effect game",
+          "earwacks"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bracketeering",
+        "tier": 85,
+        "aliases": [
+          "bracketering",
+          "bracketeer",
+          "brackets",
+          "bracketeers",
+          "bracketing"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Seats up to 16, and your jokes go into a tournament."
+      },
+      {
+        "a": "Role Models",
+        "tier": 85,
+        "aliases": [
+          "role model",
+          "rolemodels",
+          "roll models"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Bidiots",
+        "tier": 85,
+        "aliases": [
+          "bidiot",
+          "biddiots",
+          "bid iots"
+        ],
+        "src": [
+          0,
+          1,
+          7
+        ],
+        "note": "Run out of money and you can call Predatory Loans."
+      },
+      {
+        "a": "Zeeple Dome",
+        "tier": 85,
+        "aliases": [
+          "zeepledome",
+          "zeeple",
+          "zeple dome",
+          "zeppel dome",
+          "zeple",
+          "zeebo dome",
+          "people dome",
+          "zeeble dome"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ],
+        "note": "Prizes are paid in Zubabucks."
+      },
+      {
+        "a": "Civic Doodle",
+        "tier": 85,
+        "aliases": [
+          "civic doodles",
+          "civic",
+          "city doodle"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Weapons Drawn",
+        "tier": 85,
+        "aliases": [
+          "weapon drawn",
+          "weapons drawing",
+          "weapons draw",
+          "draw weapons"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Poll Mine",
+        "tier": 85,
+        "aliases": [
+          "poll mine",
+          "pole mine",
+          "poll mines",
+          "pollmine"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Wheel of Enormous Proportions",
+        "tier": 85,
+        "aliases": [
+          "wheel of enormous proportions",
+          "the wheel",
+          "wheel",
+          "wheel of proportions",
+          "enormous wheel",
+          "wheel of enormous",
+          "big wheel"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "The Devils and the Details",
+        "tier": 85,
+        "aliases": [
+          "devils and the details",
+          "devils and details",
+          "devil in the details",
+          "devils in the details",
+          "devil and the details",
+          "devils"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A family of devils tries to finish the chores."
+      },
+      {
+        "a": "Junktopia",
+        "tier": 85,
+        "aliases": [
+          "junk topia",
+          "junkotopia",
+          "junk utopia"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Roomerang",
+        "tier": 85,
+        "aliases": [
+          "room erang",
+          "roomarang",
+          "roomrang"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Nonsensory",
+        "tier": 85,
+        "aliases": [
+          "nonsensery",
+          "non sensory",
+          "nonsense ory",
+          "nonsensary",
+          "nonsensor"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Quixort",
+        "tier": 85,
+        "aliases": [
+          "quixsort",
+          "quicksort",
+          "quick sort",
+          "quizort",
+          "quixort forever",
+          "quiksort",
+          "kwixort"
+        ],
+        "src": [
+          0,
+          1,
+          10
+        ],
+        "note": "Trivia answers fall from the top as blocks, and robots guide them down."
+      },
+      {
+        "a": "Dodo Re Mi",
+        "tier": 85,
+        "aliases": [
+          "dodo re me",
+          "do do re mi",
+          "dodoremi",
+          "dodo",
+          "dodo rei mi",
+          "do re mi"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "FixyText",
+        "tier": 85,
+        "aliases": [
+          "fixy text",
+          "fix a text",
+          "fixie text",
+          "fixy",
+          "fixi text",
+          "fixtext"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hypnotorious",
+        "tier": 85,
+        "aliases": [
+          "hypnotorius",
+          "hypno",
+          "hypnotoriuos"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Timejinx",
+        "tier": 85,
+        "aliases": [
+          "time jinx",
+          "timejinks",
+          "time jinks",
+          "timejynx"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Lie Swatter",
+        "tier": 85,
+        "aliases": [
+          "lieswatter",
+          "fly swatter",
+          "lie swater",
+          "lies swatter",
+          "swatter",
+          "lie swat"
+        ],
+        "src": [
+          0,
+          1,
+          2
+        ],
+        "note": "Began as a single player phone app. The pack version takes up to 100 people."
+      },
+      {
+        "a": "The Jackbox Survey Scramble",
+        "tier": 85,
+        "aliases": [
+          "survey scramble",
+          "jackbox survey scramble",
+          "hilo",
+          "jackbox survey",
+          "survey scrambled",
+          "scramble",
+          "bounce",
+          "squares",
+          "speed",
+          "dares",
+          "dash"
+        ],
+        "src": [
+          0,
+          1,
+          2,
+          11
+        ]
+      },
+      {
+        "a": "Bomb Corp.",
+        "tier": 100,
+        "aliases": [
+          "bomb corp",
+          "bomb corporation",
+          "bombcorp",
+          "bomb corps",
+          "bomb squad"
+        ],
+        "src": [
+          0,
+          1,
+          9
+        ],
+        "note": "Everyone wins or loses together. You play an intern."
+      },
+      {
+        "a": "Word Spud",
+        "tier": 100,
+        "aliases": [
+          "wordspud",
+          "word spuds",
+          "spud",
+          "word potato"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Doominate",
+        "tier": 100,
+        "aliases": [
+          "doom inate",
+          "dominate",
+          "doominated",
+          "doomin8"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Round one: ruin something nice. Final round: unruin it."
+      },
+      {
+        "a": "Hear Say",
+        "tier": 100,
+        "aliases": [
+          "hearsay",
+          "heresay",
+          "here say",
+          "hear hear"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Cookie Haus",
+        "tier": 100,
+        "aliases": [
+          "cookie house",
+          "cookiehaus",
+          "cookie hause"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A client wants a cookie. You pick the shape, the sprinkles and the name."
+      },
+      {
+        "a": "Suspectives",
+        "tier": 100,
+        "aliases": [
+          "suspective",
+          "suspects",
+          "suspectives game",
+          "suspecktives"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Legends of Trivia",
+        "tier": 100,
+        "aliases": [
+          "legend of trivia",
+          "trivia legends",
+          "trivia legend",
+          "legends trivia"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "We Forgot a Card",
+        "tier": 100,
+        "aliases": [
+          "forgot a card",
+          "we forgot the card",
+          "i forgot a card",
+          "we forgot card"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "In the final round you write what a talking plushie says when its string is pulled."
+      },
+      {
+        "a": "MegaPals",
+        "tier": 100,
+        "aliases": [
+          "mega pals",
+          "megapal",
+          "mega pal",
+          "megapalls",
+          "megafriends"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Debate and Switch",
+        "tier": 100,
+        "aliases": [
+          "debate & switch",
+          "debate n switch",
+          "debate",
+          "bait and switch",
+          "debate switch"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ],
+        "note": "The topic gets switched halfway through your argument."
+      },
+      {
+        "a": "Hyperface",
+        "tier": 100,
+        "aliases": [
+          "hyper face",
+          "hyperfaces",
+          "hyper faces",
+          "face warp"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Idol Factions",
+        "tier": 100,
+        "aliases": [
+          "idle factions",
+          "idol faction",
+          "idol fractions",
+          "idols",
+          "factions"
+        ],
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Let Me Finish",
+        "tier": 100,
+        "aliases": [
+          "lemme finish",
+          "let me finnish",
+          "let us finish",
+          "let me finish game",
+          "let him finish"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildcard-dnd-classes",
+    "category": "wildcard",
+    "prompt": "Name a Dungeons & Dragons class.",
+    "hint": "Base class, any edition. Its co-creator took classes here.",
+    "rule": "Accept any class from any edition of D&D: the classes in the edition tables and text of the Wikipedia list (including Basic Set classes such as Elf, 2nd edition specialist wizards, and NPC classes), the classes on the D&D Beyond classes page, sidekick classes, setting classes, the monster classes of Basic D&D (Orc, Goblin, Centaur), and classes from Dragon magazine as indexed by DragonDex. As a courtesy also accept the Dungeon Master's Guide prestige classes and the others the Wikipedia article names. A variant of a class counts as that class (Cloistered Cleric, Battle Sorcerer), and a subclass that shares its idea with a listed class counts as that class (Divine Soul, Psi Warrior). Battle Master is so close to Battlecaster that it scores as Fighter, its parent class. Reject other 5th edition subclasses (Circle of the Moon, Oath of Vengeance), 4th edition class builds, kits, paragon paths, homebrew, and species that were never a class (tiefling, dragonborn).",
+    "checked": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Character_class_(Dungeons_%26_Dragons)",
+        "title": "Character class (Dungeons & Dragons), Wikipedia"
+      },
+      {
+        "url": "https://www.dndbeyond.com/classes",
+        "title": "Classes, D&D Beyond"
+      },
+      {
+        "url": "https://www.enworld.org/threads/rpg-evolution-dont-play-this-class.697636/",
+        "title": "RPG Evolution: Don't Play This Class!, EN World"
+      },
+      {
+        "url": "https://www.enworld.org/threads/rank-the-3-5e-dmg-prestige-classes.62617/",
+        "title": "Rank the 3.5e DMG Prestige Classes, EN World"
+      },
+      {
+        "url": "https://www.enworld.org/threads/dragon-magic.174438/page-2",
+        "title": "Dragon Magic, EN World"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dark_Sun",
+        "title": "Dark Sun, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gary_Gygax",
+        "title": "Gary Gygax, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unearthed_Arcana",
+        "title": "Unearthed Arcana, Wikipedia"
+      },
+      {
+        "url": "https://www.enworld.org/threads/ad-d-1e-alternate-classes.207400/",
+        "title": "AD&D 1e Alternate Classes, EN World"
+      },
+      {
+        "url": "https://www.enworld.org/goto/post?id=8831343",
+        "title": "Best NPC Classes (Dragon Magazine), EN World"
+      },
+      {
+        "url": "https://www.enworld.org/threads/dragon-compendium-volume-one.160310/",
+        "title": "Dragon Compendium, Volume One, EN World"
+      },
+      {
+        "url": "https://dungeonsanddragonsfan.com/all-dnd-5e-classes-subclasses-complete-guide/",
+        "title": "All DnD 5e Classes and Subclasses, Dungeons & Dragons Fan"
+      },
+      {
+        "url": "https://www.enworld.org/threads/dragon-compendium-classes-which-would-you-allow.174904/",
+        "title": "Dragon Compendium Classes, EN World"
+      },
+      {
+        "url": "https://www.aeolia.net/dragondex/articles-subject.html",
+        "title": "DragonDex, index of Dragon magazine by subject"
+      },
+      {
+        "url": "https://www.enworld.org/threads/roll-of-classes-classes-available-throughout-d-ds-different-editions.268782/page-2",
+        "title": "Roll of Classes, EN World"
+      },
+      {
+        "url": "https://www.enworld.org/threads/list-of-official-wotc-classes.193342/",
+        "title": "List of Official WotC Classes, EN World"
+      },
+      {
+        "url": "https://www.enworld.org/threads/new-classes-in-basic-d-d.82872/",
+        "title": "New Classes in Basic D&D, EN World"
+      },
+      {
+        "url": "https://www.dndbeyond.com/posts/906-how-to-play-sidekicks-like-heroes-in-tashas",
+        "title": "How to Play Sidekicks Like Heroes, D&D Beyond"
+      }
+    ],
+    "answers": [
+      {
+        "a": "Wizard",
+        "tier": 10,
+        "aliases": [
+          "wizards",
+          "wiz",
+          "wizzard",
+          "wizerd",
+          "wizard of high sorcery",
+          "white robe",
+          "red robe",
+          "black robe",
+          "domain wizard",
+          "wizard class",
+          "pyrogean wizard",
+          "specialist wizard",
+          "specialist mage"
+        ],
+        "src": [
+          0,
+          1,
+          15,
+          13,
+          14
+        ],
+        "note": "Screen Rant ranked it the most powerful of the twelve core classes in fifth edition."
+      },
+      {
+        "a": "Rogue",
+        "tier": 10,
+        "aliases": [
+          "rogues",
+          "rouge",
+          "rouges",
+          "rouge class",
+          "wilderness rogue"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "Second most created class on D&D Beyond in a 2017 count, behind Fighter."
+      },
+      {
+        "a": "Bard",
+        "tier": 10,
+        "aliases": [
+          "bards",
+          "the bard",
+          "bardd",
+          "bardic sage",
+          "savage bard",
+          "divine bard",
+          "bard class"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "In first edition you had to be a fighter, then a thief, before you could be a bard."
+      },
+      {
+        "a": "Fighter",
+        "tier": 10,
+        "aliases": [
+          "fighters",
+          "fighting man",
+          "fightingman",
+          "fighting men",
+          "figher",
+          "battle master",
+          "fighter class"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The 1974 set called it the Fighting-Man. It was one of only three classes."
+      },
+      {
+        "a": "Barbarian",
+        "tier": 30,
+        "aliases": [
+          "barbarians",
+          "barb",
+          "barbarien",
+          "barberian",
+          "barbarbian",
+          "totem barbarian",
+          "barbarian class"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ]
+      },
+      {
+        "a": "Cleric",
+        "tier": 30,
+        "aliases": [
+          "clerics",
+          "clerick",
+          "clerc",
+          "cloistered cleric",
+          "psionic cleric",
+          "good cleric",
+          "evil cleric",
+          "neutral cleric",
+          "cleric class"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ]
+      },
+      {
+        "a": "Druid",
+        "tier": 30,
+        "aliases": [
+          "druids",
+          "driud",
+          "druide",
+          "drood",
+          "druidic avenger",
+          "druid class",
+          "druid ranger"
+        ],
+        "src": [
+          0,
+          1,
+          15,
+          13
+        ],
+        "note": "Least created class on D&D Beyond in a 2017 count: 6,328 of every 100,000 characters."
+      },
+      {
+        "a": "Monk",
+        "tier": 30,
+        "aliases": [
+          "monks",
+          "munk",
+          "martial artist",
+          "monk class"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "First edition asked for 15 in three separate ability scores before you could be one."
+      },
+      {
+        "a": "Paladin",
+        "tier": 30,
+        "aliases": [
+          "paladins",
+          "pally",
+          "palidin",
+          "palladin",
+          "pala",
+          "paladin of freedom",
+          "paladin of slaughter",
+          "paladin of tyranny",
+          "paladin class"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ]
+      },
+      {
+        "a": "Ranger",
+        "tier": 30,
+        "aliases": [
+          "rangers",
+          "rangr",
+          "archer ranger",
+          "planar ranger",
+          "urban ranger",
+          "ranger class"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "Screen Rant ranked it the weakest of the twelve core classes in fifth edition."
+      },
+      {
+        "a": "Sorcerer",
+        "tier": 30,
+        "aliases": [
+          "sorcerers",
+          "sorc",
+          "sorceror",
+          "sorcerer class",
+          "sorceress",
+          "socerer",
+          "battle sorcerer"
+        ],
+        "src": [
+          0,
+          1,
+          15
+        ],
+        "note": "Third edition invented it."
+      },
+      {
+        "a": "Warlock",
+        "tier": 30,
+        "aliases": [
+          "warlocks",
+          "lock",
+          "war lock",
+          "warlok",
+          "warlock class"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Started in a 3.5 supplement called Complete Arcane."
+      },
+      {
+        "a": "Artificer",
+        "tier": 60,
+        "aliases": [
+          "artificers",
+          "artificier",
+          "artifcer",
+          "artificer class",
+          "artifacer",
+          "arti"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "First stood alone as a class in the Eberron setting."
+      },
+      {
+        "a": "Magic-User",
+        "tier": 60,
+        "aliases": [
+          "magic users",
+          "magicuser"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "The original boxed set had no Wizard, only this."
+      },
+      {
+        "a": "Thief",
+        "tier": 60,
+        "aliases": [
+          "thieves",
+          "theif",
+          "thief class",
+          "theives",
+          "burglar",
+          "psionic thief"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Added by the Greyhawk supplement as the fourth main class."
+      },
+      {
+        "a": "Warrior",
+        "tier": 60,
+        "aliases": [
+          "warriors",
+          "warier",
+          "warriar"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "In third edition this was a weaker class meant for non-player characters."
+      },
+      {
+        "a": "Assassin",
+        "tier": 60,
+        "aliases": [
+          "assassins",
+          "assasin",
+          "assasins",
+          "assassin class",
+          "asassin"
+        ],
+        "src": [
+          0,
+          3
+        ],
+        "note": "Second edition cut it, on the grounds that killing for money takes no special powers."
+      },
+      {
+        "a": "Knight",
+        "tier": 60,
+        "aliases": [
+          "knights",
+          "night",
+          "crown knight",
+          "sword knight",
+          "rose knight",
+          "knight of the rose"
+        ],
+        "src": [
+          0
+        ],
+        "note": "In the Companion Set, only a high level Fighter could become one."
+      },
+      {
+        "a": "Necromancer",
+        "tier": 60,
+        "aliases": [
+          "necromancers",
+          "necro",
+          "necromancy",
+          "necromancer wizard",
+          "nekromancer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shaman",
+        "tier": 60,
+        "aliases": [
+          "shamans",
+          "shamen",
+          "shamani",
+          "shaman class",
+          "barbarian shaman"
+        ],
+        "src": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Priest",
+        "tier": 60,
+        "aliases": [
+          "priests",
+          "specialty priest",
+          "specialist priest",
+          "priestess"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Blood Hunter",
+        "tier": 60,
+        "aliases": [
+          "blood hunters",
+          "bloodhunter",
+          "bloodhunters"
+        ],
+        "src": [
+          1,
+          11
+        ],
+        "note": "Matt Mercer made it for Critical Role. D&D Beyond carries it anyway."
+      },
+      {
+        "a": "Elf",
+        "tier": 60,
+        "aliases": [
+          "elves",
+          "elfs",
+          "elven"
+        ],
+        "src": [
+          0
+        ],
+        "note": "In the Basic Set, being an elf was the class."
+      },
+      {
+        "a": "Dwarf",
+        "tier": 60,
+        "aliases": [
+          "dwarves",
+          "dwarfs",
+          "dwarven"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Halfling",
+        "tier": 85,
+        "aliases": [
+          "halflings",
+          "hobbit",
+          "hobbits",
+          "half ling"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gnome",
+        "tier": 85,
+        "aliases": [
+          "gnomes",
+          "nome"
+        ],
+        "src": [
+          0
+        ],
+        "note": "The Rules Cyclopedia tells you to build it by editing the Halfling class."
+      },
+      {
+        "a": "Archer",
+        "tier": 60,
+        "aliases": [
+          "archers",
+          "bowman",
+          "archer class"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Debuted in Dragon 45, in an essay on missile combat."
+      },
+      {
+        "a": "Healer",
+        "tier": 60,
+        "aliases": [
+          "healers",
+          "heeler",
+          "healer class"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Hunter",
+        "tier": 60,
+        "aliases": [
+          "hunters",
+          "huntress"
+        ],
+        "src": [
+          1,
+          8
+        ]
+      },
+      {
+        "a": "Witch",
+        "tier": 60,
+        "aliases": [
+          "witches",
+          "witch class"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Printed in the fifth issue of Dragon magazine as a random encounter."
+      },
+      {
+        "a": "Alchemist",
+        "tier": 85,
+        "aliases": [
+          "alchemists",
+          "alchemy",
+          "alchamist"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Ninja",
+        "tier": 85,
+        "aliases": [
+          "ninjas",
+          "ninja class"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "The Dragon magazine version was sent in as a player class and judged far too powerful."
+      },
+      {
+        "a": "Samurai",
+        "tier": 85,
+        "aliases": [
+          "samurais",
+          "samuri",
+          "samarai"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Berserker",
+        "tier": 85,
+        "aliases": [
+          "berserkers",
+          "beserker",
+          "berzerker",
+          "bezerker"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "Dragon magazine labelled its version highly experimental."
+      },
+      {
+        "a": "Swashbuckler",
+        "tier": 85,
+        "aliases": [
+          "swashbucklers",
+          "swash buckler",
+          "swashbuckling",
+          "pirate"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Death Knight",
+        "tier": 85,
+        "aliases": [
+          "death knights",
+          "deathknight",
+          "dk"
+        ],
+        "src": [
+          1
+        ],
+        "note": "From the World of Warcraft book."
+      },
+      {
+        "a": "Demon Hunter",
+        "tier": 85,
+        "aliases": [
+          "demon hunters",
+          "demonhunter",
+          "dh"
+        ],
+        "src": [
+          1
+        ],
+        "note": "From the World of Warcraft book."
+      },
+      {
+        "a": "Evoker",
+        "tier": 85,
+        "aliases": [
+          "evokers",
+          "evocation wizard",
+          "evocation"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Illusionist",
+        "tier": 85,
+        "aliases": [
+          "illusionists",
+          "illusion wizard",
+          "ilusionist"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Conjurer",
+        "tier": 85,
+        "aliases": [
+          "conjuror",
+          "summoner",
+          "summoners",
+          "conjurers",
+          "conjuration wizard"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Abjurer",
+        "tier": 100,
+        "aliases": [
+          "abjurers",
+          "abjuration wizard",
+          "abjuration"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Diviner",
+        "tier": 100,
+        "aliases": [
+          "diviners",
+          "divination wizard",
+          "divination"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Enchanter",
+        "tier": 85,
+        "aliases": [
+          "enchanters",
+          "enchantress",
+          "enchantment wizard"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Transmuter",
+        "tier": 100,
+        "aliases": [
+          "transmuters",
+          "transmutation wizard",
+          "transmutation"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Psion",
+        "tier": 85,
+        "aliases": [
+          "psions",
+          "psionicist",
+          "psionic",
+          "psionics",
+          "psychic"
+        ],
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "a": "Mystic",
+        "tier": 85,
+        "aliases": [
+          "mystics",
+          "the mystic",
+          "mystic class",
+          "mistic"
+        ],
+        "src": [
+          0,
+          7
+        ],
+        "note": "Its fifth edition version was a 28 page playtest from March 2017."
+      },
+      {
+        "a": "Gunslinger",
+        "tier": 85,
+        "aliases": [
+          "gunslingers",
+          "gun slinger",
+          "gunman"
+        ],
+        "src": [
+          1,
+          11
+        ]
+      },
+      {
+        "a": "Warlord",
+        "tier": 85,
+        "aliases": [
+          "warlords",
+          "war lord"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "Began life as the Marshal in third edition's Miniatures Handbook."
+      },
+      {
+        "a": "Cavalier",
+        "tier": 85,
+        "aliases": [
+          "cavaliers",
+          "cavaleer",
+          "cavalry",
+          "elven cavalier"
+        ],
+        "src": [
+          0,
+          7,
+          8
+        ],
+        "note": "Unearthed Arcana made the Paladin a type of this in 1985."
+      },
+      {
+        "a": "Anti-Paladin",
+        "tier": 85,
+        "aliases": [
+          "antipaladin",
+          "antipaladins",
+          "evil paladin",
+          "anti paladins"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Dragon magazine gave the DM pages of advice on playing one."
+      },
+      {
+        "a": "Blackguard",
+        "tier": 85,
+        "aliases": [
+          "blackguards",
+          "black guard",
+          "blaggard"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Scout",
+        "tier": 85,
+        "aliases": [
+          "scouts",
+          "scout class"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Avenger",
+        "tier": 85,
+        "aliases": [
+          "avengers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Warden",
+        "tier": 85,
+        "aliases": [
+          "wardens",
+          "wardin"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Vampire",
+        "tier": 85,
+        "aliases": [
+          "vampires",
+          "kindred",
+          "vampire class"
+        ],
+        "src": [
+          0,
+          1
+        ],
+        "note": "A playable class in fourth edition's Heroes of Shadow."
+      },
+      {
+        "a": "Jester",
+        "tier": 85,
+        "aliases": [
+          "jesters",
+          "clown",
+          "fool",
+          "joker"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Eldritch Knight",
+        "tier": 85,
+        "aliases": [
+          "eldritch knights",
+          "eldrich knight",
+          "ek"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Arcane Trickster",
+        "tier": 85,
+        "aliases": [
+          "arcane tricksters",
+          "trickster",
+          "arcane trixter"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Arcane Archer",
+        "tier": 85,
+        "aliases": [
+          "arcane archers",
+          "arcane bowman"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Archmage",
+        "tier": 85,
+        "aliases": [
+          "archmages",
+          "arch mage"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Beastmaster",
+        "tier": 85,
+        "aliases": [
+          "beast master",
+          "beast masters",
+          "beastmasters"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Bladesinger",
+        "tier": 85,
+        "aliases": [
+          "bladesingers",
+          "blade singer",
+          "bladesinging"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Champion",
+        "tier": 85,
+        "aliases": [
+          "champions",
+          "champion fighter"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Hexblade",
+        "tier": 85,
+        "aliases": [
+          "hexblades",
+          "hex blade",
+          "hexblade warlock"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Gladiator",
+        "tier": 85,
+        "aliases": [
+          "gladiators",
+          "gladiater"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Dark Sun's second edition rules had a class for fighting as entertainment."
+      },
+      {
+        "a": "Duelist",
+        "tier": 85,
+        "aliases": [
+          "duelists",
+          "duellist",
+          "dualist"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Shadowdancer",
+        "tier": 100,
+        "aliases": [
+          "shadowdancers",
+          "shadow dancer"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Dragon Disciple",
+        "tier": 100,
+        "aliases": [
+          "dragon disciples",
+          "draconic disciple"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Dwarven Defender",
+        "tier": 100,
+        "aliases": [
+          "dwarven defenders",
+          "dwarf defender"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Hierophant",
+        "tier": 100,
+        "aliases": [
+          "hierophants",
+          "heirophant"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Horizon Walker",
+        "tier": 100,
+        "aliases": [
+          "horizon walkers",
+          "horizonwalker"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Loremaster",
+        "tier": 100,
+        "aliases": [
+          "loremasters",
+          "lore master"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Mystic Theurge",
+        "tier": 100,
+        "aliases": [
+          "mystic theurges",
+          "theurge"
+        ],
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "a": "Red Wizard",
+        "tier": 100,
+        "aliases": [
+          "red wizards",
+          "red wizard of thay"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Thaumaturgist",
+        "tier": 100,
+        "aliases": [
+          "thaumaturgists",
+          "thaumaturge"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Blighter",
+        "tier": 100,
+        "aliases": [
+          "blighters"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shifter",
+        "tier": 100,
+        "aliases": [
+          "shifters",
+          "shape shifter",
+          "shapeshifter"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Verdant Lord",
+        "tier": 100,
+        "aliases": [
+          "verdant lords"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Divine Champion",
+        "tier": 100,
+        "aliases": [
+          "divine champions"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Cerebremancer",
+        "tier": 100,
+        "aliases": [
+          "cerebremancers",
+          "cerebromancer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Elocater",
+        "tier": 100,
+        "aliases": [
+          "elocaters",
+          "elocator"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Fochlucan Lyrist",
+        "tier": 100,
+        "aliases": [
+          "fochlucan lyrists",
+          "lyrist",
+          "fochlucan"
+        ],
+        "src": [
+          0
+        ],
+        "note": "A prestige class from Complete Adventurer."
+      },
+      {
+        "a": "Chameleon",
+        "tier": 100,
+        "aliases": [
+          "chameleons",
+          "camelion"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Acrobat",
+        "tier": 85,
+        "aliases": [
+          "acrobats",
+          "thief acrobat",
+          "thief acrobats"
+        ],
+        "src": [
+          0,
+          7
+        ]
+      },
+      {
+        "a": "Shugenja",
+        "tier": 100,
+        "aliases": [
+          "shukenja",
+          "shugenjas",
+          "shukenjas"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Sohei",
+        "tier": 100,
+        "aliases": [
+          "soheis",
+          "warrior monk"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Kensai",
+        "tier": 100,
+        "aliases": [
+          "kensei",
+          "kensais",
+          "sword saint"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Bushi",
+        "tier": 100,
+        "aliases": [
+          "bushis"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wu Jen",
+        "tier": 100,
+        "aliases": [
+          "wujen",
+          "wu jens"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Yakuza",
+        "tier": 100,
+        "aliases": [
+          "yakuzas",
+          "yakusa"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Filed under Thief in 1985's Oriental Adventures."
+      },
+      {
+        "a": "Tinker",
+        "tier": 100,
+        "aliases": [
+          "tinkers",
+          "tinkerer",
+          "tinker gnome"
+        ],
+        "src": [
+          0
+        ],
+        "note": "From Dragonlance Adventures."
+      },
+      {
+        "a": "Runecaster",
+        "tier": 100,
+        "aliases": [
+          "runecasters",
+          "rune caster"
+        ],
+        "src": [
+          0
+        ],
+        "note": "From the Vikings Campaign Sourcebook."
+      },
+      {
+        "a": "Dimensionalist",
+        "tier": 100,
+        "aliases": [
+          "dimensionalists"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Elementalist",
+        "tier": 85,
+        "aliases": [
+          "elementalists",
+          "elemental mage",
+          "elementalist wizard"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Force Mage",
+        "tier": 100,
+        "aliases": [
+          "force mages"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Geomancer",
+        "tier": 100,
+        "aliases": [
+          "geomancers",
+          "geomancy"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mentalist",
+        "tier": 100,
+        "aliases": [
+          "mentalists"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shadow Mage",
+        "tier": 100,
+        "aliases": [
+          "shadow mages"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Song Mage",
+        "tier": 100,
+        "aliases": [
+          "song mages"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wild Mage",
+        "tier": 85,
+        "aliases": [
+          "wild mages",
+          "wild magic",
+          "wild magic sorcerer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Crusader",
+        "tier": 85,
+        "aliases": [
+          "crusaders",
+          "crusader class"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Manteis",
+        "tier": 100,
+        "aliases": [
+          "mantis",
+          "manties"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Guilder",
+        "tier": 100,
+        "aliases": [
+          "guilders"
+        ],
+        "src": [
+          0
+        ],
+        "note": "From the Birthright setting."
+      },
+      {
+        "a": "Trader",
+        "tier": 100,
+        "aliases": [
+          "traders",
+          "dune trader",
+          "dune traders"
+        ],
+        "src": [
+          0,
+          5
+        ],
+        "note": "Added by Dark Sun's Dune Trader supplement. One class ability is having useful contacts."
+      },
+      {
+        "a": "Anchorite",
+        "tier": 100,
+        "aliases": [
+          "anchorites",
+          "ankorite"
+        ],
+        "src": [
+          0
+        ],
+        "note": "From the Ravenloft setting."
+      },
+      {
+        "a": "Arcanist",
+        "tier": 85,
+        "aliases": [
+          "arcanists",
+          "arcanist class"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Templar",
+        "tier": 85,
+        "aliases": [
+          "templars",
+          "templar class"
+        ],
+        "src": [
+          5
+        ],
+        "note": "Dark Sun's are the servants of the sorcerer-kings."
+      },
+      {
+        "a": "Defiler",
+        "tier": 100,
+        "aliases": [
+          "defilers"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Preserver",
+        "tier": 100,
+        "aliases": [
+          "preservers"
+        ],
+        "src": [
+          5
+        ]
+      },
+      {
+        "a": "Beguiler",
+        "tier": 100,
+        "aliases": [
+          "beguilers",
+          "beguilder"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dragon Shaman",
+        "tier": 100,
+        "aliases": [
+          "dragon shamans"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Duskblade",
+        "tier": 100,
+        "aliases": [
+          "duskblades",
+          "dusk blade"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Ardent",
+        "tier": 100,
+        "aliases": [
+          "ardents"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Divine Mind",
+        "tier": 100,
+        "aliases": [
+          "divine minds"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Favored Soul",
+        "tier": 100,
+        "aliases": [
+          "favoured soul",
+          "favored souls",
+          "divine soul"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lurk",
+        "tier": 100,
+        "aliases": [
+          "lurks",
+          "lurker"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Spellthief",
+        "tier": 100,
+        "aliases": [
+          "spellthieves",
+          "spell thief"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Warmage",
+        "tier": 100,
+        "aliases": [
+          "warmages",
+          "war mage",
+          "battle mage",
+          "battlemage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Eidolon",
+        "tier": 100,
+        "aliases": [
+          "eidolons",
+          "eidoloncer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Noble",
+        "tier": 85,
+        "aliases": [
+          "nobles",
+          "nobleman"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Archivist",
+        "tier": 100,
+        "aliases": [
+          "archivists"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Binder",
+        "tier": 100,
+        "aliases": [
+          "binders"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Factotum",
+        "tier": 100,
+        "aliases": [
+          "factotums",
+          "factotem"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Incarnate",
+        "tier": 100,
+        "aliases": [
+          "incarnates"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Marshal",
+        "tier": 100,
+        "aliases": [
+          "marshals",
+          "marshall"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Psychic Warrior",
+        "tier": 100,
+        "aliases": [
+          "psychic warriors",
+          "psi warrior",
+          "psywar"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Shadowcaster",
+        "tier": 100,
+        "aliases": [
+          "shadowcasters",
+          "shadow caster"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Soulborn",
+        "tier": 100,
+        "aliases": [
+          "soul born",
+          "soulborns"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Soulknife",
+        "tier": 100,
+        "aliases": [
+          "soulknives",
+          "soul knife"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Swordsage",
+        "tier": 100,
+        "aliases": [
+          "swordsages",
+          "sword sage"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Totemist",
+        "tier": 100,
+        "aliases": [
+          "totemists",
+          "totem warrior"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Truenamer",
+        "tier": 100,
+        "aliases": [
+          "truenamers",
+          "true namer"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Warblade",
+        "tier": 100,
+        "aliases": [
+          "warblades",
+          "war blade"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Wilder",
+        "tier": 100,
+        "aliases": [
+          "wilders"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Soulcaster",
+        "tier": 100,
+        "aliases": [
+          "soulcasters",
+          "soul caster"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Adept",
+        "tier": 100,
+        "aliases": [
+          "adepts"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Aristocrat",
+        "tier": 100,
+        "aliases": [
+          "aristocrats"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Commoner",
+        "tier": 85,
+        "aliases": [
+          "commoners",
+          "peasant",
+          "villager"
+        ],
+        "src": [
+          0,
+          2
+        ],
+        "note": "An official third edition class, for people with no class."
+      },
+      {
+        "a": "Expert",
+        "tier": 100,
+        "aliases": [
+          "experts"
+        ],
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "a": "Invoker",
+        "tier": 100,
+        "aliases": [
+          "invokers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Battlemind",
+        "tier": 100,
+        "aliases": [
+          "battleminds",
+          "battle mind"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Fourth edition's psionic defender, from Player's Handbook 3."
+      },
+      {
+        "a": "Runepriest",
+        "tier": 100,
+        "aliases": [
+          "runepriests",
+          "rune priest"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Seeker",
+        "tier": 100,
+        "aliases": [
+          "seekers"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Swordmage",
+        "tier": 100,
+        "aliases": [
+          "swordmages",
+          "sword mage"
+        ],
+        "src": [
+          0
+        ],
+        "note": "From the fourth edition Forgotten Realms Player's Guide."
+      },
+      {
+        "a": "Spellscarred",
+        "tier": 100,
+        "aliases": [
+          "spell scarred"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Fourth edition only let you reach it by multiclassing."
+      },
+      {
+        "a": "Dragonfire Adept",
+        "tier": 100,
+        "aliases": [
+          "dragonfire adepts",
+          "dragon fire adept"
+        ],
+        "src": [
+          4
+        ],
+        "note": "The only new base class in the book Dragon Magic."
+      },
+      {
+        "a": "Magus",
+        "tier": 85,
+        "aliases": [
+          "magi",
+          "maguses"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Pugilist",
+        "tier": 100,
+        "aliases": [
+          "pugilists",
+          "boxer",
+          "brawler"
+        ],
+        "src": [
+          1
+        ],
+        "note": "D&D Beyond describes it as a streetfighter."
+      },
+      {
+        "a": "Illrigger",
+        "tier": 100,
+        "aliases": [
+          "illriggers",
+          "ill rigger"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Monster Hunter",
+        "tier": 100,
+        "aliases": [
+          "monster hunters",
+          "monster slayer"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Captain",
+        "tier": 100,
+        "aliases": [
+          "captains"
+        ],
+        "src": [
+          1
+        ],
+        "note": "From The Lord of the Rings Roleplaying, on D&D Beyond."
+      },
+      {
+        "a": "Messenger",
+        "tier": 100,
+        "aliases": [
+          "messengers"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Scholar",
+        "tier": 100,
+        "aliases": [
+          "scholars"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Treasure Hunter",
+        "tier": 100,
+        "aliases": [
+          "treasure hunters"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Scribe",
+        "tier": 100,
+        "aliases": [
+          "scribes"
+        ],
+        "src": [
+          2,
+          9
+        ]
+      },
+      {
+        "a": "Idiot",
+        "tier": 100,
+        "aliases": [
+          "idiots",
+          "the idiot"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Printed in the third issue of Dragon magazine as a specialist you could hire."
+      },
+      {
+        "a": "Astrologer",
+        "tier": 100,
+        "aliases": [
+          "astrologers",
+          "astrologist"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Death Master",
+        "tier": 100,
+        "aliases": [
+          "deathmaster",
+          "death masters"
+        ],
+        "src": [
+          2,
+          8
+        ]
+      },
+      {
+        "a": "Bandit",
+        "tier": 100,
+        "aliases": [
+          "bandits"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Bounty Hunter",
+        "tier": 85,
+        "aliases": [
+          "bounty hunters",
+          "bountyhunter"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Mariner",
+        "tier": 100,
+        "aliases": [
+          "mariners",
+          "sailor"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Corsair",
+        "tier": 100,
+        "aliases": [
+          "corsairs"
+        ],
+        "src": [
+          8,
+          9
+        ]
+      },
+      {
+        "a": "Merchant",
+        "tier": 100,
+        "aliases": [
+          "merchants"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Sentinel",
+        "tier": 100,
+        "aliases": [
+          "sentinels"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Oracle",
+        "tier": 85,
+        "aliases": [
+          "oracles"
+        ],
+        "src": [
+          9
+        ],
+        "note": "At level one it could mostly dowse for water, oil or metals."
+      },
+      {
+        "a": "Incantatrix",
+        "tier": 100,
+        "aliases": [
+          "incantrix",
+          "incantatrixes"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Lycanthrope",
+        "tier": 100,
+        "aliases": [
+          "lycanthropes",
+          "werewolf"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Smith",
+        "tier": 100,
+        "aliases": [
+          "smiths",
+          "blacksmith"
+        ],
+        "src": [
+          9
+        ]
+      },
+      {
+        "a": "Battle Dancer",
+        "tier": 100,
+        "aliases": [
+          "battledancer",
+          "battle dancers"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Mountebank",
+        "tier": 100,
+        "aliases": [
+          "mountebanks",
+          "con man"
+        ],
+        "src": [
+          10,
+          12
+        ]
+      },
+      {
+        "a": "Savant",
+        "tier": 100,
+        "aliases": [
+          "savants"
+        ],
+        "src": [
+          12
+        ]
+      },
+      {
+        "a": "Sha'ir",
+        "tier": 100,
+        "aliases": [
+          "shair",
+          "sha ir",
+          "shi ar"
+        ],
+        "src": [
+          10,
+          12
+        ]
+      },
+      {
+        "a": "Urban Druid",
+        "tier": 100,
+        "aliases": [
+          "urban druids",
+          "city druid"
+        ],
+        "src": [
+          9,
+          10,
+          12
+        ]
+      },
+      {
+        "a": "Mage",
+        "tier": 30,
+        "aliases": [
+          "mages"
+        ],
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "a": "Magician",
+        "tier": 85,
+        "aliases": [
+          "magicians"
+        ],
+        "src": [
+          0
+        ],
+        "note": "From the Birthright setting."
+      },
+      {
+        "a": "Dread Necromancer",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          15
+        ]
+      },
+      {
+        "a": "Spirit Shaman",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          0,
+          15
+        ]
+      },
+      {
+        "a": "Spellcaster",
+        "tier": 85,
+        "aliases": [
+          "spell caster",
+          "caster",
+          "sidekick"
+        ],
+        "src": [
+          17
+        ],
+        "note": "One of three sidekick types, for when the party adopts an NPC."
+      },
+      {
+        "a": "Accountant",
+        "tier": 100,
+        "aliases": [
+          "accounting"
+        ],
+        "src": [
+          13
+        ],
+        "note": "Dragon 48 billed it as the character that really counts."
+      },
+      {
+        "a": "Anarch",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Ancestral Speaker",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Arcane Disciple",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Aspirant",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Battlecaster",
+        "tier": 100,
+        "aliases": [
+          "battle caster"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Benevolent",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Bodyguard",
+        "tier": 85,
+        "aliases": [
+          "body guard"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Bureaucrat",
+        "tier": 100,
+        "aliases": [
+          "beaurocrat",
+          "bureacrat"
+        ],
+        "src": [
+          13
+        ],
+        "note": "Dragon 74 covered this and the Politician in one article."
+      },
+      {
+        "a": "Charlatan",
+        "tier": 85,
+        "aliases": [
+          "charlaten"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Commander",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Corrupter",
+        "tier": 100,
+        "aliases": [
+          "corruptor"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Deathwalker",
+        "tier": 100,
+        "aliases": [
+          "death walker"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Despot",
+        "tier": 100,
+        "aliases": [
+          "despots"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Dreamer",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Enforcer",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Entertainer",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Escrimador",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Evangelist",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Exoticist",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Fencer",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Filidh",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Fleshcrafter",
+        "tier": 100,
+        "aliases": [
+          "flesh crafter"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Geisya",
+        "tier": 100,
+        "aliases": [
+          "geisha",
+          "geishas"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Halfling Guardian",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Hopeless",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ],
+        "note": "From a Dragon 96 article called Rules To Lose By."
+      },
+      {
+        "a": "Horseman",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Huntsman",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Jock",
+        "tier": 100,
+        "aliases": [
+          "jocks"
+        ],
+        "src": [
+          13
+        ],
+        "note": "Dragon 72 introduced it in an article titled Duh Jock."
+      },
+      {
+        "a": "Metal Master",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Mother",
+        "tier": 100,
+        "aliases": [
+          "mom",
+          "mothers"
+        ],
+        "src": [
+          13
+        ],
+        "note": "Dragon 238 introduced it in an article titled Mommy Dearest."
+      },
+      {
+        "a": "Piao Shih",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Politician",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Shield Bearer",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Soul Reaper",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Street Avenger",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Sumotori",
+        "tier": 100,
+        "aliases": [
+          "sumo",
+          "sumo wrestler"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Survivalist",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Taltos",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Targetteer",
+        "tier": 100,
+        "aliases": [
+          "targeteer"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Timelord",
+        "tier": 100,
+        "aliases": [
+          "time lord"
+        ],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Wild Defender",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Wild Monk",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Wild Reaper",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Wind Walker",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Winter Warden",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Witch Doctor",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Magewright",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          13
+        ]
+      },
+      {
+        "a": "Orc",
+        "tier": 85,
+        "aliases": [
+          "orcs",
+          "ork"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Goblin",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Kobold",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Hobgoblin",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Gnoll",
+        "tier": 100,
+        "aliases": [
+          "gnolls"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Bugbear",
+        "tier": 100,
+        "aliases": [
+          "bug bear"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Ogre",
+        "tier": 100,
+        "aliases": [
+          "ogres"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Troll",
+        "tier": 100,
+        "aliases": [
+          "trolls"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Rake",
+        "tier": 100,
+        "aliases": [
+          "rakes"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Forester",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Thug",
+        "tier": 85,
+        "aliases": [
+          "thugs"
+        ],
+        "src": [
+          14,
+          16,
+          15
+        ]
+      },
+      {
+        "a": "Merchant-Prince",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Halfling Master",
+        "tier": 100,
+        "aliases": [
+          "hin master"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Dwarf-Cleric",
+        "tier": 100,
+        "aliases": [
+          "dwarven cleric"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Desert Druid",
+        "tier": 100,
+        "aliases": [
+          "dervish"
+        ],
+        "src": [
+          14,
+          16
+        ]
+      },
+      {
+        "a": "Wicca",
+        "tier": 100,
+        "aliases": [
+          "wiccan",
+          "wiccas"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Rakasta",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Shadow Elf",
+        "tier": 100,
+        "aliases": [
+          "shadow elves",
+          "shadow elf shaman"
+        ],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Elven Mage",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Handler",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Geometer",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          14
+        ]
+      },
+      {
+        "a": "Sky Gnome",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Sphinx",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Gremlin",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Nagpa",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Treant",
+        "tier": 100,
+        "aliases": [
+          "ent"
+        ],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Pooka",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Sidhe",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Hsiao",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Centaur",
+        "tier": 85,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Wereshark",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Werebear",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Wereboar",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Weretiger",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Merfolk",
+        "tier": 85,
+        "aliases": [
+          "mermaid",
+          "merman"
+        ],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Triton",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Erudite",
+        "tier": 100,
+        "aliases": [],
+        "src": [
+          15
+        ]
+      },
+      {
+        "a": "Master",
+        "tier": 100,
+        "aliases": [
+          "dragonlance master"
+        ],
+        "src": [
+          15
+        ],
+        "note": "From the Dragonlance line."
+      }
+    ]
   }
 ]

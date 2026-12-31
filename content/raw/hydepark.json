@@ -5547,5 +5547,6333 @@
     "note": "Split a building with Arizona and New Mexico."
    }
   ]
+ },
+ {
+  "id": "hydepark-presidential-libraries",
+  "category": "hydepark",
+  "prompt": "Name a US president with his own library or museum.",
+  "hint": "Obama's is on Stony Island. House museums and plans count.",
+  "rule": "Accept any US president with a library, museum, presidential center or preserved home, open to the public or officially planned, devoted to him. A president's site shared with his family counts (the Adamses). That covers every president through Donald Trump except Zachary Taylor, for whom no museum or library was found. Reject Taylor, vice presidents, Confederate and foreign presidents, and university presidents.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Presidential_library_system",
+    "title": "Presidential library system, Wikipedia"
+   },
+   {
+    "url": "https://www.nps.gov/adam/index.htm",
+    "title": "Adams National Historical Park, National Park Service"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Monticello",
+    "title": "Monticello, Wikipedia"
+   },
+   {
+    "url": "https://www.montpelier.org/",
+    "title": "James Madison's Montpelier"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Hermitage_(Nashville,_Tennessee)",
+    "title": "The Hermitage, Wikipedia"
+   },
+   {
+    "url": "https://www.nps.gov/mava/index.htm",
+    "title": "Martin Van Buren National Historic Site, National Park Service"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Grouseland",
+    "title": "Grouseland, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sherwood_Forest_Plantation",
+    "title": "Sherwood Forest Plantation, Wikipedia"
+   },
+   {
+    "url": "https://jameskpolk.com/",
+    "title": "President James K. Polk Home and Museum"
+   },
+   {
+    "url": "https://www.aurorahistoricalsociety.com/",
+    "title": "Aurora Historical Society"
+   },
+   {
+    "url": "https://www.nhstateparks.org/find-parks-trails/franklin-pierce-homestead-historic-site",
+    "title": "Franklin Pierce Homestead Historic Site, New Hampshire State Parks"
+   },
+   {
+    "url": "https://www.lancasterhistory.org/places/wheatland/",
+    "title": "President James Buchanan's Wheatland, LancasterHistory"
+   },
+   {
+    "url": "https://www.nps.gov/jaga/index.htm",
+    "title": "James A. Garfield National Historic Site, National Park Service"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chester_Alan_Arthur_State_Historic_Site",
+    "title": "Chester Alan Arthur State Historic Site, Wikipedia"
+   },
+   {
+    "url": "https://newjersey.news12.com/2026/09/06/grover-cleveland-presidential-library-in-caldwell-expands-public-hours/4xMLndVQWoKWKVUFtdVrLp",
+    "title": "Grover Cleveland Presidential Library in Caldwell expands public hours, News 12 New Jersey"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Benjamin_Harrison_Presidential_Site",
+    "title": "Benjamin Harrison Presidential Site, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/William_Howard_Taft_National_Historic_Site",
+    "title": "William Howard Taft National Historic Site, Wikipedia"
+   },
+   {
+    "url": "https://www.wlrn.org/national-politics/2026-03-31/what-to-know-about-trumps-future-presidential-library-which-he-says-may-be-a-hotel",
+    "title": "What to know about Trump's future presidential library, NPR via WLRN"
+   },
+   {
+    "url": "https://www.fox29.com/news/biden-presidential-center-coming-delawares-wilmington-public-library",
+    "title": "Biden Presidential Center coming to Wilmington Public Library, FOX 29"
+   },
+   {
+    "url": "https://mckinleymuseum.org/",
+    "title": "McKinley Presidential Library and Museum"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Vernon",
+    "title": "Mount Vernon, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Barack Obama",
+    "tier": 10,
+    "aliases": [
+     "obama",
+     "barack",
+     "barack h obama",
+     "barack hussein obama",
+     "obama center",
+     "obama presidential center",
+     "obamma",
+     "barrack obama"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Built on a new model: the National Archives keeps the records, and they are digital."
+   },
+   {
+    "a": "Abraham Lincoln",
+    "tier": 10,
+    "aliases": [
+     "lincoln",
+     "abe lincoln",
+     "abe",
+     "honest abe",
+     "lincon",
+     "abraham lincon",
+     "lincoln library"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Run by the State of Illinois in Springfield, not by the National Archives."
+   },
+   {
+    "a": "John F. Kennedy",
+    "tier": 10,
+    "aliases": [
+     "jfk",
+     "kennedy",
+     "john kennedy",
+     "john fitzgerald kennedy",
+     "jack kennedy",
+     "kenedy",
+     "jf kennedy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "George Washington",
+    "tier": 30,
+    "aliases": [
+     "washington",
+     "george w",
+     "mount vernon",
+     "mt vernon",
+     "gw",
+     "washinton"
+    ],
+    "src": [
+     0,
+     20
+    ],
+    "note": "The library at Mount Vernon opened in 2013. A museum there has his dentures."
+   },
+   {
+    "a": "Ronald Reagan",
+    "tier": 30,
+    "aliases": [
+     "reagan",
+     "ronald regan",
+     "regan",
+     "ronnie reagan",
+     "raegan",
+     "ronald raegan"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Franklin D. Roosevelt",
+    "tier": 30,
+    "aliases": [
+     "fdr",
+     "franklin roosevelt",
+     "franklin delano roosevelt",
+     "fd roosevelt",
+     "franklin d",
+     "franklin rosevelt"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The first official one, dedicated in 1941. It is in Hyde Park, New York."
+   },
+   {
+    "a": "Bill Clinton",
+    "tier": 30,
+    "aliases": [
+     "clinton",
+     "william clinton",
+     "william j clinton",
+     "william jefferson clinton",
+     "bill clintin",
+     "clinton center"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "George W. Bush",
+    "tier": 30,
+    "aliases": [
+     "w",
+     "dubya",
+     "gwb",
+     "bush jr",
+     "bush 43",
+     "w bush",
+     "george bush jr",
+     "george walker bush",
+     "bush junior",
+     "younger bush"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Donald Trump",
+    "tier": 30,
+    "aliases": [
+     "trump",
+     "donald j trump",
+     "donald",
+     "the donald",
+     "djt",
+     "trump library"
+    ],
+    "src": [
+     0,
+     17
+    ],
+    "note": "Planned for downtown Miami. He has said it will most likely be a hotel."
+   },
+   {
+    "a": "Richard Nixon",
+    "tier": 30,
+    "aliases": [
+     "nixon",
+     "richard m nixon",
+     "tricky dick",
+     "dick nixon",
+     "nixen",
+     "richard nixen"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Privately run until the National Archives took over in 2007."
+   },
+   {
+    "a": "Joe Biden",
+    "tier": 60,
+    "aliases": [
+     "biden",
+     "joseph biden",
+     "joseph r biden",
+     "joe b",
+     "bidden",
+     "biden center"
+    ],
+    "src": [
+     0,
+     18
+    ],
+    "note": "Planned for the existing Wilmington Public Library on Rodney Square."
+   },
+   {
+    "a": "Thomas Jefferson",
+    "tier": 60,
+    "aliases": [
+     "jefferson",
+     "tom jefferson",
+     "tj",
+     "monticello",
+     "jeffersen",
+     "t jefferson"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Jimmy Carter",
+    "tier": 60,
+    "aliases": [
+     "carter",
+     "james carter",
+     "james earl carter",
+     "jimmy",
+     "jimmy cater",
+     "carter center"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "George H. W. Bush",
+    "tier": 60,
+    "aliases": [
+     "hw",
+     "hw bush",
+     "ghwb",
+     "bush sr",
+     "h w bush",
+     "bush 41",
+     "george bush sr",
+     "bush senior",
+     "george herbert walker bush",
+     "george hw bush",
+     "elder bush"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lyndon B. Johnson",
+    "tier": 60,
+    "aliases": [
+     "lbj",
+     "lyndon johnson",
+     "lyndon baines johnson",
+     "lyndon",
+     "linden johnson",
+     "lb johnson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Harry S. Truman",
+    "tier": 60,
+    "aliases": [
+     "truman",
+     "harry truman",
+     "harry s",
+     "trueman",
+     "harry trueman"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dwight D. Eisenhower",
+    "tier": 60,
+    "aliases": [
+     "eisenhower",
+     "ike",
+     "dwight eisenhower",
+     "dwight",
+     "eisenhauer",
+     "eisenhour",
+     "eisenhowser"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Theodore Roosevelt",
+    "tier": 60,
+    "aliases": [
+     "teddy roosevelt",
+     "teddy",
+     "tr",
+     "ted roosevelt",
+     "t roosevelt",
+     "theodore",
+     "teddy rosevelt"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Opened on July 4, 2026 in Medora, North Dakota."
+   },
+   {
+    "a": "Gerald Ford",
+    "tier": 60,
+    "aliases": [
+     "ford",
+     "gerald r ford",
+     "jerry ford",
+     "gerry ford",
+     "gerald",
+     "ford library"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Library in Ann Arbor, museum in Grand Rapids."
+   },
+   {
+    "a": "John Adams",
+    "tier": 60,
+    "aliases": [
+     "adams senior",
+     "the first adams",
+     "old house at peace field",
+     "peacefield"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ulysses S. Grant",
+    "tier": 60,
+    "aliases": [
+     "grant",
+     "ulysses grant",
+     "us grant",
+     "ulysses",
+     "ulisses grant",
+     "ulysses s"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Holds 15,000 linear feet of material, in Starkville, Mississippi."
+   },
+   {
+    "a": "Andrew Jackson",
+    "tier": 60,
+    "aliases": [
+     "jackson",
+     "a jackson",
+     "old hickory",
+     "andy jackson",
+     "the hermitage",
+     "hermitage"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Herbert Hoover",
+    "tier": 85,
+    "aliases": [
+     "hoover",
+     "herbert",
+     "herbert c hoover",
+     "herbert clark hoover",
+     "hover"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Woodrow Wilson",
+    "tier": 85,
+    "aliases": [
+     "wilson",
+     "woodrow",
+     "thomas woodrow wilson",
+     "willson",
+     "woodro wilson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "James Madison",
+    "tier": 85,
+    "aliases": [
+     "madison",
+     "jimmy madison",
+     "montpelier",
+     "j madison",
+     "maddison"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "James Monroe",
+    "tier": 85,
+    "aliases": [
+     "monroe",
+     "j monroe",
+     "munroe",
+     "james munroe",
+     "monro"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "John Quincy Adams",
+    "tier": 85,
+    "aliases": [
+     "jqa",
+     "quincy adams",
+     "quincy",
+     "john q adams",
+     "john q",
+     "jq adams"
+    ],
+    "src": [
+     1
+    ],
+    "note": "His birthplace is next door to his father's. The Stone Library holds up to 14,000 books."
+   },
+   {
+    "a": "William Howard Taft",
+    "tier": 85,
+    "aliases": [
+     "taft",
+     "william taft",
+     "wh taft",
+     "howard taft",
+     "big bill taft",
+     "william h taft"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Andrew Johnson",
+    "tier": 85,
+    "aliases": [
+     "andy johnson",
+     "andrew j",
+     "andrew jonson",
+     "andrew johnston"
+    ],
+    "src": [
+     0
+    ],
+    "note": "In Tusculum, Tennessee, on a college campus."
+   },
+   {
+    "a": "Calvin Coolidge",
+    "tier": 85,
+    "aliases": [
+     "coolidge",
+     "silent cal",
+     "calvin",
+     "cal coolidge",
+     "cooledge",
+     "coolige"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Housed in Forbes Library, the public library of Northampton, Massachusetts."
+   },
+   {
+    "a": "William McKinley",
+    "tier": 85,
+    "aliases": [
+     "mckinley",
+     "mckinnley",
+     "mc kinley",
+     "bill mckinley",
+     "mckinly",
+     "william mckinnley"
+    ],
+    "src": [
+     0,
+     19
+    ],
+    "note": "The museum in Canton, Ohio also has a planetarium."
+   },
+   {
+    "a": "Martin Van Buren",
+    "tier": 85,
+    "aliases": [
+     "van buren",
+     "mvb",
+     "vanburen",
+     "martin vanburen",
+     "lindenwald",
+     "van beuren"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "James K. Polk",
+    "tier": 85,
+    "aliases": [
+     "polk",
+     "james polk",
+     "jk polk",
+     "j polk",
+     "james knox polk",
+     "pollk"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Grover Cleveland",
+    "tier": 85,
+    "aliases": [
+     "cleveland",
+     "grover",
+     "stephen grover cleveland",
+     "g cleveland",
+     "cleavland",
+     "grover cleavland"
+    ],
+    "src": [
+     14
+    ],
+    "note": "His museum is in Caldwell, New Jersey, and opens three hours at a time."
+   },
+   {
+    "a": "Rutherford B. Hayes",
+    "tier": 100,
+    "aliases": [
+     "hayes",
+     "rutherford hayes",
+     "rutherford",
+     "rb hayes",
+     "rutherford b",
+     "hays",
+     "rutherford hays"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Warren G. Harding",
+    "tier": 85,
+    "aliases": [
+     "harding",
+     "warren harding",
+     "warren g",
+     "wg harding",
+     "hardin",
+     "warren hardin"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Set to open in spring 2020. It opened in May 2021."
+   },
+   {
+    "a": "James A. Garfield",
+    "tier": 85,
+    "aliases": [
+     "garfield",
+     "james garfield",
+     "ja garfield",
+     "garfeild",
+     "james garfeild"
+    ],
+    "src": [
+     12
+    ],
+    "note": "The nine rooms his wife added are billed as the first presidential memorial library."
+   },
+   {
+    "a": "James Buchanan",
+    "tier": 100,
+    "aliases": [
+     "buchanan",
+     "buchannan",
+     "j buchanan",
+     "james buchannan",
+     "wheatland",
+     "buchanon"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "John Tyler",
+    "tier": 100,
+    "aliases": [
+     "tyler",
+     "j tyler",
+     "john tylor",
+     "tylor",
+     "president tyler",
+     "sherwood forest"
+    ],
+    "src": [
+     7
+    ],
+    "note": "The house is called Sherwood Forest. Interior tours are by appointment."
+   },
+   {
+    "a": "Millard Fillmore",
+    "tier": 100,
+    "aliases": [
+     "fillmore",
+     "millard",
+     "filmore",
+     "millard filmore",
+     "millard fillmoor"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Franklin Pierce",
+    "tier": 100,
+    "aliases": [
+     "pierce",
+     "f pierce",
+     "peirce",
+     "franklin peirce",
+     "frank pierce",
+     "pierce manse"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "William Henry Harrison",
+    "tier": 100,
+    "aliases": [
+     "whh",
+     "william harrison",
+     "wh harrison",
+     "william h harrison",
+     "tippecanoe",
+     "old tippecanoe",
+     "grouseland"
+    ],
+    "src": [
+     6
+    ],
+    "note": "His Indiana mansion, Grouseland, opened as a museum in 1911."
+   },
+   {
+    "a": "Benjamin Harrison",
+    "tier": 100,
+    "aliases": [
+     "ben harrison",
+     "b harrison",
+     "benjamin harison",
+     "benji harrison"
+    ],
+    "src": [
+     15
+    ],
+    "note": "His Indianapolis house was once a dormitory for a music school's students."
+   },
+   {
+    "a": "Chester A. Arthur",
+    "tier": 100,
+    "aliases": [
+     "arthur",
+     "chester arthur",
+     "chester",
+     "chester alan arthur",
+     "chet arthur",
+     "ca arthur"
+    ],
+    "src": [
+     13
+    ],
+    "note": "The house on view in Vermont is a replica built in 1953 from an old photograph."
+   }
+  ]
+ },
+ {
+  "id": "hydepark-k12-schools",
+  "category": "hydepark",
+  "prompt": "Name a K-12 school in or next to Hyde Park.",
+  "hint": "Kenwood, Woodlawn and Washington Park count. Open now.",
+  "rule": "Accept any public, charter, private or special education school open in the 2026 to 2027 year that serves any grade from kindergarten to 12 and sits in the Hyde Park, Kenwood, Woodlawn or Washington Park community area, or directly across a boundary street. Campuses of one charter school count as one answer. Reject closed schools (Canter, Hales Franciscan), day cares and preschools with no kindergarten, colleges, and schools in Oakland, Bronzeville, South Shore or Grand Crossing.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://api.cps.edu/schoolprofile/CPS/AllSchoolProfiles",
+    "title": "All school profiles, Chicago Public Schools"
+   },
+   {
+    "url": "https://www.isbe.net/Documents/dir_ed_entities.xls",
+    "title": "Directory of Educational Entities, Illinois State Board of Education"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/igwz-8jzy.geojson?$limit=100",
+    "title": "Community area boundaries, City of Chicago"
+   },
+   {
+    "url": "https://grad.uchicago.edu/wp-content/uploads/2025/04/Parent-Resource-Guide-2025.pdf",
+    "title": "Parent Resource Guide 2025, UChicagoGRAD"
+   },
+   {
+    "url": "https://www.privateschoolreview.com/illinois/chicago/neighborhood/woodlawn",
+    "title": "Woodlawn private schools, Private School Review"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kenwood,_Chicago",
+    "title": "Kenwood, Chicago, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Woodlawn,_Chicago",
+    "title": "Woodlawn, Chicago, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyde_Park,_Chicago",
+    "title": "Hyde Park, Chicago, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyde_Park_Academy_High_School",
+    "title": "Hyde Park Academy High School, Wikipedia"
+   },
+   {
+    "url": "https://www.uchicagocharter.org/",
+    "title": "UChicago Charter School"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dyett_High_School",
+    "title": "Dyett High School, Wikipedia"
+   },
+   {
+    "url": "https://nces.ed.gov/surveys/pss/privateschoolsearch/school_list.asp?Search=1&Zip=60637&Miles=3&NumOfStudentsRange=more&IncGrade=-1&LoGrade=-1&HiGrade=-1",
+    "title": "Private school search, National Center for Education Statistics"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/King_College_Prep",
+    "title": "King College Prep, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "University of Chicago Laboratory Schools",
+    "tier": 10,
+    "aliases": [
+     "lab",
+     "lab school",
+     "lab schools",
+     "the lab school",
+     "uchicago lab",
+     "uchicago lab school",
+     "laboratory school",
+     "laboratory schools",
+     "university of chicago lab school",
+     "u high",
+     "uhigh",
+     "university high",
+     "ucls",
+     "u of c lab",
+     "u of c lab school",
+     "u of c laboratory schools",
+     "uchicago laboratory schools",
+     "uc lab"
+    ],
+    "src": [
+     1,
+     3,
+     7
+    ],
+    "note": "John Dewey founded it in 1896. The state lists it as P through 12."
+   },
+   {
+    "a": "Kenwood Academy",
+    "tier": 10,
+    "aliases": [
+     "kenwood",
+     "kenwood high school",
+     "kenwood academy high school",
+     "kenwood high",
+     "kenwood hs",
+     "kenwood acadamy",
+     "kenwood academic center"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "A high school that starts in seventh grade."
+   },
+   {
+    "a": "Hyde Park Academy",
+    "tier": 30,
+    "aliases": [
+     "hyde park",
+     "hyde park high school",
+     "hyde park academy high school",
+     "hyde park high",
+     "hyde park hs",
+     "hyde park career academy",
+     "hpa"
+    ],
+    "src": [
+     0,
+     2,
+     8
+    ],
+    "note": "Actually in Woodlawn. It left Hyde Park in 1914 and kept the name."
+   },
+   {
+    "a": "UChicago Charter School",
+    "tier": 30,
+    "aliases": [
+     "uchicago charter",
+     "u of c charter",
+     "u of c charter school",
+     "university of chicago charter school",
+     "university of chicago charter",
+     "charter school",
+     "uchicago woodlawn",
+     "uchicago charter woodlawn",
+     "woodlawn charter",
+     "woodlawn high school",
+     "woodlawn campus",
+     "ucw",
+     "uchicago charter school woodlawn",
+     "university of chicago woodlawn",
+     "north kenwood oakland",
+     "nko",
+     "north kenwood",
+     "uchicago charter nko",
+     "donoghue",
+     "uchicago charter donoghue"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     9
+    ],
+    "note": "Three campuses. Woodlawn and North Kenwood/Oakland are the two in range."
+   },
+   {
+    "a": "William H. Ray Elementary",
+    "tier": 30,
+    "aliases": [
+     "ray",
+     "ray school",
+     "ray elementary",
+     "ray elementary school",
+     "william ray",
+     "william h ray",
+     "william h ray elementary school"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Mount Carmel High School",
+    "tier": 30,
+    "aliases": [
+     "mount carmel",
+     "mt carmel",
+     "mt carmel high school",
+     "mount caramel",
+     "carmel",
+     "mount carmel high",
+     "mchs"
+    ],
+    "src": [
+     1,
+     4,
+     6
+    ],
+    "note": "All boys, Catholic, on Dante Avenue."
+   },
+   {
+    "a": "King College Prep",
+    "tier": 30,
+    "aliases": [
+     "king",
+     "mlk",
+     "king high school",
+     "martin luther king",
+     "martin luther king jr college prep",
+     "mlk college prep",
+     "dr martin luther king jr college prep",
+     "king college preparatory",
+     "king college",
+     "kcp",
+     "martin luther king high school"
+    ],
+    "src": [
+     0,
+     2,
+     12
+    ],
+    "note": "Selective enrollment, on Drexel Boulevard in Kenwood."
+   },
+   {
+    "a": "Bret Harte Elementary",
+    "tier": 60,
+    "aliases": [
+     "bret harte",
+     "harte",
+     "harte elementary",
+     "brett hart",
+     "bret hart",
+     "bret harte school",
+     "bret harte elementary school"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Murray Language Academy",
+    "tier": 60,
+    "aliases": [
+     "murray",
+     "murray school",
+     "murray elementary",
+     "philip murray",
+     "phillip murray",
+     "phillip murray elementary language academy",
+     "language academy"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Everyone from kindergarten up takes Mandarin, French or Spanish."
+   },
+   {
+    "a": "Kozminski Community Academy",
+    "tier": 60,
+    "aliases": [
+     "kozminski",
+     "kozminsky",
+     "kozminsky school",
+     "kosminski",
+     "kozminski elementary",
+     "kozminski school",
+     "charles kozminski",
+     "kozminski academy"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Shoesmith Elementary",
+    "tier": 60,
+    "aliases": [
+     "shoesmith",
+     "beulah shoesmith",
+     "shoesmith school",
+     "shoe smith",
+     "shoesmith elementary school",
+     "beulah shoesmith elementary school"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Stops at sixth grade."
+   },
+   {
+    "a": "Akiba-Schechter Jewish Day School",
+    "tier": 60,
+    "aliases": [
+     "akiba",
+     "akiba schechter",
+     "schechter",
+     "akiba schecter",
+     "jewish day school",
+     "akiba shechter",
+     "akiba school",
+     "akiba schechter day school",
+     "solomon schechter"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Ancona School",
+    "tier": 60,
+    "aliases": [
+     "ancona",
+     "ancona montessori",
+     "ancona montessori school",
+     "the ancona school",
+     "anconna",
+     "montessori",
+     "montessori school"
+    ],
+    "src": [
+     1,
+     2,
+     3,
+     5
+    ]
+   },
+   {
+    "a": "St. Thomas the Apostle School",
+    "tier": 60,
+    "aliases": [
+     "st thomas",
+     "saint thomas",
+     "st thomas the apostle",
+     "saint thomas the apostle",
+     "st thomas school",
+     "st thomas apostle",
+     "sta",
+     "st thomas the apostle elementary"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Dyett High School for the Arts",
+    "tier": 60,
+    "aliases": [
+     "dyett",
+     "dyett high school",
+     "dyett arts",
+     "walter dyett",
+     "walter h dyett",
+     "walter henri dyett",
+     "diet high school",
+     "dyet",
+     "dyett hs",
+     "walter henri dyett high school for the arts"
+    ],
+    "src": [
+     0,
+     2,
+     10
+    ],
+    "note": "Opened in 1972 as a middle school. Named for a violinist and music teacher."
+   },
+   {
+    "a": "Andrew Carnegie Elementary",
+    "tier": 60,
+    "aliases": [
+     "carnegie",
+     "andrew carnegie",
+     "carnegie elementary",
+     "carnegie school",
+     "carnegie elementary school",
+     "carnagie"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "A regional gifted center on 61st Place."
+   },
+   {
+    "a": "Hyde Park Day School",
+    "tier": 60,
+    "aliases": [
+     "hyde park day",
+     "day school",
+     "hpds",
+     "hyde park day school chicago"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Orthogenic School",
+    "tier": 85,
+    "aliases": [
+     "o school",
+     "the o school",
+     "oschool",
+     "sonia shankman orthogenic school",
+     "sonia shankman",
+     "shankman",
+     "shankman orthogenic",
+     "orthogenic",
+     "leslie shankman school",
+     "orthagenic school"
+    ],
+    "src": [
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Emmett Till Math and Science Academy",
+    "tier": 85,
+    "aliases": [
+     "emmett till",
+     "till",
+     "till academy",
+     "emmett louis till",
+     "emmett till academy",
+     "emmet till",
+     "till elementary",
+     "mccosh",
+     "emmett louis till math and science academy",
+     "emmett till fine and performing arts"
+    ],
+    "src": [
+     0,
+     2,
+     6
+    ],
+    "note": "Till went here when it was called McCosh. Renamed for him in 2006."
+   },
+   {
+    "a": "Fiske Elementary",
+    "tier": 85,
+    "aliases": [
+     "fiske",
+     "john fiske",
+     "fisk",
+     "fiske school",
+     "fiske elementary school",
+     "john fiske elementary school"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Wadsworth Elementary",
+    "tier": 85,
+    "aliases": [
+     "wadsworth",
+     "james wadsworth",
+     "wadsworth stem",
+     "wadsworth school",
+     "wadsworth elementary school",
+     "wordsworth elementary"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Woodlawn Community School",
+    "tier": 85,
+    "aliases": [
+     "woodlawn community",
+     "woodlawn elementary",
+     "woodlawn community elementary",
+     "woodlawn community elementary school",
+     "woodlawn community academy",
+     "woodlawn elementary school"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "181 students, and it stops at sixth grade."
+   },
+   {
+    "a": "Reavis Elementary",
+    "tier": 85,
+    "aliases": [
+     "reavis",
+     "william reavis",
+     "william c reavis",
+     "reavis math and science",
+     "reavis school",
+     "reevis",
+     "reavis elementary school",
+     "reaves"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Ariel Community Academy",
+    "tier": 85,
+    "aliases": [
+     "ariel",
+     "ariel academy",
+     "ariel school",
+     "ariel elementary",
+     "arial",
+     "ariel elementary community academy",
+     "ariel investments school"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Created in 1996 with an investment firm, Ariel Investments."
+   },
+   {
+    "a": "Burke Elementary",
+    "tier": 85,
+    "aliases": [
+     "burke",
+     "edmund burke",
+     "edmond burke",
+     "burke school",
+     "burke elementary school",
+     "edmund burke elementary"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "City Elementary",
+    "tier": 85,
+    "aliases": [
+     "city elementary school",
+     "city school",
+     "city elem"
+    ],
+    "src": [
+     1,
+     3
+    ],
+    "note": "Same address as the Chicago Free School on Hyde Park Boulevard."
+   },
+   {
+    "a": "Chicago Free School",
+    "tier": 85,
+    "aliases": [
+     "free school",
+     "the free school",
+     "chicago free",
+     "the chicago free school"
+    ],
+    "src": [
+     1,
+     3,
+     11
+    ],
+    "note": "A democratic school that meets inside KAM synagogue."
+   },
+   {
+    "a": "Beasley Academic Center",
+    "tier": 85,
+    "aliases": [
+     "beasley",
+     "edward beasley",
+     "beasley magnet",
+     "beasley elementary",
+     "beasly",
+     "beasley academic",
+     "edward beasley elementary magnet academic center"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "1,177 students, more than twice as many as Dyett."
+   },
+   {
+    "a": "Carter School of Excellence",
+    "tier": 100,
+    "aliases": [
+     "carter",
+     "carter elementary",
+     "william carter",
+     "william w carter",
+     "carter school",
+     "carter elementary school",
+     "william w carter elementary school"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "CICS Washington Park",
+    "tier": 100,
+    "aliases": [
+     "cics",
+     "chicago international charter school",
+     "washington park charter",
+     "chicago international",
+     "washington park school",
+     "chicago international charter school washington park"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Village Leadership Academy",
+    "tier": 100,
+    "aliases": [
+     "it takes a village",
+     "itav",
+     "it takes a village leadership academy",
+     "village leadership",
+     "vla",
+     "it takes a village academy",
+     "it takes a village leadership academy bronzeville"
+    ],
+    "src": [
+     1,
+     5
+    ],
+    "note": "On the Cottage Grove edge of Kenwood."
+   },
+   {
+    "a": "Legacy Connections Vocational School",
+    "tier": 100,
+    "aliases": [
+     "legacy connections",
+     "legacy",
+     "legacy vocational school",
+     "vocational school",
+     "legacy connections school"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Liberty School of Christian Education",
+    "tier": 100,
+    "aliases": [
+     "liberty",
+     "liberty school",
+     "liberty christian",
+     "liberty christian school",
+     "liberty school of christian educ"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "A Baptist K through 12 on University Avenue."
+   },
+   {
+    "a": "A.S.B. Educational Institute",
+    "tier": 100,
+    "aliases": [
+     "asb",
+     "asb educational institute",
+     "asb institute",
+     "a s b",
+     "asb school"
+    ],
+    "src": [
+     1,
+     2,
+     11
+    ],
+    "note": "Eight students in the 2023 to 2024 federal count."
+   },
+   {
+    "a": "Hunter-Bolden Academy",
+    "tier": 100,
+    "aliases": [
+     "hunter bolden",
+     "hunter",
+     "bolden",
+     "bolden academy",
+     "hunter academy"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The state lists exactly one grade: twelfth."
+   },
+   {
+    "a": "Just For Kids",
+    "tier": 100,
+    "aliases": [
+     "just for kids school",
+     "just 4 kids",
+     "just for kids academy"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Preschool and kindergarten only."
+   },
+   {
+    "a": "Children's House of Miss Tammie",
+    "tier": 100,
+    "aliases": [
+     "miss tammie",
+     "childrens house",
+     "miss tammies",
+     "ms tammie",
+     "miss tammy",
+     "childrens house montessori",
+     "childrens house of miss tammy"
+    ],
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-chain-stores",
+  "category": "hydepark",
+  "prompt": "Name a chain with a location in Hyde Park.",
+  "hint": "Food, shops, banks, gyms. Closed since 2020 is fine.",
+  "rule": "A business brand with two or more locations anywhere (local or national, now or at some point since 2020) and a store, branch, office or kiosk open to customers in Hyde Park at any time since mid 2020. Hyde Park is read generously: 47th to 63rd Street, Cottage Grove to the lake, including campus and the hospital. Reject one-location businesses, two storefronts of the same business in one place (Medici), contract caterers (Aramark), and chains gone before 2020 (Treasure Island, Borders).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://data.cityofchicago.org/resource/r5kz-chrr.json?$select=doing_business_as_name,address,max(expiration_date)%20as%20e&$where=expiration_date%3E%272020-06-30%27%20and%20latitude%3E41.7785%20and%20latitude%3C41.8108%20and%20longitude%3E-87.607%20and%20longitude%3C-87.575&$group=doing_business_as_name,address&$limit=5000",
+    "title": "City of Chicago business licenses, Hyde Park and its edges, since mid 2020"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/r5kz-chrr.json?$select=doing_business_as_name,address,max(expiration_date)%20as%20e&$where=expiration_date%3E%272019-06-30%27%20and%20license_description%20not%20in(%27Peddler%20License%27)&$group=doing_business_as_name,address&$limit=200000",
+    "title": "City of Chicago business licenses, citywide, used to check for other locations"
+   },
+   {
+    "url": "https://college.uchicago.edu/sites/default/files/documents/Banking%202024.pdf",
+    "title": "Banking in Chicago 2024, The College"
+   },
+   {
+    "url": "https://bankbranchlocator.com/chase-bank-hyde-park-chicago-branch.html",
+    "title": "Chase Bank Hyde Park branch"
+   },
+   {
+    "url": "https://www.usbanklocations.com/citibank-hyde-park-branch.html",
+    "title": "Citibank Hyde Park branch and nearby banks"
+   },
+   {
+    "url": "https://branchspot.com/il/chicago/citibank/5812-s-ellis-ave/",
+    "title": "Citibank University of Chicago branch and nearby banks"
+   },
+   {
+    "url": "https://www.orangetheory.com/en-us/locations/illinois/chicago/5109-s-harper-ave",
+    "title": "Orangetheory Fitness Chicago Hyde Park"
+   },
+   {
+    "url": "https://whatnow.com/chicago/restaurants/jerk-yard-continuing-expansion-with-second-hyde-park-location/",
+    "title": "Jerk Yard Continuing Expansion, What Now Chicago"
+   },
+   {
+    "url": "https://www.ymcachicago.org/locations/south-side-ymca/",
+    "title": "South Side YMCA"
+   },
+   {
+    "url": "https://cars.superpages.com/chicago-il/bpp/dr-ami-patel-469878881",
+    "title": "Pearle Vision optometrist listing, 1200 E 53rd St"
+   },
+   {
+    "url": "https://locations.53.com/il/chicago/1420-east-53rd-street.html",
+    "title": "Fifth Third Bank Hyde Park"
+   },
+   {
+    "url": "https://www.zipcar.com/universities/university-of-chicago",
+    "title": "Zipcar at University of Chicago"
+   },
+   {
+    "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Chicago-IL-60615/042109",
+    "title": "U-Haul at Hyde Park Self Storage"
+   },
+   {
+    "url": "https://www.solasalonstudios.com/locations/hyde-park",
+    "title": "Sola Salons Hyde Park"
+   },
+   {
+    "url": "https://www.studyhotels.com/",
+    "title": "Study Hotels"
+   },
+   {
+    "url": "https://windycitytimes.com/2026/02/20/out-of-the-closet-opens-hyde-park-thrift-store-supporting-hiv-aids-services/",
+    "title": "Out of the Closet opens Hyde Park thrift store, Windy City Times"
+   },
+   {
+    "url": "https://www.athletico.com/locations/hyde-park-west/",
+    "title": "Athletico Hyde Park West"
+   },
+   {
+    "url": "https://www.statefarm.com/agent/us/il/chicago/greg-king-4t1nq1ys000",
+    "title": "State Farm agent, 5505 S Harper"
+   },
+   {
+    "url": "https://grad.uchicago.edu/wp-content/uploads/2025/04/Parent-Resource-Guide-2025.pdf",
+    "title": "UChicagoGRAD Parent Resource Guide 2025"
+   },
+   {
+    "url": "https://www.rosineyecare.com/locations/",
+    "title": "Rosin Eyecare locations"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/illinois/village-eyecare-hyde-park-23072317",
+    "title": "Village Eyecare Hyde Park"
+   },
+   {
+    "url": "https://locations.atipt.com/chicago-il-hyde-park",
+    "title": "ATI Physical Therapy Hyde Park"
+   },
+   {
+    "url": "https://www.smileobsession.com/",
+    "title": "Smile Obsession locations"
+   },
+   {
+    "url": "https://www.manusdental.com/",
+    "title": "Manus Dental locations"
+   },
+   {
+    "url": "https://howardbrown.org/locations/",
+    "title": "Howard Brown Health locations"
+   },
+   {
+    "url": "https://child-care-preschool.brighthorizons.com/IL/Chicago/uchicagodrexel/Our-Center",
+    "title": "UChicago Child Development Center Drexel, Bright Horizons"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Xponential_Fitness",
+    "title": "Xponential Fitness brands, Wikipedia"
+   },
+   {
+    "url": "https://www.jollypumpkin.com/",
+    "title": "Jolly Pumpkin locations"
+   },
+   {
+    "url": "https://www.eggholic.com/",
+    "title": "Eggholic"
+   },
+   {
+    "url": "https://www.audionova.com/",
+    "title": "AudioNova hearing centers"
+   },
+   {
+    "url": "https://www.dickeys.com/locations",
+    "title": "Dickey's Barbecue Pit locations"
+   },
+   {
+    "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$limit=5000&$select=dba_name,address,max(inspection_date)%20as%20d&$where=latitude%3E41.7785%20AND%20latitude%3C41.8105%20AND%20longitude%3E-87.607%20AND%20longitude%3C-87.575%20AND%20inspection_date%3E%272025-06-01%27&$group=dba_name,address",
+    "title": "City of Chicago food inspections, Hyde Park, since June 2025"
+   },
+   {
+    "url": "https://abc7chicago.com/post/chicago-news-new-barnes-noble-locations-2026-include-state-street-oak-park-hyde-old-orchard-mall/18362858/",
+    "title": "4 new Barnes and Noble stores coming to Chicago area in 2026, ABC7"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Target",
+    "tier": 10,
+    "aliases": [
+     "target store",
+     "targets",
+     "tarjay",
+     "the target",
+     "targt"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Trader Joe's",
+    "tier": 10,
+    "aliases": [
+     "trader joes",
+     "tjs",
+     "tj's",
+     "trader joe",
+     "traders joes",
+     "trader jos"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Starbucks",
+    "tier": 10,
+    "aliases": [
+     "sbux",
+     "starbux",
+     "starbucks coffee",
+     "starbs",
+     "star bucks"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Two on the neighborhood's main drags: 53rd Street and 55th Street."
+   },
+   {
+    "a": "Chipotle",
+    "tier": 10,
+    "aliases": [
+     "chipotle mexican grill",
+     "chipolte",
+     "chipoltle",
+     "chiptole",
+     "chipotles"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Whole Foods",
+    "tier": 30,
+    "aliases": [
+     "whole foods market",
+     "wholefoods",
+     "whole food",
+     "wfm",
+     "hole foods"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "CVS",
+    "tier": 30,
+    "aliases": [
+     "cvs pharmacy",
+     "cvs health",
+     "cvss",
+     "the cvs"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Two of them on 53rd Street, at 1228 and 1346."
+   },
+   {
+    "a": "Walgreens",
+    "tier": 30,
+    "aliases": [
+     "walgreen",
+     "wallgreens",
+     "walgreens pharmacy",
+     "wags",
+     "walgreen's"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chick-fil-A",
+    "tier": 30,
+    "aliases": [
+     "chick fil a",
+     "chickfila",
+     "chic fil a",
+     "chik fil a",
+     "cfa",
+     "chickfil a"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "At 1512 E. 53rd, the address where Bonne Sante Health Foods was licensed."
+   },
+   {
+    "a": "McDonald's",
+    "tier": 30,
+    "aliases": [
+     "mcdonalds",
+     "mcd",
+     "mcds",
+     "mickey ds",
+     "maccas",
+     "mcdonald"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Subway",
+    "tier": 30,
+    "aliases": [
+     "subway sandwiches",
+     "subways",
+     "sub way"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Has held licenses on 47th, 53rd, 57th and Cottage Grove."
+   },
+   {
+    "a": "Jimmy John's",
+    "tier": 30,
+    "aliases": [
+     "jimmy johns",
+     "jj's",
+     "jjs",
+     "jimmy john",
+     "jimmie johns"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Insomnia Cookies",
+    "tier": 30,
+    "aliases": [
+     "insomnia",
+     "insomnia cookie",
+     "insomia cookies",
+     "insomniac cookies"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Five Guys",
+    "tier": 30,
+    "aliases": [
+     "5 guys",
+     "five guys burgers",
+     "five guys burgers and fries",
+     "5guys"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sweetgreen",
+    "tier": 30,
+    "aliases": [
+     "sweet green",
+     "sweetgreens",
+     "sweet greens"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dunkin'",
+    "tier": 30,
+    "aliases": [
+     "dunkin",
+     "dunkin donuts",
+     "dunkin doughnuts",
+     "dunks",
+     "dunking donuts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Harold's Chicken",
+    "tier": 30,
+    "aliases": [
+     "harolds",
+     "harold's chicken shack",
+     "harold's",
+     "harolds chicken",
+     "harold chicken"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The 53rd Street shack is licensed as number 14."
+   },
+   {
+    "a": "Barnes & Noble",
+    "tier": 30,
+    "aliases": [
+     "barnes and noble",
+     "barnes and nobles",
+     "b and n",
+     "bn",
+     "barnes noble",
+     "campus bookstore"
+    ],
+    "src": [
+     0,
+     1,
+     32
+    ],
+    "note": "The one at 1524 E. 55th was among four announced for the Chicago area in 2026."
+   },
+   {
+    "a": "Taco Bell",
+    "tier": 30,
+    "aliases": [
+     "tacobell",
+     "tbell",
+     "t bell",
+     "taco bells"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nando's",
+    "tier": 30,
+    "aliases": [
+     "nandos",
+     "nando's peri peri",
+     "nandos peri peri",
+     "nando"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Potbelly",
+    "tier": 60,
+    "aliases": [
+     "potbellys",
+     "potbelly sandwich works",
+     "pot belly",
+     "potbelly sandwich shop"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Philz Coffee",
+    "tier": 60,
+    "aliases": [
+     "philz",
+     "phils coffee",
+     "philz cofee",
+     "phil's"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Roti",
+    "tier": 60,
+    "aliases": [
+     "roti modern mediterranean",
+     "roti mediterranean",
+     "rotis",
+     "roti mediterranean grill"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Wingstop",
+    "tier": 60,
+    "aliases": [
+     "wing stop",
+     "wingstops",
+     "wing stops"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Domino's",
+    "tier": 60,
+    "aliases": [
+     "dominos",
+     "domino's pizza",
+     "dominoes",
+     "dominos pizza"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Papa John's",
+    "tier": 60,
+    "aliases": [
+     "papa johns",
+     "papa johns pizza",
+     "papa john",
+     "papajohns"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Small Cheval",
+    "tier": 60,
+    "aliases": [
+     "cheval",
+     "small chevel",
+     "small chaval",
+     "smal cheval"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Kilwins",
+    "tier": 60,
+    "aliases": [
+     "kilwin's",
+     "killwins",
+     "kilwins chocolates",
+     "kilwins ice cream",
+     "kilwin"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stan's Donuts",
+    "tier": 60,
+    "aliases": [
+     "stans donuts",
+     "stans",
+     "stan's donuts and coffee",
+     "stans doughnuts",
+     "stan's"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Seoul Taco",
+    "tier": 60,
+    "aliases": [
+     "seoul tacos",
+     "soul taco",
+     "seol taco",
+     "seoultaco"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pret A Manger",
+    "tier": 60,
+    "aliases": [
+     "pret",
+     "pret a manger uchicago",
+     "pret manger",
+     "prets",
+     "prêt"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Garrett Popcorn",
+    "tier": 60,
+    "aliases": [
+     "garretts",
+     "garrett",
+     "garrett's popcorn",
+     "garrett popcorn shops",
+     "garret popcorn"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Giordano's",
+    "tier": 60,
+    "aliases": [
+     "giordanos",
+     "giordanos pizza",
+     "giordono's",
+     "giordano"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jewel-Osco",
+    "tier": 60,
+    "aliases": [
+     "jewel",
+     "jewels",
+     "jewel osco",
+     "osco",
+     "osco drug",
+     "the jewel",
+     "jewel food store"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ulta Beauty",
+    "tier": 60,
+    "aliases": [
+     "ulta",
+     "ulta salon",
+     "ultas",
+     "ulta cosmetics"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lululemon",
+    "tier": 60,
+    "aliases": [
+     "lulu lemon",
+     "lulu",
+     "lululemon athletica",
+     "lulus"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Marshalls",
+    "tier": 60,
+    "aliases": [
+     "marshall's",
+     "marshalls store",
+     "marshals",
+     "marshal's"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "LA Fitness",
+    "tier": 60,
+    "aliases": [
+     "l a fitness",
+     "la fit",
+     "lafitness",
+     "la fitness gym"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "AT&T",
+    "tier": 60,
+    "aliases": [
+     "att",
+     "at and t",
+     "at t",
+     "at&t store"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "T-Mobile",
+    "tier": 60,
+    "aliases": [
+     "t mobile",
+     "tmobile",
+     "t-mobile store",
+     "tmobil"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Verizon",
+    "tier": 60,
+    "aliases": [
+     "verizon wireless",
+     "verizon store",
+     "verison",
+     "verizon premium retailer"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chase Bank",
+    "tier": 60,
+    "aliases": [
+     "chase",
+     "jp morgan chase",
+     "jpmorgan chase",
+     "jpmorgan",
+     "chase bank branch"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Citibank",
+    "tier": 60,
+    "aliases": [
+     "citi",
+     "citi bank",
+     "citi group",
+     "citybank"
+    ],
+    "src": [
+     2,
+     4,
+     5
+    ],
+    "note": "One branch sits on campus, at 5812 S. Ellis."
+   },
+   {
+    "a": "Bank of America",
+    "tier": 60,
+    "aliases": [
+     "bofa",
+     "boa",
+     "b of a",
+     "bank america"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "a": "BP",
+    "tier": 60,
+    "aliases": [
+     "bp gas",
+     "bp gas station",
+     "amoco",
+     "british petroleum",
+     "am pm",
+     "ampm",
+     "bp ampm"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The 47th Street station is still licensed under the name Woodlawn Amoco."
+   },
+   {
+    "a": "UPS Store",
+    "tier": 60,
+    "aliases": [
+     "ups",
+     "the ups store",
+     "ups stores",
+     "united parcel service"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The 53rd Street store's license ran out in 2021. The current one is on 63rd."
+   },
+   {
+    "a": "FedEx Office",
+    "tier": 60,
+    "aliases": [
+     "fedex",
+     "fed ex",
+     "kinkos",
+     "fedex kinkos",
+     "fedex print",
+     "fedex office and print"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Hyatt Place",
+    "tier": 60,
+    "aliases": [
+     "hyatt",
+     "the hyatt",
+     "hyatt hotel",
+     "hyatt place chicago south"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Akira",
+    "tier": 60,
+    "aliases": [
+     "akira chicago",
+     "shop akira",
+     "akiras",
+     "akira clothing"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Orangetheory",
+    "tier": 60,
+    "aliases": [
+     "orange theory",
+     "orangetheory fitness",
+     "otf",
+     "orange theory fitness"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Michaels",
+    "tier": 60,
+    "aliases": [
+     "michael's",
+     "michaels craft store",
+     "michaels arts and crafts",
+     "micheals",
+     "michaels stores"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The craft store by Whole Foods. Its license ran out in 2022."
+   },
+   {
+    "a": "Office Depot",
+    "tier": 60,
+    "aliases": [
+     "officedepot",
+     "office depo",
+     "office depot officemax",
+     "office max",
+     "officemax"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Its license at 5420 S. Lake Park ran out in February 2024."
+   },
+   {
+    "a": "Ace Hardware",
+    "tier": 60,
+    "aliases": [
+     "ace",
+     "elston ace hardware",
+     "ace hardware store",
+     "elston ace",
+     "aces hardware"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Capital One Cafe",
+    "tier": 60,
+    "aliases": [
+     "capital one",
+     "capitol one",
+     "capitol one cafe",
+     "cap one",
+     "capital one bank"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Panera Bread",
+    "tier": 60,
+    "aliases": [
+     "panera",
+     "panara",
+     "panera cafe",
+     "paneras"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Both licensed locations are in the hospital buildings on Maryland."
+   },
+   {
+    "a": "Baskin-Robbins",
+    "tier": 85,
+    "aliases": [
+     "baskin robbins",
+     "baskin",
+     "baskins",
+     "31 flavors",
+     "baskin robins"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jet's Pizza",
+    "tier": 85,
+    "aliases": [
+     "jets",
+     "jets pizza",
+     "jet's",
+     "jet pizza"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pizza Capri",
+    "tier": 85,
+    "aliases": [
+     "capri",
+     "pizza capris",
+     "capri pizza",
+     "piza capri"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Te'amo Boba Bar",
+    "tier": 85,
+    "aliases": [
+     "teamo",
+     "te amo",
+     "teamo boba",
+     "te amo boba",
+     "te'amo",
+     "te amo boba bar"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sip & Savor",
+    "tier": 85,
+    "aliases": [
+     "sip and savor",
+     "sip n savor",
+     "sip savor",
+     "sip and savour"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bob's Pizza",
+    "tier": 85,
+    "aliases": [
+     "bobs",
+     "bobs pizza",
+     "bob's",
+     "bob pizza"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "La Boulangerie",
+    "tier": 85,
+    "aliases": [
+     "boulangerie",
+     "la boulangerie and co",
+     "la boulongerie",
+     "la boulangerie bakery"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "5 Rabanitos",
+    "tier": 85,
+    "aliases": [
+     "cinco rabanitos",
+     "five rabanitos",
+     "rabanitos",
+     "5 rabanitos hyde park",
+     "los rabanitos"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Strings Ramen",
+    "tier": 85,
+    "aliases": [
+     "strings",
+     "string's",
+     "string ramen",
+     "strings ramen shop"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jerk Yard",
+    "tier": 85,
+    "aliases": [
+     "the jerk yard",
+     "jerkyard",
+     "jerk yards"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ],
+    "note": "A second Hyde Park spot is planned for the old Ja' Grill space on Harper Court."
+   },
+   {
+    "a": "Poke Poke",
+    "tier": 85,
+    "aliases": [
+     "pokepoke",
+     "poke poke bowl",
+     "pokey pokey"
+    ],
+    "src": [
+     1,
+     31
+    ]
+   },
+   {
+    "a": "Popeyes",
+    "tier": 85,
+    "aliases": [
+     "popeye's",
+     "popeyes chicken",
+     "popeyes louisiana kitchen",
+     "popeye"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Planet Fitness",
+    "tier": 85,
+    "aliases": [
+     "planet fit",
+     "planetfitness",
+     "planet fitness gym"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "At 1301 E. 47th. Ross is at 1300."
+   },
+   {
+    "a": "Pure Barre",
+    "tier": 85,
+    "aliases": [
+     "purebarre",
+     "pure bar",
+     "pure barre hyde park",
+     "barre"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "CorePower Yoga",
+    "tier": 85,
+    "aliases": [
+     "corepower",
+     "core power",
+     "core power yoga",
+     "cpy"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cheetah Gym",
+    "tier": 85,
+    "aliases": [
+     "cheetah",
+     "cheeta gym",
+     "cheetahs gym"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "StretchLab",
+    "tier": 85,
+    "aliases": [
+     "stretch lab",
+     "stretchlabs",
+     "the stretch lab"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "YogaSix",
+    "tier": 85,
+    "aliases": [
+     "yoga six",
+     "yoga 6",
+     "y6",
+     "yogasix hyde park"
+    ],
+    "src": [
+     0,
+     26
+    ]
+   },
+   {
+    "a": "YMCA",
+    "tier": 85,
+    "aliases": [
+     "the y",
+     "south side ymca",
+     "y m c a",
+     "ymca gym"
+    ],
+    "src": [
+     0,
+     8
+    ],
+    "note": "The South Side Y is at 63rd and Stony Island."
+   },
+   {
+    "a": "Binny's",
+    "tier": 85,
+    "aliases": [
+     "binnys",
+     "binny's beverage depot",
+     "binnys beverage",
+     "binneys"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ross",
+    "tier": 85,
+    "aliases": [
+     "ross dress for less",
+     "ross store",
+     "ross stores"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Walmart",
+    "tier": 85,
+    "aliases": [
+     "wal mart",
+     "walmart neighborhood market",
+     "wallmart",
+     "walmart grocery"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The Neighborhood Market at 47th and Cottage Grove. The license ran out in January 2025."
+   },
+   {
+    "a": "Family Dollar",
+    "tier": 85,
+    "aliases": [
+     "familydollar",
+     "family dolar",
+     "family dollar store"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "GNC",
+    "tier": 85,
+    "aliases": [
+     "general nutrition center",
+     "general nutrition centers",
+     "general nutrition",
+     "gnc vitamins"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Xfinity",
+    "tier": 85,
+    "aliases": [
+     "comcast",
+     "xfinity store",
+     "comcast xfinity",
+     "exfinity"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cricket Wireless",
+    "tier": 85,
+    "aliases": [
+     "cricket",
+     "cricket mobile",
+     "cricket phone store"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Metro by T-Mobile",
+    "tier": 85,
+    "aliases": [
+     "metropcs",
+     "metro pcs",
+     "metro",
+     "metro by tmobile"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Boost Mobile",
+    "tier": 85,
+    "aliases": [
+     "boost",
+     "boost wireless",
+     "boostmobile"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "America's Best",
+    "tier": 85,
+    "aliases": [
+     "americas best",
+     "america's best contacts and eyeglasses",
+     "america's best eyeglasses",
+     "americas best contacts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pearle Vision",
+    "tier": 85,
+    "aliases": [
+     "pearle",
+     "pearl vision",
+     "pearl",
+     "pearle eye"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "H&R Block",
+    "tier": 85,
+    "aliases": [
+     "h and r block",
+     "hr block",
+     "h r block",
+     "h&r",
+     "h&r block tax services"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fifth Third Bank",
+    "tier": 85,
+    "aliases": [
+     "fifth third",
+     "5th third",
+     "5 3 bank",
+     "53 bank",
+     "5th 3rd bank",
+     "fifth 3rd"
+    ],
+    "src": [
+     2,
+     10
+    ],
+    "note": "Its Hyde Park branch is, fittingly, on 53rd Street."
+   },
+   {
+    "a": "BMO",
+    "tier": 85,
+    "aliases": [
+     "bmo harris",
+     "harris bank",
+     "bmo bank",
+     "bmo harris bank",
+     "bank of montreal"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "a": "PNC Bank",
+    "tier": 85,
+    "aliases": [
+     "pnc",
+     "p n c",
+     "pnc branch"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Hyde Park Bank",
+    "tier": 85,
+    "aliases": [
+     "hyde park bank and trust",
+     "beverly bank",
+     "wintrust",
+     "beverly bank and trust",
+     "hp bank"
+    ],
+    "src": [
+     2,
+     4,
+     5
+    ],
+    "note": "Two branches: 53rd Street and 57th Street."
+   },
+   {
+    "a": "Edible Arrangements",
+    "tier": 85,
+    "aliases": [
+     "edible",
+     "edibles",
+     "edible arrangement",
+     "edible fruit"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mathnasium",
+    "tier": 85,
+    "aliases": [
+     "mathnasium of chicago hyde park",
+     "mathnasiam",
+     "math nasium",
+     "mathnazium"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Mobil",
+    "tier": 85,
+    "aliases": [
+     "mobil gas",
+     "exxon mobil",
+     "exxonmobil",
+     "exxon",
+     "mobil gas station"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Best Western",
+    "tier": 85,
+    "aliases": [
+     "best western plus",
+     "best western plus chicago lake shore",
+     "bestwestern"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The lakefront hotel at 4900 S. Chicago Beach has also been a Ramada and a La Quinta."
+   },
+   {
+    "a": "Enterprise Rent-A-Car",
+    "tier": 85,
+    "aliases": [
+     "enterprise",
+     "enterprise rental",
+     "enterprise car rental",
+     "enterprise rent a car"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Zipcar",
+    "tier": 85,
+    "aliases": [
+     "zip car",
+     "zip cars",
+     "zipcars"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "U-Haul",
+    "tier": 85,
+    "aliases": [
+     "uhaul",
+     "u haul",
+     "you haul"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Powell's Books",
+    "tier": 85,
+    "aliases": [
+     "powells",
+     "powell's",
+     "powell's bookstore",
+     "powell books",
+     "powells bookstore"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Snipes",
+    "tier": 85,
+    "aliases": [
+     "snipes usa",
+     "snipes shoes",
+     "snipes sneakers"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sola Salon Studios",
+    "tier": 85,
+    "aliases": [
+     "sola",
+     "sola salon",
+     "sola salons",
+     "sola salon suites"
+    ],
+    "src": [
+     0,
+     1,
+     13
+    ]
+   },
+   {
+    "a": "Boston Market",
+    "tier": 85,
+    "aliases": [
+     "boston chicken",
+     "bostonmarket",
+     "boston markets"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Pockets",
+    "tier": 85,
+    "aliases": [
+     "pockets hyde park",
+     "pocket's",
+     "pockets calzones"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Au Bon Pain",
+    "tier": 85,
+    "aliases": [
+     "aubonpain",
+     "abp",
+     "au bon pan",
+     "oh bon pain"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dollop Coffee",
+    "tier": 85,
+    "aliases": [
+     "dollop",
+     "dollop coffee co",
+     "dolop"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fairgrounds",
+    "tier": 85,
+    "aliases": [
+     "fairgrounds coffee",
+     "fairgrounds cafe",
+     "fairgrounds uofc",
+     "fairground"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Chicago French Press",
+    "tier": 85,
+    "aliases": [
+     "french press",
+     "chicago french press uchicago",
+     "cfp"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Burrito Beach",
+    "tier": 85,
+    "aliases": [
+     "burrito beech",
+     "buritto beach",
+     "burito beach"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Qdoba",
+    "tier": 85,
+    "aliases": [
+     "qdoba mexican eats",
+     "q doba",
+     "quedoba"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Native Foods",
+    "tier": 85,
+    "aliases": [
+     "native foods cafe",
+     "native food",
+     "native"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Leona's",
+    "tier": 85,
+    "aliases": [
+     "leonas",
+     "leonas pizza",
+     "leona's pizzeria",
+     "leonas pizzeria"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bar Louie",
+    "tier": 85,
+    "aliases": [
+     "bar louis",
+     "bar louie's",
+     "barlouie"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Budlong",
+    "tier": 85,
+    "aliases": [
+     "budlong",
+     "budlong hot chicken",
+     "the budlong hot chicken"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sharks Fish & Chicken",
+    "tier": 85,
+    "aliases": [
+     "sharks",
+     "shark's",
+     "sharks fish and chicken",
+     "shark's fish and chicken"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Original Pancake House",
+    "tier": 85,
+    "aliases": [
+     "oph",
+     "pancake house",
+     "the original pancake house",
+     "original pancakes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tropical Smoothie Cafe",
+    "tier": 85,
+    "aliases": [
+     "tropical smoothie",
+     "tropical smoothies",
+     "tropical cafe"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Go Grocer",
+    "tier": 85,
+    "aliases": [
+     "gogrocer",
+     "go grocers",
+     "go grocery"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Study",
+    "tier": 85,
+    "aliases": [
+     "study hotel",
+     "the study at university of chicago",
+     "study hotels",
+     "study at uchicago",
+     "the study hotel"
+    ],
+    "src": [
+     0,
+     14
+    ],
+    "note": "The same small hotel group has a Study at Yale."
+   },
+   {
+    "a": "Out of the Closet",
+    "tier": 85,
+    "aliases": [
+     "out of closet",
+     "ootc",
+     "out of the closet thrift",
+     "out the closet"
+    ],
+    "src": [
+     15
+    ],
+    "note": "A thrift store in the historic Del Prado building. It held its ribbon cutting in January 2026."
+   },
+   {
+    "a": "Athletico",
+    "tier": 85,
+    "aliases": [
+     "athletico physical therapy",
+     "athletico pt",
+     "athletica"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "State Farm",
+    "tier": 85,
+    "aliases": [
+     "statefarm",
+     "state farm insurance",
+     "state farms"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Kumon",
+    "tier": 85,
+    "aliases": [
+     "kumon math",
+     "kumon center",
+     "cumon",
+     "kuman"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Sherwin-Williams",
+    "tier": 100,
+    "aliases": [
+     "sherwin williams",
+     "sherwin williams paint",
+     "sherwin",
+     "sherwin william"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "O'Reilly Auto Parts",
+    "tier": 100,
+    "aliases": [
+     "oreilly",
+     "o'reilly",
+     "oreillys",
+     "o reilly auto parts",
+     "oreilly auto"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Charleys Cheesesteaks",
+    "tier": 100,
+    "aliases": [
+     "charleys",
+     "charley's philly steaks",
+     "charley's phylly steaks",
+     "charlies cheesesteaks",
+     "charleys philly"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Beggars Pizza",
+    "tier": 100,
+    "aliases": [
+     "beggars",
+     "beggar's pizza",
+     "begars pizza"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Italian Fiesta Pizzeria",
+    "tier": 100,
+    "aliases": [
+     "italian fiesta",
+     "italian fiesta pizza",
+     "fiesta pizza"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Three licensed South Side locations, including the one on 47th."
+   },
+   {
+    "a": "J&J Fish",
+    "tier": 100,
+    "aliases": [
+     "jj fish",
+     "j and j fish",
+     "j j fish",
+     "j&j fish and chicken",
+     "jj's fish"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dock's Fish",
+    "tier": 100,
+    "aliases": [
+     "docks",
+     "dock's",
+     "docks fish",
+     "dock's famous fish",
+     "dock's great fish"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Leon's Bar-B-Q",
+    "tier": 100,
+    "aliases": [
+     "leons",
+     "leon's bbq",
+     "leon's",
+     "leons bbq",
+     "leon's bar b que",
+     "leons barbecue"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Red Snapper",
+    "tier": 100,
+    "aliases": [
+     "red snapper fish",
+     "red snapper hyde park",
+     "redsnapper"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jimmy's Famous Burger",
+    "tier": 100,
+    "aliases": [
+     "jimmys famous burgers",
+     "jimmy's burger",
+     "jimmy's famous burger 2",
+     "jimmys famous"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The Cottage Grove one is licensed as Jimmy's Famous Burger 2."
+   },
+   {
+    "a": "Caribbean Jerk Joint",
+    "tier": 100,
+    "aliases": [
+     "jerk joint",
+     "carribean jerk joint",
+     "caribbean jerk"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Taco Pros",
+    "tier": 100,
+    "aliases": [
+     "taco pro",
+     "tacopros",
+     "taco pros egg holic"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Egg Holic",
+    "tier": 100,
+    "aliases": [
+     "eggholic",
+     "egg o holic",
+     "eggoholic"
+    ],
+    "src": [
+     31,
+     28
+    ]
+   },
+   {
+    "a": "Cholie's Pizza",
+    "tier": 100,
+    "aliases": [
+     "cholies",
+     "cholie's",
+     "cholies pizzeria",
+     "cholie's pizzeria"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Deep Purpl",
+    "tier": 100,
+    "aliases": [
+     "deep purple",
+     "deep purpl acai",
+     "purpl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jordyn's Soul Cafe",
+    "tier": 100,
+    "aliases": [
+     "jordyns",
+     "jordyn's",
+     "jordans soul cafe",
+     "jordyns soul cafe"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fat Peach",
+    "tier": 100,
+    "aliases": [
+     "fat peach bakery",
+     "fat peach bakeshop",
+     "fatpeach"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fruve Xpress",
+    "tier": 100,
+    "aliases": [
+     "fruve",
+     "fruve xpress juicery",
+     "fruve express",
+     "fruve juice"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Fruitful Delight",
+    "tier": 100,
+    "aliases": [
+     "fruitful delights",
+     "fruitful delight smoothie",
+     "fruitful delight smoothie and juice bar"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "14 Parish",
+    "tier": 100,
+    "aliases": [
+     "fourteen parish",
+     "parish 14",
+     "14 parrish",
+     "14th parish"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Had a second licensed address on South Michigan Avenue until 2021."
+   },
+   {
+    "a": "Sip of Hope",
+    "tier": 100,
+    "aliases": [
+     "sip of hope coffee",
+     "sips of hope"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "AFC Sushi",
+    "tier": 100,
+    "aliases": [
+     "afc",
+     "afc sushi jewel",
+     "advanced fresh concepts"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Aloha Poke",
+    "tier": 100,
+    "aliases": [
+     "aloha",
+     "aloha poke co",
+     "aloha poke bowl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Porkchop",
+    "tier": 100,
+    "aliases": [
+     "pork chop",
+     "porkchop hyde park",
+     "porkchops"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jolly Pumpkin",
+    "tier": 100,
+    "aliases": [
+     "jolly pumpkin pizzeria",
+     "jolly pumpkin brewery",
+     "the jolly pumpkin"
+    ],
+    "src": [
+     0,
+     27
+    ]
+   },
+   {
+    "a": "Dickey's Barbecue",
+    "tier": 100,
+    "aliases": [
+     "dickeys",
+     "dickeys bbq",
+     "dickey's bbq",
+     "dickey's barbecue pit",
+     "dickeys barbecue"
+    ],
+    "src": [
+     0,
+     30
+    ]
+   },
+   {
+    "a": "Vanille",
+    "tier": 100,
+    "aliases": [
+     "vanille patisserie",
+     "vanille pattisserie",
+     "vanilla patisserie"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bridgeport Coffee",
+    "tier": 100,
+    "aliases": [
+     "bridgeport",
+     "bridgeport coffee house",
+     "bridgeport cafe"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Shawn Michelle's",
+    "tier": 100,
+    "aliases": [
+     "shawn michelles",
+     "shawn michelle's ice cream",
+     "shawn michelle's homemade ice cream",
+     "shawn michelle"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Save A Lot",
+    "tier": 100,
+    "aliases": [
+     "savealot",
+     "save-a-lot",
+     "sav a lot",
+     "save alot"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Blink Fitness",
+    "tier": 100,
+    "aliases": [
+     "blink",
+     "blink gym",
+     "blinkfitness"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "DTLR",
+    "tier": 100,
+    "aliases": [
+     "villa",
+     "dtlr villa",
+     "villa join the movement",
+     "villa shoes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "City Sports",
+    "tier": 100,
+    "aliases": [
+     "citysports",
+     "city sport",
+     "city sports 63rd"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dearborn Denim",
+    "tier": 100,
+    "aliases": [
+     "dearborn denim and apparel",
+     "dearborn jeans",
+     "dearborn"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "American Mattress",
+    "tier": 100,
+    "aliases": [
+     "american mattresses",
+     "american matress"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "For Eyes",
+    "tier": 100,
+    "aliases": [
+     "foreyes",
+     "for eyes optical",
+     "four eyes"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "AudioNova",
+    "tier": 100,
+    "aliases": [
+     "audio nova",
+     "audionova hearing"
+    ],
+    "src": [
+     0,
+     29
+    ]
+   },
+   {
+    "a": "Sprint",
+    "tier": 100,
+    "aliases": [
+     "sprint store",
+     "sprint wireless",
+     "sprint mobile"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Toys Et Cetera",
+    "tier": 85,
+    "aliases": [
+     "toys etc",
+     "toys etcetera",
+     "toys et cetra",
+     "toys and etc"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Its Clark Street sister store had a license until 2020. Play now holds this address."
+   },
+   {
+    "a": "Play",
+    "tier": 100,
+    "aliases": [
+     "play toy store",
+     "play toys",
+     "play chicago"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "This toy store took over the 1502 E. 55th address of Toys Et Cetera."
+   },
+   {
+    "a": "Busted Bra Shop",
+    "tier": 100,
+    "aliases": [
+     "busted bra",
+     "busted",
+     "the busted bra shop"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Puppy Haberdashery",
+    "tier": 100,
+    "aliases": [
+     "puppy haberdashery plus",
+     "puppy haberdasher",
+     "puppy haberdashary"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The Great Frame Up",
+    "tier": 100,
+    "aliases": [
+     "great frame up",
+     "great frame",
+     "the frame up"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Milan Laser",
+    "tier": 100,
+    "aliases": [
+     "milan laser hair removal",
+     "milan",
+     "milan hair removal"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lori's Gifts",
+    "tier": 100,
+    "aliases": [
+     "loris gifts",
+     "lori's hallmark",
+     "loris",
+     "lori's"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "A&S Beverages",
+    "tier": 100,
+    "aliases": [
+     "a and s beverages",
+     "a s beverages",
+     "a&s",
+     "a&s wine",
+     "a and s beverage"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The 53rd Street store is number 3. It took over the Kimbark Beverage Shoppe address."
+   },
+   {
+    "a": "AHF Pharmacy",
+    "tier": 100,
+    "aliases": [
+     "ahf",
+     "aids healthcare foundation",
+     "ahf healthcare"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rosin Eyecare",
+    "tier": 100,
+    "aliases": [
+     "rosin",
+     "rosin eye care",
+     "rosen eyecare"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Village Eyecare",
+    "tier": 100,
+    "aliases": [
+     "village eye care",
+     "village eye"
+    ],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Rush Physical Therapy",
+    "tier": 100,
+    "aliases": [
+     "rush pt",
+     "rush",
+     "rush physical"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "ATI Physical Therapy",
+    "tier": 100,
+    "aliases": [
+     "ati",
+     "ati pt",
+     "ati therapy"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Scheck & Siress",
+    "tier": 100,
+    "aliases": [
+     "scheck and siress",
+     "scheck",
+     "sheck and siress",
+     "scheck and siress prosthetics"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Smile Obsession",
+    "tier": 100,
+    "aliases": [
+     "smile obsession dental",
+     "smile obsesion",
+     "smile obsession dentist"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Manus Dental",
+    "tier": 100,
+    "aliases": [
+     "manus",
+     "manus dentist",
+     "manis dental"
+    ],
+    "src": [
+     23
+    ]
+   },
+   {
+    "a": "Howard Brown Health",
+    "tier": 100,
+    "aliases": [
+     "howard brown",
+     "howard brown health center",
+     "howard browns"
+    ],
+    "src": [
+     24
+    ]
+   },
+   {
+    "a": "Sylvan Learning",
+    "tier": 100,
+    "aliases": [
+     "sylvan",
+     "sylvan learning center",
+     "silvan learning"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Bright Horizons",
+    "tier": 100,
+    "aliases": [
+     "bright horizon",
+     "uchicago child development center",
+     "brighthorizons"
+    ],
+    "src": [
+     18,
+     25
+    ]
+   },
+   {
+    "a": "Nova Driving School",
+    "tier": 100,
+    "aliases": [
+     "nova",
+     "nova driving",
+     "nova drivers ed"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Freeway Insurance",
+    "tier": 100,
+    "aliases": [
+     "freeway",
+     "freeway auto insurance",
+     "free way insurance"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Edward Jones",
+    "tier": 100,
+    "aliases": [
+     "ed jones",
+     "edward jones investments",
+     "edwardjones"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Jackson Hewitt",
+    "tier": 100,
+    "aliases": [
+     "jackson hewitt tax",
+     "jackson hewit",
+     "jackson hewlett"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "My Mail Center",
+    "tier": 100,
+    "aliases": [
+     "mail center",
+     "mymailcenter",
+     "my mail"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "La Quinta",
+    "tier": 100,
+    "aliases": [
+     "la quinta inn",
+     "laquinta",
+     "la quinta inn and suites"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ramada",
+    "tier": 100,
+    "aliases": [
+     "ramada inn",
+     "ramada lake shore",
+     "ramada inn lake shore"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "LAZ Parking",
+    "tier": 100,
+    "aliases": [
+     "laz",
+     "laz parking garage",
+     "lazparking"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "ecoATM",
+    "tier": 100,
+    "aliases": [
+     "eco atm",
+     "ecoatm kiosk",
+     "phone recycling kiosk"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "A kiosk that buys old phones. One sits inside the CVS at 1228 E. 53rd."
+   },
+   {
+    "a": "Portal Innovations",
+    "tier": 100,
+    "aliases": [
+     "portal",
+     "portal labs",
+     "portal innovations labs"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hydepark-valois-menu",
+  "category": "hydepark",
+  "prompt": "Name something you can order at Valois.",
+  "hint": "The cafeteria on 53rd. Going by the menu on its website.",
+  "rule": "Accept anything on the menu Valois posts on its website (read December 2026): breakfast, sides, toppings and add ons, omelettes, sandwiches, wraps, salads, dressings, daily specials, desserts and drinks. Daily specials count even if they run one day a week. Plain words for a listed food count (fish, chicken, pie, pop), and so do flavors of an item listed without them (juice, soda, pie, cake, soup). Portion sizes are one answer. Reject food the menu does not list, such as hot dogs, tacos, fried chicken or milkshakes.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://valoisrestaurant.com/menu/",
+    "title": "Menu, Valois Restaurant"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20140523/hyde-park/president-obama-has-bacon-hashbrowns-for-breakfast-at-valois-restaurant/",
+    "title": "President Obama Has Bacon, Hash Browns for Breakfast at Valois, DNAinfo, 2014"
+   },
+   {
+    "url": "https://chicagomaroon.com/15981/news/so-much-more-than-a-9-to-5-a-day-at-valois/",
+    "title": "So much more than a 9-to-5: A day at Valois, Chicago Maroon, 2012"
+   },
+   {
+    "url": "https://chicagomaroon.com/39253/news/the-class-of-2023s-gems-of-hyde-park/",
+    "title": "The Class of 2023's Gems of Hyde Park, Chicago Maroon, 2023"
+   },
+   {
+    "url": "https://www.timeout.com/chicago/restaurants/valois-restaurant",
+    "title": "Valois Restaurant, Time Out Chicago"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Pancakes",
+    "tier": 10,
+    "aliases": [
+     "pancake",
+     "panckaes",
+     "flapjacks",
+     "hotcakes",
+     "hot cakes",
+     "stack of pancakes",
+     "3 pancakes",
+     "three pancakes",
+     "two pancakes",
+     "2 pancakes",
+     "short stack",
+     "pancakes and eggs",
+     "pancakes and bacon"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Eggs",
+    "tier": 10,
+    "aliases": [
+     "egg",
+     "scrambled eggs",
+     "scrambled egg",
+     "fried eggs",
+     "fried egg",
+     "eggs over easy",
+     "over easy eggs",
+     "over easy",
+     "over medium",
+     "over hard",
+     "sunny side up",
+     "sunny side up eggs",
+     "boiled egg",
+     "hard boiled eggs",
+     "one egg",
+     "two eggs",
+     "1 egg",
+     "2 eggs",
+     "eggs and toast"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Obama's 2014 order was two over, with bacon, hash browns, wheat toast and hot tea."
+   },
+   {
+    "a": "Bacon",
+    "tier": 10,
+    "aliases": [
+     "bacon strips",
+     "bacon strip",
+     "strips of bacon",
+     "3 bacon strips",
+     "side of bacon",
+     "baccon"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Omelette",
+    "tier": 10,
+    "aliases": [
+     "omelet",
+     "omelettes",
+     "omelets",
+     "omlet",
+     "omlette",
+     "omelete",
+     "cheese omelette",
+     "cheese omelet",
+     "american cheese omelette",
+     "american cheese omelet",
+     "plain omelette",
+     "three egg omelette"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Three eggs and American cheese is the default."
+   },
+   {
+    "a": "French toast",
+    "tier": 30,
+    "aliases": [
+     "3 french toast",
+     "three french toast",
+     "french toasts",
+     "frenchtoast",
+     "french tost",
+     "slice of french toast"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Time Out calls the stack generous and pairs it with poached eggs."
+   },
+   {
+    "a": "Hash browns",
+    "tier": 30,
+    "aliases": [
+     "hashbrowns",
+     "hash brown",
+     "hashbrown",
+     "hashbrows",
+     "hash",
+     "home fries",
+     "homefries",
+     "breakfast potatoes",
+     "breakfast potato"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sausage",
+    "tier": 30,
+    "aliases": [
+     "sausages",
+     "sausage links",
+     "sausage link",
+     "links",
+     "sausage patty",
+     "sausage patties",
+     "breakfast sausage",
+     "pork sausage",
+     "side of sausage",
+     "sausge"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Toast",
+    "tier": 30,
+    "aliases": [
+     "wheat toast",
+     "white toast",
+     "rye toast",
+     "whole wheat toast",
+     "rye bread",
+     "wheat bread",
+     "white bread",
+     "bread",
+     "buttered toast",
+     "rye",
+     "toast and butter"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Coffee",
+    "tier": 30,
+    "aliases": [
+     "black coffee",
+     "to go coffee",
+     "coffee to go",
+     "cup of coffee",
+     "decaf",
+     "decaf coffee",
+     "drip coffee",
+     "coffe",
+     "hot coffee"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Juice",
+    "tier": 30,
+    "aliases": [
+     "orange juice",
+     "oj",
+     "large juice",
+     "apple juice",
+     "cranberry juice",
+     "grapefruit juice",
+     "tomato juice",
+     "large orange juice",
+     "fruit juice"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "The Maroon has called the orange juice here a signature."
+   },
+   {
+    "a": "Waffle",
+    "tier": 30,
+    "aliases": [
+     "waffles",
+     "belgian waffle",
+     "belgian waffles",
+     "wafle",
+     "waffels",
+     "plain waffle"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Steak and eggs",
+    "tier": 30,
+    "aliases": [
+     "steak eggs",
+     "steak n eggs",
+     "ny steak and eggs",
+     "new york steak and eggs",
+     "n y steak and eggs",
+     "strip steak and eggs",
+     "eggs and steak",
+     "number 1",
+     "#1"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It has had a spot on the menu board of President Obama's favorites."
+   },
+   {
+    "a": "Two eggs with bacon or sausage",
+    "tier": 60,
+    "aliases": [
+     "bacon and eggs",
+     "eggs and bacon",
+     "bacon eggs",
+     "two eggs and bacon",
+     "2 eggs and bacon",
+     "sausage and eggs",
+     "eggs and sausage",
+     "eggs with bacon",
+     "eggs with sausage",
+     "two eggs with bacon",
+     "two eggs with sausage",
+     "breakfast special",
+     "#2",
+     "number 2"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pancakes with fruit topping",
+    "tier": 60,
+    "aliases": [
+     "strawberry pancakes",
+     "blueberry pancakes",
+     "pancakes with strawberries",
+     "pancakes with blueberries",
+     "strawberry pancake",
+     "blueberry pancake",
+     "pancakes with topping",
+     "pancakes with toppings",
+     "3 pancakes with topping",
+     "fruit pancakes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "French toast with fruit topping",
+    "tier": 85,
+    "aliases": [
+     "strawberry french toast",
+     "blueberry french toast",
+     "french toast with strawberries",
+     "french toast with blueberries",
+     "french toast with topping",
+     "french toast with toppings",
+     "french toast with berries"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Waffle with fruit topping",
+    "tier": 85,
+    "aliases": [
+     "strawberry waffle",
+     "strawberry waffles",
+     "blueberry waffle",
+     "blueberry waffles",
+     "waffle with strawberries",
+     "waffle with blueberries",
+     "waffle with topping",
+     "waffles with strawberries",
+     "waffle with toppings"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Strawberry or blueberry topping",
+    "tier": 85,
+    "aliases": [
+     "strawberries",
+     "blueberries",
+     "strawberry",
+     "blueberry",
+     "strawberry topping",
+     "blueberry topping",
+     "berries",
+     "fruit",
+     "fruit topping",
+     "toppings",
+     "topping"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Poached eggs",
+    "tier": 60,
+    "aliases": [
+     "poached egg",
+     "two poached eggs",
+     "2 poached eggs",
+     "poach eggs",
+     "poached",
+     "eggs poached"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Egg whites",
+    "tier": 60,
+    "aliases": [
+     "egg white",
+     "two egg whites",
+     "2 egg whites",
+     "add egg whites",
+     "scrambled egg whites",
+     "side of egg whites"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Oatmeal",
+    "tier": 60,
+    "aliases": [
+     "oat meal",
+     "oats",
+     "bowl of oatmeal",
+     "porridge",
+     "oatmeal with raisins",
+     "oatmeal with brown sugar"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Comes with raisins and brown sugar."
+   },
+   {
+    "a": "Greek yogurt",
+    "tier": 85,
+    "aliases": [
+     "yogurt",
+     "yoghurt",
+     "greek yoghurt",
+     "yogurt cup",
+     "yougurt",
+     "plain yogurt"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cold cereal",
+    "tier": 85,
+    "aliases": [
+     "cereal",
+     "bowl of cereal",
+     "cereals",
+     "cereal and milk",
+     "breakfast cereal"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Turkey sausage",
+    "tier": 60,
+    "aliases": [
+     "turkey patties",
+     "turkey patty",
+     "turkey sausages",
+     "turkey sausage patty",
+     "turkey sausage patties",
+     "2 turkey patties",
+     "turkey links"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ham off the bone",
+    "tier": 60,
+    "aliases": [
+     "ham",
+     "side of ham",
+     "ham on the bone",
+     "sliced ham",
+     "ham slice",
+     "breakfast ham",
+     "ham steak"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Grits",
+    "tier": 30,
+    "aliases": [
+     "grit",
+     "cheese grits",
+     "side of grits",
+     "bowl of grits",
+     "girts",
+     "buttered grits"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A standard swap for the hash browns."
+   },
+   {
+    "a": "Rice",
+    "tier": 60,
+    "aliases": [
+     "white rice",
+     "side of rice",
+     "bowl of rice",
+     "rice side",
+     "steamed rice"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biscuits",
+    "tier": 30,
+    "aliases": [
+     "biscuit",
+     "homemade biscuits",
+     "homemade biscuit",
+     "buttermilk biscuit",
+     "biscits",
+     "biscut",
+     "biscuts"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Time Out calls them sweet and cakey enough to save for dessert."
+   },
+   {
+    "a": "English muffin",
+    "tier": 60,
+    "aliases": [
+     "english muffins",
+     "muffin",
+     "toasted english muffin",
+     "englishmuffin",
+     "english mufin"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Raisin toast",
+    "tier": 85,
+    "aliases": [
+     "raisin bread",
+     "cinnamon raisin toast",
+     "raisen toast",
+     "raisin bread toast",
+     "cinnamon toast",
+     "rasin toast"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Extra cheese",
+    "tier": 85,
+    "aliases": [
+     "cheese",
+     "american cheese",
+     "add cheese",
+     "side of cheese",
+     "slice of cheese",
+     "feta",
+     "feta cheese"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Swiss cheese",
+    "tier": 85,
+    "aliases": [
+     "swiss",
+     "slice of swiss",
+     "swiss slice",
+     "side of swiss",
+     "extra swiss"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jalapenos",
+    "tier": 85,
+    "aliases": [
+     "jalapeno",
+     "jalepeno",
+     "jalepenos",
+     "jalapeno peppers",
+     "hot peppers",
+     "halapenos"
+    ],
+    "src": [
+     0
+    ],
+    "note": "An omelette add on."
+   },
+   {
+    "a": "Extra omelette vegetables",
+    "tier": 85,
+    "aliases": [
+     "mushrooms",
+     "mushroom",
+     "spinach",
+     "onions",
+     "onion",
+     "grilled onions",
+     "tomatoes",
+     "tomato",
+     "green peppers",
+     "green pepper",
+     "peppers",
+     "bell peppers",
+     "broccoli",
+     "brocolli",
+     "extra ingredients",
+     "extra veggies",
+     "omelette toppings"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mediterranean omelette",
+    "tier": 60,
+    "aliases": [
+     "mediterranean omelet",
+     "mediteranean omelette",
+     "mediterranean",
+     "med omelette",
+     "med omelet",
+     "spinach omelette",
+     "spinach omelet",
+     "spinach and feta omelette",
+     "spinach and feta omelet",
+     "feta and spinach omelette",
+     "feta and spinach omelet",
+     "tomato omelette",
+     "tomato omelet"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Spinach, tomatoes and feta. It was on the Obama favorites board."
+   },
+   {
+    "a": "Steak omelette",
+    "tier": 60,
+    "aliases": [
+     "steak omelet",
+     "steak omlette",
+     "steak and cheese omelette",
+     "steak and cheese omelet",
+     "steak and american cheese omelette",
+     "steak and american cheese omelet",
+     "beef omelette",
+     "beef omelet"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "A Maroon guide to Hyde Park recommends it by name."
+   },
+   {
+    "a": "Egg white omelette",
+    "tier": 60,
+    "aliases": [
+     "egg white omelet",
+     "egg whites omelette",
+     "all veggie egg white omelette",
+     "all vegi egg white omelette",
+     "veggie egg white omelette",
+     "egg white veggie omelette",
+     "egg white omlette"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The manager pitched it to Obama in 2014. He refused."
+   },
+   {
+    "a": "Veggie omelette",
+    "tier": 60,
+    "aliases": [
+     "veggie omelet",
+     "veggie omlette",
+     "vegetable omelette",
+     "vegetable omelet",
+     "vegetarian omelette",
+     "vegetarian omelet",
+     "vegi omelette",
+     "vegi omelet",
+     "mushroom omelette",
+     "mushroom omelet",
+     "green pepper omelette",
+     "green pepper omelet",
+     "mushroom and cheese omelette",
+     "mushroom and cheese omelet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Everything omelette",
+    "tier": 85,
+    "aliases": [
+     "the works omelette",
+     "the works omelet",
+     "loaded omelette",
+     "loaded omelet",
+     "supreme omelette",
+     "supreme omelet",
+     "everything omelet",
+     "everything"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Two meats, six vegetables and cheese."
+   },
+   {
+    "a": "Ham and cheese omelette",
+    "tier": 60,
+    "aliases": [
+     "ham and cheese omelet",
+     "ham omelette",
+     "ham omelet",
+     "ham cheese omelette",
+     "ham cheese omelet",
+     "ham n cheese omelette",
+     "ham n cheese omelet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bacon and cheese omelette",
+    "tier": 60,
+    "aliases": [
+     "bacon and cheese omelet",
+     "bacon omelette",
+     "bacon omelet",
+     "bacon cheese omelette",
+     "bacon cheese omelet",
+     "bacon n cheese omelette",
+     "bacon n cheese omelet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sausage and cheese omelette",
+    "tier": 60,
+    "aliases": [
+     "sausage and cheese omelet",
+     "sausage omelette",
+     "sausage omelet",
+     "sausage cheese omelette",
+     "sausage cheese omelet",
+     "sausage n cheese omelette",
+     "sausage n cheese omelet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Broccoli and cheese omelette",
+    "tier": 85,
+    "aliases": [
+     "broccoli and cheese omelet",
+     "broccoli omelette",
+     "broccoli omelet",
+     "broccoli cheese omelette",
+     "broccoli cheese omelet",
+     "brocolli omelette",
+     "brocolli omelet",
+     "broccoli cheddar omelette",
+     "broccoli cheddar omelet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Gyro and feta omelette",
+    "tier": 100,
+    "aliases": [
+     "gyro and feta omelet",
+     "gyro",
+     "gyros",
+     "gyro meat",
+     "gyro omelette",
+     "gyro omelet",
+     "gyros omelette",
+     "gyros omelet",
+     "gyro feta omelette",
+     "gyro feta omelet",
+     "greek omelette",
+     "greek omelet"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The only gyro on the menu is inside an omelette."
+   },
+   {
+    "a": "Denver omelette",
+    "tier": 60,
+    "aliases": [
+     "denver omelet",
+     "denver",
+     "western omelette",
+     "western omelet",
+     "ham and green pepper omelette",
+     "ham and green pepper omelet"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Green peppers, ham, onions and cheese."
+   },
+   {
+    "a": "Feta cheese omelette",
+    "tier": 85,
+    "aliases": [
+     "feta cheese omelet",
+     "feta omelette",
+     "feta omelet",
+     "feta chese omelette",
+     "feta chese omelet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sausage and egg sandwich",
+    "tier": 60,
+    "aliases": [
+     "sausage egg sandwich",
+     "sausage egg and cheese",
+     "sausage egg cheese",
+     "sausage sandwich",
+     "sausage egg and cheese sandwich",
+     "sausage and egg"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bacon and egg sandwich",
+    "tier": 60,
+    "aliases": [
+     "bacon egg sandwich",
+     "bacon egg and cheese",
+     "bacon egg cheese",
+     "bec",
+     "bacon egg and cheese sandwich",
+     "breakfast sandwich",
+     "breakfast sandwiches",
+     "egg sandwich",
+     "egg and cheese",
+     "egg and cheese sandwich",
+     "bacon sandwich",
+     "bacon and egg"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Turkey sausage and egg sandwich",
+    "tier": 85,
+    "aliases": [
+     "turkey sausage egg sandwich",
+     "turkey sausage egg and cheese",
+     "turkey sausage sandwich",
+     "turkey sausage and egg",
+     "turkey egg and cheese"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ham and egg sandwich",
+    "tier": 85,
+    "aliases": [
+     "ham egg sandwich",
+     "ham egg and cheese",
+     "ham egg cheese",
+     "ham and egg",
+     "ham and eggs",
+     "ham egg and cheese sandwich"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hamburger",
+    "tier": 30,
+    "aliases": [
+     "burger",
+     "burgers",
+     "hamburgers",
+     "beef burger",
+     "hamberger",
+     "plain burger",
+     "burger and fries"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cheeseburger",
+    "tier": 30,
+    "aliases": [
+     "cheese burger",
+     "cheeseburgers",
+     "cheeseburger and fries",
+     "cheesburger",
+     "cheezburger",
+     "burger with cheese"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "French fries",
+    "tier": 30,
+    "aliases": [
+     "fries",
+     "fry",
+     "french fry",
+     "side of fries",
+     "frys",
+     "frenchfries"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Grilled cheese",
+    "tier": 30,
+    "aliases": [
+     "grilled cheese sandwich",
+     "grill cheese",
+     "grilled cheeses",
+     "cheese sandwich",
+     "grilled chese",
+     "toasted cheese"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The cheapest sandwich on the current menu."
+   },
+   {
+    "a": "Reuben",
+    "tier": 60,
+    "aliases": [
+     "reuben sandwich",
+     "ruben",
+     "rueben",
+     "ruben sandwich",
+     "rueben sandwich",
+     "sauerkraut",
+     "saurkraut"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Its fillings: corned beef, Swiss, sauerkraut and Thousand Island."
+   },
+   {
+    "a": "BLT",
+    "tier": 30,
+    "aliases": [
+     "b l t",
+     "blt sandwich",
+     "bacon lettuce tomato",
+     "bacon lettuce and tomato",
+     "bacon lettuce and tomato sandwich",
+     "blts"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "BLT turkey club",
+    "tier": 60,
+    "aliases": [
+     "turkey club",
+     "club sandwich",
+     "club",
+     "turkey blt",
+     "turkey club sandwich",
+     "turkey bacon club",
+     "clubhouse sandwich"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ham sandwich",
+    "tier": 60,
+    "aliases": [
+     "ham and cheese",
+     "ham and cheese sandwich",
+     "ham sandwhich",
+     "cold ham sandwich",
+     "ham sub",
+     "ham n cheese"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Patty melt",
+    "tier": 60,
+    "aliases": [
+     "patty melt on rye",
+     "patty melt on rye bread",
+     "pattymelt",
+     "paddy melt",
+     "patty melts",
+     "melt"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Corned beef sandwich",
+    "tier": 60,
+    "aliases": [
+     "corned beef",
+     "corn beef",
+     "corn beef sandwich",
+     "corned beef on rye",
+     "cornbeef sandwich",
+     "cornbeef"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roast beef sandwich",
+    "tier": 60,
+    "aliases": [
+     "roast beef on a bun",
+     "beef sandwich",
+     "roastbeef sandwich",
+     "roast beef sandwhich",
+     "cold roast beef sandwich"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tuna melt",
+    "tier": 60,
+    "aliases": [
+     "tuna melt sandwich",
+     "tuna",
+     "tuna sandwich",
+     "tuna fish sandwich",
+     "tuna salad sandwich",
+     "tuna fish",
+     "tunamelt",
+     "tuna salad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Grilled chicken breast sandwich",
+    "tier": 60,
+    "aliases": [
+     "chicken sandwich",
+     "grilled chicken sandwich",
+     "chicken breast sandwich",
+     "grilled chicken",
+     "chicken breast",
+     "grilled chicken breast",
+     "chicken sandwhich"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chopped steak sandwich",
+    "tier": 85,
+    "aliases": [
+     "steak sandwich",
+     "chop steak sandwich",
+     "chopped steak on a bun",
+     "steak sandwhich",
+     "chopped steak"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Sliced turkey sandwich",
+    "tier": 60,
+    "aliases": [
+     "turkey sandwich",
+     "sliced turkey",
+     "turkey",
+     "turkey breast",
+     "turkey sandwhich",
+     "turkey breast sandwich",
+     "cold turkey sandwich"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hot beef with mashed potatoes and gravy",
+    "tier": 85,
+    "aliases": [
+     "hot beef",
+     "hot beef sandwich",
+     "open face beef sandwich",
+     "open faced beef sandwich",
+     "open face roast beef sandwich",
+     "open face sandwich",
+     "open faced sandwich",
+     "open faced roast beef sandwich",
+     "hot roast beef"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hot turkey with mashed potatoes and gravy",
+    "tier": 85,
+    "aliases": [
+     "hot turkey",
+     "hot turkey sandwich",
+     "open face turkey sandwich",
+     "open faced turkey sandwich",
+     "turkey and gravy",
+     "turkey with gravy",
+     "turkey dinner",
+     "roast turkey"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hot ham with mashed potatoes and gravy",
+    "tier": 100,
+    "aliases": [
+     "hot ham",
+     "hot ham sandwich",
+     "open face ham sandwich",
+     "open faced ham sandwich",
+     "ham and gravy",
+     "ham with gravy"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The third open face option, after the beef and the turkey."
+   },
+   {
+    "a": "Greek wrap",
+    "tier": 85,
+    "aliases": [
+     "greek chicken wrap",
+     "wrap greek",
+     "greek wraps",
+     "feta wrap",
+     "greek salad wrap"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Any wrap can be ordered as a salad."
+   },
+   {
+    "a": "Steak wrap",
+    "tier": 85,
+    "aliases": [
+     "steak wraps",
+     "beef wrap",
+     "grilled steak wrap",
+     "steak ranch wrap",
+     "steak salad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Southwest chicken wrap",
+    "tier": 85,
+    "aliases": [
+     "southwest wrap",
+     "chicken wrap",
+     "southwestern chicken wrap",
+     "southwestern wrap",
+     "wrap",
+     "wraps",
+     "chicken ranch wrap",
+     "southwest chicken",
+     "southwest chicken salad",
+     "southwest salad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Greek salad",
+    "tier": 60,
+    "aliases": [
+     "greek salads",
+     "feta salad",
+     "greek sald",
+     "anchovies",
+     "anchovy"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It comes with anchovies and an egg."
+   },
+   {
+    "a": "Grilled chicken salad",
+    "tier": 60,
+    "aliases": [
+     "chicken salad",
+     "salad with chicken",
+     "chicken breast salad",
+     "grilled chicken breast salad",
+     "salad with grilled chicken"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Julienne salad",
+    "tier": 100,
+    "aliases": [
+     "julianne salad",
+     "julian salad",
+     "juliene salad",
+     "julienne",
+     "julianne",
+     "julien salad",
+     "ham and turkey salad"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The menu spells it Julianne, like the name."
+   },
+   {
+    "a": "Chef salad",
+    "tier": 60,
+    "aliases": [
+     "chefs salad",
+     "chef's salad",
+     "cheff salad",
+     "chef salads",
+     "large salad"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The menu lists no meat in this one, only vegetables and an egg."
+   },
+   {
+    "a": "Spring salad",
+    "tier": 85,
+    "aliases": [
+     "salad",
+     "salads",
+     "side salad",
+     "house salad",
+     "garden salad",
+     "small salad",
+     "green salad",
+     "tossed salad",
+     "dinner salad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cucumber salad",
+    "tier": 85,
+    "aliases": [
+     "cucumber",
+     "cucumbers",
+     "cucumber salads",
+     "cucmber salad",
+     "side of cucumbers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Coleslaw",
+    "tier": 85,
+    "aliases": [
+     "cole slaw",
+     "slaw",
+     "cold slaw",
+     "coldslaw",
+     "colslaw",
+     "side of coleslaw"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Salad dressing",
+    "tier": 100,
+    "aliases": [
+     "dressing",
+     "ranch",
+     "ranch dressing",
+     "french dressing",
+     "greek dressing",
+     "garlic dressing",
+     "thousand island",
+     "thousand island dressing",
+     "1000 island"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Five choices: French, Ranch, Garlic, Greek or Thousand Island."
+   },
+   {
+    "a": "Pickle",
+    "tier": 85,
+    "aliases": [
+     "pickles",
+     "dill pickle",
+     "pickle spear",
+     "side of pickles",
+     "dill pickles"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "A Maroon reporter once saw a tray with pickles, broccoli and lime gelatin."
+   },
+   {
+    "a": "Baked chicken",
+    "tier": 30,
+    "aliases": [
+     "chicken",
+     "bake chicken",
+     "roast chicken",
+     "roasted chicken",
+     "half chicken",
+     "chicken dinner",
+     "baked chiken"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Listed every day of the week."
+   },
+   {
+    "a": "New York steak",
+    "tier": 30,
+    "aliases": [
+     "steak",
+     "ny steak",
+     "n y steak",
+     "new york strip",
+     "new york strip steak",
+     "ny strip",
+     "ny strip steak",
+     "strip steak",
+     "steak dinner",
+     "sirloin"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Tied to no weekday: it is a daily special seven days a week."
+   },
+   {
+    "a": "Chop suey",
+    "tier": 100,
+    "aliases": [
+     "chopsuey",
+     "chop suey dinner",
+     "chop sui",
+     "chop sooey",
+     "chop suy"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Mondays only."
+   },
+   {
+    "a": "BBQ ribs",
+    "tier": 60,
+    "aliases": [
+     "ribs",
+     "barbecue ribs",
+     "barbeque ribs",
+     "bar b q ribs",
+     "rib",
+     "rack of ribs",
+     "bbq rib",
+     "baby back ribs"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Every day but Tuesday."
+   },
+   {
+    "a": "BBQ ribs and chicken",
+    "tier": 85,
+    "aliases": [
+     "ribs and chicken",
+     "bbq chicken and ribs",
+     "chicken and ribs",
+     "rib and chicken combo",
+     "barbecue ribs and chicken",
+     "ribs and chicken combo"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "BBQ chicken",
+    "tier": 60,
+    "aliases": [
+     "barbecue chicken",
+     "barbeque chicken",
+     "bar b q chicken",
+     "bbq chiken",
+     "barbecued chicken",
+     "bbq"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Baked cod",
+    "tier": 85,
+    "aliases": [
+     "cod",
+     "codfish",
+     "cod fish",
+     "cod fillet",
+     "baked cod fish",
+     "cod filet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Grecian chicken",
+    "tier": 85,
+    "aliases": [
+     "greek chicken",
+     "grecian style chicken",
+     "greek style chicken",
+     "lemon chicken",
+     "grecian chiken"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Mondays and Wednesdays."
+   },
+   {
+    "a": "Short ribs",
+    "tier": 85,
+    "aliases": [
+     "short rib",
+     "beef short ribs",
+     "shortribs",
+     "beef ribs",
+     "braised short ribs",
+     "shortrib"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Mondays and Fridays, and the priciest thing on the current menu."
+   },
+   {
+    "a": "Hamburger steak with onions",
+    "tier": 85,
+    "aliases": [
+     "hamburger steak",
+     "salisbury steak",
+     "hamburger steak and onions",
+     "hamburger steak dinner",
+     "hamburg steak",
+     "burger steak"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roast beef",
+    "tier": 60,
+    "aliases": [
+     "beef",
+     "roastbeef",
+     "roast beef dinner",
+     "roast beef plate",
+     "roast beef and potatoes",
+     "sliced beef"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Macaroni and cheese",
+    "tier": 60,
+    "aliases": [
+     "mac and cheese",
+     "mac n cheese",
+     "mac cheese",
+     "macaroni",
+     "mac",
+     "macaroni cheese",
+     "mac & cheese",
+     "macoroni and cheese"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Missing on Wednesdays, Thursdays and Saturdays."
+   },
+   {
+    "a": "Soup of the day",
+    "tier": 60,
+    "aliases": [
+     "soup",
+     "soups",
+     "soup du jour",
+     "cup of soup",
+     "bowl of soup",
+     "chicken noodle soup",
+     "daily soup",
+     "chicken soup",
+     "vegetable soup"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Florida grouper",
+    "tier": 100,
+    "aliases": [
+     "grouper",
+     "fish grouper",
+     "florida grouper fish",
+     "grooper",
+     "grouper fillet",
+     "baked grouper"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Tuesdays, Wednesdays and Saturdays."
+   },
+   {
+    "a": "Baked pork chops",
+    "tier": 85,
+    "aliases": [
+     "pork chops",
+     "pork chop",
+     "porkchops",
+     "porkchop",
+     "baked pork chop",
+     "pork",
+     "porkchops dinner"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Tuesdays only."
+   },
+   {
+    "a": "Beef liver and onions",
+    "tier": 100,
+    "aliases": [
+     "liver and onions",
+     "liver",
+     "beef liver",
+     "liver onions",
+     "liver with onions",
+     "liver n onions"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Tuesdays only."
+   },
+   {
+    "a": "BBQ beef tips",
+    "tier": 100,
+    "aliases": [
+     "beef tips",
+     "barbecue beef tips",
+     "steak tips",
+     "barbeque beef tips",
+     "bbq beef",
+     "beef tip"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Tuesdays only."
+   },
+   {
+    "a": "Corned beef and cabbage",
+    "tier": 85,
+    "aliases": [
+     "cabbage",
+     "corn beef and cabbage",
+     "corned beef cabbage",
+     "cornbeef and cabbage",
+     "corned beef with cabbage"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Every Wednesday, not only in March."
+   },
+   {
+    "a": "Beef stew",
+    "tier": 85,
+    "aliases": [
+     "stew",
+     "beefstew",
+     "beef stew dinner",
+     "bowl of stew",
+     "beef stu"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Thursdays only."
+   },
+   {
+    "a": "Baked ham and sweet potatoes",
+    "tier": 85,
+    "aliases": [
+     "baked ham",
+     "sweet potatoes",
+     "sweet potato",
+     "ham and sweet potatoes",
+     "ham dinner",
+     "yams",
+     "ham and sweet potato"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Thursdays and Sundays."
+   },
+   {
+    "a": "White fish",
+    "tier": 85,
+    "aliases": [
+     "whitefish",
+     "fresh white fish",
+     "fresh whitefish",
+     "fish",
+     "baked fish",
+     "white fish dinner",
+     "baked whitefish"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Fridays only."
+   },
+   {
+    "a": "Chicken oreganato",
+    "tier": 100,
+    "aliases": [
+     "chicken oregano",
+     "oregano chicken",
+     "oreganato chicken",
+     "chicken oreganata",
+     "oreganato",
+     "chicken origanato"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Saturdays only."
+   },
+   {
+    "a": "Mashed potatoes",
+    "tier": 60,
+    "aliases": [
+     "mash potatoes",
+     "mashed potato",
+     "mash",
+     "mashed potatoes and gravy",
+     "gravy",
+     "mash potato",
+     "mashed potatos",
+     "mashed"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roasted potatoes",
+    "tier": 60,
+    "aliases": [
+     "roast potatoes",
+     "roasted potato",
+     "potatoes",
+     "potato",
+     "oven roasted potatoes",
+     "potatos",
+     "greek potatoes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Vegetable of the day",
+    "tier": 85,
+    "aliases": [
+     "vegetable",
+     "vegetables",
+     "veggies",
+     "veggie",
+     "side of vegetables",
+     "side vegetable",
+     "veg",
+     "mixed vegetables",
+     "steamed vegetables"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fruit pie",
+    "tier": 60,
+    "aliases": [
+     "pie",
+     "pies",
+     "apple pie",
+     "cherry pie",
+     "blueberry pie",
+     "peach pie",
+     "slice of pie",
+     "fruit pies"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cream pie",
+    "tier": 85,
+    "aliases": [
+     "creme pie",
+     "banana cream pie",
+     "coconut cream pie",
+     "chocolate cream pie",
+     "cream pies",
+     "slice of cream pie"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rice pudding",
+    "tier": 85,
+    "aliases": [
+     "pudding",
+     "rice puding",
+     "homemade rice pudding",
+     "ricepudding",
+     "cup of rice pudding"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Homemade."
+   },
+   {
+    "a": "Peach cobbler",
+    "tier": 60,
+    "aliases": [
+     "cobbler",
+     "homemade peach cobbler",
+     "peach cobler",
+     "peach cobbler slice",
+     "cobler"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cake slice",
+    "tier": 60,
+    "aliases": [
+     "cake",
+     "slice of cake",
+     "chocolate cake",
+     "piece of cake",
+     "carrot cake",
+     "cakes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jell-O",
+    "tier": 85,
+    "aliases": [
+     "jello",
+     "gelatin",
+     "lime jello",
+     "homemade jello",
+     "green jello",
+     "red jello",
+     "lime jell-o"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Homemade, according to the menu."
+   },
+   {
+    "a": "Eli's cheesecake",
+    "tier": 60,
+    "aliases": [
+     "cheesecake",
+     "cheese cake",
+     "eli cheesecake",
+     "elis cheesecake",
+     "slice of cheesecake",
+     "strawberry cheesecake",
+     "elis",
+     "cheesecake with strawberry topping"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hot tea",
+    "tier": 60,
+    "aliases": [
+     "tea",
+     "black tea",
+     "cup of tea",
+     "hot black tea",
+     "cup of hot tea",
+     "earl grey"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Obama had a cup with breakfast in 2014."
+   },
+   {
+    "a": "Hot chocolate",
+    "tier": 60,
+    "aliases": [
+     "hot cocoa",
+     "cocoa",
+     "hot choclate",
+     "hot coco",
+     "cup of hot chocolate"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Milk",
+    "tier": 60,
+    "aliases": [
+     "glass of milk",
+     "chocolate milk",
+     "cold milk",
+     "whole milk",
+     "cup of milk",
+     "2% milk"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lemonade",
+    "tier": 60,
+    "aliases": [
+     "lemonaid",
+     "lemon ade",
+     "glass of lemonade",
+     "lemonaide",
+     "pink lemonade"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kool-Aid",
+    "tier": 100,
+    "aliases": [
+     "koolaid",
+     "kool aid",
+     "cool aid",
+     "coolaid",
+     "red kool aid",
+     "kool ade"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It sits between the lemonade and the iced tea."
+   },
+   {
+    "a": "Iced tea",
+    "tier": 60,
+    "aliases": [
+     "ice tea",
+     "sweet tea",
+     "cold tea",
+     "unsweetened iced tea",
+     "unsweet tea",
+     "icetea",
+     "sweetened iced tea"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Green tea",
+    "tier": 85,
+    "aliases": [
+     "greentea",
+     "hot green tea",
+     "cup of green tea",
+     "green teas",
+     "gren tea"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Soft drink",
+    "tier": 30,
+    "aliases": [
+     "soft drinks",
+     "soda",
+     "pop",
+     "coke",
+     "coca cola",
+     "diet coke",
+     "pepsi",
+     "diet pepsi",
+     "sprite",
+     "7 up",
+     "7up",
+     "seven up",
+     "root beer",
+     "dr pepper",
+     "fanta",
+     "can of pop",
+     "ginger ale",
+     "cola",
+     "sodas"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "A Maroon reporter once spotted a 7 Up here."
+   },
+   {
+    "a": "Cappuccino",
+    "tier": 85,
+    "aliases": [
+     "cappucino",
+     "capuccino",
+     "capucino",
+     "cappacino",
+     "cappuccinos",
+     "cappachino",
+     "cap"
+    ],
+    "src": [
+     0
+    ]
+   }
+  ]
  }
 ]

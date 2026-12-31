@@ -5990,5 +5990,8356 @@
     "note": "Edited the whole thing."
    }
   ]
+ },
+ {
+  "id": "lore-kuvia-poses",
+  "category": "lore",
+  "prompt": "Name a yoga pose.",
+  "hint": "For your Kuvia mornings. English or Sanskrit.",
+  "rule": "Accept any named yoga pose (asana) in the cited pose directories, in English or Sanskrit, including yin and Bikram names and named variations. A pose does not have to be part of the Kuvia routine. Sun salutation is accepted because the list of asanas includes it. Reject breathing exercises, meditations, hand seals used alone (except prayer hands) and styles of yoga.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://college.uchicago.edu/about/traditions",
+    "title": "Traditions, The College, University of Chicago"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sun_Salutation",
+    "title": "Sun Salutation, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_asanas",
+    "title": "List of asanas, Wikipedia"
+   },
+   {
+    "url": "https://www.yogajournal.com/pose-finder/pose-finder/",
+    "title": "A-Z Directory of Yoga Poses, Yoga Journal"
+   },
+   {
+    "url": "https://blog.alomoves.com/list-of-all-yoga-poses",
+    "title": "Yoga Poses from A to Z, Alo"
+   },
+   {
+    "url": "https://yogateket.com/blog/yoga-poses-names-sanskrit-pranayama",
+    "title": "Yoga Poses Names in Sanskrit and English, Yogateket"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/asana/standing-poses/",
+    "title": "Standing Poses, NC State yoga textbook"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/asana/arm-balances/",
+    "title": "Arm Balances, NC State yoga textbook"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/asana/backbends/",
+    "title": "Backbends, NC State yoga textbook"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/asana/balances/",
+    "title": "Balances, NC State yoga textbook"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/asana/twists/",
+    "title": "Twists, NC State yoga textbook"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/styles-of-yoga/yin/",
+    "title": "Yin, NC State yoga textbook"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/asana/reclining-poses/",
+    "title": "Reclining Poses, NC State yoga textbook"
+   },
+   {
+    "url": "https://yoga.chass.ncsu.edu/asana/seated-poses/",
+    "title": "Seated Poses, NC State yoga textbook"
+   },
+   {
+    "url": "https://www.brettlarkin.com/yoga-pose-directory/",
+    "title": "Yoga Pose Directory, Brett Larkin"
+   },
+   {
+    "url": "https://www.yogajournal.com/practice/30-minute-yoga-full-body-flow",
+    "title": "30-Minute Full-Body Flow, Yoga Journal"
+   },
+   {
+    "url": "https://www.yogajournal.com/practice/yoga-sequences/classic-asana-new-twist-yoga-pose-variations/",
+    "title": "15 Traditional Yoga Poses and Variations, Yoga Journal"
+   },
+   {
+    "url": "https://sensational-yoga-poses.com/sanskrit/",
+    "title": "Sanskrit yoga pose index, Sensational Yoga Poses"
+   },
+   {
+    "url": "https://www.everydayyoga.com/blogs/guides/how-to-do-star-pose-in-yoga",
+    "title": "How to Do Star Pose, Everyday Yoga"
+   },
+   {
+    "url": "https://www.onepeloton.com/blog/mermaid-pose",
+    "title": "How to Do Mermaid Pose, Peloton"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chaturanga_Dandasana",
+    "title": "Chaturanga Dandasana, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Yin_Yoga",
+    "title": "Yin Yoga, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Downward Dog",
+    "tier": 10,
+    "aliases": [
+     "down dog",
+     "downward facing dog",
+     "downdog",
+     "downwards dog",
+     "adho mukha svanasana",
+     "adho mukha shvanasana",
+     "facing down dog",
+     "downward doggy",
+     "dog"
+    ],
+    "src": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "note": "In every sun salutation version we checked. It also counts as an inversion."
+   },
+   {
+    "a": "Child's Pose",
+    "tier": 10,
+    "aliases": [
+     "child",
+     "childs",
+     "child pose",
+     "balasana",
+     "baby pose",
+     "kids pose",
+     "childs position"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Tree Pose",
+    "tier": 10,
+    "aliases": [
+     "tree",
+     "vrksasana",
+     "vrikshasana",
+     "vriksasana",
+     "standing on one leg",
+     "tree position"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Cobra Pose",
+    "tier": 10,
+    "aliases": [
+     "cobra",
+     "bhujangasana",
+     "snake",
+     "snake pose",
+     "bujangasana",
+     "cobra stretch"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Warrior II",
+    "tier": 30,
+    "aliases": [
+     "warrior 2",
+     "warrior two",
+     "virabhadrasana 2",
+     "virabhadrasana ii",
+     "second warrior",
+     "warrior number 2"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Warrior I",
+    "tier": 30,
+    "aliases": [
+     "warrior 1",
+     "warrior one",
+     "virabhadrasana 1",
+     "virabhadrasana i",
+     "first warrior",
+     "warrior number 1"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "In sun salutation B but not A."
+   },
+   {
+    "a": "Warrior III",
+    "tier": 30,
+    "aliases": [
+     "warrior 3",
+     "warrior three",
+     "virabhadrasana 3",
+     "virabhadrasana iii",
+     "third warrior",
+     "flying warrior"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Corpse Pose",
+    "tier": 30,
+    "aliases": [
+     "savasana",
+     "shavasana",
+     "corpse",
+     "shivasana",
+     "dead body pose",
+     "dead mans pose",
+     "dead man",
+     "lying down",
+     "final resting pose"
+    ],
+    "src": [
+     2,
+     3,
+     5
+    ],
+    "note": "Usually the last pose of class. You lie there."
+   },
+   {
+    "a": "Cat Pose",
+    "tier": 30,
+    "aliases": [
+     "cat",
+     "cat cow",
+     "marjaryasana",
+     "marjariasana",
+     "bidalasana",
+     "cat stretch",
+     "cats"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Cow Pose",
+    "tier": 30,
+    "aliases": [
+     "cow",
+     "bitilasana",
+     "cow stretch",
+     "cows"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Plank",
+    "tier": 30,
+    "aliases": [
+     "plank pose",
+     "high plank",
+     "phalakasana",
+     "kumbhakasana",
+     "planking",
+     "push up position",
+     "full plank"
+    ],
+    "src": [
+     1,
+     3,
+     20
+    ]
+   },
+   {
+    "a": "Upward Dog",
+    "tier": 30,
+    "aliases": [
+     "up dog",
+     "updog",
+     "upward facing dog",
+     "upwards dog",
+     "urdhva mukha svanasana",
+     "upward doggy",
+     "urdhva mukha shvanasana"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Mountain Pose",
+    "tier": 30,
+    "aliases": [
+     "mountain",
+     "tadasana",
+     "standing",
+     "standing pose",
+     "samasthiti",
+     "standing up straight"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "You stand there. It opens the Iyengar sun salutation."
+   },
+   {
+    "a": "Lotus Pose",
+    "tier": 30,
+    "aliases": [
+     "lotus",
+     "padmasana",
+     "full lotus",
+     "bound lotus",
+     "lotus position",
+     "lotus flower"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Bridge Pose",
+    "tier": 30,
+    "aliases": [
+     "bridge",
+     "setu bandha sarvangasana",
+     "setu bandhasana",
+     "setu bandha",
+     "supported bridge",
+     "glute bridge"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Triangle Pose",
+    "tier": 30,
+    "aliases": [
+     "triangle",
+     "trikonasana",
+     "extended triangle",
+     "utthita trikonasana",
+     "triangle position"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Headstand",
+    "tier": 30,
+    "aliases": [
+     "head stand",
+     "sirsasana",
+     "shirshasana",
+     "supported headstand",
+     "tripod headstand",
+     "standing on your head",
+     "salamba sirsasana"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "An older name for it is Kapalasana."
+   },
+   {
+    "a": "Happy Baby",
+    "tier": 30,
+    "aliases": [
+     "happy baby pose",
+     "ananda balasana",
+     "happybaby",
+     "dead bug",
+     "dead bug pose",
+     "smiling baby"
+    ],
+    "src": [
+     3,
+     12
+    ],
+    "note": "Yoga Journal files it under core work."
+   },
+   {
+    "a": "Pigeon Pose",
+    "tier": 30,
+    "aliases": [
+     "pigeon",
+     "kapotasana",
+     "half pigeon",
+     "eka pada kapotasana",
+     "sleeping pigeon",
+     "sleeping swan",
+     "swan",
+     "pidgeon"
+    ],
+    "src": [
+     2,
+     3,
+     13,
+     21
+    ]
+   },
+   {
+    "a": "Chair Pose",
+    "tier": 30,
+    "aliases": [
+     "chair",
+     "utkatasana",
+     "awkward pose",
+     "fierce pose",
+     "powerful pose",
+     "invisible chair",
+     "awkward chair"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "In sun salutation B but not A."
+   },
+   {
+    "a": "Sun Salutation",
+    "tier": 60,
+    "aliases": [
+     "sun salutations",
+     "surya namaskar",
+     "surya namaskara",
+     "salute to the sun",
+     "sun salute",
+     "sun sal"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Strictly a sequence. Kuvia's last day opens with them on the lakefront."
+   },
+   {
+    "a": "Handstand",
+    "tier": 60,
+    "aliases": [
+     "hand stand",
+     "adho mukha vrksasana",
+     "downward facing tree",
+     "handstands",
+     "adho mukha vrikshasana"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "The Sanskrit means downward facing tree."
+   },
+   {
+    "a": "Crow Pose",
+    "tier": 60,
+    "aliases": [
+     "crow",
+     "crane",
+     "crane pose",
+     "bakasana",
+     "kakasana",
+     "crow stand"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Same balance either way: straight arms make it a crane, bent arms a crow."
+   },
+   {
+    "a": "Boat Pose",
+    "tier": 60,
+    "aliases": [
+     "boat",
+     "navasana",
+     "full boat",
+     "paripurna navasana",
+     "naukasana",
+     "half boat",
+     "v sit",
+     "low boat"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Butterfly Pose",
+    "tier": 60,
+    "aliases": [
+     "butterfly",
+     "bound angle",
+     "bound angle pose",
+     "cobbler's pose",
+     "cobbler pose",
+     "baddha konasana",
+     "bhadrasana",
+     "diamond pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Chaturanga",
+    "tier": 60,
+    "aliases": [
+     "chaturanga dandasana",
+     "low plank",
+     "four limbed staff",
+     "four limbed staff pose",
+     "chaturunga",
+     "yoga push up",
+     "pushup",
+     "chatarunga"
+    ],
+    "src": [
+     1,
+     2,
+     3,
+     20
+    ],
+    "note": "It turned up in an 1896 gymnastics manual before yoga adopted it."
+   },
+   {
+    "a": "Side Plank",
+    "tier": 60,
+    "aliases": [
+     "side plank pose",
+     "vasisthasana",
+     "vasishtasana",
+     "vasistha",
+     "sideways plank",
+     "sage vasistha"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Half Moon Pose",
+    "tier": 60,
+    "aliases": [
+     "half moon",
+     "ardha chandrasana",
+     "halfmoon",
+     "half moon balance",
+     "standing half moon"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Eagle Pose",
+    "tier": 60,
+    "aliases": [
+     "eagle",
+     "garudasana",
+     "eagle arms",
+     "eagle legs",
+     "garuda"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Dancer Pose",
+    "tier": 60,
+    "aliases": [
+     "dancer",
+     "natarajasana",
+     "lord of the dance",
+     "king dancer",
+     "dancers pose",
+     "standing bow",
+     "standing bow pulling pose",
+     "lord of the dance pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Wheel Pose",
+    "tier": 60,
+    "aliases": [
+     "wheel",
+     "urdhva dhanurasana",
+     "chakrasana",
+     "upward bow",
+     "backbend",
+     "full wheel",
+     "upward facing bow",
+     "back bend"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Standing Forward Bend",
+    "tier": 60,
+    "aliases": [
+     "forward fold",
+     "uttanasana",
+     "standing forward fold",
+     "forward bend",
+     "ragdoll",
+     "rag doll",
+     "toe touch",
+     "touch your toes"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Seated Forward Bend",
+    "tier": 60,
+    "aliases": [
+     "seated forward fold",
+     "paschimottanasana",
+     "caterpillar",
+     "sitting toe touch",
+     "caterpillar pose",
+     "seated toe touch",
+     "paschimotanasana"
+    ],
+    "src": [
+     2,
+     3,
+     21
+    ],
+    "note": "The yin version is called caterpillar."
+   },
+   {
+    "a": "Low Lunge",
+    "tier": 60,
+    "aliases": [
+     "lunge",
+     "anjaneyasana",
+     "crescent moon",
+     "equestrian pose",
+     "ashwa sanchalanasana",
+     "dragon",
+     "runners lunge",
+     "kneeling lunge"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "Called crescent moon in some lists and dragon in yin classes."
+   },
+   {
+    "a": "High Lunge",
+    "tier": 60,
+    "aliases": [
+     "crescent lunge",
+     "crescent pose",
+     "crescent",
+     "crescent warrior",
+     "ashta chandrasana",
+     "standing lunge",
+     "alana"
+    ],
+    "src": [
+     3,
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Camel Pose",
+    "tier": 60,
+    "aliases": [
+     "camel",
+     "ustrasana",
+     "ushtrasana",
+     "camels"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Fish Pose",
+    "tier": 60,
+    "aliases": [
+     "fish",
+     "matsyasana",
+     "fishes",
+     "supported fish"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Bow Pose",
+    "tier": 60,
+    "aliases": [
+     "bow",
+     "dhanurasana",
+     "floor bow",
+     "bows"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Splits",
+    "tier": 60,
+    "aliases": [
+     "monkey pose",
+     "hanumanasana",
+     "front splits",
+     "the splits",
+     "full splits",
+     "hanuman",
+     "hanuman pose",
+     "monkey"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "Hanuman's pose in one list, monkey pose in another."
+   },
+   {
+    "a": "Shoulderstand",
+    "tier": 60,
+    "aliases": [
+     "shoulder stand",
+     "sarvangasana",
+     "supported shoulderstand",
+     "salamba sarvangasana",
+     "candle",
+     "candle pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Plow Pose",
+    "tier": 60,
+    "aliases": [
+     "plow",
+     "plough",
+     "halasana",
+     "plough pose",
+     "snow plow"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Tabletop",
+    "tier": 60,
+    "aliases": [
+     "table top",
+     "table pose",
+     "table",
+     "all fours",
+     "hands and knees",
+     "bharmanasana",
+     "tabletop pose"
+    ],
+    "src": [
+     15,
+     17
+    ],
+    "note": "Hands under shoulders, knees under hips. Mostly a place to start other poses."
+   },
+   {
+    "a": "Reverse Warrior",
+    "tier": 60,
+    "aliases": [
+     "peaceful warrior",
+     "viparita virabhadrasana",
+     "reversed warrior",
+     "exalted warrior",
+     "backwards warrior",
+     "proud warrior"
+    ],
+    "src": [
+     2,
+     4,
+     6
+    ],
+    "note": "The newest warrior. Wikipedia dates it to the 21st century."
+   },
+   {
+    "a": "Easy Pose",
+    "tier": 60,
+    "aliases": [
+     "sukhasana",
+     "easy",
+     "cross legged",
+     "criss cross applesauce",
+     "sitting cross legged",
+     "easy seat",
+     "crossed legs"
+    ],
+    "src": [
+     2,
+     3,
+     17
+    ],
+    "note": "The formal name for sitting cross legged."
+   },
+   {
+    "a": "Prayer Pose",
+    "tier": 60,
+    "aliases": [
+     "pranamasana",
+     "prayer hands",
+     "prayer",
+     "hands to heart",
+     "namaste pose",
+     "anjali mudra",
+     "namaste"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Both Ashtanga sun salutations begin and end here."
+   },
+   {
+    "a": "Garland Pose",
+    "tier": 60,
+    "aliases": [
+     "garland",
+     "malasana",
+     "yogi squat",
+     "squat",
+     "yoga squat",
+     "deep squat",
+     "low squat"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "Alo's pose library lists it as yogi squat."
+   },
+   {
+    "a": "Sphinx Pose",
+    "tier": 60,
+    "aliases": [
+     "sphinx",
+     "salamba bhujangasana",
+     "sphynx",
+     "sphinks"
+    ],
+    "src": [
+     3,
+     11
+    ],
+    "note": "Straighten the arms and yin yoga calls it a seal."
+   },
+   {
+    "a": "Frog Pose",
+    "tier": 60,
+    "aliases": [
+     "frog",
+     "mandukasana",
+     "bhekasana",
+     "half frog",
+     "ardha bhekasana",
+     "downward facing frog",
+     "froggy"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Goddess Pose",
+    "tier": 60,
+    "aliases": [
+     "goddess",
+     "utkata konasana",
+     "horse stance",
+     "horse pose",
+     "goddess squat",
+     "sumo squat",
+     "fiery angle"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Puppy Pose",
+    "tier": 60,
+    "aliases": [
+     "puppy",
+     "extended puppy pose",
+     "uttana shishosana",
+     "melting heart",
+     "anahatasana",
+     "half dog",
+     "extended puppy"
+    ],
+    "src": [
+     3,
+     8,
+     15
+    ],
+    "note": "NC State's yoga textbook also lists it as half dog."
+   },
+   {
+    "a": "Three Legged Dog",
+    "tier": 60,
+    "aliases": [
+     "3 legged dog",
+     "one legged dog",
+     "single leg downward dog",
+     "three legged downward dog",
+     "down dog split",
+     "eka pada adho mukha svanasana",
+     "one legged downward dog"
+    ],
+    "src": [
+     4,
+     14
+    ]
+   },
+   {
+    "a": "Lizard Pose",
+    "tier": 60,
+    "aliases": [
+     "lizard",
+     "utthan pristhasana",
+     "twisted lizard",
+     "lizard lunge",
+     "gecko"
+    ],
+    "src": [
+     14,
+     16
+    ]
+   },
+   {
+    "a": "Legs Up the Wall",
+    "tier": 60,
+    "aliases": [
+     "legs up wall",
+     "viparita karani",
+     "legs on the wall",
+     "waterfall",
+     "legs up",
+     "legs up the wall pose",
+     "feet up the wall"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Halfway Lift",
+    "tier": 85,
+    "aliases": [
+     "half lift",
+     "flat back",
+     "ardha uttanasana",
+     "standing half forward bend",
+     "half forward fold",
+     "halfway up",
+     "half forward bend"
+    ],
+    "src": [
+     1,
+     3,
+     6
+    ],
+    "note": "NC State's yoga textbook just calls it flat back."
+   },
+   {
+    "a": "Upward Salute",
+    "tier": 85,
+    "aliases": [
+     "urdhva hastasana",
+     "mountain with arms up",
+     "arms overhead",
+     "raised arms pose",
+     "hasta uttanasana",
+     "arms up",
+     "raised hands pose"
+    ],
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "a": "Staff Pose",
+    "tier": 85,
+    "aliases": [
+     "staff",
+     "dandasana",
+     "seated staff",
+     "staff position"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Locust Pose",
+    "tier": 85,
+    "aliases": [
+     "locust",
+     "salabhasana",
+     "shalabhasana",
+     "superman",
+     "superman pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Hero Pose",
+    "tier": 85,
+    "aliases": [
+     "hero",
+     "virasana",
+     "heros pose",
+     "half hero",
+     "ardha virasana"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Thunderbolt Pose",
+    "tier": 85,
+    "aliases": [
+     "vajrasana",
+     "thunderbolt",
+     "kneeling",
+     "kneeling pose",
+     "lightning bolt pose"
+    ],
+    "src": [
+     2,
+     5,
+     13
+    ]
+   },
+   {
+    "a": "Dolphin Pose",
+    "tier": 85,
+    "aliases": [
+     "dolphin",
+     "ardha pincha mayurasana",
+     "dolphins"
+    ],
+    "src": [
+     3,
+     7
+    ]
+   },
+   {
+    "a": "Forearm Plank",
+    "tier": 85,
+    "aliases": [
+     "dolphin plank",
+     "elbow plank",
+     "dolphin plank pose",
+     "makara adho mukha svanasana",
+     "low forearm plank"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Forearm Stand",
+    "tier": 85,
+    "aliases": [
+     "pincha mayurasana",
+     "feathered peacock",
+     "elbow stand",
+     "pincha",
+     "feathered peacock pose",
+     "forearm balance",
+     "forearm handstand"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Reverse Plank",
+    "tier": 85,
+    "aliases": [
+     "upward plank",
+     "purvottanasana",
+     "inverted plank",
+     "upward plank pose",
+     "intense east stretch"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Reverse Tabletop",
+    "tier": 85,
+    "aliases": [
+     "reverse table",
+     "reverse table top",
+     "ardha purvottanasana",
+     "crab",
+     "crab pose",
+     "half reverse plank"
+    ],
+    "src": [
+     14,
+     17
+    ]
+   },
+   {
+    "a": "Side Angle Pose",
+    "tier": 85,
+    "aliases": [
+     "extended side angle",
+     "side angle",
+     "parsvakonasana",
+     "utthita parsvakonasana",
+     "parshvakonasana",
+     "extended side angle pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Pyramid Pose",
+    "tier": 85,
+    "aliases": [
+     "pyramid",
+     "parsvottanasana",
+     "intense side stretch",
+     "intense side stretch pose",
+     "pyramids"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Wide Legged Forward Bend",
+    "tier": 85,
+    "aliases": [
+     "wide legged forward fold",
+     "prasarita padottanasana",
+     "prasarita",
+     "standing straddle",
+     "wide leg forward fold",
+     "wide stance forward bend",
+     "standing straddle fold"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Wide Angle Seated Forward Bend",
+    "tier": 85,
+    "aliases": [
+     "upavistha konasana",
+     "seated straddle",
+     "straddle",
+     "seated wide leg forward fold",
+     "pancake",
+     "seated straddle fold",
+     "wide angle seated pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Middle Splits",
+    "tier": 85,
+    "aliases": [
+     "side splits",
+     "samakonasana",
+     "center splits",
+     "straddle split",
+     "straddle splits",
+     "side split"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Standing Splits",
+    "tier": 85,
+    "aliases": [
+     "standing split",
+     "urdhva prasarita eka padasana",
+     "trivikramasana",
+     "standing splits pose",
+     "vertical splits"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Half Splits",
+    "tier": 85,
+    "aliases": [
+     "half split",
+     "ardha hanumanasana",
+     "half hanuman",
+     "half monkey",
+     "runners stretch"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Humble Warrior",
+    "tier": 85,
+    "aliases": [
+     "bound warrior",
+     "baddha virabhadrasana",
+     "devotional warrior",
+     "humble warrior pose",
+     "bowing warrior"
+    ],
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Wild Thing",
+    "tier": 85,
+    "aliases": [
+     "camatkarasana",
+     "flip dog",
+     "flipped dog",
+     "rockstar",
+     "rock star",
+     "flip your dog"
+    ],
+    "src": [
+     3,
+     4
+    ],
+    "note": "Yoga Journal files it under both arm balances and chest openers."
+   },
+   {
+    "a": "Side Crow",
+    "tier": 85,
+    "aliases": [
+     "side crane",
+     "parsva bakasana",
+     "twisted crow",
+     "side crow pose"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Firefly Pose",
+    "tier": 85,
+    "aliases": [
+     "firefly",
+     "tittibhasana",
+     "tittibasana",
+     "fireflies"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Peacock Pose",
+    "tier": 85,
+    "aliases": [
+     "peacock",
+     "mayurasana",
+     "peacocks"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Scorpion Pose",
+    "tier": 85,
+    "aliases": [
+     "scorpion",
+     "vrschikasana",
+     "vrischikasana",
+     "scorpion handstand",
+     "forearm scorpion"
+    ],
+    "src": [
+     2,
+     4
+    ],
+    "note": "Carved in temple dance statues at Chidambaram, though not as yoga."
+   },
+   {
+    "a": "King Pigeon Pose",
+    "tier": 85,
+    "aliases": [
+     "king pigeon",
+     "rajakapotasana",
+     "eka pada rajakapotasana",
+     "one legged king pigeon",
+     "full pigeon",
+     "royal pigeon"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Mermaid Pose",
+    "tier": 85,
+    "aliases": [
+     "mermaid",
+     "mermaids",
+     "naginyasana",
+     "pigeon mermaid"
+    ],
+    "src": [
+     19
+    ],
+    "note": "Peloton gets there by way of downward dog and then pigeon."
+   },
+   {
+    "a": "Half Lotus",
+    "tier": 85,
+    "aliases": [
+     "ardha padmasana",
+     "half lotus pose",
+     "half padmasana",
+     "halflotus"
+    ],
+    "src": [
+     2,
+     13
+    ]
+   },
+   {
+    "a": "Lion Pose",
+    "tier": 85,
+    "aliases": [
+     "lion",
+     "simhasana",
+     "lions breath",
+     "lion's pose",
+     "roaring lion"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Yoga Journal files this one with the breathing exercises."
+   },
+   {
+    "a": "Cow Face Pose",
+    "tier": 85,
+    "aliases": [
+     "cow face",
+     "gomukhasana",
+     "shoelace",
+     "shoelace pose",
+     "cow faced"
+    ],
+    "src": [
+     2,
+     3,
+     21
+    ],
+    "note": "Yin yoga keeps a version of the shape and renames it shoelace."
+   },
+   {
+    "a": "Fire Log Pose",
+    "tier": 85,
+    "aliases": [
+     "fire log",
+     "firelog",
+     "agnistambhasana",
+     "double pigeon",
+     "square pose",
+     "ankle to knee",
+     "square"
+    ],
+    "src": [
+     3,
+     13
+    ],
+    "note": "Yin classes call it square."
+   },
+   {
+    "a": "Head to Knee Pose",
+    "tier": 85,
+    "aliases": [
+     "head to knee",
+     "janu sirsasana",
+     "janusirsasana",
+     "head to knee forward bend",
+     "one legged forward fold"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Seated Twist",
+    "tier": 85,
+    "aliases": [
+     "half lord of the fishes",
+     "ardha matsyendrasana",
+     "matsyendrasana",
+     "lord of the fishes",
+     "seated spinal twist",
+     "half lord of the fishes pose",
+     "sitting twist"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Reclining Twist",
+    "tier": 85,
+    "aliases": [
+     "supine twist",
+     "spinal twist",
+     "supta matsyendrasana",
+     "jathara parivartanasana",
+     "belly twist",
+     "lying twist",
+     "supine spinal twist",
+     "reclined twist"
+    ],
+    "src": [
+     2,
+     12
+    ]
+   },
+   {
+    "a": "Reclining Butterfly",
+    "tier": 85,
+    "aliases": [
+     "supta baddha konasana",
+     "reclined butterfly",
+     "supine butterfly",
+     "reclining bound angle",
+     "reclined bound angle",
+     "lying butterfly"
+    ],
+    "src": [
+     3,
+     12,
+     15
+    ]
+   },
+   {
+    "a": "Figure Four",
+    "tier": 85,
+    "aliases": [
+     "figure 4",
+     "eye of the needle",
+     "reclined pigeon",
+     "supta kapotasana",
+     "sucirandhrasana",
+     "reclining pigeon",
+     "supine pigeon",
+     "figure four stretch"
+    ],
+    "src": [
+     12,
+     16
+    ]
+   },
+   {
+    "a": "Thread the Needle",
+    "tier": 85,
+    "aliases": [
+     "thread the needle pose",
+     "parsva balasana",
+     "threading the needle",
+     "threaded needle",
+     "needle"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Knees to Chest",
+    "tier": 85,
+    "aliases": [
+     "wind relieving pose",
+     "pavanamuktasana",
+     "apanasana",
+     "knee hug",
+     "gas release pose",
+     "knees to chest pose",
+     "fart pose",
+     "pawanmuktasana"
+    ],
+    "src": [
+     5,
+     12
+    ],
+    "note": "Also sold as wind relieving pose, which is a promise."
+   },
+   {
+    "a": "Bird Dog",
+    "tier": 85,
+    "aliases": [
+     "birddog",
+     "dandayamana bharmanasana",
+     "balancing table",
+     "balancing cat",
+     "pointer dog",
+     "tiger",
+     "tiger pose",
+     "balancing tabletop"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Star Pose",
+    "tier": 85,
+    "aliases": [
+     "five pointed star",
+     "utthita tadasana",
+     "star",
+     "5 pointed star",
+     "five pointed star pose",
+     "starfish"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Seal Pose",
+    "tier": 85,
+    "aliases": [
+     "seal",
+     "seals",
+     "high cobra",
+     "yin seal"
+    ],
+    "src": [
+     11,
+     21
+    ],
+    "note": "Yin's deeper version of sphinx, with the arms fully extended."
+   },
+   {
+    "a": "Revolved Triangle",
+    "tier": 85,
+    "aliases": [
+     "twisted triangle",
+     "parivrtta trikonasana",
+     "reverse triangle",
+     "twisting triangle",
+     "revolved triangle pose"
+    ],
+    "src": [
+     3,
+     10
+    ]
+   },
+   {
+    "a": "Twisted Chair",
+    "tier": 85,
+    "aliases": [
+     "revolved chair",
+     "parivrtta utkatasana",
+     "chair twist",
+     "prayer twist",
+     "twisting chair"
+    ],
+    "src": [
+     5,
+     10
+    ]
+   },
+   {
+    "a": "Knees, Chest and Chin",
+    "tier": 100,
+    "aliases": [
+     "ashtanga namaskara",
+     "knees chest chin",
+     "eight limbed pose",
+     "eight limbed salutation",
+     "astangasana",
+     "8 limbed pose",
+     "chest knees chin"
+    ],
+    "src": [
+     1,
+     2,
+     7
+    ],
+    "note": "Some traditions swap it in for chaturanga in the sun salutation."
+   },
+   {
+    "a": "Extended Hand to Big Toe",
+    "tier": 100,
+    "aliases": [
+     "utthita hasta padangusthasana",
+     "hand to big toe",
+     "standing big toe hold",
+     "standing hand to toe",
+     "extended hand to big toe pose",
+     "standing big toe pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Reclining Hand to Big Toe",
+    "tier": 100,
+    "aliases": [
+     "supta padangusthasana",
+     "reclined hand to big toe",
+     "reclined big toe pose",
+     "supine hand to big toe",
+     "reclining big toe"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Big Toe Pose",
+    "tier": 100,
+    "aliases": [
+     "padangusthasana",
+     "big toe",
+     "big toe forward fold",
+     "big toe hold"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Hands to Feet Pose",
+    "tier": 100,
+    "aliases": [
+     "padahastasana",
+     "gorilla",
+     "gorilla pose",
+     "hands under feet",
+     "hand under foot pose",
+     "pada hastasana"
+    ],
+    "src": [
+     5,
+     17
+    ]
+   },
+   {
+    "a": "Toe Stand",
+    "tier": 100,
+    "aliases": [
+     "tip toe pose",
+     "tiptoe pose",
+     "toe balance",
+     "toe stand pose",
+     "tip toe stand"
+    ],
+    "src": [
+     3,
+     9
+    ],
+    "note": "Shares a Sanskrit name with big toe pose."
+   },
+   {
+    "a": "Reclining Hero",
+    "tier": 100,
+    "aliases": [
+     "supta virasana",
+     "saddle",
+     "saddle pose",
+     "reclined hero",
+     "half saddle",
+     "reclining hero pose"
+    ],
+    "src": [
+     2,
+     3,
+     21
+    ],
+    "note": "Yin calls it saddle."
+   },
+   {
+    "a": "Fixed Firm Pose",
+    "tier": 100,
+    "aliases": [
+     "supta vajrasana",
+     "fixed firm",
+     "reclining thunderbolt",
+     "reclined thunderbolt"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Bound Side Angle",
+    "tier": 100,
+    "aliases": [
+     "baddha parsvakonasana",
+     "bound side angle pose",
+     "bound extended side angle"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Revolved Side Angle",
+    "tier": 100,
+    "aliases": [
+     "parivrtta parsvakonasana",
+     "twisted side angle",
+     "revolved side angle pose",
+     "lunge with prayer twist",
+     "twisting side angle"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Twisted Lunge",
+    "tier": 100,
+    "aliases": [
+     "revolved lunge",
+     "parivrtta anjaneyasana",
+     "lunge twist",
+     "revolved high lunge",
+     "twisted low lunge",
+     "easy twist",
+     "twisted crescent lunge"
+    ],
+    "src": [
+     5,
+     10,
+     16
+    ]
+   },
+   {
+    "a": "Revolved Half Moon",
+    "tier": 100,
+    "aliases": [
+     "twisted half moon",
+     "parivrtta ardha chandrasana",
+     "revolved half moon pose",
+     "half moon twist"
+    ],
+    "src": [
+     5,
+     10
+    ]
+   },
+   {
+    "a": "Revolved Head to Knee",
+    "tier": 100,
+    "aliases": [
+     "parivrtta janu sirsasana",
+     "twisted head to knee",
+     "revolved head to knee pose"
+    ],
+    "src": [
+     3,
+     10
+    ]
+   },
+   {
+    "a": "Gate Pose",
+    "tier": 100,
+    "aliases": [
+     "gate",
+     "parighasana",
+     "gates",
+     "gateway pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Standing Side Bend",
+    "tier": 100,
+    "aliases": [
+     "standing crescent",
+     "indudalasana",
+     "crescent moon side bend",
+     "side bend",
+     "standing side stretch",
+     "moon bends"
+    ],
+    "src": [
+     6,
+     17
+    ]
+   },
+   {
+    "a": "Resting Half Moon",
+    "tier": 100,
+    "aliases": [
+     "banana pose",
+     "bananasana",
+     "banana",
+     "reclining half moon",
+     "supine half moon"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Rabbit Pose",
+    "tier": 100,
+    "aliases": [
+     "rabbit",
+     "sasangasana",
+     "bunny pose",
+     "hare pose",
+     "bunny"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Tortoise Pose",
+    "tier": 100,
+    "aliases": [
+     "tortoise",
+     "turtle",
+     "turtle pose",
+     "kurmasana",
+     "half tortoise",
+     "sleeping tortoise",
+     "supta kurmasana"
+    ],
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Crocodile Pose",
+    "tier": 100,
+    "aliases": [
+     "crocodile",
+     "makarasana",
+     "alligator",
+     "alligator pose",
+     "croc"
+    ],
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Heron Pose",
+    "tier": 100,
+    "aliases": [
+     "heron",
+     "krounchasana",
+     "kraunchasana",
+     "herons"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Rooster Pose",
+    "tier": 100,
+    "aliases": [
+     "rooster",
+     "kukkutasana",
+     "cockerel",
+     "cockerel pose",
+     "chicken",
+     "cock pose"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Listed as the cockerel, and described since the 7th century."
+   },
+   {
+    "a": "Fallen Triangle",
+    "tier": 100,
+    "aliases": [
+     "fallen angel",
+     "fallen angel pose",
+     "fallen triangle pose",
+     "devaduuta panna asana"
+    ],
+    "src": [
+     4,
+     14
+    ],
+    "note": "Alo has a fallen angel pose, Sanskrit name and all."
+   },
+   {
+    "a": "Bird of Paradise",
+    "tier": 100,
+    "aliases": [
+     "bird of paradise pose",
+     "svarga dvijasana",
+     "svarga dvidasana",
+     "birds of paradise"
+    ],
+    "src": [
+     4,
+     5
+    ]
+   },
+   {
+    "a": "Flying Pigeon",
+    "tier": 100,
+    "aliases": [
+     "eka pada galavasana",
+     "galavasana",
+     "flying pigeon pose",
+     "flying crow"
+    ],
+    "src": [
+     4,
+     5
+    ]
+   },
+   {
+    "a": "Flying Splits",
+    "tier": 100,
+    "aliases": [
+     "eka pada koundinyasana",
+     "koundinyasana",
+     "flying split",
+     "hurdler pose",
+     "sage koundinya",
+     "eka pada koundinyasana ii",
+     "eka pada koundinyasana i",
+     "kaundinyasana"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "Dedicated to the sage Koundinya. It comes in versions I and II."
+   },
+   {
+    "a": "One Legged Crow",
+    "tier": 100,
+    "aliases": [
+     "eka pada bakasana",
+     "one legged crane",
+     "single leg crow",
+     "one leg crow"
+    ],
+    "src": [
+     4,
+     17
+    ]
+   },
+   {
+    "a": "Eight Angle Pose",
+    "tier": 100,
+    "aliases": [
+     "eight angle",
+     "astavakrasana",
+     "8 angle pose",
+     "ashtavakrasana",
+     "eight angled pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Shoulder Pressing Pose",
+    "tier": 100,
+    "aliases": [
+     "bhujapidasana",
+     "arm pressure pose",
+     "arm pressing pose",
+     "shoulder press",
+     "snail"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Dragonfly Pose",
+    "tier": 100,
+    "aliases": [
+     "dragonfly",
+     "grasshopper",
+     "grasshopper pose",
+     "hummingbird",
+     "maksikanagasana",
+     "parsva bhuja dandasana",
+     "hummingbird pose"
+    ],
+    "src": [
+     4,
+     7,
+     11,
+     13
+    ],
+    "note": "An arm balance at Alo, grasshopper at NC State, a seated fold in yin."
+   },
+   {
+    "a": "Scale Pose",
+    "tier": 100,
+    "aliases": [
+     "scales",
+     "scale",
+     "tolasana",
+     "tulasana",
+     "scales pose",
+     "balance pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Pendant Pose",
+    "tier": 100,
+    "aliases": [
+     "pendant",
+     "lolasana",
+     "dangling pose",
+     "dangle pose"
+    ],
+    "src": [
+     1,
+     2,
+     5
+    ],
+    "note": "Iyengar yoga sometimes slips it into the sun salutation."
+   },
+   {
+    "a": "Compass Pose",
+    "tier": 100,
+    "aliases": [
+     "compass",
+     "parivrtta surya yantrasana",
+     "sundial pose",
+     "sundial",
+     "compasses"
+    ],
+    "src": [
+     17
+    ],
+    "note": "Parivrtta Surya Yantrasana in Sanskrit, if you have the 25 seconds."
+   },
+   {
+    "a": "Visvamitra's Pose",
+    "tier": 100,
+    "aliases": [
+     "visvamitrasana",
+     "vishvamitrasana",
+     "side angle lift",
+     "visvamitra"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Sage Marichi's Pose",
+    "tier": 100,
+    "aliases": [
+     "marichyasana",
+     "marichi",
+     "marichis pose",
+     "sage twist",
+     "marichi twist",
+     "seated sage twist",
+     "sage pose"
+    ],
+    "src": [
+     1,
+     2,
+     3
+    ],
+    "note": "Also slipped into some Iyengar sun salutations."
+   },
+   {
+    "a": "Bharadvaja's Twist",
+    "tier": 100,
+    "aliases": [
+     "bharadvajasana",
+     "bharadvaja",
+     "mermaid twist",
+     "bharadvajas pose"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Noose Pose",
+    "tier": 100,
+    "aliases": [
+     "noose",
+     "pasasana",
+     "pashasana",
+     "rope pose",
+     "rope",
+     "squat twist"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Noose on Wikipedia, rope in Yoga Journal."
+   },
+   {
+    "a": "Inverted Staff Pose",
+    "tier": 100,
+    "aliases": [
+     "viparita dandasana",
+     "dwi pada viparita dandasana",
+     "inverted staff",
+     "two legged inverted staff",
+     "upward facing two foot staff"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "One Legged Wheel",
+    "tier": 100,
+    "aliases": [
+     "eka pada urdhva dhanurasana",
+     "single leg wheel",
+     "three legged wheel",
+     "one leg wheel"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Vishnu's Couch",
+    "tier": 100,
+    "aliases": [
+     "anantasana",
+     "side reclining leg lift",
+     "vishnus couch pose",
+     "sleeping vishnu",
+     "side leg lift"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Yoga Journal calls it a side reclining leg lift. Less regal."
+   },
+   {
+    "a": "Archer Pose",
+    "tier": 100,
+    "aliases": [
+     "archer",
+     "akarna dhanurasana",
+     "shooting bow",
+     "bow and arrow",
+     "bow and arrow pose"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Accomplished Pose",
+    "tier": 100,
+    "aliases": [
+     "siddhasana",
+     "adepts pose",
+     "perfect pose",
+     "accomplished",
+     "the adept's pose"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Auspicious Pose",
+    "tier": 100,
+    "aliases": [
+     "svastikasana",
+     "swastikasana",
+     "lucky mark pose",
+     "auspicious"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Cowherd Pose",
+    "tier": 100,
+    "aliases": [
+     "gorakshasana",
+     "cowherd",
+     "gorakhnath's pose",
+     "goraksha pose"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Liberated Pose",
+    "tier": 100,
+    "aliases": [
+     "muktasana",
+     "liberated",
+     "freedom pose"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Embryo in the Womb",
+    "tier": 100,
+    "aliases": [
+     "garbha pindasana",
+     "embryo pose",
+     "embryo",
+     "womb pose",
+     "fetus pose",
+     "garbhasana"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Ear Pressing Pose",
+    "tier": 100,
+    "aliases": [
+     "karnapidasana",
+     "ear pressure pose",
+     "knee to ear pose",
+     "ear pressing",
+     "knees to ears"
+    ],
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Yogic Sleep Pose",
+    "tier": 100,
+    "aliases": [
+     "yoganidrasana",
+     "yoga nidrasana",
+     "yogic sleep",
+     "yogi sleep pose",
+     "pasini mudra"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Formidable Pose",
+    "tier": 100,
+    "aliases": [
+     "bhairavasana",
+     "ankushasana",
+     "formidable",
+     "bhairava pose"
+    ],
+    "src": [
+     2
+    ],
+    "note": "That really is the English name. Bhairavasana in Sanskrit."
+   },
+   {
+    "a": "Durvasa's Pose",
+    "tier": 100,
+    "aliases": [
+     "durvasasana",
+     "durvasana",
+     "durvasa",
+     "standing leg behind head"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Foot Behind the Head",
+    "tier": 100,
+    "aliases": [
+     "eka pada sirsasana",
+     "leg behind head",
+     "foot behind head",
+     "leg behind the head",
+     "one leg behind head",
+     "supta eka pada sirsasana"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Balancing Stick",
+    "tier": 100,
+    "aliases": [
+     "tuladandasana",
+     "balancing stick pose",
+     "stick pose",
+     "t pose"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Standing Head to Knee",
+    "tier": 100,
+    "aliases": [
+     "dandayamana janushirasana",
+     "standing head to knee pose",
+     "standing forehead to knee",
+     "dandayamana janushirsasana"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Deer Pose",
+    "tier": 100,
+    "aliases": [
+     "deer",
+     "deers",
+     "yin deer",
+     "deer stretch"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Quarter Dog",
+    "tier": 100,
+    "aliases": [
+     "quarter dog pose",
+     "one armed puppy",
+     "forearm puppy"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Cat Pulling Its Tail",
+    "tier": 100,
+    "aliases": [
+     "cat tail",
+     "cat tail pose",
+     "cat pulling tail",
+     "cat pulling its tail pose"
+    ],
+    "src": [
+     11
+    ],
+    "note": "A yin pose in NC State's yoga textbook."
+   },
+   {
+    "a": "Ankle Stretch",
+    "tier": 100,
+    "aliases": [
+     "ankle stretch pose",
+     "toe squat",
+     "ankles stretch",
+     "ankle stretches"
+    ],
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-fight-song-words",
+  "category": "lore",
+  "prompt": "Name a word in UChicago's fight song.",
+  "hint": "It's called Wave the Flag. Any word counts, even tiny ones.",
+  "rule": "Any single word in the eight line lyric of Wave the Flag (Gordon Erickson, 1929), including small words such as the, a and of. Singular, plural and close forms of a lyric word count as that word. The contractions they'll and they're are one answer. Words from other UChicago songs do not count.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.sheetmusicsinger.com/wave-the-flag/",
+    "title": "Wave the Flag, Sheet Music Singer"
+   },
+   {
+    "url": "https://en.wikipedia.org/w/index.php?title=Wave_the_Flag&oldid=470538078",
+    "title": "Wave the Flag, Wikipedia (2012 revision with lyrics)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicago_Maroons",
+    "title": "Chicago Maroons, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Flag",
+    "tier": 10,
+    "aliases": [
+     "flags",
+     "flagg",
+     "falg",
+     "a flag",
+     "the flag"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Gordon Erickson wrote the words in 1929."
+   },
+   {
+    "a": "Wave",
+    "tier": 10,
+    "aliases": [
+     "waves",
+     "waving",
+     "waive",
+     "wav",
+     "waved"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The first word of the song, and it comes back near the end."
+   },
+   {
+    "a": "Chicago",
+    "tier": 10,
+    "aliases": [
+     "chi",
+     "chicgo",
+     "chicaco",
+     "chigago",
+     "uchicago",
+     "chicago's"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "The full title is Wave the Flag (For Old Chicago)."
+   },
+   {
+    "a": "Maroon",
+    "tier": 10,
+    "aliases": [
+     "maroons",
+     "marroon",
+     "marron",
+     "maron",
+     "moroon"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "The",
+    "tier": 30,
+    "aliases": [
+     "teh",
+     "hte",
+     "th"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Appears five times, more than any other word in the song."
+   },
+   {
+    "a": "Team",
+    "tier": 30,
+    "aliases": [
+     "teams",
+     "taem",
+     "teem",
+     "the team"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Victors",
+    "tier": 30,
+    "aliases": [
+     "victor",
+     "victory",
+     "victories",
+     "victers",
+     "victorious",
+     "viktors"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "By tradition the players sing it at midfield after home victories."
+   },
+   {
+    "a": "Old",
+    "tier": 30,
+    "aliases": [
+     "olde",
+     "ol",
+     "ole"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Three things in the song are old: Chicago, a man and the banner."
+   },
+   {
+    "a": "Man",
+    "tier": 30,
+    "aliases": [
+     "men",
+     "mans",
+     "a man"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The last word of the song."
+   },
+   {
+    "a": "A",
+    "tier": 30,
+    "aliases": [
+     "letter a",
+     "aa"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Of",
+    "tier": 60,
+    "aliases": [
+     "fo"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "For",
+    "tier": 60,
+    "aliases": [
+     "fore",
+     "four",
+     "fro"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Color",
+    "tier": 60,
+    "aliases": [
+     "colors",
+     "colour",
+     "colours",
+     "coler",
+     "colr"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Grand",
+    "tier": 60,
+    "aliases": [
+     "grande",
+     "gand",
+     "grnad",
+     "grands"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Used twice, once for the color and once for the old man."
+   },
+   {
+    "a": "Land",
+    "tier": 60,
+    "aliases": [
+     "lands",
+     "lnad",
+     "the land"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Stand",
+    "tier": 60,
+    "aliases": [
+     "stands",
+     "standing",
+     "stnad",
+     "stad"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "It rhymes with grand and land. Man is asked to rhyme too."
+   },
+   {
+    "a": "Banner",
+    "tier": 60,
+    "aliases": [
+     "banners",
+     "baner",
+     "bannner",
+     "bannor"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The flag returns in the second to last line under this name."
+   },
+   {
+    "a": "Heroes",
+    "tier": 60,
+    "aliases": [
+     "hero",
+     "heros",
+     "heroe",
+     "heroic",
+     "heros'"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Every",
+    "tier": 60,
+    "aliases": [
+     "evry",
+     "ev'ry",
+     "evrey",
+     "everyman",
+     "every man"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "With",
+    "tier": 60,
+    "aliases": [
+     "wth",
+     "whit",
+     "wiht"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "To",
+    "tier": 60,
+    "aliases": [
+     "too",
+     "two",
+     "ot"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Lead",
+    "tier": 60,
+    "aliases": [
+     "leads",
+     "leed",
+     "leader",
+     "leading",
+     "led"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Be",
+    "tier": 85,
+    "aliases": [
+     "bee",
+     "eb"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Her",
+    "tier": 85,
+    "aliases": [
+     "hers",
+     "hre",
+     "herr"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Chicago is a she, at least where the team is concerned."
+   },
+   {
+    "a": "Ever",
+    "tier": 85,
+    "aliases": [
+     "evr",
+     "evar",
+     "evver"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Shall",
+    "tier": 85,
+    "aliases": [
+     "shal",
+     "shalll"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Again",
+    "tier": 85,
+    "aliases": [
+     "agian",
+     "agin",
+     "agen",
+     "agains"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dear",
+    "tier": 85,
+    "aliases": [
+     "deer",
+     "dere",
+     "dearest",
+     "daer"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Them",
+    "tier": 85,
+    "aliases": [
+     "em",
+     "'em",
+     "tehm",
+     "thm"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "They'll or They're",
+    "tier": 85,
+    "aliases": [
+     "they'll",
+     "they're",
+     "they",
+     "they will",
+     "they are",
+     "thell",
+     "theyr",
+     "they'l"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Known",
+    "tier": 85,
+    "aliases": [
+     "know",
+     "knwon",
+     "nown",
+     "knowns"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Miami University knows the tune: it began as a 1908 march there."
+   },
+   {
+    "a": "Without",
+    "tier": 100,
+    "aliases": [
+     "with out",
+     "witout",
+     "withou",
+     "whithout",
+     "w/o"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Throughout",
+    "tier": 100,
+    "aliases": [
+     "thruout",
+     "through out",
+     "throughtout",
+     "thoroughout",
+     "thoughout",
+     "throghout"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "At ten letters, the longest word in the song."
+   },
+   {
+    "a": "Peer",
+    "tier": 100,
+    "aliases": [
+     "peers",
+     "pear",
+     "pier",
+     "peerless",
+     "per"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The team is said to be without one."
+   }
+  ]
+ },
+ {
+  "id": "lore-golden-record",
+  "category": "lore",
+  "prompt": "Name something you'd hear on Carl Sagan's record for aliens.",
+  "hint": "Voyager's Golden Record. One language, song or noise.",
+  "rule": "Accept anything audible on the Voyager Golden Record: any of the 55 greeting languages, Esperanto and Kurt Waldheim from the UN greetings, any sound in the Sounds of Earth sequence, and any of the 27 music tracks by title, composer, performer, instrument or genre. Bach, Beethoven, classical music, folk music, speech and hello also count on their own. A shared word goes to the plainest match: Chinese is Mandarin, dog is the tame dog, panpipes is the Solomon Islands track NASA labels that way. Reject the images, the printed Jimmy Carter message, and Here Comes the Sun, which is not on it. Sagan earned his degrees at UChicago.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/",
+    "title": "Greetings to the Universe in 55 Different Languages, NASA"
+   },
+   {
+    "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/",
+    "title": "Golden Record Sounds and Music, NASA"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Contents_of_the_Voyager_Golden_Record",
+    "title": "Contents of the Voyager Golden Record, Wikipedia"
+   },
+   {
+    "url": "https://scalar.usc.edu/works/hello-from-the-children-of-planet-earth/sounds-of-earth",
+    "title": "Sounds of Earth, Hello from the Children of Planet Earth"
+   },
+   {
+    "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris",
+    "title": "Timothy Ferris on how the Golden Record was made, The New Yorker"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record",
+    "title": "Voyager Golden Record, Wikipedia"
+   },
+   {
+    "url": "https://www.npr.org/2010/02/12/123534818/carl-sagan-and-ann-druyans-ultimate-mix-tape",
+    "title": "Carl Sagan and Ann Druyan's Ultimate Mix Tape, NPR"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Carl_Sagan",
+    "title": "Carl Sagan, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Hello",
+    "tier": 10,
+    "aliases": [
+     "hi",
+     "greetings",
+     "greeting",
+     "saying hello",
+     "a greeting",
+     "people saying hello",
+     "greetings in 55 languages",
+     "spoken greetings",
+     "hello in different languages",
+     "hello from the children of planet earth",
+     "welcome",
+     "un greetings"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "There are 55 versions, one per language. Speakers were told to greet the aliens and keep it brief."
+   },
+   {
+    "a": "English",
+    "tier": 10,
+    "aliases": [
+     "english language",
+     "american english",
+     "nick sagan",
+     "kid saying hello",
+     "child saying hello",
+     "child",
+     "kid",
+     "children",
+     "kids",
+     "childrens voices",
+     "greetings in english"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Spoken by Nick Sagan, Carl's six year old son. It closes the greetings."
+   },
+   {
+    "a": "Spanish",
+    "tier": 30,
+    "aliases": [
+     "espanol",
+     "spanish language",
+     "hola",
+     "castilian",
+     "spainish"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "French",
+    "tier": 30,
+    "aliases": [
+     "francais",
+     "french language",
+     "bonjour",
+     "frech"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Mandarin Chinese",
+    "tier": 30,
+    "aliases": [
+     "chinese",
+     "mandarin",
+     "chinese language",
+     "putonghua",
+     "mandrin",
+     "manderin",
+     "ni hao",
+     "standard chinese"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "It says we are thinking about you all, and please visit when you have time."
+   },
+   {
+    "a": "Arabic",
+    "tier": 30,
+    "aliases": [
+     "arab",
+     "arabic language",
+     "modern standard arabic",
+     "arabic greeting",
+     "msa",
+     "arabec"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "German",
+    "tier": 30,
+    "aliases": [
+     "deutsch",
+     "german language",
+     "germen",
+     "german greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Russian",
+    "tier": 30,
+    "aliases": [
+     "russian language",
+     "russkiy",
+     "privet",
+     "rusian"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Japanese",
+    "tier": 30,
+    "aliases": [
+     "japanese language",
+     "nihongo",
+     "konnichiwa",
+     "japanse",
+     "japenese"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Hindi",
+    "tier": 30,
+    "aliases": [
+     "hindi language",
+     "namaste",
+     "hindi greeting",
+     "hindhi"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Latin",
+    "tier": 30,
+    "aliases": [
+     "latin language",
+     "salvete",
+     "classical latin",
+     "ancient roman",
+     "latin greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Portuguese",
+    "tier": 30,
+    "aliases": [
+     "portugese",
+     "portuguese language",
+     "brazilian portuguese",
+     "portugeuse",
+     "brazilian"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Italian",
+    "tier": 30,
+    "aliases": [
+     "italian language",
+     "italiano",
+     "ciao",
+     "itallian"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Korean",
+    "tier": 30,
+    "aliases": [
+     "korean language",
+     "hangul",
+     "annyeong",
+     "annyeonghaseyo",
+     "hangugeo"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Ancient Greek",
+    "tier": 60,
+    "aliases": [
+     "greek",
+     "classical greek",
+     "greek language",
+     "old greek",
+     "koine greek"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The friendship on offer is for those who are friends. Others are not addressed."
+   },
+   {
+    "a": "Hebrew",
+    "tier": 60,
+    "aliases": [
+     "hebrew language",
+     "shalom",
+     "ivrit",
+     "modern hebrew",
+     "hebrew greeting"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The entire greeting is one word: shalom."
+   },
+   {
+    "a": "Turkish",
+    "tier": 60,
+    "aliases": [
+     "turkish language",
+     "turkce",
+     "merhaba",
+     "turkish greeting"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Addressed specifically to friends who speak Turkish."
+   },
+   {
+    "a": "Polish",
+    "tier": 60,
+    "aliases": [
+     "polish language",
+     "polski",
+     "polish greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Dutch",
+    "tier": 60,
+    "aliases": [
+     "dutch language",
+     "nederlands",
+     "netherlands",
+     "flemish",
+     "holland"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Swedish",
+    "tier": 60,
+    "aliases": [
+     "swedish language",
+     "svenska",
+     "swedish greeting",
+     "sweedish"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Greetings from a computer programmer in the small university town of Ithaca."
+   },
+   {
+    "a": "Vietnamese",
+    "tier": 60,
+    "aliases": [
+     "vietnamese language",
+     "tieng viet",
+     "viet",
+     "vietnamease",
+     "xin chao"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Thai",
+    "tier": 60,
+    "aliases": [
+     "thai language",
+     "siamese",
+     "thai greeting",
+     "sawasdee"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Persian",
+    "tier": 60,
+    "aliases": [
+     "farsi",
+     "persian language",
+     "iranian",
+     "parsi",
+     "persian greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Bengali",
+    "tier": 60,
+    "aliases": [
+     "bangla",
+     "bengali language",
+     "bengoli",
+     "bangladeshi"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Urdu",
+    "tier": 60,
+    "aliases": [
+     "urdu language",
+     "pakistani",
+     "urdo",
+     "urdu greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Punjabi",
+    "tier": 60,
+    "aliases": [
+     "panjabi",
+     "punjabi language",
+     "punjab",
+     "punjabi greeting"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Opens with welcome home, which is generous."
+   },
+   {
+    "a": "Cantonese",
+    "tier": 60,
+    "aliases": [
+     "yue",
+     "yue chinese",
+     "cantonese chinese",
+     "hong kong chinese",
+     "cantonise"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Indonesian",
+    "tier": 60,
+    "aliases": [
+     "bahasa indonesia",
+     "bahasa",
+     "indonesian language",
+     "indonesia",
+     "indonesian greeting"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Wishes the aliens good night, then says goodbye and see you next time."
+   },
+   {
+    "a": "Ukrainian",
+    "tier": 60,
+    "aliases": [
+     "ukranian",
+     "ukrainian language",
+     "ukraine",
+     "ukrainian greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Akkadian",
+    "tier": 60,
+    "aliases": [
+     "accadian",
+     "akadian",
+     "babylonian",
+     "assyrian",
+     "akkadian language"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Sumerian",
+    "tier": 60,
+    "aliases": [
+     "sumerian language",
+     "sumer",
+     "ancient sumerian",
+     "summerian"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "First in the running order of all 55 greetings."
+   },
+   {
+    "a": "Hungarian",
+    "tier": 85,
+    "aliases": [
+     "magyar",
+     "hungarian language",
+     "hungary",
+     "hungarian greeting"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Meant for peace loving beings only, by its own wording."
+   },
+   {
+    "a": "Czech",
+    "tier": 85,
+    "aliases": [
+     "czech language",
+     "cestina",
+     "czechoslovakian",
+     "chezch",
+     "bohemian"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Romanian",
+    "tier": 85,
+    "aliases": [
+     "romanian language",
+     "rumanian",
+     "romania",
+     "roumanian"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Serbian",
+    "tier": 85,
+    "aliases": [
+     "serbian language",
+     "serbo croatian",
+     "serbia",
+     "srpski",
+     "serb"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Armenian",
+    "tier": 85,
+    "aliases": [
+     "armenian language",
+     "armenia",
+     "hayeren",
+     "armenian greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Welsh",
+    "tier": 85,
+    "aliases": [
+     "welsh language",
+     "cymraeg",
+     "wales",
+     "welsh greeting"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The speaker, Frederick Ahl, also did the Latin and the Ancient Greek."
+   },
+   {
+    "a": "Aramaic",
+    "tier": 85,
+    "aliases": [
+     "aramaic language",
+     "syriac",
+     "arameic",
+     "aramean",
+     "aramiac"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "One word long. It means peace."
+   },
+   {
+    "a": "Nepali",
+    "tier": 85,
+    "aliases": [
+     "nepalese",
+     "nepali language",
+     "nepal",
+     "nepali greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Burmese",
+    "tier": 85,
+    "aliases": [
+     "burmese language",
+     "myanmar",
+     "burma",
+     "burmese greeting"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The whole message is a question: are you well?"
+   },
+   {
+    "a": "Telugu",
+    "tier": 85,
+    "aliases": [
+     "telegu",
+     "telugu language",
+     "telugoo",
+     "telagu"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Gujarati",
+    "tier": 85,
+    "aliases": [
+     "gujrati",
+     "gujarati language",
+     "gujurati",
+     "gujarathi"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "One of the few that asks the aliens to get in touch."
+   },
+   {
+    "a": "Marathi",
+    "tier": 85,
+    "aliases": [
+     "marathi language",
+     "maharathi",
+     "marati",
+     "marathi greeting"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Kannada",
+    "tier": 85,
+    "aliases": [
+     "kanarese",
+     "kannada language",
+     "kanada",
+     "kanarese language"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Zulu",
+    "tier": 85,
+    "aliases": [
+     "nguni",
+     "isizulu",
+     "zulu language",
+     "zoulou"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "NASA's list files it as Nguni."
+   },
+   {
+    "a": "Quechua",
+    "tier": 85,
+    "aliases": [
+     "kechua",
+     "quechua language",
+     "quichua",
+     "incan",
+     "inca"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Sinhala",
+    "tier": 100,
+    "aliases": [
+     "sinhalese",
+     "singhalese",
+     "sri lankan",
+     "sinhala language"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The greeting wishes you a long life."
+   },
+   {
+    "a": "Oriya",
+    "tier": 100,
+    "aliases": [
+     "odia",
+     "oriya language",
+     "orya",
+     "odiya"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Gives the return address: third planet from the Sun."
+   },
+   {
+    "a": "Rajasthani",
+    "tier": 100,
+    "aliases": [
+     "rajastani",
+     "rajasthani language",
+     "rajisthani",
+     "marwari"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Hittite",
+    "tier": 100,
+    "aliases": [
+     "hitite",
+     "hittites",
+     "hittite language",
+     "hitttite"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "The greeting is a single word, roughly hail."
+   },
+   {
+    "a": "Sotho",
+    "tier": 100,
+    "aliases": [
+     "sesotho",
+     "southern sotho",
+     "sotho language",
+     "lesotho"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Luganda",
+    "tier": 100,
+    "aliases": [
+     "ganda",
+     "ugandan",
+     "luganda language",
+     "baganda"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Nyanja",
+    "tier": 100,
+    "aliases": [
+     "chichewa",
+     "chinyanja",
+     "chewa",
+     "nyanja language"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Asks how all the people of other planets are doing."
+   },
+   {
+    "a": "Ila",
+    "tier": 100,
+    "aliases": [
+     "ila language",
+     "chiila",
+     "ila zambia",
+     "zambian"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "A language of Zambia, read by the same man who did Nyanja."
+   },
+   {
+    "a": "Wu Chinese",
+    "tier": 100,
+    "aliases": [
+     "wu",
+     "shanghainese",
+     "shanghai dialect",
+     "shanghai chinese",
+     "wu dialect"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Named by the team as the kind of speaker that could take hours of phone calls to find."
+   },
+   {
+    "a": "Amoy (Hokkien)",
+    "tier": 85,
+    "aliases": [
+     "amoy",
+     "hokkien",
+     "taiwanese",
+     "min",
+     "southern min",
+     "min nan",
+     "fujianese",
+     "min dialect"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Asks the aliens whether they have eaten yet."
+   },
+   {
+    "a": "Esperanto",
+    "tier": 85,
+    "aliases": [
+     "esperanto language",
+     "esparanto",
+     "esperanto greeting",
+     "constructed language"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Not among the 55. It turns up in the separate United Nations greetings."
+   },
+   {
+    "a": "Kurt Waldheim",
+    "tier": 85,
+    "aliases": [
+     "waldheim",
+     "un secretary general",
+     "secretary general",
+     "secretary general of the united nations",
+     "united nations",
+     "the un",
+     "un speech"
+    ],
+    "src": [
+     2,
+     5
+    ],
+    "note": "UN Secretary General. His greeting comes before the other 55."
+   },
+   {
+    "a": "Whale song",
+    "tier": 10,
+    "aliases": [
+     "whale",
+     "whales",
+     "humpbacks",
+     "whale sounds",
+     "whale noises",
+     "humpback whale",
+     "humpback whales",
+     "whale songs",
+     "whale calls",
+     "whales singing"
+    ],
+    "src": [
+     2,
+     4,
+     5
+    ],
+    "note": "Mixed in with the United Nations diplomats. It did not fit the main sound sequence."
+   },
+   {
+    "a": "Music of the Spheres",
+    "tier": 85,
+    "aliases": [
+     "kepler",
+     "johannes kepler",
+     "laurie spiegel",
+     "harmonices mundi",
+     "planets",
+     "sound of the planets",
+     "planet orbits",
+     "space sounds",
+     "electronic music",
+     "planet noises",
+     "planet sounds"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "Orbital speeds of the planets turned into sound, from Kepler's equations."
+   },
+   {
+    "a": "Volcano",
+    "tier": 60,
+    "aliases": [
+     "volcanoes",
+     "volcanos",
+     "volcanic eruption",
+     "eruption",
+     "lava",
+     "volcano erupting"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Earthquake",
+    "tier": 60,
+    "aliases": [
+     "earthquakes",
+     "quake",
+     "earth quake",
+     "seismic rumble",
+     "ground shaking"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Thunder",
+    "tier": 30,
+    "aliases": [
+     "thunderstorm",
+     "storm",
+     "lightning",
+     "thunder and lightning",
+     "thunderclap",
+     "storms"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Mud pots",
+    "tier": 100,
+    "aliases": [
+     "mud",
+     "mud pot",
+     "mudpots",
+     "bubbling mud",
+     "boiling mud",
+     "mud bubbles",
+     "geyser",
+     "hot springs"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "The bubbling mud stands in for the early Earth."
+   },
+   {
+    "a": "Wind",
+    "tier": 30,
+    "aliases": [
+     "wind blowing",
+     "breeze",
+     "windy",
+     "gust",
+     "wind noise",
+     "wind noises",
+     "wind sounds"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Rain",
+    "tier": 30,
+    "aliases": [
+     "rainfall",
+     "raindrops",
+     "rain falling",
+     "rain sounds",
+     "rainstorm",
+     "rain noises"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Surf",
+    "tier": 30,
+    "aliases": [
+     "ocean",
+     "waves",
+     "ocean waves",
+     "sea",
+     "the sea",
+     "water",
+     "crashing waves",
+     "beach",
+     "ocean surf",
+     "ocean noises",
+     "ocean sounds"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Crickets",
+    "tier": 60,
+    "aliases": [
+     "cricket",
+     "insects",
+     "bugs",
+     "chirping",
+     "crickets chirping",
+     "insect"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Frogs",
+    "tier": 60,
+    "aliases": [
+     "frog",
+     "croaking",
+     "frogs croaking",
+     "toad",
+     "toads",
+     "ribbit",
+     "frog croak",
+     "frog noises",
+     "frog sounds"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Birds",
+    "tier": 30,
+    "aliases": [
+     "bird",
+     "birdsong",
+     "bird song",
+     "bird calls",
+     "birds chirping",
+     "birds singing",
+     "bird sounds",
+     "tweeting",
+     "bird noises"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Hyena",
+    "tier": 85,
+    "aliases": [
+     "hyenas",
+     "hyena laugh",
+     "hyena laughing",
+     "hiena",
+     "heyena"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Elephant",
+    "tier": 60,
+    "aliases": [
+     "elephants",
+     "elephant trumpeting",
+     "elephant noise",
+     "elefant",
+     "elephant sounds"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Chimpanzee",
+    "tier": 60,
+    "aliases": [
+     "chimp",
+     "chimps",
+     "chimpanzees",
+     "monkey",
+     "monkeys",
+     "ape",
+     "apes",
+     "primates",
+     "monkey noises",
+     "monkey sounds"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Wild dog",
+    "tier": 85,
+    "aliases": [
+     "wild dogs",
+     "wolf",
+     "wolves",
+     "wolf howl",
+     "howling",
+     "howl",
+     "wolf howling"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "A tame dog gets its own slot a few sounds later."
+   },
+   {
+    "a": "Tame dog",
+    "tier": 30,
+    "aliases": [
+     "dog",
+     "dogs",
+     "dog barking",
+     "barking",
+     "bark",
+     "dog bark",
+     "pet dog",
+     "puppy",
+     "domestic dog",
+     "dog noises",
+     "dog sounds"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "Comes after the wild dog and the first tools. The sequence is chronological."
+   },
+   {
+    "a": "Heartbeat",
+    "tier": 30,
+    "aliases": [
+     "heart",
+     "heart beat",
+     "heartbeats",
+     "human heartbeat",
+     "heart beating",
+     "pulse",
+     "hearbeat"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Footsteps",
+    "tier": 60,
+    "aliases": [
+     "footstep",
+     "walking",
+     "steps",
+     "foot steps",
+     "people walking",
+     "feet"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Laughter",
+    "tier": 30,
+    "aliases": [
+     "laugh",
+     "laughing",
+     "human laughter",
+     "giggling",
+     "carl sagan",
+     "carl sagan laughing",
+     "carl sagans laugh",
+     "people laughing",
+     "sagan"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "The laugh is Carl Sagan's own."
+   },
+   {
+    "a": "Fire",
+    "tier": 60,
+    "aliases": [
+     "fire crackling",
+     "crackling fire",
+     "flames",
+     "campfire",
+     "burning",
+     "bonfire"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Speech",
+    "tier": 30,
+    "aliases": [
+     "talking",
+     "people talking",
+     "human speech",
+     "human voice",
+     "human voices",
+     "voices",
+     "voice",
+     "speaking",
+     "conversation"
+    ],
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Stone tools",
+    "tier": 85,
+    "aliases": [
+     "tools",
+     "first tools",
+     "the first tools",
+     "tool",
+     "stone tool",
+     "flint",
+     "rocks banging",
+     "early tools"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Herding sheep",
+    "tier": 85,
+    "aliases": [
+     "sheep",
+     "sheep herding",
+     "shepherd",
+     "sheep baa",
+     "baa",
+     "lamb",
+     "farm animals",
+     "flock of sheep"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Blacksmith",
+    "tier": 85,
+    "aliases": [
+     "blacksmithing",
+     "anvil",
+     "hammer",
+     "hammering",
+     "metalworking",
+     "forge",
+     "smith"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Sawing",
+    "tier": 100,
+    "aliases": [
+     "saw",
+     "sawing wood",
+     "wood sawing",
+     "saws",
+     "cutting wood",
+     "woodworking",
+     "carpentry"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Tractor",
+    "tier": 85,
+    "aliases": [
+     "tractors",
+     "farm tractor",
+     "farm equipment",
+     "tracter",
+     "farming"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "Listed twice, once with a riveter and once with a bus."
+   },
+   {
+    "a": "Riveter",
+    "tier": 100,
+    "aliases": [
+     "rivet gun",
+     "riveting",
+     "rivet",
+     "rivets",
+     "riveter machine",
+     "metal riveting"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Morse code",
+    "tier": 60,
+    "aliases": [
+     "morse",
+     "morris code",
+     "morse code message",
+     "telegraph",
+     "ad astra per aspera",
+     "per aspera ad astra",
+     "dots and dashes"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "It spells out a Latin motto: through hardships to the stars."
+   },
+   {
+    "a": "Ship's horn",
+    "tier": 85,
+    "aliases": [
+     "ship",
+     "ships",
+     "boat",
+     "ship horn",
+     "foghorn",
+     "boat horn",
+     "ships horn",
+     "fog horn"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Horse and cart",
+    "tier": 60,
+    "aliases": [
+     "horse",
+     "horses",
+     "cart",
+     "horse and buggy",
+     "horse carriage",
+     "hooves",
+     "carriage",
+     "galloping"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Train",
+    "tier": 60,
+    "aliases": [
+     "trains",
+     "train whistle",
+     "steam train",
+     "locomotive",
+     "train horn",
+     "choo choo",
+     "railroad",
+     "steam engine",
+     "train noises",
+     "train sounds"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Bus",
+    "tier": 85,
+    "aliases": [
+     "buses",
+     "city bus",
+     "a bus",
+     "bus engine",
+     "school bus"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Car",
+    "tier": 60,
+    "aliases": [
+     "cars",
+     "automobile",
+     "auto",
+     "car engine",
+     "traffic",
+     "driving",
+     "engine",
+     "vehicle",
+     "car noises",
+     "car sounds"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "F-111 jet flyby",
+    "tier": 60,
+    "aliases": [
+     "plane",
+     "airplane",
+     "jet",
+     "f111",
+     "f 111",
+     "fighter jet",
+     "aircraft",
+     "jet plane",
+     "flyby"
+    ],
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": "Saturn V liftoff",
+    "tier": 60,
+    "aliases": [
+     "rocket",
+     "rocket launch",
+     "saturn v",
+     "saturn 5",
+     "rocket liftoff",
+     "liftoff",
+     "apollo 15",
+     "spaceship",
+     "launch",
+     "saturn 5 lift off"
+    ],
+    "src": [
+     2,
+     3
+    ],
+    "note": "The recording is the Apollo 15 launch."
+   },
+   {
+    "a": "A kiss",
+    "tier": 60,
+    "aliases": [
+     "kiss",
+     "kissing",
+     "kisses",
+     "a kiss on the cheek",
+     "smooch",
+     "mwah",
+     "kiss noises",
+     "kiss sounds"
+    ],
+    "src": [
+     2,
+     3,
+     4,
+     6
+    ]
+   },
+   {
+    "a": "Mother and child",
+    "tier": 60,
+    "aliases": [
+     "baby",
+     "mother",
+     "mom",
+     "mother and baby",
+     "crying baby",
+     "baby crying",
+     "babies",
+     "mom and baby",
+     "infant",
+     "mothers voice"
+    ],
+    "src": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "note": "A mother speaking her first words to her baby."
+   },
+   {
+    "a": "Brainwaves",
+    "tier": 60,
+    "aliases": [
+     "brain waves",
+     "brain",
+     "life signs",
+     "ann druyan",
+     "brain activity",
+     "eeg",
+     "ann druyans brain",
+     "thoughts"
+    ],
+    "src": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "note": "Ann Druyan's, recorded for an hour, days after she and Sagan declared their love."
+   },
+   {
+    "a": "Pulsar",
+    "tier": 100,
+    "aliases": [
+     "pulsars",
+     "neutron star",
+     "star",
+     "radio waves",
+     "pulsar signal",
+     "stars",
+     "radio static"
+    ],
+    "src": [
+     2,
+     3,
+     4
+    ],
+    "note": "The last item in the sound sequence. Pulsars are also etched on the cover."
+   },
+   {
+    "a": "Classical music",
+    "tier": 30,
+    "aliases": [
+     "classical",
+     "western classical music",
+     "orchestra",
+     "symphony",
+     "orchestral music",
+     "concerto"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Folk music",
+    "tier": 60,
+    "aliases": [
+     "folk",
+     "folk song",
+     "folk songs",
+     "traditional music",
+     "world music",
+     "singing",
+     "songs",
+     "chanting"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Bach",
+    "tier": 30,
+    "aliases": [
+     "johann sebastian bach",
+     "js bach",
+     "j s bach",
+     "bach music",
+     "johann bach",
+     "sebastian bach"
+    ],
+    "src": [
+     1,
+     2,
+     4
+    ],
+    "note": "Three pieces, the most of any composer."
+   },
+   {
+    "a": "Brandenburg Concerto No. 2",
+    "tier": 85,
+    "aliases": [
+     "brandenburg concerto",
+     "brandenburg",
+     "bach brandenburg concerto",
+     "brandenberg concerto",
+     "brandenburg concertos",
+     "karl richter"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "First piece of music on the record."
+   },
+   {
+    "a": "Gavotte from Bach's Violin Partita No. 3",
+    "tier": 85,
+    "aliases": [
+     "gavotte",
+     "partita",
+     "violin partita",
+     "partita no 3",
+     "gavotte en rondeau",
+     "arthur grumiaux",
+     "grumiaux",
+     "violin",
+     "bach partita"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Well-Tempered Clavier",
+    "tier": 85,
+    "aliases": [
+     "well tempered clavier",
+     "glenn gould",
+     "gould",
+     "prelude and fugue",
+     "prelude and fugue in c",
+     "bach prelude",
+     "wtc",
+     "piano",
+     "fugue"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Book two, played by Glenn Gould."
+   },
+   {
+    "a": "Beethoven",
+    "tier": 10,
+    "aliases": [
+     "ludwig van beethoven",
+     "ludwig",
+     "bethoven",
+     "beethovan",
+     "beethoven music",
+     "van beethoven"
+    ],
+    "src": [
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Beethoven's Fifth Symphony",
+    "tier": 30,
+    "aliases": [
+     "beethovens fifth",
+     "beethovens 5th",
+     "fifth symphony",
+     "5th symphony",
+     "symphony no 5",
+     "beethoven 5",
+     "symphony 5",
+     "beethoven symphony"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "First movement only, with Otto Klemperer conducting."
+   },
+   {
+    "a": "Cavatina from Beethoven's String Quartet No. 13",
+    "tier": 100,
+    "aliases": [
+     "cavatina",
+     "string quartet",
+     "beethoven string quartet",
+     "opus 130",
+     "string quartet 13",
+     "op 130",
+     "budapest string quartet"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Mozart's Magic Flute",
+    "tier": 30,
+    "aliases": [
+     "mozart",
+     "magic flute",
+     "queen of the night",
+     "queen of the night aria",
+     "opera",
+     "wolfgang amadeus mozart",
+     "hells vengeance",
+     "die zauberflote",
+     "aria"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The Queen of the Night aria, whose title promises hell's vengeance."
+   },
+   {
+    "a": "The Rite of Spring",
+    "tier": 60,
+    "aliases": [
+     "stravinsky",
+     "rite of spring",
+     "igor stravinsky",
+     "sacrificial dance",
+     "stravinski",
+     "le sacre du printemps",
+     "ballet"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The Sacrificial Dance, conducted by Stravinsky himself."
+   },
+   {
+    "a": "Johnny B. Goode",
+    "tier": 30,
+    "aliases": [
+     "johnny b goode",
+     "chuck berry",
+     "johnny be good",
+     "johnny be goode",
+     "rock and roll",
+     "rock n roll",
+     "rock",
+     "rock music",
+     "guitar"
+    ],
+    "src": [
+     1,
+     2,
+     4
+    ],
+    "note": "Recorded in Chicago. Sagan called it awful on first listen."
+   },
+   {
+    "a": "Melancholy Blues",
+    "tier": 85,
+    "aliases": [
+     "louis armstrong",
+     "armstrong",
+     "jazz",
+     "hot seven",
+     "satchmo",
+     "jazz music",
+     "trumpet",
+     "louie armstrong"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Louis Armstrong and His Hot Seven, recorded in Chicago in 1927."
+   },
+   {
+    "a": "Dark Was the Night, Cold Was the Ground",
+    "tier": 85,
+    "aliases": [
+     "dark was the night",
+     "blind willie johnson",
+     "blues",
+     "willie johnson",
+     "blues music",
+     "slide guitar",
+     "gospel"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "El Cascabel",
+    "tier": 85,
+    "aliases": [
+     "mariachi",
+     "mariachi music",
+     "mexican music",
+     "cascabel",
+     "mariachi band",
+     "mexican song",
+     "lorenzo barcelata"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Javanese gamelan",
+    "tier": 85,
+    "aliases": [
+     "gamelan",
+     "kinds of flowers",
+     "puspawarna",
+     "ketawang",
+     "java",
+     "javanese",
+     "javanese music",
+     "indonesian music"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Benin percussion (Cengunme)",
+    "tier": 100,
+    "aliases": [
+     "percussion",
+     "drums",
+     "drum",
+     "cengunme",
+     "african drums",
+     "benin",
+     "african music",
+     "drumming",
+     "senegal percussion"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "NASA's list says Senegal. The recording was made in what is now Benin."
+   },
+   {
+    "a": "Mbuti girls' initiation song",
+    "tier": 100,
+    "aliases": [
+     "alima song",
+     "initiation song",
+     "mbuti",
+     "girls initiation song",
+     "pygmy song",
+     "congo",
+     "zaire",
+     "mbuti song"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Morning Star and Devil Bird",
+    "tier": 100,
+    "aliases": [
+     "morning star",
+     "devil bird",
+     "aboriginal songs",
+     "aboriginal music",
+     "didgeridoo",
+     "barnumbirr",
+     "australian music",
+     "aboriginal",
+     "didgeridu",
+     "moikoi song"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Papua New Guinea men's house song",
+    "tier": 100,
+    "aliases": [
+     "mens house song",
+     "new guinea",
+     "papua new guinea",
+     "mariuamangi",
+     "men's house song",
+     "new guinea music"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Shakuhachi (Crane's Nest)",
+    "tier": 100,
+    "aliases": [
+     "shakuhachi",
+     "cranes nest",
+     "tsuru no sugomori",
+     "japanese flute",
+     "flute",
+     "goro yamaguchi",
+     "sokaku reibo",
+     "japanese music",
+     "bamboo flute"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Tchakrulo",
+    "tier": 100,
+    "aliases": [
+     "chakrulo",
+     "georgian song",
+     "georgian",
+     "georgian chorus",
+     "georgian music",
+     "georgian choir",
+     "georgian folk song",
+     "choir"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "A chorus from Georgia. The country, not the state."
+   },
+   {
+    "a": "Peruvian panpipes and drum",
+    "tier": 100,
+    "aliases": [
+     "panpipes and drum",
+     "peruvian music",
+     "roncadoras",
+     "roncadoras and drums",
+     "peruvian panpipes",
+     "andean music",
+     "pan flute"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Peruvian wedding song",
+    "tier": 100,
+    "aliases": [
+     "wedding song",
+     "peruvian wedding",
+     "wedding",
+     "peru wedding song",
+     "wedding music"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Thirty eight seconds, sung by a young girl. The shortest track of music."
+   },
+   {
+    "a": "Azerbaijani mugham",
+    "tier": 100,
+    "aliases": [
+     "mugham",
+     "mugam",
+     "azerbaijani bagpipes",
+     "azerbaijan",
+     "balaban",
+     "azerbaijani",
+     "azerbaijani music",
+     "kamil jalilov",
+     "bagpipes",
+     "bagpipe"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "NASA calls it bagpipes. Wikipedia credits a balaban."
+   },
+   {
+    "a": "Izlel e Delyo Haydutin",
+    "tier": 100,
+    "aliases": [
+     "izlel je delyo hagdutin",
+     "bulgarian",
+     "bulgarian song",
+     "bulgarian folk song",
+     "valya balkanska",
+     "bulgarian music",
+     "delyo",
+     "izlel ye delyo haydutin"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Navajo Night Chant",
+    "tier": 85,
+    "aliases": [
+     "navajo",
+     "night chant",
+     "navajo chant",
+     "native american music",
+     "native american",
+     "navajo song",
+     "navaho",
+     "native american chant"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "The Fairie Round",
+    "tier": 100,
+    "aliases": [
+     "fairie round",
+     "holborne",
+     "anthony holborne",
+     "fairy round",
+     "faerie round",
+     "renaissance music",
+     "david munrow"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "Anthony Holborne's contribution runs one minute seventeen."
+   },
+   {
+    "a": "Solomon Islands panpipes",
+    "tier": 100,
+    "aliases": [
+     "panpipes",
+     "pan pipes",
+     "solomon islands",
+     "naranaratana kookokoo",
+     "cry of the megapode bird",
+     "megapode",
+     "solomon islands music"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Flowing Streams",
+    "tier": 100,
+    "aliases": [
+     "liu shui",
+     "guqin",
+     "qin",
+     "chinese music",
+     "guan pinghu",
+     "flowing water",
+     "chinese zither",
+     "zither",
+     "kuan ping hu"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Jaat Kahan Ho",
+    "tier": 100,
+    "aliases": [
+     "raga",
+     "indian music",
+     "kesarbai kerkar",
+     "jaat kahan ho raga",
+     "indian classical music",
+     "bhairavi",
+     "indian raga",
+     "raag",
+     "surshri"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lore-holy-days",
+  "category": "lore",
+  "prompt": "Name a religious holiday you could miss class for.",
+  "hint": "Any faith. Fasts and holy seasons count too.",
+  "rule": "Accept any religious holiday, festival, fast or holy season on UChicago's 2026-27 Holy Days list or on the other university, church, community and reference calendars cited here. UChicago policy covers religious holidays in general, so its own list is not the limit. Accept regional names, spellings and Orthodox dates of the same day. Accept Kwanzaa, Halloween and the solstices and equinoxes because multifaith calendars list them. Reject purely civic days (Thanksgiving, Juneteenth, Labor Day, Valentine's Day) and minor memorials of single saints, monks or teachers that are not listed.",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://spirit.uchicago.edu/resources/holy-days/",
+    "title": "Holy Days 2026-27, UChicago Spiritual Life"
+   },
+   {
+    "url": "https://provost.uchicago.edu/initiatives/religious-accommodations-teaching",
+    "title": "Religious Accommodations in Teaching, UChicago Provost"
+   },
+   {
+    "url": "https://www.northwestern.edu/religious-life/explore-our-programs/religious-observance.html",
+    "title": "Religious Observance 2026-27, Northwestern"
+   },
+   {
+    "url": "https://www.bu.edu/chapel/files/2026/08/2026-2027-MULTIFAITH-CALENDAR-2.pdf",
+    "title": "2026-2027 Multifaith Calendar, Boston University"
+   },
+   {
+    "url": "https://umanitoba.ca/sites/default/files/2026-11/202690-multi-fairh-calendar-2025-28.pdf",
+    "title": "Multi-Faith Calendar, University of Manitoba"
+   },
+   {
+    "url": "https://www.torontomu.ca/humanrights/religious-indigenous-and-spiritual-observances/2027-calendar/",
+    "title": "2027 Religious Observances, Toronto Metropolitan University"
+   },
+   {
+    "url": "https://www.uvm.edu/d10-files/documents/2026-08/UVM-INTERFAITH-CALENDAR-Multiyear-2026-30.pdf",
+    "title": "UVM Interfaith Calendar 2026-2030"
+   },
+   {
+    "url": "https://www.adl.org/sites/default/files/documents/2026-04/2027-calendar-of-observances.pdf",
+    "title": "Calendar of Observances 2027, ADL"
+   },
+   {
+    "url": "https://eoss.asu.edu/cora/holidays",
+    "title": "Religious Holidays and Observances, Arizona State University"
+   },
+   {
+    "url": "https://www.ohio.edu/civil-rights/non-discrimination-policies-regulations/religious-observances/2026-2027",
+    "title": "List of Religious Observances 2026-2027, Ohio University"
+   },
+   {
+    "url": "https://www2.cortland.edu/offices/srrs/academic-calendars-exam-schedule/religious-holidays-and-observances",
+    "title": "Religious Holidays and Observances 2026-2027, SUNY Cortland"
+   },
+   {
+    "url": "https://www.gettysburg.edu/offices/religious-spiritual-life/religious-holidays/",
+    "title": "Religious Holidays 2026-27, Gettysburg College"
+   },
+   {
+    "url": "https://uwm.edu/community-empowerment-institutional-inclusivity/campus-culture/multifaith-calendar/",
+    "title": "Multifaith Calendar 2026-27, UW-Milwaukee"
+   },
+   {
+    "url": "https://www.usccb.org/resources/2027cal.pdf",
+    "title": "Liturgical Calendar 2027, US Conference of Catholic Bishops"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jewish_holidays",
+    "title": "Jewish holidays, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Islamic_holidays",
+    "title": "Islamic holidays, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Buddhist_holidays",
+    "title": "Buddhist holidays, Wikipedia"
+   },
+   {
+    "url": "https://www.hindu-blog.com/2026/10/hindu-festivals-2027-calendar-important.html",
+    "title": "Hindu Festivals 2027, Hindu Blog"
+   },
+   {
+    "url": "https://www.calendarlabs.com/2027-hindu-calendar",
+    "title": "2027 Hindu Religious Festival Calendar, CalendarLabs"
+   },
+   {
+    "url": "https://www.hinduamerican.org/community/hindu-holidays-guide",
+    "title": "2027 Dharmic Days, Hindu American Foundation"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Zoroastrian_festivals",
+    "title": "Zoroastrian festivals, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wheel_of_the_Year",
+    "title": "Wheel of the Year, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_calendar",
+    "title": "Baha'i calendar, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Meskel",
+    "title": "Meskel, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Timkat",
+    "title": "Timkat, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Las_Posadas",
+    "title": "Las Posadas, Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kumbh_Mela",
+    "title": "Kumbh Mela, Wikipedia"
+   },
+   {
+    "url": "https://www.roots.gov.sg/ich-landing/ich/qing-ming-festival",
+    "title": "Qing Ming Festival, Singapore National Heritage Board"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+    "title": "Mid-Autumn Festival, Wikipedia"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Christmas",
+    "tier": 10,
+    "aliases": [
+     "xmas",
+     "christmas day",
+     "x mas",
+     "christmans",
+     "chrismas",
+     "jesus birthday",
+     "nativity",
+     "noel"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Easter",
+    "tier": 10,
+    "aliases": [
+     "easter sunday",
+     "eastern",
+     "resurrection sunday",
+     "western easter",
+     "catholic easter"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hanukkah",
+    "tier": 10,
+    "aliases": [
+     "hanukah",
+     "chanukah",
+     "hannukah",
+     "hanukka",
+     "channukah",
+     "hannukkah",
+     "chanukkah",
+     "festival of lights jewish"
+    ],
+    "src": [
+     0
+    ],
+    "note": "UChicago's list has it running from December 4 to 12 in 2026."
+   },
+   {
+    "a": "Ramadan",
+    "tier": 10,
+    "aliases": [
+     "ramadhan",
+     "ramazan",
+     "ramadam",
+     "ramdan",
+     "holy month of ramadan"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The Provost asks professors not to schedule study sessions at sunset, when the fast breaks."
+   },
+   {
+    "a": "Diwali",
+    "tier": 30,
+    "aliases": [
+     "deepavali",
+     "divali",
+     "dipawali",
+     "dewali",
+     "diwalli",
+     "choti diwali",
+     "naraka chaturdashi",
+     "narak chaturdashi",
+     "lakshmi puja"
+    ],
+    "src": [
+     0,
+     17
+    ],
+    "note": "Listed under three faiths at UChicago: Hindu, Jain and Sikh."
+   },
+   {
+    "a": "Yom Kippur",
+    "tier": 30,
+    "aliases": [
+     "day of atonement",
+     "yom kipur",
+     "yom kippor",
+     "yom kippuer",
+     "yk"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Passover",
+    "tier": 30,
+    "aliases": [
+     "pesach",
+     "pesah",
+     "feast of unleavened bread",
+     "passover seder",
+     "seder"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rosh Hashanah",
+    "tier": 30,
+    "aliases": [
+     "rosh hashana",
+     "rosh hashannah",
+     "rosh hoshana",
+     "rosh hashona",
+     "jewish new year",
+     "rosh hashanna",
+     "yom teruah"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Good Friday",
+    "tier": 30,
+    "aliases": [
+     "holy friday",
+     "great friday",
+     "orthodox good friday",
+     "friday before easter",
+     "goodfriday"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ash Wednesday",
+    "tier": 30,
+    "aliases": [
+     "ash weds",
+     "ash wed",
+     "ashwednesday",
+     "ash wensday"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lent",
+    "tier": 30,
+    "aliases": [
+     "lenten season",
+     "great lent",
+     "orthodox lent",
+     "clean monday",
+     "great fast"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Eid al-Fitr",
+    "tier": 30,
+    "aliases": [
+     "eid",
+     "eid mubarak",
+     "eid day",
+     "eid ul fitr",
+     "eid al fitar",
+     "eid ul fitar",
+     "small eid",
+     "little eid",
+     "sweet eid",
+     "eid after ramadan",
+     "end of ramadan"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Eid al-Adha",
+    "tier": 30,
+    "aliases": [
+     "eid ul adha",
+     "eid al azha",
+     "bakrid",
+     "bakra eid",
+     "big eid",
+     "feast of sacrifice",
+     "eid ul azha",
+     "kurban bayram"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Left off UChicago's 2026 to 2027 list. The policy itself covers any religious holiday."
+   },
+   {
+    "a": "Holi",
+    "tier": 30,
+    "aliases": [
+     "festival of colors",
+     "holi festival",
+     "dhulandi",
+     "festival of colours",
+     "holi",
+     "holika dahan"
+    ],
+    "src": [
+     0,
+     17
+    ]
+   },
+   {
+    "a": "Halloween",
+    "tier": 30,
+    "aliases": [
+     "all hallows eve",
+     "haloween",
+     "hallows eve",
+     "halloween night",
+     "all saints eve"
+    ],
+    "src": [
+     7
+    ],
+    "note": "It counts as the eve of All Saints' Day."
+   },
+   {
+    "a": "Lunar New Year",
+    "tier": 30,
+    "aliases": [
+     "chinese new year",
+     "cny",
+     "spring festival",
+     "tet",
+     "seollal",
+     "korean new year",
+     "vietnamese new year",
+     "tet nguyen dan"
+    ],
+    "src": [
+     6,
+     5,
+     7,
+     16
+    ],
+    "note": "February 6 in 2027, opening the Year of the Sheep."
+   },
+   {
+    "a": "Purim",
+    "tier": 60,
+    "aliases": [
+     "puriim",
+     "feast of lots",
+     "shushan purim",
+     "festival of lots",
+     "purim katan"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Also called the Feast of Lots."
+   },
+   {
+    "a": "Sukkot",
+    "tier": 60,
+    "aliases": [
+     "sukkos",
+     "succot",
+     "succos",
+     "sukkoth",
+     "feast of tabernacles",
+     "feast of booths",
+     "sukot"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Palm Sunday",
+    "tier": 60,
+    "aliases": [
+     "orthodox palm sunday",
+     "palm sun",
+     "passion sunday",
+     "plam sunday"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Orthodox Christmas",
+    "tier": 60,
+    "aliases": [
+     "russian christmas",
+     "coptic christmas",
+     "armenian christmas",
+     "greek christmas",
+     "serbian christmas",
+     "january 7 christmas"
+    ],
+    "src": [
+     0
+    ],
+    "note": "January 7 on UChicago's list."
+   },
+   {
+    "a": "Orthodox Easter",
+    "tier": 60,
+    "aliases": [
+     "pascha",
+     "greek easter",
+     "greek orthodox easter",
+     "russian easter",
+     "coptic easter",
+     "eastern easter"
+    ],
+    "src": [
+     2
+    ],
+    "note": "May 2 in 2027, five weeks after the other one."
+   },
+   {
+    "a": "All Saints' Day",
+    "tier": 60,
+    "aliases": [
+     "all saints",
+     "all hallows",
+     "all hallows day",
+     "feast of all saints",
+     "all saint day",
+     "dia de todos los santos"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "All Souls' Day",
+    "tier": 60,
+    "aliases": [
+     "all souls",
+     "all soul day",
+     "feast of all souls",
+     "soul day"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Day of the Dead",
+    "tier": 60,
+    "aliases": [
+     "dia de los muertos",
+     "dia de muertos",
+     "day of dead",
+     "dios de los muertos"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Mardi Gras",
+    "tier": 60,
+    "aliases": [
+     "shrove tuesday",
+     "fat tuesday",
+     "pancake day",
+     "carnival",
+     "carnaval",
+     "pancake tuesday",
+     "paczki day"
+    ],
+    "src": [
+     7
+    ],
+    "note": "The last chance to feast before Lent starts."
+   },
+   {
+    "a": "St. Patrick's Day",
+    "tier": 60,
+    "aliases": [
+     "st pattys day",
+     "saint patricks day",
+     "st paddys day",
+     "st patricks",
+     "saint patrick",
+     "st patty",
+     "feast of st patrick"
+    ],
+    "src": [
+     7,
+     13
+    ]
+   },
+   {
+    "a": "Christmas Eve",
+    "tier": 60,
+    "aliases": [
+     "xmas eve",
+     "nochebuena",
+     "christmas vigil",
+     "noche buena"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Holy Thursday",
+    "tier": 60,
+    "aliases": [
+     "maundy thursday",
+     "thursday before easter",
+     "orthodox holy thursday",
+     "last supper day"
+    ],
+    "src": [
+     2,
+     10
+    ]
+   },
+   {
+    "a": "Holy Saturday",
+    "tier": 85,
+    "aliases": [
+     "easter vigil",
+     "saturday before easter",
+     "black saturday",
+     "easter eve",
+     "great saturday"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Easter Monday",
+    "tier": 85,
+    "aliases": [
+     "monday after easter",
+     "bright monday",
+     "easter mon"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Holy Week",
+    "tier": 85,
+    "aliases": [
+     "triduum",
+     "easter triduum",
+     "paschal triduum",
+     "semana santa"
+    ],
+    "src": [
+     5,
+     11
+    ]
+   },
+   {
+    "a": "Advent",
+    "tier": 60,
+    "aliases": [
+     "first sunday of advent",
+     "advent season",
+     "start of advent",
+     "nativity fast",
+     "christmas fast"
+    ],
+    "src": [
+     7
+    ],
+    "note": "In the West it starts on the fourth Sunday before Christmas."
+   },
+   {
+    "a": "Epiphany",
+    "tier": 60,
+    "aliases": [
+     "three kings day",
+     "theophany",
+     "dia de los reyes",
+     "three kings",
+     "twelfth night",
+     "epiphany sunday",
+     "feast of the epiphany",
+     "dia de reyes"
+    ],
+    "src": [
+     2,
+     7,
+     12
+    ],
+    "note": "In the West it is about the Magi. In the East it is about the baptism of Jesus."
+   },
+   {
+    "a": "Pentecost",
+    "tier": 60,
+    "aliases": [
+     "whitsunday",
+     "whit sunday",
+     "orthodox pentecost",
+     "pentacost",
+     "whitsun"
+    ],
+    "src": [
+     2,
+     7
+    ],
+    "note": "The seventh Sunday after Easter."
+   },
+   {
+    "a": "Ascension Day",
+    "tier": 60,
+    "aliases": [
+     "ascension",
+     "feast of the ascension",
+     "ascension of jesus",
+     "ascension thursday",
+     "orthodox ascension",
+     "ascension of christ"
+    ],
+    "src": [
+     2,
+     7
+    ],
+    "note": "Forty days after Easter."
+   },
+   {
+    "a": "Assumption of Mary",
+    "tier": 60,
+    "aliases": [
+     "assumption",
+     "feast of the assumption",
+     "feast of assumption",
+     "assumption day",
+     "dormition",
+     "dormition of the theotokos",
+     "assumption of the virgin mary"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "Immaculate Conception",
+    "tier": 60,
+    "aliases": [
+     "feast of the immaculate conception",
+     "immaculate conception of mary",
+     "imaculate conception",
+     "immaculate"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Our Lady of Guadalupe",
+    "tier": 60,
+    "aliases": [
+     "guadalupe",
+     "virgin of guadalupe",
+     "feast of our lady of guadalupe",
+     "dia de la virgen",
+     "virgen de guadalupe"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Las Posadas",
+    "tier": 85,
+    "aliases": [
+     "posadas",
+     "la posada",
+     "posada"
+    ],
+    "src": [
+     25
+    ],
+    "note": "It lasts nine days, one for each month of Mary's pregnancy."
+   },
+   {
+    "a": "Reformation Day",
+    "tier": 85,
+    "aliases": [
+     "reformation",
+     "protestant reformation day",
+     "reformation sunday",
+     "martin luther day"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Shares October 31 with Halloween. It goes back to 1517."
+   },
+   {
+    "a": "Solemnity of Mary",
+    "tier": 85,
+    "aliases": [
+     "mary mother of god",
+     "feast of mary",
+     "solemnity of mary mother of god",
+     "mother of god"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Corpus Christi",
+    "tier": 85,
+    "aliases": [
+     "body and blood of christ",
+     "feast of corpus christi",
+     "corpus cristi"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Trinity Sunday",
+    "tier": 100,
+    "aliases": [
+     "holy trinity",
+     "trinity",
+     "feast of the holy trinity"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Christ the King",
+    "tier": 85,
+    "aliases": [
+     "christ the king sunday",
+     "feast of christ the king",
+     "king of the universe"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Sacred Heart of Jesus",
+    "tier": 100,
+    "aliases": [
+     "sacred heart",
+     "feast of the sacred heart",
+     "most sacred heart"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Annunciation",
+    "tier": 85,
+    "aliases": [
+     "feast of the annunciation",
+     "lady day",
+     "annunciation of mary",
+     "annunciation day"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Transfiguration",
+    "tier": 100,
+    "aliases": [
+     "feast of the transfiguration",
+     "transfiguration of jesus",
+     "transfiguration sunday"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Candlemas",
+    "tier": 100,
+    "aliases": [
+     "presentation of the lord",
+     "presentation of jesus",
+     "candelaria",
+     "dia de la candelaria",
+     "candle mass"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Feast of the Holy Family",
+    "tier": 100,
+    "aliases": [
+     "holy family",
+     "holy family sunday"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Baptism of the Lord",
+    "tier": 100,
+    "aliases": [
+     "baptism of jesus",
+     "baptism of christ",
+     "feast of the baptism"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Divine Mercy Sunday",
+    "tier": 100,
+    "aliases": [
+     "divine mercy",
+     "second sunday of easter"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Holy Innocents",
+    "tier": 100,
+    "aliases": [
+     "feast of the holy innocents",
+     "holy innocents day",
+     "dia de los inocentes"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Exaltation of the Holy Cross",
+    "tier": 100,
+    "aliases": [
+     "feast of the cross",
+     "holy cross day",
+     "exaltation of the cross",
+     "holy cross"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Meskel",
+    "tier": 100,
+    "aliases": [
+     "meskal",
+     "mesqel",
+     "finding of the true cross"
+    ],
+    "src": [
+     23
+    ],
+    "note": "Ethiopian and Eritrean. It marks the finding of the True Cross."
+   },
+   {
+    "a": "Timkat",
+    "tier": 100,
+    "aliases": [
+     "timket",
+     "ethiopian epiphany",
+     "timqat"
+    ],
+    "src": [
+     24
+    ],
+    "note": "The Ethiopian and Eritrean Orthodox Epiphany, on January 19."
+   },
+   {
+    "a": "St. Nicholas Day",
+    "tier": 85,
+    "aliases": [
+     "saint nicholas",
+     "st nick",
+     "st nicholas",
+     "saint nicks day",
+     "feast of st nicholas",
+     "sinterklaas"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "St. Stephen's Day",
+    "tier": 85,
+    "aliases": [
+     "saint stephen",
+     "st stephen",
+     "feast of stephen",
+     "second day of christmas",
+     "boxing day"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "St. Joseph's Day",
+    "tier": 85,
+    "aliases": [
+     "saint joseph",
+     "st joseph",
+     "feast of st joseph",
+     "st josephs"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "St. John's Day",
+    "tier": 100,
+    "aliases": [
+     "john the baptist",
+     "st john the baptist",
+     "nativity of john the baptist",
+     "saint john",
+     "birth of john the baptist"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "St. Lucy's Day",
+    "tier": 85,
+    "aliases": [
+     "santa lucia",
+     "saint lucy",
+     "st lucia day",
+     "st lucy",
+     "saint lucia"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "St. Francis Day",
+    "tier": 100,
+    "aliases": [
+     "st francis",
+     "saint francis",
+     "francis of assisi",
+     "feast of st francis",
+     "blessing of the animals"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Saints Peter and Paul",
+    "tier": 100,
+    "aliases": [
+     "st peter and paul",
+     "sts peter and paul",
+     "peter and paul",
+     "feast of saints peter and paul"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Michaelmas",
+    "tier": 100,
+    "aliases": [
+     "st michael",
+     "saint michael",
+     "archangels",
+     "feast of the archangels",
+     "michaelmass",
+     "feast of st michael"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Lazarus Saturday",
+    "tier": 100,
+    "aliases": [
+     "lazarus sat",
+     "saturday of lazarus",
+     "lazarus day"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Orthodox New Year",
+    "tier": 85,
+    "aliases": [
+     "old new year",
+     "julian new year",
+     "russian new year",
+     "serbian new year"
+    ],
+    "src": [
+     3,
+     5
+    ],
+    "note": "January 14, thanks to the Julian calendar."
+   },
+   {
+    "a": "World Day of Prayer",
+    "tier": 100,
+    "aliases": [
+     "womens day of prayer",
+     "day of prayer",
+     "womens world day of prayer"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Joseph Smith's Birthday",
+    "tier": 100,
+    "aliases": [
+     "joseph smith",
+     "joseph smith day",
+     "mormon christmas",
+     "smith birthday"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Mormon, December 23. Northwestern lists it."
+   },
+   {
+    "a": "Kwanzaa",
+    "tier": 30,
+    "aliases": [
+     "kwanza",
+     "kwanzaa week",
+     "kwaanza",
+     "quanza"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Seven days, December 26 to January 1."
+   },
+   {
+    "a": "Shavuot",
+    "tier": 60,
+    "aliases": [
+     "shavuos",
+     "feast of weeks",
+     "shavuoth",
+     "shavout",
+     "shavous"
+    ],
+    "src": [
+     2,
+     7
+    ],
+    "note": "Marks the giving of the Ten Commandments at Sinai."
+   },
+   {
+    "a": "Simchat Torah",
+    "tier": 60,
+    "aliases": [
+     "simchas torah",
+     "simhat torah",
+     "simcha torah",
+     "rejoicing of the torah"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shemini Atzeret",
+    "tier": 85,
+    "aliases": [
+     "shmini atzeret",
+     "shemini atzeres",
+     "shmini atzeres",
+     "eighth day of assembly"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tisha B'Av",
+    "tier": 60,
+    "aliases": [
+     "tishabav",
+     "tisha bav",
+     "ninth of av",
+     "9th of av",
+     "tishah bav",
+     "tisha b av",
+     "nine days"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Tu BiShvat",
+    "tier": 60,
+    "aliases": [
+     "tu bshvat",
+     "tu b shevat",
+     "tu bishevat",
+     "jewish arbor day",
+     "new year of the trees",
+     "tu b shvat",
+     "birthday of the trees"
+    ],
+    "src": [
+     14,
+     7
+    ],
+    "note": "New Year's Day for trees."
+   },
+   {
+    "a": "Lag BaOmer",
+    "tier": 85,
+    "aliases": [
+     "lag bomer",
+     "lag b omer",
+     "lag ba omer",
+     "lag baomer bonfire",
+     "counting of the omer",
+     "omer"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Yom HaShoah",
+    "tier": 60,
+    "aliases": [
+     "holocaust remembrance day",
+     "holocaust remembrance",
+     "yom hashoa",
+     "holocaust memorial day",
+     "yom ha shoah"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Yom Ha'atzmaut",
+    "tier": 85,
+    "aliases": [
+     "israeli independence day",
+     "israel independence day",
+     "yom haatzmaut",
+     "yom ha atzmaut"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Yom HaZikaron",
+    "tier": 85,
+    "aliases": [
+     "israeli memorial day",
+     "yom ha zikaron",
+     "yom hazikeron",
+     "israel memorial day"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Yom Yerushalayim",
+    "tier": 100,
+    "aliases": [
+     "jerusalem day",
+     "yom yerushalaim",
+     "yom yerushalyim"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Fast of Esther",
+    "tier": 85,
+    "aliases": [
+     "taanit esther",
+     "taanis esther",
+     "ta anit esther",
+     "esther fast"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Fast of Gedaliah",
+    "tier": 100,
+    "aliases": [
+     "tzom gedaliah",
+     "tzom gedalia",
+     "gedaliah",
+     "fast of gedalia"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Tenth of Tevet",
+    "tier": 100,
+    "aliases": [
+     "asara btevet",
+     "10th of tevet",
+     "asarah b tevet",
+     "fast of tevet"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Seventeenth of Tammuz",
+    "tier": 100,
+    "aliases": [
+     "17th of tammuz",
+     "shiva asar btammuz",
+     "tammuz",
+     "fast of tammuz",
+     "17 tammuz"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Fast of the Firstborn",
+    "tier": 100,
+    "aliases": [
+     "taanit bechorot",
+     "fast of the first born",
+     "firstborn fast"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Tu B'Av",
+    "tier": 100,
+    "aliases": [
+     "tu bav",
+     "tu be av",
+     "fifteenth of av",
+     "15th of av"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Pesach Sheni",
+    "tier": 100,
+    "aliases": [
+     "second passover",
+     "pesach shani",
+     "little passover"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Rosh Chodesh",
+    "tier": 85,
+    "aliases": [
+     "rosh hodesh",
+     "new month",
+     "jewish new month",
+     "rosh chodesh day"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Shabbat",
+    "tier": 60,
+    "aliases": [
+     "sabbath",
+     "shabbos",
+     "shabbas",
+     "the sabbath",
+     "shabat"
+    ],
+    "src": [
+     14,
+     8
+    ],
+    "note": "Sunset Friday to sunset Saturday, every single week."
+   },
+   {
+    "a": "Mimouna",
+    "tier": 100,
+    "aliases": [
+     "maimouna",
+     "mimuna",
+     "moroccan mimouna"
+    ],
+    "src": [
+     14
+    ],
+    "note": "Starts the day after Passover. It began among Moroccan Jews."
+   },
+   {
+    "a": "Sigd",
+    "tier": 100,
+    "aliases": [
+     "sigid",
+     "ethiopian jewish holiday",
+     "sigd festival"
+    ],
+    "src": [
+     14
+    ],
+    "note": "Began with the Ethiopian Jewish community, Beta Israel."
+   },
+   {
+    "a": "Ashura",
+    "tier": 60,
+    "aliases": [
+     "ashoora",
+     "ashurah",
+     "day of ashura",
+     "tenth of muharram",
+     "10 muharram",
+     "aashura"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Islamic New Year",
+    "tier": 60,
+    "aliases": [
+     "muharram",
+     "muslim new year",
+     "hijri new year",
+     "al hijra",
+     "first of muharram",
+     "ras as sanah",
+     "1 muharram"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Laylat al-Qadr",
+    "tier": 60,
+    "aliases": [
+     "night of power",
+     "lailat al qadr",
+     "laylatul qadr",
+     "lail al qadr",
+     "shab e qadr",
+     "lailatul qadr",
+     "night of destiny"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mawlid",
+    "tier": 60,
+    "aliases": [
+     "mawlid al nabi",
+     "milad un nabi",
+     "prophets birthday",
+     "eid milad",
+     "birthday of muhammad",
+     "mawlid an nabi",
+     "muhammads birthday",
+     "mawlid an nab",
+     "eid e milad"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Laylat al-Mi'raj",
+    "tier": 85,
+    "aliases": [
+     "isra and miraj",
+     "night journey",
+     "shab e meraj",
+     "isra miraj",
+     "lailat al miraj",
+     "mabaath",
+     "miraj"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Laylat al-Bara'at",
+    "tier": 85,
+    "aliases": [
+     "shab e barat",
+     "mid shaban",
+     "laylat al baraat",
+     "nisf shaban",
+     "night of forgiveness",
+     "shab e baraat",
+     "barat"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Hajj",
+    "tier": 60,
+    "aliases": [
+     "haj",
+     "the hajj",
+     "hajj pilgrimage",
+     "pilgrimage to mecca"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Day of Arafah",
+    "tier": 85,
+    "aliases": [
+     "arafah",
+     "arafat day",
+     "day of arafat",
+     "arafa",
+     "youm arafah"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Arbaeen",
+    "tier": 85,
+    "aliases": [
+     "arbain",
+     "arba een",
+     "chehlum",
+     "arbayeen"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Eid al-Ghadir",
+    "tier": 100,
+    "aliases": [
+     "ghadir",
+     "eid e ghadeer",
+     "ghadir khumm",
+     "eid al ghadeer"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Eid al-Mubahalah",
+    "tier": 100,
+    "aliases": [
+     "mubahala",
+     "eid e mubahila",
+     "mubahalah"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Chaand Raat",
+    "tier": 100,
+    "aliases": [
+     "chand raat",
+     "chand rat",
+     "night of the moon",
+     "eve of eid"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Laylat al-Raghaib",
+    "tier": 100,
+    "aliases": [
+     "raghaib",
+     "regaip",
+     "laylat al ragaib"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Jumu'ah",
+    "tier": 85,
+    "aliases": [
+     "jummah",
+     "juma",
+     "friday prayer",
+     "friday prayers",
+     "jumah",
+     "jumma"
+    ],
+    "src": [
+     15,
+     8
+    ]
+   },
+   {
+    "a": "Navratri",
+    "tier": 60,
+    "aliases": [
+     "navaratri",
+     "chaitra navratri",
+     "sharad navratri",
+     "navarathri",
+     "nine nights",
+     "navrathri",
+     "garba",
+     "maha navami"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Durga Puja",
+    "tier": 60,
+    "aliases": [
+     "durga pooja",
+     "durgotsav",
+     "pujo",
+     "durga pujo",
+     "durga ashtami",
+     "durga"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Dussehra",
+    "tier": 60,
+    "aliases": [
+     "vijayadashami",
+     "dasara",
+     "dussera",
+     "vijaya dashami",
+     "dasera",
+     "dashain",
+     "dushera"
+    ],
+    "src": [
+     0,
+     8
+    ],
+    "note": "The day that closes out Navratri."
+   },
+   {
+    "a": "Ganesh Chaturthi",
+    "tier": 60,
+    "aliases": [
+     "ganesha chaturthi",
+     "vinayaka chaturthi",
+     "ganesh chaturti",
+     "ganeshotsav",
+     "vinayagar chaturthi",
+     "ganpati",
+     "ganesh"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Krishna Janmashtami",
+    "tier": 60,
+    "aliases": [
+     "janmashtami",
+     "krishna",
+     "krishna jayanti",
+     "janmashtmi",
+     "gokulashtami",
+     "krishnas birthday",
+     "janamashtami",
+     "krishna ashtami"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Raksha Bandhan",
+    "tier": 60,
+    "aliases": [
+     "rakhi",
+     "rakshabandhan",
+     "raksha bandan",
+     "rakhi purnima"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A festival about brothers and sisters."
+   },
+   {
+    "a": "Maha Shivaratri",
+    "tier": 60,
+    "aliases": [
+     "shivaratri",
+     "shivratri",
+     "mahashivratri",
+     "maha shivratri",
+     "great night of shiva",
+     "shivarathri"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pongal",
+    "tier": 60,
+    "aliases": [
+     "pongol",
+     "thai pongal",
+     "tamil harvest festival"
+    ],
+    "src": [
+     0
+    ],
+    "note": "UChicago's list spells it Pongol."
+   },
+   {
+    "a": "Makar Sankranti",
+    "tier": 85,
+    "aliases": [
+     "sankranti",
+     "uttarayan",
+     "magh bihu",
+     "sankranthi",
+     "kite festival",
+     "makara sankranti"
+    ],
+    "src": [
+     19,
+     4
+    ],
+    "note": "A harvest festival, on January 14 in 2027."
+   },
+   {
+    "a": "Lohri",
+    "tier": 85,
+    "aliases": [
+     "maghi",
+     "lohri festival",
+     "maghi lohri",
+     "lohdi",
+     "maghi mela"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Onam",
+    "tier": 60,
+    "aliases": [
+     "thiruvonam",
+     "onam festival",
+     "onan sadya",
+     "kerala harvest festival"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Ugadi",
+    "tier": 85,
+    "aliases": [
+     "yugadi",
+     "gudi padwa",
+     "gudi padva",
+     "telugu new year",
+     "kannada new year",
+     "marathi new year",
+     "ugadhi"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Vishu",
+    "tier": 85,
+    "aliases": [
+     "tamil new year",
+     "puthandu",
+     "malayali new year",
+     "kerala new year",
+     "varusha pirappu"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Bengali New Year",
+    "tier": 85,
+    "aliases": [
+     "pohela boishakh",
+     "bihu",
+     "poila boishakh",
+     "rongali bihu",
+     "assamese new year",
+     "pahela baishakh"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Ram Navami",
+    "tier": 85,
+    "aliases": [
+     "rama navami",
+     "ramnavami",
+     "sri rama navami",
+     "ramas birthday",
+     "ramanavami"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Hanuman Jayanti",
+    "tier": 85,
+    "aliases": [
+     "hanuman",
+     "hanumans birthday",
+     "hanuman janmotsav"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Vasant Panchami",
+    "tier": 85,
+    "aliases": [
+     "saraswati puja",
+     "basant panchami",
+     "saraswati pooja",
+     "vasanta panchami",
+     "basant",
+     "sri panchami"
+    ],
+    "src": [
+     19,
+     4,
+     5
+    ],
+    "note": "Its color is yellow, and it honors the goddess of learning."
+   },
+   {
+    "a": "Karva Chauth",
+    "tier": 85,
+    "aliases": [
+     "karwa chauth",
+     "karwa chouth",
+     "karvachauth"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Dhanteras",
+    "tier": 85,
+    "aliases": [
+     "dhan teras",
+     "dhantrayodashi",
+     "dhanteres"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Bhai Dooj",
+    "tier": 85,
+    "aliases": [
+     "bhai duj",
+     "bhau beej",
+     "bhai tika",
+     "bhai phota",
+     "bhaiya dooj"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Govardhan Puja",
+    "tier": 100,
+    "aliases": [
+     "govardhana puja",
+     "annakut",
+     "bali pratipada",
+     "goverdhan puja"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Gujarati New Year",
+    "tier": 100,
+    "aliases": [
+     "vikram samvat",
+     "bestu varas",
+     "hindu new year",
+     "vikram new year",
+     "jain new year"
+    ],
+    "src": [
+     17,
+     5
+    ]
+   },
+   {
+    "a": "Chhath Puja",
+    "tier": 85,
+    "aliases": [
+     "chhath",
+     "chath puja",
+     "chhat puja",
+     "chhath pooja"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Guru Purnima",
+    "tier": 85,
+    "aliases": [
+     "guru poornima",
+     "vyasa purnima",
+     "gurupurnima"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Akshaya Tritiya",
+    "tier": 85,
+    "aliases": [
+     "akha teej",
+     "akshay tritiya",
+     "akti",
+     "akshaya trithiya"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Teej",
+    "tier": 85,
+    "aliases": [
+     "hariyali teej",
+     "hartalika teej",
+     "kajari teej",
+     "haritalika teej"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Thaipusam",
+    "tier": 85,
+    "aliases": [
+     "thai poosam",
+     "thaipoosam",
+     "thaipusum"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Rath Yatra",
+    "tier": 85,
+    "aliases": [
+     "ratha yatra",
+     "jagannath rath yatra",
+     "puri rath yatra",
+     "chariot festival",
+     "jagannath"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Nag Panchami",
+    "tier": 100,
+    "aliases": [
+     "naga panchami",
+     "nagpanchami",
+     "snake festival"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Pitru Paksha",
+    "tier": 100,
+    "aliases": [
+     "shradh",
+     "shraddha",
+     "mahalaya",
+     "pitra paksha",
+     "pitri paksha"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Gita Jayanti",
+    "tier": 100,
+    "aliases": [
+     "geeta jayanti",
+     "gita mahotsav",
+     "bhagavad gita day"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Varalakshmi Vratam",
+    "tier": 100,
+    "aliases": [
+     "varalakshmi puja",
+     "varalakshmi",
+     "varalakshmi vrat",
+     "varamahalakshmi"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Vishwakarma Puja",
+    "tier": 100,
+    "aliases": [
+     "vishwakarma jayanti",
+     "biswakarma puja",
+     "vishwakarma"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Sharad Purnima",
+    "tier": 100,
+    "aliases": [
+     "kojagiri",
+     "kojagari",
+     "kojagiri purnima",
+     "sharad poornima"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Ekadashi",
+    "tier": 100,
+    "aliases": [
+     "ekadasi",
+     "nirjala ekadashi",
+     "vaikunta ekadasi",
+     "vaikuntha ekadashi"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Kumbh Mela",
+    "tier": 85,
+    "aliases": [
+     "maha kumbh",
+     "kumbh",
+     "kumbha mela",
+     "maha kumbh mela",
+     "khumb mela"
+    ],
+    "src": [
+     26
+    ],
+    "note": "Held at four sites in India, every six or twelve years."
+   },
+   {
+    "a": "Vaisakhi",
+    "tier": 60,
+    "aliases": [
+     "baisakhi",
+     "vaisakhi mela",
+     "khalsa day",
+     "baisaki",
+     "sikh new year",
+     "vesakhi"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Guru Nanak Jayanti",
+    "tier": 60,
+    "aliases": [
+     "gurpurab",
+     "guru nanak birthday",
+     "guru nanaks birthday",
+     "guru nanak",
+     "nanak jayanti",
+     "gurupurab",
+     "guru nanak dev"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bandi Chhor Divas",
+    "tier": 85,
+    "aliases": [
+     "bandi chor divas",
+     "bandi chhor",
+     "day of liberation",
+     "bandi chor diwas",
+     "sikh diwali"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It falls on November 8 in 2026, the same day as Diwali."
+   },
+   {
+    "a": "Guru Gobind Singh's Birthday",
+    "tier": 85,
+    "aliases": [
+     "guru gobind singh",
+     "guru gobind singh jayanti",
+     "guru gobind birthday",
+     "gobind singh"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Hola Mohalla",
+    "tier": 85,
+    "aliases": [
+     "hola",
+     "holla mohalla",
+     "hola mahalla",
+     "hola mohala"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A martial arts parade timed to Holi."
+   },
+   {
+    "a": "Martyrdom of Guru Tegh Bahadur",
+    "tier": 100,
+    "aliases": [
+     "guru tegh bahadur",
+     "tegh bahadur",
+     "shaheedi diwas",
+     "guru teg bahadur"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Martyrdom of Guru Arjan",
+    "tier": 100,
+    "aliases": [
+     "guru arjan",
+     "guru arjan dev",
+     "shaheedi gurpurab",
+     "arjan dev"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Guru Granth Sahib Day",
+    "tier": 100,
+    "aliases": [
+     "guru granth sahib",
+     "parkash",
+     "first parkash",
+     "installation of the guru granth sahib",
+     "gurgaddi"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Paryushana",
+    "tier": 85,
+    "aliases": [
+     "paryushan",
+     "paryushana parva",
+     "das lakshan",
+     "dashalakshani",
+     "paryushan parv",
+     "daslakshan"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Eight days long, ending in a day of forgiveness."
+   },
+   {
+    "a": "Mahavir Jayanti",
+    "tier": 85,
+    "aliases": [
+     "mahavira jayanti",
+     "mahavirs birthday",
+     "mahaveer jayanti",
+     "mahavir",
+     "mahavir janma kalyanak"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Samvatsari",
+    "tier": 100,
+    "aliases": [
+     "day of forgiveness",
+     "micchami dukkadam",
+     "kshamavani",
+     "forgiveness day",
+     "ksamavani",
+     "samvastsari"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Ayambil Oli",
+    "tier": 100,
+    "aliases": [
+     "aymbil oli",
+     "navpad oli",
+     "oli",
+     "navapada oli",
+     "ayambil"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Nine days, twice a year."
+   },
+   {
+    "a": "Vesak",
+    "tier": 60,
+    "aliases": [
+     "buddhas birthday",
+     "wesak",
+     "buddha day",
+     "buddha purnima",
+     "visakha puja",
+     "buddha jayanti",
+     "hanamatsuri",
+     "vesakh",
+     "buddha birthday",
+     "saga dawa"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bodhi Day",
+    "tier": 60,
+    "aliases": [
+     "rohatsu",
+     "enlightenment day",
+     "buddhas enlightenment",
+     "bodhi",
+     "awakening day"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Losar",
+    "tier": 85,
+    "aliases": [
+     "tibetan new year",
+     "loshar",
+     "tibet new year",
+     "lhosar"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Tibetan New Year. The celebration can last 15 days."
+   },
+   {
+    "a": "Nirvana Day",
+    "tier": 85,
+    "aliases": [
+     "parinirvana",
+     "parinirvana day",
+     "nehan e",
+     "nirvana"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Magha Puja",
+    "tier": 85,
+    "aliases": [
+     "sangha day",
+     "makha bucha",
+     "magha puja day",
+     "makha bucha day",
+     "fourfold assembly day"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Marks the day 1,250 disciples showed up without being invited."
+   },
+   {
+    "a": "Asalha Puja",
+    "tier": 100,
+    "aliases": [
+     "dharma day",
+     "asalha bucha",
+     "dhamma day",
+     "asala dharma"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Obon",
+    "tier": 85,
+    "aliases": [
+     "bon festival",
+     "bon",
+     "o bon",
+     "obon festival",
+     "bon odori"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Hungry Ghost Festival",
+    "tier": 85,
+    "aliases": [
+     "ghost festival",
+     "ullambana",
+     "zhongyuan",
+     "hungry ghost",
+     "ghost month",
+     "ulambana"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Songkran",
+    "tier": 85,
+    "aliases": [
+     "thai new year",
+     "theravada new year",
+     "thingyan",
+     "water festival",
+     "khmer new year",
+     "cambodian new year",
+     "lao new year"
+    ],
+    "src": [
+     16,
+     5
+    ]
+   },
+   {
+    "a": "Loy Krathong",
+    "tier": 85,
+    "aliases": [
+     "loi krathong",
+     "yi peng",
+     "thai lantern festival",
+     "loy kratong"
+    ],
+    "src": [
+     16
+    ],
+    "note": "Leaf bowls with candles and incense are set afloat under a full moon."
+   },
+   {
+    "a": "Vassa",
+    "tier": 100,
+    "aliases": [
+     "buddhist lent",
+     "rains retreat",
+     "khao phansa",
+     "phansa"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Kathina",
+    "tier": 100,
+    "aliases": [
+     "kathina ceremony",
+     "robe offering",
+     "kathin"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Poson",
+    "tier": 100,
+    "aliases": [
+     "poson poya",
+     "poson day",
+     "poya"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Uposatha",
+    "tier": 100,
+    "aliases": [
+     "uposatha day",
+     "buddhist sabbath",
+     "observance day"
+    ],
+    "src": [
+     16
+    ],
+    "note": "Four of them every month, timed to the moon."
+   },
+   {
+    "a": "Guanyin's Birthday",
+    "tier": 100,
+    "aliases": [
+     "avalokitesvaras birthday",
+     "kuan yin birthday",
+     "guan yin birthday",
+     "avalokiteshvara"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Mahayana New Year",
+    "tier": 100,
+    "aliases": [
+     "buddhist new year",
+     "mahayana buddhist new year"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Qingming Festival",
+    "tier": 85,
+    "aliases": [
+     "tomb sweeping day",
+     "qingming",
+     "ching ming",
+     "qing ming",
+     "grave sweeping day",
+     "tomb sweeping"
+    ],
+    "src": [
+     27
+    ]
+   },
+   {
+    "a": "Mid-Autumn Festival",
+    "tier": 60,
+    "aliases": [
+     "moon festival",
+     "mooncake festival",
+     "mid autumn",
+     "chuseok",
+     "zhongqiu",
+     "tet trung thu"
+    ],
+    "src": [
+     28
+    ]
+   },
+   {
+    "a": "Winter Solstice Festival",
+    "tier": 85,
+    "aliases": [
+     "dongzhi",
+     "dong zhi",
+     "dongzhi festival",
+     "dongji",
+     "winter solstice"
+    ],
+    "src": [
+     16,
+     4
+    ]
+   },
+   {
+    "a": "Nowruz",
+    "tier": 60,
+    "aliases": [
+     "naw ruz",
+     "persian new year",
+     "norooz",
+     "nowrooz",
+     "parsi new year",
+     "iranian new year",
+     "bahai new year",
+     "zoroastrian new year",
+     "navroz",
+     "newroz"
+    ],
+    "src": [
+     0,
+     7
+    ],
+    "note": "On UChicago's list as Naw Ruz, the Baha'i spelling, on March 21."
+   },
+   {
+    "a": "Ridvan",
+    "tier": 85,
+    "aliases": [
+     "festival of ridvan",
+     "rizvan",
+     "first day of ridvan",
+     "ridvan festival",
+     "riddvan"
+    ],
+    "src": [
+     0,
+     4
+    ],
+    "note": "Twelve days, named for a garden outside Baghdad."
+   },
+   {
+    "a": "Birth of the Bab",
+    "tier": 85,
+    "aliases": [
+     "birthday of the bab",
+     "twin holy days",
+     "twin holy birthdays",
+     "bab birthday"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Birth of Baha'u'llah",
+    "tier": 85,
+    "aliases": [
+     "birthday of bahaullah",
+     "bahaullah birthday",
+     "birth of bahaullah",
+     "bahaullahs birthday"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Declaration of the Bab",
+    "tier": 100,
+    "aliases": [
+     "declaration of bab",
+     "bab declaration",
+     "the babs declaration"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Martyrdom of the Bab",
+    "tier": 100,
+    "aliases": [
+     "martyrdom of bab",
+     "bab martyrdom",
+     "the babs martyrdom"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Ascension of Baha'u'llah",
+    "tier": 100,
+    "aliases": [
+     "ascension of bahaullah",
+     "bahaullah ascension",
+     "bahaullahs ascension"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Ascension of Abdu'l-Baha",
+    "tier": 100,
+    "aliases": [
+     "ascension of abdul baha",
+     "abdul baha",
+     "ascension of abdulbaha"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Day of the Covenant",
+    "tier": 100,
+    "aliases": [
+     "covenant day",
+     "day of covenant",
+     "bahai covenant day"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Ayyam-i-Ha",
+    "tier": 85,
+    "aliases": [
+     "ayyam i ha",
+     "ayyamiha",
+     "intercalary days",
+     "days of ha"
+    ],
+    "src": [
+     2,
+     22
+    ],
+    "note": "The leftover days in a calendar of 19 months with 19 days each."
+   },
+   {
+    "a": "Nineteen Day Fast",
+    "tier": 85,
+    "aliases": [
+     "19 day fast",
+     "bahai fast",
+     "bahai fasting",
+     "nineteen days fast"
+    ],
+    "src": [
+     2,
+     7
+    ],
+    "note": "Sunrise to sunset, March 2 to 20."
+   },
+   {
+    "a": "World Religion Day",
+    "tier": 100,
+    "aliases": [
+     "religion day",
+     "bahai world religion day",
+     "world religions day"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Yule",
+    "tier": 60,
+    "aliases": [
+     "winter solstice yule",
+     "yuletide",
+     "jul",
+     "yule solstice",
+     "pagan christmas",
+     "pagan solstice"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Samhain",
+    "tier": 60,
+    "aliases": [
+     "sowin",
+     "samhein",
+     "pagan halloween",
+     "samhaim",
+     "sahmain",
+     "celtic new year"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Same date as All Saints' Day on UChicago's list, November 1."
+   },
+   {
+    "a": "Beltane",
+    "tier": 85,
+    "aliases": [
+     "may day",
+     "beltaine",
+     "walpurgis night",
+     "walpurgisnacht",
+     "beltain",
+     "bealtaine"
+    ],
+    "src": [
+     0,
+     21
+    ],
+    "note": "April 30 to May 1 on UChicago's list."
+   },
+   {
+    "a": "Imbolc",
+    "tier": 85,
+    "aliases": [
+     "st brigids day",
+     "imbolg",
+     "imbolic",
+     "st brigid",
+     "saint brigid",
+     "brigids day"
+    ],
+    "src": [
+     0,
+     21
+    ],
+    "note": "Lines up with Groundhog Day."
+   },
+   {
+    "a": "Mabon",
+    "tier": 85,
+    "aliases": [
+     "autumn equinox",
+     "fall equinox",
+     "autumnal equinox",
+     "harvest home"
+    ],
+    "src": [
+     0
+    ],
+    "note": "UChicago's list gives it nine days, September 21 to 29."
+   },
+   {
+    "a": "Ostara",
+    "tier": 85,
+    "aliases": [
+     "spring equinox",
+     "vernal equinox",
+     "pagan easter",
+     "eostre",
+     "ostera"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Litha",
+    "tier": 85,
+    "aliases": [
+     "midsummer",
+     "summer solstice",
+     "midsummers day",
+     "midsommar",
+     "lithia"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Lughnasadh",
+    "tier": 85,
+    "aliases": [
+     "lammas",
+     "lughnasa",
+     "lunasa",
+     "lammas day",
+     "lughnassad",
+     "loaf mass"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Gantan-sai",
+    "tier": 100,
+    "aliases": [
+     "shinto new year",
+     "shogatsu",
+     "oshogatsu",
+     "japanese new year",
+     "gantan sai",
+     "hatsumode"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Setsubun",
+    "tier": 100,
+    "aliases": [
+     "setsubun sai",
+     "bean throwing festival",
+     "bean throwing",
+     "mamemaki"
+    ],
+    "src": [
+     5,
+     12
+    ],
+    "note": "Shinto, February 3. Known as the bean throwing festival."
+   },
+   {
+    "a": "Zartosht No-Diso",
+    "tier": 100,
+    "aliases": [
+     "zarathosht diso",
+     "zartosht no diso",
+     "death of zoroaster",
+     "death of zarathustra",
+     "zartusht no diso"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Khordad Sal",
+    "tier": 100,
+    "aliases": [
+     "zoroasters birthday",
+     "birth of zoroaster",
+     "zarathustras birthday",
+     "birth of zarathustra"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Gahambar",
+    "tier": 100,
+    "aliases": [
+     "gahanbar",
+     "ghambar",
+     "gahambars",
+     "ghambars"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Yalda Night",
+    "tier": 85,
+    "aliases": [
+     "yalda",
+     "shab e yalda",
+     "chelleh",
+     "shabe yalda",
+     "chelle"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Mehregan",
+    "tier": 100,
+    "aliases": [
+     "mehragan",
+     "mihragan",
+     "mehrgan"
+    ],
+    "src": [
+     20
+    ]
+   },
+   {
+    "a": "Sadeh",
+    "tier": 100,
+    "aliases": [
+     "jashn e sadeh",
+     "sade",
+     "jashan e sadeh"
+    ],
+    "src": [
+     20
+    ],
+    "note": "The name means hundred, for 100 days after the start of winter."
+   },
+   {
+    "a": "Farvardigan",
+    "tier": 100,
+    "aliases": [
+     "muktad",
+     "fravardigan",
+     "fravardeghan",
+     "mukhtad"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Radhashtami",
+    "tier": 100,
+    "aliases": [
+     "radha ashtami",
+     "radhastami",
+     "radhas birthday"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Tulsi Vivah",
+    "tier": 100,
+    "aliases": [
+     "tulsi puja",
+     "tulasi vivah"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Kartik Purnima",
+    "tier": 100,
+    "aliases": [
+     "dev diwali",
+     "kartika purnima",
+     "dev deepawali"
+    ],
+    "src": [
+     18,
+     5
+    ]
+   },
+   {
+    "a": "Skanda Sashti",
+    "tier": 100,
+    "aliases": [
+     "soorasamharam",
+     "skanda shashti",
+     "kanda sashti"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Narasimha Jayanti",
+    "tier": 100,
+    "aliases": [
+     "nrsimha caturdasi",
+     "narsingh jayanti",
+     "nrisimha chaturdashi"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Vat Purnima",
+    "tier": 100,
+    "aliases": [
+     "vat savitri",
+     "savitri puja",
+     "vat purnima vrat"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Cheti Chand",
+    "tier": 100,
+    "aliases": [
+     "sindhi new year",
+     "jhulelal jayanti"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Gangaur",
+    "tier": 100,
+    "aliases": [
+     "gauri teej",
+     "gangor"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Ratha Saptami",
+    "tier": 100,
+    "aliases": [
+     "rath saptami",
+     "surya jayanti"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Ahoi Ashtami",
+    "tier": 100,
+    "aliases": [
+     "ahoi",
+     "ahoi mata"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Higan",
+    "tier": 100,
+    "aliases": [
+     "ohigan",
+     "o higan",
+     "higan e"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Lhabab Duchen",
+    "tier": 100,
+    "aliases": [
+     "lha bab duchen",
+     "lhabab duechen"
+    ],
+    "src": [
+     16
+    ]
+   }
+  ]
  }
 ]
