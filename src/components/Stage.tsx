@@ -50,9 +50,12 @@ export function Stage({ theme, state, panel }: { theme: Theme; state: StageState
       c = el.getContext("2d", { alpha: false })!; size(); addEventListener("resize", size);
       last = now; pos = live.current.target; loop(now);
     };
+    // The page itself is painted first. A hidden tab paints nothing until it is shown.
+    const painted = new Promise<unknown>((ok) => { raf = requestAnimationFrame(() => setTimeout(ok)); });
     /** Loads the scene and makes its art in short turns, so nothing the player does has to wait for it. */
     const bake = async () => {
-      const made = await theme.scene();
+      if (gone) return;
+      const made = await theme.scene(); await painted;
       if (typeof made === "function") return made;
       while (!gone) {
         await turn();
@@ -61,12 +64,13 @@ export function Stage({ theme, state, panel }: { theme: Theme; state: StageState
       }
     };
     const begin = async () => {
+      // A tab opened in the background loads the code all the same: a deploy could take the file away before it is shown.
+      await Promise.race([painted, wait(1000)]);
       // One more try if the code did not load. The game also works on the plain background.
-      const made = await bake().catch(() => wait(3000).then(() => (gone ? undefined : bake()))).catch((e) => void console.error(e));
+      const made = await bake().catch(() => Promise.all([painted, wait(3000)]).then(bake)).catch((e) => void console.error(e));
       if (made && !gone) { draw = made; raf = requestAnimationFrame(first); }
     };
-    // The page itself is painted first.
-    raf = requestAnimationFrame(() => setTimeout(() => { if (!gone) void begin(); }));
+    void begin();
     return () => { gone = true; cancelAnimationFrame(raf); removeEventListener("resize", size); };
   }, [theme, panel]);
   return <canvas ref={ref} className="stage" aria-hidden="true" />;

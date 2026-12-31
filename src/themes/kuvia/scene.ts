@@ -139,7 +139,7 @@ function elmTree(): Tint {
 const cardinal = () => { const a = new Art(14, 12, 6, 11); a.rows(-6, -10, ["......r.....", ".....rr.....", "....rrRr....", "....rkkRoo..", "...rrkkRo...", "..rrrrRR....", ".rdrrRRR....", "rrddrRR.....", "rr.dd.......", "r..b.b......"], { r: "#a01c2f", R: "#d84a50", d: "#7a0f22", k: "#1c1224", o: "#f0a03a", b: "#4b3226" }); return new Tint(a); };
 
 export function* kuviaScene(): Baking {
-  // Everything is drawn the first time it is needed. What comes later in the walk is made ahead of time, below, one part per frame while nothing moves.
+  // Everything is drawn the first time it is needed. What comes later in the walk is made ahead of time, below.
   const strips = new Map<number, Sprite[]>(), town = lazy(() => new Tint(city())), lake = lazy(water), cloud = lazy(clouds), near = lazy(front), metra = lazy(train), birds = lazy(firebird), loop = lazy(() => new Tint(downtown())), elm = lazy(elmTree), red = lazy(cardinal);
   const places = Array.from({ length: 8 }, (_, i) => ({ reach: reach(i), ...parts((function* () { const p = yield* build(i); return { lamps: p.lamps, naps: p.naps, art: new Tint(p.art), back: p.back && new Tint(p.back) }; })()) }));
   const who = cast();
@@ -270,9 +270,13 @@ export function* kuviaScene(): Baking {
     }
     if (d > 6) motes(c, t, w, g, d - 6, calm);
 
-    // Recolour what is needed next, one drawing at a time, while nothing moves.
-    if (!moving && s > 0.4) {
-      const tall = w < h; // only tall screens have room for the elm
+    // Make what comes later in the walk, one part per frame, also on the way: a player can walk off as soon as there is a picture.
+    // Then recolour what is needed next, one drawing at a time, while nothing moves.
+    const tall = w < h; // only tall screens have room for the elm
+    ahead ??= [1, ...(tall ? [elm] : []), 2, loop, ...(tall ? [red] : []), 3, birds, halo, 4, lake, 5, metra, 6, sunDisc, blaze, 7];
+    const a = ahead[0];
+    if (a !== undefined) { if (typeof a === "number" ? !places[a].step() : (a(), true)) ahead.shift(); }
+    else if (!moving && s > 0.4) {
       if (!queue.length && bump !== f.target) {
         bump = f.target; const b = Math.floor(d);
         for (let i = b - 1; i <= b + 3; i++) for (let q = b; q <= Math.min(7, b + 2); q++) {
@@ -280,8 +284,7 @@ export function* kuviaScene(): Baking {
           if (i === b) { queue.push(() => { if (skies[q]) return true; sky(q); }); for (const l of [() => mid, town, cloud, near, lake, ...(tall ? [elm, red] : []), ...(b > 3 ? [loop, metra] : [])]) later(l, q); }
         }
       }
-      ahead ??= [1, ...(tall ? [elm] : []), 2, loop, ...(tall ? [red] : []), 3, birds, halo, 4, lake, 5, metra, 6, sunDisc, blaze, 7];
-      const a = ahead[0]; if (a !== undefined) { if (typeof a === "number" ? !places[a].step() : (a(), true)) ahead.shift(); } else while (queue.length && queue.shift()!()); // skip what is there already
+      while (queue.length && queue.shift()!()); // skip what is there already
     }
   };
 
