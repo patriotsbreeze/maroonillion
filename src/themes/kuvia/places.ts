@@ -513,13 +513,17 @@ function near(a: Art, i: number) {
   }
 }
 
-/** Builds place i with everything standing on the ground. */
-export function build(i: number): Place & { left: number } {
-  const x0 = i === 0 ? -470 : -210, x1 = i === 7 ? 440 : 210, w = x1 - x0;
+/** How far place i reaches to the left and right of its middle. */
+export const reach = (i: number) => [i === 0 ? -470 : -210, i === 7 ? 440 : 210];
+/** Builds place i with everything standing on the ground, in three goes. */
+export function* build(i: number): Generator<void, Place & { left: number }> {
+  const [x0, x1] = reach(i), w = x1 - x0;
   const a = new Art(w, UP + DOWN, -x0, UP);
   if (i !== 7) ground(a, x0, x1, i * GAP);
+  yield;
   const body = new Art(w, UP + DOWN, -x0, UP);
   const p = [gate, pond, quad, harper, chapel, (b: Art) => midway(b, new Art(w, UP + DOWN, -x0, UP)), (b: Art) => street(b, new Art(w, UP + DOWN, -x0, UP)), point][i](body);
+  yield;
   // Buildings stand behind the near half of the ground.
   if (i === 7) { near(body, 7); return { ...p, left: x0 }; }
   a.put(body, x0, -UP); if (i === 0) bank(a, 1, -36); if (i === 3) bank(a, -1, -35); if (i === 6) lay(a, -GAP, 20, x1); near(a, i);
