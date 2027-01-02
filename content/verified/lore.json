@@ -45935,9 +45935,9 @@
   {
     "id": "lore-fictional-maroons",
     "category": "lore",
-    "prompt": "Name a fictional character who went to UChicago",
-    "hint": "Movies, TV, books or comics. Professors and staff count.",
-    "rule": "Accept any invented character in a film, TV show, play, novel or comic who is described as a student, graduate, admitted student, professor or employee of the University of Chicago, including its law, medical and Laboratory Schools and the Oriental Institute. An actor is enough when they point to one character, and a title alone counts for its lead character. Bellow's Cordes count because the University of Chicago Magazine says that novel uses U of C settings. Reject real people playing themselves, real alumni (except the fictionalized Eliot Ness of Young Indiana Jones), characters who only visit, live nearby, are related to someone here or turn the school down, and characters from films merely shot on campus. Catherine in Proof went to Northwestern, and Marion Ravenwood is only a professor's daughter. The set has no single authority, so a verifier should add any further character whose story states the tie.",
+    "prompt": "Name a fictional character with UChicago ties.",
+    "hint": "Movies, TV, books or comics. Students, staff or family.",
+    "rule": "Accept any invented character in a film, TV show, play, novel or comic who (1) is described as a student, graduate, admitted student, professor, employee or hospital patient of the University of Chicago, including its law, medical and Laboratory Schools and the Oriental Institute; (2) is the parent, child, sibling, spouse, fiance or partner, past or present, of such a character, or of the Dark Matter and Saturn Return leads, adopted and godchildren included; or (3) has a scene that a source places on campus, or is Tris or Four of Divergent, a main character of Dark Matter or a lead of Saturn Return, whose college scenes were shot here. An actor is enough when they point to one character, and a title alone counts for its lead character. Bellow's Cordes count because the University of Chicago Magazine says that novel uses U of C settings. Reject real people playing themselves and real alumni (except the fictionalized Eliot Ness of Young Indiana Jones and Kumail of The Big Sick), friends and colleagues with no tie of their own, characters who merely live in Chicago or turn the school down, and characters of other schools (Sheldon Cooper, Ferris Bueller, Lip Gallagher, Elle Woods). The set has no single authority, so a verifier should add any further character whose story states the tie.",
     "checked": "2026-12-31",
     "sources": [
       {
@@ -46159,6 +46159,102 @@
       {
         "url": "https://en.wikipedia.org/wiki/The_Wright_3",
         "title": "The Wright 3, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/My_Best_Friend%27s_Wedding",
+        "title": "My Best Friend's Wedding, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Fugitive_(1993_film)",
+        "title": "The Fugitive (1993 film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Lake_House_(film)",
+        "title": "The Lake House (film), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jenny_Schecter",
+        "title": "Jenny Schecter, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Whatever_Works",
+        "title": "Whatever Works, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Herzog_(novel)",
+        "title": "Herzog (novel), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Daniel_Jackson_(Stargate)",
+        "title": "Daniel Jackson (Stargate), Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dark_Matter_(2024_TV_series)",
+        "title": "Dark Matter (2024 TV series), Wikipedia"
+      },
+      {
+        "url": "https://mag.uchicago.edu/arts-humanities/proving-ground",
+        "title": "Proving ground, University of Chicago Magazine"
+      },
+      {
+        "url": "https://knowledge.uchicago.edu/records/hhnqk-0r029/files/Birkholz_Lena_Thesis2024-25_FINAL.pdf?download=1",
+        "title": "Birkholz thesis on mapping Chicago in fiction, Knowledge@UChicago"
+      },
+      {
+        "url": "https://www.litcharts.com/lit/the-time-traveler-s-wife/characters/dr-david-kendrick",
+        "title": "Dr. David Kendrick, The Time Traveler's Wife, LitCharts"
+      },
+      {
+        "url": "https://gapersblock.com/bookclub/2009/04/29/review_the_great_perhaps_by_jo/",
+        "title": "Review: The Great Perhaps by Joe Meno, Gapers Block"
+      },
+      {
+        "url": "https://www.litcharts.com/lit/the-adventures-of-augie-march/summary",
+        "title": "The Adventures of Augie March summary, LitCharts"
+      },
+      {
+        "url": "https://www.chipublib.org/characters-the-adventures-of-augie-march/",
+        "title": "Characters: The Adventures of Augie March, Chicago Public Library"
+      },
+      {
+        "url": "https://chicagomaroon.com/6668/artsandculture/u-of-c-law-school-produces-lawyers-eerie-legal-thriller/",
+        "title": "U of C Law School produces lawyers, eerie legal thriller, Chicago Maroon"
+      },
+      {
+        "url": "https://simpsonswiki.com/wiki/University_of_Chicago",
+        "title": "University of Chicago, Wikisimpsons"
+      },
+      {
+        "url": "https://chicagomaroon.com/28618/artsandculture/uchicago-big-small-screen-films-tv-shows-set-campus/",
+        "title": "UChicago on the big and small screen, Chicago Maroon"
+      },
+      {
+        "url": "https://www.movie-locations.com/movies/d/Divergent.php",
+        "title": "Divergent film locations, Movie Locations"
+      },
+      {
+        "url": "https://moviemaps.org/episodes/2ft",
+        "title": "Sense8 episode locations, MovieMaps"
+      },
+      {
+        "url": "https://chemistry.uchicago.edu/news/chemistry-gets-close-netflix-film-saturn-return-takes-over-uchicagos-kent-hall",
+        "title": "Netflix film Saturn Return takes over Kent Hall, UChicago Chemistry"
+      },
+      {
+        "url": "https://www.bu.edu/partisanreview/books/PR2001V68N2/HTML/files/assets/basic-html/page140.html",
+        "title": "Review of Ravelstein, Partisan Review 2001"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Indemnity_Only",
+        "title": "Indemnity Only, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Runaway_Jury",
+        "title": "Runaway Jury, Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Counterlife",
+        "title": "The Counterlife, Wikipedia"
       }
     ],
     "answers": [
@@ -46178,7 +46274,11 @@
           "young indy",
           "the young indiana jones chronicles",
           "harrison ford in indiana jones",
-          "harrison ford in raiders"
+          "harrison ford in raiders",
+          "indiana jones guy",
+          "indiana jones junior",
+          "henry jones junior",
+          "indiana jones raiders"
         ],
         "src": [
           0,
@@ -46198,7 +46298,12 @@
           "when harry met sally guy",
           "harry met sally guy",
           "harry from harry met sally",
-          "harry when harry met sally"
+          "harry when harry met sally",
+          "harry and sally",
+          "when harry met sally",
+          "harry met sally",
+          "billy crystal in when harry met sally",
+          "guy from when harry met sally"
         ],
         "src": [
           10,
@@ -46218,7 +46323,11 @@
           "when harry met sally girl",
           "harry met sally girl",
           "sally from harry met sally",
-          "sally when harry met sally"
+          "sally when harry met sally",
+          "meg ryan in when harry met sally",
+          "girl from when harry met sally",
+          "sally albrite",
+          "sally and harry"
         ],
         "src": [
           10,
@@ -46242,7 +46351,13 @@
           "shadowcat from xmen",
           "shadowcat from x men",
           "kitty from xmen",
-          "kitty from x men"
+          "kitty from x men",
+          "xmen",
+          "x men",
+          "xmen girl",
+          "x men girl",
+          "kitty pryde xmen",
+          "kitty pryde x men"
         ],
         "src": [
           11,
@@ -46265,7 +46380,10 @@
           "watney from the martian",
           "mark from the martian",
           "astronaut from the martian",
-          "matt damon martian"
+          "matt damon martian",
+          "guy from the martian",
+          "mark watney the martian",
+          "mark watney from the martian"
         ],
         "src": [
           5,
@@ -46290,7 +46408,10 @@
           "dr kimble the fugitive",
           "guy from the fugitive",
           "doctor from the fugitive",
-          "harrison ford the fugitive"
+          "harrison ford the fugitive",
+          "fugitive guy",
+          "richard kimble the fugitive",
+          "harrison ford fugitive"
         ],
         "src": [
           52,
@@ -46308,7 +46429,8 @@
           "jack mckoy",
           "da mccoy",
           "law & order guy",
-          "mccoy from law and order"
+          "mccoy from law and order",
+          "jack mccoy law and order"
         ],
         "src": [
           52,
@@ -46352,7 +46474,8 @@
           "the cold pill",
           "cold pill from osmosis jones",
           "osmosis jones pill",
-          "drixenol koldreliff"
+          "drixenol koldreliff",
+          "drix from osmosis jones"
         ],
         "src": [
           0,
@@ -46392,7 +46515,8 @@
           "kathleen turner",
           "victoria warshawski",
           "warshawsky",
-          "vi warshowski"
+          "vi warshowski",
+          "indemnity only"
         ],
         "src": [
           52,
@@ -46413,7 +46537,9 @@
           "kim wallace",
           "kimberly",
           "the bride in my best friends wedding",
-          "kimmy from my best friends wedding"
+          "kimmy from my best friends wedding",
+          "my best friends wedding bride",
+          "cameron diaz in my best friends wedding"
         ],
         "src": [
           52,
@@ -46433,7 +46559,10 @@
           "robert llewelyn",
           "the father in proof",
           "proof professor",
-          "catherines father"
+          "catherines father",
+          "professor in proof",
+          "professor from proof",
+          "gwyneth paltrows dad in proof"
         ],
         "src": [
           27,
@@ -46453,7 +46582,10 @@
           "proof grad student",
           "hal dobs",
           "jake gyllenhaal in proof",
-          "proof guy"
+          "proof guy",
+          "jake gyllenhaal proof",
+          "jake gyllenhaal from proof",
+          "proof hal"
         ],
         "src": [
           52,
@@ -46473,7 +46605,9 @@
           "gil grisom",
           "grissom from csi",
           "csi dude",
-          "guy from csi"
+          "guy from csi",
+          "csi grissom",
+          "grissom csi"
         ],
         "src": [
           17
@@ -46492,7 +46626,10 @@
           "tracy spiridakos",
           "hayley upton",
           "upton from chicago pd",
-          "detective from chicago pd"
+          "detective from chicago pd",
+          "hailey upton chicago pd",
+          "hailey from chicago pd",
+          "hailey chicago pd"
         ],
         "src": [
           20
@@ -46507,7 +46644,10 @@
           "emily from the big sick",
           "zoe kazan",
           "emily the big sick",
-          "emily gardener"
+          "emily gardener",
+          "the girl from the big sick",
+          "big sick girl",
+          "emily from big sick"
         ],
         "src": [
           35,
@@ -46570,7 +46710,9 @@
           "keanu",
           "kasalivich",
           "eddie from chain reaction",
-          "eddie kasalevich"
+          "eddie kasalevich",
+          "keanu in chain reaction",
+          "keanu reeves in chain reaction"
         ],
         "src": [
           52,
@@ -46588,7 +46730,10 @@
           "rachel weisz",
           "sinclair",
           "dr sinclair",
-          "lilly sinclair"
+          "lilly sinclair",
+          "lily",
+          "dr lily",
+          "lily from chain reaction"
         ],
         "src": [
           28
@@ -46635,7 +46780,8 @@
           "josh from the core",
           "keyes from the core",
           "the core guy",
-          "guy from the core"
+          "guy from the core",
+          "aaron eckhart in the core"
         ],
         "src": [
           52,
@@ -46709,7 +46855,9 @@
           "dr forster",
           "kate from the lake house",
           "lake house lady",
-          "lake house girl"
+          "lake house girl",
+          "sandra bullock in the lake house",
+          "sandra bullock lake house"
         ],
         "src": [
           52,
@@ -46770,7 +46918,10 @@
           "larry david",
           "yelnikoff",
           "boris",
-          "boris yellnikoff"
+          "boris yellnikoff",
+          "larry david in whatever works",
+          "larry david whatever works",
+          "yellnikoff"
         ],
         "src": [
           52,
@@ -46778,16 +46929,20 @@
         ]
       },
       {
-        "a": "Lawrence Green",
+        "a": "Lawrence Greene",
         "tier": 85,
         "aliases": [
           "runaway jury",
           "jeremy piven",
           "larry green",
-          "the runaway jury"
+          "the runaway jury",
+          "greene",
+          "lawrence green",
+          "green"
         ],
         "src": [
-          1
+          1,
+          77
         ]
       },
       {
@@ -47179,8 +47334,7 @@
           "stella maris",
           "alicia",
           "cormac mccarthy girl",
-          "alice western",
-          "western"
+          "alice western"
         ],
         "src": [
           40
@@ -47435,9 +47589,7 @@
           "mr quintana",
           "sam quintana",
           "dantes dad",
-          "dantes father",
-          "quintana",
-          "aristotle and dante"
+          "dantes father"
         ],
         "src": [
           43
@@ -47525,7 +47677,8 @@
           "petra",
           "chasing vermeer",
           "petra from chasing vermeer",
-          "petra andalie"
+          "petra andalie",
+          "petra and calder"
         ],
         "src": [
           46,
@@ -47575,6 +47728,1320 @@
           54,
           46,
           1
+        ]
+      },
+      {
+        "a": "Marion Ravenwood",
+        "tier": 30,
+        "aliases": [
+          "marion",
+          "indys girlfriend",
+          "indiana jones girlfriend",
+          "indiana jones wife",
+          "indys wife",
+          "karen allen",
+          "marian ravenwood",
+          "marion from indiana jones",
+          "marion raiders of the lost ark",
+          "marion indiana jones"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Daughter of Indy's UChicago mentor. Ran a bar in Nepal."
+      },
+      {
+        "a": "Catherine in Proof",
+        "tier": 30,
+        "aliases": [
+          "catherine",
+          "catherine from proof",
+          "catherine proof",
+          "proof",
+          "gwyneth paltrow",
+          "gwyneth paltrow in proof",
+          "catherine llewellyn",
+          "proof girl",
+          "the daughter in proof",
+          "girl from proof",
+          "katherine from proof",
+          "proof catherine",
+          "the proof girl"
+        ],
+        "src": [
+          27,
+          26,
+          63
+        ],
+        "note": "The playwright first set Proof nowhere in particular, then decided it belonged in Hyde Park."
+      },
+      {
+        "a": "Claire in Proof",
+        "tier": 85,
+        "aliases": [
+          "claire",
+          "claire from proof",
+          "claire proof",
+          "claire llewellyn",
+          "the sister in proof",
+          "catherines sister",
+          "hope davis"
+        ],
+        "src": [
+          27,
+          26
+        ]
+      },
+      {
+        "a": "Henry Jones Sr.",
+        "tier": 60,
+        "aliases": [
+          "henry jones senior",
+          "sean connery",
+          "indiana jones dad",
+          "indiana jones father",
+          "indys dad",
+          "indys father",
+          "indiana joness dad",
+          "dr henry jones senior",
+          "professor henry jones",
+          "sean connery indiana jones",
+          "sean connery in indiana jones"
+        ],
+        "src": [
+          7,
+          6
+        ]
+      },
+      {
+        "a": "Mutt Williams",
+        "tier": 60,
+        "aliases": [
+          "mutt",
+          "shia labeouf",
+          "indiana jones son",
+          "indys son",
+          "henry jones iii",
+          "mutt jones",
+          "mutt from indiana jones",
+          "shia labouf",
+          "mutt indiana jones"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Short Round",
+        "tier": 85,
+        "aliases": [
+          "shorty",
+          "short round from indiana jones",
+          "ke huy quan",
+          "indiana jones kid",
+          "indys sidekick",
+          "indiana jones sidekick",
+          "short rounds"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Helena Shaw",
+        "tier": 85,
+        "aliases": [
+          "helena",
+          "phoebe waller bridge",
+          "indys goddaughter",
+          "indiana jones goddaughter",
+          "helena from indiana jones"
+        ],
+        "src": [
+          7
+        ],
+        "note": "Indiana Jones's goddaughter, in Dial of Destiny."
+      },
+      {
+        "a": "Anna Jones",
+        "tier": 100,
+        "aliases": [
+          "anna mary jones",
+          "indiana jones mom",
+          "indiana jones mother",
+          "indys mom",
+          "indys mother"
+        ],
+        "src": [
+          7
+        ]
+      },
+      {
+        "a": "Helen Kimble",
+        "tier": 100,
+        "aliases": [
+          "kimbles wife",
+          "dr kimbles wife",
+          "richard kimbles wife",
+          "the wife in the fugitive",
+          "sela ward"
+        ],
+        "src": [
+          56
+        ]
+      },
+      {
+        "a": "Michael O'Neal",
+        "tier": 85,
+        "aliases": [
+          "michael oneal",
+          "dermot mulroney",
+          "michael from my best friends wedding",
+          "the groom in my best friends wedding",
+          "kimmys fiance",
+          "michael oneil"
+        ],
+        "src": [
+          55,
+          52
+        ],
+        "note": "The sportswriter groom of My Best Friend's Wedding."
+      },
+      {
+        "a": "Walter Wallace",
+        "tier": 100,
+        "aliases": [
+          "kimmys dad",
+          "kimmys father",
+          "kimmy wallaces father"
+        ],
+        "src": [
+          55
+        ]
+      },
+      {
+        "a": "Kumail in The Big Sick",
+        "tier": 60,
+        "aliases": [
+          "kumail",
+          "kumail nanjiani",
+          "kumail from the big sick",
+          "emilys boyfriend",
+          "big sick guy",
+          "guy from the big sick",
+          "the comedian in the big sick"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Beth Gardner",
+        "tier": 100,
+        "aliases": [
+          "beth",
+          "holly hunter",
+          "emilys mom",
+          "emilys mom in the big sick",
+          "beth from the big sick"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Terry Gardner",
+        "tier": 100,
+        "aliases": [
+          "terry",
+          "ray romano",
+          "emilys dad",
+          "emilys dad in the big sick",
+          "terry from the big sick"
+        ],
+        "src": [
+          35
+        ]
+      },
+      {
+        "a": "Alex Wyler",
+        "tier": 85,
+        "aliases": [
+          "wyler",
+          "alex from the lake house",
+          "keanu reeves in the lake house",
+          "keanu in the lake house",
+          "lake house guy",
+          "alex wiler"
+        ],
+        "src": [
+          57,
+          52
+        ]
+      },
+      {
+        "a": "Tim Haspel",
+        "tier": 100,
+        "aliases": [
+          "haspel",
+          "tim from the l word",
+          "jenny schecters husband",
+          "eric mabius",
+          "tim haspell"
+        ],
+        "src": [
+          58
+        ]
+      },
+      {
+        "a": "Melody in Whatever Works",
+        "tier": 100,
+        "aliases": [
+          "melody",
+          "melodie",
+          "evan rachel wood",
+          "melody from whatever works",
+          "boriss wife"
+        ],
+        "src": [
+          59
+        ]
+      },
+      {
+        "a": "Nikki in Ravelstein",
+        "tier": 100,
+        "aliases": [
+          "nikki",
+          "nikki from ravelstein",
+          "ravelsteins lover",
+          "ravelsteins boyfriend",
+          "ravelsteins partner"
+        ],
+        "src": [
+          29
+        ]
+      },
+      {
+        "a": "Madeleine Herzog",
+        "tier": 85,
+        "aliases": [
+          "madeleine",
+          "herzogs wife",
+          "herzogs ex wife",
+          "madeleine from herzog",
+          "madeline herzog"
+        ],
+        "src": [
+          60,
+          4
+        ]
+      },
+      {
+        "a": "June Herzog",
+        "tier": 100,
+        "aliases": [
+          "june",
+          "herzogs daughter",
+          "june from herzog"
+        ],
+        "src": [
+          60,
+          4
+        ]
+      },
+      {
+        "a": "Sha're",
+        "tier": 100,
+        "aliases": [
+          "shaare",
+          "shauri",
+          "daniel jacksons wife",
+          "share from stargate"
+        ],
+        "src": [
+          61,
+          22
+        ]
+      },
+      {
+        "a": "Rebecca McCoy",
+        "tier": 100,
+        "aliases": [
+          "jack mccoys daughter",
+          "mccoys daughter",
+          "rebecca from law and order"
+        ],
+        "src": [
+          16
+        ]
+      },
+      {
+        "a": "Sara Sidle",
+        "tier": 85,
+        "aliases": [
+          "sara",
+          "sidle",
+          "sarah sidle",
+          "jorja fox",
+          "sara from csi",
+          "grissoms wife",
+          "grissoms girlfriend"
+        ],
+        "src": [
+          17
+        ],
+        "note": "Grissom's wife, eventually. They end up living on a boat."
+      },
+      {
+        "a": "Jay Halstead",
+        "tier": 85,
+        "aliases": [
+          "halstead",
+          "detective halstead",
+          "jesse lee soffer",
+          "jay from chicago pd",
+          "uptons husband",
+          "hailey uptons husband",
+          "jay halsted"
+        ],
+        "src": [
+          20
+        ]
+      },
+      {
+        "a": "Russell Banfield",
+        "tier": 100,
+        "aliases": [
+          "dr banfields husband",
+          "catherine banfields husband",
+          "cate banfields husband"
+        ],
+        "src": [
+          18
+        ]
+      },
+      {
+        "a": "Tony Warshawski",
+        "tier": 100,
+        "aliases": [
+          "anton warshawski",
+          "vis father",
+          "vi warshawskis dad",
+          "vi warshawskis father",
+          "warshawskis father"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "Gabriella Sestrieri",
+        "tier": 100,
+        "aliases": [
+          "gabriella warshawski",
+          "gabriella",
+          "vi warshawskis mother",
+          "vi warshawskis mom",
+          "warshawskis mother"
+        ],
+        "src": [
+          21
+        ]
+      },
+      {
+        "a": "Carmen Pryde",
+        "tier": 100,
+        "aliases": [
+          "kitty prydes dad",
+          "kitty prydes father",
+          "kittys dad"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Theresa Pryde",
+        "tier": 100,
+        "aliases": [
+          "terri pryde",
+          "terry pryde",
+          "kitty prydes mom",
+          "kitty prydes mother",
+          "kittys mom"
+        ],
+        "src": [
+          11
+        ]
+      },
+      {
+        "a": "Amanda Reese",
+        "tier": 100,
+        "aliases": [
+          "amanda from when harry met sally",
+          "harrys girlfriend",
+          "harrys college girlfriend",
+          "sallys friend amanda"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Henry DeTamble",
+        "tier": 60,
+        "aliases": [
+          "detamble",
+          "the time travelers wife",
+          "time travelers wife",
+          "the time traveler",
+          "time traveler",
+          "henry from the time travelers wife",
+          "eric bana",
+          "henry de tamble",
+          "henry from time travelers wife",
+          "time travelers wife guy"
+        ],
+        "src": [
+          64,
+          65
+        ],
+        "note": "The time traveler. He gets dropped off at the UChicago hospital in Hyde Park."
+      },
+      {
+        "a": "Clare Abshire",
+        "tier": 60,
+        "aliases": [
+          "clare",
+          "clare from the time travelers wife",
+          "the wife in the time travelers wife",
+          "rachel mcadams",
+          "clare detamble",
+          "abshire",
+          "claire abshire",
+          "rose leslie",
+          "clare from time travelers wife",
+          "time travelers wife girl"
+        ],
+        "src": [
+          64,
+          65
+        ],
+        "note": "The novel puts the Smart across the Midway from the hospital. It has never been there."
+      },
+      {
+        "a": "David Kendrick",
+        "tier": 100,
+        "aliases": [
+          "dr kendrick",
+          "kendrick",
+          "dr david kendrick",
+          "the doctor in the time travelers wife",
+          "doctor kendrick"
+        ],
+        "src": [
+          64,
+          65
+        ]
+      },
+      {
+        "a": "Jason Dessen",
+        "tier": 60,
+        "aliases": [
+          "dessen",
+          "dark matter",
+          "jason from dark matter",
+          "joel edgerton",
+          "jason2",
+          "dark matter guy",
+          "jason dessan",
+          "jason dessen dark matter"
+        ],
+        "src": [
+          62
+        ],
+        "note": "One of the many Jasons in Dark Matter takes his son on a UChicago tour."
+      },
+      {
+        "a": "Daniela Dessen",
+        "tier": 100,
+        "aliases": [
+          "daniela",
+          "jasons wife in dark matter",
+          "jason dessens wife",
+          "jennifer connelly"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Charlie Dessen",
+        "tier": 100,
+        "aliases": [
+          "charlie from dark matter",
+          "jason dessens son",
+          "oakes fegley",
+          "charles dessen"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Jonathan Casper",
+        "tier": 100,
+        "aliases": [
+          "the great perhaps",
+          "great perhaps",
+          "professor casper",
+          "jonathan from the great perhaps",
+          "johnathan casper"
+        ],
+        "src": [
+          66
+        ],
+        "note": "Teaches at UChicago and researches at the Field Museum in The Great Perhaps."
+      },
+      {
+        "a": "Madeline Casper",
+        "tier": 100,
+        "aliases": [
+          "madeline from the great perhaps",
+          "madeleine casper",
+          "jonathan caspers wife"
+        ],
+        "src": [
+          66
+        ],
+        "note": "Studies the social hierarchies of pigeons, at UChicago."
+      },
+      {
+        "a": "Amelia Casper",
+        "tier": 100,
+        "aliases": [
+          "amelia",
+          "amelia from the great perhaps"
+        ],
+        "src": [
+          66
+        ]
+      },
+      {
+        "a": "Thisbe Casper",
+        "tier": 100,
+        "aliases": [
+          "thisbe",
+          "thisbe from the great perhaps"
+        ],
+        "src": [
+          66
+        ]
+      },
+      {
+        "a": "Augie March",
+        "tier": 60,
+        "aliases": [
+          "augie",
+          "the adventures of augie march",
+          "adventures of augie march",
+          "auggie march",
+          "auggie",
+          "march"
+        ],
+        "src": [
+          67,
+          68
+        ],
+        "note": "Sells shoplifted books on the student black market here, then enrolls."
+      },
+      {
+        "a": "Manny Padilla",
+        "tier": 100,
+        "aliases": [
+          "padilla",
+          "manny",
+          "manny from augie march",
+          "manny padila"
+        ],
+        "src": [
+          68,
+          67
+        ],
+        "note": "Steals books to pay his UChicago tuition in Augie March."
+      },
+      {
+        "a": "Clem Tambow",
+        "tier": 100,
+        "aliases": [
+          "clem",
+          "tambow",
+          "clementi tambow",
+          "clem from augie march"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "Grayson Bullock",
+        "tier": 100,
+        "aliases": [
+          "grayson",
+          "bullock",
+          "greyson bullock",
+          "the law review",
+          "law review"
+        ],
+        "src": [
+          69
+        ],
+        "note": "The dull, sane Texan of a thriller set at the Law School in 1992."
+      },
+      {
+        "a": "Aris Byrd",
+        "tier": 100,
+        "aliases": [
+          "aris",
+          "byrd",
+          "aris bird"
+        ],
+        "src": [
+          69
+        ]
+      },
+      {
+        "a": "Miles Vanderlyden",
+        "tier": 100,
+        "aliases": [
+          "vanderlyden",
+          "miles vanderlyde",
+          "miles vanderlinden"
+        ],
+        "src": [
+          69
+        ]
+      },
+      {
+        "a": "Chuck Hellar",
+        "tier": 100,
+        "aliases": [
+          "hellar",
+          "chuck heller"
+        ],
+        "src": [
+          69
+        ]
+      },
+      {
+        "a": "Lee Gibbs",
+        "tier": 100,
+        "aliases": [
+          "gibbs",
+          "lee gibs"
+        ],
+        "src": [
+          69
+        ]
+      },
+      {
+        "a": "Lawrence Pierce",
+        "tier": 100,
+        "aliases": [
+          "professor pierce",
+          "professor lawrence pierce",
+          "the simpsons professor",
+          "simpsons professor",
+          "lawrence pierce from the simpsons"
+        ],
+        "src": [
+          70
+        ],
+        "note": "UChicago professor on The Simpsons who writes in that Homer gets stupider every year."
+      },
+      {
+        "a": "Tris Prior",
+        "tier": 60,
+        "aliases": [
+          "tris",
+          "divergent",
+          "shailene woodley",
+          "beatrice prior",
+          "tris from divergent",
+          "divergent girl",
+          "triss prior",
+          "triss",
+          "tris divergent"
+        ],
+        "src": [
+          72,
+          71
+        ],
+        "note": "Mansueto is the Erudite headquarters. Her brother transfers in."
+      },
+      {
+        "a": "Caleb Prior",
+        "tier": 85,
+        "aliases": [
+          "caleb",
+          "caleb from divergent",
+          "triss brother",
+          "tris brother",
+          "ansel elgort in divergent"
+        ],
+        "src": [
+          72,
+          71
+        ]
+      },
+      {
+        "a": "Jeanine Matthews",
+        "tier": 100,
+        "aliases": [
+          "jeanine",
+          "jeanine from divergent",
+          "kate winslet",
+          "jeannine matthews",
+          "janine matthews"
+        ],
+        "src": [
+          71,
+          72
+        ]
+      },
+      {
+        "a": "Nomi Marks",
+        "tier": 85,
+        "aliases": [
+          "nomi",
+          "sense8",
+          "nomi from sense8",
+          "jamie clayton",
+          "sense 8",
+          "naomi marks"
+        ],
+        "src": [
+          73,
+          71
+        ],
+        "note": "Runs across Harper Quad to make a lecture in Sense8."
+      },
+      {
+        "a": "Amanita Caplan",
+        "tier": 85,
+        "aliases": [
+          "amanita",
+          "amanita from sense8",
+          "freema agyeman",
+          "neets",
+          "nomis girlfriend"
+        ],
+        "src": [
+          73,
+          71
+        ]
+      },
+      {
+        "a": "Professor Kolovi",
+        "tier": 100,
+        "aliases": [
+          "kolovi",
+          "dr kolovi",
+          "the professor in sense8"
+        ],
+        "src": [
+          73
+        ]
+      },
+      {
+        "a": "Eve in Saturn Return",
+        "tier": 85,
+        "aliases": [
+          "eve",
+          "rachel brosnahan",
+          "eve from saturn return",
+          "saturn return"
+        ],
+        "src": [
+          74
+        ],
+        "note": "Half of the college sweethearts in the Netflix film that took over Kent."
+      },
+      {
+        "a": "Anders in Saturn Return",
+        "tier": 85,
+        "aliases": [
+          "anders",
+          "charles melton",
+          "anders from saturn return",
+          "saturn return guy"
+        ],
+        "src": [
+          74
+        ]
+      },
+      {
+        "a": "Helen in When Harry Met Sally",
+        "tier": 100,
+        "aliases": [
+          "harrys ex wife",
+          "harry burnss ex wife",
+          "helen from when harry met sally",
+          "harrys wife helen"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Four in Divergent",
+        "tier": 60,
+        "aliases": [
+          "four",
+          "4",
+          "tobias",
+          "tobias eaton",
+          "four from divergent",
+          "theo james",
+          "triss boyfriend",
+          "tris boyfriend",
+          "divergent guy",
+          "four divergent"
+        ],
+        "src": [
+          72,
+          71
+        ]
+      },
+      {
+        "a": "Haskell Maloney",
+        "tier": 100,
+        "aliases": [
+          "haskell",
+          "maloney",
+          "search the shadows"
+        ],
+        "src": [
+          4
+        ],
+        "note": "Heroine of Search the Shadows. Named for Haskell Hall."
+      },
+      {
+        "a": "Rosamund in Ravelstein",
+        "tier": 100,
+        "aliases": [
+          "rosamund",
+          "rosamund from ravelstein",
+          "chicks wife"
+        ],
+        "src": [
+          75,
+          29
+        ]
+      },
+      {
+        "a": "Chick in Ravelstein",
+        "tier": 100,
+        "aliases": [
+          "chick",
+          "chick from ravelstein",
+          "the narrator of ravelstein",
+          "ravelstein narrator"
+        ],
+        "src": [
+          29,
+          75
+        ]
+      },
+      {
+        "a": "Peter Thayer",
+        "tier": 100,
+        "aliases": [
+          "peter thayer indemnity only",
+          "peter from indemnity only"
+        ],
+        "src": [
+          76,
+          3
+        ]
+      },
+      {
+        "a": "Anita McGraw",
+        "tier": 100,
+        "aliases": [
+          "anita",
+          "anita from indemnity only"
+        ],
+        "src": [
+          76,
+          3
+        ]
+      },
+      {
+        "a": "Jill Thayer",
+        "tier": 100,
+        "aliases": [
+          "peter thayers sister"
+        ],
+        "src": [
+          76,
+          3
+        ]
+      },
+      {
+        "a": "John Thayer",
+        "tier": 100,
+        "aliases": [
+          "peter thayers father",
+          "peter thayers dad"
+        ],
+        "src": [
+          76,
+          3
+        ]
+      },
+      {
+        "a": "Andrew McGraw",
+        "tier": 100,
+        "aliases": [
+          "anita mcgraws father",
+          "anita mcgraws dad"
+        ],
+        "src": [
+          76,
+          3
+        ]
+      },
+      {
+        "a": "Dante Quintana",
+        "tier": 85,
+        "aliases": [
+          "dante",
+          "aristotle and dante",
+          "dante from aristotle and dante",
+          "aristotle and dante discover the secrets of the universe",
+          "dante aristotle and dante"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "Dante Quintana's mother",
+        "tier": 100,
+        "aliases": [
+          "mrs quintana",
+          "dantes mom",
+          "dantes mother"
+        ],
+        "src": [
+          43
+        ]
+      },
+      {
+        "a": "Daisy Herzog",
+        "tier": 100,
+        "aliases": [
+          "daisy",
+          "daisy from herzog",
+          "herzogs first wife"
+        ],
+        "src": [
+          60,
+          50
+        ]
+      },
+      {
+        "a": "Marco Herzog",
+        "tier": 100,
+        "aliases": [
+          "marco",
+          "marco from herzog",
+          "herzogs son"
+        ],
+        "src": [
+          60,
+          50
+        ]
+      },
+      {
+        "a": "Ramona Donsell",
+        "tier": 100,
+        "aliases": [
+          "ramona",
+          "donsell",
+          "ramona from herzog",
+          "herzogs girlfriend"
+        ],
+        "src": [
+          60,
+          50
+        ]
+      },
+      {
+        "a": "Will Herzog",
+        "tier": 100,
+        "aliases": [
+          "herzogs brother",
+          "will from herzog"
+        ],
+        "src": [
+          60
+        ]
+      },
+      {
+        "a": "Libby Herz",
+        "tier": 100,
+        "aliases": [
+          "libby",
+          "libby from letting go",
+          "paul herzs wife"
+        ],
+        "src": [
+          34
+        ]
+      },
+      {
+        "a": "Martha Reganhart",
+        "tier": 100,
+        "aliases": [
+          "martha",
+          "reganhart",
+          "martha from letting go",
+          "gabe wallachs girlfriend"
+        ],
+        "src": [
+          34
+        ]
+      },
+      {
+        "a": "Henry Casper",
+        "tier": 100,
+        "aliases": [
+          "henry from the great perhaps",
+          "jonathan caspers father",
+          "jonathan caspers dad"
+        ],
+        "src": [
+          66
+        ]
+      },
+      {
+        "a": "Joe in When Harry Met Sally",
+        "tier": 100,
+        "aliases": [
+          "joe",
+          "joe from when harry met sally",
+          "sallys boyfriend",
+          "sallys ex",
+          "sallys ex boyfriend"
+        ],
+        "src": [
+          10
+        ]
+      },
+      {
+        "a": "Isabelle Wallace",
+        "tier": 100,
+        "aliases": [
+          "kimmys mom",
+          "kimmys mother",
+          "kimmy wallaces mother"
+        ],
+        "src": [
+          55
+        ]
+      },
+      {
+        "a": "Max Dessen",
+        "tier": 100,
+        "aliases": [
+          "max from dark matter",
+          "charlie dessens brother",
+          "charlie dessens twin"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Amanda Lucas",
+        "tier": 100,
+        "aliases": [
+          "amanda from dark matter",
+          "amanda lucas dark matter",
+          "alice braga"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Ryan Holder",
+        "tier": 100,
+        "aliases": [
+          "ryan from dark matter",
+          "holder",
+          "jimmi simpson"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Leighton Vance",
+        "tier": 100,
+        "aliases": [
+          "leighton",
+          "vance",
+          "leighton from dark matter"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Blair Caplan",
+        "tier": 100,
+        "aliases": [
+          "blair",
+          "blair from dark matter"
+        ],
+        "src": [
+          62
+        ]
+      },
+      {
+        "a": "Jessica in Whatever Works",
+        "tier": 100,
+        "aliases": [
+          "jessica",
+          "boriss ex wife",
+          "boris yelnikoffs ex wife",
+          "jessica from whatever works"
+        ],
+        "src": [
+          1,
+          59
+        ]
+      },
+      {
+        "a": "Hooker Frazer",
+        "tier": 100,
+        "aliases": [
+          "frazer",
+          "hooker frazier"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "Mimi Villars",
+        "tier": 100,
+        "aliases": [
+          "mimi",
+          "villars",
+          "mimi from augie march"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "Simon March",
+        "tier": 100,
+        "aliases": [
+          "simon from augie march",
+          "augies brother",
+          "augie marchs brother"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "Georgie March",
+        "tier": 100,
+        "aliases": [
+          "georgie",
+          "georgie from augie march",
+          "george march"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "Rebecca March",
+        "tier": 100,
+        "aliases": [
+          "mama march",
+          "augies mom",
+          "augies mother",
+          "augie marchs mother"
+        ],
+        "src": [
+          68
+        ]
+      },
+      {
+        "a": "Bobby Western",
+        "tier": 85,
+        "aliases": [
+          "bobby",
+          "bobby from the passenger",
+          "alicia westerns brother",
+          "robert western"
+        ],
+        "src": [
+          40
+        ]
+      },
+      {
+        "a": "Henry Zuckerman",
+        "tier": 100,
+        "aliases": [
+          "nathan zuckermans brother",
+          "zuckermans brother"
+        ],
+        "src": [
+          78,
+          3
+        ]
+      },
+      {
+        "a": "Claire Jackson",
+        "tier": 100,
+        "aliases": [
+          "daniel jacksons mom",
+          "daniel jacksons mother"
+        ],
+        "src": [
+          61
+        ]
+      },
+      {
+        "a": "Melburn Jackson",
+        "tier": 100,
+        "aliases": [
+          "daniel jacksons dad",
+          "daniel jacksons father",
+          "melburn"
+        ],
+        "src": [
+          61
+        ]
+      },
+      {
+        "a": "Daryl Banfield",
+        "tier": 100,
+        "aliases": [
+          "darryl banfield",
+          "banfields son"
+        ],
+        "src": [
+          18
         ]
       }
     ]
@@ -49980,1700 +51447,2740 @@
     ]
   },
   {
-    "id": "lore-doc-films-winter",
+    "id": "lore-radioactive-elements",
     "category": "lore",
-    "prompt": "Name a movie Doc Films is showing this quarter.",
-    "hint": "Winter 2027. Includes Kubrick, Hitchcock and Vin Diesel.",
-    "rule": "Accept any film listed on Doc Films' thirteen Winter 2027 series pages, January 4 to March 7, 2027, whether or not its date has passed. Each short in a shared programme counts on its own. Accept original or alternate titles of the same film. Reject films from other quarters, and other entries in a film series.",
+    "prompt": "Name a radioactive element.",
+    "hint": "Radioactive isotopes of stable elements count too.",
+    "rule": "Accept every element with no stable isotope (technetium, promethium and everything from bismuth to oganesson). Also accept any element with a radioactive isotope that is named in the cited lists of isotopes used in medicine, industry or research, or has a half-life over an hour in the IAEA table. The element, its symbol or the isotope all count. That leaves out only helium, lithium, boron and neon.",
     "checked": "2026-12-31",
     "sources": [
       {
-        "url": "https://docfilms.org/calendar/2027winter/board-picks",
-        "title": "Doc Films, Winter 2027: Board Picks"
+        "url": "https://www.ciaaw.org/radioactive-elements.htm",
+        "title": "Radioactive Elements, IUPAC Commission on Isotopic Abundances and Atomic Weights"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/life-is-worth",
-        "title": "Doc Films, Winter 2027: Life Is Worth Living"
+        "url": "https://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes",
+        "title": "List of elements by stability of isotopes, Wikipedia"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/edith-head",
-        "title": "Doc Films, Winter 2027: The Costume Designs of Edith Head"
+        "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/radioisotopes-research/radioisotopes-in-medicine",
+        "title": "Radioisotopes in Medicine, World Nuclear Association"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/new-releases",
-        "title": "Doc Films, Winter 2027: New Releases"
+        "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/radioisotopes-research/radioisotopes-in-industry",
+        "title": "Radioisotopes in Industry, World Nuclear Association"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/doc-valentines",
-        "title": "Doc Films, Winter 2027: Doc Valentine's"
+        "url": "https://www.epa.gov/radiation/radionuclides",
+        "title": "Radionuclides, US EPA"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/special-screenings",
-        "title": "Doc Films, Winter 2027: Special Screenings"
+        "url": "https://world-nuclear.org/information-library/safety-and-security/radiation-and-health/naturally-occurring-radioactive-materials-norm",
+        "title": "Naturally-Occurring Radioactive Materials, World Nuclear Association"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/almodovar",
-        "title": "Doc Films, Winter 2027: Almodóvar Weekend"
+        "url": "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained",
+        "title": "The first nuclear reactor, explained, UChicago News"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/hamaguchi",
-        "title": "Doc Films, Winter 2027: Hamaguchi Weekend"
+        "url": "https://news.uchicago.edu/explainer/what-is-carbon-14-dating",
+        "title": "Carbon-14 dating, explained, UChicago News"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/music-docs",
-        "title": "Doc Films, Winter 2027: Music Docs at Doc"
+        "url": "https://periodic-table.rsc.org/element/95/americium",
+        "title": "Americium, Royal Society of Chemistry"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/japan",
-        "title": "Doc Films, Winter 2027: Japanese New Wave"
+        "url": "https://periodic-table.rsc.org/element/96/curium",
+        "title": "Curium, Royal Society of Chemistry"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/gomes",
-        "title": "Doc Films, Winter 2027: Rita Azevedo Gomes: A Portuguesa"
+        "url": "https://periodic-table.rsc.org/element/100/fermium",
+        "title": "Fermium, Royal Society of Chemistry"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/iosseliani",
-        "title": "Doc Films, Winter 2027: Otar Iosseliani: Watercolorist of the Everyday"
+        "url": "https://periodic-table.rsc.org/element/106/seaborgium",
+        "title": "Seaborgium, Royal Society of Chemistry"
       },
       {
-        "url": "https://docfilms.org/calendar/2027winter/binghamton",
-        "title": "Doc Films, Winter 2027: The Avant-Garde at Binghamton"
+        "url": "https://periodic-table.rsc.org/element/87/francium",
+        "title": "Francium, Royal Society of Chemistry"
       },
       {
-        "url": "https://www.sochfactcheck.com/joyland-is-not-the-first-pakistani-film-to-premiere-at-cannes-film-festival/",
-        "title": "Soch Fact Check: Joyland is not the first Pakistani film to premiere at Cannes"
+        "url": "https://periodic-table.rsc.org/element/85/astatine",
+        "title": "Astatine, Royal Society of Chemistry"
+      },
+      {
+        "url": "https://periodic-table.rsc.org/element/97/berkelium",
+        "title": "Berkelium, Royal Society of Chemistry"
+      },
+      {
+        "url": "https://periodic-table.rsc.org/element/98/californium",
+        "title": "Californium, Royal Society of Chemistry"
+      },
+      {
+        "url": "https://periodic-table.rsc.org/element/94/plutonium",
+        "title": "Plutonium, Royal Society of Chemistry"
+      },
+      {
+        "url": "https://www-nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=all",
+        "title": "Ground state half-lives of all nuclides (CSV), IAEA Nuclear Data Section"
+      },
+      {
+        "url": "https://www-pub.iaea.org/MTCD/publications/PDF/TCS-38_web.pdf",
+        "title": "Radiotracer training course, IAEA Training Course Series 38"
+      },
+      {
+        "url": "https://isotopes.gov/sites/default/files/2024-08/2024%20Medical%20Isotope%20Brochure%20-%20Web.pdf",
+        "title": "Medical Isotope Brochure 2024, US DOE Isotope Program"
+      },
+      {
+        "url": "https://www.isotopes.gov/sites/default/files/2021-02/Mg-28.pdf",
+        "title": "Magnesium-28 Product Information, National Isotope Development Center"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Isotopes_of_praseodymium",
+        "title": "Isotopes of praseodymium, Wikipedia"
       }
     ],
     "answers": [
       {
-        "a": "Eyes Wide Shut",
+        "a": "Uranium",
         "tier": 10,
         "aliases": [
-          "eyes wide",
-          "eyes wide shut kubrick",
-          "ews",
-          "eye wide shut"
+          "u",
+          "uranium 235",
+          "u235",
+          "uranium 238",
+          "u238",
+          "uranium 233",
+          "u233",
+          "uranium 234",
+          "u234",
+          "uranuim",
+          "urainium",
+          "yellowcake",
+          "enriched uranium",
+          "depleted uranium",
+          "uranium 230",
+          "u230",
+          "uranium 231",
+          "u231",
+          "uranium 232",
+          "u232",
+          "uranium 236",
+          "u236",
+          "uranium 237",
+          "u237",
+          "uranium 239",
+          "u239",
+          "element 92",
+          "radioactive uranium",
+          "urnaium",
+          "urainum",
+          "uranim",
+          "uranimu",
+          "uraniu",
+          "uraniam",
+          "pitchblende"
         ],
         "src": [
-          0
-        ],
-        "note": "From a 1926 novella. Doc has all 159 minutes of it on 35mm."
-      },
-      {
-        "a": "The Fast and the Furious",
-        "tier": 10,
-        "aliases": [
-          "fast and furious",
-          "fast and the furious",
-          "fast furious",
-          "fast and furious 1",
-          "fast 1",
-          "fnf",
-          "f&f",
-          "the fast and furious",
-          "fast and furios",
-          "the first fast and furious",
-          "fast and the furious 1"
-        ],
-        "src": [
-          0
-        ],
-        "note": "The first one, long before the series put cars in space."
-      },
-      {
-        "a": "The Departed",
-        "tier": 10,
-        "aliases": [
-          "departed",
-          "departed scorsese",
-          "the depated"
-        ],
-        "src": [
-          0
-        ]
-      },
-      {
-        "a": "It's a Wonderful Life",
-        "tier": 10,
-        "aliases": [
-          "wonderful life",
-          "its a wonderful life",
-          "it is a wonderful life",
-          "a wonderful life",
-          "what a wonderful life",
-          "its a wonderfull life"
-        ],
-        "src": [
-          1
-        ],
-        "note": "The favorite movie of both its director, Frank Capra, and its star, James Stewart."
-      },
-      {
-        "a": "But I'm a Cheerleader",
-        "tier": 30,
-        "aliases": [
-          "cheerleader",
-          "im a cheerleader",
-          "but im a cheerleader",
-          "but i am a cheerleader",
-          "cheerleaders",
-          "but im a cheerleeder"
-        ],
-        "src": [
-          0
-        ]
-      },
-      {
-        "a": "Butch Cassidy and the Sundance Kid",
-        "tier": 30,
-        "aliases": [
-          "butch cassidy",
-          "sundance kid",
-          "butch cassidy and sundance",
-          "butch cassidy sundance kid",
-          "butch and sundance",
-          "butch casidy",
-          "butch cassady"
-        ],
-        "src": [
-          2
-        ]
-      },
-      {
-        "a": "Rear Window",
-        "tier": 30,
-        "aliases": [
-          "rear window hitchcock",
-          "the rear window",
-          "rear windows",
-          "rearwindow",
-          "rare window"
-        ],
-        "src": [
-          2
-        ],
-        "note": "Edith Head dressed Grace Kelly here, then in three more films."
-      },
-      {
-        "a": "You Can See Everything",
-        "tier": 30,
-        "aliases": [
-          "see everything",
-          "you can see everything nathan fielder",
-          "nathan fielder documentary",
-          "can see everything",
-          "nathan fielder movie",
-          "elizabeth holmes documentary",
-          "elizabeth holmes movie",
-          "theranos documentary",
-          "theranos movie"
-        ],
-        "src": [
-          3
-        ]
-      },
-      {
-        "a": "Obsession",
-        "tier": 30,
-        "aliases": [
-          "obsession 2025",
-          "obssession",
-          "obsesion",
-          "obsession movie"
-        ],
-        "src": [
-          3
-        ],
-        "note": "Everything goes wrong after a wish on a willow stick."
-      },
-      {
-        "a": "Teenage Sex and Death at Camp Miasma",
-        "tier": 30,
-        "aliases": [
-          "camp miasma",
-          "miasma",
-          "teenage sex and death",
-          "teenage sex",
-          "sex and death at camp miasma",
-          "teenage sex and death at camp",
-          "jane schoenbrun movie"
-        ],
-        "src": [
-          3
-        ],
-        "note": "About a filmmaker hired to reboot a trashy 80s slasher."
-      },
-      {
-        "a": "Happy Together",
-        "tier": 30,
-        "aliases": [
-          "happy together wong kar wai",
-          "happy together wkw",
-          "happytogether",
-          "chun gwong cha sit",
-          "so happy together"
-        ],
-        "src": [
-          4
-        ]
-      },
-      {
-        "a": "Wild at Heart",
-        "tier": 30,
-        "aliases": [
-          "wild at heart lynch",
-          "wild heart",
-          "wild hearts",
-          "wild at hearts",
-          "wild at hart"
-        ],
-        "src": [
-          4
-        ]
-      },
-      {
-        "a": "City Lights",
-        "tier": 30,
-        "aliases": [
-          "city light",
-          "city lights chaplin",
-          "citylights",
-          "city lites",
-          "charlie chaplin city lights"
-        ],
-        "src": [
-          5
-        ],
-        "note": "Free with a UCID, with Agnes Callard in the discussion afterward."
-      },
-      {
-        "a": "Women on the Verge of a Nervous Breakdown",
-        "tier": 30,
-        "aliases": [
-          "women on the verge",
-          "woman on the verge",
-          "nervous breakdown",
-          "woman on the verge of a nervous breakdown",
-          "mujeres al borde de un ataque de nervios",
-          "mujeres al borde",
-          "verge of a nervous breakdown"
-        ],
-        "src": [
+          1,
+          4,
           6
         ],
-        "note": "There is gazpacho, and there are sleeping pills in it."
+        "note": "Chicago Pile-1 had hundreds of small blocks of it tucked into graphite."
       },
       {
-        "a": "Kicking and Screaming",
-        "tier": 60,
+        "a": "Plutonium",
+        "tier": 10,
         "aliases": [
-          "kicking screaming",
-          "kicking & screaming",
-          "kicking and screaming will ferrell",
-          "will ferrell soccer movie",
-          "kicking n screaming"
+          "pu",
+          "plutonium 239",
+          "pu239",
+          "plutonium 238",
+          "pu238",
+          "plutonium 244",
+          "pu244",
+          "plutonium 240",
+          "pu240",
+          "plutonum",
+          "plutonioum",
+          "plutoniam",
+          "plutonium 236",
+          "pu236",
+          "plutonium 237",
+          "pu237",
+          "plutonium 241",
+          "pu241",
+          "plutonium 242",
+          "pu242",
+          "plutonium 246",
+          "pu246",
+          "plutonium 247",
+          "pu247",
+          "element 94",
+          "radioactive plutonium"
         ],
         "src": [
-          0
+          0,
+          4,
+          16
         ],
-        "note": "The Will Ferrell soccer one. Mike Ditka is the assistant coach."
+        "note": "Named after Pluto, back when Pluto was a planet."
       },
       {
-        "a": "The Passenger",
-        "tier": 60,
+        "a": "Radium",
+        "tier": 10,
         "aliases": [
-          "passenger",
-          "the passenger antonioni",
-          "professione reporter"
+          "ra",
+          "radium 226",
+          "ra226",
+          "radium 223",
+          "ra223",
+          "radium 228",
+          "ra228",
+          "radiam",
+          "raydium",
+          "radium 224",
+          "ra224",
+          "radium 225",
+          "ra225",
+          "element 88",
+          "radioactive radium"
         ],
         "src": [
-          0
-        ]
-      },
-      {
-        "a": "The Tree of Life",
-        "tier": 60,
-        "aliases": [
-          "tree of life",
-          "the tree of life malick",
-          "trees of life"
-        ],
-        "src": [
-          1
-        ],
-        "note": "Booed at its Cannes premiere. Then it won the Palme d'Or."
-      },
-      {
-        "a": "Three Colors: Blue",
-        "tier": 60,
-        "aliases": [
-          "blue",
-          "three colors blue",
-          "three colours blue",
-          "3 colors blue",
-          "trois couleurs bleu",
-          "three colors",
-          "colors blue"
-        ],
-        "src": [
-          1
-        ]
-      },
-      {
-        "a": "The World of Apu",
-        "tier": 60,
-        "aliases": [
-          "world of apu",
-          "apu",
-          "apur sansar",
-          "apu trilogy",
-          "the apu trilogy"
-        ],
-        "src": [
-          1
-        ]
-      },
-      {
-        "a": "Umberto D.",
-        "tier": 60,
-        "aliases": [
-          "umberto d",
-          "umberto",
-          "umberto dee",
-          "humberto d"
-        ],
-        "src": [
-          1
-        ],
-        "note": "Roger Ebert thought it may be the best Italian neorealist film. It has a dog."
-      },
-      {
-        "a": "Ikiru",
-        "tier": 60,
-        "aliases": [
-          "ikiru kurosawa",
-          "to live",
-          "ikuru",
-          "ikiro",
-          "ikeru"
-        ],
-        "src": [
-          1
-        ]
-      },
-      {
-        "a": "A Matter of Life and Death",
-        "tier": 60,
-        "aliases": [
-          "matter of life and death",
-          "matter of life or death",
-          "a matter of life or death",
-          "stairway to heaven",
-          "life and death"
-        ],
-        "src": [
-          1
-        ],
-        "note": "The afterlife is in black and white. Earth gets the Technicolor."
-      },
-      {
-        "a": "Funny Face",
-        "tier": 60,
-        "aliases": [
-          "funny face audrey hepburn",
-          "funnyface",
-          "funny faces",
-          "funny face hepburn"
-        ],
-        "src": [
-          2
-        ]
-      },
-      {
-        "a": "Samson and Delilah",
-        "tier": 60,
-        "aliases": [
-          "samson",
-          "delilah",
-          "samson delilah",
-          "sampson and delilah",
-          "samson and delila"
-        ],
-        "src": [
-          2
-        ],
-        "note": "Delilah's peacock dress has 2,000 feathers, shed by Cecil B. DeMille's own birds."
-      },
-      {
-        "a": "I Married a Witch",
-        "tier": 60,
-        "aliases": [
-          "married a witch",
-          "i married a which",
-          "i married the witch"
-        ],
-        "src": [
-          2
-        ]
-      },
-      {
-        "a": "The Heiress",
-        "tier": 60,
-        "aliases": [
-          "heiress",
-          "the heires",
-          "the airess"
-        ],
-        "src": [
-          2
-        ]
-      },
-      {
-        "a": "The Lady Eve",
-        "tier": 60,
-        "aliases": [
-          "lady eve",
-          "ladyeve",
-          "the lady eve stanwyck",
-          "lady eves"
-        ],
-        "src": [
-          2
-        ],
-        "note": "Barbara Stanwyck goes through 25 costume changes."
-      },
-      {
-        "a": "Magellan",
-        "tier": 60,
-        "aliases": [
-          "magellan lav diaz",
-          "magelan",
-          "magallanes",
-          "ferdinand magellan",
-          "majellan"
-        ],
-        "src": [
-          3
-        ]
-      },
-      {
-        "a": "La Bola Negra",
-        "tier": 60,
-        "aliases": [
-          "bola negra",
-          "the black ball",
-          "black ball",
-          "la bolla negra",
-          "la bola negro"
-        ],
-        "src": [
-          3
-        ]
-      },
-      {
-        "a": "The Debut",
-        "tier": 60,
-        "aliases": [
-          "debut",
-          "the debut jesse eisenberg",
-          "jesse eisenberg movie",
-          "the debute",
-          "the debut a24"
-        ],
-        "src": [
-          3
-        ],
-        "note": "Julianne Moore joins an amateur musical. It is called Nosy Neighbors."
-      },
-      {
-        "a": "Fjord",
-        "tier": 60,
-        "aliases": [
-          "fjords",
-          "the fjord",
-          "fiord",
-          "fijord",
-          "fjord mungiu"
-        ],
-        "src": [
-          3
-        ]
-      },
-      {
-        "a": "Swingers",
-        "tier": 60,
-        "aliases": [
-          "swinger",
-          "the swingers",
-          "swingers vince vaughn",
-          "swingers 1996"
-        ],
-        "src": [
-          4
-        ],
-        "note": "Made for $250,000. Doc booked this breakup movie for Valentine's weekend."
-      },
-      {
-        "a": "It Happened One Night",
-        "tier": 60,
-        "aliases": [
-          "happened one night",
-          "it happened one nite",
-          "one night",
-          "it happened at night",
-          "it happened that night"
-        ],
-        "src": [
+          0,
           4
         ]
       },
       {
-        "a": "Joyland",
-        "tier": 60,
+        "a": "Carbon",
+        "tier": 30,
         "aliases": [
-          "joy land",
-          "joyland pakistan",
-          "joylands",
-          "joiland"
+          "c",
+          "carbon 14",
+          "c14",
+          "carbon 11",
+          "c11",
+          "radiocarbon",
+          "carbon dating",
+          "carbon fourteen",
+          "radioactive carbon"
         ],
         "src": [
+          3,
           5,
+          7
+        ],
+        "note": "Willard Libby worked out carbon dating at UChicago in the late 1940s."
+      },
+      {
+        "a": "Hydrogen",
+        "tier": 30,
+        "aliases": [
+          "h",
+          "hydrogen 3",
+          "h3",
+          "tritium",
+          "tritum",
+          "tritiated water",
+          "trituim",
+          "radioactive hydrogen"
+        ],
+        "src": [
+          3,
+          4,
+          5
+        ],
+        "note": "Only as tritium, the version with a half-life of about 12 years."
+      },
+      {
+        "a": "Thorium",
+        "tier": 30,
+        "aliases": [
+          "th",
+          "thorium 232",
+          "th232",
+          "thorium 227",
+          "th227",
+          "thorium 230",
+          "th230",
+          "thoruim",
+          "thorium reactor",
+          "thorum",
+          "thorium 228",
+          "th228",
+          "thorium 229",
+          "th229",
+          "thorium 231",
+          "th231",
+          "thorium 234",
+          "th234",
+          "element 90",
+          "torium",
+          "radioactive thorium"
+        ],
+        "src": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Polonium",
+        "tier": 30,
+        "aliases": [
+          "po",
+          "polonium 210",
+          "po210",
+          "polonium 209",
+          "po209",
+          "pollonium",
+          "polonuim",
+          "poloniam",
+          "polonium 206",
+          "po206",
+          "polonium 208",
+          "po208",
+          "polonium 212",
+          "po212",
+          "polonium 214",
+          "po214",
+          "polonium 216",
+          "po216",
+          "polonium 218",
+          "po218",
+          "element 84",
+          "poloinum",
+          "radioactive polonium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Radon",
+        "tier": 30,
+        "aliases": [
+          "rn",
+          "radon 222",
+          "rn222",
+          "radon 220",
+          "rn220",
+          "radon gas",
+          "raydon",
+          "radeon",
+          "radon 219",
+          "rn219",
+          "element 86",
+          "radioactive radon"
+        ],
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "a": "Cesium",
+        "tier": 30,
+        "aliases": [
+          "cs",
+          "cesium 137",
+          "cs137",
+          "cesium 131",
+          "cs131",
+          "cesium 134",
+          "cs134",
+          "caesium 137",
+          "caesium",
+          "ceasium",
+          "cesuim",
+          "cezium",
+          "cesium 129",
+          "cs129",
+          "cesium 132",
+          "cs132",
+          "cesium 135",
+          "cs135",
+          "cesium 136",
+          "cs136",
+          "cesium 138",
+          "cs138",
+          "radioactive cesium",
+          "cesum",
+          "radioactive caesium",
+          "caesium 135",
+          "caesium 134"
+        ],
+        "src": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Iodine",
+        "tier": 30,
+        "aliases": [
+          "i",
+          "iodine 131",
+          "i131",
+          "iodine 123",
+          "i123",
+          "iodine 125",
+          "i125",
+          "iodine 129",
+          "i129",
+          "iodine 124",
+          "i124",
+          "radioiodine",
+          "radioactive iodine",
+          "iodide",
+          "iodin",
+          "iodine 126",
+          "i126",
+          "iodine 134",
+          "i134",
+          "iodine 132",
+          "i132",
+          "iodine 133",
+          "i133",
+          "iodine 135",
+          "i135"
+        ],
+        "src": [
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Cobalt",
+        "tier": 30,
+        "aliases": [
+          "co",
+          "cobalt 60",
+          "co60",
+          "cobalt 57",
+          "co57",
+          "colbalt",
+          "cobolt",
+          "kobalt",
+          "cobalt 56",
+          "co56",
+          "cobalt 58",
+          "co58",
+          "radioactive cobalt",
+          "cobal"
+        ],
+        "src": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Americium",
+        "tier": 60,
+        "aliases": [
+          "am",
+          "americium 241",
+          "am241",
+          "americium 243",
+          "am243",
+          "americum",
+          "amercium",
+          "americanium",
+          "smoke detector element",
+          "americium 240",
+          "am240",
+          "element 95",
+          "smoke detector",
+          "smoke detectors",
+          "the stuff in smoke detectors",
+          "smoke alarm",
+          "radioactive americium"
+        ],
+        "src": [
+          0,
+          3,
+          4,
+          8
+        ],
+        "note": "First made at UChicago in 1944. Now it sits in smoke alarms."
+      },
+      {
+        "a": "Curium",
+        "tier": 60,
+        "aliases": [
+          "cm",
+          "curium 247",
+          "cm247",
+          "curium 244",
+          "cm244",
+          "curum",
+          "currium",
+          "cureium",
+          "curium 240",
+          "cm240",
+          "curium 241",
+          "cm241",
+          "curium 242",
+          "cm242",
+          "curium 243",
+          "cm243",
+          "curium 245",
+          "cm245",
+          "curium 246",
+          "cm246",
+          "curium 248",
+          "cm248",
+          "curium 250",
+          "cm250",
+          "element 96",
+          "curie",
+          "marie curie",
+          "radioactive curium"
+        ],
+        "src": [
+          0,
+          9
+        ],
+        "note": "Separated and identified at UChicago's Met Lab. Seaborg let it slip on a children's radio show."
+      },
+      {
+        "a": "Strontium",
+        "tier": 60,
+        "aliases": [
+          "sr",
+          "strontium 90",
+          "sr90",
+          "strontium 89",
+          "sr89",
+          "strontum",
+          "stronium",
+          "strontiam",
+          "strontium 82",
+          "sr82",
+          "strontium 83",
+          "sr83",
+          "strontium 85",
+          "sr85",
+          "radioactive strontium"
+        ],
+        "src": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "a": "Potassium",
+        "tier": 60,
+        "aliases": [
+          "k",
+          "potassium 40",
+          "k40",
+          "potassium 42",
+          "k42",
+          "potasium",
+          "bananas",
+          "banana",
+          "potassium in bananas",
+          "radioactive potassium"
+        ],
+        "src": [
+          1,
+          2,
+          5
+        ],
+        "note": "Bananas have potassium-40 in them. So do your bones."
+      },
+      {
+        "a": "Neptunium",
+        "tier": 60,
+        "aliases": [
+          "np",
+          "neptunium 237",
+          "np237",
+          "neptunium 239",
+          "np239",
+          "neptunum",
+          "neptuniam",
+          "neptunium 234",
+          "np234",
+          "neptunium 235",
+          "np235",
+          "neptunium 236",
+          "np236",
+          "neptunium 238",
+          "np238",
+          "element 93",
+          "radioactive neptunium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Einsteinium",
+        "tier": 60,
+        "aliases": [
+          "es",
+          "einsteinium 252",
+          "es252",
+          "einsteinium 253",
+          "es253",
+          "einstienium",
+          "einstenium",
+          "einsteinum",
+          "einsteinium 251",
+          "es251",
+          "einsteinium 254",
+          "es254",
+          "einsteinium 255",
+          "es255",
+          "einsteinium 257",
+          "es257",
+          "element 99",
+          "einstein",
+          "radioactive einsteinium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Technetium",
+        "tier": 60,
+        "aliases": [
+          "tc",
+          "technetium 99",
+          "tc99",
+          "technetium 99m",
+          "tc99m",
+          "technitium",
+          "tecnetium",
+          "technicium",
+          "technetum",
+          "technetium 96",
+          "tc96",
+          "technetium 97",
+          "tc97",
+          "technetium 98",
+          "tc98",
+          "element 43",
+          "radioactive technetium"
+        ],
+        "src": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "a": "Californium",
+        "tier": 60,
+        "aliases": [
+          "cf",
+          "californium 251",
+          "cf251",
+          "californium 252",
+          "cf252",
+          "californum",
+          "california",
+          "californiam",
+          "californium 246",
+          "cf246",
+          "californium 248",
+          "cf248",
+          "californium 249",
+          "cf249",
+          "californium 250",
+          "cf250",
+          "californium 253",
+          "cf253",
+          "californium 254",
+          "cf254",
+          "element 98",
+          "radioactive californium"
+        ],
+        "src": [
+          0,
+          15
+        ],
+        "note": "Named for the state and the university in it. Used to find gold and silver ore."
+      },
+      {
+        "a": "Francium",
+        "tier": 60,
+        "aliases": [
+          "fr",
+          "francium 223",
+          "fr223",
+          "francum",
+          "fransium",
+          "franciam",
+          "francium 221",
+          "fr221",
+          "element 87",
+          "franium",
+          "frncium",
+          "frnacium",
+          "francimu",
+          "franciu",
+          "radioactive francium"
+        ],
+        "src": [
+          0,
+          12
+        ],
+        "note": "Half of it is gone in 22 minutes, so it has no uses."
+      },
+      {
+        "a": "Astatine",
+        "tier": 60,
+        "aliases": [
+          "at",
+          "astatine 210",
+          "at210",
+          "astatine 211",
+          "at211",
+          "astitine",
+          "astatin",
+          "astantine",
+          "astatine 217",
+          "at217",
+          "astatine 218",
+          "at218",
+          "element 85",
+          "radioactive astatine"
+        ],
+        "src": [
+          0,
+          2,
           13
         ],
-        "note": "The first Pakistani film in the official selection at Cannes."
+        "note": "The name is Greek for unstable. Its best isotope lasts about 8 hours."
       },
       {
-        "a": "Sunrise: A Song of Two Humans",
+        "a": "Bismuth",
         "tier": 60,
         "aliases": [
-          "sunrise",
-          "song of two humans",
-          "a song of two humans",
-          "sunrise murnau",
-          "sun rise"
+          "bi",
+          "bismuth 209",
+          "bi209",
+          "bismuth 213",
+          "bi213",
+          "bismith",
+          "bizmuth",
+          "bismut",
+          "bismuth 205",
+          "bi205",
+          "bismuth 206",
+          "bi206",
+          "bismuth 207",
+          "bi207",
+          "bismuth 208",
+          "bi208",
+          "bismuth 210",
+          "bi210",
+          "bismuth 211",
+          "bi211",
+          "bismuth 212",
+          "bi212",
+          "bismuth 214",
+          "bi214",
+          "element 83",
+          "radioactive bismuth"
         ],
         "src": [
-          5
+          1,
+          2
         ],
-        "note": "This one screens in Rockefeller Chapel."
+        "note": "Passed for stable until 2003, when a lab in Orsay caught it decaying."
       },
       {
-        "a": "Awakenings",
+        "a": "Lead",
         "tier": 60,
         "aliases": [
-          "awakening",
-          "awakenings robin williams",
-          "awakenings 1990",
-          "the awakenings"
+          "pb",
+          "lead 210",
+          "pb210",
+          "lead 212",
+          "pb212",
+          "led",
+          "lead 202",
+          "pb202",
+          "lead 203",
+          "pb203",
+          "lead 204",
+          "pb204",
+          "lead 205",
+          "pb205",
+          "lead 209",
+          "pb209",
+          "lead 211",
+          "pb211",
+          "lead 214",
+          "pb214",
+          "radioactive lead"
         ],
         "src": [
-          5
-        ]
+          2,
+          3
+        ],
+        "note": "Ordinary lead is stable. Lead-210 tells you how old a layer of dirt is, up to about 80 years."
       },
       {
-        "a": "Broken Embraces",
+        "a": "Oganesson",
         "tier": 60,
         "aliases": [
-          "broken embrace",
-          "los abrazos rotos",
-          "abrazos rotos",
-          "embraces",
-          "broken embraces almodovar"
-        ],
-        "src": [
-          6
-        ]
-      },
-      {
-        "a": "Bitter Christmas",
-        "tier": 60,
-        "aliases": [
-          "bitter xmas",
-          "amarga navidad",
-          "a bitter christmas",
-          "bitter christmas almodovar",
-          "christmas"
-        ],
-        "src": [
-          6
-        ]
-      },
-      {
-        "a": "The Skin I Live In",
-        "tier": 60,
-        "aliases": [
-          "skin i live in",
-          "la piel que habito",
-          "the skin im in",
-          "the skin i'm living in",
-          "skin i live"
-        ],
-        "src": [
-          6
-        ]
-      },
-      {
-        "a": "Wheel of Fortune and Fantasy",
-        "tier": 60,
-        "aliases": [
-          "wheel of fortune",
-          "fortune and fantasy",
-          "wheels of fortune and fantasy",
-          "wheel of fortune & fantasy",
-          "guzen to sozo"
-        ],
-        "src": [
-          7
-        ]
-      },
-      {
-        "a": "All of a Sudden",
-        "tier": 60,
-        "aliases": [
-          "all of the sudden",
-          "all of sudden",
-          "soudain",
-          "all a sudden"
-        ],
-        "src": [
-          7
-        ],
-        "note": "At 196 minutes, the longest thing on the calendar."
-      },
-      {
-        "a": "The Decline of Western Civilization",
-        "tier": 60,
-        "aliases": [
-          "decline of western civilization",
-          "decline",
-          "decline of western civ",
-          "western civilization",
-          "decline of the west",
-          "the decline of western civilization part 1",
-          "decline of western civilization 1",
-          "decline part 1",
-          "decline of western civ 1",
-          "decline of western civ i",
-          "decline of western civ one",
-          "decline of western civ part 1",
-          "decline of western civ part i",
-          "decline of western civ part one",
-          "decline of western civilization i",
-          "decline of western civilization one",
-          "decline of western civilization part 1",
-          "decline of western civilization part i",
-          "decline of western civilization part one",
-          "decline 1"
-        ],
-        "src": [
-          8
-        ]
-      },
-      {
-        "a": "Buena Vista Social Club",
-        "tier": 60,
-        "aliases": [
-          "buena vista",
-          "social club",
-          "bvsc",
-          "buenavista social club",
-          "bueno vista social club",
-          "beuna vista social club"
-        ],
-        "src": [
-          8
-        ]
-      },
-      {
-        "a": "Dave Chappelle's Block Party",
-        "tier": 60,
-        "aliases": [
-          "block party",
-          "dave chappelle",
-          "chappelle block party",
-          "chappelle",
-          "dave chapelle block party",
-          "dave chapelle",
-          "chappelles block party"
-        ],
-        "src": [
-          8
-        ]
-      },
-      {
-        "a": "The Woman in the Dunes",
-        "tier": 60,
-        "aliases": [
-          "woman in the dunes",
-          "women in the dunes",
-          "woman of the dunes",
-          "suna no onna",
-          "woman in the dune",
-          "dunes"
-        ],
-        "src": [
-          9
-        ]
-      },
-      {
-        "a": "Branded to Kill",
-        "tier": 60,
-        "aliases": [
-          "branded to kill suzuki",
-          "koroshi no rakuin",
-          "brandid to kill",
-          "branded for kill",
-          "branded"
-        ],
-        "src": [
-          9
-        ],
-        "note": "It got its director fired. The studio said his movies made no sense and no money."
-      },
-      {
-        "a": "Funeral Parade of Roses",
-        "tier": 60,
-        "aliases": [
-          "funeral parade",
-          "parade of roses",
-          "funeral of roses",
-          "funeral parade of the roses",
-          "bara no soretsu"
-        ],
-        "src": [
-          9
-        ]
-      },
-      {
-        "a": "Daughter of the Nile",
-        "tier": 85,
-        "aliases": [
-          "daughter of nile",
-          "daughters of the nile",
-          "ni luo he nu er",
-          "nile"
+          "og",
+          "oganesson 294",
+          "og294",
+          "oganesson 295",
+          "og295",
+          "oganeson",
+          "ogannesson",
+          "oganessen",
+          "ununoctium",
+          "element 118",
+          "radioactive oganesson"
         ],
         "src": [
           0
-        ]
+        ],
+        "note": "The end of the periodic table. Its half-life is under a second."
       },
       {
-        "a": "The Meetings of Anna",
-        "tier": 85,
+        "a": "Fermium",
+        "tier": 60,
         "aliases": [
-          "meetings of anna",
-          "meeting of anna",
-          "meetings with anna",
-          "les rendez vous d'anna"
+          "fm",
+          "fermium 257",
+          "fm257",
+          "fermi",
+          "fermum",
+          "firmium",
+          "element 100",
+          "radioactive fermium"
         ],
         "src": [
-          0
+          0,
+          10
+        ],
+        "note": "Named after Enrico Fermi. Only ever made in microgram amounts."
+      },
+      {
+        "a": "Berkelium",
+        "tier": 60,
+        "aliases": [
+          "bk",
+          "berkelium 247",
+          "bk247",
+          "berkelium 249",
+          "bk249",
+          "berkeleyum",
+          "berkeleium",
+          "berklium",
+          "berkeley",
+          "berkelium 245",
+          "bk245",
+          "berkelium 246",
+          "bk246",
+          "berkelium 248",
+          "bk248",
+          "element 97",
+          "radioactive berkelium"
+        ],
+        "src": [
+          0,
+          14
+        ],
+        "note": "Named after the town of Berkeley. Seaborg helped make it in 1949."
+      },
+      {
+        "a": "Actinium",
+        "tier": 60,
+        "aliases": [
+          "ac",
+          "actinium 227",
+          "ac227",
+          "actinium 225",
+          "ac225",
+          "actinum",
+          "actineum",
+          "actiniam",
+          "actinium 226",
+          "ac226",
+          "element 89",
+          "radioactive actinium"
+        ],
+        "src": [
+          0,
+          2
         ]
       },
       {
-        "a": "Bright Star",
+        "a": "Protactinium",
         "tier": 85,
         "aliases": [
-          "bright star campion",
-          "bright stars",
-          "brightstar",
-          "keats movie"
+          "pa",
+          "protactinium 231",
+          "pa231",
+          "protactinium 234",
+          "pa234",
+          "protactinum",
+          "protoactinium",
+          "proactinium",
+          "protactinium 229",
+          "pa229",
+          "protactinium 230",
+          "pa230",
+          "protactinium 232",
+          "pa232",
+          "protactinium 233",
+          "pa233",
+          "element 91",
+          "radioactive protactinium"
         ],
         "src": [
           1
-        ],
-        "note": "It got Jane Campion a fan letter from Quentin Tarantino."
+        ]
       },
       {
-        "a": "She Done Him Wrong",
+        "a": "Promethium",
         "tier": 85,
         "aliases": [
-          "done him wrong",
-          "she did him wrong",
-          "she done him wrong mae west",
-          "she's done him wrong"
+          "pm",
+          "promethium 145",
+          "pm145",
+          "promethium 147",
+          "pm147",
+          "promethum",
+          "prometheum",
+          "prometheus",
+          "promethium 143",
+          "pm143",
+          "promethium 144",
+          "pm144",
+          "promethium 146",
+          "pm146",
+          "promethium 148",
+          "pm148",
+          "promethium 149",
+          "pm149",
+          "promethium 151",
+          "pm151",
+          "element 61",
+          "radioactive promethium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Mendelevium",
+        "tier": 85,
+        "aliases": [
+          "md",
+          "mendelevium 258",
+          "md258",
+          "mendelevum",
+          "mendelivium",
+          "mendeleevium",
+          "element 101",
+          "mendeleev",
+          "mendeleyev",
+          "radioactive mendelevium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nobelium",
+        "tier": 85,
+        "aliases": [
+          "no",
+          "nobelium 259",
+          "no259",
+          "nobelum",
+          "nobellium",
+          "element 102",
+          "nobel",
+          "radioactive nobelium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Lawrencium",
+        "tier": 85,
+        "aliases": [
+          "lr",
+          "lawrencium 266",
+          "lr266",
+          "lawrencium 262",
+          "lr262",
+          "lawrencum",
+          "laurencium",
+          "lawrentium",
+          "element 103",
+          "lawrence",
+          "radioactive lawrencium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Rutherfordium",
+        "tier": 85,
+        "aliases": [
+          "rf",
+          "rutherfordium 267",
+          "rf267",
+          "rutherfordum",
+          "rutherferdium",
+          "rutherford",
+          "element 104",
+          "radioactive rutherfordium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Dubnium",
+        "tier": 85,
+        "aliases": [
+          "db",
+          "dubnium 268",
+          "db268",
+          "dubnum",
+          "dubniam",
+          "element 105",
+          "radioactive dubnium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Seaborgium",
+        "tier": 85,
+        "aliases": [
+          "sg",
+          "seaborgium 269",
+          "sg269",
+          "seaborgium 267",
+          "sg267",
+          "seaborgum",
+          "seaborg",
+          "seabourgium",
+          "element 106",
+          "radioactive seaborgium"
+        ],
+        "src": [
+          0,
+          11
+        ],
+        "note": "Named for Glenn Seaborg, who had a hand in several of its neighbors."
+      },
+      {
+        "a": "Bohrium",
+        "tier": 85,
+        "aliases": [
+          "bh",
+          "bohrium 270",
+          "bh270",
+          "bohrium 274",
+          "bh274",
+          "borium",
+          "bohrum",
+          "element 107",
+          "radioactive bohrium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Hassium",
+        "tier": 100,
+        "aliases": [
+          "hs",
+          "hassium 270",
+          "hs270",
+          "hassium 269",
+          "hs269",
+          "hasium",
+          "hassum",
+          "element 108",
+          "hasisum",
+          "radioactive hassium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Meitnerium",
+        "tier": 100,
+        "aliases": [
+          "mt",
+          "meitnerium 278",
+          "mt278",
+          "meitnerium 276",
+          "mt276",
+          "meitnerum",
+          "mietnerium",
+          "meitner",
+          "element 109",
+          "radioactive meitnerium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Darmstadtium",
+        "tier": 100,
+        "aliases": [
+          "ds",
+          "darmstadtium 281",
+          "ds281",
+          "darmstadtium 282",
+          "ds282",
+          "darmstadium",
+          "darmstatium",
+          "darmstadt",
+          "element 110",
+          "radioactive darmstadtium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Roentgenium",
+        "tier": 100,
+        "aliases": [
+          "rg",
+          "roentgenium 282",
+          "rg282",
+          "rontgenium",
+          "roentgenum",
+          "rentgenium",
+          "element 111",
+          "rontgen",
+          "roentgen",
+          "radioactive roentgenium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Copernicium",
+        "tier": 85,
+        "aliases": [
+          "cn",
+          "copernicium 285",
+          "cn285",
+          "copernicium 286",
+          "cn286",
+          "copernicum",
+          "copernicus",
+          "copernecium",
+          "ununbium",
+          "element 112",
+          "radioactive copernicium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Nihonium",
+        "tier": 85,
+        "aliases": [
+          "nh",
+          "nihonium 286",
+          "nh286",
+          "nihonium 290",
+          "nh290",
+          "nihonum",
+          "nihonnium",
+          "ununtrium",
+          "element 113",
+          "radioactive nihonium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Flerovium",
+        "tier": 100,
+        "aliases": [
+          "fl",
+          "flerovium 289",
+          "fl289",
+          "flerovium 290",
+          "fl290",
+          "flerovum",
+          "flerovian",
+          "ununquadium",
+          "element 114",
+          "radioactive flerovium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Moscovium",
+        "tier": 85,
+        "aliases": [
+          "mc",
+          "moscovium 290",
+          "mc290",
+          "moscovium 286",
+          "mc286",
+          "moscovum",
+          "moscowium",
+          "ununpentium",
+          "element 115",
+          "radioactive moscovium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Livermorium",
+        "tier": 85,
+        "aliases": [
+          "lv",
+          "livermorium 293",
+          "lv293",
+          "livermorum",
+          "livermore",
+          "livermoreium",
+          "ununhexium",
+          "element 116",
+          "radioactive livermorium"
+        ],
+        "src": [
+          0
+        ]
+      },
+      {
+        "a": "Tennessine",
+        "tier": 85,
+        "aliases": [
+          "ts",
+          "tennessine 294",
+          "ts294",
+          "tennesine",
+          "tenessine",
+          "tennessee",
+          "ununseptium",
+          "element 117",
+          "radioactive tennessine"
+        ],
+        "src": [
+          0
+        ],
+        "note": "Its longest lived isotope has a half-life under a tenth of a second."
+      },
+      {
+        "a": "Fluorine",
+        "tier": 85,
+        "aliases": [
+          "f",
+          "fluorine 18",
+          "f18",
+          "flourine",
+          "fluorene",
+          "florine",
+          "radioactive fluorine",
+          "fluoride",
+          "fuorine",
+          "flurine"
+        ],
+        "src": [
+          2
+        ],
+        "note": "Fluorine-18 is the positron emitter behind many PET scans."
+      },
+      {
+        "a": "Xenon",
+        "tier": 85,
+        "aliases": [
+          "xe",
+          "xenon 133",
+          "xe133",
+          "xenon 124",
+          "xe124",
+          "zenon",
+          "xeon",
+          "xenon 127",
+          "xe127",
+          "xenon 134",
+          "xe134",
+          "xenon 136",
+          "xe136",
+          "xenon 138",
+          "xe138",
+          "xenon 135",
+          "xe135",
+          "radioactive xenon"
+        ],
+        "src": [
+          1,
+          2
+        ],
+        "note": "Xenon-124 has a half-life of about 1.8 times 10 to the 22 years."
+      },
+      {
+        "a": "Iridium",
+        "tier": 85,
+        "aliases": [
+          "ir",
+          "iridium 192",
+          "ir192",
+          "irridium",
+          "iridum",
+          "irridum",
+          "iridium 188",
+          "ir188",
+          "iridium 189",
+          "ir189",
+          "iridium 190",
+          "ir190",
+          "radioactive iridium"
+        ],
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Krypton",
+        "tier": 85,
+        "aliases": [
+          "kr",
+          "krypton 85",
+          "kr85",
+          "krypton 81",
+          "kr81",
+          "kripton",
+          "crypton",
+          "krypton 79",
+          "kr79",
+          "krypton 87",
+          "kr87",
+          "krypton 88",
+          "kr88",
+          "radioactive krypton"
+        ],
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Phosphorus",
+        "tier": 85,
+        "aliases": [
+          "p",
+          "phosphorus 32",
+          "p32",
+          "phosphorous",
+          "phosphorus isotope",
+          "phosphrus",
+          "phosphorus 33",
+          "p33",
+          "radioactive phosphorus"
         ],
         "src": [
           2
         ]
       },
       {
-        "a": "Artists and Models",
+        "a": "Sodium",
         "tier": 85,
         "aliases": [
-          "artist and model",
-          "artists models",
-          "artists & models",
-          "artist and models"
+          "na",
+          "sodium 24",
+          "na24",
+          "sodium 22",
+          "na22",
+          "sodum",
+          "radioactive sodium"
+        ],
+        "src": [
+          2,
+          5
+        ]
+      },
+      {
+        "a": "Iron",
+        "tier": 85,
+        "aliases": [
+          "fe",
+          "iron 59",
+          "fe59",
+          "radioactive iron",
+          "radioiron",
+          "iron 55",
+          "fe55",
+          "iron 60",
+          "fe60"
         ],
         "src": [
           2
         ],
-        "note": "The finale involves a giant paint palette."
+        "note": "Iron-59 is used to follow how the body handles iron."
       },
       {
-        "a": "The Day She Returns",
+        "a": "Gold",
         "tier": 85,
         "aliases": [
-          "day she returns",
-          "she returns",
-          "the day she returned",
-          "when she returns"
+          "au",
+          "gold 198",
+          "au198",
+          "radioactive gold",
+          "radiogold",
+          "gold 194",
+          "au194",
+          "gold 195",
+          "au195",
+          "gold 196",
+          "au196",
+          "gold 199",
+          "au199"
         ],
         "src": [
           3
         ],
-        "note": "The only film on the calendar that gets two showings."
+        "note": "Gold-198 has been used to label sand and watch a coast erode."
       },
       {
-        "a": "Desk Set",
+        "a": "Nitrogen",
         "tier": 85,
         "aliases": [
-          "the desk set",
-          "deskset",
-          "desk sets",
-          "desk set hepburn"
+          "n",
+          "nitrogen 13",
+          "n13",
+          "nitrogin",
+          "radioactive nitrogen"
         ],
         "src": [
-          4
-        ],
-        "note": "A librarian worries that a computer will take her job. It is from 1957."
+          2
+        ]
       },
       {
-        "a": "The Day He Arrives",
+        "a": "Oxygen",
         "tier": 85,
         "aliases": [
-          "day he arrives",
-          "he arrives",
-          "the day he arrived",
-          "when he arrives"
+          "o",
+          "oxygen 15",
+          "o15",
+          "oxigen",
+          "radioactive oxygen"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Nickel",
+        "tier": 85,
+        "aliases": [
+          "ni",
+          "nickel 63",
+          "ni63",
+          "nickle",
+          "radioactive nickel",
+          "nickel 56",
+          "ni56",
+          "nickel 57",
+          "ni57",
+          "nickel 59",
+          "ni59",
+          "nickel 66",
+          "ni66",
+          "nckel",
+          "nikel",
+          "nicel"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Copper",
+        "tier": 85,
+        "aliases": [
+          "cu",
+          "copper 64",
+          "cu64",
+          "copper 67",
+          "cu67",
+          "coper",
+          "radioactive copper"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Zinc",
+        "tier": 85,
+        "aliases": [
+          "zn",
+          "zinc 65",
+          "zn65",
+          "zink",
+          "radioactive zinc",
+          "zinc 70",
+          "zn70",
+          "zinc 72",
+          "zn72"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Chlorine",
+        "tier": 85,
+        "aliases": [
+          "cl",
+          "chlorine 36",
+          "cl36",
+          "chlorene",
+          "radioactive chlorine",
+          "chlorine 38",
+          "cl38",
+          "clorine",
+          "cloride",
+          "chloride"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Calcium",
+        "tier": 85,
+        "aliases": [
+          "ca",
+          "calcium 48",
+          "ca48",
+          "calcium 47",
+          "ca47",
+          "calcum",
+          "radioactive calcium",
+          "calcium 41",
+          "ca41",
+          "calcium 45",
+          "ca45",
+          "calcuim",
+          "calcim",
+          "calcimu",
+          "calciu"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Silver",
+        "tier": 85,
+        "aliases": [
+          "ag",
+          "silver 110m",
+          "ag110m",
+          "radioactive silver",
+          "radiosilver",
+          "silver 105",
+          "ag105",
+          "silver 111",
+          "ag111"
+        ],
+        "src": [
+          3
+        ]
+      },
+      {
+        "a": "Platinum",
+        "tier": 85,
+        "aliases": [
+          "pt",
+          "platinum 190",
+          "pt190",
+          "platnum",
+          "platinium",
+          "platinum 188",
+          "pt188",
+          "platinum 191",
+          "pt191",
+          "platinum 193",
+          "pt193",
+          "platinum 202",
+          "pt202",
+          "radioactive platinum",
+          "plainum"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Tungsten",
+        "tier": 85,
+        "aliases": [
+          "w",
+          "tungsten 180",
+          "w180",
+          "wolfram",
+          "tungston",
+          "tungsten 178",
+          "w178",
+          "tungsten 181",
+          "w181",
+          "tungsten 183",
+          "w183",
+          "tungsten 185",
+          "w185",
+          "tungsten 188",
+          "w188",
+          "radioactive tungsten"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Beryllium",
+        "tier": 85,
+        "aliases": [
+          "be",
+          "beryllium 7",
+          "be7",
+          "berylium",
+          "berrylium",
+          "berillium",
+          "beryllium 10",
+          "be10",
+          "radioactive beryllium",
+          "berllium"
         ],
         "src": [
           5
-        ]
+        ],
+        "note": "Cosmic rays make beryllium-7 in the air. Half-life, about 53 days."
       },
       {
-        "a": "Asako I+II",
+        "a": "Rubidium",
         "tier": 85,
         "aliases": [
-          "asako",
-          "asako 1 and 2",
-          "asako i and ii",
-          "asako i & ii",
-          "asako 1 2",
-          "asako i ii",
-          "netemo sametemo",
-          "asako one and two"
+          "rb",
+          "rubidium 87",
+          "rb87",
+          "rubidium 82",
+          "rb82",
+          "rubidum",
+          "rubidiam",
+          "rubidium 83",
+          "rb83",
+          "rubidium 84",
+          "rb84",
+          "rubidium 86",
+          "rb86",
+          "radioactive rubidium"
         ],
         "src": [
-          7
+          1,
+          2
         ]
       },
       {
-        "a": "The Decline of Western Civilization Part II: The Metal Years",
+        "a": "Barium",
         "tier": 85,
         "aliases": [
-          "the metal years",
-          "metal years",
-          "decline of western civilization part ii",
-          "decline of western civilization part 2",
-          "decline of western civilization 2",
-          "decline part 2",
-          "decline 2",
-          "the decline of western civilization part ii",
-          "decline of western civ 2",
-          "decline of western civ ii",
-          "decline of western civ two",
-          "decline of western civ part 2",
-          "decline of western civ part ii",
-          "decline of western civ part two",
-          "decline of western civilization ii",
-          "decline of western civilization two",
-          "decline of western civilization part two",
-          "decline ii"
+          "ba",
+          "barium 130",
+          "ba130",
+          "barum",
+          "bariam",
+          "barium 128",
+          "ba128",
+          "barium 131",
+          "ba131",
+          "barium 132",
+          "ba132",
+          "barium 133",
+          "ba133",
+          "barium 140",
+          "ba140",
+          "radioactive barium"
         ],
         "src": [
-          8
-        ],
-        "note": "Doc's own blurb tells you to bring earplugs."
+          1
+        ]
       },
       {
-        "a": "Instrument",
+        "a": "Gallium",
         "tier": 85,
         "aliases": [
-          "instruments",
-          "fugazi",
-          "fugazi documentary",
-          "fugazi movie",
-          "instrument fugazi"
+          "ga",
+          "gallium 67",
+          "ga67",
+          "gallium 68",
+          "ga68",
+          "galium",
+          "gallum",
+          "radioactive gallium",
+          "gllium",
+          "galilum",
+          "galluim",
+          "gallim",
+          "gallimu",
+          "galliu"
         ],
         "src": [
-          8
-        ],
-        "note": "Ten years of Fugazi in one documentary."
+          2
+        ]
       },
       {
-        "a": "The Decline of Western Civilization: Part III",
+        "a": "Selenium",
         "tier": 85,
         "aliases": [
-          "decline of western civilization part iii",
-          "decline of western civilization part 3",
-          "decline of western civilization 3",
-          "decline part 3",
-          "decline 3",
-          "decline iii",
-          "decline of western civ 3",
-          "decline of western civ iii",
-          "decline of western civ three",
-          "decline of western civ part 3",
-          "decline of western civ part iii",
-          "decline of western civ part three",
-          "decline of western civilization iii",
-          "decline of western civilization three",
-          "decline of western civilization part three"
+          "se",
+          "selenium 75",
+          "se75",
+          "selenium 82",
+          "se82",
+          "selenum",
+          "selinium",
+          "selenium 72",
+          "se72",
+          "selenium 79",
+          "se79",
+          "radioactive selenium"
         ],
         "src": [
-          8
+          1,
+          2,
+          3
         ]
       },
       {
-        "a": "Tom Waits: Big Time",
+        "a": "Molybdenum",
         "tier": 85,
         "aliases": [
-          "big time",
-          "tom waits",
-          "tom waits movie",
-          "tom waits concert film",
-          "tom waits big time movie"
+          "mo",
+          "molybdenum 99",
+          "mo99",
+          "molybdenum 100",
+          "mo100",
+          "molybdenium",
+          "molybdnum",
+          "molly",
+          "molybdenum 93",
+          "mo93",
+          "radioactive molybdenum",
+          "moly"
         ],
         "src": [
-          8
+          1,
+          2
         ]
       },
       {
-        "a": "Lou Reed's Berlin",
+        "a": "Yttrium",
         "tier": 85,
         "aliases": [
-          "berlin",
-          "lou reed",
-          "lou reed berlin",
-          "berlin lou reed",
-          "lou reid berlin"
+          "y",
+          "yttrium 90",
+          "y90",
+          "yitrium",
+          "ytrium",
+          "yttrum",
+          "yttrium 87",
+          "y87",
+          "yttrium 88",
+          "y88",
+          "yttrium 91",
+          "y91",
+          "radioactive yttrium"
         ],
         "src": [
-          8
-        ],
-        "note": "The album got little acclaim in 1973. The film got it re-released."
+          2
+        ]
       },
       {
-        "a": "The Naked Island",
+        "a": "Thallium",
         "tier": 85,
         "aliases": [
-          "naked island",
-          "hadaka no shima",
-          "the naked iland",
-          "naked islands"
+          "tl",
+          "thallium 201",
+          "tl201",
+          "thallium 204",
+          "tl204",
+          "thalium",
+          "thallum",
+          "thallium 200",
+          "tl200",
+          "thallium 202",
+          "tl202",
+          "thallium 206",
+          "tl206",
+          "thallium 207",
+          "tl207",
+          "thallium 208",
+          "tl208",
+          "radioactive thallium",
+          "tallium",
+          "thllium",
+          "thalluim",
+          "thallim",
+          "thallimu",
+          "thalliu"
         ],
         "src": [
-          9
-        ],
-        "note": "Feature length, with almost no dialogue."
+          2,
+          3
+        ]
       },
       {
-        "a": "Crazed Fruit",
+        "a": "Manganese",
         "tier": 85,
         "aliases": [
-          "crazed fruits",
-          "kurutta kajitsu",
-          "crazy fruit",
-          "crazed fruit nakahira",
-          "juvenile jungle"
+          "mn",
+          "manganese 54",
+          "mn54",
+          "manganeese",
+          "manganes",
+          "manganese 52",
+          "mn52",
+          "manganese 53",
+          "mn53",
+          "radioactive manganese"
         ],
         "src": [
-          9
+          3
         ]
       },
       {
-        "a": "The Warped Ones",
+        "a": "Chromium",
         "tier": 85,
         "aliases": [
-          "warped ones",
-          "the weird love makers",
-          "weird love makers",
-          "the warped one",
-          "kyonetsu no kisetsu"
+          "cr",
+          "chromium 51",
+          "cr51",
+          "chrome",
+          "chromum",
+          "chromium 50",
+          "cr50",
+          "radioactive chromium"
         ],
         "src": [
-          9
-        ],
-        "note": "It first reached the US as The Weird Love-Makers."
+          2,
+          3
+        ]
       },
       {
-        "a": "Pale Flower",
+        "a": "Palladium",
         "tier": 85,
         "aliases": [
-          "pale flowers",
-          "kawaita hana",
-          "the pale flower",
-          "pail flower"
+          "pd",
+          "palladium 103",
+          "pd103",
+          "paladium",
+          "palladum",
+          "palladium 100",
+          "pd100",
+          "palladium 107",
+          "pd107",
+          "radioactive palladium"
         ],
         "src": [
-          9
+          2
         ]
       },
       {
-        "a": "Diary of a Shinjuku Thief",
+        "a": "Cadmium",
         "tier": 85,
         "aliases": [
-          "shinjuku thief",
-          "diary of a thief",
-          "shinjuku dorobo nikki",
-          "diary of a shinjuku theif",
-          "diary of shinjuku thief"
+          "cd",
+          "cadmium 113",
+          "cd113",
+          "cadmium 116",
+          "cd116",
+          "cadmum",
+          "cadium",
+          "cadmium 109",
+          "cd109",
+          "cadmium 115",
+          "cd115",
+          "radioactive cadmium",
+          "cadmuim",
+          "cadmim",
+          "cadmimu",
+          "cadmiu"
         ],
         "src": [
-          9
+          1
         ]
       },
       {
-        "a": "Eros + Massacre",
+        "a": "Zirconium",
         "tier": 85,
         "aliases": [
-          "eros and massacre",
-          "eros plus massacre",
-          "eros massacre",
-          "erosu purasu gyakusatsu"
+          "zr",
+          "zirconium 96",
+          "zr96",
+          "zirconum",
+          "zerconium",
+          "zirconium 88",
+          "zr88",
+          "zirconium 89",
+          "zr89",
+          "zirconium 93",
+          "zr93",
+          "zirconium 95",
+          "zr95",
+          "radioactive zirconium"
         ],
         "src": [
-          9
+          1
         ]
       },
       {
-        "a": "The Portuguese Woman",
+        "a": "Vanadium",
+        "tier": 100,
+        "aliases": [
+          "v",
+          "vanadium 50",
+          "v50",
+          "vanadum",
+          "vandium",
+          "vanadium 48",
+          "v48",
+          "vanadium 49",
+          "v49",
+          "radioactive vanadium",
+          "vanaium"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Scandium",
+        "tier": 100,
+        "aliases": [
+          "sc",
+          "scandium 46",
+          "sc46",
+          "scandium 47",
+          "sc47",
+          "scandum",
+          "scandiam",
+          "scandium 48",
+          "sc48",
+          "radioactive scandium"
+        ],
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Germanium",
+        "tier": 100,
+        "aliases": [
+          "ge",
+          "germanium 68",
+          "ge68",
+          "germanium 76",
+          "ge76",
+          "germanum",
+          "germaniam",
+          "germanium 69",
+          "ge69",
+          "germanium 71",
+          "ge71",
+          "radioactive germanium"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Indium",
+        "tier": 100,
+        "aliases": [
+          "in",
+          "indium 111",
+          "in111",
+          "indium 115",
+          "in115",
+          "indum",
+          "indiam",
+          "radioactive indium"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Tellurium",
+        "tier": 100,
+        "aliases": [
+          "te",
+          "tellurium 128",
+          "te128",
+          "tellurium 130",
+          "te130",
+          "telurium",
+          "tellurum",
+          "tellurium 118",
+          "te118",
+          "tellurium 121",
+          "te121",
+          "tellurium 123",
+          "te123",
+          "tellurium 132",
+          "te132",
+          "radioactive tellurium",
+          "tellrium",
+          "telluium"
+        ],
+        "src": [
+          1,
+          17
+        ],
+        "note": "Tellurium-128 has the longest half-life known."
+      },
+      {
+        "a": "Lanthanum",
+        "tier": 100,
+        "aliases": [
+          "la",
+          "lanthanum 138",
+          "la138",
+          "lanthanum 140",
+          "la140",
+          "lanthanium",
+          "lanthinum",
+          "lanthanum 137",
+          "la137",
+          "radioactive lanthanum"
+        ],
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "a": "Neodymium",
+        "tier": 100,
+        "aliases": [
+          "nd",
+          "neodymium 144",
+          "nd144",
+          "neodymium 150",
+          "nd150",
+          "neodynium",
+          "neodimium",
+          "neodym",
+          "neodymium 140",
+          "nd140",
+          "neodymium 147",
+          "nd147",
+          "radioactive neodymium"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Samarium",
+        "tier": 100,
+        "aliases": [
+          "sm",
+          "samarium 153",
+          "sm153",
+          "samarium 147",
+          "sm147",
+          "samarum",
+          "sumarium",
+          "samarium 145",
+          "sm145",
+          "samarium 146",
+          "sm146",
+          "samarium 148",
+          "sm148",
+          "samarium 151",
+          "sm151",
+          "radioactive samarium",
+          "samaium"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Europium",
+        "tier": 100,
+        "aliases": [
+          "eu",
+          "europium 151",
+          "eu151",
+          "europum",
+          "europiam",
+          "europium 145",
+          "eu145",
+          "europium 146",
+          "eu146",
+          "europium 147",
+          "eu147",
+          "europium 148",
+          "eu148",
+          "europium 149",
+          "eu149",
+          "europium 150",
+          "eu150",
+          "europium 152",
+          "eu152",
+          "europium 154",
+          "eu154",
+          "europium 155",
+          "eu155",
+          "europium 156",
+          "eu156",
+          "radioactive europium"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Gadolinium",
+        "tier": 100,
+        "aliases": [
+          "gd",
+          "gadolinium 152",
+          "gd152",
+          "gadolinum",
+          "gadalinium",
+          "gadolinium 146",
+          "gd146",
+          "gadolinium 147",
+          "gd147",
+          "gadolinium 148",
+          "gd148",
+          "gadolinium 149",
+          "gd149",
+          "gadolinium 150",
+          "gd150",
+          "gadolinium 151",
+          "gd151",
+          "gadolinium 153",
+          "gd153",
+          "radioactive gadolinium"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Dysprosium",
+        "tier": 100,
+        "aliases": [
+          "dy",
+          "dysprosium 165",
+          "dy165",
+          "disprosium",
+          "dysprosum",
+          "dysprosium 154",
+          "dy154",
+          "dysprosium 159",
+          "dy159",
+          "dysprosium 166",
+          "dy166",
+          "radioactive dysprosium"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Holmium",
+        "tier": 100,
+        "aliases": [
+          "ho",
+          "holmium 166",
+          "ho166",
+          "holmum",
+          "holmiam",
+          "holmium 163",
+          "ho163",
+          "radioactive holmium"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Erbium",
+        "tier": 100,
+        "aliases": [
+          "er",
+          "erbium 169",
+          "er169",
+          "erbum",
+          "erbiam",
+          "erbium 160",
+          "er160",
+          "erbium 172",
+          "er172",
+          "radioactive erbium"
+        ],
+        "src": [
+          2
+        ]
+      },
+      {
+        "a": "Ytterbium",
+        "tier": 100,
+        "aliases": [
+          "yb",
+          "ytterbium 169",
+          "yb169",
+          "ytterbium 177",
+          "yb177",
+          "yterbium",
+          "ytterbum",
+          "ytterbium 166",
+          "yb166",
+          "ytterbium 175",
+          "yb175",
+          "radioactive ytterbium"
+        ],
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "a": "Lutetium",
+        "tier": 100,
+        "aliases": [
+          "lu",
+          "lutetium 177",
+          "lu177",
+          "lutetium 176",
+          "lu176",
+          "lutecium",
+          "lutetum",
+          "lutetium 169",
+          "lu169",
+          "lutetium 170",
+          "lu170",
+          "lutetium 171",
+          "lu171",
+          "lutetium 172",
+          "lu172",
+          "lutetium 173",
+          "lu173",
+          "lutetium 174",
+          "lu174",
+          "radioactive lutetium"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Hafnium",
+        "tier": 100,
+        "aliases": [
+          "hf",
+          "hafnium 174",
+          "hf174",
+          "hafnum",
+          "halfnium",
+          "hafnium 172",
+          "hf172",
+          "hafnium 175",
+          "hf175",
+          "hafnium 181",
+          "hf181",
+          "hafnium 182",
+          "hf182",
+          "radioactive hafnium",
+          "hafium"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Rhenium",
+        "tier": 100,
+        "aliases": [
+          "re",
+          "rhenium 186",
+          "re186",
+          "rhenium 188",
+          "re188",
+          "rhenum",
+          "renium",
+          "rhenium 182",
+          "re182",
+          "rhenium 183",
+          "re183",
+          "rhenium 184",
+          "re184",
+          "rhenium 187",
+          "re187",
+          "rhenium 189",
+          "re189",
+          "radioactive rhenium"
+        ],
+        "src": [
+          1,
+          2
+        ]
+      },
+      {
+        "a": "Osmium",
+        "tier": 100,
+        "aliases": [
+          "os",
+          "osmium 186",
+          "os186",
+          "osmium 184",
+          "os184",
+          "osmum",
+          "osmiam",
+          "osmium 185",
+          "os185",
+          "osmium 191",
+          "os191",
+          "osmium 193",
+          "os193",
+          "osmium 194",
+          "os194",
+          "radioactive osmium"
+        ],
+        "src": [
+          1
+        ]
+      },
+      {
+        "a": "Aluminum",
         "tier": 85,
         "aliases": [
-          "portuguese woman",
-          "a portuguesa",
-          "the portuguese women",
-          "portuguesa",
-          "the portugese woman",
-          "portuguese wife"
+          "al",
+          "aluminum 26",
+          "al26",
+          "aluminium",
+          "alumnium",
+          "aluminim",
+          "aluminum 28",
+          "al28",
+          "radioactive aluminum"
         ],
         "src": [
-          10
-        ]
+          17
+        ],
+        "note": "Aluminum-26 has a half-life of about 717,000 years. Your foil is fine."
       },
       {
-        "a": "Falling Leaves",
+        "a": "Silicon",
         "tier": 85,
         "aliases": [
-          "falling leaf",
-          "giorgobistve",
-          "falling leaves iosseliani"
+          "si",
+          "silicon 32",
+          "si32",
+          "silicone",
+          "silcon",
+          "radioactive silicon"
         ],
         "src": [
-          11
-        ],
-        "note": "The plot is about quotas at a state wine cooperative in Tbilisi."
+          17
+        ]
       },
       {
-        "a": "Fog Line",
+        "a": "Sulfur",
         "tier": 85,
         "aliases": [
-          "fogline",
-          "fog lines",
-          "the fog line"
+          "s",
+          "sulfur 35",
+          "s35",
+          "sulphur",
+          "sulfer",
+          "radiosulfur",
+          "radioactive sulfur"
         ],
         "src": [
-          12
-        ],
-        "note": "One fixed shot of fog clearing for eleven minutes. There are horses."
+          17
+        ]
       },
       {
-        "a": "Serene Velocity",
+        "a": "Argon",
         "tier": 85,
         "aliases": [
-          "serene velocities",
-          "the serene velocity",
-          "serene velocity gehr",
-          "serine velocity"
+          "ar",
+          "argon 39",
+          "ar39",
+          "argon 42",
+          "ar42",
+          "argan",
+          "argone",
+          "argon 37",
+          "ar37",
+          "argon 41",
+          "ar41",
+          "radioactive argon"
         ],
         "src": [
-          12
-        ],
-        "note": "The whole thing is one hallway at Binghamton University."
+          17
+        ]
       },
       {
-        "a": "The Flicker",
+        "a": "Titanium",
         "tier": 85,
         "aliases": [
-          "flicker",
-          "flickers",
-          "the flickers",
-          "flicker tony conrad",
-          "tony conrad flicker"
+          "ti",
+          "titanium 44",
+          "ti44",
+          "titanum",
+          "titaniam",
+          "radioactive titanium"
         ],
         "src": [
-          12
-        ],
-        "note": "Black and white frames strobe until many viewers see colors."
+          17
+        ]
       },
       {
-        "a": "The Secret Garden",
+        "a": "Mercury",
         "tier": 85,
         "aliases": [
-          "secret garden",
-          "secret gardens",
-          "the secret garden solomon",
-          "a secret garden"
+          "hg",
+          "mercury 203",
+          "hg203",
+          "mercury 194",
+          "hg194",
+          "quicksilver",
+          "mercurey",
+          "mercury 197",
+          "hg197",
+          "radioactive mercury"
         ],
         "src": [
-          12
+          17
         ]
       },
       {
-        "a": "The Blues Accordin' to Lightnin' Hopkins",
-        "tier": 100,
+        "a": "Tin",
+        "tier": 85,
         "aliases": [
-          "lightnin hopkins",
-          "lightning hopkins",
-          "blues according to lightnin hopkins",
-          "the blues according to lightning hopkins",
-          "blues accordin to lightnin hopkins",
-          "blues according to lightning hopkins"
+          "sn",
+          "tin 126",
+          "sn126",
+          "tin 113",
+          "sn113",
+          "radioactive tin",
+          "tin 121",
+          "sn121",
+          "tin 123",
+          "sn123",
+          "tin 125",
+          "sn125"
         ],
         "src": [
-          8
+          17
         ]
       },
       {
-        "a": "A Well Spent Life",
-        "tier": 100,
+        "a": "Arsenic",
+        "tier": 85,
         "aliases": [
-          "well spent life",
-          "a life well spent",
-          "life well spent",
-          "well spent",
-          "mance lipscomb"
+          "as",
+          "arsenic 73",
+          "as73",
+          "arsnic",
+          "arsenik",
+          "arsenic 71",
+          "as71",
+          "arsenic 72",
+          "as72",
+          "arsenic 74",
+          "as74",
+          "arsenic 76",
+          "as76",
+          "arsenic 77",
+          "as77",
+          "radioactive arsenic"
         ],
         "src": [
-          8
+          17
         ]
       },
       {
-        "a": "Fragile as the World",
+        "a": "Antimony",
         "tier": 100,
         "aliases": [
-          "fragile as world",
-          "fragil como o mundo",
-          "fragile world",
-          "as fragile as the world",
-          "fragile like the world"
+          "sb",
+          "antimony 125",
+          "sb125",
+          "antimony 124",
+          "sb124",
+          "antimoney",
+          "antinomy",
+          "antimony 119",
+          "sb119",
+          "antimony 122",
+          "sb122",
+          "antimony 126",
+          "sb126",
+          "antimony 127",
+          "sb127",
+          "radioactive antimony"
         ],
         "src": [
-          10
+          17
         ]
       },
       {
-        "a": "A Woman's Revenge",
+        "a": "Niobium",
         "tier": 100,
         "aliases": [
-          "womans revenge",
-          "woman's revenge",
-          "a vinganca de uma mulher",
-          "revenge of a woman",
-          "the woman's revenge",
-          "a womens revenge"
+          "nb",
+          "niobium 94",
+          "nb94",
+          "niobium 92",
+          "nb92",
+          "niobum",
+          "columbium",
+          "niobium 91",
+          "nb91",
+          "niobium 95",
+          "nb95",
+          "radioactive niobium"
         ],
         "src": [
-          10
+          17
         ]
       },
       {
-        "a": "The Kegelstatt Trio",
+        "a": "Ruthenium",
         "tier": 100,
         "aliases": [
-          "kegelstatt trio",
-          "kegelstatt",
-          "o trio em mi bemol",
-          "kegelstadt trio",
-          "kegelstadt",
-          "keglestatt trio"
+          "ru",
+          "ruthenium 106",
+          "ru106",
+          "ruthenium 103",
+          "ru103",
+          "ruthenum",
+          "ruthinium",
+          "ruthenium 97",
+          "ru97",
+          "radioactive ruthenium"
         ],
         "src": [
-          10
-        ],
-        "note": "Adapted from the only stage play Eric Rohmer wrote."
-      },
-      {
-        "a": "Pastorale",
-        "tier": 100,
-        "aliases": [
-          "pastoral",
-          "pastorali",
-          "pastorale iosseliani",
-          "the pastorale"
-        ],
-        "src": [
-          11
+          17
         ]
       },
       {
-        "a": "There Once Was a Singing Blackbird",
+        "a": "Rhodium",
         "tier": 100,
         "aliases": [
-          "singing blackbird",
-          "once there was a singing blackbird",
-          "there was a singing blackbird",
-          "once upon a time there was a singing blackbird",
-          "lived once a song thrush",
-          "the singing blackbird",
-          "iko shashvi mgalobeli"
+          "rh",
+          "rhodium 101",
+          "rh101",
+          "rhodium 102",
+          "rh102",
+          "rhodum",
+          "rodium",
+          "rhodium 99",
+          "rh99",
+          "rhodium 105",
+          "rh105",
+          "radioactive rhodium"
         ],
         "src": [
-          11
+          17
         ]
       },
       {
-        "a": "Favorites of the Moon",
+        "a": "Cerium",
         "tier": 100,
         "aliases": [
-          "favourites of the moon",
-          "favorite of the moon",
-          "les favoris de la lune",
-          "favorites of moon"
+          "ce",
+          "cerium 144",
+          "ce144",
+          "cerum",
+          "ceriam",
+          "cerium 134",
+          "ce134",
+          "cerium 138",
+          "ce138",
+          "cerium 139",
+          "ce139",
+          "cerium 141",
+          "ce141",
+          "cerium 142",
+          "ce142",
+          "cerium 143",
+          "ce143",
+          "radioactive cerium"
         ],
         "src": [
-          11
+          17
         ]
       },
       {
-        "a": "Chasing Butterflies",
+        "a": "Terbium",
         "tier": 100,
         "aliases": [
-          "chasing butterfly",
-          "la chasse aux papillons",
-          "butterflies",
-          "chasing the butterflies",
-          "butterfly hunt"
+          "tb",
+          "terbium 158",
+          "tb158",
+          "terbium 160",
+          "tb160",
+          "terbum",
+          "terbiam",
+          "terbium 153",
+          "tb153",
+          "terbium 155",
+          "tb155",
+          "terbium 156",
+          "tb156",
+          "terbium 157",
+          "tb157",
+          "terbium 161",
+          "tb161",
+          "radioactive terbium"
         ],
         "src": [
-          11
+          17
         ]
       },
       {
-        "a": "Blonde Cobra",
+        "a": "Thulium",
         "tier": 100,
         "aliases": [
-          "blond cobra",
-          "the blonde cobra",
-          "blonde cobras"
+          "tm",
+          "thulium 170",
+          "tm170",
+          "thulium 171",
+          "tm171",
+          "thulum",
+          "thuliam",
+          "thulium 165",
+          "tm165",
+          "thulium 167",
+          "tm167",
+          "thulium 168",
+          "tm168",
+          "thulium 172",
+          "tm172",
+          "radioactive thulium"
         ],
         "src": [
-          12
+          17
         ]
       },
       {
-        "a": "Little Stabs at Happiness",
+        "a": "Tantalum",
         "tier": 100,
         "aliases": [
-          "little stabs of happiness",
-          "stabs at happiness",
-          "little stab at happiness",
-          "little stabs"
+          "ta",
+          "tantalum 182",
+          "ta182",
+          "tantalum 179",
+          "ta179",
+          "tantalium",
+          "tantulum",
+          "tantalum 177",
+          "ta177",
+          "tantalum 183",
+          "ta183",
+          "radioactive tantalum"
         ],
         "src": [
-          12
+          17
         ]
       },
       {
-        "a": "Soft Rain",
-        "tier": 100,
+        "a": "Bromine",
+        "tier": 85,
         "aliases": [
-          "the soft rain",
-          "softrain",
-          "soft rains",
-          "soft rain ken jacobs"
+          "br",
+          "bromine 82",
+          "br82",
+          "bromine 77",
+          "br77",
+          "bromine 76",
+          "br76",
+          "bromide",
+          "bromin",
+          "radioactive bromine"
         ],
         "src": [
-          12
-        ],
-        "note": "The same fixed shot of a snowy rooftop, three times."
-      },
-      {
-        "a": "Barn Rushes",
-        "tier": 100,
-        "aliases": [
-          "barn rush",
-          "barnrushes",
-          "the barn rushes",
-          "barn rushes gottheim"
-        ],
-        "src": [
-          12
+          18,
+          19
         ]
       },
       {
-        "a": "Harmonica",
-        "tier": 100,
+        "a": "Magnesium",
+        "tier": 85,
         "aliases": [
-          "harmonicas",
-          "the harmonica",
-          "harmonica gottheim",
-          "harmonika"
+          "mg",
+          "magnesium 28",
+          "mg28",
+          "magnesum",
+          "radioactive magnesium"
         ],
         "src": [
-          12
+          20
         ]
       },
       {
-        "a": "Blues",
+        "a": "Praseodymium",
         "tier": 100,
         "aliases": [
-          "the blues",
-          "blues gottheim",
-          "blues larry gottheim"
+          "pr",
+          "praseodymium 143",
+          "pr143",
+          "praseodymium 142",
+          "pr142",
+          "praseodynium",
+          "praesodymium",
+          "radioactive praseodymium"
         ],
         "src": [
-          12
-        ],
-        "note": "A spoon slowly empties a bowl of blueberries. That is the film."
-      },
-      {
-        "a": "Sketch Films #1 to 5",
-        "tier": 100,
-        "aliases": [
-          "sketch films",
-          "sketch film",
-          "sketch films 1 5",
-          "sketch film 1",
-          "sketch film 2",
-          "sketch film 3",
-          "sketch film 4",
-          "sketch film 5",
-          "sketch films 1 through 5"
-        ],
-        "src": [
-          12
+          21
         ]
-      },
-      {
-        "a": "Market Street",
-        "tier": 100,
-        "aliases": [
-          "market st",
-          "market street nishikawa",
-          "the market street",
-          "marketstreet"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Tokyo-Ebisu",
-        "tier": 100,
-        "aliases": [
-          "tokyo ebisu",
-          "ebisu",
-          "tokyo ebisu nishikawa",
-          "ebisu tokyo"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Shibuya-Tokyo",
-        "tier": 100,
-        "aliases": [
-          "shibuya tokyo",
-          "shibuya",
-          "tokyo shibuya",
-          "shibuya tokyo nishikawa"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Ten Mornings Ten Evenings and One Horizon",
-        "tier": 100,
-        "aliases": [
-          "ten mornings ten evenings",
-          "ten mornings",
-          "10 mornings 10 evenings and 1 horizon",
-          "10 mornings 10 evenings",
-          "one horizon",
-          "ten mornings and ten evenings"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Amusement Ride",
-        "tier": 100,
-        "aliases": [
-          "amusement rides",
-          "amusement park ride",
-          "the amusement ride",
-          "amusment ride"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "History",
-        "tier": 100,
-        "aliases": [
-          "history ernie gehr",
-          "history 1970",
-          "history gehr",
-          "the history"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Side/Walk/Shuttle",
-        "tier": 100,
-        "aliases": [
-          "side walk shuttle",
-          "sidewalk shuttle",
-          "sidewalk",
-          "side walk",
-          "shuttle"
-        ],
-        "src": [
-          12
-        ],
-        "note": "An elevator goes up and down for 41 minutes."
-      },
-      {
-        "a": "You",
-        "tier": 100,
-        "aliases": [
-          "you 1990",
-          "you vincent grenier",
-          "you grenier",
-          "you by vincent grenier"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Time's Wake",
-        "tier": 100,
-        "aliases": [
-          "times wake",
-          "time wake",
-          "the time's wake",
-          "times awake"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "World in Focus",
-        "tier": 100,
-        "aliases": [
-          "the world in focus",
-          "world focus",
-          "world in focus grenier",
-          "worlds in focus"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Interieur Interiors: To A.K.",
-        "tier": 100,
-        "aliases": [
-          "interieur interiors",
-          "interieur interiors to ak",
-          "interior interiors",
-          "interieur",
-          "to a k",
-          "interior interiors to ak"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Disorient Express",
-        "tier": 100,
-        "aliases": [
-          "disoriented express",
-          "the disorient express",
-          "disorient",
-          "disorientexpress",
-          "dis orient express"
-        ],
-        "src": [
-          12
-        ],
-        "note": "A train trip, mirrored until it looks like a kaleidoscope."
-      },
-      {
-        "a": "Keaton's Cop",
-        "tier": 100,
-        "aliases": [
-          "keatons cop",
-          "keaton cop",
-          "keatons cops",
-          "keaton's cops",
-          "buster keaton cop"
-        ],
-        "src": [
-          12
-        ],
-        "note": "Buster Keaton's Cops with most of the picture blacked out."
-      },
-      {
-        "a": "Airshaft",
-        "tier": 100,
-        "aliases": [
-          "air shaft",
-          "the airshaft",
-          "airshafts",
-          "air shafts"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Perfect Film",
-        "tier": 100,
-        "aliases": [
-          "the perfect film",
-          "perfect films",
-          "a perfect film",
-          "perfect film ken jacobs"
-        ],
-        "src": [
-          12
-        ],
-        "note": "The whole film is unedited TV news material from 1965."
-      },
-      {
-        "a": "Arnulf Rainer",
-        "tier": 100,
-        "aliases": [
-          "arnulf",
-          "rainer",
-          "arnulf reiner",
-          "arnold rainer",
-          "arnulf rainer kubelka"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Film Feedback",
-        "tier": 100,
-        "aliases": [
-          "feedback",
-          "film feed back",
-          "the film feedback",
-          "film feedback conrad"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Unsere Afrikareise",
-        "tier": 100,
-        "aliases": [
-          "our trip to africa",
-          "afrikareise",
-          "unsere africareise",
-          "our african journey",
-          "unsere afrika reise",
-          "trip to africa"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Nocturne",
-        "tier": 100,
-        "aliases": [
-          "nocturnes",
-          "the nocturne",
-          "nocturne phil solomon",
-          "nocturn"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Seasons...",
-        "tier": 100,
-        "aliases": [
-          "seasons",
-          "the seasons",
-          "season",
-          "seasons brakhage",
-          "seasons phil solomon"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Last Days in a Lonely Place",
-        "tier": 100,
-        "aliases": [
-          "lonely place",
-          "last days lonely place",
-          "last day in a lonely place",
-          "last days in lonely place",
-          "gta movie"
-        ],
-        "src": [
-          12
-        ],
-        "note": "Shot entirely inside Grand Theft Auto: San Andreas."
-      },
-      {
-        "a": "Urban Peasants",
-        "tier": 100,
-        "aliases": [
-          "urban peasant",
-          "the urban peasants",
-          "urban pheasants",
-          "urban peasents"
-        ],
-        "src": [
-          12
-        ]
-      },
-      {
-        "a": "Light, Noise, Smoke, and Light, Noise, Smoke",
-        "tier": 100,
-        "aliases": [
-          "light noise smoke",
-          "light noise smoke and light noise smoke",
-          "light smoke noise",
-          "noise smoke",
-          "light noise and smoke"
-        ],
-        "src": [
-          12
-        ],
-        "note": "The fireworks footage spills onto the soundtrack strip and makes its own noise."
       }
     ]
   },

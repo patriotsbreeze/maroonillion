@@ -138,7 +138,7 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 ## Day 13: Sunday, January 17, 2027
 
 - **Campus:** Name a UChicago building that was built in 2000 or later.
-- **Academics:** Name an animal or monster in a UChicago class title.
+- **Academics:** Name an animal or monster in a UChicago course listing.
 - **Lore:** Name something you'd hear on Carl Sagan's record for aliens.
 - **People:** Name a character from Ferris Bueller's Day Off.
 - **Hyde Park:** Name a chain with a location in Hyde Park.
@@ -179,7 +179,7 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 
 - **Campus:** Name a campus building older than sliced bread.
 - **Academics:** Name an econ class at UChicago.
-- **Lore:** Name a fictional character who went to UChicago.
+- **Lore:** Name a fictional character with UChicago ties.
 - **People:** Name someone interviewed in The Last Dance.
 - **Hyde Park:** Name a city, state or country with its own Hyde Park.
 - **Chicago:** Name an airline you can fly out of O'Hare.
@@ -199,7 +199,7 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 
 - **Campus:** Name somewhere ArtsPass gets you in free or cheap.
 - **Academics:** Name a psych class at UChicago.
-- **Lore:** Name a movie Doc Films is showing this quarter.
+- **Lore:** Name a radioactive element.
 - **People:** Name someone who played for the 2016 Cubs.
 - **Hyde Park:** Name a Hyde Park store that isn't about food.
 - **Chicago:** Name a suburb that touches Chicago.
@@ -217,7 +217,7 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 
 ## Day 21: Monday, January 25, 2027
 
-- **Campus:** Name a UChicago building that got torn down.
+- **Campus:** Name a UChicago building that's gone, closed or sold.
 - **Academics:** Name a religion in this year's College course catalog.
 - **Lore:** Name a real person seen or mentioned in Oppenheimer.
 - **People:** Name a character from Divergent.
@@ -228,10 +228,10 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 ## Day 22: Tuesday, January 26, 2027
 
 - **Campus:** Name an attraction on the Midway at the 1893 World's Fair.
-- **Academics:** Name a UChicago class with a one-word title.
+- **Academics:** Name a bio or chem class at UChicago.
 - **Lore:** Name an event at a UChicago track meet.
 - **People:** Name a character from the Dark Knight trilogy.
-- **Hyde Park:** Name an artist on one of Obama's last two summer playlists.
+- **Hyde Park:** Name an artist on an Obama summer or year-end playlist.
 - **Chicago:** Name a state you can reach on one Amtrak train from Chicago.
 - **Wild card:** Name a Big Ten mascot.
 
@@ -301,7 +301,7 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 - **Academics:** Name a visual arts class at UChicago.
 - **Lore:** Name a Heisman Trophy winner.
 - **People:** Name a celebrity who's been in Chicago on Broadway.
-- **Hyde Park:** Name someone famous who went to Hyde Park or Kenwood High.
+- **Hyde Park:** Name a South Shore Line stop.
 - **Chicago:** Name a Chicago pro sports team, past or present.
 - **Wild card:** Name something on the Portillo's menu.
 
@@ -311,6 +311,6 @@ The order of prompts in each `content/verified/<category>.json` file is the cale
 - **Academics:** Name a city in a UChicago class title.
 - **Lore:** Name a prehistoric beast UChicago's Paul Sereno dug up or named.
 - **People:** Name a U.S. senator from Illinois, past or present.
-- **Hyde Park:** Name a South Shore Line stop.
+- **Hyde Park:** Name something you can get at the Chipotle on 53rd.
 - **Chicago:** Name a country you can fly to nonstop from O'Hare.
 - **Wild card:** Name a book Oprah picked for her book club.

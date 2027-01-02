@@ -10312,9 +10312,9 @@
  {
   "id": "campus-gone-building",
   "category": "campus",
-  "prompt": "Name a campus building that isn't there anymore.",
-  "hint": "Torn down, not just closed or sold. Dorms and labs count.",
-  "rule": "Accept any building or stadium of the University (including the 1856 to 1886 university), or owned by it when it came down, that has been demolished. Evidence is a report of demolition, a demolished mark in the library's Photographic Archive (the word Demolished, or a grid code with an added H), or, for Phemister, Whitman and Ingleside, an archive record plus absence from the 2024 campus map. Reject buildings that still stand under another use or owner (Shoreland, Broadview, Blackstone, Maclean, New Grad, Breckinridge, Stony Island, Bartlett Gym, Wyler, Young Memorial), unbuilt proposals, and neighborhood buildings the University never owned.",
+  "prompt": "Name a UChicago building that's gone, closed or sold.",
+  "hint": "Torn down, sold, or no longer a dorm, gym or hospital.",
+  "rule": "Accept (1) any building or stadium the University (including the 1856 to 1886 university) owned or used that has been demolished, on the evidence of a report, the library's Photographic Archive marks, or, for Phemister, Whitman and Ingleside, an archive record plus absence from the 2024 campus map; (2) any building the University sold or handed to someone else, including the apartment buildings sold in 2015 and 2016 and sites it sold and leased back; (3) any building whose original University job ended even if the building still stands: a residence hall that is not on the current housing list, a gym, hospital, library building, school or observatory that shut or moved out, and overseas business school campuses that moved. Reject dorms, gyms and hospitals still in use, unbuilt proposals, departmental library rooms, buildings that only changed academic tenants, and neighborhood buildings the University never owned or used.",
   "checked": "2026-12-31",
   "sources": [
    {
@@ -10376,10 +10376,6 @@
    {
     "url": "https://chicagomaroon.com/?p=1110",
     "title": "More grey city, Chicago Maroon"
-   },
-   {
-    "url": "https://chicagoyimby.com/2023/06/demolition-completes-for-harper-court-phase-2-in-hyde-park.html",
-    "title": "Demolition Completes for Harper Court Phase 2, Chicago YIMBY"
    },
    {
     "url": "https://www.dnainfo.com/chicago/20130403/hyde-park/ronald-reagans-boyhood-home-being-demolished-by-university-of-chicago",
@@ -10462,15 +10458,11 @@
     "title": "Zoller Research Facility, University of Chicago Photographic Archive"
    },
    {
-    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07568.xml",
-    "title": "Social Service Administration Research Center, University of Chicago Photographic Archive"
-   },
-   {
     "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07306.xml",
     "title": "Shanty, University of Chicago Photographic Archive"
    },
    {
-    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-05692.xml",
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-05668.xml",
     "title": "Dallas B. Phemister Hall, University of Chicago Photographic Archive"
    },
    {
@@ -10480,6 +10472,98 @@
    {
     "url": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf2-07439.xml",
     "title": "Snell Hall, From East 2, University of Chicago Photographic Archive"
+   },
+   {
+    "url": "https://mag.uchicago.edu/defunct",
+    "title": "The dorms of yesteryear, University of Chicago Magazine"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=12501",
+    "title": "Construction continues on science building, Chicago Maroon"
+   },
+   {
+    "url": "https://mag.uchicago.edu/node/552",
+    "title": "Campus's newest building, University of Chicago Magazine"
+   },
+   {
+    "url": "https://rebusinessonline.com/?p=80525",
+    "title": "U. of Chicago Building $215M Research Center, REBusinessOnline"
+   },
+   {
+    "url": "https://housing.uchicago.edu/",
+    "title": "Housing & Residence Life, current residence halls"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20151118/hyde-park/u-of-c-selling-three-dorms-retiring-nine-student-houses",
+    "title": "U. of C. Selling Three Dorms, Retiring Nine Student Houses, DNAinfo"
+   },
+   {
+    "url": "https://chicagomaroon.com/?p=7636",
+    "title": "MAC parent company buys Shoreland, Chicago Maroon"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20151009/hyde-park/new-york-firm-snaps-up-all-21-u-of-c-apartment-buildings-for-sale",
+    "title": "New York Firm Snaps Up All 21 U. of C. Apartment Buildings For Sale, DNAinfo"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20170105/hyde-park/u-of-c-sells-home-of-medici-zh-nine-other-buildings-for-549m",
+    "title": "U. of C. Sells Home of Medici, Z&H, Nine Other Buildings For $54.9M, DNAinfo"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20140729/hyde-park/university-of-chicago-sells-harper-court-for-112-million",
+    "title": "University of Chicago Sells Harper Court for $112 Million, DNAinfo"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Yerkes_Observatory",
+    "title": "Yerkes Observatory, Wikipedia"
+   },
+   {
+    "url": "https://chronicle.uchicago.edu/020110/bartlett.shtml",
+    "title": "Bartlett Hall dining commons, University of Chicago Chronicle"
+   },
+   {
+    "url": "https://mbsaa.uchicago.edu/2026/07/evolution-of-the-university-of-chicagos-medical-campus/",
+    "title": "Evolution of the University of Chicago's Medical Campus"
+   },
+   {
+    "url": "https://pediatrics.uchicago.edu/about-landing-page",
+    "title": "About the Department of Pediatrics, University of Chicago"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/forefront/patient-care-articles/uchicago-medicine-celebrates-90-years-of-patient-care",
+    "title": "UChicago Medicine celebrates 90 years of patient care"
+   },
+   {
+    "url": "https://www.uchicagomedicine.org/forefront/news/2002/april/weiss-memorial-hospital-to-enter-joint-venture-with-vanguard-health-systems",
+    "title": "Weiss Memorial Hospital to enter joint venture with Vanguard Health Systems"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Louis_A._Weiss_Memorial_Hospital",
+    "title": "Louis A. Weiss Memorial Hospital, Wikipedia"
+   },
+   {
+    "url": "https://www.dnainfo.com/chicago/20160201/hyde-park/u-of-c-buildings-still-empty-2-years-after-orthogenic-school-leaves",
+    "title": "U. of C. Buildings Still Empty 2 Years After Orthogenic School Leaves, DNAinfo"
+   },
+   {
+    "url": "https://rejournals.com/?p=116700",
+    "title": "Vintage 13-story Hyde Park apartment building sells for $23.45 million, REjournals"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Chicago_Booth_School_of_Business",
+    "title": "University of Chicago Booth School of Business, Wikipedia"
+   },
+   {
+    "url": "https://www.chicagobooth.edu/why-booth/stories/global-expansion",
+    "title": "Amid an Unpredictable Journey, a Steadfast Approach, Chicago Booth"
+   },
+   {
+    "url": "https://chicagobooth.edu/why-booth/stories/london-campus-completion",
+    "title": "London campus completion, Chicago Booth"
+   },
+   {
+    "url": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse21.xml%7C62",
+    "title": "Little Pierce Residence Hall, University of Chicago Photographic Archive"
    }
   ],
   "answers": [
@@ -10495,7 +10579,9 @@
      "peirce tower",
      "pearce tower",
      "pierce dorm",
-     "pierce dining hall"
+     "pierce dining hall",
+     "pierce tower dorm",
+     "old pierce"
     ],
     "src": [
      3,
@@ -10529,13 +10615,37 @@
      "chicago pile 1",
      "cp 1",
      "cp1",
-     "racquets court"
+     "racquets court",
+     "chicago pile",
+     "chicago pile building",
+     "old football field",
+     "football field",
+     "where the pile was",
+     "first nuclear reactor"
     ],
     "src": [
      4,
-     23
+     22
     ],
     "note": "Final capacity 50,000. The Reg covers much of the site."
+   },
+   {
+    "a": "Shoreland Hall",
+    "tier": 10,
+    "aliases": [
+     "shoreland",
+     "the shoreland",
+     "shoreland hotel",
+     "shorland",
+     "shoreline hall",
+     "shoreland dorm",
+     "shore land"
+    ],
+    "src": [
+     45,
+     3
+    ],
+    "note": "Sold for $6 million in 2004. Students kept living there until 2009."
    },
    {
     "a": "Accelerator Building",
@@ -10551,7 +10661,9 @@
      "synchrocyclotron",
      "fermi accelerator",
      "atom smasher",
-     "acelerator building"
+     "acelerator building",
+     "old accelerator",
+     "accelerator lab"
     ],
     "src": [
      6,
@@ -10569,13 +10681,84 @@
      "new dorm",
      "woodward hall",
      "woodword court",
-     "woodard court"
+     "woodard court",
+     "woodward court dorm"
     ],
     "src": [
      3,
-     14
+     14,
+     39
     ],
     "note": "Opened under the name New Dorms. The Booth building took its spot."
+   },
+   {
+    "a": "Broadview Hall",
+    "tier": 30,
+    "aliases": [
+     "broadview",
+     "broadview hotel",
+     "broad view",
+     "broadveiw",
+     "broadview dorm"
+    ],
+    "src": [
+     3,
+     44
+    ]
+   },
+   {
+    "a": "New Graduate Residence Hall",
+    "tier": 30,
+    "aliases": [
+     "new grad",
+     "new graduate",
+     "newgrad",
+     "new grad hall",
+     "1307 e 60th",
+     "new grad dorm",
+     "new graduate hall",
+     "new grad res",
+     "new grad residence hall"
+    ],
+    "src": [
+     3,
+     44
+    ],
+    "note": "Closed as a dorm in 2016, then rebuilt as the Keller Center for Harris."
+   },
+   {
+    "a": "Bartlett Gymnasium",
+    "tier": 30,
+    "aliases": [
+     "bartlett",
+     "bartlett gym",
+     "bartlett hall",
+     "old bartlett gym",
+     "bartlet gym",
+     "barlett",
+     "frank dickinson bartlett gymnasium"
+    ],
+    "src": [
+     50
+    ],
+    "note": "The main athletics center for decades. By 2002 it had a pasta bar."
+   },
+   {
+    "a": "Yerkes Observatory",
+    "tier": 30,
+    "aliases": [
+     "yerkes",
+     "yerkes telescope",
+     "the yerkes",
+     "yerks",
+     "yerkies observatory",
+     "williams bay observatory",
+     "yerkes lab"
+    ],
+    "src": [
+     49
+    ],
+    "note": "Closed in 2018 and handed to a local foundation in 2020."
    },
    {
     "a": "High Energy Physics Building",
@@ -10585,7 +10768,10 @@
      "high energy physics",
      "hep building",
      "high energy physics lab",
-     "high energy building"
+     "high energy building",
+     "hep lab",
+     "hep labs",
+     "high energy physics labs"
     ],
     "src": [
      6,
@@ -10606,7 +10792,9 @@
      "james franck institute",
      "franck institute",
      "jfi",
-     "efi"
+     "efi",
+     "james franck",
+     "research institutes bldg"
     ],
     "src": [
      8,
@@ -10646,7 +10834,9 @@
      "charles mott building",
      "1225 e 60th",
      "motts building",
-     "moot building"
+     "moot building",
+     "mott bldg",
+     "mott center"
     ],
     "src": [
      11
@@ -10671,7 +10861,6 @@
      "old library",
      "original library",
      "temporary library",
-     "old press building",
      "university of chicago gymnasium"
     ],
     "src": [
@@ -10681,21 +10870,103 @@
     "note": "A one story temporary building shared by the library, the Press and both gyms."
    },
    {
-    "a": "Old Harper Court",
+    "a": "Harper Court",
     "tier": 60,
     "aliases": [
-     "harper court",
+     "old harper court",
      "original harper court",
      "harper court shops",
-     "old harper court shopping center",
      "harper court shopping center",
-     "harper ct"
+     "harper ct",
+     "new harper court",
+     "harper court tower"
     ],
     "src": [
      14,
-     15
+     48
     ],
-    "note": "Built for shops and artists pushed off 55th Street by urban renewal."
+    "note": "The old shops were razed. The University sold the new one for $112 million in 2014."
+   },
+   {
+    "a": "Stony Island Hall",
+    "tier": 60,
+    "aliases": [
+     "stony",
+     "stony island",
+     "stoney island",
+     "stoney",
+     "stony island dorm",
+     "stoney island hall"
+    ],
+    "src": [
+     3,
+     43
+    ]
+   },
+   {
+    "a": "Blackstone Hall",
+    "tier": 60,
+    "aliases": [
+     "blackstone",
+     "blackstone dorm",
+     "black stone",
+     "blackstone house"
+    ],
+    "src": [
+     3,
+     44
+    ]
+   },
+   {
+    "a": "Maclean Hall",
+    "tier": 60,
+    "aliases": [
+     "maclean",
+     "mclean",
+     "mclean hall",
+     "maclean house",
+     "mcclean",
+     "maclean dorm",
+     "mac lean"
+    ],
+    "src": [
+     3,
+     44
+    ]
+   },
+   {
+    "a": "Breckinridge Hall",
+    "tier": 60,
+    "aliases": [
+     "breckinridge",
+     "breckenridge",
+     "breck",
+     "eleanor club",
+     "breckinridge house",
+     "brekinridge",
+     "breckenridge hall"
+    ],
+    "src": [
+     44,
+     3
+    ],
+    "note": "Closed as a dorm in 2016 but not put up for sale, because it is on campus."
+   },
+   {
+    "a": "Harper Memorial Library",
+    "tier": 60,
+    "aliases": [
+     "harper library",
+     "old harper library",
+     "harper reading room",
+     "harper memorial",
+     "harper stacks",
+     "william rainey harper library"
+    ],
+    "src": [
+     13
+    ],
+    "note": "It still had 62,000 volumes on open shelves until 2009."
    },
    {
     "a": "Ronald Reagan's boyhood home",
@@ -10712,10 +10983,16 @@
      "ronald reagan",
      "ronald reagan apartment",
      "regan house",
-     "832 e 57th"
+     "832 e 57th",
+     "reagans childhood home",
+     "reagan childhood home",
+     "ronald reagans childhood home",
+     "reagan boyhood home",
+     "reagans home",
+     "childhood home of ronald reagan"
     ],
     "src": [
-     16
+     15
     ],
     "note": "An apartment building at 832 E. 57th. The University bought it in 2004 and razed it in 2013."
    },
@@ -10734,7 +11011,7 @@
      "the old hospital"
     ],
     "src": [
-     17
+     16
     ],
     "note": "Opened in 1916 for railroad workers and the public. It stood at 5800 S. Stony Island."
    },
@@ -10748,10 +11025,11 @@
      "american taxi service",
      "taxi garage",
      "taxi service building",
-     "cab building"
+     "cab building",
+     "taxi"
     ],
     "src": [
-     18
+     17
     ],
     "note": "The University tore it down with no plans for the lot except sod and a fence."
    },
@@ -10765,13 +11043,34 @@
      "the old bookstore",
      "original law school",
      "old campus bookstore",
-     "old university bookstore"
+     "old university bookstore",
+     "old law school building"
     ],
     "src": [
-     25,
+     24,
      1
     ],
     "note": "Lab School, then law school, then bookstore. Gone in 1970."
+   },
+   {
+    "a": "Astronomy and Astrophysics Center",
+    "tier": 85,
+    "aliases": [
+     "aac",
+     "astronomy center",
+     "astrophysics center",
+     "astronomy building",
+     "astro building",
+     "astrophysics building",
+     "astronomy and astrophysics building",
+     "old astronomy building",
+     "astro center"
+    ],
+    "src": [
+     41,
+     42
+    ],
+    "note": "Came down for the Eckhardt Research Center."
    },
    {
     "a": "Lexington Hall",
@@ -10784,7 +11083,7 @@
      "lexington gym"
     ],
     "src": [
-     26,
+     25,
      1,
      0
     ]
@@ -10799,8 +11098,7 @@
      "green wood hall"
     ],
     "src": [
-     27,
-     0
+     26
     ],
     "note": "A dorm for undergrads and transfers at 5400 S. Greenwood, demolished in the mid 1980s."
    },
@@ -10821,10 +11119,12 @@
      "married student housing",
      "veteran housing",
      "quonset huts",
-     "law school prefabs"
+     "law school prefabs",
+     "quonset hut"
     ],
     "src": [
-     19
+     18,
+     1
     ],
     "note": "190 converted barracks for married students. Rent was $45 a month, indoor ice included."
    },
@@ -10842,8 +11142,8 @@
      "ymca college"
     ],
     "src": [
-     20,
-     21
+     19,
+     20
     ]
    },
    {
@@ -10859,10 +11159,12 @@
      "old u of c",
      "original uchicago",
      "stephen douglas hall",
-     "old university"
+     "old university",
+     "dearborn observatory",
+     "old dearborn observatory"
     ],
     "src": [
-     22
+     21
     ],
     "note": "The first try at a university, near 34th and Cottage Grove. Its main building was razed in 1890."
    },
@@ -10881,11 +11183,116 @@
      "ricketts hall"
     ],
     "src": [
-     28,
+     27,
      1,
-     23
+     22
     ],
     "note": "A north and a south building, both for lab animals."
+   },
+   {
+    "a": "Chicago Lying-In Hospital",
+    "tier": 85,
+    "aliases": [
+     "lying in",
+     "lying in hospital",
+     "chicago lying in",
+     "lying inn hospital",
+     "maternity hospital",
+     "old maternity hospital",
+     "laying in hospital"
+    ],
+    "src": [
+     51
+    ],
+    "note": "Babies now arrive at Comer instead."
+   },
+   {
+    "a": "Wyler Children's Hospital",
+    "tier": 85,
+    "aliases": [
+     "wyler",
+     "wyler hospital",
+     "wyler childrens",
+     "wyler pavilion",
+     "wiler",
+     "old childrens hospital",
+     "wyler childrens hospital"
+    ],
+    "src": [
+     52
+    ]
+   },
+   {
+    "a": "Weiss Memorial Hospital",
+    "tier": 85,
+    "aliases": [
+     "weiss",
+     "weiss hospital",
+     "louis a weiss memorial hospital",
+     "louis weiss",
+     "wise memorial hospital",
+     "weis hospital"
+    ],
+    "src": [
+     54,
+     55
+    ],
+    "note": "A 2002 deal gave a hospital chain control. The University kept a 20 percent stake."
+   },
+   {
+    "a": "Old Orthogenic School",
+    "tier": 85,
+    "aliases": [
+     "orthogenic school",
+     "orthogenic",
+     "shankman orthogenic school",
+     "sonia shankman orthogenic school",
+     "hyde park day school",
+     "ryder divinity house",
+     "1375 e 60th"
+    ],
+    "src": [
+     56
+    ],
+    "note": "Security guards posted there in 2016 did not know what it had been."
+   },
+   {
+    "a": "The Piccadilly",
+    "tier": 85,
+    "aliases": [
+     "piccadilly",
+     "picadilly",
+     "piccadilly hotel",
+     "piccadilly apartments",
+     "the picadilly",
+     "5107 s blackstone"
+    ],
+    "src": [
+     47,
+     20
+    ],
+    "note": "A 12 story tower the University bought as housing for married students."
+   },
+   {
+    "a": "Medici bakery block on 57th",
+    "tier": 85,
+    "aliases": [
+     "medici bakery",
+     "medici building",
+     "medici",
+     "the med",
+     "noodles etc",
+     "noodles",
+     "z and h",
+     "zaleski and horvath",
+     "cemitas pueblas",
+     "57th street storefronts",
+     "1327 e 57th"
+    ],
+    "src": [
+     47
+    ],
+    "note": "Sold in 2016 with Noodles Etc. The Medici restaurant itself was never the University's."
    },
    {
     "a": "Visual Sciences Center",
@@ -10898,10 +11305,11 @@
      "meat institute",
      "the meat institute",
      "experimental biology",
-     "visual sciences building"
+     "visual sciences building",
+     "visual science"
     ],
     "src": [
-     29
+     28
     ],
     "note": "The archive also files this one under American Meat Institute."
    },
@@ -10918,10 +11326,28 @@
      "metallurgical laboratory",
      "metallurgical lab",
      "new chemistry lab",
-     "manhattan project lab"
+     "manhattan project lab",
+     "chemistry annex",
+     "chem annex",
+     "new chem annex",
+     "manhattan project building"
     ],
     "src": [
-     23
+     22
+    ]
+   },
+   {
+    "a": "Low Temperature Laboratory",
+    "tier": 100,
+    "aliases": [
+     "low temp lab",
+     "low temp",
+     "low temp building",
+     "low temperature lab",
+     "low temperature building"
+    ],
+    "src": [
+     42
     ]
    },
    {
@@ -10939,7 +11365,7 @@
      "the greenhouses"
     ],
     "src": [
-     30
+     29
     ]
    },
    {
@@ -10948,7 +11374,6 @@
     "aliases": [
      "old power plant",
      "shop building",
-     "the shop",
      "old shop",
      "storehouse",
      "powerhouse",
@@ -10958,7 +11383,7 @@
      "shops building"
     ],
     "src": [
-     31
+     30
     ],
     "note": "A power plant, then a storehouse. Taken down from 1983 to make way for Crerar."
    },
@@ -10975,7 +11400,7 @@
      "computational center"
     ],
     "src": [
-     32,
+     31,
      0
     ]
    },
@@ -10989,7 +11414,7 @@
      "kimbark school"
     ],
     "src": [
-     33,
+     32,
      0
     ]
    },
@@ -11004,7 +11429,7 @@
      "beatrice hall"
     ],
     "src": [
-     34,
+     33,
      0
     ],
     "note": "The first women's dorm was a hotel at 57th and Dorchester, for 1892 to 1893."
@@ -11022,22 +11447,7 @@
      "zoller laboratory"
     ],
     "src": [
-     35,
-     0
-    ]
-   },
-   {
-    "a": "SSA Research Center",
-    "tier": 100,
-    "aliases": [
-     "social service administration research center",
-     "ssa research",
-     "ssa research building",
-     "social service research center",
-     "crown family research center"
-    ],
-    "src": [
-     36,
+     34,
      0
     ]
    },
@@ -11053,7 +11463,7 @@
      "tennis shack"
     ],
     "src": [
-     37,
+     35,
      0
     ],
     "note": "A small structure beside the Ingleside tennis courts. The archive really does call it that."
@@ -11072,8 +11482,9 @@
      "interns housing"
     ],
     "src": [
-     38,
-     2
+     36,
+     2,
+     40
     ],
     "note": "An apartment house for hospital interns and residents at 57th and Drexel."
    },
@@ -11090,8 +11501,9 @@
      "witman lab"
     ],
     "src": [
-     39,
-     2
+     37,
+     2,
+     40
     ]
    },
    {
@@ -11107,7 +11519,7 @@
      "boiler room"
     ],
     "src": [
-     40
+     38
     ],
     "note": "A small building beside Snell, replaced by the power plant of 1902."
    },
@@ -11122,7 +11534,261 @@
      "small field house"
     ],
     "src": [
-     24
+     23
+    ]
+   },
+   {
+    "a": "Bobs Roberts Memorial Hospital",
+    "tier": 100,
+    "aliases": [
+     "bobs roberts",
+     "bob roberts",
+     "bob roberts hospital",
+     "bobs roberts hospital",
+     "bobs robert"
+    ],
+    "src": [
+     53,
+     52
+    ]
+   },
+   {
+    "a": "The Cloisters",
+    "tier": 100,
+    "aliases": [
+     "cloisters",
+     "cloister",
+     "the cloister",
+     "cloisters apartments",
+     "5801 s dorchester"
+    ],
+    "src": [
+     57
+    ],
+    "note": "Sold to the Baptist Theological Union in 1961. Allan Bloom and Lorado Taft lived there."
+   },
+   {
+    "a": "The Shelbyrne",
+    "tier": 100,
+    "aliases": [
+     "shelbyrne",
+     "shelburne",
+     "shelbourne",
+     "shelburn",
+     "5110 s kenwood",
+     "5104 s kenwood"
+    ],
+    "src": [
+     47
+    ]
+   },
+   {
+    "a": "The Carlson",
+    "tier": 100,
+    "aliases": [
+     "carlson",
+     "carlson apartments",
+     "carlson building",
+     "1401 e hyde park blvd"
+    ],
+    "src": [
+     47
+    ]
+   },
+   {
+    "a": "Harper Crest",
+    "tier": 100,
+    "aliases": [
+     "harpercrest",
+     "harper crest apartments",
+     "5345 s harper"
+    ],
+    "src": [
+     47
+    ]
+   },
+   {
+    "a": "Grad housing sold to Pioneer",
+    "tier": 100,
+    "aliases": [
+     "grad housing",
+     "graduate housing",
+     "graduate student housing",
+     "grad student housing",
+     "grad apartments",
+     "grad student apartments",
+     "pioneer apartments",
+     "5514 s blackstone",
+     "5532 s kenwood",
+     "5316 s dorchester",
+     "5220 s kenwood",
+     "5125 s kenwood",
+     "5118 s dorchester",
+     "1215 e hyde park blvd",
+     "5428 s kimbark",
+     "5410 s ridgewood",
+     "5233 s greenwood",
+     "5330 s blackstone",
+     "5455 s blackstone",
+     "5447 s woodlawn",
+     "5439 s woodlawn"
+    ],
+    "src": [
+     46,
+     47
+    ],
+    "note": "19 buildings went to one New York firm in 2015. A second batch followed in 2016."
+   },
+   {
+    "a": "Foster Hall",
+    "tier": 100,
+    "aliases": [
+     "foster",
+     "nancy foster hall",
+     "foster dorm",
+     "nancy foster"
+    ],
+    "src": [
+     20,
+     39
+    ],
+    "note": "Now full of offices. It stopped being a full dorm in the late 1950s."
+   },
+   {
+    "a": "Kelly, Green and Beecher Halls",
+    "tier": 100,
+    "aliases": [
+     "kelly",
+     "kelly hall",
+     "green",
+     "green hall",
+     "beecher",
+     "beecher hall",
+     "kelly beecher green",
+     "kelly green beecher",
+     "c group"
+    ],
+    "src": [
+     20,
+     39
+    ]
+   },
+   {
+    "a": "Gates-Blake Hall",
+    "tier": 100,
+    "aliases": [
+     "gates blake",
+     "gates",
+     "blake",
+     "gates hall",
+     "blake hall",
+     "gates blake dorm"
+    ],
+    "src": [
+     20,
+     39
+    ]
+   },
+   {
+    "a": "Goodspeed Hall",
+    "tier": 100,
+    "aliases": [
+     "goodspeed",
+     "good speed",
+     "goodspeed dorm"
+    ],
+    "src": [
+     20
+    ],
+    "note": "Dropped as a Divinity School dorm in 1937 and given to the art department."
+   },
+   {
+    "a": "Harper Surf",
+    "tier": 100,
+    "aliases": [
+     "the harper surf",
+     "harpersurf",
+     "harper surf building",
+     "harper surf dorm",
+     "harper surf apartments"
+    ],
+    "src": [
+     20,
+     43
+    ]
+   },
+   {
+    "a": "Max Mason Hall",
+    "tier": 100,
+    "aliases": [
+     "max mason",
+     "mason hall",
+     "mason",
+     "max mason dorm"
+    ],
+    "src": [
+     20,
+     43
+    ]
+   },
+   {
+    "a": "Little Pierce",
+    "tier": 100,
+    "aliases": [
+     "small pierce",
+     "little pierce hall",
+     "little pierce residence hall",
+     "mini pierce"
+    ],
+    "src": [
+     61,
+     43
+    ]
+   },
+   {
+    "a": "Booth's Singapore campus",
+    "tier": 100,
+    "aliases": [
+     "booth singapore",
+     "singapore campus",
+     "singapore",
+     "house of tan yeok nee",
+     "tan yeok nee",
+     "booth asia campus"
+    ],
+    "src": [
+     58,
+     59
+    ]
+   },
+   {
+    "a": "Booth's Barcelona campus",
+    "tier": 100,
+    "aliases": [
+     "booth barcelona",
+     "barcelona campus",
+     "barcelona",
+     "booth spain",
+     "booth europe campus"
+    ],
+    "src": [
+     59
+    ],
+    "note": "The school's first campus abroad, opened in 1994."
+   },
+   {
+    "a": "Booth's old London campus",
+    "tier": 100,
+    "aliases": [
+     "old london campus",
+     "old booth london",
+     "25 basinghall street",
+     "basinghall street",
+     "basinghall",
+     "booth london"
+    ],
+    "src": [
+     60
     ]
    }
   ]

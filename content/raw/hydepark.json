@@ -22410,26 +22410,70 @@
  {
   "id": "hydepark-obama-playlist",
   "category": "hydepark",
-  "prompt": "Name an artist on one of Obama's last two summer playlists.",
-  "hint": "Summer 2024 and 2026. Featured artists count.",
-  "rule": "Accept any artist credited, as lead, co-lead or featured guest, on a song in Barack Obama's summer 2024 playlist (44 songs) or summer 2026 playlist (46 songs). There was no summer 2025 playlist. Reject artists who are only on his year-end favorites lists or on earlier summer playlists, and songwriters, producers or samples that the lists do not credit.",
+  "prompt": "Name an artist on an Obama summer or year-end playlist.",
+  "hint": "Any year, 2015 to 2026. Featured artists count.",
+  "rule": "Accept any artist credited, as lead, co-lead or featured guest, on a song in one of Barack Obama's published summer playlists (2015, 2016, 2019, 2020, 2021, 2022, 2023, 2024, 2026) or year-end favorite music lists (2017 through 2026). There was no summer list in 2017, 2018 or 2025. A band member's name counts as the band. Reject artists who are only on his other lists (workout, Christmas, memoir, museum), and songwriters, producers, remixers or samples that the lists do not credit.",
   "checked": "2026-12-31",
   "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barack_Obama%27s_summer_playlist",
+    "title": "Barack Obama's summer playlist, every list 2015 to 2026, Wikipedia"
+   },
+   {
+    "url": "https://obamawhitehouse.archives.gov/blog/2015/08/14/white-house-just-joined-spotify-listen-presidents-summer-playlist",
+    "title": "The President's summer playlist 2015, White House archives"
+   },
+   {
+    "url": "https://obamawhitehouse.archives.gov/blog/2016/08/10/listen-president-obamas-summer-playlist",
+    "title": "The President's summer playlist 2016, White House archives"
+   },
+   {
+    "url": "https://stereogum.com/1976963/barack-obama-shares-his-favorite-songs-of-2017/news",
+    "title": "Barack Obama shares his favorite songs of 2017, Stereogum"
+   },
+   {
+    "url": "https://www.okayplayer.com/barack-obama-lists-his-favorite-songs-books-and-films-of-2018/556810",
+    "title": "Barack Obama lists his favorite songs of 2018, Okayplayer"
+   },
+   {
+    "url": "https://stereogum.com/2068626/barack-obama-favorite-music-2019/news",
+    "title": "Barack Obama shares his favorite songs of 2019, Stereogum"
+   },
+   {
+    "url": "https://www.myjoyonline.com/wizkid-and-another-nigerian-artiste-featured-in-obamas-favourite-music-list/",
+    "title": "Obama's favourite music of 2020, full list, MyJoyOnline"
+   },
+   {
+    "url": "https://www.brooklynvegan.com/barack-obamas-favorite-songs-of-2021-include-mitski-the-war-on-drugs-parquet-courts-more/",
+    "title": "Barack Obama's favorite songs of 2021, BrooklynVegan"
+   },
+   {
+    "url": "https://www.nme.com/news/music/barack-obama-names-kendrick-lamar-beyonce-sza-and-more-among-favourite-songs-of-2022-3371216",
+    "title": "Barack Obama's favourite songs of 2022, NME"
+   },
+   {
+    "url": "https://www.nme.com/news/music/barack-obama-names-beyonce-stormzy-mitski-and-more-among-favourite-songs-of-2023-3564025",
+    "title": "Barack Obama's favourite songs of 2023, NME"
+   },
    {
     "url": "https://www.obama.org/stories/president-obamas-favorite-books-and-music-summer-2024/",
     "title": "President Obama's favorite books and music, summer 2024, Obama Foundation"
    },
    {
-    "url": "https://theneedledrop.com/news/barack-obama-shares-his-summer-2024-playlist/",
-    "title": "Barack Obama shares his summer 2024 playlist, The Needle Drop"
+    "url": "https://www.nme.com/news/music/kendrick-lamar-fontaines-d-c-among-barack-obamas-favourite-music-of-2024-3824205",
+    "title": "Barack Obama's favourite music of 2024, NME"
    },
    {
-    "url": "https://americansongwriter.com/barack-obama-reveals-his-summer-playlist-including-the-late-glen-hansard-noah-kahan-charley-crockett-and-more/",
-    "title": "Barack Obama's full summer 2026 playlist, American Songwriter"
+    "url": "https://www.obama.org/stories/favorites-2025/",
+    "title": "President Obama's favorites of 2025, Obama Foundation"
    },
    {
-    "url": "https://www.hola.com/us/entertainment/20260731915897/barack-obama-summer-playlist-2026/",
-    "title": "Barack Obama's summer playlist 2026, Hola"
+    "url": "https://www.obama.org/stories/president-obama-summer-favorites-2026/",
+    "title": "President Obama's summer favorites 2026, Obama Foundation"
+   },
+   {
+    "url": "https://www.nme.com/news/music/these-are-barack-obamas-favourite-songs-movies-and-books-of-2026-3978361",
+    "title": "Barack Obama's favourite songs, movies and books of 2026, NME"
    },
    {
     "url": "https://en.wikipedia.org/wiki/Earth,_Wind_%26_Fire",
@@ -22452,8 +22496,28 @@
     "title": "Digable Planets, Wikipedia"
    },
    {
+    "url": "https://americansongwriter.com/barack-obama-reveals-his-summer-playlist-including-the-late-glen-hansard-noah-kahan-charley-crockett-and-more/",
+    "title": "Barack Obama's full summer 2026 playlist, American Songwriter"
+   },
+   {
+    "url": "https://www.hola.com/us/entertainment/20260731915897/barack-obama-summer-playlist-2026/",
+    "title": "Barack Obama's summer playlist 2026, Hola"
+   },
+   {
     "url": "https://thegrio.com/2026/07/30/barack-obama-2026-summer-playlist-doechii-drake-black-music/",
     "title": "Barack Obama shares 2026 summer playlist, theGrio"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Silk_Sonic",
+    "title": "Silk Sonic, Wikipedia"
+   },
+   {
+    "url": "https://www.rollingstone.com/music/music-news/barack-obama-summer-playlist-2022-beyonce-bad-bunny-fatboy-slim-1388426/",
+    "title": "Barack Obama's summer playlist 2022, Rolling Stone"
+   },
+   {
+    "url": "https://www.rollingstone.com/music/music-news/barack-obama-favorite-music-2024-billie-eilish-kendrick-lamar-beyonce-1235214244/",
+    "title": "Barack Obama's favorite music of 2024, Rolling Stone"
    }
   ],
   "answers": [
@@ -22467,10 +22531,11 @@
      "drizzy drake"
     ],
     "src": [
-     2,
-     3
+     0,
+     12,
+     13
     ],
-    "note": "He picked Ran to Atlanta, which brings along Future and Molly Santana."
+    "note": "Nokia made the 2025 year-end list."
    },
    {
     "a": "Beyoncé",
@@ -22485,37 +22550,78 @@
     ],
     "src": [
      0,
-     1
+     1,
+     3,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     14
     ],
-    "note": "Texas Hold 'Em sits second to last on the 2024 list."
+    "note": "She is on 12 of his 19 lists, more than anyone else."
+   },
+   {
+    "a": "Kendrick Lamar",
+    "tier": 10,
+    "aliases": [
+     "kendrick",
+     "k dot",
+     "kdot",
+     "kendrik lamar",
+     "kung fu kenny",
+     "kendrick lamarr",
+     "lamar"
+    ],
+    "src": [
+     0,
+     3,
+     4,
+     8,
+     9,
+     11,
+     12,
+     25
+    ],
+    "note": "For 2024 he chose Squabble Up over Not Like Us."
    },
    {
     "a": "SZA",
-    "tier": 10,
+    "tier": 30,
     "aliases": [
      "solana rowe",
      "siza",
      "scissa"
     ],
     "src": [
-     2,
-     3
+     0,
+     3,
+     8,
+     12,
+     13
     ],
     "note": "On the 2026 list with Doechii, for Girl, Get Up."
    },
    {
     "a": "The Beatles",
-    "tier": 10,
+    "tier": 30,
     "aliases": [
      "beatles",
      "beetles",
      "the beetles",
      "beatels",
-     "fab four"
+     "fab four",
+     "paul mccartney",
+     "john lennon",
+     "ringo starr",
+     "mccartney",
+     "lennon",
+     "ringo"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ],
     "note": "Revolution is the one a former president chose."
    },
@@ -22530,7 +22636,11 @@
     ],
     "src": [
      0,
-     1
+     4,
+     6,
+     7,
+     8,
+     10
     ]
    },
    {
@@ -22546,7 +22656,8 @@
     ],
     "src": [
      0,
-     1
+     10,
+     11
     ]
    },
    {
@@ -22562,7 +22673,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "He picked 365, not 360."
    },
@@ -22580,7 +22691,9 @@
     ],
     "src": [
      0,
-     1
+     6,
+     9,
+     10
     ]
    },
    {
@@ -22593,10 +22706,14 @@
      "noah cahan"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14,
+     20,
+     21,
+     22
     ],
-    "note": "He wrote on X that he could finally rest."
+    "note": "After making the list, he wrote on X that he could finally rest."
    },
    {
     "a": "Doechii",
@@ -22610,8 +22727,8 @@
      "doechee"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -22626,36 +22743,10 @@
     ],
     "src": [
      0,
-     1
+     10,
+     11
     ],
     "note": "A Bar Song (Tipsy) opened the 2024 list."
-   },
-   {
-    "a": "Future",
-    "tier": 30,
-    "aliases": [
-     "nayvadius",
-     "future hendrix",
-     "pluto"
-    ],
-    "src": [
-     2,
-     3
-    ]
-   },
-   {
-    "a": "Marvin Gaye",
-    "tier": 30,
-    "aliases": [
-     "marvin gay",
-     "gaye",
-     "marvin"
-    ],
-    "src": [
-     2,
-     3
-    ],
-    "note": "Yes, it was Let's Get It On."
    },
    {
     "a": "The Rolling Stones",
@@ -22668,66 +22759,10 @@
     ],
     "src": [
      0,
-     1
+     1,
+     10
     ],
     "note": "The 2024 list specifies the mono version of Satisfaction."
-   },
-   {
-    "a": "Coldplay",
-    "tier": 30,
-    "aliases": [
-     "cold play",
-     "chris martin",
-     "coldplay band"
-    ],
-    "src": [
-     2,
-     3
-    ]
-   },
-   {
-    "a": "Johnny Cash",
-    "tier": 30,
-    "aliases": [
-     "cash",
-     "man in black",
-     "jonny cash",
-     "johnny kash"
-    ],
-    "src": [
-     2,
-     3
-    ]
-   },
-   {
-    "a": "David Bowie",
-    "tier": 30,
-    "aliases": [
-     "bowie",
-     "ziggy stardust",
-     "david bowey",
-     "davey bowie"
-    ],
-    "src": [
-     2,
-     3
-    ]
-   },
-   {
-    "a": "2Pac",
-    "tier": 30,
-    "aliases": [
-     "tupac",
-     "two pac",
-     "tupac shakur",
-     "2 pac",
-     "pac",
-     "makaveli"
-    ],
-    "src": [
-     0,
-     1
-    ]
    },
    {
     "a": "Bob Marley and the Wailers",
@@ -22741,12 +22776,637 @@
     ],
     "src": [
      0,
+     1,
+     10
+    ]
+   },
+   {
+    "a": "Stevie Wonder",
+    "tier": 30,
+    "aliases": [
+     "stevie",
+     "steve wonder",
+     "stevie wonders",
+     "little stevie wonder"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Another Star was on the first Summer Day list in 2015."
+   },
+   {
+    "a": "Frank Ocean",
+    "tier": 30,
+    "aliases": [
+     "frank",
+     "ocean",
+     "franc ocean",
+     "frankie ocean"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     5
+    ],
+    "note": "Chanel, Cayendo and In My Room all made a list, in different years."
+   },
+   {
+    "a": "Jay-Z",
+    "tier": 30,
+    "aliases": [
+     "jay z",
+     "jayz",
+     "jay zee",
+     "hov",
+     "hova",
+     "shawn carter",
+     "jigga"
+    ],
+    "src": [
+     0,
+     2,
+     3
+    ],
+    "note": "His 2016 entry was called So Ambitious."
+   },
+   {
+    "a": "Chance the Rapper",
+    "tier": 30,
+    "aliases": [
+     "chance",
+     "chance rapper",
+     "chano",
+     "chancellor bennett",
+     "lil chano"
+    ],
+    "src": [
+     0,
+     2,
+     3,
+     4,
+     12
+    ],
+    "note": "In 2016 Acid Rain went on the nighttime list, not the daytime one."
+   },
+   {
+    "a": "Rihanna",
+    "tier": 30,
+    "aliases": [
+     "riri",
+     "rhianna",
+     "rihana",
+     "rhianna fenty",
+     "robyn fenty",
+     "fenty"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Desperado made the summer 2021 list."
+   },
+   {
+    "a": "Bruce Springsteen",
+    "tier": 30,
+    "aliases": [
+     "springsteen",
+     "the boss",
+     "bruce springstein",
+     "bruce springstien",
+     "springstein",
+     "bruce"
+    ],
+    "src": [
+     0,
+     3,
+     5,
+     6,
+     12,
+     14
+    ],
+    "note": "The 2017 year-end list had a bonus slot, and it went to Born in the U.S.A."
+   },
+   {
+    "a": "Lizzo",
+    "tier": 30,
+    "aliases": [
+     "lizo",
+     "lizzo flute",
+     "melissa jefferson"
+    ],
+    "src": [
+     0,
+     5,
+     7,
+     8
+    ],
+    "note": "He put Juice on both the summer and year-end lists in 2019."
+   },
+   {
+    "a": "Harry Styles",
+    "tier": 30,
+    "aliases": [
+     "harry",
+     "harry style",
+     "styles",
+     "harry stiles"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Music for a Sushi Restaurant, summer 2022."
+   },
+   {
+    "a": "Lady Gaga",
+    "tier": 30,
+    "aliases": [
+     "gaga",
+     "ladygaga",
+     "stefani germanotta",
+     "lady ga ga"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Chappell Roan",
+    "tier": 30,
+    "aliases": [
+     "chappell",
+     "chapell roan",
+     "chappel roan",
+     "chapel roan",
+     "roan",
+     "kayleigh rose"
+    ],
+    "src": [
+     12
+    ],
+    "note": "The Giver made the 2025 year-end list."
+   },
+   {
+    "a": "Olivia Dean",
+    "tier": 30,
+    "aliases": [
+     "olivia deen",
+     "olivia deane"
+    ],
+    "src": [
+     12,
+     14
+    ],
+    "note": "Nice to Each Other sat at the top of the 2025 year-end list."
+   },
+   {
+    "a": "Travis Scott",
+    "tier": 30,
+    "aliases": [
+     "travis",
+     "la flame",
+     "travi scott",
+     "travis scot",
+     "cactus jack"
+    ],
+    "src": [
+     3,
+     5,
+     6,
+     11,
+     12
+    ]
+   },
+   {
+    "a": "Cardi B",
+    "tier": 30,
+    "aliases": [
+     "cardi",
+     "cardib",
+     "cardy b",
+     "belcalis"
+    ],
+    "src": [
+     4,
+     7
+    ]
+   },
+   {
+    "a": "Lil Nas X",
+    "tier": 30,
+    "aliases": [
+     "lil nas",
+     "lilnasx",
+     "little nas x",
+     "montero",
+     "lil nasx"
+    ],
+    "src": [
+     0,
+     5,
+     7
+    ],
+    "note": "Old Town Road made the summer and year-end lists in 2019, both times as the remix."
+   },
+   {
+    "a": "Aretha Franklin",
+    "tier": 30,
+    "aliases": [
+     "aretha",
+     "areatha franklin",
+     "aretha franklyn",
+     "queen of soul"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ],
+    "note": "Rock Steady was on the lists in both 2015 and 2016."
+   },
+   {
+    "a": "Prince",
+    "tier": 30,
+    "aliases": [
+     "the artist formerly known as prince",
+     "prince rogers nelson",
+     "prince and the revolution",
+     "the purple one"
+    ],
+    "src": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Frank Sinatra",
+    "tier": 30,
+    "aliases": [
+     "sinatra",
+     "ol blue eyes",
+     "frank sanatra",
+     "frank sinatra jr"
+    ],
+    "src": [
+     0,
      1
     ]
    },
    {
-    "a": "Bob Dylan",
+    "a": "J. Cole",
     "tier": 30,
+    "aliases": [
+     "j cole",
+     "jcole",
+     "jermaine cole",
+     "cole",
+     "jay cole"
+    ],
+    "src": [
+     0,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Mitski",
+    "tier": 30,
+    "aliases": [
+     "mitsky",
+     "mitski miyawaki",
+     "miski"
+    ],
+    "src": [
+     7,
+     9,
+     14
+    ],
+    "note": "The Only Heartbreaker topped the 2021 year-end list."
+   },
+   {
+    "a": "Mac Miller",
+    "tier": 30,
+    "aliases": [
+     "mac",
+     "macmiller",
+     "larry fisherman",
+     "mac millar"
+    ],
+    "src": [
+     0,
+     6,
+     14
+    ]
+   },
+   {
+    "a": "Childish Gambino",
+    "tier": 30,
+    "aliases": [
+     "donald glover",
+     "gambino",
+     "childish gambinos",
+     "childish bambino"
+    ],
+    "src": [
+     0
+    ],
+    "note": "12.38 is the title of his summer 2020 song."
+   },
+   {
+    "a": "Nicki Minaj",
+    "tier": 30,
+    "aliases": [
+     "nicki",
+     "nikki minaj",
+     "nicky minaj",
+     "minaj",
+     "onika"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ice Spice",
+    "tier": 30,
+    "aliases": [
+     "icespice",
+     "isis gaston",
+     "ice spyce"
+    ],
+    "src": [
+     0
+    ],
+    "note": "She and Nicki Minaj made the summer 2023 list with Princess Diana."
+   },
+   {
+    "a": "Silk Sonic",
+    "tier": 30,
+    "aliases": [
+     "bruno mars",
+     "bruno",
+     "silksonic",
+     "an evening with silk sonic",
+     "bruno mars and anderson paak"
+    ],
+    "src": [
+     0,
+     23
+    ],
+    "note": "A duo of Bruno Mars and Anderson .Paak. In 2021 he chose Leave the Door Open."
+   },
+   {
+    "a": "Justin Timberlake",
+    "tier": 30,
+    "aliases": [
+     "timberlake",
+     "jt",
+     "justin timberlak",
+     "justin timberlane"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Alicia Keys",
+    "tier": 30,
+    "aliases": [
+     "alicia",
+     "alisha keys",
+     "alicia keyes",
+     "alecia keys"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "John Legend",
+    "tier": 30,
+    "aliases": [
+     "legend",
+     "john legand",
+     "john legends",
+     "john stephens"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Dua Lipa",
+    "tier": 30,
+    "aliases": [
+     "dua",
+     "dualipa",
+     "dua leepa",
+     "dua lippa"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Lauryn Hill",
+    "tier": 30,
+    "aliases": [
+     "ms lauryn hill",
+     "lauren hill",
+     "ms lauren hill",
+     "lauryn",
+     "l boogie"
+    ],
+    "src": [
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "a": "Rosalía",
+    "tier": 30,
+    "aliases": [
+     "rosalia",
+     "rosalia vila",
+     "la rosalia",
+     "rosaliaa"
+    ],
+    "src": [
+     0,
+     5,
+     8,
+     12
+    ],
+    "note": "Con Altura made both of his 2019 lists."
+   },
+   {
+    "a": "Luke Combs",
+    "tier": 30,
+    "aliases": [
+     "combs",
+     "luke comb",
+     "luke combes",
+     "luke coombs"
+    ],
+    "src": [
+     0,
+     14
+    ],
+    "note": "Fast Car made the summer 2023 list."
+   },
+   {
+    "a": "Chris Stapleton",
+    "tier": 30,
+    "aliases": [
+     "stapleton",
+     "chris stapelton",
+     "chris stapletin",
+     "cris stapleton"
+    ],
+    "src": [
+     3,
+     6
+    ]
+   },
+   {
+    "a": "Zach Bryan",
+    "tier": 30,
+    "aliases": [
+     "zack bryan",
+     "zach brian",
+     "zac bryan",
+     "zach bryant"
+    ],
+    "src": [
+     8,
+     9
+    ]
+   },
+   {
+    "a": "Central Cee",
+    "tier": 30,
+    "aliases": [
+     "central c",
+     "cench",
+     "centralcee",
+     "central see"
+    ],
+    "src": [
+     9,
+     11
+    ]
+   },
+   {
+    "a": "Gracie Abrams",
+    "tier": 30,
+    "aliases": [
+     "gracie",
+     "abrams",
+     "gracey abrams",
+     "gracie abram"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Future",
+    "tier": 60,
+    "aliases": [
+     "nayvadius",
+     "future hendrix",
+     "pluto"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "Marvin Gaye",
+    "tier": 60,
+    "aliases": [
+     "marvin gay",
+     "gaye",
+     "marvin"
+    ],
+    "src": [
+     0,
+     13
+    ],
+    "note": "Let's Get It On made the summer 2026 list."
+   },
+   {
+    "a": "Coldplay",
+    "tier": 60,
+    "aliases": [
+     "cold play",
+     "chris martin",
+     "coldplay band"
+    ],
+    "src": [
+     0,
+     1,
+     13
+    ],
+    "note": "Paradise in 2015, Charlie Brown in 2026."
+   },
+   {
+    "a": "Johnny Cash",
+    "tier": 60,
+    "aliases": [
+     "cash",
+     "man in black",
+     "jonny cash",
+     "johnny kash"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "David Bowie",
+    "tier": 60,
+    "aliases": [
+     "bowie",
+     "ziggy stardust",
+     "david bowey",
+     "davey bowie"
+    ],
+    "src": [
+     0,
+     13
+    ]
+   },
+   {
+    "a": "2Pac",
+    "tier": 60,
+    "aliases": [
+     "tupac",
+     "two pac",
+     "tupac shakur",
+     "2 pac",
+     "pac",
+     "makaveli",
+     "tupak"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "Bob Dylan",
+    "tier": 60,
     "aliases": [
      "dylan",
      "bob dillon",
@@ -22755,13 +23415,15 @@
     ],
     "src": [
      0,
-     1
+     1,
+     6,
+     10
     ],
-    "note": "Of all the Dylan songs, he picked Silvio."
+    "note": "On six of the lists. The 2024 pick was Silvio."
    },
    {
     "a": "Tyla",
-    "tier": 30,
+    "tier": 60,
     "aliases": [
      "tila",
      "tyla water",
@@ -22770,11 +23432,13 @@
     ],
     "src": [
      0,
-     1,
-     2,
-     3
+     9,
+     10,
+     11,
+     13,
+     14
     ],
-    "note": "The only artist on both lists."
+    "note": "She made the summer lists of 2024 and 2026."
    },
    {
     "a": "The Strokes",
@@ -22785,8 +23449,9 @@
      "julian casablancas"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -22798,8 +23463,8 @@
      "raye uk"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ],
     "note": "Her song is titled Where Is My Husband!"
    },
@@ -22813,8 +23478,11 @@
      "hosier"
     ],
     "src": [
-     2,
-     3
+     0,
+     4,
+     11,
+     13,
+     14
     ],
     "note": "A guest on Rubber Band Man by Mumford & Sons."
    },
@@ -22828,8 +23496,9 @@
      "marcus mumford"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -22843,7 +23512,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "On the 2024 list as a guest on No Diggity."
    },
@@ -22858,8 +23527,9 @@
     ],
     "src": [
      0,
-     1,
-     7
+     2,
+     10,
+     18
     ],
     "note": "Chicago rapper. As a kid he was a ball boy for the Bulls."
    },
@@ -22875,7 +23545,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -22888,9 +23558,12 @@
      "naz"
     ],
     "src": [
+     0,
      2,
-     3
-    ]
+     7,
+     13
+    ],
+    "note": "As We Enter, The World Is Yours and Road to Zion all made summer lists."
    },
    {
     "a": "Morgan Wallen",
@@ -22902,7 +23575,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "A guest on Moneybagg Yo's Whiskey Whiskey."
    },
@@ -22916,7 +23589,11 @@
     ],
     "src": [
      0,
-     1
+     6,
+     10,
+     11,
+     12,
+     14
     ]
    },
    {
@@ -22931,9 +23608,9 @@
      "maurice white"
     ],
     "src": [
-     2,
-     3,
-     4
+     0,
+     13,
+     15
     ],
     "note": "Formed in Chicago in 1969."
    },
@@ -22947,8 +23624,11 @@
      "sheryl"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     20,
+     21,
+     22
     ],
     "note": "She called his pick a deep deep cut from her second record."
    },
@@ -22961,8 +23641,10 @@
      "eunice waymon"
     ],
     "src": [
+     0,
+     1,
      2,
-     3
+     13
     ]
    },
    {
@@ -22974,8 +23656,8 @@
      "neil"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -22987,8 +23669,8 @@
      "police band"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -23001,8 +23683,9 @@
      "temps"
     ],
     "src": [
-     2,
-     3
+     0,
+     1,
+     13
     ]
    },
    {
@@ -23016,7 +23699,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23026,12 +23709,11 @@
      "tribe called quest",
      "atcq",
      "tribe",
-     "q tip",
      "a tribe"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -23041,12 +23723,13 @@
      "chaka",
      "chaka kahn",
      "chaka con",
-     "chaka kan"
+     "chaka kan",
+     "rufus and chaka khan"
     ],
     "src": [
-     2,
-     3,
-     5
+     0,
+     13,
+     16
     ],
     "note": "Raised around Hyde Park."
    },
@@ -23060,7 +23743,8 @@
     ],
     "src": [
      0,
-     1
+     10,
+     11
     ]
    },
    {
@@ -23073,7 +23757,10 @@
     ],
     "src": [
      0,
-     1
+     6,
+     9,
+     10,
+     14
     ]
    },
    {
@@ -23086,24 +23773,9 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "The 2024 list has her Symptom of Life."
-   },
-   {
-    "a": "Saweetie",
-    "tier": 60,
-    "aliases": [
-     "sawetie",
-     "saweety",
-     "sweetie",
-     "icy girl",
-     "saweatie"
-    ],
-    "src": [
-     0,
-     1
-    ]
    },
    {
     "a": "H.E.R.",
@@ -23116,7 +23788,10 @@
     ],
     "src": [
      0,
-     1
+     4,
+     6,
+     8,
+     10
     ]
    },
    {
@@ -23129,7 +23804,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23142,7 +23817,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "Got a solo pick in 2024. The Police made it in 2026."
    },
@@ -23156,7 +23831,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23171,8 +23846,12 @@
      "anderson park"
     ],
     "src": [
-     2,
-     3
+     0,
+     6,
+     13,
+     20,
+     21,
+     22
     ],
     "note": "His reaction in the comments: That's my dog!"
    },
@@ -23186,8 +23865,9 @@
      "zara larrson"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23199,13 +23879,1698 @@
      "staples"
     ],
     "src": [
+     0,
+     13,
+     14
+    ]
+   },
+   {
+    "a": "Phoebe Bridgers",
+    "tier": 60,
+    "aliases": [
+     "phoebe",
+     "bridgers",
+     "pheobe bridgers",
+     "phoebe bridges",
+     "phebe bridgers"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Kyoto was on the 2020 year-end list."
+   },
+   {
+    "a": "Janelle Monáe",
+    "tier": 60,
+    "aliases": [
+     "janelle monae",
+     "janelle",
+     "monae",
+     "janel monae",
+     "janelle monet"
+    ],
+    "src": [
+     0,
      2,
+     4
+    ]
+   },
+   {
+    "a": "Janet Jackson",
+    "tier": 60,
+    "aliases": [
+     "janet",
+     "miss jackson",
+     "janet jackson jackson",
+     "janet jacksen"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Shakira",
+    "tier": 60,
+    "aliases": [
+     "shak",
+     "shakera",
+     "shakira shakira"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Karol G",
+    "tier": 60,
+    "aliases": [
+     "karolg",
+     "carol g",
+     "karol",
+     "la bichota",
+     "bichota"
+    ],
+    "src": [
+     9,
+     11
+    ]
+   },
+   {
+    "a": "J Balvin",
+    "tier": 60,
+    "aliases": [
+     "balvin",
+     "jbalvin",
+     "j balvan",
+     "jose balvin"
+    ],
+    "src": [
+     0,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "a": "Daddy Yankee",
+    "tier": 60,
+    "aliases": [
+     "daddy yanky",
+     "yankee",
+     "dy",
+     "dady yankee"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Maluma",
+    "tier": 60,
+    "aliases": [
+     "maluma baby",
+     "malumma",
+     "juan luis londono"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Becky G",
+    "tier": 60,
+    "aliases": [
+     "becky",
+     "beckyg",
+     "becky gomez"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Camila Cabello",
+    "tier": 60,
+    "aliases": [
+     "camila",
+     "camilla cabello",
+     "cabello",
+     "camila cabelo"
+    ],
+    "src": [
+     0,
+     3
+    ],
+    "note": "Havana in 2017, then Señorita in 2019."
+   },
+   {
+    "a": "Shawn Mendes",
+    "tier": 60,
+    "aliases": [
+     "shawn",
+     "sean mendes",
+     "shaun mendes",
+     "mendes"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Young Thug",
+    "tier": 60,
+    "aliases": [
+     "thug",
+     "thugger",
+     "youngthug",
+     "slatt",
+     "young thugger"
+    ],
+    "src": [
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "a": "21 Savage",
+    "tier": 60,
+    "aliases": [
+     "21",
+     "savage",
+     "twenty one savage",
+     "21savage"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "Lil Baby",
+    "tier": 60,
+    "aliases": [
+     "lilbaby",
+     "little baby",
+     "lil babby"
+    ],
+    "src": [
+     0,
+     6,
+     11
+    ]
+   },
+   {
+    "a": "DaBaby",
+    "tier": 60,
+    "aliases": [
+     "da baby",
+     "dababy lets go",
+     "jonathan kirk",
+     "da babby"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Don Toliver",
+    "tier": 60,
+    "aliases": [
+     "toliver",
+     "don tolliver",
+     "don oliver",
+     "don talliver"
+    ],
+    "src": [
+     6,
+     14
+    ]
+   },
+   {
+    "a": "2 Chainz",
+    "tier": 60,
+    "aliases": [
+     "two chainz",
+     "2chainz",
+     "2 chains",
+     "two chains",
+     "tity boi"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Outkast",
+    "tier": 60,
+    "aliases": [
+     "andre 3000",
+     "andre 3k",
+     "big boi",
+     "out kast",
+     "outcast",
+     "three stacks"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Migos",
+    "tier": 60,
+    "aliases": [
+     "quavo",
+     "offset",
+     "takeoff",
+     "the migos",
+     "migo"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "DJ Khaled",
+    "tier": 60,
+    "aliases": [
+     "khaled",
+     "dj kaled",
+     "dj khalid",
+     "dj khaled another one"
+    ],
+    "src": [
+     0,
      3
     ]
    },
    {
-    "a": "Luther Vandross",
+    "a": "Khalid",
     "tier": 60,
+    "aliases": [
+     "khalid robinson",
+     "kahlid",
+     "kalid"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Pharrell",
+    "tier": 60,
+    "aliases": [
+     "pharrell williams",
+     "pharell",
+     "pharrel",
+     "skateboard p",
+     "pharell williams"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "The Carters",
+    "tier": 60,
+    "aliases": [
+     "carters",
+     "beyonce and jay z",
+     "jay z and beyonce",
+     "the carters beyonce jay z"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Apes**t led off the 2018 year-end list."
+   },
+   {
+    "a": "Blackpink",
+    "tier": 60,
+    "aliases": [
+     "black pink",
+     "jennie",
+     "lisa",
+     "jisoo",
+     "blackpink band"
+    ],
+    "src": [
+     12
+    ],
+    "note": "Jump made the 2025 year-end list."
+   },
+   {
+    "a": "Laufey",
+    "tier": 60,
+    "aliases": [
+     "laufy",
+     "laufay",
+     "laufey lin",
+     "lauvey",
+     "leivey"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Boygenius",
+    "tier": 60,
+    "aliases": [
+     "boy genius",
+     "lucy dacus",
+     "julien baker",
+     "dacus",
+     "the boys boygenius"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Not Strong Enough was on the summer 2023 list."
+   },
+   {
+    "a": "Florence and the Machine",
+    "tier": 60,
+    "aliases": [
+     "florence",
+     "florence welch",
+     "florence machine",
+     "florence and machine",
+     "florance and the machine",
+     "welch"
+    ],
+    "src": [
+     0,
+     1,
+     12
+    ]
+   },
+   {
+    "a": "Burna Boy",
+    "tier": 60,
+    "aliases": [
+     "burna",
+     "burnaboy",
+     "burner boy",
+     "bernaboy",
+     "damini ogulu"
+    ],
+    "src": [
+     0,
+     5,
+     8,
+     9,
+     12
+    ]
+   },
+   {
+    "a": "Wizkid",
+    "tier": 60,
+    "aliases": [
+     "wiz kid",
+     "wizzkid",
+     "wizkid ayo",
+     "starboy wizkid"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Peso Pluma",
+    "tier": 60,
+    "aliases": [
+     "peso",
+     "pesopluma",
+     "peso plume",
+     "doble p"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "Aventura",
+    "tier": 60,
+    "aliases": [
+     "romeo santos",
+     "aventura band",
+     "adventura"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Santana",
+    "tier": 60,
+    "aliases": [
+     "carlos santana",
+     "santanna",
+     "carlos santanna"
+    ],
+    "src": [
+     14
+    ],
+    "note": "Mi Gran Amor, with Becky G, year end 2026."
+   },
+   {
+    "a": "Bryson Tiller",
+    "tier": 60,
+    "aliases": [
+     "tiller",
+     "bryson",
+     "bryson tyler",
+     "brison tiller"
+    ],
+    "src": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "a": "Jhené Aiko",
+    "tier": 60,
+    "aliases": [
+     "jhene aiko",
+     "jhene",
+     "aiko",
+     "jene aiko",
+     "jhene iko"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Trey Songz",
+    "tier": 60,
+    "aliases": [
+     "trey songs",
+     "trey",
+     "tre songz"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ty Dolla Sign",
+    "tier": 60,
+    "aliases": [
+     "ty dolla",
+     "ty dolla $ign",
+     "ty dollar sign",
+     "ty dolla ign"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Miguel",
+    "tier": 60,
+    "aliases": [
+     "miguel singer",
+     "migel",
+     "miguel pimentel"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Solange",
+    "tier": 60,
+    "aliases": [
+     "solange knowles",
+     "solang",
+     "beyonces sister",
+     "solonge"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Summer Walker",
+    "tier": 60,
+    "aliases": [
+     "summer",
+     "summer walkers",
+     "sumer walker"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Daniel Caesar",
+    "tier": 60,
+    "aliases": [
+     "caesar",
+     "daniel ceasar",
+     "daniel cesar",
+     "dan caesar"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Brent Faiyaz",
+    "tier": 60,
+    "aliases": [
+     "brent",
+     "faiyaz",
+     "brent fayaz",
+     "brent faiyez"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Steve Lacy",
+    "tier": 60,
+    "aliases": [
+     "lacy",
+     "steve lacey",
+     "steven lacy"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Not Bad Habit. The 2022 pick was Sunshine."
+   },
+   {
+    "a": "The Internet",
+    "tier": 60,
+    "aliases": [
+     "internet",
+     "syd",
+     "the internet band",
+     "syd tha kyd"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Victoria Monét",
+    "tier": 60,
+    "aliases": [
+     "victoria monet",
+     "monet",
+     "victoria monae",
+     "victoria monay"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Ari Lennox",
+    "tier": 60,
+    "aliases": [
+     "ari",
+     "ari lenox",
+     "arie lennox"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "PartyNextDoor",
+    "tier": 60,
+    "aliases": [
+     "party next door",
+     "pnd",
+     "party",
+     "partynextdor"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Swae Lee",
+    "tier": 60,
+    "aliases": [
+     "sway lee",
+     "swae",
+     "swaelee",
+     "swa lee"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "French Montana",
+    "tier": 60,
+    "aliases": [
+     "french",
+     "french montanna",
+     "karim kharbouch"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Rick Ross",
+    "tier": 60,
+    "aliases": [
+     "ross",
+     "rozay",
+     "ricky rozay",
+     "rick rose"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Tinashe",
+    "tier": 60,
+    "aliases": [
+     "tinashay",
+     "tinashe kachingwe",
+     "tinasha",
+     "tanashe"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Thundercat",
+    "tier": 60,
+    "aliases": [
+     "thunder cat",
+     "stephen bruner",
+     "thundercats"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Kaytranada",
+    "tier": 60,
+    "aliases": [
+     "kaytra",
+     "kaytranda",
+     "kay tranada",
+     "katranada"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Mustard",
+    "tier": 60,
+    "aliases": [
+     "dj mustard",
+     "mustaaard",
+     "mustard on the beat"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Lil Yachty",
+    "tier": 60,
+    "aliases": [
+     "yachty",
+     "lil boat",
+     "lil yatchy",
+     "lil yaty"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "JID",
+    "tier": 60,
+    "aliases": [
+     "j i d",
+     "jid rapper",
+     "jidd"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Jay Rock",
+    "tier": 60,
+    "aliases": [
+     "jayrock",
+     "jay roc",
+     "j rock"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "MF DOOM",
+    "tier": 60,
+    "aliases": [
+     "doom",
+     "mfdoom",
+     "madvillain",
+     "mf dome",
+     "metal face"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Danger Mouse and Black Thought brought him along on Belize in 2022."
+   },
+   {
+    "a": "Mos Def",
+    "tier": 60,
+    "aliases": [
+     "yasiin bey",
+     "mosdef",
+     "mos deff"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Method Man",
+    "tier": 60,
+    "aliases": [
+     "methodman",
+     "meth",
+     "method men",
+     "johnny blaze"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Wyclef Jean",
+    "tier": 60,
+    "aliases": [
+     "wyclef",
+     "wycleff",
+     "wyclef john",
+     "wyclif jean"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mary J. Blige",
+    "tier": 60,
+    "aliases": [
+     "mary j blige",
+     "mary j",
+     "mary jane blige",
+     "mary j bligh",
+     "mjb"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Erykah Badu",
+    "tier": 60,
+    "aliases": [
+     "erykah",
+     "badu",
+     "erika badu",
+     "erica badu",
+     "erykah baduh"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Woo closed the 2015 nighttime list."
+   },
+   {
+    "a": "D'Angelo",
+    "tier": 60,
+    "aliases": [
+     "dangelo",
+     "d angelo",
+     "dangello",
+     "michael archer"
+    ],
+    "src": [
+     0,
+     1,
+     2,
+     14
+    ],
+    "note": "Lady, Spanish Joint and Higher were spread over three different lists."
+   },
+   {
+    "a": "Robin Thicke",
+    "tier": 60,
+    "aliases": [
+     "thicke",
+     "robin thick",
+     "blurred lines guy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Lumineers",
+    "tier": 60,
+    "aliases": [
+     "lumineers",
+     "luminears",
+     "the lumineer",
+     "the luminers"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Brandi Carlile",
+    "tier": 60,
+    "aliases": [
+     "brandi",
+     "brandy carlile",
+     "brandi carlisle",
+     "brandy carlisle",
+     "carlile"
+    ],
+    "src": [
+     0,
+     1,
+     3,
+     4,
+     7
+    ]
+   },
+   {
+    "a": "Leonard Cohen",
+    "tier": 60,
+    "aliases": [
+     "cohen",
+     "lenny cohen",
+     "leonard cohan",
+     "leonard coen"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Joni Mitchell",
+    "tier": 60,
+    "aliases": [
+     "joni",
+     "joanie mitchell",
+     "jony mitchell",
+     "joni mitchel"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Van Morrison",
+    "tier": 60,
+    "aliases": [
+     "van",
+     "van morison",
+     "van the man",
+     "van morrisson"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Moondance went on the 2015 night list. Brown Eyed Girl waited until 2019."
+   },
+   {
+    "a": "Al Green",
+    "tier": 60,
+    "aliases": [
+     "reverend al green",
+     "al greene",
+     "al green singer"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Otis Redding",
+    "tier": 60,
+    "aliases": [
+     "otis",
+     "otis reading",
+     "otis reding",
+     "redding"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ray Charles",
+    "tier": 60,
+    "aliases": [
+     "ray charls",
+     "ray charles robinson",
+     "raye charles"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Billie Holiday",
+    "tier": 60,
+    "aliases": [
+     "billie holliday",
+     "billy holiday",
+     "holiday",
+     "lady day",
+     "billy holliday"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Miles Davis",
+    "tier": 60,
+    "aliases": [
+     "miles",
+     "miles davies",
+     "milesdavis",
+     "miles daves"
+    ],
+    "src": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "a": "John Coltrane",
+    "tier": 60,
+    "aliases": [
+     "coltrane",
+     "trane",
+     "john coletrane",
+     "john coltraine"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Blue Train made the summer 2023 list."
+   },
+   {
+    "a": "Ella Fitzgerald",
+    "tier": 60,
+    "aliases": [
+     "ella",
+     "fitzgerald",
+     "ella fitzgeralds",
+     "ella fitz"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Louis Armstrong",
+    "tier": 60,
+    "aliases": [
+     "armstrong",
+     "satchmo",
+     "lewis armstrong",
+     "louie armstrong",
+     "louis armstrongs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Isley Brothers",
+    "tier": 60,
+    "aliases": [
+     "isley brothers",
+     "isleys",
+     "the isleys",
+     "isley",
+     "eisley brothers"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sly and the Family Stone",
+    "tier": 60,
+    "aliases": [
+     "sly",
+     "sly stone",
+     "family stone",
+     "sly and family stone",
+     "sly and the family"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Ike & Tina Turner",
+    "tier": 60,
+    "aliases": [
+     "tina turner",
+     "tina",
+     "ike turner",
+     "ike and tina",
+     "ike tina turner"
+    ],
+    "src": [
+     0
+    ],
+    "note": "River Deep, Mountain High made the summer 2023 list."
+   },
+   {
+    "a": "The Beach Boys",
+    "tier": 60,
+    "aliases": [
+     "beach boys",
+     "brian wilson",
+     "beachboys",
+     "the beachboys"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Good Vibrations went on the 2016 daytime list."
+   },
+   {
+    "a": "George Harrison",
+    "tier": 60,
+    "aliases": [
+     "george harison",
+     "harrison",
+     "george harrisson"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Made summer 2021 solo, five years before the Beatles made a list."
+   },
+   {
+    "a": "U2",
+    "tier": 60,
+    "aliases": [
+     "bono",
+     "u 2",
+     "you two",
+     "u2 band"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Pearl Jam",
+    "tier": 60,
+    "aliases": [
+     "eddie vedder",
+     "pearljam",
+     "pearl jams"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Steely Dan",
+    "tier": 60,
+    "aliases": [
+     "steelydan",
+     "steely dans",
+     "donald fagen",
+     "steeley dan"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Reelin' In the Years, summer 2019."
+   },
+   {
+    "a": "The Bangles",
+    "tier": 60,
+    "aliases": [
+     "bangles",
+     "susanna hoffs",
+     "the bangels"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Walk Like an Egyptian, summer 2023."
+   },
+   {
+    "a": "Chicago",
+    "tier": 60,
+    "aliases": [
+     "chicago the band",
+     "chicago band",
+     "chicago transit authority",
+     "peter cetera"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The band. Does Anybody Really Know What Time It Is? made summer 2021."
+   },
+   {
+    "a": "Lenny Kravitz",
+    "tier": 60,
+    "aliases": [
+     "kravitz",
+     "lenny",
+     "lenny kravits"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Fatboy Slim",
+    "tier": 60,
+    "aliases": [
+     "fat boy slim",
+     "fatboyslim",
+     "norman cook",
+     "fatboy"
+    ],
+    "src": [
+     0,
+     24
+    ],
+    "note": "Praise You, 1999. Summer 2022."
+   },
+   {
+    "a": "Fiona Apple",
+    "tier": 60,
+    "aliases": [
+     "fiona",
+     "fionna apple",
+     "fiona aple",
+     "apple"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "He put Criminal on a list while still in office."
+   },
+   {
+    "a": "Sara Bareilles",
+    "tier": 60,
+    "aliases": [
+     "bareilles",
+     "sarah bareilles",
+     "sara barellis",
+     "sara bareles"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Leon Bridges",
+    "tier": 60,
+    "aliases": [
+     "bridges",
+     "leon bridge",
+     "leon brigdes"
+    ],
+    "src": [
+     0,
+     2,
+     4,
+     11
+    ]
+   },
+   {
+    "a": "Maggie Rogers",
+    "tier": 60,
+    "aliases": [
+     "maggie",
+     "maggy rogers",
+     "maggie rodgers"
+    ],
+    "src": [
+     0,
+     5,
+     8
+    ],
+    "note": "Burning made both of his 2019 lists."
+   },
+   {
+    "a": "Billy Ray Cyrus",
+    "tier": 60,
+    "aliases": [
+     "billy ray",
+     "billy cyrus",
+     "hannah montanas dad",
+     "billie ray cyrus"
+    ],
+    "src": [
+     0,
+     5
+    ],
+    "note": "He got in on the Old Town Road remix."
+   },
+   {
+    "a": "The Black Keys",
+    "tier": 60,
+    "aliases": [
+     "black keys",
+     "blackkeys",
+     "dan auerbach",
+     "the black key"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "The Chicks",
+    "tier": 60,
+    "aliases": [
+     "dixie chicks",
+     "the dixie chicks",
+     "chicks",
+     "natalie maines"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jennifer Hudson",
+    "tier": 60,
+    "aliases": [
+     "jhud",
+     "j hud",
+     "jen hudson",
+     "jenifer hudson",
+     "hudson"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Her Feeling Good made the summer 2020 list."
+   },
+   {
+    "a": "Haim",
+    "tier": 60,
+    "aliases": [
+     "haim sisters",
+     "danielle haim",
+     "este haim",
+     "alana haim",
+     "haims"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Aminé",
+    "tier": 60,
+    "aliases": [
+     "amine",
+     "aminay",
+     "amine rapper",
+     "adam amine daniel"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wet Leg",
+    "tier": 60,
+    "aliases": [
+     "wetleg",
+     "wet legs",
+     "rhian teasdale"
+    ],
+    "src": [
+     0,
+     24
+    ],
+    "note": "He chose Angelica. Not Wet Dream."
+   },
+   {
+    "a": "Jack White",
+    "tier": 60,
+    "aliases": [
+     "jack whyte",
+     "jackwhite",
+     "jack white iii"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Kacey Musgraves",
+    "tier": 60,
+    "aliases": [
+     "kacey",
+     "casey musgraves",
+     "musgraves",
+     "kasey musgraves",
+     "kacy musgraves"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "The National",
+    "tier": 60,
+    "aliases": [
+     "national",
+     "matt berninger",
+     "the nationals"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Portugal. The Man",
+    "tier": 60,
+    "aliases": [
+     "portugal the man",
+     "portugal",
+     "portugal man",
+     "feel it still"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Normani",
+    "tier": 60,
+    "aliases": [
+     "normanni",
+     "normani kordei",
+     "normany"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Lord Huron",
+    "tier": 60,
+    "aliases": [
+     "huron",
+     "lordhuron",
+     "lord heron"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Big Thief",
+    "tier": 60,
+    "aliases": [
+     "adrianne lenker",
+     "bigthief",
+     "big theif"
+    ],
+    "src": [
+     5,
+     9
+    ],
+    "note": "Not and Vampire Empire each made a year-end list."
+   },
+   {
+    "a": "Dominic Fike",
+    "tier": 60,
+    "aliases": [
+     "fike",
+     "dominick fike",
+     "dominic fyke",
+     "dom fike"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "M.I.A.",
+    "tier": 60,
+    "aliases": [
+     "mia",
+     "m i a",
+     "maya arulpragasam",
+     "paper planes"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Faye Webster",
+    "tier": 60,
+    "aliases": [
+     "faye",
+     "fay webster",
+     "webster",
+     "faye webber"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "The War on Drugs",
+    "tier": 60,
+    "aliases": [
+     "war on drugs",
+     "adam granduciel",
+     "twod",
+     "the war on drug"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A former president with The War on Drugs on his 2021 list."
+   },
+   {
+    "a": "Jon Batiste",
+    "tier": 60,
+    "aliases": [
+     "batiste",
+     "john batiste",
+     "jon baptiste",
+     "jon battiste"
+    ],
+    "src": [
+     7,
+     9
+    ]
+   },
+   {
+    "a": "Ethel Cain",
+    "tier": 60,
+    "aliases": [
+     "ethel",
+     "ethel cane",
+     "ethel kain",
+     "hayden anhedonia"
+    ],
+    "src": [
+     8
+    ],
+    "note": "American Teenager made his 2022 year-end list."
+   },
+   {
+    "a": "John Summit",
+    "tier": 60,
+    "aliases": [
+     "summit",
+     "jon summit",
+     "john summitt"
+    ],
+    "src": [
+     9
+    ],
+    "note": "In 2023 he and Hayla got in with Where You Are."
+   },
+   {
+    "a": "Teddy Swims",
+    "tier": 60,
+    "aliases": [
+     "teddy swim",
+     "teddy",
+     "teddie swims",
+     "lose control"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Keith Urban",
+    "tier": 60,
+    "aliases": [
+     "urban",
+     "keith urben",
+     "kieth urban"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Fontaines D.C.",
+    "tier": 60,
+    "aliases": [
+     "fontaines dc",
+     "fontaines",
+     "fontaine dc",
+     "fountains dc"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "MJ Lenderman",
+    "tier": 60,
+    "aliases": [
+     "lenderman",
+     "mj linderman",
+     "m j lenderman"
+    ],
+    "src": [
+     11
+    ],
+    "note": "Right Back to It, with Waxahatchee, year end 2024."
+   },
+   {
+    "a": "Alex Warren",
+    "tier": 60,
+    "aliases": [
+     "warren",
+     "alex warran",
+     "ordinary alex warren"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Beabadoobee",
+    "tier": 60,
+    "aliases": [
+     "bea",
+     "beabadobee",
+     "beabadoobe",
+     "beabadoobie"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "The Marías",
+    "tier": 60,
+    "aliases": [
+     "marias",
+     "the marias",
+     "marias band",
+     "los marias"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Saweetie",
+    "tier": 85,
+    "aliases": [
+     "sawetie",
+     "saweety",
+     "sweetie",
+     "icy girl",
+     "saweatie"
+    ],
+    "src": [
+     0,
+     10
+    ]
+   },
+   {
+    "a": "Luther Vandross",
+    "tier": 85,
     "aliases": [
      "luther",
      "vandross",
@@ -23213,13 +25578,13 @@
      "luther van dross"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
     "a": "Blackstreet",
-    "tier": 60,
+    "tier": 85,
     "aliases": [
      "black street",
      "blackstreets",
@@ -23227,7 +25592,21 @@
     ],
     "src": [
      0,
-     1
+     10
+    ]
+   },
+   {
+    "a": "Leon Thomas",
+    "tier": 85,
+    "aliases": [
+     "leon thomas iii",
+     "leon",
+     "leon thomas the third"
+    ],
+    "src": [
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23241,7 +25620,10 @@
     ],
     "src": [
      0,
-     1
+     5,
+     8,
+     10,
+     11
     ]
    },
    {
@@ -23254,7 +25636,8 @@
     ],
     "src": [
      0,
-     1
+     5,
+     10
     ]
    },
    {
@@ -23268,7 +25651,8 @@
     ],
     "src": [
      0,
-     1
+     5,
+     10
     ]
    },
    {
@@ -23281,7 +25665,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23293,8 +25677,10 @@
      "mtz"
     ],
     "src": [
-     2,
-     3
+     0,
+     12,
+     13,
+     14
     ]
    },
    {
@@ -23309,7 +25695,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23323,8 +25709,12 @@
      "bossman delo"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14,
+     20,
+     21,
+     22
     ],
     "note": "He told Obama's comments it was a motion party."
    },
@@ -23337,21 +25727,9 @@
      "kelala"
     ],
     "src": [
-     2,
-     3
-    ]
-   },
-   {
-    "a": "Leon Thomas",
-    "tier": 85,
-    "aliases": [
-     "leon thomas iii",
-     "leon",
-     "leon thomas the third"
-    ],
-    "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23364,8 +25742,8 @@
      "charlie crocket"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -23374,12 +25752,11 @@
     "aliases": [
      "hansard",
      "glenn hansard",
-     "the swell season",
      "glen hansord"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ],
     "note": "His Song of Good Hope opens the 2026 list."
    },
@@ -23394,8 +25771,9 @@
      "damian"
     ],
     "src": [
+     0,
      2,
-     3
+     13
     ]
    },
    {
@@ -23408,11 +25786,12 @@
      "howlin"
     ],
     "src": [
-     2,
-     3,
-     6
+     0,
+     1,
+     13,
+     17
     ],
-    "note": "Moved to Chicago in late 1952 at the urging of Leonard Chess."
+    "note": "Leonard Chess talked him into moving to Chicago in 1952."
    },
    {
     "a": "Buena Vista Social Club",
@@ -23424,8 +25803,8 @@
      "buena vista club"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -23437,8 +25816,8 @@
      "loslobos"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -23451,8 +25830,8 @@
      "sam n dave"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -23466,7 +25845,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "A guest on PJ Morton's Say So. K-Ci & JoJo are listed separately."
    },
@@ -23483,7 +25862,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23497,7 +25876,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23507,11 +25886,12 @@
      "miracles",
      "smokey robinson",
      "smokey robinson and the miracles",
-     "smokey"
+     "smokey",
+     "smokey robinson & the miracles"
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23524,7 +25904,8 @@
     ],
     "src": [
      0,
-     1
+     2,
+     10
     ]
    },
    {
@@ -23537,7 +25918,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "The other Drake. He was on the 2024 list."
    },
@@ -23551,7 +25932,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "Listed by name on a 2024 pick with Hubert Sumlin, apart from the Stones."
    },
@@ -23566,7 +25947,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23579,7 +25960,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23592,7 +25973,8 @@
     ],
     "src": [
      0,
-     1
+     10,
+     11
     ]
    },
    {
@@ -23606,7 +25988,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23620,8 +26002,8 @@
     ],
     "src": [
      0,
-     1,
-     8
+     10,
+     19
     ],
     "note": "Rebirth of Slick won them a Grammy."
    },
@@ -23635,7 +26017,8 @@
     ],
     "src": [
      0,
-     1
+     10,
+     11
     ]
    },
    {
@@ -23648,7 +26031,8 @@
     ],
     "src": [
      0,
-     1
+     7,
+     10
     ]
    },
    {
@@ -23660,8 +26044,11 @@
      "yebba smith"
     ],
     "src": [
-     2,
-     3
+     0,
+     6,
+     7,
+     13,
+     14
     ]
    },
    {
@@ -23674,8 +26061,8 @@
      "sonny rollin"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ],
     "note": "Strode Rode closes the 2026 list."
    },
@@ -23690,7 +26077,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23703,8 +26090,2361 @@
     ],
     "src": [
      0,
+     10
+    ]
+   },
+   {
+    "a": "Nancy Wilson",
+    "tier": 85,
+    "aliases": [
+     "nancy",
+     "nancy willson",
+     "nancy wilson jazz"
+    ],
+    "src": [
+     4
+    ],
+    "note": "He listed a whole album of hers in 2018."
+   },
+   {
+    "a": "Sampha",
+    "tier": 85,
+    "aliases": [
+     "sampa sampha",
+     "sampha sisay",
+     "samfa"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Davido",
+    "tier": 85,
+    "aliases": [
+     "davideo",
+     "david adeleke",
+     "obo"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "Asake",
+    "tier": 85,
+    "aliases": [
+     "asaki",
+     "mr money",
+     "asakey"
+    ],
+    "src": [
+     9,
+     11,
+     14
+    ]
+   },
+   {
+    "a": "Ayra Starr",
+    "tier": 85,
+    "aliases": [
+     "ayra star",
+     "arya starr",
+     "ayra",
+     "aira starr"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "Olamide",
+    "tier": 85,
+    "aliases": [
+     "baddo",
+     "olamidee",
+     "olamide baddo"
+    ],
+    "src": [
+     9,
+     12
+    ]
+   },
+   {
+    "a": "Koffee",
+    "tier": 85,
+    "aliases": [
+     "coffee",
+     "kofi",
+     "koffee toast",
+     "koffe"
+    ],
+    "src": [
+     0,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "a": "Popcaan",
+    "tier": 85,
+    "aliases": [
+     "pop caan",
+     "popcan",
+     "popcorn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Major Lazer",
+    "tier": 85,
+    "aliases": [
+     "diplo",
+     "major laser",
+     "majorlazer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tainy",
+    "tier": 85,
+    "aliases": [
+     "tiny tainy",
+     "tainey",
+     "taini"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Rauw Alejandro",
+    "tier": 85,
+    "aliases": [
+     "rauw",
+     "raw alejandro",
+     "rau alejandro",
+     "raul alejandro"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Yng Lvcas",
+    "tier": 85,
+    "aliases": [
+     "yng lucas",
+     "young lucas",
+     "young lvcas",
+     "lvcas"
+    ],
+    "src": [
+     0,
+     9
+    ]
+   },
+   {
+    "a": "Myke Towers",
+    "tier": 85,
+    "aliases": [
+     "mike towers",
+     "towers",
+     "myke tower"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "Farruko",
+    "tier": 85,
+    "aliases": [
+     "faruko",
+     "farrucko",
+     "farruco"
+    ],
+    "src": [
+     5,
+     7
+    ]
+   },
+   {
+    "a": "Mora",
+    "tier": 85,
+    "aliases": [
+     "mora pr",
+     "gabriel mora",
+     "morra"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Xavi",
+    "tier": 85,
+    "aliases": [
+     "xavi corridos",
+     "xavii",
+     "javi"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Omar Courtz",
+    "tier": 85,
+    "aliases": [
+     "courtz",
+     "omar courts",
+     "omar courtez"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Ryan Castro",
+    "tier": 85,
+    "aliases": [
+     "castro",
+     "rayan castro",
+     "ryan castro colombia"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "FloyyMenor",
+    "tier": 85,
+    "aliases": [
+     "floyy menor",
+     "floy menor",
+     "floymenor",
+     "gata only"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Cris MJ",
+    "tier": 85,
+    "aliases": [
+     "chris mj",
+     "crismj",
+     "cris m j"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Nicki Nicole",
+    "tier": 85,
+    "aliases": [
+     "nicky nicole",
+     "nikki nicole",
+     "nicki nicol"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Gente de Zona",
+    "tier": 85,
+    "aliases": [
+     "gente de sona",
+     "gdz",
+     "gente zona"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Bomba Estéreo",
+    "tier": 85,
+    "aliases": [
+     "bomba estereo",
+     "bomba",
+     "bomba stereo"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Willy William",
+    "tier": 85,
+    "aliases": [
+     "willie william",
+     "willy williams",
+     "william willy"
+    ],
+    "src": [
+     3
+    ],
+    "note": "His co-billing on Mi Gente opened the 2017 year-end list."
+   },
+   {
+    "a": "Manu Chao",
+    "tier": 85,
+    "aliases": [
+     "manu ciao",
+     "manuchao",
+     "manu chau"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Me Gustas Tú, 2016 daytime list."
+   },
+   {
+    "a": "Caetano Veloso",
+    "tier": 85,
+    "aliases": [
+     "caetano",
+     "veloso",
+     "caetano velosso"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Elis Regina",
+    "tier": 85,
+    "aliases": [
+     "elis",
+     "ellis regina",
+     "elis regina brazil"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Antônio Carlos Jobim",
+    "tier": 85,
+    "aliases": [
+     "antonio carlos jobim",
+     "jobim",
+     "tom jobim",
+     "carlos jobim"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jombriel",
+    "tier": 85,
+    "aliases": [
+     "jombrial",
+     "jombril",
+     "vitamina"
+    ],
+    "src": [
+     12
+    ],
+    "note": "Vitamina, with DFZM and Jøtta, year end 2025."
+   },
+   {
+    "a": "Jeremih",
+    "tier": 85,
+    "aliases": [
+     "jeremiah",
+     "jeremi",
+     "jeremih felton"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Ella Mai",
+    "tier": 85,
+    "aliases": [
+     "ella may",
+     "ellamai",
+     "ella mae",
+     "ella my"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Teyana Taylor",
+    "tier": 85,
+    "aliases": [
+     "teyana",
+     "tiana taylor",
+     "teyanna taylor",
+     "tayana taylor"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jazmine Sullivan",
+    "tier": 85,
+    "aliases": [
+     "jazmine",
+     "jasmine sullivan",
+     "jazmin sullivan"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "6LACK",
+    "tier": 85,
+    "aliases": [
+     "6 lack",
+     "black 6lack",
+     "six lack",
+     "slack"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "NAV",
+    "tier": 85,
+    "aliases": [
+     "nav rapper",
+     "navraj",
+     "brown boy nav"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Lil Mosey",
+    "tier": 85,
+    "aliases": [
+     "mosey",
+     "lil mosy",
+     "little mosey"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Back At It, summer 2020."
+   },
+   {
+    "a": "Kyle",
+    "tier": 85,
+    "aliases": [
+     "superduperkyle",
+     "super duper kyle",
+     "kyle ispy",
+     "kyle harvey"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The Sun, with Bryson Tiller and Raphael Saadiq, summer 2020."
+   },
+   {
+    "a": "Goodie Mob",
+    "tier": 85,
+    "aliases": [
+     "goody mob",
+     "cee lo green",
+     "ceelo",
+     "ceelo green",
+     "goodie mobb"
+    ],
+    "src": [
+     6
+    ],
+    "note": "4 My Ppl, year end 2020."
+   },
+   {
+    "a": "EarthGang",
+    "tier": 85,
+    "aliases": [
+     "earth gang",
+     "earthgang atlanta",
+     "earthgangg"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Spillage Village",
+    "tier": 85,
+    "aliases": [
+     "spillage",
+     "spillige village",
+     "spillage village jid"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Isaiah Rashad",
+    "tier": 85,
+    "aliases": [
+     "rashad",
+     "isiah rashad",
+     "isaiah rashaad",
+     "zaywop"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Danger Mouse",
+    "tier": 85,
+    "aliases": [
+     "dangermouse",
+     "danger mous",
+     "brian burton"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Black Thought",
+    "tier": 85,
+    "aliases": [
+     "the roots black thought",
+     "tariq trotter",
+     "blackthought"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Talib Kweli",
+    "tier": 85,
+    "aliases": [
+     "talib",
+     "kweli",
+     "talib qweli"
+    ],
+    "src": [
+     0,
      1
     ]
+   },
+   {
+    "a": "Hi-Tek",
+    "tier": 85,
+    "aliases": [
+     "hi tek",
+     "hitek",
+     "high tek",
+     "dj hi tek"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Rakim",
+    "tier": 85,
+    "aliases": [
+     "rakeem",
+     "eric b and rakim",
+     "rakim allah"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Q-Tip",
+    "tier": 85,
+    "aliases": [
+     "q tip",
+     "qtip",
+     "kamaal",
+     "cutip"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Got two picks without the rest of A Tribe Called Quest."
+   },
+   {
+    "a": "Wale",
+    "tier": 85,
+    "aliases": [
+     "wale folarin",
+     "walle",
+     "wale rapper"
+    ],
+    "src": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "a": "GoldLink",
+    "tier": 85,
+    "aliases": [
+     "gold link",
+     "goldlinks",
+     "goldlink crew"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Raphael Saadiq",
+    "tier": 85,
+    "aliases": [
+     "saadiq",
+     "raphael sadiq",
+     "rafael saadiq",
+     "raphael saddiq"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Aloe Blacc",
+    "tier": 85,
+    "aliases": [
+     "aloe black",
+     "aloe",
+     "aloe blac"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Jidenna",
+    "tier": 85,
+    "aliases": [
+     "jidena",
+     "jidenna classic man",
+     "gidenna",
+     "classic man"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Chrisette Michele",
+    "tier": 85,
+    "aliases": [
+     "chrisette",
+     "chrisette michelle",
+     "crisette michele"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Floetry",
+    "tier": 85,
+    "aliases": [
+     "floetree",
+     "marsha ambrosius",
+     "floetri"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Anthony Hamilton",
+    "tier": 85,
+    "aliases": [
+     "anthony hamelton",
+     "tony hamilton",
+     "antony hamilton"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Aaron Neville",
+    "tier": 85,
+    "aliases": [
+     "neville",
+     "aron neville",
+     "aaron nevil"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Corinne Bailey Rae",
+    "tier": 85,
+    "aliases": [
+     "corinne",
+     "corrine bailey rae",
+     "corinne bailey ray",
+     "bailey rae"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Esperanza Spalding",
+    "tier": 85,
+    "aliases": [
+     "esperanza",
+     "spalding",
+     "esperanza spaulding"
+    ],
+    "src": [
+     0,
+     2,
+     7
+    ],
+    "note": "Espera made the list twice: 2016, then 2019."
+   },
+   {
+    "a": "Lianne La Havas",
+    "tier": 85,
+    "aliases": [
+     "la havas",
+     "lianne",
+     "leanne la havas"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Cassandra Wilson",
+    "tier": 85,
+    "aliases": [
+     "cassandra",
+     "casandra wilson",
+     "cassandra willson"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Nappy Roots",
+    "tier": 85,
+    "aliases": [
+     "nappy root",
+     "nappyroots",
+     "nappy roots good day"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Low Cut Connie",
+    "tier": 85,
+    "aliases": [
+     "low cut",
+     "connie",
+     "lowcut connie"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "The song a sitting president chose was Boozophilia."
+   },
+   {
+    "a": "Okkervil River",
+    "tier": 85,
+    "aliases": [
+     "okkervil",
+     "okervil river",
+     "occerville river",
+     "will sheff"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sarah Vaughan",
+    "tier": 85,
+    "aliases": [
+     "sarah vaughn",
+     "vaughan",
+     "sara vaughan",
+     "sassy vaughan"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Carmen McRae",
+    "tier": 85,
+    "aliases": [
+     "carmen mcrae jazz",
+     "mcrae",
+     "carmen mccrae",
+     "carmen mccray"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Chet Baker",
+    "tier": 85,
+    "aliases": [
+     "chet",
+     "baker chet",
+     "chett baker"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Let's Get Lost, summer 2020."
+   },
+   {
+    "a": "Dave Brubeck",
+    "tier": 85,
+    "aliases": [
+     "brubeck",
+     "dave brubeck quartet",
+     "david brubeck",
+     "dave brubek"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roy Ayers",
+    "tier": 85,
+    "aliases": [
+     "roy ayers ubiquity",
+     "ayers",
+     "roy ayres",
+     "roy airs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Donny Hathaway",
+    "tier": 85,
+    "aliases": [
+     "donnie hathaway",
+     "hathaway",
+     "danny hathaway"
+    ],
+    "src": [
+     0
+    ],
+    "note": "I Love You More Than You'll Ever Know, summer 2019."
+   },
+   {
+    "a": "The Spinners",
+    "tier": 85,
+    "aliases": [
+     "spinners",
+     "detroit spinners",
+     "the spinner"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Staple Singers",
+    "tier": 85,
+    "aliases": [
+     "staple singers",
+     "staples singers",
+     "staple singer"
+    ],
+    "src": [
+     0
+    ],
+    "note": "I'll Take You There made the summer 2021 list."
+   },
+   {
+    "a": "Mavis Staples",
+    "tier": 85,
+    "aliases": [
+     "mavis",
+     "mavis staple",
+     "mavis stapels"
+    ],
+    "src": [
+     3,
+     4,
+     5
+    ],
+    "note": "Two picks of her own, plus a guest spot on Hozier's Nina Cried Power."
+   },
+   {
+    "a": "Four Tops",
+    "tier": 85,
+    "aliases": [
+     "the four tops",
+     "4 tops",
+     "four top"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Martha and the Vandellas",
+    "tier": 85,
+    "aliases": [
+     "martha reeves",
+     "vandellas",
+     "martha reeves and the vandellas",
+     "martha and vandellas"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Righteous Brothers",
+    "tier": 85,
+    "aliases": [
+     "righteous brothers",
+     "rightous brothers",
+     "the righteous bros"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jackson Browne",
+    "tier": 85,
+    "aliases": [
+     "jackson brown",
+     "browne",
+     "jaxon browne"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Pretenders",
+    "tier": 85,
+    "aliases": [
+     "pretenders",
+     "chrissie hynde",
+     "the pretender"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Youngbloods",
+    "tier": 85,
+    "aliases": [
+     "youngbloods",
+     "young bloods",
+     "the young bloods"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dobie Gray",
+    "tier": 85,
+    "aliases": [
+     "dobie grey",
+     "dobie",
+     "doby gray"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Drift Away, summer 2019."
+   },
+   {
+    "a": "Simply Red",
+    "tier": 85,
+    "aliases": [
+     "simplyred",
+     "mick hucknall",
+     "simply reds"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Joe Cocker",
+    "tier": 85,
+    "aliases": [
+     "cocker",
+     "joe coker",
+     "joe cockers"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dr. John",
+    "tier": 85,
+    "aliases": [
+     "dr john",
+     "doctor john",
+     "dr jon",
+     "mac rebennack"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lyle Lovett",
+    "tier": 85,
+    "aliases": [
+     "lyle",
+     "lovett",
+     "lyle lovet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bonnie Raitt",
+    "tier": 85,
+    "aliases": [
+     "bonnie",
+     "raitt",
+     "bonnie rait",
+     "bonnie raite"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Terence Trent D'Arby",
+    "tier": 85,
+    "aliases": [
+     "terence trent darby",
+     "ttd",
+     "sananda maitreya",
+     "terrence trent darby"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tower of Power",
+    "tier": 85,
+    "aliases": [
+     "tower power",
+     "tower of powers",
+     "top tower of power"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "So Very Hard to Go, 2016 nighttime list."
+   },
+   {
+    "a": "War",
+    "tier": 85,
+    "aliases": [
+     "war band",
+     "war low rider",
+     "eric burdon and war",
+     "low rider band"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Toots and the Maytals",
+    "tier": 85,
+    "aliases": [
+     "toots",
+     "maytals",
+     "the maytals",
+     "toots and maytals"
+    ],
+    "src": [
+     0
+    ],
+    "note": "54-46 Was My Number in 2019, Funky Kingston in 2023."
+   },
+   {
+    "a": "Sounds of Blackness",
+    "tier": 85,
+    "aliases": [
+     "sound of blackness",
+     "sounds blackness",
+     "sounds of blackness choir"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Erick Sermon",
+    "tier": 85,
+    "aliases": [
+     "eric sermon",
+     "sermon",
+     "erick sermons"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roger Troutman",
+    "tier": 85,
+    "aliases": [
+     "troutman",
+     "zapp",
+     "zapp and roger",
+     "roger zapp"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Featured on California Love, summer 2023."
+   },
+   {
+    "a": "Edward Sharpe and the Magnetic Zeros",
+    "tier": 85,
+    "aliases": [
+     "edward sharpe",
+     "magnetic zeros",
+     "edward sharp",
+     "edward sharpe and magnetic zeros",
+     "the magnetic zeros"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Courtney Barnett",
+    "tier": 85,
+    "aliases": [
+     "courtney",
+     "barnett",
+     "courtney barnet",
+     "cortney barnett"
+    ],
+    "src": [
+     0,
+     2,
+     4,
+     7
+    ]
+   },
+   {
+    "a": "Gary Clark Jr.",
+    "tier": 85,
+    "aliases": [
+     "gary clark",
+     "gary clark junior",
+     "gary clarke jr"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Sharon Van Etten",
+    "tier": 85,
+    "aliases": [
+     "van etten",
+     "sharon van eten",
+     "sharon van etton"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "BJ the Chicago Kid",
+    "tier": 85,
+    "aliases": [
+     "bj chicago kid",
+     "bj",
+     "the chicago kid",
+     "chicago kid",
+     "bj the chicago"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Khruangbin",
+    "tier": 85,
+    "aliases": [
+     "krungbin",
+     "khruangbin band",
+     "khrungbin",
+     "kruangbin",
+     "crungbin"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Billy Porter",
+    "tier": 85,
+    "aliases": [
+     "porter",
+     "billie porter",
+     "billy porters"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Young T & Bugsey",
+    "tier": 85,
+    "aliases": [
+     "young t",
+     "bugsey",
+     "young t bugsey",
+     "young t and bugsy"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Headie One",
+    "tier": 85,
+    "aliases": [
+     "headie",
+     "heady one",
+     "headi one",
+     "headie 1"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Disclosure",
+    "tier": 85,
+    "aliases": [
+     "disclosure band",
+     "disclosure uk",
+     "disclosures"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jorja Smith",
+    "tier": 85,
+    "aliases": [
+     "jorja",
+     "georgia smith",
+     "jorga smith",
+     "georja smith"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Princess Nokia",
+    "tier": 85,
+    "aliases": [
+     "princess nokea",
+     "destiny frasqueri",
+     "princes nokia"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Moses Sumney",
+    "tier": 85,
+    "aliases": [
+     "sumney",
+     "moses sumny",
+     "moses summey"
+    ],
+    "src": [
+     0,
+     11
+    ]
+   },
+   {
+    "a": "Jason Isbell",
+    "tier": 85,
+    "aliases": [
+     "isbell",
+     "jason isbell and the 400 unit",
+     "400 unit",
+     "jason isabel",
+     "the 400 unit"
+    ],
+    "src": [
+     0,
+     9,
+     12
+    ]
+   },
+   {
+    "a": "Andy Shauf",
+    "tier": 85,
+    "aliases": [
+     "shauf",
+     "andy schauf",
+     "andy shoff"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Little Simz",
+    "tier": 85,
+    "aliases": [
+     "simz",
+     "lil simz",
+     "little sims",
+     "little simms"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Tank and the Bangas",
+    "tier": 85,
+    "aliases": [
+     "tank and bangas",
+     "bangas",
+     "tank and the bangers",
+     "tank bangas"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "Chika",
+    "tier": 85,
+    "aliases": [
+     "chica",
+     "chika rapper",
+     "jane chika oranika"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Protoje",
+    "tier": 85,
+    "aliases": [
+     "proto je",
+     "protege",
+     "protojay"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Masked Wolf",
+    "tier": 85,
+    "aliases": [
+     "mask wolf",
+     "maskedwolf",
+     "astronaut in the ocean"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Yes, Astronaut in the Ocean. Summer 2021."
+   },
+   {
+    "a": "Sabrina Claudio",
+    "tier": 85,
+    "aliases": [
+     "claudio",
+     "sabrina claudia",
+     "sabrina cloudio"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Arooj Aftab",
+    "tier": 85,
+    "aliases": [
+     "arooj",
+     "aftab",
+     "aruj aftab"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bryce Vine",
+    "tier": 85,
+    "aliases": [
+     "bryce vines",
+     "brice vine",
+     "bryce wine"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Michael Kiwanuka",
+    "tier": 85,
+    "aliases": [
+     "kiwanuka",
+     "micheal kiwanuka",
+     "michael kiwanuca"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wye Oak",
+    "tier": 85,
+    "aliases": [
+     "wyeoak",
+     "why oak",
+     "wye oaks"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Sampa the Great",
+    "tier": 85,
+    "aliases": [
+     "sampa",
+     "sampha the great",
+     "samba the great"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pheelz",
+    "tier": 85,
+    "aliases": [
+     "pheels",
+     "feelz",
+     "pheelz finesse"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Buju",
+    "tier": 85,
+    "aliases": [
+     "bnxn",
+     "bnxn buju",
+     "bujubnxn",
+     "benson bnxn"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Amber Mark",
+    "tier": 85,
+    "aliases": [
+     "amber marks",
+     "ambermark",
+     "ambar mark"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Jacob Banks",
+    "tier": 85,
+    "aliases": [
+     "banks",
+     "jacob bank",
+     "jakob banks"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Caamp",
+    "tier": 85,
+    "aliases": [
+     "camp",
+     "caamp band",
+     "kaamp"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Dijon",
+    "tier": 85,
+    "aliases": [
+     "dijon duenas",
+     "dijon absolutely",
+     "dijion"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Omar Apollo",
+    "tier": 85,
+    "aliases": [
+     "apollo",
+     "omar appollo",
+     "omar apolo"
+    ],
+    "src": [
+     0,
+     8
+    ]
+   },
+   {
+    "a": "Maren Morris",
+    "tier": 85,
+    "aliases": [
+     "maren",
+     "marren morris",
+     "morris",
+     "maron morris"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "J Hus",
+    "tier": 85,
+    "aliases": [
+     "jhus",
+     "j huss",
+     "jay hus"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "The Beths",
+    "tier": 85,
+    "aliases": [
+     "beths",
+     "the beth",
+     "elizabeth stokes"
+    ],
+    "src": [
+     0,
+     12
+    ]
+   },
+   {
+    "a": "The War and Treaty",
+    "tier": 85,
+    "aliases": [
+     "war and treaty",
+     "the war and the treaty",
+     "war treaty"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Money Man",
+    "tier": 85,
+    "aliases": [
+     "moneyman",
+     "money men",
+     "money man rapper"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Babyface Ray",
+    "tier": 85,
+    "aliases": [
+     "baby face ray",
+     "babyfaceray",
+     "face ray"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ashley McBryde",
+    "tier": 85,
+    "aliases": [
+     "mcbryde",
+     "ashley mcbride",
+     "ashlee mcbryde"
+    ],
+    "src": [
+     0,
+     4
+    ]
+   },
+   {
+    "a": "Andra Day",
+    "tier": 85,
+    "aliases": [
+     "andra",
+     "andrea day",
+     "andra daye"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Sharon Jones & the Dap-Kings",
+    "tier": 85,
+    "aliases": [
+     "sharon jones",
+     "dap kings",
+     "the dap kings",
+     "sharon jones and the dapkings"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Tom Misch",
+    "tier": 85,
+    "aliases": [
+     "misch",
+     "tom mish",
+     "tom mitch"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Anderson East",
+    "tier": 85,
+    "aliases": [
+     "andersen east",
+     "anderson easts",
+     "east"
+    ],
+    "src": [
+     4
+    ],
+    "note": "King for a Day, year end 2018."
+   },
+   {
+    "a": "Joey Purp",
+    "tier": 85,
+    "aliases": [
+     "joey perp",
+     "purp",
+     "joey purple",
+     "joe purp"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Kurt Vile",
+    "tier": 85,
+    "aliases": [
+     "vile",
+     "curt vile",
+     "kurt viles"
+    ],
+    "src": [
+     4
+    ],
+    "note": "One Trick Ponies, year end 2018."
+   },
+   {
+    "a": "SiR",
+    "tier": 85,
+    "aliases": [
+     "sir singer",
+     "sir tde",
+     "sir inglewood"
+    ],
+    "src": [
+     5,
+     8
+    ]
+   },
+   {
+    "a": "The Highwomen",
+    "tier": 85,
+    "aliases": [
+     "highwomen",
+     "high women",
+     "the high women",
+     "the highwoman"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Angélique Kidjo",
+    "tier": 85,
+    "aliases": [
+     "angelique kidjo",
+     "kidjo",
+     "angelique",
+     "angelic kidjo"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Prateek Kuhad",
+    "tier": 85,
+    "aliases": [
+     "prateek",
+     "kuhad",
+     "pratik kuhad",
+     "cold mess"
+    ],
+    "src": [
+     5
+    ],
+    "note": "cold/mess, year end 2019."
+   },
+   {
+    "a": "Snoh Aalegra",
+    "tier": 85,
+    "aliases": [
+     "snoh",
+     "snoh alegra",
+     "snow aalegra",
+     "snoh allegra"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Jeff Tweedy",
+    "tier": 85,
+    "aliases": [
+     "tweedy",
+     "geoff tweedy",
+     "jeff tweedie"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Love Is the King was on the 2020 year-end list."
+   },
+   {
+    "a": "Waxahatchee",
+    "tier": 85,
+    "aliases": [
+     "waxahachie",
+     "katie crutchfield",
+     "waxahatchie",
+     "waxahatche"
+    ],
+    "src": [
+     6,
+     11
+    ]
+   },
+   {
+    "a": "Ruston Kelly",
+    "tier": 85,
+    "aliases": [
+     "rustin kelly",
+     "ruston kelley",
+     "ruston"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Internet Money",
+    "tier": 85,
+    "aliases": [
+     "internetmoney",
+     "taz taylor",
+     "internet money records"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Jessie Ware",
+    "tier": 85,
+    "aliases": [
+     "jesse ware",
+     "jessy ware",
+     "ware",
+     "jessie wear"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Lucius",
+    "tier": 85,
+    "aliases": [
+     "lucius band",
+     "luscious",
+     "lucious"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Mdou Moctar",
+    "tier": 85,
+    "aliases": [
+     "mdou",
+     "moctar",
+     "mdu moctar",
+     "mdou moktar"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Tala Tannam, year end 2021."
+   },
+   {
+    "a": "Durand Jones & The Indications",
+    "tier": 85,
+    "aliases": [
+     "durand jones",
+     "the indications",
+     "indications",
+     "durand jones and indications"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Genesis Owusu",
+    "tier": 85,
+    "aliases": [
+     "genesis",
+     "owusu",
+     "genesis owuso"
+    ],
+    "src": [
+     7,
+     14
+    ]
+   },
+   {
+    "a": "Spice",
+    "tier": 85,
+    "aliases": [
+     "spice dancehall",
+     "spice jamaican",
+     "queen of dancehall"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Shaggy",
+    "tier": 85,
+    "aliases": [
+     "shagy",
+     "mr boombastic",
+     "shaggy it wasnt me"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Sean Paul",
+    "tier": 85,
+    "aliases": [
+     "seanpaul",
+     "shawn paul",
+     "sean da paul"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Allison Russell",
+    "tier": 85,
+    "aliases": [
+     "alison russell",
+     "allison russel",
+     "alison russel"
+    ],
+    "src": [
+     7,
+     9,
+     14
+    ]
+   },
+   {
+    "a": "MO3",
+    "tier": 85,
+    "aliases": [
+     "mo 3",
+     "mo three",
+     "mothree"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Morray",
+    "tier": 85,
+    "aliases": [
+     "moray",
+     "morray rapper",
+     "morrey"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Parquet Courts",
+    "tier": 85,
+    "aliases": [
+     "parquet court",
+     "parkay courts",
+     "parquette courts"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Fousheé",
+    "tier": 85,
+    "aliases": [
+     "foushee",
+     "fousheé singer",
+     "fushee",
+     "foushe"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Plains",
+    "tier": 85,
+    "aliases": [
+     "plains band",
+     "jess williamson",
+     "the plains"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Problem With It, year end 2022."
+   },
+   {
+    "a": "Sudan Archives",
+    "tier": 85,
+    "aliases": [
+     "sudan archive",
+     "sudanarchives",
+     "brittney parks"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "NxWorries",
+    "tier": 85,
+    "aliases": [
+     "nx worries",
+     "no worries",
+     "knxwledge",
+     "nxworry"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Dave",
+    "tier": 85,
+    "aliases": [
+     "dave rapper",
+     "santan dave",
+     "santandave",
+     "dave uk"
+    ],
+    "src": [
+     9,
+     14
+    ]
+   },
+   {
+    "a": "Blondshell",
+    "tier": 85,
+    "aliases": [
+     "blond shell",
+     "blondeshell",
+     "blonde shell",
+     "sabrina teitelbaum"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Indigo De Souza",
+    "tier": 85,
+    "aliases": [
+     "indigo",
+     "de souza",
+     "indigo desouza"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Younger & Dumber, year end 2023."
+   },
+   {
+    "a": "Stormzy",
+    "tier": 85,
+    "aliases": [
+     "stormzee",
+     "stormsy",
+     "big mike stormzy"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Fredo",
+    "tier": 85,
+    "aliases": [
+     "fredo uk",
+     "freddo",
+     "fredo rapper"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Hayla",
+    "tier": 85,
+    "aliases": [
+     "haylah",
+     "hayla singer",
+     "hayler"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Rita Wilson",
+    "tier": 85,
+    "aliases": [
+     "rita",
+     "mrs tom hanks",
+     "rita willson"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Crazy Love, with Keith Urban, year end 2023."
+   },
+   {
+    "a": "Ezra Collective",
+    "tier": 85,
+    "aliases": [
+     "ezra",
+     "ezra colective",
+     "the ezra collective"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "The Red Clay Strays",
+    "tier": 85,
+    "aliases": [
+     "red clay strays",
+     "red clay",
+     "red clay stray"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Jordan Adetunji",
+    "tier": 85,
+    "aliases": [
+     "adetunji",
+     "jordan adetungi",
+     "jordan adentunji"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Johnny Blue Skies",
+    "tier": 85,
+    "aliases": [
+     "sturgill simpson",
+     "sturgill",
+     "johnny blue sky",
+     "stergill simpson"
+    ],
+    "src": [
+     11
+    ],
+    "note": "Scooter Blues, year end 2024."
+   },
+   {
+    "a": "Jamila Woods",
+    "tier": 85,
+    "aliases": [
+     "jamila",
+     "woods",
+     "jamilla woods",
+     "jameela woods"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Kacy Hill",
+    "tier": 85,
+    "aliases": [
+     "kacey hill",
+     "kaycee hill",
+     "casey hill"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Khamari",
+    "tier": 85,
+    "aliases": [
+     "kamari",
+     "khamarie",
+     "khamary"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Obongjayar",
+    "tier": 85,
+    "aliases": [
+     "obong jayar",
+     "obongjaya",
+     "obongjayer"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "I'm With Her",
+    "tier": 85,
+    "aliases": [
+     "im with her",
+     "sara watkins",
+     "sarah jarosz",
+     "i am with her"
+    ],
+    "src": [
+     12
+    ],
+    "note": "The band name. I'm With Her made the 2025 year-end list."
+   },
+   {
+    "a": "Jay Som",
+    "tier": 85,
+    "aliases": [
+     "jaysom",
+     "melina duterte",
+     "jay some"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Jim Adkins",
+    "tier": 85,
+    "aliases": [
+     "adkins",
+     "jimmy adkins",
+     "jim atkins"
+    ],
+    "src": [
+     12
+    ],
+    "note": "Guest on Jay Som's Float, year end 2025."
+   },
+   {
+    "a": "Alabama Shakes",
+    "tier": 85,
+    "aliases": [
+     "alabama shake",
+     "brittany howard",
+     "the alabama shakes",
+     "brittney howard"
+    ],
+    "src": [
+     14
+    ],
+    "note": "I Feel Hope Coming led the 2026 year-end list."
+   },
+   {
+    "a": "Ratboys",
+    "tier": 85,
+    "aliases": [
+     "rat boys",
+     "rat boy",
+     "ratboyz"
+    ],
+    "src": [
+     14
+    ],
+    "note": "What's Right?, year end 2026."
+   },
+   {
+    "a": "Rostam",
+    "tier": 85,
+    "aliases": [
+     "rostam batmanglij",
+     "rostom"
+    ],
+    "src": [
+     14
+    ],
+    "note": "Back of a Truck, year end 2026."
    },
    {
     "a": "Bonny Light Horseman",
@@ -23713,11 +28453,15 @@
      "bonnie light horseman",
      "bonny light",
      "bonny horseman",
-     "bonny light horsemen"
+     "bonny light horsemen",
+     "anais mitchell",
+     "eric d johnson",
+     "josh kaufman"
     ],
     "src": [
      0,
-     1
+     10,
+     11
     ]
    },
    {
@@ -23730,7 +28474,8 @@
     ],
     "src": [
      0,
-     1
+     6,
+     10
     ]
    },
    {
@@ -23743,7 +28488,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23756,7 +28501,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "The other guest on No Diggity."
    },
@@ -23770,7 +28515,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "He listed O Quarto, and specified the soundtrack version."
    },
@@ -23784,7 +28529,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23797,7 +28542,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23810,7 +28555,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23823,7 +28568,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23837,7 +28582,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ]
    },
    {
@@ -23851,7 +28596,8 @@
     ],
     "src": [
      0,
-     1
+     10,
+     11
     ]
    },
    {
@@ -23864,7 +28610,7 @@
     ],
     "src": [
      0,
-     1
+     10
     ],
     "note": "Guests on Someone to Watch Over Me with Samara Joy."
    },
@@ -23877,8 +28623,8 @@
      "gabriel jacobe"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -23890,8 +28636,9 @@
      "octoberlondon"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23903,9 +28650,9 @@
      "fred hammon"
     ],
     "src": [
-     2,
-     3,
-     9
+     0,
+     13,
+     22
     ],
     "note": "The gospel pick on the 2026 list. It is called I Feel Good."
    },
@@ -23918,8 +28665,9 @@
      "raguayana"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23932,8 +28680,9 @@
      "valle pintos"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23941,12 +28690,12 @@
     "tier": 100,
     "aliases": [
      "britiago",
-     "bryant myers brytiago",
      "bryitago"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23955,12 +28704,12 @@
     "aliases": [
      "casper",
      "casper magic",
-     "kasper magico",
-     "nio garcia and casper"
+     "kasper magico"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23974,8 +28723,9 @@
      "hector delgado"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -23988,8 +28738,9 @@
      "gvrden"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -24001,8 +28752,9 @@
      "temper citi"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
@@ -24014,8 +28766,8 @@
      "molly santanna"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -24027,22 +28779,22 @@
      "babey rose"
     ],
     "src": [
-     2,
-     3
+     0,
+     13,
+     14
     ]
    },
    {
     "a": "Abel Selaocoe",
     "tier": 100,
     "aliases": [
-     "abel",
      "selaocoe",
      "abel selaoco",
      "abel selacoe"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -24051,13 +28803,12 @@
     "aliases": [
      "trugoy",
      "dave from de la soul",
-     "de la soul",
      "plug two",
      "dave jolicoeur"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ],
     "note": "Credited on A Tribe Called Quest's Award Tour."
    },
@@ -24070,8 +28821,9 @@
      "liz right"
     ],
     "src": [
+     0,
      2,
-     3
+     13
     ]
    },
    {
@@ -24085,8 +28837,8 @@
      "habib koita"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ]
    },
    {
@@ -24099,8 +28851,9 @@
      "ledisi young"
     ],
     "src": [
+     0,
      2,
-     3
+     13
     ]
    },
    {
@@ -24112,10 +28865,1047 @@
      "paul jackson jnr"
     ],
     "src": [
-     2,
-     3
+     0,
+     13
     ],
     "note": "A guest on Ledisi's You Go to My Head."
+   },
+   {
+    "a": "Shatta Wale",
+    "tier": 100,
+    "aliases": [
+     "shatta",
+     "shata wale",
+     "shatta whale"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "De La Rose",
+    "tier": 100,
+    "aliases": [
+     "dela rose",
+     "de la rosa",
+     "delarose"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Kapo",
+    "tier": 100,
+    "aliases": [
+     "capo",
+     "kapo colombia",
+     "kappo"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Gangsta",
+    "tier": 100,
+    "aliases": [
+     "gangsta colombia",
+     "gansta",
+     "gangster"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Rochy RD",
+    "tier": 100,
+    "aliases": [
+     "rochy",
+     "rochi rd",
+     "rochyrd"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Yotuel",
+    "tier": 100,
+    "aliases": [
+     "yotuel romero",
+     "yotwell"
+    ],
+    "src": [
+     7
+    ],
+    "note": "One of five acts credited on Patria y Vida, year end 2021."
+   },
+   {
+    "a": "Descemer Bueno",
+    "tier": 100,
+    "aliases": [
+     "descemer",
+     "decemer bueno",
+     "desemer bueno"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Maykel Osorbo",
+    "tier": 100,
+    "aliases": [
+     "maykel osobo",
+     "osorbo",
+     "michael osorbo"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "El Funky",
+    "tier": 100,
+    "aliases": [
+     "funky",
+     "eliecer marquez",
+     "el funki"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Yendry",
+    "tier": 100,
+    "aliases": [
+     "yeidry",
+     "yendri",
+     "yendry ya"
+    ],
+    "src": [
+     7
+    ],
+    "note": "The song is called Ya."
+   },
+   {
+    "a": "Li Saumet",
+    "tier": 100,
+    "aliases": [
+     "saumet",
+     "li samet",
+     "liliana saumet"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Lido Pimienta",
+    "tier": 100,
+    "aliases": [
+     "lido",
+     "pimienta",
+     "lido pimenta"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "El Guincho",
+    "tier": 100,
+    "aliases": [
+     "guincho",
+     "el gincho",
+     "el guincho con altura"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Mala Rodríguez",
+    "tier": 100,
+    "aliases": [
+     "mala rodriguez",
+     "la mala",
+     "la mala rodriguez"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "Tengo un Trato, the remix, summer 2015."
+   },
+   {
+    "a": "Sonora Carruseles",
+    "tier": 100,
+    "aliases": [
+     "sonora",
+     "carruseles",
+     "sonora carousels"
+    ],
+    "src": [
+     0,
+     1
+    ],
+    "note": "La Salsa La Traigo Yo closed the 2015 daytime list."
+   },
+   {
+    "a": "La Doña",
+    "tier": 100,
+    "aliases": [
+     "la dona",
+     "ladona",
+     "la donna"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Penas con Pan, summer 2023."
+   },
+   {
+    "a": "Maye",
+    "tier": 100,
+    "aliases": [
+     "maye tu",
+     "mayee",
+     "maye singer"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Lil Naay",
+    "tier": 100,
+    "aliases": [
+     "lil nay",
+     "lil naay pending",
+     "lil nai"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "DFZM",
+    "tier": 100,
+    "aliases": [
+     "df zm",
+     "dfzm vitamina",
+     "d f z m"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Jøtta",
+    "tier": 100,
+    "aliases": [
+     "jotta",
+     "jota",
+     "jotta vitamina"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Kékélé",
+    "tier": 100,
+    "aliases": [
+     "kekele",
+     "kekele congo",
+     "kekelle"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Conséquence, summer 2021."
+   },
+   {
+    "a": "Tonina",
+    "tier": 100,
+    "aliases": [
+     "tonina saputo",
+     "tonnina",
+     "tonina singer"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Historia de un Amor, year end 2018."
+   },
+   {
+    "a": "Javier Limón",
+    "tier": 100,
+    "aliases": [
+     "javier limon",
+     "limon",
+     "javier lemon"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Tali Rubinstein",
+    "tier": 100,
+    "aliases": [
+     "rubinstein",
+     "tali rubenstein",
+     "tali"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Angelica Garcia",
+    "tier": 100,
+    "aliases": [
+     "angelica garcia jicama",
+     "angelika garcia",
+     "angelica"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Sam Dew",
+    "tier": 100,
+    "aliases": [
+     "dew",
+     "samuel dew",
+     "sam due"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Ari PenSmith",
+    "tier": 100,
+    "aliases": [
+     "ari pen smith",
+     "pensmith",
+     "arie pensmith"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Roman GianArthur",
+    "tier": 100,
+    "aliases": [
+     "roman",
+     "gianarthur",
+     "roman gian arthur"
+    ],
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "a": "Denise LaSalle",
+    "tier": 100,
+    "aliases": [
+     "lasalle",
+     "denise la salle",
+     "denise lasal"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Trapped by a Thing Called Love, 2016 nighttime list."
+   },
+   {
+    "a": "Aoife O'Donovan",
+    "tier": 100,
+    "aliases": [
+     "aoife",
+     "odonovan",
+     "aoife donovan",
+     "efa o donovan"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Big John Hamilton",
+    "tier": 100,
+    "aliases": [
+     "john hamilton",
+     "big john",
+     "big jon hamilton"
+    ],
+    "src": [
+     0
+    ],
+    "note": "I Just Want to Thank You, summer 2022."
+   },
+   {
+    "a": "Gin Wigmore",
+    "tier": 100,
+    "aliases": [
+     "gin",
+     "wigmore",
+     "jin wigmore"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Man Like That, 2016 daytime list."
+   },
+   {
+    "a": "Phoebe Killdeer",
+    "tier": 100,
+    "aliases": [
+     "killdeer",
+     "pheobe killdeer",
+     "phoebe killdear"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Avener",
+    "tier": 100,
+    "aliases": [
+     "avener",
+     "the avenir",
+     "the avener dj"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Fade Out Lines, with Phoebe Killdeer, summer 2019."
+   },
+   {
+    "a": "Oumou Sangaré",
+    "tier": 100,
+    "aliases": [
+     "oumou sangare",
+     "sangare",
+     "oumou",
+     "umu sangare"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Andrea Valle",
+    "tier": 100,
+    "aliases": [
+     "andreas valle",
+     "valle",
+     "andrea vale"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ink",
+    "tier": 100,
+    "aliases": [
+     "ink singer",
+     "atia boggs",
+     "atia ink boggs"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Kadhja Bonet",
+    "tier": 100,
+    "aliases": [
+     "bonet",
+     "kadja bonet",
+     "khadja bonet"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nezi",
+    "tier": 100,
+    "aliases": [
+     "nezi momodu",
+     "nezzi",
+     "nezi so hard"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Brother Sundance",
+    "tier": 100,
+    "aliases": [
+     "sundance",
+     "bro sundance",
+     "brother sundence"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Wasis Diop",
+    "tier": 100,
+    "aliases": [
+     "diop",
+     "wasis",
+     "wassis diop"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Everything (...Is Never Quite Enough), summer 2021."
+   },
+   {
+    "a": "Nadeem Din-Gabisi",
+    "tier": 100,
+    "aliases": [
+     "nadeem din gabisi",
+     "nadeem",
+     "din gabisi"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "The Foreign Exchange",
+    "tier": 100,
+    "aliases": [
+     "foreign exchange",
+     "phonte",
+     "the foreign exchanges"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Shana Tucker",
+    "tier": 100,
+    "aliases": [
+     "tucker",
+     "shanna tucker",
+     "shana tuker"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Eric Roberson",
+    "tier": 100,
+    "aliases": [
+     "roberson",
+     "erik roberson",
+     "eric robertson"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nobigdyl.",
+    "tier": 100,
+    "aliases": [
+     "no big dyl",
+     "nobigdeal",
+     "no big deal",
+     "nobigdyl rapper"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The song is Parabolic! The exclamation mark is part of it."
+   },
+   {
+    "a": "J'calm",
+    "tier": 100,
+    "aliases": [
+     "jcalm",
+     "j calm",
+     "j calm tempted"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Les Amazones d'Afrique",
+    "tier": 100,
+    "aliases": [
+     "les amazones dafrique",
+     "amazones dafrique",
+     "les amazons d afrique",
+     "amazones d afrique"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Nneka",
+    "tier": 100,
+    "aliases": [
+     "neka",
+     "nneka egbuna",
+     "nnekka"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Poppy Ajudha",
+    "tier": 100,
+    "aliases": [
+     "ajudha",
+     "poppy adjudha",
+     "poppy"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Jupiter & Okwess",
+    "tier": 100,
+    "aliases": [
+     "jupiter",
+     "okwess",
+     "jupiter bokondji",
+     "jupiter okwess"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Ekombe, year end 2018."
+   },
+   {
+    "a": "Fatoumata Diawara",
+    "tier": 100,
+    "aliases": [
+     "fatoumata",
+     "diawara",
+     "fatumata diawara"
+    ],
+    "src": [
+     4
+    ],
+    "note": "Nterini, year end 2018."
+   },
+   {
+    "a": "Adia Victoria",
+    "tier": 100,
+    "aliases": [
+     "adia",
+     "adea victoria",
+     "addia victoria"
+    ],
+    "src": [
+     5,
+     7
+    ],
+    "note": "On the year-end lists of 2019 and 2021."
+   },
+   {
+    "a": "Lesthegenius",
+    "tier": 100,
+    "aliases": [
+     "les the genius",
+     "lesthegenious",
+     "les genius"
+    ],
+    "src": [
+     5
+    ],
+    "note": "Raleighwood Hills, year end 2019."
+   },
+   {
+    "a": "Sonny Miles",
+    "tier": 100,
+    "aliases": [
+     "sunny miles",
+     "sony miles",
+     "sonny myles"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Jaxson Free",
+    "tier": 100,
+    "aliases": [
+     "jackson free",
+     "jaxon free",
+     "jaxson"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Joe Henry",
+    "tier": 100,
+    "aliases": [
+     "joseph henry",
+     "joe henri",
+     "joe henry singer"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Prince Kaybee",
+    "tier": 100,
+    "aliases": [
+     "kaybee",
+     "prince kb",
+     "prince kay bee"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Uwrongo, with Shimza, Black Motion and Ami Faku, year end 2020."
+   },
+   {
+    "a": "Shimza",
+    "tier": 100,
+    "aliases": [
+     "shimsa",
+     "dj shimza",
+     "shimzah"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Black Motion",
+    "tier": 100,
+    "aliases": [
+     "blackmotion",
+     "black motions",
+     "black motion sa"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Ami Faku",
+    "tier": 100,
+    "aliases": [
+     "amy faku",
+     "faku",
+     "ami fakoo"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Aaron Frazer",
+    "tier": 100,
+    "aliases": [
+     "frazer",
+     "aaron frazier",
+     "aaron fraser"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Tammy Lakkis",
+    "tier": 100,
+    "aliases": [
+     "lakkis",
+     "tammy lakis",
+     "tammi lakkis"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Notice, year end 2021."
+   },
+   {
+    "a": "Teddy Afro",
+    "tier": 100,
+    "aliases": [
+     "teddy affro",
+     "tedy afro",
+     "tewodros kassahun"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Armash, year end 2021."
+   },
+   {
+    "a": "The Ton3s",
+    "tier": 100,
+    "aliases": [
+     "ton3s",
+     "the tones",
+     "tones",
+     "ton3s vocal"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Scribz Riley",
+    "tier": 100,
+    "aliases": [
+     "scribz",
+     "scribs riley",
+     "scribz rily"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Leyla McCalla",
+    "tier": 100,
+    "aliases": [
+     "mccalla",
+     "layla mccalla",
+     "leila mccalla"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Dodinin, year end 2022."
+   },
+   {
+    "a": "Xavier Omär",
+    "tier": 100,
+    "aliases": [
+     "xavier omar",
+     "xavier omarr",
+     "xavier omaar"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Adam Blackstone",
+    "tier": 100,
+    "aliases": [
+     "blackstone",
+     "adam black stone",
+     "adam blackstones"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Alé Araya",
+    "tier": 100,
+    "aliases": [
+     "ale araya",
+     "araya",
+     "alle araya"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Joseph Chilliams",
+    "tier": 100,
+    "aliases": [
+     "chilliams",
+     "joe chilliams",
+     "joseph chillams"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Musa Keys",
+    "tier": 100,
+    "aliases": [
+     "musa key",
+     "moosa keys",
+     "musa keyes"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Gabe Lee",
+    "tier": 100,
+    "aliases": [
+     "gabriel lee",
+     "gabe leigh",
+     "gabe li"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Drink the River, year end 2023."
+   },
+   {
+    "a": "Yazmin Lacey",
+    "tier": 100,
+    "aliases": [
+     "yasmin lacey",
+     "yazmin lacy",
+     "jazmin lacey"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Rae Khalil",
+    "tier": 100,
+    "aliases": [
+     "rae khalill",
+     "ray khalil",
+     "rae kalil"
+    ],
+    "src": [
+     11
+    ],
+    "note": "Is It Worth It, year end 2024."
+   },
+   {
+    "a": "Roe",
+    "tier": 100,
+    "aliases": [
+     "roe singer",
+     "roe stay",
+     "r o e"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Stacey Kent",
+    "tier": 100,
+    "aliases": [
+     "stacy kent",
+     "kent",
+     "stacie kent"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Victoria Noelle",
+    "tier": 100,
+    "aliases": [
+     "noelle",
+     "victoria noel",
+     "viktoria noelle"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Ganavya",
+    "tier": 100,
+    "aliases": [
+     "ganavia",
+     "ganavya doraiswamy",
+     "ganaviya"
+    ],
+    "src": [
+     12
+    ],
+    "note": "Pasayadan made the 2025 year-end list."
+   },
+   {
+    "a": "Everything Is Recorded",
+    "tier": 100,
+    "aliases": [
+     "everything recorded",
+     "richard russell",
+     "everything is record"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Slingbaum",
+    "tier": 100,
+    "aliases": [
+     "slingbam",
+     "sling baum",
+     "slingbaumm"
+    ],
+    "src": [
+     14
+    ],
+    "note": "Kamikazi, with D'Angelo, year end 2026."
+   },
+   {
+    "a": "Swapmeet",
+    "tier": 100,
+    "aliases": [
+     "swap meet",
+     "swapmeets",
+     "swap meat"
+    ],
+    "src": [
+     14
+    ],
+    "note": "I Know!, year end 2026."
+   },
+   {
+    "a": "Devon Gilfillian",
+    "tier": 100,
+    "aliases": [
+     "gilfillian",
+     "devon gilfillan",
+     "devin gilfillian"
+    ],
+    "src": [
+     14
+    ]
    }
   ]
  },
@@ -33274,2579 +39064,6 @@
   ]
  },
  {
-  "id": "hydepark-high-school-alumni",
-  "category": "hydepark",
-  "prompt": "Name someone famous who went to Hyde Park or Kenwood High.",
-  "hint": "The public high schools. Arts, sports, politics or science.",
-  "rule": "Any public figure in the arts, media, sports, science, business, public service or activism who attended Hyde Park High School (now Hyde Park Academy) or Kenwood High School (now Kenwood Academy) in Chicago, graduated or not. Staff and visiting performers do not count. People known only for crime do not count.",
-  "checked": "2026-12-31",
-  "sources": [
-   {
-    "url": "https://en.wikipedia.org/wiki/Hyde_Park_Academy_High_School",
-    "title": "Hyde Park Academy High School"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Kenwood_Academy",
-    "title": "Kenwood Academy"
-   },
-   {
-    "url": "https://chicagojewishhistory.org/wp-content/uploads/2025/04/cjhs_2007_4.pdf",
-    "title": "Chicago Jewish History, Fall 2007: The Jews of Hyde Park High School"
-   },
-   {
-    "url": "https://superwestsports.com/nfl-players-from-hyde-park-academy-hs-chicago-il",
-    "title": "NFL players from Hyde Park Academy HS"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Category:Hyde_Park_Academy_High_School_alumni",
-    "title": "Category: Hyde Park Academy High School alumni"
-   },
-   {
-    "url": "https://www.basketball-reference.com/friv/high_schools.cgi?state=IL",
-    "title": "NBA and ABA players who attended high school in Illinois"
-   },
-   {
-    "url": "https://www.hydeparkhistory.org/marcellas-reynolds-1969-present",
-    "title": "Hyde Park Historical Society: Marcellas Reynolds"
-   },
-   {
-    "url": "https://www.hpherald.com/evening_digest/450-graduate-from-kenwood-academy/article_13f93496-960b-4766-828d-cb6ad3de8412.html",
-    "title": "450 graduate from Kenwood Academy"
-   },
-   {
-    "url": "https://www.revolt.tv/article/rappers-who-went-to-the-same-high-school-together",
-    "title": "Rappers who went to the same high school together"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Gwendolyn_Brooks",
-    "title": "Gwendolyn Brooks"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Seymour_Hersh",
-    "title": "Seymour Hersh"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
-    "title": "Lynn Margulis"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Simone_Leigh",
-    "title": "Simone Leigh"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Marshall_Thompson_(singer)",
-    "title": "Marshall Thompson (singer)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Robert_Conrad",
-    "title": "Robert Conrad"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Charles_Parnell_(actor)",
-    "title": "Charles Parnell (actor)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Gary_Comer",
-    "title": "Gary Comer"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Keiyaa",
-    "title": "Keiyaa"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Leon_Forrest",
-    "title": "Leon Forrest"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/William_Upski_Wimsatt",
-    "title": "William Upski Wimsatt"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Chip_E.",
-    "title": "Chip E."
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Dan_Seals_(politician)",
-    "title": "Dan Seals (politician)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Dai_Dai_Ames",
-    "title": "Dai Dai Ames"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Mike_Bellamy",
-    "title": "Mike Bellamy"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Deitra_Farr",
-    "title": "Deitra Farr"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Jonita_Lattimore",
-    "title": "Jonita Lattimore"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Nicole_Heaston",
-    "title": "Nicole Heaston"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Iqua_Colson",
-    "title": "Iqua Colson"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Bonnie_Glick",
-    "title": "Bonnie Glick"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Raina_Merchant",
-    "title": "Raina Merchant"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Robin_Chazdon",
-    "title": "Robin Chazdon"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Sergio_Mims",
-    "title": "Sergio Mims"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Suzanne_Wasserman",
-    "title": "Suzanne Wasserman"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Billy_DeBeck",
-    "title": "Billy DeBeck"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Herb_Kent",
-    "title": "Herb Kent"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Paul_Soglin",
-    "title": "Paul Soglin"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Takayo_Fischer",
-    "title": "Takayo Fischer"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Ellen_Lanyon",
-    "title": "Ellen Lanyon"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Geraldine_McCullough",
-    "title": "Geraldine McCullough"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Regina_M._Anderson",
-    "title": "Regina M. Anderson"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/May_Hill_Arbuthnot",
-    "title": "May Hill Arbuthnot"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Bernard_Epton",
-    "title": "Bernard Epton"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Quentin_Young",
-    "title": "Quentin Young"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Samuel_King_Allison",
-    "title": "Samuel King Allison"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/John_F._White",
-    "title": "John F. White"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Al_Melgard",
-    "title": "Al Melgard"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Carolyn_Craven",
-    "title": "Carolyn Craven"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Gordon_Davis",
-    "title": "Gordon Davis"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Catherine_Stokes",
-    "title": "Catherine Stokes"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/William_Sylvester_White",
-    "title": "William Sylvester White"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Bill_Campbell_(illustrator)",
-    "title": "Bill Campbell (illustrator)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Michael_Price_(sculptor)",
-    "title": "Michael Price (sculptor)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Ralf_Henricksen",
-    "title": "Ralf Henricksen"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Ralph_Works_Chaney",
-    "title": "Ralph Works Chaney"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Myron_Rush",
-    "title": "Myron Rush"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Frank_Tachau",
-    "title": "Frank Tachau"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Jordan_Howard_Sobel",
-    "title": "Jordan Howard Sobel"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/David_Green_(political_adviser)",
-    "title": "David Green (political adviser)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Chalmers_Marquis",
-    "title": "Chalmers Marquis"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Stretch_Miller",
-    "title": "Stretch Miller"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Elsie_F._Weil",
-    "title": "Elsie F. Weil"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/James_D._Cunningham",
-    "title": "James D. Cunningham"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Dick_Howell",
-    "title": "Dick Howell"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Roy_Simmons_Sr.",
-    "title": "Roy Simmons Sr."
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Samuel_Ransom",
-    "title": "Samuel Ransom"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Tommy_Brookins",
-    "title": "Tommy Brookins"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Horace_Jenkins_(baseball)",
-    "title": "Horace Jenkins (baseball)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Robert_Harris_(basketball)",
-    "title": "Robert Harris (basketball)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Campbell_Dickson",
-    "title": "Campbell Dickson"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/John_Hibbard",
-    "title": "John Hibbard"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Damond_Williams",
-    "title": "Damond Williams"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Stefhon_Hannah",
-    "title": "Stefhon Hannah"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Malcolm_Griffin_(basketball)",
-    "title": "Malcolm Griffin (basketball)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Tajuan_Agee",
-    "title": "Tajuan Agee"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Ruby_Andrews",
-    "title": "Ruby Andrews"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Fred_Beebe",
-    "title": "Fred Beebe"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Carl_Bell_(physician)",
-    "title": "Carl Bell (physician)"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Death_Halladay",
-    "title": "Death Halladay"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Dunc_Annan",
-    "title": "Dunc Annan"
-   }
-  ],
-  "answers": [
-   {
-    "a": "Herbie Hancock",
-    "tier": 10,
-    "aliases": [
-     "herbie hancock",
-     "herbie",
-     "hancok"
-    ],
-    "src": [
-     0,
-     2
-    ],
-    "note": "Class of 1958. The future Grammy winner was a jazz pianist."
-   },
-   {
-    "a": "Chaka Khan",
-    "tier": 10,
-    "aliases": [
-     "chaka khan",
-     "chaka",
-     "chaka kahn",
-     "chaka con",
-     "shaka khan",
-     "yvette stevens"
-    ],
-    "src": [
-     1,
-     2
-    ],
-    "note": "Kenwood knew her as Yvette Stevens."
-   },
-   {
-    "a": "Mandy Patinkin",
-    "tier": 30,
-    "aliases": [
-     "mandy patinkin",
-     "patinkin",
-     "mandy patankin",
-     "inigo montoya"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1970."
-   },
-   {
-    "a": "Amelia Earhart",
-    "tier": 30,
-    "aliases": [
-     "amelia earhart",
-     "earhart",
-     "amelia airheart",
-     "amelia earheart",
-     "amelia erhart"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1915."
-   },
-   {
-    "a": "R. Kelly",
-    "tier": 30,
-    "aliases": [
-     "r. kelly",
-     "r kelly",
-     "rkelly",
-     "robert kelly"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Da Brat",
-    "tier": 30,
-    "aliases": [
-     "da brat",
-     "dabrat",
-     "shawntae harris",
-     "da brat rapper"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "King Von",
-    "tier": 30,
-    "aliases": [
-     "king von",
-     "von",
-     "kingvon",
-     "dayvon bennett"
-    ],
-    "src": [
-     0,
-     4,
-     8
-    ]
-   },
-   {
-    "a": "G Herbo",
-    "tier": 30,
-    "aliases": [
-     "g herbo",
-     "herbo",
-     "gherbo",
-     "lil herb",
-     "herb g"
-    ],
-    "src": [
-     0,
-     8
-    ]
-   },
-   {
-    "a": "Gwendolyn Brooks",
-    "tier": 30,
-    "aliases": [
-     "gwendolyn brooks",
-     "brooks",
-     "gwen brooks",
-     "gwendolin brooks"
-    ],
-    "src": [
-     0,
-     9
-    ],
-    "note": "She attended Hyde Park High, then transferred."
-   },
-   {
-    "a": "Minnie Riperton",
-    "tier": 60,
-    "aliases": [
-     "minnie riperton",
-     "minnie ripperton",
-     "riperton",
-     "ripperton",
-     "minnie ripperten"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1964, and mother of Maya Rudolph."
-   },
-   {
-    "a": "Mel Tormé",
-    "tier": 60,
-    "aliases": [
-     "mel tormé",
-     "mel torme",
-     "torme",
-     "mel tormey",
-     "the velvet fog"
-    ],
-    "src": [
-     0,
-     2
-    ],
-    "note": "Class of 1944."
-   },
-   {
-    "a": "Donny Hathaway",
-    "tier": 60,
-    "aliases": [
-     "donny hathaway",
-     "hathaway",
-     "donnie hathaway",
-     "donny hathoway"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Juliana Stratton",
-    "tier": 30,
-    "aliases": [
-     "juliana stratton",
-     "stratton",
-     "julianna stratton",
-     "juliana straton",
-     "lt gov stratton",
-     "senator stratton"
-    ],
-    "src": [
-     1,
-     7
-    ],
-    "note": "Class of 1983."
-   },
-   {
-    "a": "Steve Allen",
-    "tier": 60,
-    "aliases": [
-     "steve allen",
-     "steven allen",
-     "steve allen tonight show",
-     "stephen allen"
-    ],
-    "src": [
-     0,
-     2
-    ],
-    "note": "The original host of The Tonight Show."
-   },
-   {
-    "a": "Paul Samuelson",
-    "tier": 60,
-    "aliases": [
-     "paul samuelson",
-     "samuelson",
-     "paul samuelsen"
-    ],
-    "src": [
-     0,
-     2
-    ],
-    "note": "The economist won a Nobel."
-   },
-   {
-    "a": "Seymour Hersh",
-    "tier": 60,
-    "aliases": [
-     "seymour hersh",
-     "hersh",
-     "sy hersh",
-     "seymour hirsch",
-     "seymore hersh"
-    ],
-    "src": [
-     10
-    ],
-    "note": "Class of 1954, then a history degree from UChicago."
-   },
-   {
-    "a": "Lynn Margulis",
-    "tier": 85,
-    "aliases": [
-     "lynn margulis",
-     "margulis",
-     "lynn margolis",
-     "lynn alexander",
-     "lynn sagan"
-    ],
-    "src": [
-     11
-    ],
-    "note": "She called herself a bad student who often had to stand in the corner."
-   },
-   {
-    "a": "Simone Leigh",
-    "tier": 85,
-    "aliases": [
-     "simone leigh",
-     "leigh",
-     "simone lee",
-     "simone leigh artist"
-    ],
-    "src": [
-     12
-    ]
-   },
-   {
-    "a": "LisaRaye McCoy",
-    "tier": 60,
-    "aliases": [
-     "lisaraye mccoy",
-     "lisaraye",
-     "lisa raye",
-     "lisa ray",
-     "lisa raye mccoy",
-     "lisa ray mccoy"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Diane Nash",
-    "tier": 60,
-    "aliases": [
-     "diane nash",
-     "nash",
-     "dianne nash",
-     "diana nash"
-    ],
-    "src": [
-     0
-    ],
-    "note": "The civil rights activist was a Freedom Rider."
-   },
-   {
-    "a": "King Louie",
-    "tier": 85,
-    "aliases": [
-     "king louie",
-     "king louis",
-     "king l",
-     "louie rapper"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "FBG Duck",
-    "tier": 85,
-    "aliases": [
-     "fbg duck",
-     "fbgduck",
-     "fbg",
-     "duck"
-    ],
-    "src": [
-     0,
-     4
-    ]
-   },
-   {
-    "a": "Nazr Mohammed",
-    "tier": 60,
-    "aliases": [
-     "nazr mohammed",
-     "nazr",
-     "nazr muhammad",
-     "nazr mohamed",
-     "naz mohammed"
-    ],
-    "src": [
-     1,
-     5
-    ],
-    "note": "Class of 1995, then 18 NBA seasons."
-   },
-   {
-    "a": "Karen Lewis",
-    "tier": 85,
-    "aliases": [
-     "karen lewis",
-     "karen lewis ctu",
-     "karen louis"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1971, later president of the Chicago Teachers Union."
-   },
-   {
-    "a": "The Chi-Lites",
-    "tier": 85,
-    "aliases": [
-     "the chi-lites",
-     "chi lites",
-     "chilites",
-     "shy lights",
-     "chi lights",
-     "marshall thompson",
-     "robert squirrel lester",
-     "squirrel lester",
-     "robert lester"
-    ],
-    "src": [
-     0,
-     4,
-     13
-    ]
-   },
-   {
-    "a": "Paul Butterfield",
-    "tier": 85,
-    "aliases": [
-     "paul butterfield",
-     "butterfield",
-     "paul butterfeild",
-     "paul butterfield blues band"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1959, now in the Rock and Roll Hall of Fame."
-   },
-   {
-    "a": "Melinda Dillon",
-    "tier": 85,
-    "aliases": [
-     "melinda dillon",
-     "dillon",
-     "malinda dillon",
-     "melinda dillion"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1957. She is in A Christmas Story."
-   },
-   {
-    "a": "Robert Conrad",
-    "tier": 85,
-    "aliases": [
-     "robert conrad",
-     "conrad",
-     "bob conrad",
-     "robert conrad actor"
-    ],
-    "src": [
-     14
-    ],
-    "note": "Hyde Park was one of four schools he tried before quitting at 15."
-   },
-   {
-    "a": "Barbara Bain",
-    "tier": 85,
-    "aliases": [
-     "barbara bain",
-     "bain",
-     "millie fogel",
-     "mildred fogel",
-     "barbra bain"
-    ],
-    "src": [
-     2
-    ],
-    "note": "A classmate remembered her as the lovely Millie Fogel."
-   },
-   {
-    "a": "Charles Parnell",
-    "tier": 85,
-    "aliases": [
-     "charles parnell",
-     "parnell",
-     "charlie parnell",
-     "charles parnel"
-    ],
-    "src": [
-     15
-    ],
-    "note": "He plays Rear Admiral Warlock Bates in Top Gun: Maverick."
-   },
-   {
-    "a": "Jacqueline Stewart",
-    "tier": 85,
-    "aliases": [
-     "jacqueline stewart",
-     "jackie stewart",
-     "jacqueline najuma stewart",
-     "jaqueline stewart"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1987. She is a film scholar."
-   },
-   {
-    "a": "Jesse Saunders",
-    "tier": 85,
-    "aliases": [
-     "jesse saunders",
-     "saunders",
-     "jessie saunders",
-     "dj jesse saunders"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1980."
-   },
-   {
-    "a": "Gary Comer",
-    "tier": 85,
-    "aliases": [
-     "gary comer",
-     "comer",
-     "garry comer",
-     "gary comer lands end"
-    ],
-    "src": [
-     16
-    ],
-    "note": "Class of 1946. He founded Lands' End."
-   },
-   {
-    "a": "Khalil Gibran Muhammad",
-    "tier": 85,
-    "aliases": [
-     "khalil gibran muhammad",
-     "khalil muhammad",
-     "kahlil gibran muhammad",
-     "khalil gibran mohammed"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1989."
-   },
-   {
-    "a": "Keiyaa",
-    "tier": 85,
-    "aliases": [
-     "keiyaa",
-     "keiya",
-     "kei ya",
-     "keiyaa singer"
-    ],
-    "src": [
-     17
-    ]
-   },
-   {
-    "a": "Carole Simpson",
-    "tier": 85,
-    "aliases": [
-     "carole simpson",
-     "simpson",
-     "carol simpson"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1958. She became an ABC newscaster."
-   },
-   {
-    "a": "Janice Jackson",
-    "tier": 85,
-    "aliases": [
-     "janice jackson",
-     "janice k jackson",
-     "dr janice jackson",
-     "janis jackson"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1995, later CEO of Chicago Public Schools."
-   },
-   {
-    "a": "Cindy Pritzker",
-    "tier": 85,
-    "aliases": [
-     "cindy pritzker",
-     "pritzker",
-     "cindy pritzker philanthropist",
-     "cindy pritsker"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Arnie Morton",
-    "tier": 85,
-    "aliases": [
-     "arnie morton",
-     "morton",
-     "arnold morton",
-     "mortons steakhouse",
-     "mortons"
-    ],
-    "src": [
-     0,
-     2
-    ]
-   },
-   {
-    "a": "Erica Watson",
-    "tier": 100,
-    "aliases": [
-     "erica watson",
-     "watson",
-     "erika watson"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Kim English",
-    "tier": 100,
-    "aliases": [
-     "kim english",
-     "english",
-     "kim english singer"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Jay Yuenger",
-    "tier": 100,
-    "aliases": [
-     "jay yuenger",
-     "yuenger",
-     "j yuenger",
-     "white zombie guitarist",
-     "jay younger"
-    ],
-    "src": [
-     1
-    ],
-    "note": "He played guitar in White Zombie."
-   },
-   {
-    "a": "Marcellas Reynolds",
-    "tier": 100,
-    "aliases": [
-     "marcellas reynolds",
-     "reynolds",
-     "marcellus reynolds",
-     "marcelas reynolds"
-    ],
-    "src": [
-     6
-    ],
-    "note": "He was cast on Big Brother in 2002."
-   },
-   {
-    "a": "Leon Forrest",
-    "tier": 100,
-    "aliases": [
-     "leon forrest",
-     "forrest",
-     "leon forest"
-    ],
-    "src": [
-     18
-    ]
-   },
-   {
-    "a": "William Upski Wimsatt",
-    "tier": 100,
-    "aliases": [
-     "william upski wimsatt",
-     "wimsatt",
-     "billy wimsatt",
-     "upski",
-     "william wimsatt"
-    ],
-    "src": [
-     19
-    ]
-   },
-   {
-    "a": "Chip E.",
-    "tier": 100,
-    "aliases": [
-     "chip e.",
-     "chip e",
-     "dj chip e",
-     "chipe"
-    ],
-    "src": [
-     20
-    ]
-   },
-   {
-    "a": "Andrew Patner",
-    "tier": 100,
-    "aliases": [
-     "andrew patner",
-     "patner",
-     "andy patner"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1977."
-   },
-   {
-    "a": "Dan Seals",
-    "tier": 100,
-    "aliases": [
-     "dan seals",
-     "seals",
-     "daniel seals"
-    ],
-    "src": [
-     21
-    ]
-   },
-   {
-    "a": "Dara Norman",
-    "tier": 100,
-    "aliases": [
-     "dara norman",
-     "norman",
-     "dara j norman"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1984, later president of the American Astronomical Society."
-   },
-   {
-    "a": "Kerrie Holley",
-    "tier": 100,
-    "aliases": [
-     "kerrie holley",
-     "holley",
-     "kerrie l holley",
-     "kerry holley"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1972. He became an IBM Fellow."
-   },
-   {
-    "a": "Derrius Quarles",
-    "tier": 100,
-    "aliases": [
-     "derrius quarles",
-     "quarles",
-     "darius quarles"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Latasha Thomas",
-    "tier": 100,
-    "aliases": [
-     "latasha thomas",
-     "alderman thomas",
-     "latasha r thomas"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Prashant Bhargava",
-    "tier": 100,
-    "aliases": [
-     "prashant bhargava",
-     "bhargava",
-     "prashant bargava"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Quincy Black",
-    "tier": 100,
-    "aliases": [
-     "quincy black",
-     "black",
-     "quincy black nfl"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Lewis Bond",
-    "tier": 100,
-    "aliases": [
-     "lewis bond",
-     "bond",
-     "louis bond"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Marquise Lightfoot",
-    "tier": 100,
-    "aliases": [
-     "marquise lightfoot",
-     "lightfoot",
-     "marquis lightfoot"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Dai Dai Ames",
-    "tier": 100,
-    "aliases": [
-     "dai dai ames",
-     "ames",
-     "darrin ames",
-     "dai dai"
-    ],
-    "src": [
-     22
-    ]
-   },
-   {
-    "a": "Leah Borromeo",
-    "tier": 100,
-    "aliases": [
-     "leah borromeo",
-     "borromeo",
-     "lea borromeo"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Marc Canter",
-    "tier": 100,
-    "aliases": [
-     "marc canter",
-     "canter",
-     "mark canter"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Eva Lewis",
-    "tier": 100,
-    "aliases": [
-     "eva lewis",
-     "eva lewis activist",
-     "ava lewis"
-    ],
-    "src": [
-     1
-    ]
-   },
-   {
-    "a": "Walter Arnold",
-    "tier": 100,
-    "aliases": [
-     "walter arnold",
-     "arnold",
-     "walter s arnold"
-    ],
-    "src": [
-     1
-    ],
-    "note": "Class of 1971. He carves stone."
-   },
-   {
-    "a": "Mike Bellamy",
-    "tier": 100,
-    "aliases": [
-     "mike bellamy",
-     "bellamy",
-     "michael bellamy"
-    ],
-    "src": [
-     23
-    ]
-   },
-   {
-    "a": "Deitra Farr",
-    "tier": 100,
-    "aliases": [
-     "deitra farr",
-     "farr",
-     "dietra farr"
-    ],
-    "src": [
-     24
-    ]
-   },
-   {
-    "a": "Jonita Lattimore",
-    "tier": 100,
-    "aliases": [
-     "jonita lattimore",
-     "lattimore",
-     "jonita latimore"
-    ],
-    "src": [
-     25
-    ]
-   },
-   {
-    "a": "Nicole Heaston",
-    "tier": 100,
-    "aliases": [
-     "nicole heaston",
-     "heaston",
-     "nicole heston"
-    ],
-    "src": [
-     26
-    ],
-    "note": "Her Kenwood choir teacher pushed her toward opera."
-   },
-   {
-    "a": "Iqua Colson",
-    "tier": 100,
-    "aliases": [
-     "iqua colson",
-     "colson",
-     "iqua"
-    ],
-    "src": [
-     27
-    ]
-   },
-   {
-    "a": "Bonnie Glick",
-    "tier": 100,
-    "aliases": [
-     "bonnie glick",
-     "glick",
-     "bonny glick"
-    ],
-    "src": [
-     28
-    ]
-   },
-   {
-    "a": "Raina Merchant",
-    "tier": 100,
-    "aliases": [
-     "raina merchant",
-     "merchant",
-     "raina m merchant"
-    ],
-    "src": [
-     29
-    ]
-   },
-   {
-    "a": "Robin Chazdon",
-    "tier": 100,
-    "aliases": [
-     "robin chazdon",
-     "chazdon",
-     "robin chasdon"
-    ],
-    "src": [
-     30
-    ],
-    "note": "She was on Kenwood's swim team before rain forests took over."
-   },
-   {
-    "a": "Sergio Mims",
-    "tier": 100,
-    "aliases": [
-     "sergio mims",
-     "mims",
-     "sergio mimms"
-    ],
-    "src": [
-     31
-    ]
-   },
-   {
-    "a": "Suzanne Wasserman",
-    "tier": 100,
-    "aliases": [
-     "suzanne wasserman",
-     "wasserman",
-     "susanne wasserman"
-    ],
-    "src": [
-     32
-    ]
-   },
-   {
-    "a": "Billy DeBeck",
-    "tier": 100,
-    "aliases": [
-     "billy debeck",
-     "debeck",
-     "billy de beck",
-     "william debeck"
-    ],
-    "src": [
-     33
-    ],
-    "note": "Class of 1908. He created Barney Google."
-   },
-   {
-    "a": "Herb Kent",
-    "tier": 100,
-    "aliases": [
-     "herb kent",
-     "kent",
-     "herb kent the cool gent",
-     "cool gent"
-    ],
-    "src": [
-     34
-    ]
-   },
-   {
-    "a": "Paul Soglin",
-    "tier": 100,
-    "aliases": [
-     "paul soglin",
-     "soglin",
-     "mayor soglin"
-    ],
-    "src": [
-     35
-    ],
-    "note": "He was mayor of Madison, Wisconsin for 22 years."
-   },
-   {
-    "a": "Takayo Fischer",
-    "tier": 100,
-    "aliases": [
-     "takayo fischer",
-     "fischer",
-     "takayo fisher",
-     "takayo tsubouchi"
-    ],
-    "src": [
-     36
-    ]
-   },
-   {
-    "a": "Ellen Lanyon",
-    "tier": 100,
-    "aliases": [
-     "ellen lanyon",
-     "lanyon",
-     "elen lanyon"
-    ],
-    "src": [
-     37
-    ]
-   },
-   {
-    "a": "Geraldine McCullough",
-    "tier": 100,
-    "aliases": [
-     "geraldine mccullough",
-     "mccullough",
-     "geraldine mccullogh"
-    ],
-    "src": [
-     38
-    ]
-   },
-   {
-    "a": "Regina Anderson",
-    "tier": 100,
-    "aliases": [
-     "regina anderson",
-     "anderson",
-     "regina m anderson",
-     "regina andrews"
-    ],
-    "src": [
-     39
-    ]
-   },
-   {
-    "a": "May Hill Arbuthnot",
-    "tier": 100,
-    "aliases": [
-     "may hill arbuthnot",
-     "arbuthnot",
-     "may arbuthnot",
-     "may hill"
-    ],
-    "src": [
-     40
-    ]
-   },
-   {
-    "a": "Bernard Epton",
-    "tier": 100,
-    "aliases": [
-     "bernard epton",
-     "epton",
-     "bernie epton"
-    ],
-    "src": [
-     41
-    ]
-   },
-   {
-    "a": "Quentin Young",
-    "tier": 100,
-    "aliases": [
-     "quentin young",
-     "young",
-     "dr quentin young",
-     "quinton young"
-    ],
-    "src": [
-     42
-    ]
-   },
-   {
-    "a": "Samuel Allison",
-    "tier": 100,
-    "aliases": [
-     "samuel allison",
-     "allison",
-     "samuel king allison",
-     "sam allison"
-    ],
-    "src": [
-     43
-    ],
-    "note": "He directed the Metallurgical Laboratory in 1943 and 1944."
-   },
-   {
-    "a": "John F. White",
-    "tier": 100,
-    "aliases": [
-     "john f. white",
-     "john white",
-     "jack white pbs"
-    ],
-    "src": [
-     44
-    ]
-   },
-   {
-    "a": "Al Melgard",
-    "tier": 100,
-    "aliases": [
-     "al melgard",
-     "melgard",
-     "al melgaard"
-    ],
-    "src": [
-     45
-    ],
-    "note": "He was the Chicago Stadium organist from 1930 to 1974."
-   },
-   {
-    "a": "Carolyn Craven",
-    "tier": 100,
-    "aliases": [
-     "carolyn craven",
-     "craven",
-     "caroline craven"
-    ],
-    "src": [
-     46
-    ]
-   },
-   {
-    "a": "Gordon Davis",
-    "tier": 100,
-    "aliases": [
-     "gordon davis",
-     "gordon j davis",
-     "gordon jamison davis"
-    ],
-    "src": [
-     47
-    ]
-   },
-   {
-    "a": "Catherine Stokes",
-    "tier": 100,
-    "aliases": [
-     "catherine stokes",
-     "stokes",
-     "cathy stokes"
-    ],
-    "src": [
-     48
-    ]
-   },
-   {
-    "a": "William Sylvester White",
-    "tier": 100,
-    "aliases": [
-     "william sylvester white",
-     "judge white",
-     "w sylvester white",
-     "sylvester white"
-    ],
-    "src": [
-     49
-    ]
-   },
-   {
-    "a": "Bill Campbell",
-    "tier": 100,
-    "aliases": [
-     "bill campbell",
-     "campbell",
-     "william campbell"
-    ],
-    "src": [
-     50
-    ],
-    "note": "He created the Weird-ohs model kits."
-   },
-   {
-    "a": "Michael Price",
-    "tier": 100,
-    "aliases": [
-     "michael price",
-     "price",
-     "mike price"
-    ],
-    "src": [
-     51
-    ]
-   },
-   {
-    "a": "Ralf Henricksen",
-    "tier": 100,
-    "aliases": [
-     "ralf henricksen",
-     "henricksen",
-     "ralph henricksen",
-     "ralf henrickson"
-    ],
-    "src": [
-     52
-    ]
-   },
-   {
-    "a": "Ralph Chaney",
-    "tier": 100,
-    "aliases": [
-     "ralph chaney",
-     "chaney",
-     "ralph works chaney"
-    ],
-    "src": [
-     53
-    ]
-   },
-   {
-    "a": "Myron Rush",
-    "tier": 100,
-    "aliases": [
-     "myron rush",
-     "rush",
-     "myron rush kremlinologist"
-    ],
-    "src": [
-     54
-    ]
-   },
-   {
-    "a": "Frank Tachau",
-    "tier": 100,
-    "aliases": [
-     "frank tachau",
-     "tachau",
-     "frank tachow"
-    ],
-    "src": [
-     55
-    ]
-   },
-   {
-    "a": "Jordan Howard Sobel",
-    "tier": 100,
-    "aliases": [
-     "jordan howard sobel",
-     "sobel",
-     "howard sobel",
-     "jordan sobel"
-    ],
-    "src": [
-     56
-    ]
-   },
-   {
-    "a": "David Green",
-    "tier": 100,
-    "aliases": [
-     "david green",
-     "green",
-     "dave green"
-    ],
-    "src": [
-     57
-    ]
-   },
-   {
-    "a": "Chalmers Marquis",
-    "tier": 100,
-    "aliases": [
-     "chalmers marquis",
-     "marquis",
-     "chuck marquis"
-    ],
-    "src": [
-     58
-    ]
-   },
-   {
-    "a": "Stretch Miller",
-    "tier": 100,
-    "aliases": [
-     "stretch miller",
-     "miller",
-     "campbell miller"
-    ],
-    "src": [
-     59
-    ],
-    "note": "A sportswriter named him Stretch in high school. He was 6 foot 6."
-   },
-   {
-    "a": "Elsie Weil",
-    "tier": 100,
-    "aliases": [
-     "elsie weil",
-     "elsie f weil",
-     "elsie frances weil"
-    ],
-    "src": [
-     60
-    ]
-   },
-   {
-    "a": "James D. Cunningham",
-    "tier": 100,
-    "aliases": [
-     "james d. cunningham",
-     "james cunningham",
-     "cunningham"
-    ],
-    "src": [
-     61
-    ]
-   },
-   {
-    "a": "Dick Howell",
-    "tier": 100,
-    "aliases": [
-     "dick howell",
-     "howell",
-     "richard howell"
-    ],
-    "src": [
-     62
-    ]
-   },
-   {
-    "a": "Roy Simmons Sr.",
-    "tier": 100,
-    "aliases": [
-     "roy simmons sr.",
-     "roy simmons",
-     "simmons",
-     "roy simmons senior"
-    ],
-    "src": [
-     63
-    ]
-   },
-   {
-    "a": "Samuel Ransom",
-    "tier": 100,
-    "aliases": [
-     "samuel ransom",
-     "ransom",
-     "sam ransom"
-    ],
-    "src": [
-     64
-    ]
-   },
-   {
-    "a": "Tommy Brookins",
-    "tier": 100,
-    "aliases": [
-     "tommy brookins",
-     "brookins",
-     "tom brookins"
-    ],
-    "src": [
-     65
-    ]
-   },
-   {
-    "a": "Horace Jenkins",
-    "tier": 100,
-    "aliases": [
-     "horace jenkins",
-     "jenkins",
-     "horatius jenkins"
-    ],
-    "src": [
-     66
-    ]
-   },
-   {
-    "a": "Robert Harris",
-    "tier": 100,
-    "aliases": [
-     "robert harris",
-     "harris",
-     "bob harris"
-    ],
-    "src": [
-     67
-    ]
-   },
-   {
-    "a": "Campbell Dickson",
-    "tier": 100,
-    "aliases": [
-     "campbell dickson",
-     "dickson",
-     "campbell dixon"
-    ],
-    "src": [
-     68
-    ]
-   },
-   {
-    "a": "John Hibbard",
-    "tier": 100,
-    "aliases": [
-     "john hibbard",
-     "hibbard",
-     "john denison hibbard"
-    ],
-    "src": [
-     69
-    ],
-    "note": "He pitched for the Chicago White Stockings in 1884."
-   },
-   {
-    "a": "Damond Williams",
-    "tier": 100,
-    "aliases": [
-     "damond williams",
-     "damon williams",
-     "damond l williams"
-    ],
-    "src": [
-     70
-    ]
-   },
-   {
-    "a": "Stefhon Hannah",
-    "tier": 100,
-    "aliases": [
-     "stefhon hannah",
-     "hannah",
-     "stephon hannah",
-     "stefon hannah"
-    ],
-    "src": [
-     71
-    ]
-   },
-   {
-    "a": "Malcolm Griffin",
-    "tier": 100,
-    "aliases": [
-     "malcolm griffin",
-     "griffin",
-     "malcom griffin"
-    ],
-    "src": [
-     72
-    ]
-   },
-   {
-    "a": "Tajuan Agee",
-    "tier": 100,
-    "aliases": [
-     "tajuan agee",
-     "agee",
-     "tajuan"
-    ],
-    "src": [
-     73
-    ]
-   },
-   {
-    "a": "Bill Davis",
-    "tier": 100,
-    "aliases": [
-     "bill davis",
-     "william davis",
-     "bill davis nba"
-    ],
-    "src": [
-     5
-    ]
-   },
-   {
-    "a": "Ruby Andrews",
-    "tier": 100,
-    "aliases": [
-     "ruby andrews",
-     "andrews",
-     "ruby stackhouse"
-    ],
-    "src": [
-     0,
-     74
-    ]
-   },
-   {
-    "a": "Carolyn Rodgers",
-    "tier": 100,
-    "aliases": [
-     "carolyn rodgers",
-     "rodgers",
-     "carolyn m rodgers",
-     "carolyn rogers"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Boyd Bartley",
-    "tier": 100,
-    "aliases": [
-     "boyd bartley",
-     "bartley",
-     "boyd bartly"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Fred Beebe",
-    "tier": 100,
-    "aliases": [
-     "fred beebe",
-     "beebe",
-     "fred beebee"
-    ],
-    "src": [
-     0,
-     75
-    ]
-   },
-   {
-    "a": "Carl Bell",
-    "tier": 100,
-    "aliases": [
-     "carl bell",
-     "bell",
-     "carl c bell",
-     "dr carl bell"
-    ],
-    "src": [
-     0,
-     76
-    ]
-   },
-   {
-    "a": "L. Scott Caldwell",
-    "tier": 85,
-    "aliases": [
-     "l. scott caldwell",
-     "caldwell",
-     "scott caldwell",
-     "rose from lost"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Amanda Crowe",
-    "tier": 100,
-    "aliases": [
-     "amanda crowe",
-     "crowe",
-     "amanda crow"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Shawn Dean",
-    "tier": 100,
-    "aliases": [
-     "shawn dean",
-     "dean",
-     "sean dean",
-     "shawn dean wrestler"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Frances Dee",
-    "tier": 100,
-    "aliases": [
-     "frances dee",
-     "dee",
-     "francis dee"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Richard Durham",
-    "tier": 100,
-    "aliases": [
-     "richard durham",
-     "durham",
-     "dick durham"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Walter Eckersall",
-    "tier": 100,
-    "aliases": [
-     "walter eckersall",
-     "eckersall",
-     "eckie",
-     "walter eckersal"
-    ],
-    "src": [
-     0
-    ],
-    "note": "He is in the College Football Hall of Fame."
-   },
-   {
-    "a": "Jane Fauntz",
-    "tier": 100,
-    "aliases": [
-     "jane fauntz",
-     "fauntz",
-     "jane fauntz manske",
-     "jane faunts"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Leon Finney Jr.",
-    "tier": 100,
-    "aliases": [
-     "leon finney jr.",
-     "leon finney",
-     "finney",
-     "reverend finney"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Jerome Frank",
-    "tier": 100,
-    "aliases": [
-     "jerome frank",
-     "frank",
-     "judge frank"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "James Ingo Freed",
-    "tier": 85,
-    "aliases": [
-     "james ingo freed",
-     "freed",
-     "ingo freed",
-     "james freed",
-     "jim freed",
-     "jim ingo freed"
-    ],
-    "src": [
-     0,
-     2
-    ]
-   },
-   {
-    "a": "Jim Fuchs",
-    "tier": 100,
-    "aliases": [
-     "jim fuchs",
-     "fuchs",
-     "james fuchs"
-    ],
-    "src": [
-     0
-    ],
-    "note": "He won two Olympic bronze medals in the shot put."
-   },
-   {
-    "a": "Joseph Glickauf",
-    "tier": 100,
-    "aliases": [
-     "joseph glickauf",
-     "glickauf",
-     "joe glickauf"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Known as the father of computer consulting."
-   },
-   {
-    "a": "Thomas Hammond",
-    "tier": 100,
-    "aliases": [
-     "thomas hammond",
-     "thomas s hammond",
-     "hammond",
-     "tom hammond"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Will Harridge",
-    "tier": 100,
-    "aliases": [
-     "will harridge",
-     "harridge",
-     "william harridge"
-    ],
-    "src": [
-     0
-    ],
-    "note": "He ran the American League from 1931 to 1959."
-   },
-   {
-    "a": "Christian Hopkins",
-    "tier": 100,
-    "aliases": [
-     "christian hopkins",
-     "hopkins",
-     "chris hopkins"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Geraldine Hunt",
-    "tier": 100,
-    "aliases": [
-     "geraldine hunt",
-     "hunt",
-     "geraldine hunt singer"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Ina Ray Hutton",
-    "tier": 100,
-    "aliases": [
-     "ina ray hutton",
-     "ina hutton",
-     "ina rae hutton"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "June Hutton",
-    "tier": 100,
-    "aliases": [
-     "june hutton",
-     "june hutton singer",
-     "june huton"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Mel Jackson",
-    "tier": 100,
-    "aliases": [
-     "mel jackson",
-     "melvin jackson",
-     "mel jackson actor"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1988. He is known for Soul Food."
-   },
-   {
-    "a": "Louis Kahnweiler",
-    "tier": 100,
-    "aliases": [
-     "louis kahnweiler",
-     "kahnweiler",
-     "louis s kahnweiler",
-     "lou kahnweiler"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Anna Langford",
-    "tier": 100,
-    "aliases": [
-     "anna langford",
-     "langford",
-     "anna riggs langford",
-     "ana langford"
-    ],
-    "src": [
-     0
-    ],
-    "note": "Class of 1935, and the first Black woman elected to City Council."
-   },
-   {
-    "a": "Frederick Leonard",
-    "tier": 100,
-    "aliases": [
-     "frederick leonard",
-     "leonard",
-     "frederick c leonard",
-     "fred leonard"
-    ],
-    "src": [
-     0
-    ],
-    "note": "The astronomer specialized in meteorites."
-   },
-   {
-    "a": "Joe Mays",
-    "tier": 100,
-    "aliases": [
-     "joe mays",
-     "mays",
-     "joseph mays"
-    ],
-    "src": [
-     0,
-     3
-    ]
-   },
-   {
-    "a": "Maxine Powell",
-    "tier": 85,
-    "aliases": [
-     "maxine powell",
-     "powell",
-     "maxine powell motown"
-    ],
-    "src": [
-     0
-    ],
-    "note": "She taught etiquette to Motown's stars."
-   },
-   {
-    "a": "Renault Robinson",
-    "tier": 100,
-    "aliases": [
-     "renault robinson",
-     "robinson",
-     "renault robison"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Robert Sengstacke",
-    "tier": 100,
-    "aliases": [
-     "robert sengstacke",
-     "sengstacke",
-     "bobby sengstacke",
-     "robert a sengstacke"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Roger Sherman",
-    "tier": 100,
-    "aliases": [
-     "roger sherman",
-     "sherman",
-     "roger sherman football"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Vera Brady Shipman",
-    "tier": 100,
-    "aliases": [
-     "vera brady shipman",
-     "shipman",
-     "vera shipman"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Lester Telser",
-    "tier": 85,
-    "aliases": [
-     "lester telser",
-     "telser",
-     "lester g telser",
-     "les telser"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Miriam Higgins Thomas",
-    "tier": 100,
-    "aliases": [
-     "miriam higgins thomas",
-     "miriam thomas",
-     "miriam higgins"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Dick Anthony Williams",
-    "tier": 85,
-    "aliases": [
-     "dick anthony williams",
-     "dick williams",
-     "dick a williams"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Conrad Worrill",
-    "tier": 100,
-    "aliases": [
-     "conrad worrill",
-     "worrill",
-     "conrad worrell"
-    ],
-    "src": [
-     0
-    ]
-   },
-   {
-    "a": "Marion Leighton",
-    "tier": 100,
-    "aliases": [
-     "marion leighton",
-     "leighton",
-     "marion leighton levy"
-    ],
-    "src": [
-     4
-    ]
-   },
-   {
-    "a": "Laura Hibbard Loomis",
-    "tier": 100,
-    "aliases": [
-     "laura hibbard loomis",
-     "loomis",
-     "laura loomis",
-     "laura hibbard"
-    ],
-    "src": [
-     4
-    ]
-   },
-   {
-    "a": "Janice Spofford",
-    "tier": 100,
-    "aliases": [
-     "janice spofford",
-     "spofford",
-     "janis spofford"
-    ],
-    "src": [
-     4
-    ]
-   },
-   {
-    "a": "Death Halladay",
-    "tier": 100,
-    "aliases": [
-     "death halladay",
-     "halladay",
-     "death holladay",
-     "death halliday"
-    ],
-    "src": [
-     3,
-     77
-    ],
-    "note": "His nickname really was Death. He played end for Racine."
-   },
-   {
-    "a": "Dunc Annan",
-    "tier": 100,
-    "aliases": [
-     "dunc annan",
-     "annan",
-     "duncan annan"
-    ],
-    "src": [
-     3,
-     78
-    ]
-   },
-   {
-    "a": "Lou Usher",
-    "tier": 100,
-    "aliases": [
-     "lou usher",
-     "usher",
-     "louis usher"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Kevin Gray",
-    "tier": 100,
-    "aliases": [
-     "kevin gray",
-     "gray",
-     "kevin grey"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Harold Cherne",
-    "tier": 100,
-    "aliases": [
-     "harold cherne",
-     "cherne",
-     "hal cherne"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Phil Brennan",
-    "tier": 100,
-    "aliases": [
-     "phil brennan",
-     "brennan",
-     "philip brennan"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Fred Hobscheid",
-    "tier": 100,
-    "aliases": [
-     "fred hobscheid",
-     "hobscheid",
-     "frederick hobscheid"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Bernie Halstrom",
-    "tier": 100,
-    "aliases": [
-     "bernie halstrom",
-     "halstrom",
-     "bernard halstrom"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Neil Mathews",
-    "tier": 100,
-    "aliases": [
-     "neil mathews",
-     "mathews",
-     "neil matthews"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Henry Shank",
-    "tier": 100,
-    "aliases": [
-     "henry shank",
-     "shank",
-     "hank shank"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Judith Barnard",
-    "tier": 100,
-    "aliases": [
-     "judith barnard",
-     "judith michael",
-     "barnard",
-     "judith bernard"
-    ],
-    "src": [
-     2
-    ]
-   },
-   {
-    "a": "Robert Natkin",
-    "tier": 100,
-    "aliases": [
-     "robert natkin",
-     "natkin",
-     "bob natkin"
-    ],
-    "src": [
-     2
-    ],
-    "note": "His mural is in a Rockefeller Center lobby."
-   },
-   {
-    "a": "Renée Matthews",
-    "tier": 100,
-    "aliases": [
-     "renée matthews",
-     "renee matthews",
-     "matthews",
-     "renee mathews"
-    ],
-    "src": [
-     2
-    ]
-   },
-   {
-    "a": "Gunther Stent",
-    "tier": 100,
-    "aliases": [
-     "gunther stent",
-     "stent",
-     "gunter stent"
-    ],
-    "src": [
-     2
-    ]
-   },
-   {
-    "a": "Norman Davidson",
-    "tier": 100,
-    "aliases": [
-     "norman davidson",
-     "davidson",
-     "norm davidson"
-    ],
-    "src": [
-     2
-    ]
-   },
-   {
-    "a": "Rolf Weil",
-    "tier": 100,
-    "aliases": [
-     "rolf weil",
-     "rolf a weil",
-     "rolf weill"
-    ],
-    "src": [
-     2
-    ]
-   },
-   {
-    "a": "Allan Frumkin",
-    "tier": 100,
-    "aliases": [
-     "allan frumkin",
-     "frumkin",
-     "alan frumkin"
-    ],
-    "src": [
-     2
-    ]
-   },
-   {
-    "a": "Howard Hirsch",
-    "tier": 100,
-    "aliases": [
-     "howard hirsch",
-     "howard hirsh",
-     "howard hirsch designer"
-    ],
-    "src": [
-     2
-    ]
-   },
-   {
-    "a": "Manfred Steinfeld",
-    "tier": 100,
-    "aliases": [
-     "manfred steinfeld",
-     "steinfeld",
-     "manny steinfeld"
-    ],
-    "src": [
-     2
-    ],
-    "note": "The chair magnate arrived alone from Germany in 1938."
-   },
-   {
-    "a": "Gerd Grombacher",
-    "tier": 100,
-    "aliases": [
-     "gerd grombacher",
-     "grombacher",
-     "general grombacher"
-    ],
-    "src": [
-     2
-    ]
-   }
-  ]
- },
- {
   "id": "hydepark-south-shore-stations",
   "category": "hydepark",
   "prompt": "Name a South Shore Line stop.",
@@ -36247,6 +39464,1870 @@
      3
     ],
     "note": "The shortest platform on the line. It fits one train car."
+   }
+  ]
+ },
+ {
+  "id": "hydepark-chipotle-menu",
+  "category": "hydepark",
+  "prompt": "Name something you can get at the Chipotle on 53rd.",
+  "hint": "Fillings, toppings, sides, drinks and past specials.",
+  "rule": "Accept any entree, protein, topping, salsa, side, dip, kids item or drink on Chipotle's US menu or nutrition guide, any limited time item the US chain has sold, free extras, group orders, and well known secret menu orders. A protein plus a format counts as the format. Stock at the 53rd Street store need not be proven. Reject items only served abroad or only in the New York test kitchen (milkshake, avocado tostada).",
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://locations.chipotle.com/il/chicago/1522-e-53rd-st",
+    "title": "Chipotle, 1522 E 53rd St, Chicago"
+   },
+   {
+    "url": "https://chipotle.com/content/dam/chipotle/menu/nutrition/paper-menu-standard-no-pricing120221-us.pdf",
+    "title": "Chipotle US paper menu and nutrition facts"
+   },
+   {
+    "url": "https://nutriscan.app/calculators/chipotle-nutrition-calculator",
+    "title": "All items in Chipotle's US nutrition guide, October 2026, NutriScan"
+   },
+   {
+    "url": "https://cheatdaydesign.com/chipotle-nutrition-guide/",
+    "title": "Chipotle nutrition guide for 2027, Cheat Day Design"
+   },
+   {
+    "url": "https://www.chipotle.com/high-protein-menu",
+    "title": "Chipotle High Protein Menu"
+   },
+   {
+    "url": "https://fastfoodnutrition.org/chipotle",
+    "title": "Chipotle menu nutrition, Fast Food Nutrition"
+   },
+   {
+    "url": "https://mobile-cuisine.com/menu/chipotle-menu-price/",
+    "title": "Chipotle menu items and prices, Mobile Cuisine"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chipotle_Mexican_Grill",
+    "title": "Chipotle Mexican Grill, Wikipedia"
+   },
+   {
+    "url": "https://finviz.com/news/386805/chipotle-marks-a-brand-first-with-all-new-pollo-asado-and-the-debut-of-chili-lime-chips",
+    "title": "Pollo Asado and Chili Lime Chips press release, August 2026"
+   },
+   {
+    "url": "https://finviz.com/news/338227/chipotle-launches-fresh-cilantro-lime-sauce-for-a-limited-time-amid-americas-sauce-obsession",
+    "title": "Cilantro Lime Sauce press release, March 2026"
+   },
+   {
+    "url": "https://www.fastcasual.com/news/chipotle-launching-red-chimichurri-sauce/",
+    "title": "Chipotle launching Red Chimichurri, Fast Casual"
+   },
+   {
+    "url": "https://www.ktvu.com/news/chipotle-new-dip-menu-sauce",
+    "title": "Chipotle adds Adobo Ranch dip, KTVU"
+   },
+   {
+    "url": "https://www.chipotle.com/honey-chicken",
+    "title": "Chipotle Honey Chicken, Chipotle"
+   },
+   {
+    "url": "https://chipotle.com/chicken-al-pastor",
+    "title": "Chicken al Pastor, Chipotle"
+   },
+   {
+    "url": "https://www.chipotle.com/carne-asada",
+    "title": "Carne Asada, Chipotle"
+   },
+   {
+    "url": "https://www.cheapism.com/chipotle-steak/",
+    "title": "Garlic guajillo steak, Cheapism"
+   },
+   {
+    "url": "https://www.tastingtable.com/956525/chipotle-secret-menu-items/",
+    "title": "Chipotle secret menu items, Tasting Table"
+   },
+   {
+    "url": "https://hackthemenu.com/chipotle/secret-menu",
+    "title": "Chipotle secret menu, Hack the Menu"
+   },
+   {
+    "url": "https://www.foodbeast.com/news/13-secrets-to-know-about-chipotle/",
+    "title": "Secrets to know about Chipotle, Foodbeast"
+   },
+   {
+    "url": "https://foodsided.com/2019/09/06/chipotle-knows-things-borrow",
+    "title": "Things You Borrow kit, FoodSided"
+   },
+   {
+    "url": "https://www.nrn.com/fast-casual/chipotle-launches-new-beverages-including-aluminum-bottled-water",
+    "title": "Chipotle launches new beverages, Nation's Restaurant News"
+   },
+   {
+    "url": "https://www.chipotle.com/build-your-own",
+    "title": "Family Meals, Chipotle"
+   },
+   {
+    "url": "https://www.chipotle.com/order",
+    "title": "Chipotle order page, December 2026"
+   },
+   {
+    "url": "https://chipotle.com/smoked-brisket",
+    "title": "Smoked Brisket, Chipotle"
+   },
+   {
+    "url": "https://www.nrn.com/fast-casual/chorizo-scrapped-last-year-queso-returns-chipotle",
+    "title": "Chorizo returns to Chipotle, Nation's Restaurant News"
+   }
+  ],
+  "answers": [
+   {
+    "a": "Burrito",
+    "tier": 10,
+    "aliases": [
+     "bean and cheese burrito",
+     "burrito with guac",
+     "chicken wrap",
+     "vegan burrito",
+     "rice and bean burrito",
+     "burritos",
+     "burito",
+     "burrtio",
+     "buritto",
+     "burrito wrap",
+     "wrap",
+     "chicken burrito",
+     "steak burrito",
+     "barbacoa burrito",
+     "carnitas burrito",
+     "sofritas burrito",
+     "veggie burrito",
+     "brisket burrito",
+     "beef burrito",
+     "pork burrito",
+     "tofu burrito",
+     "bean burrito",
+     "vegetarian burrito",
+     "al pastor burrito",
+     "carne asada burrito",
+     "honey chicken burrito",
+     "pollo asado burrito"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Burrito Bowl",
+    "tier": 10,
+    "aliases": [
+     "bowl",
+     "bowls",
+     "burrito bowls",
+     "burito bowl",
+     "rice bowl",
+     "chipotle bowl",
+     "bol",
+     "chicken bowl",
+     "chicken burrito bowl",
+     "steak bowl",
+     "steak burrito bowl",
+     "barbacoa bowl",
+     "barbacoa burrito bowl",
+     "carnitas bowl",
+     "carnitas burrito bowl",
+     "sofritas bowl",
+     "sofritas burrito bowl",
+     "veggie bowl",
+     "veggie burrito bowl",
+     "brisket bowl",
+     "brisket burrito bowl",
+     "beef bowl",
+     "beef burrito bowl",
+     "pork bowl",
+     "pork burrito bowl",
+     "tofu bowl",
+     "tofu burrito bowl",
+     "bean bowl",
+     "bean burrito bowl",
+     "vegetarian bowl",
+     "vegetarian burrito bowl",
+     "al pastor bowl",
+     "al pastor burrito bowl",
+     "carne asada bowl",
+     "carne asada burrito bowl",
+     "honey chicken bowl",
+     "honey chicken burrito bowl",
+     "pollo asado bowl",
+     "pollo asado burrito bowl"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Guacamole",
+    "tier": 10,
+    "aliases": [
+     "guac",
+     "guacomole",
+     "guacamoli",
+     "quac",
+     "guak",
+     "avocado",
+     "side of guac",
+     "extra guac",
+     "large guac"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Chicken",
+    "tier": 10,
+    "aliases": [
+     "adobo chicken",
+     "grilled chicken",
+     "chiken",
+     "pollo",
+     "chicken adobo",
+     "double chicken"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tacos",
+    "tier": 30,
+    "aliases": [
+     "taco",
+     "soft tacos",
+     "hard tacos",
+     "crispy tacos",
+     "soft taco",
+     "hard shell tacos",
+     "crunchy tacos",
+     "single taco",
+     "high protein taco",
+     "double decker taco",
+     "chicken tacos",
+     "chicken taco",
+     "steak tacos",
+     "steak taco",
+     "barbacoa tacos",
+     "barbacoa taco",
+     "carnitas tacos",
+     "carnitas taco",
+     "sofritas tacos",
+     "sofritas taco",
+     "veggie tacos",
+     "veggie taco",
+     "brisket tacos",
+     "brisket taco",
+     "beef tacos",
+     "beef taco",
+     "pork tacos",
+     "pork taco",
+     "tofu tacos",
+     "tofu taco",
+     "bean tacos",
+     "bean taco",
+     "vegetarian tacos",
+     "vegetarian taco",
+     "al pastor tacos",
+     "al pastor taco",
+     "carne asada tacos",
+     "carne asada taco",
+     "honey chicken tacos",
+     "honey chicken taco",
+     "pollo asado tacos",
+     "pollo asado taco"
+    ],
+    "src": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "a": "Quesadilla",
+    "tier": 30,
+    "aliases": [
+     "quesadillas",
+     "quesedilla",
+     "quesadila",
+     "cheese quesadilla",
+     "fajita quesadilla",
+     "chicken quesadilla",
+     "steak quesadilla",
+     "barbacoa quesadilla",
+     "carnitas quesadilla",
+     "sofritas quesadilla",
+     "veggie quesadilla",
+     "brisket quesadilla",
+     "beef quesadilla",
+     "pork quesadilla",
+     "tofu quesadilla",
+     "bean quesadilla",
+     "vegetarian quesadilla",
+     "al pastor quesadilla",
+     "carne asada quesadilla",
+     "honey chicken quesadilla",
+     "pollo asado quesadilla"
+    ],
+    "src": [
+     0,
+     2
+    ],
+    "note": "Digital only: the 53rd Street page tells you to order it online."
+   },
+   {
+    "a": "Salad",
+    "tier": 30,
+    "aliases": [
+     "salads",
+     "salad bowl",
+     "taco salad",
+     "chicken salad",
+     "steak salad",
+     "barbacoa salad",
+     "carnitas salad",
+     "sofritas salad",
+     "veggie salad",
+     "brisket salad",
+     "beef salad",
+     "pork salad",
+     "tofu salad",
+     "bean salad",
+     "vegetarian salad",
+     "al pastor salad",
+     "carne asada salad",
+     "honey chicken salad",
+     "pollo asado salad"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Tortilla Chips",
+    "tier": 30,
+    "aliases": [
+     "chips",
+     "chip",
+     "bag of chips",
+     "side of chips",
+     "large chips",
+     "regular chips",
+     "corn chips",
+     "tortila chips"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "A regular bag is 540 calories, before anything touches it."
+   },
+   {
+    "a": "Chips and Guacamole",
+    "tier": 30,
+    "aliases": [
+     "chips and guac",
+     "chips guac",
+     "guac and chips",
+     "chips n guac",
+     "guacamole and chips",
+     "chip and guac"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chips and Queso",
+    "tier": 30,
+    "aliases": [
+     "chips and queso blanco",
+     "queso and chips",
+     "chips queso",
+     "chips n queso",
+     "chips and cheese",
+     "chip and queso"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chips and Salsa",
+    "tier": 30,
+    "aliases": [
+     "salsa and chips",
+     "chips salsa",
+     "chips n salsa",
+     "chip and salsa",
+     "chips and corn salsa",
+     "chips and tomato salsa"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Steak",
+    "tier": 30,
+    "aliases": [
+     "steaks",
+     "stake",
+     "grilled steak",
+     "double steak",
+     "bistec"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Carnitas",
+    "tier": 30,
+    "aliases": [
+     "pork",
+     "carnita",
+     "carnidas",
+     "braised pork",
+     "pulled pork",
+     "shredded pork",
+     "pork carnitas"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Barbacoa",
+    "tier": 30,
+    "aliases": [
+     "barbacoa beef",
+     "beef barbacoa",
+     "barbacoa meat",
+     "barbacao",
+     "barbecoa",
+     "shredded beef",
+     "braised beef",
+     "babacoa",
+     "barbocoa"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Sofritas",
+    "tier": 30,
+    "aliases": [
+     "sofrita",
+     "tofu",
+     "sofritos",
+     "sofrito",
+     "vegan meat",
+     "tofu sofritas",
+     "braised tofu",
+     "plant based protein"
+    ],
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "a": "Queso Blanco",
+    "tier": 30,
+    "aliases": [
+     "dip",
+     "dips",
+     "queso",
+     "quesso",
+     "cheese dip",
+     "white queso",
+     "side of queso",
+     "large queso",
+     "cheese sauce",
+     "nacho cheese"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "White Rice",
+    "tier": 30,
+    "aliases": [
+     "side of rice",
+     "extra rice",
+     "rice on the side",
+     "cilantro lime rice",
+     "cilantro rice",
+     "lime rice",
+     "cilantro lime white rice",
+     "white rise",
+     "cilantro white rice"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Brown Rice",
+    "tier": 30,
+    "aliases": [
+     "cilantro lime brown rice",
+     "brown rise",
+     "cilantro brown rice",
+     "whole grain rice"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Black Beans",
+    "tier": 30,
+    "aliases": [
+     "side of beans",
+     "extra beans",
+     "rice and beans",
+     "black bean",
+     "blackbeans",
+     "frijoles negros",
+     "blck beans"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Pinto Beans",
+    "tier": 30,
+    "aliases": [
+     "pinto bean",
+     "pintos",
+     "pinto",
+     "brown beans",
+     "pino beans"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Cheese",
+    "tier": 30,
+    "aliases": [
+     "shredded cheese",
+     "monterey jack",
+     "monterey jack cheese",
+     "jack cheese",
+     "extra cheese",
+     "chese",
+     "quesadilla cheese"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Sour Cream",
+    "tier": 30,
+    "aliases": [
+     "sourcream",
+     "crema",
+     "sour creme",
+     "side of sour cream",
+     "sour crem"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Lettuce",
+    "tier": 30,
+    "aliases": [
+     "romaine",
+     "romaine lettuce",
+     "letuce",
+     "shredded lettuce",
+     "lettice"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Fajita Veggies",
+    "tier": 30,
+    "aliases": [
+     "grilled veggies",
+     "grilled vegetables",
+     "fajitas",
+     "fajita",
+     "fajita vegetables",
+     "veggies",
+     "vegetables",
+     "peppers",
+     "peppers and onions",
+     "onions",
+     "grilled peppers",
+     "bell peppers",
+     "onion",
+     "fajita peppers"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Roasted Chili-Corn Salsa",
+    "tier": 30,
+    "aliases": [
+     "corn salsa",
+     "corn",
+     "roasted corn salsa",
+     "chili corn salsa",
+     "medium salsa",
+     "roasted chili corn",
+     "corn salas"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Fresh Tomato Salsa",
+    "tier": 30,
+    "aliases": [
+     "pico",
+     "pico de gallo",
+     "tomato salsa",
+     "mild salsa",
+     "tomatoes",
+     "tomato",
+     "fresh salsa",
+     "pico de guyo",
+     "tomatos"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Tomatillo-Green Chili Salsa",
+    "tier": 60,
+    "aliases": [
+     "green salsa",
+     "salsa verde",
+     "tomatillo green",
+     "green chili salsa",
+     "green tomatillo salsa",
+     "tomatillo green salsa",
+     "verde",
+     "green chile salsa"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Tomatillo-Red Chili Salsa",
+    "tier": 60,
+    "aliases": [
+     "red salsa",
+     "hot salsa",
+     "tomatillo red",
+     "red chili salsa",
+     "red tomatillo salsa",
+     "tomatillo red salsa",
+     "spicy salsa",
+     "salsa roja",
+     "red chile salsa"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Chipotle-Honey Vinaigrette",
+    "tier": 60,
+    "aliases": [
+     "vinaigrette",
+     "honey vinaigrette",
+     "dressing",
+     "salad dressing",
+     "chipotle vinaigrette",
+     "vinegarette",
+     "vinagrette",
+     "honey dressing",
+     "viniagrette",
+     "chipotle honey dressing"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "At 220 calories a serving, more than the steak."
+   },
+   {
+    "a": "Supergreens Salad Mix",
+    "tier": 85,
+    "aliases": [
+     "supergreens",
+     "super greens",
+     "salad greens",
+     "greens",
+     "spinach",
+     "kale",
+     "baby kale",
+     "baby spinach",
+     "salad mix"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Flour Tortilla",
+    "tier": 60,
+    "aliases": [
+     "tortilla",
+     "tortillas",
+     "flour tortillas",
+     "burrito tortilla",
+     "tortilla on the side",
+     "side tortilla",
+     "extra tortilla",
+     "soft tortilla",
+     "soft flour tortilla",
+     "soft shell"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The burrito size is 320 calories with nothing in it."
+   },
+   {
+    "a": "Crispy Corn Tortilla",
+    "tier": 85,
+    "aliases": [
+     "corn tortilla",
+     "corn tortillas",
+     "taco shell",
+     "taco shells",
+     "hard shell",
+     "crispy corn tortillas",
+     "crunchy shell",
+     "hard taco shell",
+     "crispy taco shell"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Kid's Meal",
+    "tier": 60,
+    "aliases": [
+     "kids meal",
+     "kid meal",
+     "kids menu",
+     "childrens meal",
+     "kids build your own",
+     "kids quesadilla",
+     "kids taco",
+     "kids tacos",
+     "kiddie meal"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Smoked Brisket",
+    "tier": 30,
+    "aliases": [
+     "brisket",
+     "beef brisket",
+     "briskit",
+     "smoked beef brisket",
+     "briskett"
+    ],
+    "src": [
+     0,
+     23
+    ],
+    "note": "Back for a limited time, and on 53rd as of December 2026."
+   },
+   {
+    "a": "Carne Asada",
+    "tier": 60,
+    "aliases": [
+     "asada",
+     "carne",
+     "carne asada steak",
+     "carna asada",
+     "carne aside",
+     "asada steak"
+    ],
+    "src": [
+     3,
+     14
+    ],
+    "note": "Off the menu heading into 2027."
+   },
+   {
+    "a": "Chicken al Pastor",
+    "tier": 60,
+    "aliases": [
+     "al pastor",
+     "pastor",
+     "chicken pastor",
+     "pollo al pastor",
+     "al pastor chicken",
+     "chicken al paster"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Pollo Asado",
+    "tier": 60,
+    "aliases": [
+     "asado",
+     "pollo asada",
+     "chicken asado",
+     "asado chicken",
+     "polo asado",
+     "chicken asada"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Returned on August 31, 2026 with a new recipe."
+   },
+   {
+    "a": "Chipotle Honey Chicken",
+    "tier": 60,
+    "aliases": [
+     "honey chicken",
+     "hot honey chicken",
+     "honey chipotle chicken",
+     "hunny chicken",
+     "spicy honey chicken"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Garlic Guajillo Steak",
+    "tier": 85,
+    "aliases": [
+     "guajillo steak",
+     "guajillo",
+     "garlic steak",
+     "guajilo steak",
+     "garlic guajillo"
+    ],
+    "src": [
+     3,
+     15
+    ]
+   },
+   {
+    "a": "Chorizo",
+    "tier": 85,
+    "aliases": [
+     "chorizo sausage",
+     "choriso",
+     "sausage",
+     "chorrizo",
+     "churizo",
+     "chicken chorizo"
+    ],
+    "src": [
+     7,
+     24
+    ],
+    "note": "Cut in 2017 around the time queso arrived. Came back briefly the next year."
+   },
+   {
+    "a": "Plant-Based Chorizo",
+    "tier": 85,
+    "aliases": [
+     "vegan chorizo",
+     "plant chorizo",
+     "meatless chorizo",
+     "vegetarian chorizo",
+     "pea protein chorizo"
+    ],
+    "src": [
+     5,
+     7
+    ]
+   },
+   {
+    "a": "Garden Blend",
+    "tier": 100,
+    "aliases": [
+     "gardein",
+     "vegan chicken",
+     "gardein chicken",
+     "garden blend chicken"
+    ],
+    "src": [
+     7
+    ],
+    "note": "A vegan chicken made by Gardein, tested in various cities from 2009."
+   },
+   {
+    "a": "Cauliflower Rice",
+    "tier": 85,
+    "aliases": [
+     "cilantro lime cauliflower rice",
+     "cauli rice",
+     "califlower rice",
+     "cauliflower",
+     "colliflower rice",
+     "cauliflour rice"
+    ],
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": "Pozole",
+    "tier": 100,
+    "aliases": [
+     "pozole soup",
+     "soup",
+     "posole",
+     "chicken soup",
+     "tortilla soup"
+    ],
+    "src": [
+     7
+    ],
+    "note": "Selected restaurants served this soup from 2009."
+   },
+   {
+    "a": "Buñuelos",
+    "tier": 100,
+    "aliases": [
+     "bunuelos",
+     "bunuelo",
+     "dessert",
+     "cinnamon tortilla chips",
+     "bunelos"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Chili Lime Chips",
+    "tier": 60,
+    "aliases": [
+     "chili lime",
+     "chile lime chips",
+     "chilli lime chips",
+     "seasoned chips",
+     "spicy chips",
+     "chili lime tortilla chips"
+    ],
+    "src": [
+     3,
+     8
+    ],
+    "note": "Inspired by people crushing bagged chips over their bowls."
+   },
+   {
+    "a": "Adobo Ranch",
+    "tier": 60,
+    "aliases": [
+     "ranch",
+     "adobo ranch dip",
+     "adobe ranch",
+     "ranch dip",
+     "ranch dressing",
+     "ranch sauce"
+    ],
+    "src": [
+     11
+    ],
+    "note": "The first new dip since queso blanco in 2020."
+   },
+   {
+    "a": "Red Chimichurri",
+    "tier": 85,
+    "aliases": [
+     "chimichurri",
+     "chimichuri",
+     "red chimi",
+     "chimichurri sauce",
+     "chimmichurri"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Cilantro Lime Sauce",
+    "tier": 85,
+    "aliases": [
+     "cilantro sauce",
+     "green sauce",
+     "cilantro lime",
+     "creamy cilantro sauce",
+     "cilantro lime dip",
+     "cilantro lime crema"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Recipe by an analyst who started as a crew member in 2019."
+   },
+   {
+    "a": "High Protein Cup",
+    "tier": 60,
+    "aliases": [
+     "protein cup",
+     "chicken cup",
+     "steak cup",
+     "meat cup",
+     "cup of chicken",
+     "side of chicken",
+     "side of meat",
+     "side of steak",
+     "extra meat",
+     "double meat",
+     "double protein",
+     "extra protein",
+     "cup of meat"
+    ],
+    "src": [
+     3,
+     4
+    ],
+    "note": "A cup of chicken, no bowl. 32 grams of protein and 180 calories."
+   },
+   {
+    "a": "High Protein Bowl",
+    "tier": 60,
+    "aliases": [
+     "double high protein bowl",
+     "protein bowl",
+     "high fiber bowl",
+     "high protein high fiber bowl",
+     "high protein low calorie bowl",
+     "double high protein burrito",
+     "high protein burrito",
+     "double protein bowl"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Lifestyle Bowl",
+    "tier": 85,
+    "aliases": [
+     "lifestyle bowls",
+     "keto bowl",
+     "keto salad bowl",
+     "wholesome bowl",
+     "whole30 bowl",
+     "balanced macros bowl",
+     "plant powered bowl",
+     "veggie full bowl",
+     "go half bowl",
+     "grain freedom bowl",
+     "paleo bowl",
+     "vegan bowl",
+     "keto salad"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Family Meal",
+    "tier": 85,
+    "aliases": [
+     "family meals",
+     "build your own",
+     "build your own chipotle",
+     "family style",
+     "family pack",
+     "meal kit"
+    ],
+    "src": [
+     21
+    ]
+   },
+   {
+    "a": "Catering",
+    "tier": 85,
+    "aliases": [
+     "burritos by the box",
+     "catering order",
+     "catering spread",
+     "box of burritos",
+     "cater",
+     "burrito box"
+    ],
+    "src": [
+     0,
+     22
+    ]
+   },
+   {
+    "a": "Gift Card",
+    "tier": 100,
+    "aliases": [
+     "gift cards",
+     "giftcard",
+     "e gift card",
+     "chipotle gift card"
+    ],
+    "src": [
+     22
+    ]
+   },
+   {
+    "a": "Quesarito",
+    "tier": 60,
+    "aliases": [
+     "quesaritto",
+     "quesorito",
+     "quesadilla burrito",
+     "quesadilla wrapped burrito",
+     "casarito",
+     "kesarito"
+    ],
+    "src": [
+     16,
+     17,
+     18
+    ],
+    "note": "A burrito rolled in a quesadilla. Not every store will make one."
+   },
+   {
+    "a": "Nachos",
+    "tier": 60,
+    "aliases": [
+     "nacho",
+     "chipotle nachos",
+     "loaded nachos",
+     "nacho bowl"
+    ],
+    "src": [
+     16,
+     17
+    ]
+   },
+   {
+    "a": "Burritodilla",
+    "tier": 100,
+    "aliases": [
+     "burrito dilla",
+     "burittodilla",
+     "burritodila"
+    ],
+    "src": [
+     16,
+     17
+    ]
+   },
+   {
+    "a": "Double-Wrapped Burrito",
+    "tier": 85,
+    "aliases": [
+     "double wrapped",
+     "double tortilla",
+     "double wrap",
+     "double wrapped burito",
+     "double tortilla burrito"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "3-Pointer",
+    "tier": 100,
+    "aliases": [
+     "three pointer",
+     "3 pointer burrito",
+     "three pointer burrito",
+     "3 point burrito"
+    ],
+    "src": [
+     16
+    ],
+    "note": "A burrito of two or three ingredients, rung up for less."
+   },
+   {
+    "a": "Dragon Sauce",
+    "tier": 100,
+    "aliases": [
+     "dragon",
+     "dragon salsa",
+     "sour cream and hot salsa"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Spicy Queso",
+    "tier": 100,
+    "aliases": [
+     "queso with red salsa",
+     "hot queso",
+     "queso and red salsa"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Lime Wedges",
+    "tier": 85,
+    "aliases": [
+     "lime",
+     "limes",
+     "lime wedge",
+     "lime slice",
+     "limes on the side"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Jalapeños",
+    "tier": 85,
+    "aliases": [
+     "jalapeno",
+     "jalapenos",
+     "jalepenos",
+     "jalapeno peppers",
+     "halapenos",
+     "jalepeno"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Fresh Cilantro",
+    "tier": 85,
+    "aliases": [
+     "cilantro",
+     "cilanto",
+     "extra cilantro",
+     "cilantro on top"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Tabasco",
+    "tier": 60,
+    "aliases": [
+     "hot sauce",
+     "tabasco sauce",
+     "green tabasco",
+     "chipotle tabasco",
+     "tobasco",
+     "tabasco bottle",
+     "hotsauce"
+    ],
+    "src": [
+     19
+    ],
+    "note": "Bottles go missing most often near college campuses."
+   },
+   {
+    "a": "Napkins and Utensils",
+    "tier": 100,
+    "aliases": [
+     "napkins",
+     "napkin",
+     "fork",
+     "forks",
+     "utensils",
+     "spoon",
+     "plastic fork",
+     "cutlery",
+     "silverware"
+    ],
+    "src": [
+     19
+    ]
+   },
+   {
+    "a": "Fountain Soda",
+    "tier": 30,
+    "aliases": [
+     "soda",
+     "pop",
+     "fountain drink",
+     "soft drink",
+     "drink",
+     "drinks",
+     "sodas",
+     "fountain drinks",
+     "large drink",
+     "beverage"
+    ],
+    "src": [
+     1,
+     6
+    ]
+   },
+   {
+    "a": "Coke",
+    "tier": 30,
+    "aliases": [
+     "coca cola",
+     "coca cola classic",
+     "cocacola",
+     "cola",
+     "coke classic",
+     "coca cola life"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Mexican Coke",
+    "tier": 60,
+    "aliases": [
+     "mexican coca cola",
+     "glass bottle coke",
+     "bottled coke",
+     "glass coke",
+     "coke in a bottle"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Diet Coke",
+    "tier": 60,
+    "aliases": [
+     "diet coca cola",
+     "caffeine free diet coke",
+     "dc",
+     "diet soda",
+     "diet cola"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Coke Zero",
+    "tier": 60,
+    "aliases": [
+     "coca cola zero",
+     "coke zero sugar",
+     "zero sugar coke",
+     "coca cola zero sugar"
+    ],
+    "src": [
+     2,
+     20
+    ]
+   },
+   {
+    "a": "Sprite",
+    "tier": 60,
+    "aliases": [
+     "mexican sprite",
+     "sprit",
+     "lemon lime soda",
+     "spirte"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Dr Pepper",
+    "tier": 60,
+    "aliases": [
+     "dr. pepper",
+     "doctor pepper",
+     "diet dr pepper",
+     "dr peper"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Root Beer",
+    "tier": 85,
+    "aliases": [
+     "barqs",
+     "barqs root beer",
+     "mug root beer",
+     "rootbeer",
+     "maine root",
+     "maine root root beer"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Orange Soda",
+    "tier": 85,
+    "aliases": [
+     "fanta",
+     "fanta orange",
+     "orange fanta",
+     "crush orange",
+     "orange crush",
+     "crush"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Pibb Xtra",
+    "tier": 100,
+    "aliases": [
+     "mr pibb",
+     "pibb",
+     "mr pibb xtra",
+     "pib xtra"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Mello Yello",
+    "tier": 100,
+    "aliases": [
+     "mellow yellow",
+     "mello yellow",
+     "melo yelo"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Powerade",
+    "tier": 85,
+    "aliases": [
+     "mountain berry blast",
+     "blue powerade",
+     "poweraid",
+     "powerade mountain berry blast",
+     "sports drink"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Pepsi",
+    "tier": 100,
+    "aliases": [
+     "diet pepsi",
+     "pepsi cola",
+     "pepsie"
+    ],
+    "src": [
+     2
+    ],
+    "note": "In the US nutrition guide. What a store pours depends on the store."
+   },
+   {
+    "a": "Mountain Dew",
+    "tier": 100,
+    "aliases": [
+     "mtn dew",
+     "mt dew",
+     "diet mountain dew",
+     "diet mtn dew"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Sierra Mist",
+    "tier": 100,
+    "aliases": [
+     "siera mist",
+     "sierra mist soda"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "SoBe",
+    "tier": 100,
+    "aliases": [
+     "sobe yumberry pomegranate",
+     "yumberry pomegranate",
+     "sobe yumberry"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Blue Sky Mango Orange",
+    "tier": 100,
+    "aliases": [
+     "blue sky",
+     "mango orange",
+     "blue sky soda",
+     "mango orange soda"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Iced Tea",
+    "tier": 60,
+    "aliases": [
+     "tea",
+     "ice tea",
+     "sweet tea",
+     "black tea",
+     "unsweetened tea",
+     "sweet iced tea",
+     "brisk",
+     "tractor black tea",
+     "raspberry iced tea",
+     "unsweet tea",
+     "iced black tea"
+    ],
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": "Lemonade",
+    "tier": 30,
+    "aliases": [
+     "organic lemonade",
+     "tractor lemonade",
+     "minute maid lemonade",
+     "lemonaid",
+     "lemonade drink",
+     "tractor",
+     "tractor drink",
+     "tractor beverage"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Hibiscus Lemonade",
+    "tier": 85,
+    "aliases": [
+     "hibiscus",
+     "tractor hibiscus lemonade",
+     "hibiscus tea",
+     "jamaica",
+     "hibiscus drink",
+     "hibiscus agua fresca"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Mandarin Agua Fresca",
+    "tier": 60,
+    "aliases": [
+     "mandarin",
+     "mandarin agua",
+     "orange agua fresca",
+     "tractor mandarin",
+     "mandarin orange agua fresca",
+     "agua fresca",
+     "aguas frescas",
+     "orange drink"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Berry Agua Fresca",
+    "tier": 60,
+    "aliases": [
+     "berry",
+     "berry agua",
+     "tractor berry",
+     "berry drink",
+     "mixed berry agua fresca",
+     "strawberry agua fresca"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Watermelon Limeade",
+    "tier": 85,
+    "aliases": [
+     "watermelon",
+     "limeade",
+     "tractor watermelon limeade",
+     "watermelon lemonade",
+     "watermelon agua fresca",
+     "watermelon drink"
+    ],
+    "src": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": "Bottled Water",
+    "tier": 30,
+    "aliases": [
+     "water",
+     "open water",
+     "water bottle",
+     "sparkling water",
+     "canned water",
+     "still water",
+     "water cup",
+     "cup of water",
+     "aluminum water bottle"
+    ],
+    "src": [
+     6,
+     20
+    ]
+   },
+   {
+    "a": "Poppi",
+    "tier": 60,
+    "aliases": [
+     "poppi soda",
+     "poppy",
+     "prebiotic soda",
+     "poppi orange",
+     "poppi strawberry lemon",
+     "popi"
+    ],
+    "src": [
+     6,
+     20
+    ]
+   },
+   {
+    "a": "Izze",
+    "tier": 85,
+    "aliases": [
+     "izzie",
+     "izze soda",
+     "blackberry izze",
+     "grapefruit izze",
+     "izze sparkling",
+     "sparkling juice",
+     "clementine izze",
+     "izzy"
+    ],
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "a": "Tepache",
+    "tier": 100,
+    "aliases": [
+     "tepache tropical",
+     "tepache grapefruit lime",
+     "tepache soda"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Lemon Perfect",
+    "tier": 100,
+    "aliases": [
+     "lemon perfect original",
+     "lemon perfect water",
+     "perfect lemon"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Nantucket Nectars",
+    "tier": 100,
+    "aliases": [
+     "nantucket",
+     "nantucket juice",
+     "peach orange juice",
+     "pomegranate cherry juice",
+     "pineapple orange banana juice",
+     "nantucket nectar"
+    ],
+    "src": [
+     5
+    ]
+   },
+   {
+    "a": "Apple Juice",
+    "tier": 85,
+    "aliases": [
+     "juice",
+     "juice box",
+     "organic apple juice",
+     "kids juice",
+     "kids apple juice",
+     "organic juice"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Milk",
+    "tier": 85,
+    "aliases": [
+     "organic milk",
+     "kids milk",
+     "white milk",
+     "carton of milk"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "a": "Chocolate Milk",
+    "tier": 85,
+    "aliases": [
+     "organic chocolate milk",
+     "choc milk",
+     "kids chocolate milk",
+     "choco milk"
+    ],
+    "src": [
+     2
+    ],
+    "note": "On the kids menu, 8 ounces, organic."
+   },
+   {
+    "a": "Fruit",
+    "tier": 100,
+    "aliases": [
+     "kids fruit",
+     "blueberries",
+     "mandarin orange",
+     "blueberry",
+     "fruit cup",
+     "clementine",
+     "side of fruit",
+     "kids blueberries"
+    ],
+    "src": [
+     1,
+     2
+    ],
+    "note": "The side for a kids meal, if you turn down the chips."
+   },
+   {
+    "a": "Beer",
+    "tier": 85,
+    "aliases": [
+     "beers",
+     "cerveza",
+     "corona",
+     "bottled beer",
+     "modelo",
+     "dos equis"
+    ],
+    "src": [
+     1,
+     7
+    ],
+    "note": "On the US menu, but only some restaurants sell it."
+   },
+   {
+    "a": "Margarita",
+    "tier": 85,
+    "aliases": [
+     "margaritas",
+     "marg",
+     "margherita",
+     "marg on the rocks",
+     "patron margarita",
+     "frozen margarita"
+    ],
+    "src": [
+     5,
+     7
+    ],
+    "note": "Only some restaurants have sold them. Chipotle offered Patrón or Sauza."
    }
   ]
  }

@@ -5381,9 +5381,9 @@
  {
   "id": "academics-creature-in-class-title",
   "category": "academics",
-  "prompt": "Name an animal or monster in a UChicago class title.",
-  "hint": "Spirits and aliens count. College catalog, 2026 to 2027.",
-  "rule": "Accept any creature word that appears in a course title in the 2026-2027 College Catalog: animals and animal groups, humans, microbes, monsters, spirits, gods, robots and other imagined beings. Singular, plural, adjective and field-of-study forms count (canine, bacterial, virology), and so do plain synonyms (pig for hog, bug for insect). A creature word inside a name or phrase counts (Bad Bunny, hot dog, Taylor Swift). Reject creatures found only in a course description, members of a group that the title does not name (octopus for cephalopods), human jobs and roles (pirate, shaman, magician), and gods or legendary people given by personal name (Krishna, Persephone, Medea).",
+  "prompt": "Name an animal or monster in a UChicago course listing.",
+  "hint": "In a class title or description. College catalog.",
+  "rule": "Accept any creature word that appears in a course title or description in the 2026-2027 or 2020-2021 College Catalog, or in the title or topic of a College class described on an official UChicago page: animals and animal groups, humans, microbes, monsters, spirits, gods, robots, superheroes and other imagined beings. Singular, plural, adjective and plain synonym forms count. A creature word counts even when it is part of a name or phrase or means something else there (Donkey Kong, Black Hawk, Turkey, white dwarf, bears witness), and an instructor's last name is accepted where listed (Fox). A well known member of a listed kind scores for that kind where it is an alias (gorilla for ape, stegosaurus for dinosaur). Reject creatures found in none of these listings (unicorn, shark, Godzilla), human jobs and roles, and gods and people of legend given only by personal name. Named monsters, devils and animals do count.",
   "checked": "2026-12-31",
   "sources": [
    {
@@ -5481,6 +5481,78 @@
    {
     "url": "http://collegecatalog.uchicago.edu/thecollege/philosophy/",
     "title": "Philosophy, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/globalstudies/",
+    "title": "Global Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/cognitivescience/",
+    "title": "Cognitive Science, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/socialsciences/",
+    "title": "Social Sciences, College Catalog 2026-2027"
+   },
+   {
+    "url": "https://college.uchicago.edu/news/academic-stories/new-course-examines-medieval-inspirations-bram-stokers-dracula",
+    "title": "Dracula: History & Legend, the College"
+   },
+   {
+    "url": "https://paulsereno.uchicago.edu/fossil_lab/classes/dinosaur_science",
+    "title": "Dinosaur Science, Paul Sereno"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/pdf/2020-21_thecollege.pdf",
+    "title": "The College, 2020-2021 catalog (PDF)"
+   },
+   {
+    "url": "https://artshumanities.uchicago.edu/werewolf-books-and-movies-make-us-more-human",
+    "title": "Werewolf books and movies that make us more human"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/neuroscience/",
+    "title": "Neuroscience, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciencescore/",
+    "title": "Biological Sciences, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/arthistory/",
+    "title": "Art History, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/linguistics/",
+    "title": "Linguistics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/architecturalstudies/",
+    "title": "Architectural Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/humanities/",
+    "title": "Humanities, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/datascience/",
+    "title": "Data Science, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/music/",
+    "title": "Music, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/economics/",
+    "title": "Economics, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/politicalscience/",
+    "title": "Political Science, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/lawlettersandsociety/",
+    "title": "Law, Letters, and Society, College Catalog 2026-2027"
    }
   ],
   "answers": [
@@ -5496,7 +5568,11 @@
      "puppy",
      "doggo",
      "hound",
-     "k9"
+     "k9",
+     "puppies",
+     "pup",
+     "doggos",
+     "doggies"
     ],
     "src": [
      0,
@@ -5519,8 +5595,26 @@
     "note": "They are the Angry Birds, in a class on videogame history from 2000 to 2010."
    },
    {
-    "a": "Monster",
+    "a": "Cat",
     "tier": 10,
+    "aliases": [
+     "cats",
+     "kitty",
+     "kitten",
+     "kittens",
+     "kitty cat",
+     "feline",
+     "cats cradle"
+    ],
+    "src": [
+     16,
+     10
+    ],
+    "note": "Two literary ones: Cat's Cradle and By the Bog of Cats."
+   },
+   {
+    "a": "Monster",
+    "tier": 30,
     "aliases": [
      "monsters",
      "monstrous",
@@ -5534,11 +5628,11 @@
      3,
      4
     ],
-    "note": "American Monsters gets to Bigfoot, Mothman and the Wisconsin Hodag."
+    "note": "The word is in American Monsters, a class on cryptids."
    },
    {
     "a": "Animal",
-    "tier": 10,
+    "tier": 30,
     "aliases": [
      "animals",
      "wildlife",
@@ -5552,7 +5646,13 @@
      "animality",
      "urban wildlife",
      "menagerie",
-     "aminal"
+     "aminal",
+     "fauna",
+     "animals in general",
+     "farm animal",
+     "farm animals",
+     "zoo animal",
+     "zoo animals"
     ],
     "src": [
      0,
@@ -5576,12 +5676,29 @@
      "humanity",
      "human being",
      "human beings",
-     "sapiens"
+     "sapiens",
+     "sapien",
+     "child",
+     "children",
+     "kid",
+     "kids",
+     "girl",
+     "girls",
+     "boy",
+     "boys",
+     "baby",
+     "babies",
+     "teen",
+     "teenager",
+     "infant",
+     "adult",
+     "mankind"
     ],
     "src": [
      7,
      8,
-     0
+     0,
+     11
     ]
    },
    {
@@ -5592,7 +5709,8 @@
      "ghoul",
      "phantom",
      "gohst",
-     "ghots"
+     "ghots",
+     "ghouls"
     ],
     "src": [
      9,
@@ -5624,7 +5742,8 @@
      "artificial.horse",
      "hoarse",
      "pony",
-     "stallion"
+     "stallion",
+     "ponies"
     ],
     "src": [
      9,
@@ -5642,7 +5761,13 @@
      "salem witches",
      "wich",
      "which",
-     "sorceress"
+     "sorceress",
+     "sorcerer",
+     "sorcerers",
+     "sorcery",
+     "wizard",
+     "wizards",
+     "warlock"
     ],
     "src": [
      1,
@@ -5658,7 +5783,9 @@
      "bug",
      "bugs",
      "insect media",
-     "insectes"
+     "insectes",
+     "beetle",
+     "beetles"
     ],
     "src": [
      12
@@ -5674,7 +5801,8 @@
      "dnd",
      "d and d",
      "dungeons & dragons",
-     "draggon"
+     "draggon",
+     "dungeons n dragons"
     ],
     "src": [
      2
@@ -5682,8 +5810,292 @@
     "note": "Dungeons and Dragons & Media History mixes lectures with play sessions."
    },
    {
-    "a": "Bacteria",
+    "a": "Monkey",
     "tier": 30,
+    "aliases": [
+     "monkeys",
+     "monky",
+     "munkey",
+     "monkies",
+     "monkie",
+     "hanuman",
+     "monkey god"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Elephant",
+    "tier": 30,
+    "aliases": [
+     "elephants",
+     "elefant",
+     "elephent",
+     "elephante",
+     "ganesh",
+     "ganesha",
+     "ganapathi"
+    ],
+    "src": [
+     13
+    ],
+    "note": "Shares a title with monkeys and cows, in a class on Indian literatures."
+   },
+   {
+    "a": "Frankenstein's Monster",
+    "tier": 30,
+    "aliases": [
+     "frankenstein",
+     "frankensteins monster",
+     "frankensteins creature",
+     "frankinstein",
+     "frankestein",
+     "victor frankenstein",
+     "frankenstien"
+    ],
+    "src": [
+     15,
+     4
+    ]
+   },
+   {
+    "a": "Lion",
+    "tier": 30,
+    "aliases": [
+     "lions",
+     "lion feuchtwanger",
+     "feuchtwanger"
+    ],
+    "src": [
+     22
+    ],
+    "note": "Not a cat. Lion Feuchtwanger wrote The Oppermanns, published in 1933."
+   },
+   {
+    "a": "Vampire",
+    "tier": 30,
+    "aliases": [
+     "vampires",
+     "vampire money",
+     "vampyre",
+     "dracula",
+     "vampyres",
+     "vampire bat",
+     "nosferatu"
+    ],
+    "src": [
+     24,
+     27
+    ],
+    "note": "Students were invited to dress as Dracula for a history class on him in 2019."
+   },
+   {
+    "a": "Dinosaur",
+    "tier": 30,
+    "aliases": [
+     "dinosaurs",
+     "dino",
+     "dinos",
+     "t rex",
+     "trex",
+     "tyrannosaurus",
+     "tyrannosaurus rex",
+     "stegosaurus",
+     "camarasaurus",
+     "velociraptor",
+     "triceratops",
+     "dinasaur",
+     "dinosuar"
+    ],
+    "src": [
+     28,
+     29
+    ],
+    "note": "Dinosaur Science, from the 2020 catalog, ended with a real dig in Wyoming."
+   },
+   {
+    "a": "Werewolf",
+    "tier": 30,
+    "aliases": [
+     "werewolves",
+     "warewolf",
+     "werwolf",
+     "wolfman",
+     "wolf man",
+     "lycanthrope",
+     "were wolf",
+     "warewolves"
+    ],
+    "src": [
+     30
+    ],
+    "note": "The Werewolf in Literature and Film was a College class in 2024."
+   },
+   {
+    "a": "Wolf",
+    "tier": 30,
+    "aliases": [
+     "wolves",
+     "wolfs",
+     "woolf",
+     "wolf hall",
+     "wolf alice"
+    ],
+    "src": [
+     10,
+     16
+    ]
+   },
+   {
+    "a": "Fish",
+    "tier": 30,
+    "aliases": [
+     "fishes",
+     "fishies",
+     "fsh",
+     "sea creature",
+     "fish larvae"
+    ],
+    "src": [
+     8,
+     3,
+     31
+    ],
+    "note": "Their brains get dissected in the Paris neuroscience program."
+   },
+   {
+    "a": "Zombie",
+    "tier": 30,
+    "aliases": [
+     "zombies",
+     "zombi",
+     "zombys",
+     "walking dead"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Haunting and/as/of Power has zombies, vampires, witches and jinn on one list."
+   },
+   {
+    "a": "Bee",
+    "tier": 30,
+    "aliases": [
+     "bees",
+     "honeybee",
+     "honeybees",
+     "honey bee",
+     "honey bees",
+     "bumblebee",
+     "bumble bee"
+    ],
+    "src": [
+     29
+    ],
+    "note": "From the 2020 catalog, in a class that worries about their collapse."
+   },
+   {
+    "a": "Bear",
+    "tier": 30,
+    "aliases": [
+     "bears",
+     "black bear",
+     "brown bear",
+     "grizzly",
+     "grizzly bear",
+     "polar bear",
+     "polar bears"
+    ],
+    "src": [
+     20,
+     33
+    ],
+    "note": "Only as a verb. Something is always bearing witness."
+   },
+   {
+    "a": "Ape",
+    "tier": 30,
+    "aliases": [
+     "apes",
+     "great ape",
+     "great apes",
+     "gorilla",
+     "gorillas",
+     "chimp",
+     "chimps",
+     "chimpanzee",
+     "chimpanzees"
+    ],
+    "src": [
+     0,
+     29
+    ],
+    "note": "Talking With Animals covers how they read the people teaching them to sign."
+   },
+   {
+    "a": "Mouse",
+    "tier": 30,
+    "aliases": [
+     "mice",
+     "mouses",
+     "lab mouse",
+     "lab mice",
+     "mouse king",
+     "computer mouse"
+    ],
+    "src": [
+     8,
+     34,
+     15
+    ],
+    "note": "A linguistics class asks why we say two mice but never two hice."
+   },
+   {
+    "a": "Frog",
+    "tier": 30,
+    "aliases": [
+     "frogs",
+     "frogg",
+     "froggy"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Dolphin",
+    "tier": 30,
+    "aliases": [
+     "dolphins",
+     "porpoise",
+     "porpoises",
+     "dolfin",
+     "dolphine",
+     "cetacean",
+     "cetaceans"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Cyborg",
+    "tier": 30,
+    "aliases": [
+     "cyborgs",
+     "cyborg manifesto",
+     "cybrog"
+    ],
+    "src": [
+     2,
+     29
+    ],
+    "note": "The 2020 catalog had a class called Nudes, Princesses and Cyborgs."
+   },
+   {
+    "a": "Bacteria",
+    "tier": 60,
     "aliases": [
      "bacterium",
      "bacterial",
@@ -5694,32 +6106,6 @@
     "src": [
      8
     ]
-   },
-   {
-    "a": "Monkey",
-    "tier": 60,
-    "aliases": [
-     "monkeys",
-     "monky",
-     "munkey"
-    ],
-    "src": [
-     13
-    ]
-   },
-   {
-    "a": "Elephant",
-    "tier": 60,
-    "aliases": [
-     "elephants",
-     "elefant",
-     "elephent",
-     "elephante"
-    ],
-    "src": [
-     13
-    ],
-    "note": "Shares a title with monkeys and cows, in a class on Indian literatures."
    },
    {
     "a": "Cow",
@@ -5789,7 +6175,9 @@
      "microbiomes",
      "microbiota",
      "microbiology",
-     "germs"
+     "germs",
+     "germ",
+     "archaea"
     ],
     "src": [
      8,
@@ -5810,18 +6198,6 @@
     ]
    },
    {
-    "a": "Invertebrate",
-    "tier": 85,
-    "aliases": [
-     "invertebrates",
-     "invertabrate",
-     "invertabrates"
-    ],
-    "src": [
-     8
-    ]
-   },
-   {
     "a": "Butterfly",
     "tier": 60,
     "aliases": [
@@ -5834,23 +6210,6 @@
      9
     ],
     "note": "It is in the mirror, in a close reading of the Zhuangzi."
-   },
-   {
-    "a": "Frankenstein's Monster",
-    "tier": 60,
-    "aliases": [
-     "frankenstein",
-     "frankensteins monster",
-     "frankensteins creature",
-     "frankinstein",
-     "frankestein",
-     "victor frankenstein",
-     "frankenstien"
-    ],
-    "src": [
-     15,
-     4
-    ]
    },
    {
     "a": "Moby-Dick",
@@ -5880,11 +6239,16 @@
      "et",
      "alien life",
      "allien",
-     "martian"
+     "martian",
+     "tralfamadorian",
+     "tralfamadorians",
+     "tralfamadore",
+     "martians"
     ],
     "src": [
      12,
-     17
+     17,
+     16
     ],
     "note": "One class follows the Alien films. An astronomy class looks for the real kind."
    },
@@ -5913,7 +6277,8 @@
      "fairy tale",
      "faerie",
      "fairys",
-     "pixie"
+     "pixie",
+     "pixies"
     ],
     "src": [
      13,
@@ -5942,7 +6307,8 @@
      "demonology",
      "deamon",
      "daemon",
-     "dostoevskys demons"
+     "dostoevskys demons",
+     "demonic"
     ],
     "src": [
      19,
@@ -5978,7 +6344,9 @@
      "deities",
      "god of manga",
      "greek gods",
-     "greek god"
+     "greek god",
+     "goddess",
+     "goddesses"
     ],
     "src": [
      2,
@@ -5995,7 +6363,10 @@
      "medieval beasts",
      "medieval beast",
      "beest",
-     "wild beast"
+     "wild beast",
+     "beast fable",
+     "beast fables",
+     "bestiary"
     ],
     "src": [
      6,
@@ -6032,7 +6403,7 @@
    },
    {
     "a": "Lobster",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "lobsters",
      "consider the lobster",
@@ -6061,26 +6432,8 @@
     "note": "Sonic the Hedgehog has a whole class. The franchise goes back to 1991."
    },
    {
-    "a": "Sandworm",
-    "tier": 85,
-    "aliases": [
-     "sandworms",
-     "sand worm",
-     "sand worms",
-     "worm",
-     "worms",
-     "dune worm",
-     "dune worms",
-     "shai hulud"
-    ],
-    "src": [
-     15
-    ],
-    "note": "Sandworms, Spice, and Spirituality is about religion in Dune."
-   },
-   {
     "a": "Panther",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "panthers",
      "black panther",
@@ -6093,43 +6446,36 @@
    },
    {
     "a": "Bunny",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "bunnies",
      "bad bunny",
      "rabbit",
      "rabbits",
      "bunnys",
-     "benito"
+     "benito",
+     "rabit",
+     "rabits",
+     "bunny rabbit"
     ],
     "src": [
-     13
+     13,
+     2
     ],
     "note": "Bad Bunny is where a class on Afro-Caribbean poetry ends up."
    },
    {
-    "a": "Lion",
-    "tier": 85,
-    "aliases": [
-     "lions",
-     "lion feuchtwanger",
-     "feuchtwanger"
-    ],
-    "src": [
-     22
-    ],
-    "note": "Not a cat. Lion Feuchtwanger wrote The Oppermanns, published in 1933."
-   },
-   {
     "a": "Hog",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "hogs",
      "pig",
      "pigs",
      "swine",
      "hog butcher",
-     "hog butchers"
+     "hog butchers",
+     "piggy",
+     "boar"
     ],
     "src": [
      1
@@ -6138,7 +6484,7 @@
    },
    {
     "a": "Mosquito",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "mosquitos",
      "mosquitoes",
@@ -6153,7 +6499,7 @@
    },
    {
     "a": "Siren",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "sirens",
      "syren"
@@ -6164,7 +6510,7 @@
    },
    {
     "a": "Golem",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "golems",
      "gollem",
@@ -6177,7 +6523,7 @@
    },
    {
     "a": "Phoenix",
-    "tier": 85,
+    "tier": 60,
     "aliases": [
      "phoenixes",
      "pheonix",
@@ -6188,6 +6534,577 @@
      2
     ],
     "note": "Phoenix is the manga that Osamu Tezuka worked on for decades."
+   },
+   {
+    "a": "Python",
+    "tier": 60,
+    "aliases": [
+     "pythons"
+    ],
+    "src": [
+     8,
+     25
+    ],
+    "note": "The coding language, in a class for biologists and neuroscientists."
+   },
+   {
+    "a": "Rodent",
+    "tier": 60,
+    "aliases": [
+     "rodents",
+     "rat",
+     "rats"
+    ],
+    "src": [
+     25
+    ]
+   },
+   {
+    "a": "Superhero",
+    "tier": 60,
+    "aliases": [
+     "superheroes",
+     "super hero",
+     "super heroes",
+     "superheros",
+     "hero",
+     "heroes",
+     "superhuman",
+     "superhumans"
+    ],
+    "src": [
+     26
+    ],
+    "note": "Shares a class title with geniuses and A.I. The class asks what superhero movies say about morality."
+   },
+   {
+    "a": "Mermaid",
+    "tier": 60,
+    "aliases": [
+     "mermaids",
+     "mermade",
+     "merman",
+     "mermen",
+     "merperson",
+     "little mermaid"
+    ],
+    "src": [
+     2
+    ],
+    "note": "A 2016 Chinese movie, on a syllabus about blockbusters."
+   },
+   {
+    "a": "Fly",
+    "tier": 60,
+    "aliases": [
+     "flies",
+     "fruit fly",
+     "fruit flies",
+     "drosophila",
+     "drosophila melanogaster",
+     "fruitfly",
+     "house fly"
+    ],
+    "src": [
+     8,
+     16
+    ],
+    "note": "One class asks why we treat dogs like family and kill flies without a thought."
+   },
+   {
+    "a": "Worm",
+    "tier": 60,
+    "aliases": [
+     "worms",
+     "earthworm",
+     "earthworms"
+    ],
+    "src": [
+     8,
+     2,
+     25
+    ]
+   },
+   {
+    "a": "Snake",
+    "tier": 60,
+    "aliases": [
+     "snakes",
+     "serpent",
+     "serpents",
+     "white snake",
+     "sneak",
+     "snek"
+    ],
+    "src": [
+     29
+    ],
+    "note": "The White Snake is a play. It is in the 2020 catalog."
+   },
+   {
+    "a": "Tiger",
+    "tier": 60,
+    "aliases": [
+     "tigers",
+     "tigger",
+     "bengal tiger"
+    ],
+    "src": [
+     29
+    ],
+    "note": "A class called Humans and their Predators, in the 2020 catalog, covers tiger hunting."
+   },
+   {
+    "a": "Turtle",
+    "tier": 60,
+    "aliases": [
+     "turtles",
+     "tortoise",
+     "tortoises",
+     "turtel"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Alligator",
+    "tier": 60,
+    "aliases": [
+     "alligators",
+     "gator",
+     "gators",
+     "aligator",
+     "aligators"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Comparative Vertebrate Anatomy looks at skulls from fishes to alligators to us."
+   },
+   {
+    "a": "Octopus",
+    "tier": 60,
+    "aliases": [
+     "octopuses",
+     "octopi",
+     "octupus",
+     "octopusses"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Part of a class on cephalopod camouflage."
+   },
+   {
+    "a": "Squid",
+    "tier": 60,
+    "aliases": [
+     "squids",
+     "squid game",
+     "giant squid"
+    ],
+    "src": [
+     8,
+     0
+    ],
+    "note": "Biology gets the animal. An anthropology class gets Squid Game."
+   },
+   {
+    "a": "Starfish",
+    "tier": 60,
+    "aliases": [
+     "star fish",
+     "sea star",
+     "sea stars",
+     "starfishes",
+     "bat star"
+    ],
+    "src": [
+     8,
+     2
+    ]
+   },
+   {
+    "a": "Coyote",
+    "tier": 60,
+    "aliases": [
+     "coyotes",
+     "cayote",
+     "kiyote",
+     "wile e coyote"
+    ],
+    "src": [
+     35
+    ],
+    "note": "Chicago has one of the biggest urban coyote populations in North America."
+   },
+   {
+    "a": "Spider",
+    "tier": 60,
+    "aliases": [
+     "spiders",
+     "spyder",
+     "spidr",
+     "arachnid"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Talking With Animals looks into what spiders say."
+   },
+   {
+    "a": "Sheep",
+    "tier": 60,
+    "aliases": [
+     "sheeps",
+     "sheep brain",
+     "sheep brains",
+     "ram"
+    ],
+    "src": [
+     31
+    ],
+    "note": "Students dissect sheep brains."
+   },
+   {
+    "a": "Goat",
+    "tier": 60,
+    "aliases": [
+     "goats",
+     "billy goat",
+     "the goat"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Bat",
+    "tier": 60,
+    "aliases": [
+     "bats",
+     "fruit bat",
+     "batt"
+    ],
+    "src": [
+     3
+    ],
+    "note": "Performing Nature opens with what it is like to be one."
+   },
+   {
+    "a": "Duck",
+    "tier": 60,
+    "aliases": [
+     "ducks",
+     "duck rabbit",
+     "duckrabbit",
+     "ducky",
+     "duckling"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Half of the Duck-Rabbit, a picture tied to Wittgenstein."
+   },
+   {
+    "a": "Donkey",
+    "tier": 60,
+    "aliases": [
+     "donkeys",
+     "donkey kong",
+     "dk",
+     "donky",
+     "burro"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Donkey Kong, in a class on platformer games."
+   },
+   {
+    "a": "Pigeon",
+    "tier": 60,
+    "aliases": [
+     "pigeons",
+     "pidgeon",
+     "pidgeons",
+     "pigon"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Strange Worlds, Uncertain Feelings goes from UFOs to pigeon sport."
+   },
+   {
+    "a": "Penguin",
+    "tier": 60,
+    "aliases": [
+     "penguins",
+     "pengiun",
+     "pinguin"
+    ],
+    "src": [
+     15
+    ],
+    "note": "The Penguin edition of Clarissa. The listing warns that it is 1,499 pages."
+   },
+   {
+    "a": "Owl",
+    "tier": 60,
+    "aliases": [
+     "owls",
+     "barn owl",
+     "barn owls"
+    ],
+    "src": [
+     10
+    ],
+    "note": "The Barn Owl's Wondrous Capers is a graphic novel by Sarnath Banerjee."
+   },
+   {
+    "a": "Turkey",
+    "tier": 60,
+    "aliases": [
+     "turkeys",
+     "wild turkey",
+     "turky"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The country, every time."
+   },
+   {
+    "a": "Fox",
+    "tier": 60,
+    "aliases": [
+     "foxes",
+     "foxs",
+     "foxy"
+    ],
+    "src": [
+     9
+    ],
+    "note": "Only as an instructor's last name."
+   },
+   {
+    "a": "Panda",
+    "tier": 60,
+    "aliases": [
+     "pandas",
+     "giant panda",
+     "red panda",
+     "panda bear",
+     "panda bears"
+    ],
+    "src": [
+     37
+    ],
+    "note": "Pandas is the Python data tool here."
+   },
+   {
+    "a": "Ant",
+    "tier": 60,
+    "aliases": [
+     "ants",
+     "ant farm",
+     "fire ant"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Lamb",
+    "tier": 60,
+    "aliases": [
+     "lambs",
+     "silence of the lambs",
+     "baby sheep"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Chicken",
+    "tier": 60,
+    "aliases": [
+     "chickens",
+     "chick",
+     "chicks",
+     "chick fil a",
+     "chickfila"
+    ],
+    "src": [
+     29
+    ],
+    "note": "By way of Chick-fil-A, in a 2020 class entry."
+   },
+   {
+    "a": "Reptile",
+    "tier": 60,
+    "aliases": [
+     "reptiles",
+     "reptilian",
+     "reptillian"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Neanderthal",
+    "tier": 60,
+    "aliases": [
+     "neanderthals",
+     "neandertal",
+     "neandertals",
+     "neanderthall",
+     "caveman",
+     "cavemen",
+     "denisovan",
+     "denisovans"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Predator",
+    "tier": 60,
+    "aliases": [
+     "predators",
+     "preditor",
+     "apex predator"
+    ],
+    "src": [
+     2,
+     31
+    ]
+   },
+   {
+    "a": "Pet",
+    "tier": 60,
+    "aliases": [
+     "pets",
+     "house pet",
+     "companion animal",
+     "companion animals"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Jinn",
+    "tier": 60,
+    "aliases": [
+     "jinns",
+     "djinn",
+     "djinns",
+     "genie",
+     "genies",
+     "jin",
+     "djin",
+     "jinni"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bigfoot",
+    "tier": 60,
+    "aliases": [
+     "big foot",
+     "sasquatch",
+     "bigfoots"
+    ],
+    "src": [
+     3
+    ],
+    "note": "He is in American Monsters, a class on cryptids."
+   },
+   {
+    "a": "Elf",
+    "tier": 60,
+    "aliases": [
+     "elves",
+     "elfs",
+     "elven"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Giant",
+    "tier": 60,
+    "aliases": [
+     "giants"
+    ],
+    "src": [
+     17,
+     22
+    ]
+   },
+   {
+    "a": "Troll",
+    "tier": 60,
+    "aliases": [
+     "trolls",
+     "twitter troll",
+     "twitter trolls",
+     "internet troll"
+    ],
+    "src": [
+     6
+    ],
+    "note": "Twitter trolls. A class on medieval poetry says they look benevolent next to its authors."
+   },
+   {
+    "a": "Griffin",
+    "tier": 60,
+    "aliases": [
+     "griffins",
+     "gryphon",
+     "griffon",
+     "ken griffin",
+     "griffen"
+    ],
+    "src": [
+     39
+    ],
+    "note": "As in the Kenneth C. Griffin Department of Economics."
+   },
+   {
+    "a": "Skeleton",
+    "tier": 60,
+    "aliases": [
+     "skeletons",
+     "skelton",
+     "skeleten",
+     "skeletal"
+    ],
+    "src": [
+     7,
+     8
+    ]
+   },
+   {
+    "a": "Invertebrate",
+    "tier": 85,
+    "aliases": [
+     "invertebrates",
+     "invertabrate",
+     "invertabrates"
+    ],
+    "src": [
+     8
+    ]
    },
    {
     "a": "Muse",
@@ -6211,7 +7128,12 @@
      "model organism",
      "model organisms",
      "marine organism",
-     "marine organisms"
+     "marine organisms",
+     "species",
+     "eukaryote",
+     "eukaryotes",
+     "prokaryote",
+     "prokaryotes"
     ],
     "src": [
      8
@@ -6236,8 +7158,7 @@
     "aliases": [
      "souls",
      "dead souls",
-     "dead soul",
-     "sole"
+     "dead soul"
     ],
     "src": [
      19
@@ -6270,6 +7191,470 @@
      8
     ],
     "note": "Two classes have them in the title: one on camouflage, one on brains."
+   },
+   {
+    "a": "Yokai",
+    "tier": 85,
+    "aliases": [
+     "yōkai",
+     "youkai",
+     "yokais",
+     "yo kai",
+     "japanese monster"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Yōkai Media follows these monsters from medieval scrolls to manga and anime."
+   },
+   {
+    "a": "Sandworm",
+    "tier": 85,
+    "aliases": [
+     "sandworms",
+     "sand worm",
+     "sand worms",
+     "dune worm",
+     "dune worms",
+     "shai hulud",
+     "dune sandworm",
+     "dune sandworms"
+    ],
+    "src": [
+     15
+    ],
+    "note": "Sandworms, Spice, and Spirituality is about religion in Dune."
+   },
+   {
+    "a": "C. elegans",
+    "tier": 85,
+    "aliases": [
+     "c elegans",
+     "celegans",
+     "caenorhabditis elegans",
+     "caenorhabditis",
+     "c elegan"
+    ],
+    "src": [
+     32
+    ]
+   },
+   {
+    "a": "Cuttlefish",
+    "tier": 85,
+    "aliases": [
+     "cuttlefishes",
+     "cuttle fish",
+     "cuddlefish"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Sea Urchin",
+    "tier": 85,
+    "aliases": [
+     "sea urchins",
+     "urchin",
+     "urchins"
+    ],
+    "src": [
+     8
+    ],
+    "note": "A class in Woods Hole uses them to redo classic experiments."
+   },
+   {
+    "a": "Hydra",
+    "tier": 85,
+    "aliases": [
+     "hydras",
+     "hydrae",
+     "hidra"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Snail",
+    "tier": 85,
+    "aliases": [
+     "snails",
+     "slipper snail",
+     "slipper snails",
+     "sea snail"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Plankton",
+    "tier": 85,
+    "aliases": [
+     "planktons",
+     "zooplankton",
+     "phytoplankton"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Axolotl",
+    "tier": 85,
+    "aliases": [
+     "axolotls",
+     "axolotyl",
+     "axolotle",
+     "axalotl",
+     "axolotol"
+    ],
+    "src": [
+     8
+    ],
+    "note": "One of the aquatic animals in a class on stem cells and regeneration."
+   },
+   {
+    "a": "Zebrafish",
+    "tier": 85,
+    "aliases": [
+     "zebra fish",
+     "zebrafishes",
+     "zebra danio"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Shellfish",
+    "tier": 85,
+    "aliases": [
+     "shell fish",
+     "shellfishes",
+     "shelfish"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Coral",
+    "tier": 85,
+    "aliases": [
+     "corals",
+     "coral reef",
+     "coral reefs",
+     "corral"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Llama",
+    "tier": 85,
+    "aliases": [
+     "llamas",
+     "lama",
+     "lamas",
+     "lamma"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Peruvian kids talk with them in a class called Talking With Animals."
+   },
+   {
+    "a": "Sloth",
+    "tier": 85,
+    "aliases": [
+     "sloths",
+     "slothes",
+     "slowth"
+    ],
+    "src": [
+     31
+    ],
+    "note": "A neuroanatomy class in Paris covers how sloths hold their posture."
+   },
+   {
+    "a": "Raptor",
+    "tier": 85,
+    "aliases": [
+     "raptors",
+     "bird of prey",
+     "birds of prey",
+     "rapter"
+    ],
+    "src": [
+     31
+    ]
+   },
+   {
+    "a": "Mule",
+    "tier": 85,
+    "aliases": [
+     "mules",
+     "mules and men"
+    ],
+    "src": [
+     36
+    ],
+    "note": "Mules and Men, by Zora Neale Hurston, is on a Hum reading list."
+   },
+   {
+    "a": "Dove",
+    "tier": 85,
+    "aliases": [
+     "doves",
+     "white dove",
+     "time of the doves"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Sparrow",
+    "tier": 85,
+    "aliases": [
+     "sparrows",
+     "sparow",
+     "house sparrow"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Hawk",
+    "tier": 85,
+    "aliases": [
+     "hawks",
+     "black hawk",
+     "blackhawk",
+     "blackhawks"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Crow",
+    "tier": 85,
+    "aliases": [
+     "crows",
+     "jim crow"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Seal",
+    "tier": 85,
+    "aliases": [
+     "seals",
+     "seventh seal",
+     "the seventh seal"
+    ],
+    "src": [
+     6
+    ],
+    "note": "The Seventh Seal, the Ingmar Bergman movie."
+   },
+   {
+    "a": "Hominin",
+    "tier": 85,
+    "aliases": [
+     "hominins",
+     "hominid",
+     "hominids",
+     "early human"
+    ],
+    "src": [
+     7
+    ]
+   },
+   {
+    "a": "Prey",
+    "tier": 85,
+    "aliases": [
+     "preys"
+    ],
+    "src": [
+     4,
+     2
+    ]
+   },
+   {
+    "a": "Livestock",
+    "tier": 85,
+    "aliases": [
+     "live stock"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Pest",
+    "tier": 85,
+    "aliases": [
+     "pests"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Herbivore",
+    "tier": 85,
+    "aliases": [
+     "herbivores",
+     "herbavore"
+    ],
+    "src": [
+     32
+    ]
+   },
+   {
+    "a": "Pollinator",
+    "tier": 85,
+    "aliases": [
+     "pollinators"
+    ],
+    "src": [
+     32
+    ]
+   },
+   {
+    "a": "Mothman",
+    "tier": 85,
+    "aliases": [
+     "moth man",
+     "mothmen"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Hobbit",
+    "tier": 85,
+    "aliases": [
+     "hobbits",
+     "hobit",
+     "hobbitt"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Centaur",
+    "tier": 85,
+    "aliases": [
+     "centaurs",
+     "centar",
+     "centuar"
+    ],
+    "src": [
+     29
+    ],
+    "note": "A 2020 class entry quotes Alfonso Reyes calling the essay a centaur."
+   },
+   {
+    "a": "Nymph",
+    "tier": 85,
+    "aliases": [
+     "nymphs",
+     "mountain nymph",
+     "mountain nymphs"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Balkan Folklore promises vengeful ones, from the mountains."
+   },
+   {
+    "a": "Titan",
+    "tier": 85,
+    "aliases": [
+     "titans",
+     "attack on titan",
+     "sirens of titan"
+    ],
+    "src": [
+     2,
+     16
+    ]
+   },
+   {
+    "a": "Dwarf",
+    "tier": 85,
+    "aliases": [
+     "dwarves",
+     "dwarfs",
+     "white dwarf",
+     "white dwarfs"
+    ],
+    "src": [
+     17
+    ],
+    "note": "White dwarfs only, in astronomy."
+   },
+   {
+    "a": "Leviathan",
+    "tier": 85,
+    "aliases": [
+     "leviathans",
+     "levithan",
+     "the leviathan",
+     "leviathon"
+    ],
+    "src": [
+     40
+    ],
+    "note": "Hobbes, in political science."
+   },
+   {
+    "a": "Fury",
+    "tier": 85,
+    "aliases": [
+     "furies",
+     "the furies"
+    ],
+    "src": [
+     41
+    ]
+   },
+   {
+    "a": "Buddha",
+    "tier": 85,
+    "aliases": [
+     "buddhas",
+     "budda",
+     "bodhisattva",
+     "buddah"
+    ],
+    "src": [
+     33
+    ]
+   },
+   {
+    "a": "Hybrid",
+    "tier": 85,
+    "aliases": [
+     "hybrids",
+     "human animal hybrid"
+    ],
+    "src": [
+     13
+    ]
    },
    {
     "a": "Shrew",
@@ -6379,18 +7764,192 @@
     "note": "Only by way of Taylor Swift, who has an introduction to philosophy."
    },
    {
-    "a": "Martin",
+    "a": "VTuber",
     "tier": 100,
     "aliases": [
-     "martins",
-     "martin luther",
-     "martin luther king",
-     "mlk",
-     "purple martin"
+     "vtubers",
+     "v tuber",
+     "v tubers",
+     "virtual youtuber"
     ],
     "src": [
-     1,
      2
+    ]
+   },
+   {
+    "a": "Nematode",
+    "tier": 100,
+    "aliases": [
+     "nematodes",
+     "roundworm",
+     "roundworms",
+     "nemotode"
+    ],
+    "src": [
+     32
+    ]
+   },
+   {
+    "a": "Nematostella",
+    "tier": 100,
+    "aliases": [
+     "sea anemone",
+     "sea anemones",
+     "anemone",
+     "anemones",
+     "starlet sea anemone",
+     "nemotostella"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Lamprey",
+    "tier": 100,
+    "aliases": [
+     "lampreys",
+     "lamprays",
+     "lampray"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Echinoderm",
+    "tier": 100,
+    "aliases": [
+     "echinoderms",
+     "echinodermata"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Mollusk",
+    "tier": 100,
+    "aliases": [
+     "mollusks",
+     "mollusc",
+     "molluscs",
+     "molusk"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Ass",
+    "tier": 100,
+    "aliases": [
+     "asses",
+     "golden ass",
+     "the golden ass",
+     "jackass"
+    ],
+    "src": [
+     13
+    ],
+    "note": "The Golden Ass is one of Machiavelli's."
+   },
+   {
+    "a": "Crane",
+    "tier": 100,
+    "aliases": [
+     "cranes",
+     "hart crane"
+    ],
+    "src": [
+     16
+    ],
+    "note": "Only Hart Crane, the poet."
+   },
+   {
+    "a": "Cod",
+    "tier": 100,
+    "aliases": [
+     "cape cod",
+     "codfish",
+     "cods"
+    ],
+    "src": [
+     8
+    ],
+    "note": "Only as Cape Cod."
+   },
+   {
+    "a": "Tick",
+    "tier": 100,
+    "aliases": [
+     "ticks",
+     "deer tick"
+    ],
+    "src": [
+     38
+    ],
+    "note": "A class asks what makes Bob Dylan tick."
+   },
+   {
+    "a": "Canary",
+    "tier": 100,
+    "aliases": [
+     "canaries",
+     "canarys"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Moth",
+    "tier": 100,
+    "aliases": [
+     "moths",
+     "death of the moth"
+    ],
+    "src": [
+     29
+    ]
+   },
+   {
+    "a": "Hodag",
+    "tier": 100,
+    "aliases": [
+     "hodags",
+     "wisconsin hodag",
+     "the hodag"
+    ],
+    "src": [
+     3
+    ],
+    "note": "A Wisconsin local, in American Monsters."
+   },
+   {
+    "a": "Piasa Bird",
+    "tier": 100,
+    "aliases": [
+     "piasa",
+     "piasa birds",
+     "the piasa"
+    ],
+    "src": [
+     3
+    ],
+    "note": "The Illinois entry in a class on American cryptids."
+   },
+   {
+    "a": "Slime Mold",
+    "tier": 100,
+    "aliases": [
+     "slime",
+     "slime mould",
+     "slime molds",
+     "slimes"
+    ],
+    "src": [
+     3
     ]
    }
   ]
@@ -20161,326 +21720,2364 @@
   ]
  },
  {
-  "id": "academics-one-word-class",
+  "id": "academics-bio-chem-class",
   "category": "academics",
-  "prompt": "Name a UChicago class with a one-word title.",
-  "hint": "No subtitles. Ignore I, II or III. Current College catalog.",
-  "rule": "Accept any course whose full title is a single word somewhere in the 2026-2027 College Catalog, in a course description or in a program course list, whether or not it runs this year. A leading The, sequence numbers (I, II, III) and any subtitle on only one quarter of a sequence are ignored, so Calculus I and Colonizations count. Words joined by a hyphen or slash with no spaces count as one word, and titles in other languages count. Reject titles with more words (Organic Chemistry, Introduction to Linguistics), titles that need a subtitle after a colon (Hamlet: Adventures of a Text), and nicknames of longer titles (Orgo, Stats).",
+  "prompt": "Name a bio or chem class at UChicago.",
+  "hint": "Any BIOS or CHEM number, 2023 to now. Core ones count.",
+  "rule": "Any course that carries a BIOS or CHEM number, its own or a cross listing, in the College Catalog for any year from 2023-24 through 2026-27. Also accepted: Environmental Chemistry, Environmental Microbiology, Geobiology, Geochemistry, Cosmochemistry and Synthetic Biology, science classes with chemistry or biology in the name but another department number. Core, major, Woods Hole, research, zero credit and graduate numbers all count. Parts of one sequence, honors seminars, and near identical courses on one subject count as one answer; physical chemistry covers CHEM 26100 to 26300 and their graduate versions. Course numbers count, and so does a plain subject name a listed course clearly covers. Reject other courses with no BIOS or CHEM number, such as Global Warming (PHSC) or Biological Psychology (PSYC), and subjects with no course of their own, such as analytical chemistry.",
   "checked": "2026-12-31",
   "sources": [
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/mathematics/",
-    "title": "Mathematics, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/economics/",
-    "title": "Economics, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/physics/",
-    "title": "Physics, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/astronomyastrophysics/",
-    "title": "Astronomy and Astrophysics, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/englishlanguageliterature/",
-    "title": "English Language and Literature, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/germanicstudies/",
-    "title": "Germanic Studies, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/cinemamediastudies/",
-    "title": "Cinema and Media Studies, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/visualarts/",
-    "title": "Visual Arts, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciences/",
+    "title": "Biological Sciences, College Catalog 2026-2027"
    },
    {
     "url": "http://collegecatalog.uchicago.edu/thecollege/chemistry/",
     "title": "Chemistry, College Catalog 2026-2027"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/religiousstudies/",
-    "title": "Religious Studies, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciencescore/",
+    "title": "Biological Sciences Core, College Catalog 2026-2027"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/anthropology/",
-    "title": "Anthropology, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/thecollege/physicalsciences/",
+    "title": "Physical Sciences Core, College Catalog 2026-2027"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/scienceandmedicinehips/",
-    "title": "History, Philosophy, and Social Studies of Science and Medicine (HIPS), College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2025-2026/thecollege/biologicalsciencescore/",
+    "title": "Biological Sciences Core, College Catalog 2025-2026"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/statistics/",
-    "title": "Statistics, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2025-2026/thecollege/biologicalsciences/",
+    "title": "Biological Sciences, College Catalog 2025-2026"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/history/",
-    "title": "History, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2024-2025/thecollege/biologicalsciences/",
+    "title": "Biological Sciences, College Catalog 2024-2025"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalsciences/",
-    "title": "Biological Sciences, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2023-2024/thecollege/biologicalsciences/",
+    "title": "Biological Sciences, College Catalog 2023-2024"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/linguistics/",
-    "title": "Linguistics, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2023-2024/thecollege/biologicalsciencescore/",
+    "title": "Biological Sciences Core, College Catalog 2023-2024"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/fundamentalsissuesandtexts/",
-    "title": "Fundamentals: Issues and Texts, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/music/",
-    "title": "Music, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/arthistory/",
-    "title": "Art History, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/neuroscience/",
-    "title": "Neuroscience, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/geophysicalsciences/",
-    "title": "Geophysical Sciences, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/MediaArtsandDesign/",
-    "title": "Media Arts and Design, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/genderstudies/",
-    "title": "Gender and Sexuality Studies, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/politicalscience/",
-    "title": "Political Science, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/comparativeliterature/",
-    "title": "Comparative Literature, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/southasianlanguagescivilizations/",
-    "title": "South Asian Languages and Civilizations, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/lawpe/",
-    "title": "Law, Politics, and Economics, College Catalog 2026-2027"
-   },
-   {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/cognitivescience/",
-    "title": "Cognitive Science, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2023-2024/thecollege/chemistry/",
+    "title": "Chemistry, College Catalog 2023-2024"
    },
    {
     "url": "http://collegecatalog.uchicago.edu/thecollege/environmentalscience/",
     "title": "Environmental Science, College Catalog 2026-2027"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/quantitativesocialanalysis/",
-    "title": "Quantitative Social Analysis, College Catalog 2026-2027"
-   },
-   {
     "url": "http://collegecatalog.uchicago.edu/thecollege/molecularengineering/",
     "title": "Molecular Engineering, College Catalog 2026-2027"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/classicalstudies/",
-    "title": "Classical Studies, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2023-2024/thecollege/molecularengineering/",
+    "title": "Molecular Engineering, College Catalog 2023-2024"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/jewishstudies/",
-    "title": "Jewish Studies, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/archives/2025-2026/thecollege/bigproblems/",
+    "title": "Big Problems, College Catalog 2025-2026"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/romancelanguagesliteratures/",
-    "title": "Romance Languages and Literatures, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/thecollege/comparativehumandevelopment/",
+    "title": "Comparative Human Development, College Catalog 2026-2027"
    },
    {
-    "url": "http://collegecatalog.uchicago.edu/thecollege/neareasternlanguagescivilizations/",
-    "title": "Near Eastern Languages and Civilizations, College Catalog 2026-2027"
+    "url": "http://collegecatalog.uchicago.edu/thecollege/publicpolicystudies/",
+    "title": "Public Policy Studies, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/archives/2023-2024/thecollege/neuroscience/",
+    "title": "Neuroscience, College Catalog 2023-2024"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/archives/2025-2026/thecollege/scienceandmedicinehips/",
+    "title": "Science and Medicine (HIPS), College Catalog 2025-2026"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/geophysicalsciences/",
+    "title": "Geophysical Sciences, College Catalog 2026-2027"
+   },
+   {
+    "url": "http://collegecatalog.uchicago.edu/thecollege/biologicalchemistry/",
+    "title": "Biological Chemistry, College Catalog 2026-2027"
    }
   ],
   "answers": [
    {
-    "a": "Calculus",
+    "a": "Principles of Biology",
     "tier": 10,
     "aliases": [
-     "calc",
-     "calc 1",
-     "calc 2",
-     "calc 3",
-     "calculus 1",
-     "calculus 2",
-     "calculus 3",
-     "calculas",
-     "calculus i"
+     "bio",
+     "biology",
+     "core bio",
+     "core biology",
+     "bio core",
+     "intro bio",
+     "intro biology",
+     "intro to bio",
+     "intro to biology",
+     "introduction to biology",
+     "general biology",
+     "gen bio",
+     "principles of bio",
+     "principals of biology",
+     "pob",
+     "bio 101",
+     "bios 101",
+     "biology 101",
+     "bio 1",
+     "bio for non majors",
+     "non major bio",
+     "microbes and immunity",
+     "bio lab",
+     "bios 10130",
+     "bio 10130",
+     "10130"
+    ],
+    "src": [
+     2
+    ],
+    "note": "The catalog blurb opens by asking what life is, then how it works."
+   },
+   {
+    "a": "Biochemistry",
+    "tier": 10,
+    "aliases": [
+     "biochem",
+     "bio chem",
+     "intro to biochemistry",
+     "introduction to biochemistry",
+     "intro biochem",
+     "intro to biochem",
+     "biochemistry and metabolism",
+     "biochem and metabolism",
+     "bio chemistry",
+     "premed biochem",
+     "biochemestry",
+     "biochem 1",
+     "bios 20200",
+     "bio 20200",
+     "bios 20175",
+     "bio 20175",
+     "20175"
     ],
     "src": [
      0
-    ],
-    "note": "MATH 15100 opens in Autumn with limits and limit proofs."
+    ]
    },
    {
-    "a": "Econometrics",
+    "a": "General Chemistry",
     "tier": 10,
     "aliases": [
-     "metrics",
-     "econo metrics",
-     "econometric",
-     "econmetrics",
-     "econ metrics"
+     "gen chem",
+     "genchem",
+     "chem",
+     "chemistry",
+     "general chem",
+     "gen chemistry",
+     "intro chem",
+     "intro to chem",
+     "intro to chemistry",
+     "introduction to chemistry",
+     "introductory chemistry",
+     "intro gen chem",
+     "introductory general chemistry",
+     "introductory general chemistry 1",
+     "introductory general chemistry 2",
+     "comprehensive general chemistry",
+     "comprehensive chem",
+     "comp chem",
+     "comp gen chem",
+     "comprehensive gen chem",
+     "general chemistry 1",
+     "general chemistry 2",
+     "general chemistry 3",
+     "gen chem 1",
+     "gen chem 2",
+     "gen chem 3",
+     "chem 1",
+     "chem 2",
+     "chem 3",
+     "chem 101",
+     "chem 102",
+     "chem 100",
+     "110s chem",
+     "chem 110",
+     "chem 110s",
+     "chem 100s",
+     "regular gen chem",
+     "core chem",
+     "core chemistry",
+     "gen chem lab",
+     "chem lab",
+     "chemistry lab",
+     "111",
+     "112",
+     "113",
+     "chem 10100",
+     "10100",
+     "chem 10200",
+     "10200",
+     "chem 11100",
+     "11100",
+     "chem 111",
+     "chem 11200",
+     "11200",
+     "chem 112",
+     "chem 11300",
+     "11300",
+     "chem 113"
     ],
     "src": [
      1
     ],
-    "note": "ECON 21020. Econ majors are nudged to finish it by the end of third year."
+    "note": "Two quarters satisfy the Core. The sequence has three."
    },
    {
-    "a": "Mechanics",
+    "a": "Organic Chemistry",
+    "tier": 10,
+    "aliases": [
+     "orgo",
+     "o chem",
+     "ochem",
+     "organic chem",
+     "organic",
+     "orgo 1",
+     "orgo 2",
+     "orgo 3",
+     "organic chemistry 1",
+     "organic chemistry 2",
+     "organic chemistry 3",
+     "ochem 1",
+     "ochem 2",
+     "o chem 1",
+     "o chem 2",
+     "orgo lab",
+     "ochem lab",
+     "organic chemistry lab",
+     "orgo class",
+     "regular orgo",
+     "orgo i",
+     "chem 220s",
+     "220s chem",
+     "orgro",
+     "220",
+     "221",
+     "222",
+     "chem 22000",
+     "22000",
+     "chem 220",
+     "chem 22100",
+     "22100",
+     "chem 221",
+     "chem 22200",
+     "22200",
+     "chem 222"
+    ],
+    "src": [
+     1
+    ],
+    "note": "The deadline to swap lab sections is Friday of first week, printed in capitals."
+   },
+   {
+    "a": "Fundamentals of Genetics",
     "tier": 30,
     "aliases": [
-     "mech",
-     "mechanic",
-     "mechancis",
-     "physics mechanics"
+     "genetics",
+     "intro to genetics",
+     "intro genetics",
+     "fundamental genetics",
+     "genetics fundamentals",
+     "gene",
+     "genes",
+     "genetic",
+     "heredity",
+     "molecular genetics",
+     "mendelian genetics",
+     "fund of genetics",
+     "bios 20187",
+     "bio 20187",
+     "20187"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cell and Molecular Biology",
+    "tier": 30,
+    "aliases": [
+     "fundamentals of cell and molecular biology",
+     "cell bio",
+     "cell biology",
+     "cells",
+     "cell",
+     "cell and molecular bio",
+     "cell and molecular",
+     "cell molecular biology",
+     "cell mol bio",
+     "fundamentals of cell biology",
+     "cell bio 1",
+     "cell bio 2",
+     "cell biology 1",
+     "cell biology 2",
+     "cellular biology",
+     "fundamentals of cell bio",
+     "fundamentals of cell and molecular bio",
+     "bios 20186",
+     "bio 20186",
+     "20186",
+     "bios 21228",
+     "bio 21228",
+     "21228",
+     "bios 21238",
+     "bio 21238",
+     "21238"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Physiology",
+    "tier": 30,
+    "aliases": [
+     "fundamentals of physiology",
+     "human physiology",
+     "perspectives of human physiology",
+     "integrative physiology",
+     "principles of physiology",
+     "physio",
+     "phys bio",
+     "intro to physiology",
+     "physiology fundamentals",
+     "phisiology",
+     "fundamentals of phys",
+     "bios 20188",
+     "bio 20188",
+     "20188",
+     "bios 20173",
+     "bio 20173",
+     "20173",
+     "bios 20191",
+     "bio 20191",
+     "20191",
+     "bios 20242",
+     "bio 20242",
+     "20242"
+    ],
+    "src": [
+     0,
+     16
+    ]
+   },
+   {
+    "a": "Fundamentals of Ecology and Evolutionary Biology",
+    "tier": 30,
+    "aliases": [
+     "ecology",
+     "ecology and evolution",
+     "ecology and evolutionary biology",
+     "fundamentals of ecology",
+     "fundamentals of ecology and evolution",
+     "eco evo",
+     "evo eco",
+     "eeb",
+     "evolutionary biology",
+     "evo bio",
+     "evolutionary bio",
+     "intro to ecology",
+     "ecology and evolutionary bio",
+     "bios 20153",
+     "bio 20153",
+     "20153"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Quantitative Modeling in Biology",
+    "tier": 30,
+    "aliases": [
+     "quantitative modeling",
+     "quant modeling",
+     "quant bio",
+     "quantitative biology",
+     "intro to quantitative modeling in biology",
+     "modeling in biology",
+     "quantitative modeling in biology",
+     "bio modeling",
+     "biology modeling",
+     "intro to quant modeling",
+     "bios 20151",
+     "bio 20151",
+     "20151",
+     "bios 20152",
+     "bio 20152",
+     "20152"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Biological Evolution",
+    "tier": 30,
+    "aliases": [
+     "evolution",
+     "bio evolution",
+     "evolution class",
+     "evolutions",
+     "intro to evolution",
+     "darwin",
+     "natural selection",
+     "bios 13123",
+     "bio 13123",
+     "13123"
+    ],
+    "src": [
+     4
+    ]
+   },
+   {
+    "a": "Cancer Biology",
+    "tier": 30,
+    "aliases": [
+     "cancer bio",
+     "cancer",
+     "how good cells go bad",
+     "good cells go bad",
+     "cancer biology how good cells go bad",
+     "cancer concepts",
+     "cancer concepts causes and consequences",
+     "biology of cancer",
+     "oncology",
+     "tumor biology",
+     "bios 25108",
+     "bio 25108",
+     "25108",
+     "bios 15115",
+     "bio 15115",
+     "15115",
+     "bios 27813",
+     "bio 27813",
+     "27813"
+    ],
+    "src": [
+     0,
+     2,
+     7
+    ],
+    "note": "The version for non majors is subtitled How Good Cells Go Bad."
+   },
+   {
+    "a": "Animal Behavior",
+    "tier": 30,
+    "aliases": [
+     "animal behaviour",
+     "animals",
+     "animal",
+     "behavior",
+     "animal bio",
+     "animal biology",
+     "ethology",
+     "animal behavior class",
+     "behavioral biology",
+     "bios 23249",
+     "bio 23249",
+     "23249"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Foundations of Neuroscience",
+    "tier": 30,
+    "aliases": [
+     "neuroscience",
+     "neuro",
+     "neurosci",
+     "neurobiology",
+     "neurobio",
+     "neuro bio",
+     "intro neuro",
+     "intro to neuro",
+     "intro to neuroscience",
+     "introduction to neuroscience",
+     "fundamentals of neuroscience",
+     "foundations of neuro",
+     "bios 24101",
+     "bio 24101",
+     "24101"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Immunobiology",
+    "tier": 30,
+    "aliases": [
+     "immunology",
+     "immuno",
+     "immunobio",
+     "immune system",
+     "immunity",
+     "intro to immunology",
+     "immunology 1",
+     "immunolgy",
+     "intro immunology",
+     "bios 25256",
+     "bio 25256",
+     "25256"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Honors General Chemistry",
+    "tier": 30,
+    "aliases": [
+     "honors gen chem",
+     "honors chem",
+     "honors chemistry",
+     "honors genchem",
+     "honors general chem",
+     "honors gen chem 1",
+     "honors gen chem 2",
+     "honors gen chem 3",
+     "chem 120s",
+     "120s chem",
+     "chem 120",
+     "honors general chemistry seminar",
+     "honors chem seminar",
+     "honors general chemistry 1",
+     "chem 12100",
+     "12100",
+     "chem 121",
+     "chem 12200",
+     "12200",
+     "chem 122",
+     "chem 12300",
+     "12300",
+     "chem 123",
+     "chem 19100",
+     "19100",
+     "chem 191"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Skips the introductory material. You get in by placement only."
+   },
+   {
+    "a": "Inorganic Chemistry",
+    "tier": 30,
+    "aliases": [
+     "inorganic",
+     "inorganic chem",
+     "inorg",
+     "inorgo",
+     "inorganic chemistry 1",
+     "inorganic chem 1",
+     "ichem",
+     "i chem",
+     "advanced inorganic chemistry",
+     "advanced inorganic",
+     "in organic chemistry",
+     "inorg chem",
+     "chem 20100",
+     "20100",
+     "chem 201",
+     "chem 30100",
+     "30100",
+     "chem 301"
+    ],
+    "src": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": "Physical Chemistry",
+    "tier": 30,
+    "aliases": [
+     "p chem",
+     "pchem",
+     "physical chem",
+     "phys chem",
+     "p chem 1",
+     "p chem 2",
+     "p chem 3",
+     "pchem 1",
+     "pchem 2",
+     "quantum mechanics",
+     "quantum",
+     "quantum chem",
+     "quantum chemistry",
+     "introductory quantum mechanics",
+     "intro to quantum mechanics",
+     "graduate quantum mechanics",
+     "wave mechanics and spectroscopy",
+     "thermodynamics",
+     "thermo",
+     "chem thermo",
+     "chemical thermodynamics",
+     "kinetics",
+     "chemical kinetics",
+     "chemical kinetics and dynamics",
+     "chemical dynamics",
+     "physical chemistry 1",
+     "quantum mech",
+     "chem 261 to 263",
+     "chem 26100",
+     "26100",
+     "chem 261",
+     "chem 26200",
+     "26200",
+     "chem 262",
+     "chem 26300",
+     "26300",
+     "chem 263",
+     "chem 36100",
+     "36100",
+     "chem 361",
+     "chem 36200",
+     "36200",
+     "chem 362",
+     "chem 36500",
+     "36500",
+     "chem 365"
+    ],
+    "src": [
+     1,
+     9
+    ],
+    "note": "Three quarters: quantum mechanics, thermodynamics, then kinetics."
+   },
+   {
+    "a": "The Chemistry of Food and Cooking",
+    "tier": 30,
+    "aliases": [
+     "chemistry of food",
+     "food chemistry",
+     "chemistry of cooking",
+     "chem of food",
+     "food chem",
+     "food and cooking",
+     "cooking",
+     "food",
+     "chem of cooking",
+     "cooking chemistry",
+     "cooking class",
+     "food science",
+     "chemistry of food and cooking",
+     "chem of food and cooking",
+     "chem 12600",
+     "12600",
+     "chem 126"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Inquiry-based Exploration of Biology",
+    "tier": 60,
+    "aliases": [
+     "inquiry",
+     "inquiry bio",
+     "inquiry biology",
+     "inquiry based bio",
+     "inquiry based biology",
+     "exploration of biology",
+     "core bio inquiry",
+     "bios 10140",
+     "bio 10140",
+     "10140"
     ],
     "src": [
      2
     ]
    },
    {
-    "a": "Algebra",
-    "tier": 30,
+    "a": "Molecular Biology of the Cell",
+    "tier": 60,
     "aliases": [
-     "algebra 1",
-     "algebra 2",
-     "algebra 3",
-     "algebra i",
-     "algabra"
+     "molecular biology",
+     "molecular bio",
+     "mol bio",
+     "molbio",
+     "advanced bio",
+     "advanced biology",
+     "ap 5 bio",
+     "ap 5 sequence",
+     "advanced biology sequence",
+     "honors bio",
+     "honors biology",
+     "bios 20234",
+     "bio 20234",
+     "20234"
     ],
     "src": [
      0
     ]
    },
    {
-    "a": "Analysis",
-    "tier": 30,
+    "a": "Developmental Biology",
+    "tier": 60,
     "aliases": [
-     "analysis 1",
-     "analysis 2",
-     "analysis 3",
-     "analysis i",
-     "anaylsis",
-     "analisis"
+     "fundamentals of developmental biology",
+     "dev bio",
+     "devo bio",
+     "developmental bio",
+     "development biology",
+     "developmental",
+     "biology of development",
+     "intro to developmental biology",
+     "bios 20189",
+     "bio 20189",
+     "20189"
     ],
     "src": [
      0
     ]
    },
    {
-    "a": "Stars",
-    "tier": 30,
+    "a": "Microbial and Human Cell Biology",
+    "tier": 60,
     "aliases": [
-     "star",
-     "the stars",
-     "astronomy stars"
+     "microbiology",
+     "microbio",
+     "micro bio",
+     "micro",
+     "microbes",
+     "microbe",
+     "microbial biology",
+     "human cell biology",
+     "microbial and human cell bio",
+     "premed bio",
+     "pre med bio",
+     "premed biology",
+     "pre med biology",
+     "human biology",
+     "human bio",
+     "bios 20170",
+     "bio 20170",
+     "20170"
     ],
     "src": [
-     3
-    ],
-    "note": "ASTR 12700 explains how stars make carbon and oxygen in the first place."
-   },
-   {
-    "a": "Poetry",
-    "tier": 30,
-    "aliases": [
-     "poems",
-     "poem",
-     "potery",
-     "peotry"
-    ],
-    "src": [
-     4
+     0
     ]
    },
    {
-    "a": "Film",
-    "tier": 30,
+    "a": "Human Genetics and Developmental Biology",
+    "tier": 60,
     "aliases": [
-     "films",
-     "movies",
-     "german film"
+     "human genetics",
+     "human genetics and dev bio",
+     "human genetics and development",
+     "premed genetics",
+     "pre med genetics",
+     "bios 20171",
+     "bio 20171",
+     "20171"
     ],
     "src": [
-     5,
-     6
-    ],
-    "note": "The German course goes through nine films, made from 1932 to 2012."
-   },
-   {
-    "a": "Painting",
-    "tier": 30,
-    "aliases": [
-     "paint",
-     "paintings",
-     "painting class"
-    ],
-    "src": [
-     7
+     0
     ]
    },
    {
-    "a": "Thermodynamics",
-    "tier": 30,
+    "a": "Ecology and Conservation",
+    "tier": 60,
     "aliases": [
-     "thermo",
-     "thermodynamic",
-     "thermo dynamics",
-     "thermodyanmics"
+     "conservation",
+     "conservation biology",
+     "conservation bio",
+     "ecology conservation",
+     "conservation ecology",
+     "wildlife conservation",
+     "bios 20196",
+     "bio 20196",
+     "20196"
+    ],
+    "src": [
+     0
+    ],
+    "note": "You cannot take it without going on an overnight field trip."
+   },
+   {
+    "a": "Biodiversity",
+    "tier": 60,
+    "aliases": [
+     "bio diversity",
+     "biological diversity",
+     "biodiversity class",
+     "zoology",
+     "diversity of life",
+     "bios 20198",
+     "bio 20198",
+     "20198"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Systems of the Human Body",
+    "tier": 60,
+    "aliases": [
+     "human body",
+     "human body systems",
+     "body systems",
+     "systems of the body",
+     "human anatomy",
+     "anatomy and physiology",
+     "a and p",
+     "bios 10501",
+     "bio 10501",
+     "10501"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Biotechnology for the 21st Century",
+    "tier": 60,
+    "aliases": [
+     "biotech",
+     "biotechnology",
+     "21st century biotech",
+     "biotech for the 21st century",
+     "21st century biotechnology",
+     "cloning",
+     "bios 11140",
+     "bio 11140",
+     "11140"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Cloning and biofuels are both on the topic list."
+   },
+   {
+    "a": "Forensic Biology",
+    "tier": 60,
+    "aliases": [
+     "forensics",
+     "forensic science",
+     "forensic bio",
+     "forensic",
+     "forensic biology who done it dna tells the story",
+     "who done it",
+     "whodunit",
+     "dna",
+     "csi",
+     "bios 11142",
+     "bio 11142",
+     "11142"
+    ],
+    "src": [
+     2
+    ],
+    "note": "It also covers the forensic uses of DNA that is not human."
+   },
+   {
+    "a": "Nutritional Science",
+    "tier": 60,
+    "aliases": [
+     "nutrition",
+     "nutrition science",
+     "nutritional sciences",
+     "nutrition class",
+     "nutritional",
+     "bios 12114",
+     "bio 12114",
+     "12114"
     ],
     "src": [
      8
     ]
    },
    {
-    "a": "Fiction",
+    "a": "Your Inner Fish",
     "tier": 60,
     "aliases": [
-     "fictions",
-     "prose fiction",
-     "ficton"
+     "inner fish",
+     "your inner fish the deep history of the human body",
+     "deep history of the human body",
+     "the 3.5 billion year history of the human body",
+     "3.5 billion year history of the human body",
+     "history of the human body",
+     "neil shubin",
+     "shubin",
+     "bios 12117",
+     "bio 12117",
+     "12117"
+    ],
+    "src": [
+     4,
+     8
+    ]
+   },
+   {
+    "a": "Natural History of North American Deserts",
+    "tier": 60,
+    "aliases": [
+     "deserts",
+     "desert",
+     "north american deserts",
+     "desert class",
+     "desert bio",
+     "natural history of deserts",
+     "desert ecology",
+     "desert field school",
+     "desert biology",
+     "bios 13111",
+     "bio 13111",
+     "13111",
+     "bios 13112",
+     "bio 13112",
+     "13112"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Ecology in the Anthropocene",
+    "tier": 60,
+    "aliases": [
+     "anthropocene",
+     "the anthropocene",
+     "ecology of the anthropocene",
+     "anthropocene ecology",
+     "ecology in the anthropocene advanced",
+     "bios 13132",
+     "bio 13132",
+     "13132",
+     "bios 23132",
+     "bio 23132",
+     "23132",
+     "bios 231",
+     "bio 231"
+    ],
+    "src": [
+     2,
+     0
+    ]
+   },
+   {
+    "a": "It's Not Easy Being Green: An Introduction to Plant Biology",
+    "tier": 60,
+    "aliases": [
+     "plant biology",
+     "plant bio",
+     "botany",
+     "plants",
+     "plant",
+     "plant science",
+     "its not easy being green",
+     "not easy being green",
+     "being green",
+     "intro to plant biology",
+     "introduction to plant biology",
+     "bios 13134",
+     "bio 13134",
+     "13134"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Marine Ecology",
+    "tier": 60,
+    "aliases": [
+     "marine biology",
+     "marine bio",
+     "marine ecology and experimental design",
+     "ocean ecology",
+     "marine",
+     "marine science",
+     "ocean biology",
+     "bios 13135",
+     "bio 13135",
+     "13135",
+     "bios 23289",
+     "bio 23289",
+     "23289"
+    ],
+    "src": [
+     2,
+     0
+    ]
+   },
+   {
+    "a": "The Public and Private Lives of Insects",
+    "tier": 60,
+    "aliases": [
+     "insects",
+     "insect",
+     "bugs",
+     "lives of insects",
+     "private lives of insects",
+     "public and private lives of insects",
+     "insect class",
+     "entomology",
+     "bug class",
+     "insect biology",
+     "bios 13140",
+     "bio 13140",
+     "13140"
+    ],
+    "src": [
+     2
+    ],
+    "note": "About 1.5 million of the 2 million described species are insects, so plenty of material."
+   },
+   {
+    "a": "Why Sex? Biological Oddities and the Evolutionary Battle of the Sexes",
+    "tier": 60,
+    "aliases": [
+     "why sex",
+     "sex",
+     "sex class",
+     "battle of the sexes",
+     "biological oddities",
+     "sexual reproduction",
+     "reproduction",
+     "reproductive biology",
+     "sexual selection",
+     "bios 13143",
+     "bio 13143",
+     "13143"
+    ],
+    "src": [
+     2
+    ],
+    "note": "It asks why sex exists at all, given how much it costs evolutionarily."
+   },
+   {
+    "a": "Workings of the Human Brain",
+    "tier": 60,
+    "aliases": [
+     "human brain",
+     "brain",
+     "the brain",
+     "brain class",
+     "workings of the human brain from brain to behavior",
+     "workings of the brain",
+     "from brain to behavior",
+     "brain and behavior",
+     "brain to behavior",
+     "bios 14112",
+     "bio 14112",
+     "14112"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Outbreak: Emerging and Evolving Viruses",
+    "tier": 60,
+    "aliases": [
+     "outbreak",
+     "viruses",
+     "virus",
+     "emerging viruses",
+     "emerging and evolving viruses",
+     "evolving viruses",
+     "pandemics",
+     "pandemic",
+     "outbreaks",
+     "bios 15128",
+     "bio 15128",
+     "15128"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Topics in Biological Chemistry",
+    "tier": 60,
+    "aliases": [
+     "biological chemistry",
+     "topics in biochem",
+     "topics in biochemistry",
+     "topics in bio chem",
+     "bio chem topics",
+     "advanced biochemistry",
+     "advanced biochem",
+     "bios 21317",
+     "bio 21317",
+     "21317"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Required for biological chemistry majors, with an emphasis on molecular machines."
+   },
+   {
+    "a": "Stem Cells",
+    "tier": 60,
+    "aliases": [
+     "stem cell",
+     "stem cell biology",
+     "stem cells and regeneration",
+     "stem cells in development and diseases",
+     "stem cells in development and disease",
+     "regeneration",
+     "stem cell bio",
+     "stem cell biology regeneration and disease modeling",
+     "regenerative medicine",
+     "tissue engineering",
+     "bios 21415",
+     "bio 21415",
+     "21415",
+     "bios 21416",
+     "bio 21416",
+     "21416",
+     "bios 21507",
+     "bio 21507",
+     "21507",
+     "bios 27750",
+     "bio 27750",
+     "27750"
+    ],
+    "src": [
+     0
+    ],
+    "note": "There are four separate courses on this. The one in Woods Hole starts with aquatic animals."
+   },
+   {
+    "a": "Comparative Vertebrate Anatomy",
+    "tier": 60,
+    "aliases": [
+     "anatomy",
+     "comparative anatomy",
+     "vertebrate anatomy",
+     "comp anatomy",
+     "comparative vertebrate anatomy lab",
+     "gross anatomy",
+     "dissection",
+     "animal anatomy",
+     "bios 22233",
+     "bio 22233",
+     "22233"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Labs compare skulls from fishes to alligators, plus a required Field Museum trip."
+   },
+   {
+    "a": "Biomechanics: How Life Works",
+    "tier": 60,
+    "aliases": [
+     "biomechanics",
+     "how life works",
+     "bio mechanics",
+     "biomechanic",
+     "bios 22245",
+     "bio 22245",
+     "22245"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Evolution and Development",
+    "tier": 60,
+    "aliases": [
+     "evo devo",
+     "evodevo",
+     "evo devo bio",
+     "development and evolution",
+     "evolutionary developmental biology",
+     "bios 22306",
+     "bio 22306",
+     "22306",
+     "bios 223",
+     "bio 223"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Systems Neuroscience",
+    "tier": 60,
+    "aliases": [
+     "systems neuro",
+     "systems neurobiology",
+     "system neuroscience",
+     "neural systems",
+     "bios 24130",
+     "bio 24130",
+     "24130"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Neuropharmacology",
+    "tier": 60,
+    "aliases": [
+     "neuropharm",
+     "neuro pharmacology",
+     "pharmacology",
+     "pharm",
+     "psychopharmacology",
+     "drugs and the brain",
+     "pharma",
+     "bios 24140",
+     "bio 24140",
+     "24140"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Endocrinology",
+    "tier": 60,
+    "aliases": [
+     "endocrinology 1",
+     "endocrinology 2",
+     "endocrinology 3",
+     "endocrine",
+     "endo",
+     "hormones",
+     "cell signaling",
+     "endocrinology cell signaling",
+     "endocrinology systems and physiology",
+     "endocrinology human disease",
+     "endocronology",
+     "bios 25226",
+     "bio 25226",
+     "25226",
+     "bios 25227",
+     "bio 25227",
+     "25227",
+     "bios 25228",
+     "bio 25228",
+     "25228"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Part one is cell signaling. The hormones proper arrive in part two."
+   },
+   {
+    "a": "Virology",
+    "tier": 60,
+    "aliases": [
+     "introduction to virology",
+     "intro to virology",
+     "intro virology",
+     "virus biology",
+     "animal viruses",
+     "virolgy",
+     "bios 25287",
+     "bio 25287",
+     "25287"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bioinformatics and Proteomics",
+    "tier": 60,
+    "aliases": [
+     "bioinformatics",
+     "proteomics",
+     "intro to bioinformatics",
+     "an introduction to bioinformatics and proteomics",
+     "introduction to bioinformatics and proteomics",
+     "bio informatics",
+     "introduction to bioinformatics",
+     "intro to bioinformatics and proteomics",
+     "bios 26120",
+     "bio 26120",
+     "26120"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Python for Biologists and Neuroscientists",
+    "tier": 60,
+    "aliases": [
+     "python",
+     "python for biologists",
+     "intro to python for biologists",
+     "introduction to python for biologists and neuroscientists",
+     "python for neuroscientists",
+     "python for bio",
+     "coding for biologists",
+     "intro to python",
+     "bios 26123",
+     "bio 26123",
+     "26123"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The page promises to teach you Python in a fun and interactive way."
+   },
+   {
+    "a": "Mathematical Methods for Biological Sciences",
+    "tier": 60,
+    "aliases": [
+     "math methods for biology",
+     "math methods",
+     "mathematical methods",
+     "math methods for biological sciences",
+     "mathematical methods for biology",
+     "mathematical methods for biological sciences 1",
+     "mathematical methods for biological sciences 2",
+     "math for bio",
+     "math for biology",
+     "math methods for bio",
+     "mathematical biology",
+     "math bio",
+     "bios 26210",
+     "bio 26210",
+     "26210",
+     "bios 262",
+     "bio 262",
+     "bios 26211",
+     "bio 26211",
+     "26211"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Parasitology",
+    "tier": 60,
+    "aliases": [
+     "an introduction to parasitology",
+     "intro to parasitology",
+     "introduction to parasitology",
+     "parasites",
+     "parasite",
+     "parisitology",
+     "worms",
+     "bios 27760",
+     "bio 27760",
+     "27760"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Epidemiology and Population Health",
+    "tier": 60,
+    "aliases": [
+     "epidemiology",
+     "epi",
+     "population health",
+     "intro to epidemiology",
+     "intro epi",
+     "epidemeology",
+     "epidemiology and public health",
+     "bios 27810",
+     "bio 27810",
+     "27810"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Infectious Diseases",
+    "tier": 60,
+    "aliases": [
+     "infectious disease",
+     "diseases",
+     "disease",
+     "the ecology and evolution of infectious diseases",
+     "ecology and evolution of infectious diseases",
+     "population biology of infectious diseases",
+     "population biology of infectious diseases of global health concern",
+     "infectous disease",
+     "infectious",
+     "bios 27815",
+     "bio 27815",
+     "27815",
+     "bios 23409",
+     "bio 23409",
+     "23409",
+     "bios 27816",
+     "bio 27816",
+     "27816"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Science Communication",
+    "tier": 60,
+    "aliases": [
+     "science writing",
+     "scicomm",
+     "sci comm",
+     "science communications",
+     "writing a digital science story",
+     "producing a science video story",
+     "digital science story",
+     "science video story",
+     "building a science exhibit",
+     "science communication building a science exhibit",
+     "science journalism",
+     "bios 28101",
+     "bio 28101",
+     "28101",
+     "bios 28102",
+     "bio 28102",
+     "28102",
+     "bios 29103",
+     "bio 29103",
+     "29103",
+     "bios 291",
+     "bio 291"
+    ],
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "a": "Genomics and Systems Biology",
+    "tier": 60,
+    "aliases": [
+     "genomics",
+     "genome",
+     "genomes",
+     "human genome",
+     "genomics and systems bio",
+     "genomics class",
+     "bios 28407",
+     "bio 28407",
+     "28407"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Drinking Alcohol: Social Problem or Normal Cultural Practice?",
+    "tier": 60,
+    "aliases": [
+     "drinking alcohol",
+     "alcohol",
+     "drinking",
+     "drinking class",
+     "alcohol class",
+     "booze",
+     "the alcohol class",
+     "bios 02280",
+     "bio 02280",
+     "02280",
+     "bios 022",
+     "bio 022"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Taught by an archaeologist and a neurobiologist. Alcohol has at least 9,000 years of history to cover."
+   },
+   {
+    "a": "Honors Organic Chemistry",
+    "tier": 60,
+    "aliases": [
+     "honors orgo",
+     "honors ochem",
+     "honors o chem",
+     "honors organic chem",
+     "honors organic",
+     "honors orgo 1",
+     "honors orgo 2",
+     "honors orgo 3",
+     "chem 230s",
+     "chem 23000",
+     "23000",
+     "chem 230",
+     "chem 23100",
+     "23100",
+     "chem 231",
+     "chem 23200",
+     "23200",
+     "chem 232"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Organometallic Chemistry",
+    "tier": 60,
+    "aliases": [
+     "organometallics",
+     "organometallic",
+     "inorganic chemistry 2",
+     "inorganic 2",
+     "inorganic chem 2",
+     "organo metallic chemistry",
+     "organometallic chem",
+     "orgomet",
+     "organomet",
+     "chem 20200",
+     "chem 202",
+     "chem 30400",
+     "30400",
+     "chem 304"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chemical Biology",
+    "tier": 60,
+    "aliases": [
+     "introduction to chemical biology",
+     "intro to chemical biology",
+     "chem bio",
+     "chembio",
+     "chemical bio",
+     "chemical biology 1",
+     "chemical biology 2",
+     "intro to chem bio",
+     "current topics and methods in chemical biology",
+     "chem 23300",
+     "23300",
+     "chem 233",
+     "chem 33200",
+     "33200",
+     "chem 332",
+     "chem 33300",
+     "33300",
+     "chem 333",
+     "chem 33800",
+     "33800",
+     "chem 338"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "The Drug Discovery Process",
+    "tier": 60,
+    "aliases": [
+     "drug discovery",
+     "the drug discovery process from lead to the clinic",
+     "drug discovery process",
+     "drugs",
+     "medicinal chemistry",
+     "med chem",
+     "medicinal chem",
+     "pharmaceutical chemistry",
+     "drug development",
+     "drug chemistry",
+     "chem 25000",
+     "25000",
+     "chem 250"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Penicillin is one of the case studies. So is the patent paperwork."
+   },
+   {
+    "a": "The Chemistry of Artists' Materials",
+    "tier": 60,
+    "aliases": [
+     "chemistry of art",
+     "art chemistry",
+     "art chem",
+     "chem of art",
+     "chemistry of artists materials",
+     "artists materials",
+     "artist materials",
+     "chemistry of artist materials",
+     "chemistry of paint",
+     "chemistry in art",
+     "chemistry of art materials",
+     "art",
+     "chem 12900",
+     "12900",
+     "chem 129"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Collaborative Learning in Chemistry",
+    "tier": 60,
+    "aliases": [
+     "collaborative learning",
+     "collaborative learning in general chemistry",
+     "collaborative learning in organic chemistry",
+     "collaborative learning chem",
+     "clp chem",
+     "clp",
+     "collab learning",
+     "collaborative learning gen chem",
+     "collaborative learning orgo",
+     "chem 00111",
+     "00111",
+     "chem 00112",
+     "00112",
+     "chem 00113",
+     "00113",
+     "chem 00220",
+     "00220",
+     "chem 00221",
+     "00221",
+     "chem 00222",
+     "00222"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Biological Systems",
+    "tier": 85,
+    "aliases": [
+     "bio systems",
+     "biology systems",
+     "biological system",
+     "systems biology",
+     "systems bio",
+     "bios 20235",
+     "bio 20235",
+     "20235"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biological Dynamics",
+    "tier": 85,
+    "aliases": [
+     "bio dynamics",
+     "biology dynamics",
+     "biodynamics",
+     "bios 20236",
+     "bio 20236",
+     "20236"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mathematical Modeling for Pre-Med Students",
+    "tier": 85,
+    "aliases": [
+     "math modeling",
+     "mathematical modeling",
+     "premed math",
+     "pre med math",
+     "premed modeling",
+     "math modeling for premeds",
+     "mathematical modeling for premed students",
+     "math for premeds",
+     "math for pre meds",
+     "bios 20172",
+     "bio 20172",
+     "20172"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Collaborative Learning in Biology",
+    "tier": 85,
+    "aliases": [
+     "collaborative learning bio",
+     "collaborative learning biology",
+     "bio collaborative learning",
+     "clp bio",
+     "collab learning in biology",
+     "collaborative learning in genetics",
+     "collaborative learning in biochemistry",
+     "bios 10020",
+     "bio 10020",
+     "10020",
+     "bios 10053",
+     "bio 10053",
+     "10053",
+     "bios 10086",
+     "bio 10086",
+     "10086",
+     "bios 10087",
+     "bio 10087",
+     "10087",
+     "bios 10088",
+     "bio 10088",
+     "10088"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Pizza with the PIs",
+    "tier": 85,
+    "aliases": [
+     "pizza",
+     "pizza with pis",
+     "pizza with the pi",
+     "pizza class",
+     "intro to biology research",
+     "introduction to biology research",
+     "pizza with professors",
+     "bios 10098",
+     "bio 10098",
+     "10098"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Worth zero credits. You must register to get the pizza."
+   },
+   {
+    "a": "Undergraduate Research in Biology",
+    "tier": 85,
+    "aliases": [
+     "bio research",
+     "biology research",
+     "undergraduate research",
+     "undergrad research",
+     "honors research",
+     "undergraduate honors research",
+     "advanced research biological sciences",
+     "bachelor of science research",
+     "undergraduate bachelor of science research",
+     "bio thesis",
+     "biology thesis",
+     "bios 00199",
+     "bio 00199",
+     "00199",
+     "bios 00296",
+     "bio 00296",
+     "00296",
+     "bios 00299",
+     "bio 00299",
+     "00299",
+     "bios 28900",
+     "bio 28900",
+     "28900",
+     "bios 289",
+     "bio 289"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Metabolism and Exercise",
+    "tier": 85,
+    "aliases": [
+     "metabolism",
+     "exercise",
+     "exercise science",
+     "metabolism exercise",
+     "exercise and metabolism",
+     "exercise physiology",
+     "kinesiology",
+     "exercise bio",
+     "bios 10500",
+     "bio 10500",
+     "10500"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Follows energy from what you eat to what you then do about it."
+   },
+   {
+    "a": "Life Through a Genomic Lens",
+    "tier": 85,
+    "aliases": [
+     "genomic lens",
+     "life through genomics",
+     "through a genomic lens",
+     "genomic lense",
+     "bios 11125",
+     "bio 11125",
+     "11125"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Small Molecule, Big Targets: Structure-based Drug Design",
+    "tier": 85,
+    "aliases": [
+     "small molecule big targets",
+     "small molecules big targets",
+     "drug design",
+     "structure based drug design",
+     "small molecule big targets fundamentals of structure based drug design",
+     "small molecules",
+     "bios 11143",
+     "bio 11143",
+     "11143"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "The Genetic Basis for Human Disorders",
+    "tier": 85,
+    "aliases": [
+     "genetic disorders",
+     "genetic basis of human disorders",
+     "genetic basis of disease",
+     "human disorders",
+     "genetic diseases",
+     "genetic disease",
+     "bios 11144",
+     "bio 11144",
+     "11144"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Life at the Edge: Human Adaptation to Extreme Environments",
+    "tier": 85,
+    "aliases": [
+     "extreme environments",
+     "life at the edge",
+     "human adaptation",
+     "human adaptation to extreme environments",
+     "physiology in extreme environments",
+     "extreme physiology",
+     "bios 12121",
+     "bio 12121",
+     "12121"
+    ],
+    "src": [
+     2,
+     8
+    ]
+   },
+   {
+    "a": "Plant-Animal Interactions",
+    "tier": 85,
+    "aliases": [
+     "plant animal interactions",
+     "plants and animals",
+     "plant and animal interactions",
+     "animal plant interactions",
+     "plant animal",
+     "pollination",
+     "bios 13128",
+     "bio 13128",
+     "13128"
+    ],
+    "src": [
+     2
+    ],
+    "note": "Includes how plants defend themselves from the animals that eat them."
+   },
+   {
+    "a": "From Fossils to Fermi's Paradox",
+    "tier": 85,
+    "aliases": [
+     "fermis paradox",
+     "fermi paradox",
+     "fossils to fermis paradox",
+     "fossils to fermi",
+     "from fossils to fermis paradox origin and evolution of intelligent life",
+     "intelligent life",
+     "origin and evolution of intelligent life",
+     "aliens",
+     "bios 13142",
+     "bio 13142",
+     "13142"
     ],
     "src": [
      4
     ]
    },
    {
-    "a": "Love",
-    "tier": 60,
+    "a": "Apes and Human Evolution",
+    "tier": 85,
     "aliases": [
-     "love class",
-     "luv"
+     "apes",
+     "human evolution",
+     "ape evolution",
+     "apes and humans",
+     "apes and evolution",
+     "bios 13253",
+     "bio 13253",
+     "13253",
+     "bios 132",
+     "bio 132"
     ],
     "src": [
-     9
-    ],
-    "note": "RLST 23619. The thinkers run from Gandhi to bell hooks."
+     8
+    ]
    },
    {
-    "a": "Death",
-    "tier": 60,
+    "a": "The Science and Art of Vision",
+    "tier": 85,
     "aliases": [
-     "death class",
-     "deth"
+     "vision",
+     "science and art of vision",
+     "science of vision",
+     "art of vision",
+     "art and science of vision",
+     "eyes",
+     "bios 14117",
+     "bio 14117",
+     "14117"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Mechanisms of Memory",
+    "tier": 85,
+    "aliases": [
+     "memory",
+     "mechanism of memory",
+     "mechanisms of memory how the brain stores information",
+     "how the brain stores information",
+     "memory class",
+     "bios 14118",
+     "bio 14118",
+     "14118"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Biology and Epidemiology of Cancer",
+    "tier": 85,
+    "aliases": [
+     "epidemiology of cancer",
+     "cancer epidemiology",
+     "biology and epidemiology of cancers",
+     "bios 15126",
+     "bio 15126",
+     "15126"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Plants, Pathogens, and People",
+    "tier": 85,
+    "aliases": [
+     "plants pathogens people",
+     "plant pathogens",
+     "plants and pathogens",
+     "plant pathology",
+     "plant diseases",
+     "plant disease",
+     "bios 15127",
+     "bio 15127",
+     "15127"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Gene Regulation: Concepts and Mechanisms",
+    "tier": 85,
+    "aliases": [
+     "gene regulation",
+     "gene expression",
+     "regulation of genes",
+     "gene regulation concepts and mechanisms",
+     "bios 21226",
+     "bio 21226",
+     "21226"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Genetics of Model Organisms",
+    "tier": 85,
+    "aliases": [
+     "model organisms",
+     "model organism genetics",
+     "model organism",
+     "genetics of model organism",
+     "bios 21236",
+     "bio 21236",
+     "21236"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Developmental Mechanisms",
+    "tier": 85,
+    "aliases": [
+     "mechanisms of development",
+     "development mechanisms",
+     "developmental mechanism",
+     "bios 21237",
+     "bio 21237",
+     "21237"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Human Genetics and Evolution",
+    "tier": 85,
+    "aliases": [
+     "genetics and evolution",
+     "evolution and genetics",
+     "human genetics and human evolution",
+     "evolutionary genetics",
+     "bios 21306",
+     "bio 21306",
+     "21306"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biophysics of Biomolecules",
+    "tier": 85,
+    "aliases": [
+     "biophysics",
+     "biomolecules",
+     "biophysics of biomolecule",
+     "bio physics",
+     "biomolecule",
+     "macromolecules",
+     "bios 21328",
+     "bio 21328",
+     "21328"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Protein Structure and Functions in Medicine",
+    "tier": 85,
+    "aliases": [
+     "protein structure",
+     "proteins",
+     "protein",
+     "protein structure and function",
+     "protein structure and function in medicine",
+     "protein function",
+     "bios 21349",
+     "bio 21349",
+     "21349"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Advanced Molecular Biology",
+    "tier": 85,
+    "aliases": [
+     "advanced molecular bio",
+     "adv mol bio",
+     "advanced mol bio",
+     "adv molecular biology",
+     "bios 21360",
+     "bio 21360",
+     "21360"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biomedical Imaging",
+    "tier": 85,
+    "aliases": [
+     "bio medical imaging",
+     "biomedical image",
+     "biomed imaging",
+     "multi scale imaging",
+     "multi scale imaging and quantitative analysis",
+     "biomedical",
+     "bios 21402",
+     "bio 21402",
+     "21402"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biological Physics",
+    "tier": 85,
+    "aliases": [
+     "biology physics",
+     "physics of biology",
+     "physics of life",
+     "physical biology",
+     "bios 21506",
+     "bio 21506",
+     "21506"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cellular Engineering",
+    "tier": 85,
+    "aliases": [
+     "cell engineering",
+     "cellular engineer",
+     "engineering cells",
+     "bios 21508",
+     "bio 21508",
+     "21508"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chromatin and Epigenetics",
+    "tier": 85,
+    "aliases": [
+     "epigenetics",
+     "chromatin",
+     "epigenetic",
+     "epigenomics",
+     "chromatin epigenetics",
+     "bios 21510",
+     "bio 21510",
+     "21510"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Chordates: Evolution and Comparative Anatomy",
+    "tier": 85,
+    "aliases": [
+     "chordates",
+     "chordate",
+     "chordates evolution",
+     "chordate evolution",
+     "evolution of chordates",
+     "bios 22250",
+     "bio 22250",
+     "22250"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Vertebrate Structure and Function",
+    "tier": 85,
+    "aliases": [
+     "vertebrates",
+     "vertebrate structure",
+     "vertebrate",
+     "vertebrate function",
+     "vertebrate biology",
+     "bios 22260",
+     "bio 22260",
+     "22260"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Human Origins",
+    "tier": 85,
+    "aliases": [
+     "human origins milestones in human evolution and the fossil record",
+     "human fossils",
+     "fossil record",
+     "milestones in human evolution",
+     "origins of humans",
+     "human origin",
+     "bios 22265",
+     "bio 22265",
+     "22265"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Bones and Genes: The Story of Homo Sapiens",
+    "tier": 85,
+    "aliases": [
+     "bones and genes",
+     "story of homo sapiens",
+     "bones",
+     "homo sapiens",
+     "the story of homo sapiens",
+     "genes and bones",
+     "bios 22270",
+     "bio 22270",
+     "22270"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ecology and Evolution in the Southwest",
+    "tier": 85,
+    "aliases": [
+     "ecology in the southwest",
+     "southwest",
+     "southwest field school",
+     "ecology and evolution in the southwest field school",
+     "southwest ecology",
+     "the southwest",
+     "evolution in the southwest",
+     "bios 23232",
+     "bio 23232",
+     "23232",
+     "bios 23233",
+     "bio 23233",
+     "23233"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The field school is three weeks of tents and a fifteen passenger van."
+   },
+   {
+    "a": "Bioarchaeology and Forensic Anthropology",
+    "tier": 85,
+    "aliases": [
+     "bioarchaeology",
+     "forensic anthropology",
+     "bioarcheology",
+     "bio archaeology",
+     "bioarchaeology and forensic anthropology approaches to the past",
+     "bios 23247",
+     "bio 23247",
+     "23247"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Primate Behavior and Ecology",
+    "tier": 85,
+    "aliases": [
+     "primate behavior",
+     "primate ecology",
+     "primate behaviour",
+     "primatology",
+     "primates",
+     "monkeys",
+     "bios 23248",
+     "bio 23248",
+     "23248"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Primate Evolution",
+    "tier": 85,
+    "aliases": [
+     "evolution of primates",
+     "primates evolution",
+     "primate",
+     "evolutionary primatology",
+     "bios 23263",
+     "bio 23263",
+     "23263"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Comes with a required field trip to the Lincoln Park Zoo."
+   },
+   {
+    "a": "Mammalian Ecology",
+    "tier": 85,
+    "aliases": [
+     "mammals",
+     "mammal ecology",
+     "mammal",
+     "mammalogy",
+     "ecology of mammals",
+     "mammalian",
+     "bios 23254",
+     "bio 23254",
+     "23254"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Molecular Evolution",
+    "tier": 85,
+    "aliases": [
+     "molecular evolution 1",
+     "molecular evolution fundamentals and principles",
+     "molecular evolution i fundamentals and principles",
+     "evolution of molecules",
+     "bios 23258",
+     "bio 23258",
+     "23258"
     ],
     "src": [
      10,
@@ -20488,1005 +24085,2404 @@
     ]
    },
    {
-    "a": "Drama",
-    "tier": 60,
+    "a": "Invertebrate Paleobiology and Evolution",
+    "tier": 85,
     "aliases": [
-     "dramas",
-     "german drama",
-     "darma"
+     "paleobiology",
+     "invertebrates",
+     "invertebrate paleobiology",
+     "paleontology",
+     "invertebrate evolution",
+     "fossils",
+     "invertebrate",
+     "paleo",
+     "dinosaurs",
+     "invertebrate biology",
+     "bios 23261",
+     "bio 23261",
+     "23261"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Evolutionary Adaptation",
+    "tier": 85,
+    "aliases": [
+     "adaptation",
+     "adaptations",
+     "evolution and adaptation",
+     "evolutionary adaptations",
+     "bios 23266",
+     "bio 23266",
+     "23266"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Plant Development and Molecular Genetics",
+    "tier": 85,
+    "aliases": [
+     "plant development",
+     "plant genetics",
+     "plant molecular genetics",
+     "plant developmental biology",
+     "bios 23299",
+     "bio 23299",
+     "23299"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Reconstructing the Tree of Life",
+    "tier": 85,
+    "aliases": [
+     "tree of life",
+     "phylogenetics",
+     "intro to phylogenetics",
+     "phylogeny",
+     "phylogenetic",
+     "reconstructing the tree of life an introduction to phylogenetics",
+     "introduction to phylogenetics",
+     "taxonomy",
+     "bios 23404",
+     "bio 23404",
+     "23404"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biogeography",
+    "tier": 85,
+    "aliases": [
+     "bio geography",
+     "biogeography and distribution of species",
+     "distribution of species",
+     "species distribution",
+     "bios 23406",
+     "bio 23406",
+     "23406",
+     "bios 27725",
+     "bio 27725",
+     "27725"
+    ],
+    "src": [
+     0,
+     5
+    ]
+   },
+   {
+    "a": "Complex Interactions: Coevolution, Parasites, Mutualists, and Cheaters",
+    "tier": 85,
+    "aliases": [
+     "coevolution",
+     "complex interactions",
+     "cheaters",
+     "mutualists",
+     "parasites mutualists and cheaters",
+     "coevolution parasites mutualists and cheaters",
+     "mutualism",
+     "symbiosis",
+     "bios 23410",
+     "bio 23410",
+     "23410"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Microbial Ecology",
+    "tier": 85,
+    "aliases": [
+     "quantitative microbial ecology",
+     "methods in microbial ecology",
+     "microbe ecology",
+     "ecology of microbes",
+     "microbial ecology methods",
+     "bios 23413",
+     "bio 23413",
+     "23413",
+     "bios 27714",
+     "bio 27714",
+     "27714"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Theoretical Ecology",
+    "tier": 85,
+    "aliases": [
+     "ecology theory",
+     "theory of ecology",
+     "ecological theory",
+     "mathematical ecology",
+     "bios 23414",
+     "bio 23414",
+     "23414"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Cellular Neurophysiology",
+    "tier": 85,
+    "aliases": [
+     "neurophysiology",
+     "cell neuro",
+     "cellular neuro",
+     "cellular neuroscience",
+     "neurophys",
+     "electrophysiology",
+     "cell neurophysiology",
+     "bios 24111",
+     "bio 24111",
+     "24111"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Photons to Consciousness",
+    "tier": 85,
+    "aliases": [
+     "consciousness",
+     "photons",
+     "photons to consciousness cellular and integrative brain functions",
+     "from photons to consciousness",
+     "photon to consciousness",
+     "bios 24136",
+     "bio 24136",
+     "24136"
+    ],
+    "src": [
+     0
+    ],
+    "note": "It begins with the properties of light and ends at consciousness, all in one quarter."
+   },
+   {
+    "a": "Social Neuroscience",
+    "tier": 85,
+    "aliases": [
+     "social neuro",
+     "social brain science",
+     "neuroscience of social behavior",
+     "social neurobiology",
+     "bios 24137",
+     "bio 24137",
+     "24137"
     ],
     "src": [
      5
     ]
    },
    {
-    "a": "Optimization",
-    "tier": 60,
-    "aliases": [
-     "optimisation",
-     "optimize",
-     "optimizations",
-     "optimzation"
-    ],
-    "src": [
-     12
-    ]
-   },
-   {
-    "a": "Galaxies",
-    "tier": 60,
-    "aliases": [
-     "galaxy",
-     "the galaxy",
-     "galaxys",
-     "galexies"
-    ],
-    "src": [
-     3
-    ]
-   },
-   {
-    "a": "Money",
-    "tier": 60,
-    "aliases": [
-     "money class",
-     "mony",
-     "moneys"
-    ],
-    "src": [
-     13
-    ],
-    "note": "HIST 29921. Readings include Aristotle, Locke, Marx, Simmel and Keynes."
-   },
-   {
-    "a": "Biodiversity",
-    "tier": 60,
-    "aliases": [
-     "biodiv",
-     "bio diversity",
-     "biodiverse",
-     "biodiveristy"
-    ],
-    "src": [
-     14
-    ]
-   },
-   {
-    "a": "Electronics",
-    "tier": 60,
-    "aliases": [
-     "electronic",
-     "electronics lab",
-     "elctronics"
-    ],
-    "src": [
-     2
-    ],
-    "note": "The catalog warns that this is not a course in the physics of semiconductors."
-   },
-   {
-    "a": "Bioethics",
-    "tier": 60,
-    "aliases": [
-     "bio ethics",
-     "bioethic",
-     "biomedical ethics",
-     "bioehtics"
-    ],
-    "src": [
-     11
-    ]
-   },
-   {
-    "a": "Investments",
-    "tier": 60,
-    "aliases": [
-     "investment",
-     "investing",
-     "invest",
-     "investements"
-    ],
-    "src": [
-     1
-    ],
-    "note": "BUSN 20400. MBA students are not allowed in."
-   },
-   {
-    "a": "Swahili",
-    "tier": 60,
-    "aliases": [
-     "kiswahili",
-     "swahili 1",
-     "swahili 2",
-     "swahili 3",
-     "swahilli",
-     "swahili i"
-    ],
-    "src": [
-     15
-    ],
-    "note": "SWAH 25200. The catalog says it is easy to pronounce and quick to learn."
-   },
-   {
-    "a": "Colonizations",
-    "tier": 60,
-    "aliases": [
-     "colonization",
-     "colonizations civ",
-     "colonisations",
-     "colonisation",
-     "colonizations 1",
-     "colonizations 2",
-     "colonizations 3"
-    ],
-    "src": [
-     10
-    ],
-    "note": "All three quarters of it count for the Civ requirement."
-   },
-   {
-    "a": "Frankenstein",
-    "tier": 60,
-    "aliases": [
-     "frankinstein",
-     "frankenstien",
-     "frankenstine"
-    ],
-    "src": [
-     16
-    ]
-   },
-   {
-    "a": "Video",
-    "tier": 60,
-    "aliases": [
-     "videos",
-     "video art",
-     "vid"
-    ],
-    "src": [
-     7
-    ]
-   },
-   {
-    "a": "Rock",
-    "tier": 60,
-    "aliases": [
-     "rock music",
-     "rock and roll",
-     "rock n roll"
-    ],
-    "src": [
-     17
-    ],
-    "note": "The description says teaching you to appreciate rock is not the goal."
-   },
-   {
-    "a": "Memoir",
-    "tier": 60,
-    "aliases": [
-     "memoirs",
-     "memior",
-     "memoire"
-    ],
-    "src": [
-     4
-    ]
-   },
-   {
-    "a": "Exoplanets",
-    "tier": 60,
-    "aliases": [
-     "exoplanet",
-     "exo planets",
-     "exoplanents"
-    ],
-    "src": [
-     3
-    ],
-    "note": "ASTR 12720. In Spring 2027 it is part of the Paris astronomy program."
-   },
-   {
-    "a": "Collage",
+    "a": "Molecular and Translational Neuroscience",
     "tier": 85,
     "aliases": [
-     "collages",
-     "collaging",
-     "colage"
+     "translational neuroscience",
+     "molecular neuroscience",
+     "molecular neurobiology",
+     "molecular neuro",
+     "translational neuro",
+     "bios 24143",
+     "bio 24143",
+     "24143"
     ],
     "src": [
-     7
+     0
     ]
    },
    {
-    "a": "Truth",
+    "a": "Conquest of Pain",
     "tier": 85,
     "aliases": [
-     "the truth",
-     "truths",
-     "truthe"
-    ],
-    "src": [
-     15
-    ],
-    "note": "LING 26020 also sorts out the kinds of untruth, such as lies versus b.s."
-   },
-   {
-    "a": "Impressionism",
-    "tier": 85,
-    "aliases": [
-     "impressionist",
-     "impressionists",
-     "impresionism"
-    ],
-    "src": [
-     18
-    ],
-    "note": "ARTH 15520 asks whether the movement was all that Parisian."
-   },
-   {
-    "a": "Morphology",
-    "tier": 85,
-    "aliases": [
-     "morph",
-     "morphologies",
-     "morpholgy"
-    ],
-    "src": [
-     15
-    ],
-    "note": "LING 21000 opens by asking why the plural of child is not childs."
-   },
-   {
-    "a": "Historiography",
-    "tier": 85,
-    "aliases": [
-     "historiographies",
-     "history methods",
-     "historigraphy"
-    ],
-    "src": [
-     13
-    ],
-    "note": "HIST 29803. Required for every history major."
-   },
-   {
-    "a": "Neuroanatomy",
-    "tier": 85,
-    "aliases": [
-     "neuro anatomy",
-     "neuroanat",
-     "neural anatomy"
-    ],
-    "src": [
-     19
-    ],
-    "note": "Taught in Paris, with dissections of mammal, fish and bird brains."
-   },
-   {
-    "a": "Neuropharmacology",
-    "tier": 85,
-    "aliases": [
-     "neuropharm",
-     "neuro pharmacology",
-     "neuropharmacolgy"
-    ],
-    "src": [
-     19,
-     14
-    ]
-   },
-   {
-    "a": "Neurogenetics",
-    "tier": 85,
-    "aliases": [
-     "neuro genetics",
-     "neurogenetic",
-     "neurogenentics"
-    ],
-    "src": [
-     19
-    ]
-   },
-   {
-    "a": "Mineralogy",
-    "tier": 85,
-    "aliases": [
-     "minerology",
-     "minerals",
-     "mineral"
-    ],
-    "src": [
-     20
-    ]
-   },
-   {
-    "a": "Embryology",
-    "tier": 85,
-    "aliases": [
-     "embryo",
-     "embryos",
-     "embriology"
-    ],
-    "src": [
-     14
-    ]
-   },
-   {
-    "a": "Immunobiology",
-    "tier": 85,
-    "aliases": [
-     "immuno biology",
-     "immunobio",
-     "immune biology"
-    ],
-    "src": [
-     14
-    ]
-   },
-   {
-    "a": "Afrofuturism",
-    "tier": 85,
-    "aliases": [
-     "afro futurism",
-     "afrofuturist",
-     "afro-futurism",
-     "afrofuture"
-    ],
-    "src": [
-     21
-    ]
-   },
-   {
-    "a": "Eurovision",
-    "tier": 85,
-    "aliases": [
-     "euro vision",
-     "eurovision song contest",
-     "eurovison"
-    ],
-    "src": [
-     17
-    ],
-    "note": "MUSI 23509. A whole course on the song contest that dates to 1956."
-   },
-   {
-    "a": "Girlhood",
-    "tier": 85,
-    "aliases": [
-     "girl hood",
-     "girlhoods",
-     "girls"
-    ],
-    "src": [
-     4,
-     22
-    ]
-   },
-   {
-    "a": "Moby-Dick",
-    "tier": 85,
-    "aliases": [
-     "moby dick",
-     "mobydick",
-     "moby",
-     "mobi dick"
-    ],
-    "src": [
-     4
-    ],
-    "note": "ENGL 10434. The whole quarter is one novel."
-   },
-   {
-    "a": "Populism",
-    "tier": 85,
-    "aliases": [
-     "populist",
-     "populisim",
-     "populists"
-    ],
-    "src": [
-     23
-    ],
-    "note": "PLSC 25834 is taught in the Barcelona public policy program."
-   },
-   {
-    "a": "Orientalism",
-    "tier": 85,
-    "aliases": [
-     "orientalist",
-     "orientalisim",
-     "orientalism said"
-    ],
-    "src": [
-     24,
-     25
-    ]
-   },
-   {
-    "a": "Diaspora(s)",
-    "tier": 85,
-    "aliases": [
-     "diaspora",
-     "diasporas",
-     "the diaspora",
-     "diaspra"
-    ],
-    "src": [
-     13
-    ],
-    "note": "HIST 12706. The parentheses are part of the title."
-   },
-   {
-    "a": "Portraits",
-    "tier": 85,
-    "aliases": [
-     "portrait",
-     "portraiture",
-     "portriats"
-    ],
-    "src": [
-     18
-    ]
-   },
-   {
-    "a": "Nigeria",
-    "tier": 85,
-    "aliases": [
-     "nigera",
-     "nigerian",
-     "nigeira"
-    ],
-    "src": [
-     26
-    ]
-   },
-   {
-    "a": "Paradoxes",
-    "tier": 85,
-    "aliases": [
-     "paradox",
-     "the paradoxes",
-     "paradoxs"
-    ],
-    "src": [
-     27
-    ]
-   },
-   {
-    "a": "Descartes",
-    "tier": 85,
-    "aliases": [
-     "decartes",
-     "rene descartes",
-     "descarte"
-    ],
-    "src": [
-     27
-    ]
-   },
-   {
-    "a": "Voices",
-    "tier": 85,
-    "aliases": [
-     "voice",
-     "the voices",
-     "voicess"
-    ],
-    "src": [
-     15
-    ],
-    "note": "Each week covers one kind of voice, such as an accent or a dialect."
-   },
-   {
-    "a": "Fundamentalism",
-    "tier": 85,
-    "aliases": [
-     "fundamentalist",
-     "fundamentalists",
-     "fundementalism"
-    ],
-    "src": [
-     13
-    ]
-   },
-   {
-    "a": "Geobiology",
-    "tier": 85,
-    "aliases": [
-     "geo biology",
-     "geobio",
-     "geobiolgy"
-    ],
-    "src": [
-     28,
-     20
-    ]
-   },
-   {
-    "a": "Estimation",
-    "tier": 85,
-    "aliases": [
-     "estimate",
-     "estimation 1",
-     "estimating",
-     "estimation i"
-    ],
-    "src": [
-     29
-    ]
-   },
-   {
-    "a": "Biogeography",
-    "tier": 100,
-    "aliases": [
-     "bio geography",
-     "biogeo",
-     "biogeographic"
-    ],
-    "src": [
-     14
-    ]
-   },
-   {
-    "a": "Nanomedicine",
-    "tier": 100,
-    "aliases": [
-     "nano medicine",
-     "nanomed",
-     "nano med"
-    ],
-    "src": [
-     30
-    ]
-   },
-   {
-    "a": "QuantumLab",
-    "tier": 100,
-    "aliases": [
-     "quantum lab",
-     "quantum laboratory",
-     "quantumlabs"
-    ],
-    "src": [
-     30
-    ],
-    "note": "MENG 26200. Yes, it is spelled as one word."
-   },
-   {
-    "a": "Immunopathology",
-    "tier": 100,
-    "aliases": [
-     "immuno pathology",
-     "immunopath",
-     "immune pathology"
-    ],
-    "src": [
-     14
-    ]
-   },
-   {
-    "a": "Geochronology",
-    "tier": 100,
-    "aliases": [
-     "geo chronology",
-     "geochron",
-     "geochronolgy"
-    ],
-    "src": [
-     20
-    ],
-    "note": "GEOS 22200 covers dating mountains, ice cores and the Shroud of Turin."
-   },
-   {
-    "a": "Paleoclimatology",
-    "tier": 100,
-    "aliases": [
-     "paleo climatology",
-     "paleoclimate",
-     "palaeoclimatology",
-     "paleoclimatolgy"
-    ],
-    "src": [
-     20
-    ]
-   },
-   {
-    "a": "Sociophonetics",
-    "tier": 100,
-    "aliases": [
-     "socio phonetics",
-     "sociophonetic",
-     "socialphonetics"
-    ],
-    "src": [
-     15
-    ]
-   },
-   {
-    "a": "Autoethnography",
-    "tier": 100,
-    "aliases": [
-     "auto ethnography",
-     "autoethnographic",
-     "autoethnographies"
-    ],
-    "src": [
-     17
-    ]
-   },
-   {
-    "a": "The Atmosphere",
-    "tier": 85,
-    "aliases": [
-     "atmosphere",
-     "atmospheres",
-     "atmos",
-     "atmosfere"
-    ],
-    "src": [
-     20,
-     28
-    ]
-   },
-   {
-    "a": "The Brontës",
-    "tier": 85,
-    "aliases": [
-     "brontes",
-     "bronte",
-     "bronte sisters",
-     "the bronte sisters",
-     "brontay"
-    ],
-    "src": [
-     4,
-     16,
-     22
-    ],
-    "note": "ENGL 28855. It asks what changes if the sisters count as collaborators."
-   },
-   {
-    "a": "The Mahābhārata",
-    "tier": 100,
-    "aliases": [
-     "mahabharata",
-     "mahabarata",
-     "mahabharat",
-     "mahabarat"
-    ],
-    "src": [
-     25
-    ],
-    "note": "SALC 20401. The epic is said to be fifteen times the length of the Bible."
-   },
-   {
-    "a": "The Sublime",
-    "tier": 100,
-    "aliases": [
-     "sublime",
-     "sublimes",
-     "sublimity"
-    ],
-    "src": [
-     31
-    ]
-   },
-   {
-    "a": "Captivity",
-    "tier": 100,
-    "aliases": [
-     "captive",
-     "captives",
-     "captivty"
-    ],
-    "src": [
-     10
-    ]
-   },
-   {
-    "a": "Datasets",
-    "tier": 100,
-    "aliases": [
-     "data sets",
-     "dataset",
-     "data set"
-    ],
-    "src": [
-     10
-    ],
-    "note": "ANTH 23312. A statistics course built around archaeology and its gaps."
-   },
-   {
-    "a": "Caricature",
-    "tier": 100,
-    "aliases": [
-     "caricatures",
-     "charicature",
-     "caracature"
-    ],
-    "src": [
-     21
-    ],
-    "note": "MADD 13012 runs from ancient comedy to the viral meme."
-   },
-   {
-    "a": "Iconoclasm",
-    "tier": 100,
-    "aliases": [
-     "iconoclast",
-     "iconoclasms",
-     "iconoclasim"
-    ],
-    "src": [
-     18
-    ]
-   },
-   {
-    "a": "Deuteronomy",
-    "tier": 100,
-    "aliases": [
-     "deut",
-     "duteronomy",
-     "book of deuteronomy"
-    ],
-    "src": [
-     32
-    ],
-    "note": "JWSC 20600. All the biblical readings are in Hebrew."
-   },
-   {
-    "a": "Herodotus",
-    "tier": 100,
-    "aliases": [
-     "herodotos",
-     "heroditus",
-     "herodutus"
-    ],
-    "src": [
-     31
-    ],
-    "note": "CLCV 27723. Knowing ancient Greek is welcome but not required."
-   },
-   {
-    "a": "Eisenstein",
-    "tier": 100,
-    "aliases": [
-     "sergei eisenstein",
-     "einsenstein",
-     "eisenstien"
-    ],
-    "src": [
-     18
-    ],
-    "note": "ARTH 26710. The full catalog description is three letters: TBD."
-   },
-   {
-    "a": "Pasolini",
-    "tier": 100,
-    "aliases": [
-     "pier paolo pasolini",
-     "passolini",
-     "pasollini"
-    ],
-    "src": [
-     33
-    ]
-   },
-   {
-    "a": "Gramsci",
-    "tier": 100,
-    "aliases": [
-     "antonio gramsci",
-     "gramschi",
-     "gramski"
-    ],
-    "src": [
-     33
-    ]
-   },
-   {
-    "a": "Racine",
-    "tier": 100,
-    "aliases": [
-     "jean racine",
-     "racin",
-     "rasine"
-    ],
-    "src": [
-     33
-    ]
-   },
-   {
-    "a": "Goldoni",
-    "tier": 100,
-    "aliases": [
-     "carlo goldoni",
-     "goldonni",
-     "goldini"
-    ],
-    "src": [
-     33
-    ]
-   },
-   {
-    "a": "Bruno/Campanella",
-    "tier": 100,
-    "aliases": [
-     "bruno campanella",
-     "bruno and campanella",
-     "bruno",
-     "campanella"
-    ],
-    "src": [
-     33
-    ]
-   },
-   {
-    "a": "Brevitas",
-    "tier": 100,
-    "aliases": [
-     "brevita",
-     "brevitus",
-     "brevitas calvino"
-    ],
-    "src": [
-     33
-    ],
-    "note": "An Italian course on aphorisms, epigrams and other short forms."
-   },
-   {
-    "a": "Inquisiciones",
-    "tier": 100,
-    "aliases": [
-     "inquisicion",
-     "inquisitions",
-     "the inquisition",
-     "inquisition"
-    ],
-    "src": [
-     33
-    ]
-   },
-   {
-    "a": "Lycian",
-    "tier": 100,
-    "aliases": [
-     "lycian language",
-     "lician",
-     "lycean"
-    ],
-    "src": [
-     34
-    ],
-    "note": "Students start with tomb inscriptions. Elementary Hittite comes first."
-   },
-   {
-    "a": "Ugaritic",
-    "tier": 100,
-    "aliases": [
-     "ugaritic 1",
-     "ugaritic 2",
-     "ugaritic 3",
-     "ugarit",
-     "ugaritic i"
-    ],
-    "src": [
-     34
-    ],
-    "note": "The texts date to about 1250 BC. A year of Classical Hebrew comes first."
-   },
-   {
-    "a": "Metamedia",
-    "tier": 100,
-    "aliases": [
-     "meta media",
-     "metamedium",
-     "meta-media"
-    ],
-    "src": [
-     21
-    ]
-   },
-   {
-    "a": "Metapictures",
-    "tier": 100,
-    "aliases": [
-     "meta pictures",
-     "metapicture",
-     "meta picture"
-    ],
-    "src": [
-     21
-    ],
-    "note": "Based on an exhibition of pictures within pictures, first staged in Beijing."
-   },
-   {
-    "a": "ARTGAMES",
-    "tier": 100,
-    "aliases": [
-     "art games",
-     "artgame",
-     "art game"
-    ],
-    "src": [
-     21,
-     7
-    ],
-    "note": "MADD 20500. The catalog prints the title in all capitals."
-   },
-   {
-    "a": "Queer/Trans/Media",
-    "tier": 100,
-    "aliases": [
-     "queer trans media",
-     "queer trans and media",
-     "queertransmedia"
+     "pain",
+     "the conquest of pain",
+     "anesthesia",
+     "anesthesiology",
+     "biology of pain",
+     "bios 24217",
+     "bio 24217",
+     "24217"
     ],
     "src": [
      6
     ]
    },
    {
-    "a": "Photo/Modernism/Esthetic",
-    "tier": 100,
+    "a": "Methods in Computational Neuroscience",
+    "tier": 85,
     "aliases": [
-     "photo modernism esthetic",
-     "photo modernism aesthetic",
-     "photo modernism"
+     "computational neuroscience",
+     "comp neuro",
+     "computational neuro",
+     "methods in comp neuro",
+     "bios 24231",
+     "bio 24231",
+     "24231"
     ],
     "src": [
-     21
+     7
     ]
    },
    {
-    "a": "Erzaehlen",
-    "tier": 100,
+    "a": "Biological Clocks and Behavior",
+    "tier": 85,
     "aliases": [
-     "erzählen",
-     "erzahlen",
-     "erzehlen",
-     "ertzahlen"
+     "biological clocks",
+     "circadian rhythms",
+     "circadian rhythm",
+     "biological clock",
+     "body clock",
+     "clocks",
+     "sleep",
+     "circadian",
+     "bios 24248",
+     "bio 24248",
+     "24248"
     ],
     "src": [
-     5
+     0
     ],
-    "note": "An advanced German course on prose, with new authors every year."
+    "note": "The catalog warns that without a strong biology background it is unlikely to resonate."
    },
    {
-    "a": "Gedicht",
-    "tier": 100,
+    "a": "Neurons and Glia",
+    "tier": 85,
     "aliases": [
-     "gedichte",
-     "gedict",
-     "gedicht german"
+     "glia",
+     "neurons",
+     "neurons and glia a cellular and molecular perspective",
+     "neuron",
+     "glial cells",
+     "neurons and glial cells",
+     "bios 24251",
+     "bio 24251",
+     "24251"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Animal Models of Human Disease",
+    "tier": 85,
+    "aliases": [
+     "animal models",
+     "animal models of disease",
+     "animal model",
+     "mouse models",
+     "animal testing",
+     "bios 25126",
+     "bio 25126",
+     "25126"
+    ],
+    "src": [
+     0
+    ],
+    "note": "University veterinarians drop in to talk about humane care."
+   },
+   {
+    "a": "Bacteriology",
+    "tier": 85,
+    "aliases": [
+     "fundamentals of bacteriology",
+     "bacteria",
+     "fundamentals of bacteria",
+     "fundamentals of bacterial physiology",
+     "bacterial physiology",
+     "bacterial biology",
+     "bacterium",
+     "bios 25206",
+     "bio 25206",
+     "25206"
+    ],
+    "src": [
+     0,
+     6,
+     7
+    ]
+   },
+   {
+    "a": "Human Microbiota",
+    "tier": 85,
+    "aliases": [
+     "fundamentals and applications of the human microbiota",
+     "microbiota",
+     "human microbiome",
+     "gut microbiome",
+     "gut bacteria",
+     "gut microbiota",
+     "gut health",
+     "bios 25207",
+     "bio 25207",
+     "25207"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The subject is the thousands of microbes that live on and in you."
+   },
+   {
+    "a": "Immunopathology",
+    "tier": 85,
+    "aliases": [
+     "pathology",
+     "immuno pathology",
+     "immunopath",
+     "path",
+     "pathobiology",
+     "autoimmune disease",
+     "autoimmune diseases",
+     "bios 25258",
+     "bio 25258",
+     "25258"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Host Pathogen Interactions",
+    "tier": 85,
+    "aliases": [
+     "host pathogen",
+     "pathogens",
+     "host pathogen interaction",
+     "hosts and pathogens",
+     "pathogen",
+     "bios 25260",
+     "bio 25260",
+     "25260"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Molecular Immunology",
+    "tier": 85,
+    "aliases": [
+     "molecular immuno",
+     "molecular immune",
+     "molecular immunobiology",
+     "bios 25266",
+     "bio 25266",
+     "25266"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Health Disparities in Breast Cancer and Other Cancers",
+    "tier": 85,
+    "aliases": [
+     "health disparities",
+     "breast cancer",
+     "health disparities in breast cancer",
+     "cancer disparities",
+     "health disparities in cancer",
+     "bios 25327",
+     "bio 25327",
+     "25327"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Cancer Genetics and Genomics",
+    "tier": 85,
+    "aliases": [
+     "cancer genetics",
+     "cancer genomics",
+     "genetics of cancer",
+     "genomics of cancer",
+     "bios 25328",
+     "bio 25328",
+     "25328"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Machine Learning for Biology",
+    "tier": 85,
+    "aliases": [
+     "introduction to machine learning for biology",
+     "intro to machine learning for biology",
+     "machine learning",
+     "machine learning in biology",
+     "ml for bio",
+     "ml for biology",
+     "ai for biology",
+     "bios 26122",
+     "bio 26122",
+     "26122"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biological Data Analysis",
+    "tier": 85,
+    "aliases": [
+     "fundamentals of biological data analysis",
+     "bio data analysis",
+     "data analysis",
+     "biology data analysis",
+     "data analysis for biology",
+     "biostatistics",
+     "biostats",
+     "bio stats",
+     "bios 26318",
+     "bio 26318",
+     "26318"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Quantitative Genetics for the 21st Century",
+    "tier": 85,
+    "aliases": [
+     "quantitative genetics",
+     "quant genetics",
+     "21st century genetics",
+     "population genetics",
+     "pop gen",
+     "quant gen",
+     "bios 26404",
+     "bio 26404",
+     "26404"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Machine Learning for Healthcare",
+    "tier": 85,
+    "aliases": [
+     "machine learning in healthcare",
+     "ml for healthcare",
+     "ai in healthcare",
+     "machine learning for health",
+     "machine learning for medicine",
+     "healthcare",
+     "bios 26406",
+     "bio 26406",
+     "26406"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Ecology at the Marine Biological Laboratory",
+    "tier": 85,
+    "aliases": [
+     "ecology marine biological laboratory",
+     "mbl ecology",
+     "ecology at mbl",
+     "woods hole ecology",
+     "ecology mbl",
+     "mbl",
+     "woods hole",
+     "ecology at woods hole",
+     "bios 27710",
+     "bio 27710",
+     "27710"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Methods and Concepts in Oceanography",
+    "tier": 85,
+    "aliases": [
+     "oceanography",
+     "intro to oceanography",
+     "methods in oceanography",
+     "concepts in oceanography",
+     "ocean",
+     "bios 27716",
+     "bio 27716",
+     "27716"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Microbiomes Across Environments",
+    "tier": 85,
+    "aliases": [
+     "microbiomes",
+     "microbiome",
+     "the microbiome",
+     "microbiome science",
+     "environmental microbiomes",
+     "bios 27720",
+     "bio 27720",
+     "27720"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Marine Ecosystems",
+    "tier": 85,
+    "aliases": [
+     "marine ecosystem",
+     "ocean ecosystems",
+     "marine ecosystems from microbiomes to conservation climate and beyond",
+     "ocean ecosystem",
+     "bios 27726",
+     "bio 27726",
+     "27726"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Light and Color in the Ocean",
+    "tier": 85,
+    "aliases": [
+     "light in the ocean",
+     "color in the ocean",
+     "ocean light and color",
+     "light and color",
+     "bioluminescence",
+     "bios 27727",
+     "bio 27727",
+     "27727"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Covers how sea creatures go transparent, iridescent or ultra black."
+   },
+   {
+    "a": "The Meaning of Life: Experimenting with the History of Biology",
+    "tier": 85,
+    "aliases": [
+     "meaning of life",
+     "the meaning of life",
+     "history of biology",
+     "experimenting with the history of biology",
+     "the meaning of life experimenting with the history of biology in woods hole",
+     "bios 27728",
+     "bio 27728",
+     "27728"
+    ],
+    "src": [
+     0
+    ],
+    "note": "A September course in Massachusetts, with starfish and slipper snails."
+   },
+   {
+    "a": "Dynamic Camouflage",
+    "tier": 85,
+    "aliases": [
+     "camouflage",
+     "camoflage",
+     "camoflauge",
+     "cephalopods",
+     "octopus",
+     "squid",
+     "cuttlefish",
+     "octopuses",
+     "dynamic camouflage in cephalopods",
+     "dynamic camouflage behavior visual perception and neural skin patterning in cephalopods",
+     "bios 27752",
+     "bio 27752",
+     "27752"
+    ],
+    "src": [
+     0
+    ],
+    "note": "The subject can change its entire look within a fraction of a second."
+   },
+   {
+    "a": "Embryology",
+    "tier": 85,
+    "aliases": [
+     "embryos",
+     "embryo",
+     "embryology at woods hole",
+     "a sea star is born",
+     "sea star is born",
+     "a sea star is born reproduction and early development in marine invertebrates",
+     "sea stars",
+     "bios 27761",
+     "bio 27761",
+     "27761"
+    ],
+    "src": [
+     0,
+     6
+    ],
+    "note": "The 2024 catalog listed it as A (Sea) Star is Born."
+   },
+   {
+    "a": "Neurobiology in the News",
+    "tier": 85,
+    "aliases": [
+     "neuro in the news",
+     "neuroscience in the news",
+     "neurobiology news",
+     "brain in the news",
+     "bios 28104",
+     "bio 28104",
+     "28104"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Compares real studies with what the press said they found."
+   },
+   {
+    "a": "Ethics through a Neurobiological Lens",
+    "tier": 85,
+    "aliases": [
+     "neuroethics",
+     "ethics",
+     "bioethics",
+     "neuro ethics",
+     "ethics through a neurobiology lens",
+     "biology ethics",
+     "neurobiological lens",
+     "bios 28105",
+     "bio 28105",
+     "28105"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Nanomedicine",
+    "tier": 85,
+    "aliases": [
+     "nano medicine",
+     "nanotechnology in medicine",
+     "nanotech",
+     "nanotechnology",
+     "bios 28410",
+     "bio 28410",
+     "28410"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Principles of Toxicology",
+    "tier": 85,
+    "aliases": [
+     "toxicology",
+     "tox",
+     "poisons",
+     "intro to toxicology",
+     "toxicity",
+     "poison",
+     "bios 22249",
+     "bio 22249",
+     "22249"
     ],
     "src": [
      5
     ]
    },
    {
-    "a": "Philosophie",
-    "tier": 100,
+    "a": "Medical Physics and Medical Imaging",
+    "tier": 85,
     "aliases": [
-     "german philosophie",
-     "philosofie",
-     "philosophie german"
+     "medical physics",
+     "medical imaging",
+     "introduction to medical physics and medical imaging",
+     "intro to medical physics",
+     "med physics",
+     "radiology",
+     "x rays",
+     "bios 29326",
+     "bio 29326",
+     "29326"
     ],
     "src": [
-     5
+     0
     ]
    },
    {
-    "a": "Architektur",
-    "tier": 100,
+    "a": "Biological and Social Determinants of Health",
+    "tier": 85,
     "aliases": [
-     "arkitektur",
-     "architektur german",
-     "german architektur"
+     "social determinants of health",
+     "determinants of health",
+     "global health",
+     "biological determinants of health",
+     "social determinants",
+     "health",
+     "bios 29814",
+     "bio 29814",
+     "29814",
+     "bios 298",
+     "bio 298"
     ],
     "src": [
-     5
+     0
+    ]
+   },
+   {
+    "a": "Biology and Sociology of AIDS",
+    "tier": 85,
+    "aliases": [
+     "aids",
+     "hiv",
+     "hiv aids",
+     "biology of aids",
+     "hiv and aids",
+     "sociology of aids",
+     "bios 02490",
+     "bio 02490",
+     "02490",
+     "bios 024",
+     "bio 024"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Experimental Physical Chemistry",
+    "tier": 85,
+    "aliases": [
+     "p chem lab",
+     "pchem lab",
+     "physical chemistry lab",
+     "experimental p chem",
+     "experimental pchem",
+     "phys chem lab",
+     "experimental chemistry",
+     "experimental chem",
+     "chem 26700",
+     "26700",
+     "chem 267"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Vacuum techniques are on the syllabus."
+   },
+   {
+    "a": "Chemistry of Materials",
+    "tier": 85,
+    "aliases": [
+     "materials chemistry",
+     "materials chem",
+     "chem of materials",
+     "materials",
+     "materials science",
+     "material chemistry",
+     "chem 20300",
+     "20300",
+     "chem 203"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Advanced Organic/Inorganic Laboratory",
+    "tier": 85,
+    "aliases": [
+     "advanced organic inorganic laboratory",
+     "advanced lab",
+     "advanced organic lab",
+     "advanced inorganic lab",
+     "advanced chem lab",
+     "advanced organic inorganic lab",
+     "advanced organic laboratory",
+     "advanced orgo lab",
+     "inorganic lab",
+     "synthesis lab",
+     "chem 22700",
+     "22700",
+     "chem 227"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Light, Vision, and Matter",
+    "tier": 85,
+    "aliases": [
+     "light vision and matter",
+     "light and matter",
+     "light vision matter",
+     "photochemistry",
+     "light",
+     "chem 26000",
+     "26000",
+     "chem 260"
+    ],
+    "src": [
+     1
+    ],
+    "note": "Last offered in Spring 2021, but still holding its place in the catalog."
+   },
+   {
+    "a": "Quantum Molecular and Materials Modeling",
+    "tier": 85,
+    "aliases": [
+     "quantum modeling",
+     "materials modeling",
+     "quantum materials modeling",
+     "molecular modeling",
+     "computational chemistry",
+     "computational chem",
+     "quantum molecular modeling",
+     "dft",
+     "chem 26800",
+     "26800",
+     "chem 268",
+     "chem 36800",
+     "36800",
+     "chem 368"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Creative Machines and Innovative Instrumentation",
+    "tier": 85,
+    "aliases": [
+     "creative machines",
+     "innovative instrumentation",
+     "machines",
+     "creative machine",
+     "instrumentation",
+     "chem 21400",
+     "21400",
+     "chem 214"
+    ],
+    "src": [
+     9
+    ]
+   },
+   {
+    "a": "Chemical Oceanography",
+    "tier": 85,
+    "aliases": [
+     "ocean chemistry",
+     "chem oceanography",
+     "chemistry of the ocean",
+     "marine chemistry",
+     "ocean chem",
+     "chem 13600",
+     "13600",
+     "chem 136",
+     "chem 23600",
+     "23600",
+     "chem 236"
+    ],
+    "src": [
+     10,
+     9
+    ]
+   },
+   {
+    "a": "The Chemistry of Big Problems",
+    "tier": 85,
+    "aliases": [
+     "big problems",
+     "chem of big problems",
+     "chemistry of big problems",
+     "big problems chemistry",
+     "chemistry big problems",
+     "chem 12400",
+     "12400",
+     "chem 124"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Molecular Mechanisms of Human Disease",
+    "tier": 85,
+    "aliases": [
+     "human disease",
+     "mechanisms of human disease",
+     "molecular mechanisms",
+     "molecular mechanisms of disease",
+     "mechanisms of disease",
+     "chem 12500",
+     "12500",
+     "chem 125"
+    ],
+    "src": [
+     3
+    ]
+   },
+   {
+    "a": "Organic Chemistry of Medicinal Plants",
+    "tier": 85,
+    "aliases": [
+     "medicinal plants",
+     "chemistry of medicinal plants",
+     "exploring the organic chemistry of medicinal plants",
+     "exploring the organic chemistry of medicinal plants from field to laboratory",
+     "plant chemistry",
+     "herbal medicine",
+     "chem 13000",
+     "13000",
+     "chem 130"
+    ],
+    "src": [
+     3
+    ],
+    "note": "The field work is at Schulenberg Prairie in the Morton Arboretum."
+   },
+   {
+    "a": "Research in Chemistry",
+    "tier": 85,
+    "aliases": [
+     "chem research",
+     "chemistry research",
+     "advanced research in chemistry",
+     "chem thesis",
+     "chemistry thesis",
+     "research",
+     "undergraduate research in chemistry",
+     "chem 29600",
+     "29600",
+     "chem 296",
+     "chem 29900",
+     "29900",
+     "chem 299"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Nanoscale Materials",
+    "tier": 85,
+    "aliases": [
+     "nanomaterials",
+     "nano materials",
+     "nanochemistry",
+     "nano",
+     "nanoscience",
+     "nanoscale material",
+     "chem 30500",
+     "30500",
+     "chem 305"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Bioinorganic Chemistry",
+    "tier": 85,
+    "aliases": [
+     "bioinorganic",
+     "bioinorganic chem",
+     "bio inorganic",
+     "bio inorganic chemistry",
+     "biological inorganic chemistry",
+     "bioinorg",
+     "chem 30900",
+     "30900",
+     "chem 309"
+    ],
+    "src": [
+     1
+    ],
+    "note": "All about metals in biology, including metals in medicine."
+   },
+   {
+    "a": "Physical Organic Chemistry",
+    "tier": 85,
+    "aliases": [
+     "physical organic",
+     "phys org",
+     "p org",
+     "physical organic chem",
+     "physical orgo",
+     "physical organic chemistry 1",
+     "physical organic chemistry 2",
+     "chem 32100",
+     "32100",
+     "chem 321",
+     "chem 32400",
+     "32400",
+     "chem 324"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Organic Synthesis",
+    "tier": 85,
+    "aliases": [
+     "organic synthesis and structure",
+     "strategies and tactics of organic synthesis",
+     "synthesis",
+     "synthetic chemistry",
+     "synthetic organic chemistry",
+     "strategies and tactics",
+     "org syn",
+     "total synthesis",
+     "advanced organic chemistry",
+     "advanced orgo",
+     "chem 32200",
+     "32200",
+     "chem 322",
+     "chem 32300",
+     "32300",
+     "chem 323"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Bioorganic Chemistry",
+    "tier": 85,
+    "aliases": [
+     "bioorganic",
+     "bio organic chemistry",
+     "bioorganic chem",
+     "bio organic",
+     "bio orgo",
+     "chem 32500",
+     "32500",
+     "chem 325"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chemistry of Enzyme Catalysis",
+    "tier": 85,
+    "aliases": [
+     "enzymes",
+     "enzyme catalysis",
+     "enzyme",
+     "enzyme chemistry",
+     "enzymology",
+     "enzyme kinetics",
+     "chem 33500",
+     "33500",
+     "chem 335"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "RNA Structure, Function, and Biology",
+    "tier": 85,
+    "aliases": [
+     "rna",
+     "rna biology",
+     "rna structure",
+     "rna structure and function",
+     "rna structure function and biology",
+     "rna chemistry",
+     "chem 33700",
+     "33700",
+     "chem 337"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Statistical Thermodynamics",
+    "tier": 85,
+    "aliases": [
+     "statistical thermo",
+     "stat thermo",
+     "stat thermodynamics",
+     "statistical thermodynamic",
+     "graduate thermodynamics",
+     "chem 36300",
+     "36300",
+     "chem 363"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Advanced Statistical Mechanics",
+    "tier": 85,
+    "aliases": [
+     "statistical mechanics",
+     "stat mech",
+     "statmech",
+     "stat mechanics",
+     "advanced stat mech",
+     "chem 36400",
+     "36400",
+     "chem 364"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Advanced Spectroscopies",
+    "tier": 85,
+    "aliases": [
+     "spectroscopy",
+     "advanced spectroscopy",
+     "spectroscopies",
+     "nmr",
+     "spectroscopy class",
+     "chem 37100",
+     "37100",
+     "chem 371"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Biophysical Chemistry",
+    "tier": 85,
+    "aliases": [
+     "biophysical chem",
+     "biophysical",
+     "bio physical chemistry",
+     "biophys chem",
+     "biophysical chemistry class",
+     "chem 38700",
+     "38700",
+     "chem 387"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Polymer Synthesis",
+    "tier": 85,
+    "aliases": [
+     "polymers",
+     "polymer chemistry",
+     "polymer chem",
+     "polymer",
+     "plastics",
+     "polymer science",
+     "chem 39100",
+     "39100",
+     "chem 391"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Environmental Chemistry",
+    "tier": 85,
+    "aliases": [
+     "environmental chem",
+     "enviro chem",
+     "env chem",
+     "enviro chemistry",
+     "ensc 23900",
+     "geos 23900",
+     "chemistry of the environment"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Synthetic Biology",
+    "tier": 85,
+    "aliases": [
+     "synthetic bio",
+     "synbio",
+     "syn bio",
+     "meng 23500"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Biodiversity and Genomics",
+    "tier": 100,
+    "aliases": [
+     "marine animal diversity",
+     "marine biodiversity",
+     "biodiversity genomics",
+     "exploring the marine animal diversity of woods hole",
+     "marine animals",
+     "bios 27723",
+     "bio 27723",
+     "27723"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Readings in Biology",
+    "tier": 100,
+    "aliases": [
+     "readings biology",
+     "biology readings",
+     "bio readings",
+     "bio reading course",
+     "readings",
+     "bios 00206",
+     "bio 00206",
+     "00206"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Computing the Living World",
+    "tier": 100,
+    "aliases": [
+     "computing the living world quantitative approaches to biology",
+     "quantitative approaches to biology",
+     "multiscale modeling",
+     "multiscale modeling of biological systems",
+     "multi scale modeling",
+     "computational biology",
+     "computational bio",
+     "comp bio",
+     "bios 10602",
+     "bio 10602",
+     "10602",
+     "bios 106",
+     "bio 106",
+     "bios 10603",
+     "bio 10603",
+     "10603"
+    ],
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "a": "Introduction to Complex Trait Genetics",
+    "tier": 100,
+    "aliases": [
+     "complex trait genetics",
+     "complex traits",
+     "complex trait",
+     "intro to complex trait genetics",
+     "trait genetics",
+     "bios 11136",
+     "bio 11136",
+     "11136"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Phenotypes and Genotypes",
+    "tier": 100,
+    "aliases": [
+     "genotypes and phenotypes",
+     "phenotypes",
+     "genotypes",
+     "phenotype",
+     "genotype",
+     "bios 11137",
+     "bio 11137",
+     "11137"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Stress Response of Cardiac and Neuronal Systems",
+    "tier": 100,
+    "aliases": [
+     "stress response",
+     "stress",
+     "cardiac and neuronal systems",
+     "responses of cardiopulmonary system to stress",
+     "cardiopulmonary",
+     "cardiology",
+     "cardiac",
+     "heart",
+     "bios 12115",
+     "bio 12115",
+     "12115"
+    ],
+    "src": [
+     2,
+     8
+    ]
+   },
+   {
+    "a": "The Human Body in Health and Disease",
+    "tier": 100,
+    "aliases": [
+     "human body in health and disease",
+     "human body health and disease",
+     "health and disease",
+     "body in health and disease",
+     "bios 12116",
+     "bio 12116",
+     "12116"
+    ],
+    "src": [
+     8
+    ]
+   },
+   {
+    "a": "Diet and Inflammation in Health and Disease",
+    "tier": 100,
+    "aliases": [
+     "diet and inflammation",
+     "diet",
+     "inflammation",
+     "diet and disease",
+     "bios 12124",
+     "bio 12124",
+     "12124"
+    ],
+    "src": [
+     2
+    ]
+   },
+   {
+    "a": "Introduction to Statistical Genetics",
+    "tier": 100,
+    "aliases": [
+     "statistical genetics",
+     "stat genetics",
+     "intro to statistical genetics",
+     "stats genetics",
+     "bios 21216",
+     "bio 21216",
+     "21216"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Genome Informatics",
+    "tier": 100,
+    "aliases": [
+     "genome informatics how cells reorganize genomes",
+     "how cells reorganize genomes",
+     "organization expression and transmission of genome information",
+     "genome organization",
+     "bios 21229",
+     "bio 21229",
+     "21229",
+     "bios 20249",
+     "bio 20249",
+     "20249",
+     "bios 21249",
+     "bio 21249",
+     "21249"
+    ],
+    "src": [
+     0,
+     11,
+     19
+    ]
+   },
+   {
+    "a": "Vertebrate Development",
+    "tier": 100,
+    "aliases": [
+     "development of vertebrates",
+     "vertebrate developmental biology",
+     "vertebrate embryology",
+     "bios 21356",
+     "bio 21356",
+     "21356"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Bioengineering Kinetics",
+    "tier": 100,
+    "aliases": [
+     "bio engineering kinetics",
+     "bioengineering",
+     "bioengineering kinetic",
+     "bios 21359",
+     "bio 21359",
+     "21359"
+    ],
+    "src": [
+     12
+    ]
+   },
+   {
+    "a": "Simulation, Modeling, and Computation in Biophysics",
+    "tier": 100,
+    "aliases": [
+     "simulation modeling and computation in biophysics",
+     "computational biophysics",
+     "biophysics modeling",
+     "biophysics simulation",
+     "simulation modeling and computation",
+     "bios 21358",
+     "bio 21358",
+     "21358",
+     "chem 31358",
+     "31358",
+     "chem 313"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Quantitative Bioimaging",
+    "tier": 100,
+    "aliases": [
+     "bioimaging",
+     "bio imaging",
+     "quant bioimaging",
+     "quantitative imaging",
+     "bios 21403",
+     "bio 21403",
+     "21403"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Physics of Behavior",
+    "tier": 100,
+    "aliases": [
+     "behavior physics",
+     "behaviour physics",
+     "physics of behaviour",
+     "the physics of behavior",
+     "bios 22258",
+     "bio 22258",
+     "22258"
+    ],
+    "src": [
+     0
+    ],
+    "note": "Goes from ion channels all the way up to birds flying in a flock."
+   },
+   {
+    "a": "Reproductive Biology of Primates",
+    "tier": 100,
+    "aliases": [
+     "primate reproduction",
+     "primate reproductive biology",
+     "reproduction of primates",
+     "bios 22236",
+     "bio 22236",
+     "22236"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Field Ecology",
+    "tier": 100,
+    "aliases": [
+     "ecology fieldwork",
+     "field ecology class",
+     "field biology",
+     "field bio",
+     "bios 23252",
+     "bio 23252",
+     "23252"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Mammalian Evolutionary Biology",
+    "tier": 100,
+    "aliases": [
+     "mammal evolution",
+     "mammalian evolution",
+     "evolution of mammals",
+     "mammalian evolutionary bio",
+     "bios 23262",
+     "bio 23262",
+     "23262"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Darwinian Health",
+    "tier": 100,
+    "aliases": [
+     "darwinian medicine",
+     "evolutionary medicine",
+     "darwin and health",
+     "darwinian",
+     "bios 23405",
+     "bio 23405",
+     "23405"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Neuroscience of Seeing",
+    "tier": 100,
+    "aliases": [
+     "neuroscience of sight",
+     "neuro of seeing",
+     "neuroscience of vision",
+     "visual neuroscience",
+     "seeing",
+     "bios 24133",
+     "bio 24133",
+     "24133"
+    ],
+    "src": [
+     16
+    ]
+   },
+   {
+    "a": "Modeling and Signal Analysis for Neuroscientists",
+    "tier": 100,
+    "aliases": [
+     "signal analysis",
+     "modeling and signal analysis",
+     "signal analysis for neuroscientists",
+     "neuroscience modeling",
+     "neural modeling",
+     "bios 24408",
+     "bio 24408",
+     "24408",
+     "bios 244",
+     "bio 244"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Topics in Cancer",
+    "tier": 100,
+    "aliases": [
+     "topics in reproduction and cancer",
+     "reproduction and cancer",
+     "cancer topics",
+     "topics in reproductive cancer",
+     "bios 25109",
+     "bio 25109",
+     "25109"
+    ],
+    "src": [
+     0,
+     6
+    ]
+   },
+   {
+    "a": "Molecular Basis of Bacterial Disease",
+    "tier": 100,
+    "aliases": [
+     "bacterial disease",
+     "bacterial pathogenesis",
+     "bacterial diseases",
+     "bacterial pathogens",
+     "pathogenesis",
+     "bios 25216",
+     "bio 25216",
+     "25216"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Barrier Immunity",
+    "tier": 100,
+    "aliases": [
+     "barriers",
+     "barrier immunology",
+     "barrier immune",
+     "immune barriers",
+     "bios 25268",
+     "bio 25268",
+     "25268"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Heterogeneity in Human Cancer",
+    "tier": 100,
+    "aliases": [
+     "cancer heterogeneity",
+     "heterogeneity in human cancer etiology and treatment",
+     "tumor heterogeneity",
+     "heterogeneity",
+     "bios 25308",
+     "bio 25308",
+     "25308"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tumor Microenvironment and Metastasis",
+    "tier": 100,
+    "aliases": [
+     "tumor microenvironment",
+     "metastasis",
+     "tumors",
+     "tumor",
+     "cancer metastasis",
+     "bios 25326",
+     "bio 25326",
+     "25326"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Tissue Immunity and Cancer",
+    "tier": 100,
+    "aliases": [
+     "cancer immunology",
+     "tissue immunity",
+     "cancer immunity",
+     "immunotherapy",
+     "cancer immunotherapy",
+     "bios 25329",
+     "bio 25329",
+     "25329"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "From Diagnostics to Therapy: Translational Research in Cancer",
+    "tier": 100,
+    "aliases": [
+     "from diagnostics to therapy",
+     "diagnostics to therapy",
+     "translational research",
+     "translational cancer research",
+     "from diagnostics to therapy the application of translational research in cancer",
+     "cancer therapy",
+     "bios 25426",
+     "bio 25426",
+     "25426"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Introduction to Transcriptomics",
+    "tier": 100,
+    "aliases": [
+     "transcriptomics",
+     "intro to transcriptomics",
+     "rna sequencing",
+     "rna seq",
+     "transcriptome",
+     "bios 26121",
+     "bio 26121",
+     "26121"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Mathematical Modeling in Public Health",
+    "tier": 100,
+    "aliases": [
+     "introduction to mathematical modeling in public health",
+     "math modeling in public health",
+     "public health modeling",
+     "public health",
+     "modeling in public health",
+     "bios 26311",
+     "bio 26311",
+     "26311"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Quantitative Immunobiology",
+    "tier": 100,
+    "aliases": [
+     "quant immunology",
+     "quantitative immunology",
+     "quantitative immuno",
+     "quant immunobiology",
+     "quant immuno",
+     "bios 26403",
+     "bio 26403",
+     "26403"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Predictive Biology: Learning from Data in Microbiomes",
+    "tier": 100,
+    "aliases": [
+     "predictive biology",
+     "predictive bio",
+     "from data to understanding",
+     "from data to understanding computational biology in microbial ecosystems",
+     "computational biology in microbial ecosystems",
+     "learning from data in microbiomes",
+     "bios 26405",
+     "bio 26405",
+     "26405"
+    ],
+    "src": [
+     0,
+     7
+    ]
+   },
+   {
+    "a": "Statistical Inference in Biology",
+    "tier": 100,
+    "aliases": [
+     "statistical inference in biology intuition from a historical perspective",
+     "statistical inference",
+     "statistics in biology",
+     "stats for biology",
+     "statistics for biology",
+     "bio statistics",
+     "bios 26420",
+     "bio 26420",
+     "26420"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biogeochemical Analysis in Terrestrial and Aquatic Ecosystems",
+    "tier": 100,
+    "aliases": [
+     "biogeochemical analysis",
+     "biogeochemistry",
+     "biogeochem",
+     "biogeochemical",
+     "bios 27711",
+     "bio 27711",
+     "27711"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Independent Undergraduate Research in Environmental Sciences",
+    "tier": 100,
+    "aliases": [
+     "independent research",
+     "environmental research",
+     "independent research in environmental science",
+     "mbl research",
+     "independent undergraduate research",
+     "bios 27712",
+     "bio 27712",
+     "27712"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Quantitative Environmental Analyses",
+    "tier": 100,
+    "aliases": [
+     "quantitative environmental analysis",
+     "environmental analysis",
+     "quant environmental analysis",
+     "environmental analyses",
+     "bios 27713",
+     "bio 27713",
+     "27713"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Roles of Animals in Ecosystems",
+    "tier": 100,
+    "aliases": [
+     "role of animals in ecosystems",
+     "animals in ecosystems",
+     "roles of animals",
+     "ecosystems",
+     "bios 27715",
+     "bio 27715",
+     "27715"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Marine Resource Use and Conservation",
+    "tier": 100,
+    "aliases": [
+     "marine conservation",
+     "marine resources",
+     "marine resource use",
+     "ocean conservation",
+     "marine resource conservation",
+     "bios 27717",
+     "bio 27717",
+     "27717"
+    ],
+    "src": [
+     2,
+     10
+    ]
+   },
+   {
+    "a": "Introduction to Imaging for Biological Research",
+    "tier": 100,
+    "aliases": [
+     "imaging",
+     "microscopy",
+     "intro to imaging",
+     "imaging for biological research",
+     "biological imaging",
+     "intro to imaging for biological research",
+     "microscopes",
+     "bios 27724",
+     "bio 27724",
+     "27724"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biological Oceanography",
+    "tier": 100,
+    "aliases": [
+     "bio oceanography",
+     "biology oceanography",
+     "biological ocean",
+     "oceanography biology",
+     "bios 27751",
+     "bio 27751",
+     "27751"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Fundamentals of Synapses",
+    "tier": 100,
+    "aliases": [
+     "synapses",
+     "synapse",
+     "synapse fundamentals",
+     "fundamentals of the synapse",
+     "bios 27753",
+     "bio 27753",
+     "27753"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Neurobiology and Behavior of Marine Organisms",
+    "tier": 100,
+    "aliases": [
+     "marine neurobiology",
+     "behavior of marine organisms",
+     "marine organisms",
+     "marine neuroscience",
+     "neurobiology of marine organisms",
+     "bios 27754",
+     "bio 27754",
+     "27754"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Neurogenetics",
+    "tier": 100,
+    "aliases": [
+     "neuro genetics",
+     "neurogenetics genetic information in the brains of cephalopods",
+     "cephalopod brains",
+     "octopus brains",
+     "brain genetics",
+     "genetic information in the brains of cephalopods",
+     "bios 27755",
+     "bio 27755",
+     "27755"
+    ],
+    "src": [
+     0
+    ],
+    "note": "An entire course on the genes inside squid, octopus and cuttlefish brains."
+   },
+   {
+    "a": "Introduction to Infectious Disease Epidemiology",
+    "tier": 100,
+    "aliases": [
+     "infectious disease epidemiology",
+     "intro to infectious disease epidemiology",
+     "infectious epidemiology",
+     "epidemiology of infectious diseases",
+     "bios 25419",
+     "bio 25419",
+     "25419"
+    ],
+    "src": [
+     14
+    ]
+   },
+   {
+    "a": "Global Health Sciences II: Microbiology",
+    "tier": 100,
+    "aliases": [
+     "global health sciences",
+     "global health microbiology",
+     "global health sciences 2",
+     "global health sciences microbiology",
+     "bios 27811",
+     "bio 27811",
+     "27811"
+    ],
+    "src": [
+     11
+    ]
+   },
+   {
+    "a": "Quantitative Systems Biology",
+    "tier": 100,
+    "aliases": [
+     "quant systems biology",
+     "quant systems bio",
+     "quantitative systems bio",
+     "quantitative system biology",
+     "bios 28411",
+     "bio 28411",
+     "28411"
+    ],
+    "src": [
+     0
+    ]
+   },
+   {
+    "a": "Biodiagnostics and Biosensors",
+    "tier": 100,
+    "aliases": [
+     "biosensors",
+     "biodiagnostics",
+     "biosensor",
+     "bio sensors",
+     "diagnostics",
+     "bios 28700",
+     "bio 28700",
+     "28700",
+     "bios 287",
+     "bio 287"
+    ],
+    "src": [
+     6
+    ]
+   },
+   {
+    "a": "Clinical and Health Services Research",
+    "tier": 100,
+    "aliases": [
+     "clinical and health services research methods and applications",
+     "health services research",
+     "clinical research methods",
+     "clinical research",
+     "bios 29329",
+     "bio 29329",
+     "29329"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Clinical Research Design and Interpretation of Health Data",
+    "tier": 100,
+    "aliases": [
+     "clinical research design",
+     "interpretation of health data",
+     "health data",
+     "clinical trials",
+     "clinical research design and interpretation",
+     "bios 29331",
+     "bio 29331",
+     "29331"
+    ],
+    "src": [
+     15
+    ]
+   },
+   {
+    "a": "Psychoneuroimmunology",
+    "tier": 100,
+    "aliases": [
+     "psycho neuro immunology",
+     "psychoneuroimmunolgy",
+     "neuroimmunology",
+     "neuro immunology",
+     "bios 02370",
+     "bio 02370",
+     "02370",
+     "bios 023",
+     "bio 023"
+    ],
+    "src": [
+     13
+    ],
+    "note": "The description defines it with a longer word: neuroimmunoendocrinology."
+   },
+   {
+    "a": "Complex Problem: World Hunger",
+    "tier": 100,
+    "aliases": [
+     "world hunger",
+     "hunger",
+     "complex problem world hunger",
+     "food security",
+     "bios 02810",
+     "bio 02810",
+     "02810",
+     "bios 028",
+     "bio 028"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Perspectives on Imaging",
+    "tier": 100,
+    "aliases": [
+     "perspectives of imaging",
+     "history of imaging",
+     "imaging perspectives",
+     "art and imaging",
+     "bios 02927",
+     "bio 02927",
+     "02927",
+     "bios 029",
+     "bio 029"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "The Social Brain",
+    "tier": 100,
+    "aliases": [
+     "social brain",
+     "the social brain social isolation and loneliness",
+     "social isolation and loneliness",
+     "loneliness",
+     "social isolation",
+     "bios 29324",
+     "bio 29324",
+     "29324"
+    ],
+    "src": [
+     13
+    ]
+   },
+   {
+    "a": "Problem of Evil: Disease?",
+    "tier": 100,
+    "aliases": [
+     "problem of evil",
+     "the problem of evil",
+     "problem of evil disease",
+     "evil",
+     "bios 29321",
+     "bio 29321",
+     "29321"
+    ],
+    "src": [
+     17
+    ]
+   },
+   {
+    "a": "Synthesis and Physical Methods in Inorganic Chemistry",
+    "tier": 100,
+    "aliases": [
+     "physical methods",
+     "physical methods in inorganic chemistry",
+     "inorganic synthesis",
+     "synthesis and physical methods",
+     "inorganic physical methods",
+     "chem 30200",
+     "30200",
+     "chem 302"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Chemistry of the Elements and Materials",
+    "tier": 100,
+    "aliases": [
+     "chemistry of the elements",
+     "chem of the elements",
+     "elements",
+     "periodic table",
+     "the elements",
+     "main group chemistry",
+     "chem 30600",
+     "30600",
+     "chem 306"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Complex Chemical Systems",
+    "tier": 100,
+    "aliases": [
+     "chemical systems",
+     "complex systems",
+     "complex chem systems",
+     "complex systems chemistry",
+     "chem 33000",
+     "33000",
+     "chem 330"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "New Synthetic Reactions and Catalysts",
+    "tier": 100,
+    "aliases": [
+     "catalysis",
+     "catalysts",
+     "synthetic reactions",
+     "new synthetic reactions",
+     "catalyst",
+     "reactions",
+     "chem 33100",
+     "33100",
+     "chem 331"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Biological Chemistry of Materials",
+    "tier": 100,
+    "aliases": [
+     "biological chemistry of materials principles and applications",
+     "biomaterials",
+     "bio materials",
+     "biochemistry of materials",
+     "bioconjugation",
+     "chem 33600",
+     "33600",
+     "chem 336"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Discovery and Translation of Molecular Therapeutics",
+    "tier": 100,
+    "aliases": [
+     "molecular therapeutics",
+     "therapeutics",
+     "discovery and translation",
+     "molecular therapeutic",
+     "chem 33900",
+     "33900",
+     "chem 339"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Advanced Special Topics in Theory and Computation",
+    "tier": 100,
+    "aliases": [
+     "theory and computation",
+     "theoretical chemistry",
+     "special topics in theory and computation",
+     "theoretical chem",
+     "chemistry theory",
+     "chem 37300",
+     "37300",
+     "chem 373"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Solids, Materials, Surfaces",
+    "tier": 100,
+    "aliases": [
+     "solids",
+     "surfaces",
+     "solids materials and surfaces",
+     "solid state chemistry",
+     "surface chemistry",
+     "solids materials surfaces",
+     "solid state",
+     "chem 39000",
+     "39000",
+     "chem 390"
+    ],
+    "src": [
+     1
+    ]
+   },
+   {
+    "a": "Electronic and Quantum Materials for Technology",
+    "tier": 100,
+    "aliases": [
+     "quantum materials",
+     "electronic materials",
+     "electronic and quantum materials",
+     "quantum materials for technology",
+     "chem 39300",
+     "39300",
+     "chem 393"
+    ],
+    "src": [
+     11,
+     1
+    ]
+   },
+   {
+    "a": "Environmental Microbiology",
+    "tier": 100,
+    "aliases": [
+     "environmental micro",
+     "environmental microbio",
+     "global change microbiology",
+     "enviro microbio",
+     "ensc 24500",
+     "ensc 24550"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Geobiology",
+    "tier": 100,
+    "aliases": [
+     "geo biology",
+     "geobio",
+     "ensc 24000",
+     "geos 26600"
+    ],
+    "src": [
+     10
+    ]
+   },
+   {
+    "a": "Geochemistry",
+    "tier": 100,
+    "aliases": [
+     "analytical techniques in geochemistry",
+     "geochem",
+     "geo chemistry",
+     "geo chem",
+     "geos 22700"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "a": "Topics in Cosmochemistry",
+    "tier": 100,
+    "aliases": [
+     "cosmochemistry",
+     "cosmo chemistry",
+     "cosmochem",
+     "space chemistry",
+     "geos 22305"
+    ],
+    "src": [
+     18
     ]
    }
   ]
