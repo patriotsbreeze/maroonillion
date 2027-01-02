@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style><canvas></canvas>
+<script type="module">
+import * as L from "./lib.js"; const style = new URLSearchParams(location.search).get("style"), { film, frames } = await import(style ? `./styles/${style}.js` : "./film.js");
+window.total = frames;
+window.draw = async (n) => { L.reset(); await film(n); L.reset(); };
+window.send = async (n, id) => { await window.draw(n); const d = await new Promise((r) => L.canvas.toBlob(r, "image/png")); /* raw pixels take far longer to leave the browser */ await fetch(`/frame?id=${id}`, { method: "POST", body: d }); };
+window.size = [L.canvas.width, L.canvas.height]; window.ready = true;
+</script>
