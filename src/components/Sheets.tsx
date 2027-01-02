@@ -57,9 +57,9 @@ export function Archive({ save, today, onPick, onClose }: { save: Save; today: n
         {Array.from({ length: len }, (_, i) => {
           const n = dayNumber(addDays(first, i)), done = save.days[n];
           return (
-            <button key={i} type="button" disabled={n < 1 || n >= today} data-done={!!done || undefined} onClick={() => onPick(n)}
+            <button key={i} type="button" disabled={n < 0 || n >= today} data-done={!!done || undefined} onClick={() => onPick(n)}
               aria-label={`${pretty(addDays(first, i))}${done ? `, scored ${done.score}` : ""}`}>
-              {i + 1}<small>{done ? done.score : n >= 1 && n < today ? `#${n}` : ""}</small>
+              {i + 1}<small>{done ? done.score : n >= 0 && n < today ? `#${n}` : ""}</small>
             </button>
           );
         })}
@@ -71,12 +71,12 @@ export function Archive({ save, today, onPick, onClose }: { save: Save; today: n
 
 const tidy = (s: string) => s.replace(/\s+/g, " ").trim();
 export function BoardSheet({ name, day, today, onClose }: { name: string; day: number; today: number; onClose: () => void }) {
-  const me = tidy(name), now = day === today;
+  const me = tidy(name), now = day === today && day > 0;
   const [b, setB] = useState<Board | null | "error">(null);
   const [tab, setTab] = useState<"people" | "houses">("people");
   useEffect(() => { get<Board>(`board?day=${day}`).then(setB, () => setB("error")); }, [day]);
   return (
-    <Dialog title={now ? "Today's board" : `Board for No. ${day}`} onClose={onClose}>
+    <Dialog title={day === 0 ? "Day 0 board" : now ? "Today's board" : `Board for No. ${day}`} onClose={onClose}>
       <div className="tabs" role="tablist">
         <button type="button" role="tab" aria-selected={tab === "people"} onClick={() => setTab("people")}>Players</button>
         <button type="button" role="tab" aria-selected={tab === "houses"} onClick={() => setTab("houses")}>House Cup</button>
@@ -84,7 +84,7 @@ export function BoardSheet({ name, day, today, onClose }: { name: string; day: n
       {b === null ? <p>Loading…</p> : b === "error" || !b.open ? <p>The board is not reachable right now. Your own score is still saved here.</p>
         : tab === "people" ? (b.top.length ? (
           <ol className="board">{b.top.map((r, i) => <li key={i} data-me={(me && r.name === me) || undefined}><span>{r.name}{r.house && <small>{r.house}</small>}</span><b>{r.score}</b></li>)}</ol>
-        ) : <p>{now ? "Nobody has finished yet today. First place is free." : "Nobody finished that day."}</p>)
+        ) : <p>{now ? "Nobody has finished yet today. First place is free." : day === 0 && today === 0 ? "Nobody has finished yet. First place is free." : "Nobody finished that day."}</p>)
         : b.houses.length ? (
           <ol className="board">{b.houses.map((r) => <li key={r.house}><span>{r.house}<small>{r.players} players</small></span><b>{r.average}</b></li>)}</ol>
         ) : <p>A house joins once three of its people have played{now ? " today" : ""}. Average score decides it.</p>}

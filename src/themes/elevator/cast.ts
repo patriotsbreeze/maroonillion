@@ -54,7 +54,7 @@ export function bigAsh(c: Ctx, x: number, y: number, p: Pose, squash = 0) {
 type Who = "books" | "prof" | "coat" | "squirrel";
 const BOOKS = [P.maroon, P.blue2, P.green1, P.brass2, P.cream, P.wine, P.wood3, P.blue1, P.red];
 /** Fellow passengers, seen from behind, feet at the bottom of the sprite. */
-export function makeCast() {
+export function* makeCast() {
   const legs = (c: Ctx, col: string, x: number, y: number, step: number) => { r(c, x - 9, y - 16 - (step === 1 ? 2 : 0), 8, 16, col); r(c, x + 2, y - 16 - (step === 2 ? 2 : 0), 8, 16, col); r(c, x - 10, y - 4 - (step === 1 ? 2 : 0), 10, 4, P.ink); r(c, x + 1, y - 4 - (step === 2 ? 2 : 0), 10, 4, P.ink); r(c, x - 9, y - 16, 1, 11, P.steel2); };
   // Third-year with a BA thesis and a tower to match.
   const books = [0, 1, 2].map((st) => figure(48, 104, (c) => {
@@ -65,7 +65,7 @@ export function makeCast() {
     const b = COAT.maroon; r(c, x - 10, 62, 21, 24, b[1]); r(c, x - 10, 62, 21, 3, b[0]); r(c, x + 7, 63, 4, 23, b[2]); r(c, x - 7, 73, 14, 11, b[2]); r(c, x - 7, 73, 14, 1, b[0]); r(c, x - 3, 59, 7, 3, P.ink); r(c, x - 5, 68, 5, 4, P.cream); r(c, x + 8, 76, 2, 9, P.yellow);
     r(c, x - 19, 65, 5, 14, k[0]); r(c, x + 14, 65, 5, 14, k[2]);
     oval(c, x, 44, 13, 13, P.wood1); oval(c, x - 1, 43, 12, 12, P.wood2); oval(c, x - 4, 39, 6, 5, P.wood3); r(c, x - 5, 54, 10, 4, P.wood1); oval(c, x + 1, 30, 6, 4.5, P.wood2); r(c, x - 4, 33, 10, 2, P.maroon); r(c, x - 1, 28, 3, 1, P.wood4);
-  }));
+  })); yield;
   // Professor. Tenure is a state of rest.
   const prof = [0, 1, 2].map((st) => figure(52, 92, (c) => {
     const x = 26, k = COAT.wood; legs(c, P.steel1, x, 91, st);
@@ -74,7 +74,7 @@ export function makeCast() {
     r(c, x - 20, 51, 6, 20, k[1]); r(c, x - 20, 51, 2, 20, k[0]); r(c, x - 20, 59, 6, 6, P.wood1); r(c, x - 19, 71, 4, 4, SKIN.a[1]); r(c, x + 14, 51, 6, 20, k[2]); r(c, x + 14, 59, 6, 6, P.wood0); r(c, x + 15, 71, 4, 4, SKIN.a[2]);
     r(c, x + 11, 76, 14, 11, P.wood1); r(c, x + 11, 76, 14, 1, P.wood3); r(c, x + 16, 78, 4, 3, P.brass2);
     const hx = x + 4, hy = 32; r(c, x - 3, 40, 9, 4, SKIN.a[2]); oval(c, hx, hy, 13, 12, SKIN.a[1]); oval(c, hx - 3, hy - 4, 7, 5, SKIN.a[0]); r(c, hx - 13, hy - 1, 26, 8, P.steel4); oval(c, hx, hy + 5, 13, 6, P.steel4); oval(c, hx - 1, hy + 4, 11, 5, P.steel5); for (let i = 0; i < 6; i++) r(c, hx - 10 + i * 4, hy + 2 + (i % 2), 1, 5, P.steel3); r(c, hx + 11, hy - 3, 5, 6, P.steel5); r(c, hx - 15, hy - 3, 4, 6, P.white); r(c, x - 9, 42, 20, 2, P.cream);
-  }));
+  })); yield;
   // Coat, hat, clipboard. Will not say which department.
   const coat = [0, 1, 2].map((st) => figure(50, 98, (c) => {
     const x = 25, k = COAT.dark; legs(c, P.plum, x, 97, st);
@@ -85,16 +85,15 @@ export function makeCast() {
     r(c, x - 13, 40, 26, 5, k[2]); r(c, x - 13, 40, 20, 1, k[0]);
     oval(c, x, 29, 13, 12, P.plum); r(c, x - 6, 36, 12, 5, SKIN.a[2]); r(c, x - 14, 26, 3, 6, SKIN.a[1]); r(c, x + 11, 26, 3, 6, SKIN.a[2]);
     const h = COAT.wood; oval(c, x, 23, 21, 4.5, h[2]); oval(c, x, 22, 21, 3.5, h[1]); r(c, x - 12, 8, 24, 14, h[1]); r(c, x - 12, 8, 4, 14, h[0]); r(c, x + 6, 9, 6, 13, h[2]); oval(c, x, 9, 12, 3, h[1]); r(c, x - 2, 7, 5, 3, h[2]); r(c, x - 12, 18, 24, 4, P.ink); r(c, x - 14, 22, 14, 1, h[0]);
-  }));
+  })); yield;
   const sq = [0, 1].map((st) => figure(48, 48, (c) => {
     const a = P.wood3, b = P.wood2, l = P.wood4; oval(c, 11, 20, 10, 17, b); oval(c, 10, 18, 7, 15, a); oval(c, 14, 7 + st, 8, 6, a); oval(c, 8, 14, 3, 9, l); r(c, 12, 5 + st, 5, 2, l); for (let i = 0; i < 5; i++) r(c, 5 + (i % 3) * 3, 14 + i * 4, 1, 3, b);
     oval(c, 26, 32, 10, 13, b); oval(c, 25, 31, 9, 12, a); oval(c, 29, 34, 6, 10, P.sand); r(c, 18, 43, 18, 4, b); r(c, 28, 43, 9, 3, a);
     oval(c, 30, 16, 10, 9, a); r(c, 23, 3, 5, 7, a); r(c, 32, 3, 5, 7, a); r(c, 25, 5, 2, 4, P.rose); r(c, 34, 5, 2, 4, P.rose); oval(c, 27, 13, 4, 3, l); r(c, 32, 13, 3, 4, P.ink); r(c, 32, 13, 1, 2, P.white); oval(c, 37, 19, 4, 3.5, P.sand); r(c, 39, 17, 3, 2, P.ink); r(c, 27, 20, 3, 2, P.rose);
     r(c, 29, 29, 8, 3, b); 
-  }));
+  })); yield;
   const nut = figure(12, 14, (c) => { oval(c, 6, 8, 5, 5, P.brass1); oval(c, 4, 7, 2, 3, P.brass2); r(c, 1, 3, 10, 3, P.wood1); r(c, 5, 1, 2, 2, P.wood1); });
   const board = (s: string) => figure(38, 22, (c) => { r(c, 1, 1, 36, 14, P.tan); r(c, 1, 1, 36, 2, P.sand); r(c, 17, 15, 3, 6, P.wood2); text(c, "STILL", 5, 6, P.ink); text(c, s, 27, 6, P.maroon); });
   return { books, prof, coat, squirrel: sq, nut, board };
 }
-export type Cast = ReturnType<typeof makeCast>;
 export type { Who };

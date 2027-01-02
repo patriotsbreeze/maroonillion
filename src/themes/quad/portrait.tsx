@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import type { Phase } from "../types";
-import { P } from "./pal";
+import { P } from "./colors";
 
 /* Ash's portrait for the dialogue box: 32x32, drawn into a grid here and output as crisp rects. */
 const N = 32, RED = "#a01c2f", HOT = "#cf4545", CREAM = "#ffe6c2", TAN = "#efc694", FIRE = "#ff8a2b";

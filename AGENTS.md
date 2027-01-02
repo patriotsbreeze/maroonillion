@@ -1,3 +1,9 @@
+# Maroonillion
+
+Read [docs/CODE.md](docs/CODE.md) before changing code: a map, the rules that must not break, and what to run before pushing. Every push to
+`main` goes live. For questions and answers read [docs/CONTENT.md](docs/CONTENT.md), for art [docs/ART.md](docs/ART.md), for hosting
+[docs/SETUP.md](docs/SETUP.md).
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

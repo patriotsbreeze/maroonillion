@@ -5,7 +5,12 @@ export type Save = {
   player: string; name: string; house: string; muted: boolean; seenHelp: boolean;
   days: Record<string, SavedDay>;
   live: { token: string; day: number; mode: "daily" | "archive"; picks: SavedPick[] } | null;
+  /** Finished runs that the board has not confirmed yet. They are sent again until it has. */
+  owed: Owed[];
+  /** The finished day 0 run, until its player has said what they thought of it. */
+  day0?: string;
 };
+export type Owed = { token: string; day: number; name: string; house: string };
 let space = "live";
 let unsaved = false; // the last write failed, so memory is newer than storage
 /** Returns true if the space changed and the save has to be loaded again. */
@@ -13,7 +18,7 @@ export function setSpace(to: "live" | "preview"): boolean { const changed = to !
 const key = () => (space === "live" ? "maroonillion:v1" : "maroonillion:preview");
 const blank = (): Save => ({
   player: globalThis.crypto?.randomUUID?.() ?? `p-${Date.now()}-${Math.random().toString(36).slice(2, 12)}`,
-  name: "", house: "", muted: false, seenHelp: false, days: {}, live: null,
+  name: "", house: "", muted: false, seenHelp: false, days: {}, live: null, owed: [],
 });
 /** A day that counted is never replaced by one that did not. */
 const mergeDays = (a: Save["days"], b: Save["days"]) => {
@@ -21,10 +26,16 @@ const mergeDays = (a: Save["days"], b: Save["days"]) => {
   for (const d in a) if (a[d].ranked && !out[d].ranked) out[d] = a[d];
   return out;
 };
+/** Writes down a finished daily run. The first one counts. Hearing about the same one again only fills in what it lacked. */
+export function record(days: Save["days"], day: number, score: number, picks: SavedPick[]): Save["days"] {
+  const was = days[day]?.ranked ? days[day] : null;
+  if (was?.picks.some((p, i) => p.answer !== picks[i]?.answer)) return days;
+  return { ...days, [day]: { score, picks, ranked: true, at: was?.at ?? Date.now() } };
+}
 /** What is in storage, plus anything only this tab knows. Other tabs may have written since we last looked. */
 export function load(mine?: Save | null): Save {
   let s: Save | null = null;
-  try { const x = JSON.parse(localStorage.getItem(key()) || "null"); if (x?.player) s = { ...blank(), ...x, days: x.days ?? {} }; } catch { /* blocked */ }
+  try { const x = JSON.parse(localStorage.getItem(key()) || "null"); if (x?.player) s = { ...blank(), ...x, days: x.days ?? {}, owed: Array.isArray(x.owed) ? x.owed : [] }; } catch { /* blocked */ }
   if (mine && (!s || unsaved)) return mine;
   if (s) return mine ? { ...s, days: mergeDays(mine.days, s.days) } : s;
   s = blank(); store(s); return s;
