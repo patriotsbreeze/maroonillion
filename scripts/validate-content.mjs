@@ -8,7 +8,7 @@ const err = (m) => { bad++; console.log("ERROR " + m); };
 const warn = (m) => console.log("warn  " + m);
 const ids = new Set();
 const files = process.argv.slice(2);
-if (!files.length) files.push(...["campus", "academics", "lore", "people", "hydepark", "chicago", "wildcard", "warmup"].map((k) => `content/verified/${k}.json`));
+if (!files.length) files.push(...["campus", "academics", "lore", "people", "hydepark", "chicago", "wildcard", "warmup", "day0"].map((k) => `content/verified/${k}.json`));
 for (const file of files) {
   let list;
   try { list = JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { err(`${file}: ${e.message}`); continue; }
