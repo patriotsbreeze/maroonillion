@@ -1,9 +1,9 @@
 import { ash, type AshMood } from "@/pixel/ash";
-import { baked, clamp, ease, hash, rect, snow, sprite, stamp, dither, type Ctx, type Sprite } from "@/pixel/kit";
+import { bakeNow, type Bake, baked, clamp, ease, hash, rect, snow, sprite, stamp, dither, type Ctx, type Sprite } from "@/pixel/kit";
 import type { Frame } from "../types";
-import { block, books, line, oval, P, person, text } from "./art";
+import { block, books, field, line, oval, P, person, text } from "./art";
 import { bedrock, MID, ROOMS, SEG, shaft, WAKE, WIDE, type Room } from "./rooms";
-import { clouds, SKY, surface, type Surface } from "./surface";
+import { clouds, SKY, storey, surface, type Surface } from "./surface";
 
 const DECK = 27; // books on top of the cart, where Ash stands
 
@@ -25,19 +25,34 @@ const cardSprite = (k: number) => baked(5, 4, (c) => { if (k) { rect(c, 1, 0, 2,
 const bookSprite = (a: string, b: string) => baked(9, 7, (c) => { rect(c, 0, 0, 9, 7, P.K0); rect(c, 1, 1, 7, 4, a); rect(c, 1, 1, 7, 1, b); rect(c, 1, 5, 7, 1, P.L4); rect(c, 3, 3, 3, 1, P.G2); });
 /** Light in flat steps, almost solid in the middle. The streaks are a second sprite that moves over it. */
 const BEAM = 72, beamBase = () => baked(BEAM, 96, (c) => {
-  for (let x = 0; x < BEAM; x++) { const e = 1 - Math.abs(x - BEAM / 2 + 0.5) / (BEAM / 2); for (let y = 0; y < 96; y++) { const col = e > 0.62 ? P.C3 : e > 0.44 ? (dither(x, y, (e - 0.44) / 0.18) ? P.C3 : P.C2) : e > 0.3 ? P.C2 : e > 0.16 ? (dither(x, y, (e - 0.16) / 0.14) ? P.C2 : P.C1) : dither(x, y, e * 5.5) ? P.C1 : ""; if (col) rect(c, x, y, 1, 1, col); } }
+  field(c, 0, 0, BEAM, 96, (x, y) => { const e = 1 - Math.abs(x - BEAM / 2 + 0.5) / (BEAM / 2); return e > 0.62 ? P.C3 : e > 0.44 ? (dither(x, y, (e - 0.44) / 0.18) ? P.C3 : P.C2) : e > 0.3 ? P.C2 : e > 0.16 ? (dither(x, y, (e - 0.16) / 0.14) ? P.C2 : P.C1) : dither(x, y, e * 5.5) ? P.C1 : ""; });
 });
 const beamStreaks = () => baked(BEAM, 96, (c) => {
   for (let i = 0; i < 46; i++) { const x = 9 + Math.floor(hash(i, 1) * (BEAM - 18)), e = 1 - Math.abs(x - BEAM / 2) / (BEAM / 2), y = Math.floor(hash(i, 2) * 96), len = 8 + Math.floor(hash(i, 3) * 20); for (let k = 0; k < len; k++) rect(c, x, (y + k) % 96, 1, 1, e > 0.6 ? P.S4 : e > 0.35 ? P.C3 : P.C2); }
 });
 /** What the beam does to the room around it. */
-const haloSprite = () => baked(260, 200, (c) => { for (let y = 0; y < 200; y++) for (let x = 0; x < 260; x++) { const d = Math.hypot((x - 130) / 130, (y - 100) / 100), k = 1 - d; if (k > 0 && dither(x, y, k * 0.5)) rect(c, x, y, 1, 1, P.C1); } });
+const haloSprite = () => baked(260, 200, (c) => field(c, 0, 0, 260, 200, (x, y) => (dither(x, y, 0.5 - 0.5 * Math.hypot((x - 130) / 130, (y - 100) / 100)) ? P.C1 : "")));
 const parrot = (up: boolean) => sprite(up ? ["k..k....", "gk.gkk..", ".ggggLgy", "..gGGL..", ".gk....."] : ["....kk..", "k.kgggk.", ".kgggLgy", "..gGGL..", ".gkkg..."], { g: P.V2, G: P.V3, k: P.V1, L: P.L3, y: P.G1 });
 
-export function descentScene(): (c: Ctx, f: Frame) => void {
-  const late = ([0, 1] as const).map((step) => person({ style: "hood", hat: [P.B3, P.B2], top: [P.B3, P.B2], legs: [P.K2, P.K1], scarf: P.M2, pack: P.G1, step })), beam = beamBase(), streaks = beamStreaks(), halo = haloSprite(), cart = cartSprite(), lamp = lantern(), pal = squirrel(), cards = [cardSprite(0), cardSprite(1)], tomes = [bookSprite(P.M1, P.M2), bookSprite(P.V1, P.V2), bookSprite(P.B2, P.B3), bookSprite(P.E3, P.E4)], birds = [parrot(false), parrot(true)];
+/** Paints what the first picture needs, with stops in between, and hands over the draw function. */
+export function* descentScene(): Bake<(c: Ctx, f: Frame) => void> {
+  const late = ([0, 1] as const).map((step) => person({ style: "hood", hat: [P.B3, P.B2], top: [P.B3, P.B2], legs: [P.K2, P.K1], scarf: P.M2, pack: P.G1, step })); yield;
+  const beam = beamBase(); yield; const streaks = beamStreaks(); yield; const halo = haloSprite(); yield; const cart = cartSprite(), lamp = lantern(), pal = squirrel(), cards = [cardSprite(0), cardSprite(1)], tomes = [bookSprite(P.M1, P.M2), bookSprite(P.V1, P.V2), bookSprite(P.B2, P.B3), bookSprite(P.E3, P.E4)], birds = [parrot(false), parrot(true)];
   const rooms: (Room | undefined)[] = [], shafts: (Sprite | undefined)[] = []; let rock: Sprite | undefined, sky: Sprite | undefined, up: Surface | undefined, upKey = "";
-  const room = (i: number) => (rooms[i] ??= ROOMS[i]());
+  // Floors are painted a little at a time, nearest first. A floor that is needed now is finished on the spot.
+  const begun: (Bake<Room> | undefined)[] = []; let rockJob: Bake<Sprite> | undefined, skyKey = "";
+  const hole = (i: number, r: Room) => (shafts[i] ??= shaft(r.top + (i ? 10 : 2), i + 2));
+  const room = (i: number) => (rooms[i] ??= bakeNow((begun[i] ??= ROOMS[i]()))), ground = () => (rock ??= bakeNow((rockJob ??= bedrock())));
+  const ahead = (here: number, ms: number) => {
+    const stop = performance.now() + ms;
+    do {
+      let i = here; while (i < 7 && rooms[i]) i++; if (i > 6) for (i = here - 1; i >= 0 && rooms[i]; i--);
+      if (i >= 0) { const r = (begun[i] ??= ROOMS[i]()).next(); if (r.done) { rooms[i] = r.value; hole(i, r.value); begun[i] = undefined; } }
+      else if (!rock) { const r = (rockJob ??= bedrock()).next(); if (r.done) rock = r.value; }
+      else return;
+    } while (performance.now() < stop);
+  };
+  yield; hole(0, (rooms[0] = yield* ROOMS[0]())); yield; // the home screen looks into the first floor
   let sx = 0, lastW = 0, end = 0, roomH = 0, seenHome = false, ay = -1, ride = -1, moved = 0, speed = 0, lastPos = -1, arrived = 0;
 
   return (c, raw) => {
@@ -51,10 +66,10 @@ export function descentScene(): (c: Ctx, f: Frame) => void {
     const mid = wide ? sx + 106 : cx - 20, shift = (i: number) => (i < 6 ? 0 : wide ? -Math.round(38 * end) : -26);
     // How tall the Reg may be before it runs into the title.
     const title = (76 + 0.85 * clamp(innerWidth * 0.13, 60, 148) + 62) * css; if (home && f.panel) { roomH = Math.floor((wide ? h - 58 : clamp(f.panel.y - 12, 88, h * 0.72)) - 24 - title); seenHome = true; } else if (!seenHome) roomH = wide ? h - 82 - Math.floor(title) : 150;
-    const key = `${w}|${wide}|${sx}|${Math.floor(roomH / 5)}`;
+    const key = `${w}|${wide}|${sx}|${storey(!wide, roomH)}`;
     if (key !== upKey) {
       upKey = key; up = surface(w, !wide, sx, roomH);
-      sky = baked(w, 300, (k) => { const n = SKY.length; SKY.forEach((col, i) => rect(k, 0, Math.round((i * 300) / n), w, Math.ceil(300 / n) + 1, col)); for (let i = 1; i < n; i++) for (let y = 0; y < 7; y++) for (let x = 0; x < w; x++) if (dither(x, y, (y + 1) / 8)) rect(k, x, Math.round((i * 300) / n) - 7 + y, 1, 1, SKY[i]); clouds(k, w, wide ? 150 : 84, 4); oval(k, w * 0.78, 236, 9, 9, P.G3); });
+      if (skyKey !== `${w}|${wide}`) { skyKey = `${w}|${wide}`; sky = baked(w, 300, (k) => { const n = SKY.length; SKY.forEach((col, i) => rect(k, 0, Math.round((i * 300) / n), w, Math.ceil(300 / n) + 1, col)); for (let i = 1; i < n; i++) field(k, 0, Math.round((i * 300) / n) - 7, w, 7, (x, y) => (dither(x, y, (y + 1) / 8) ? SKY[i] : "")); clouds(k, w, wide ? 150 : 84, 4); oval(k, w * 0.78, 236, 9, 9, P.G3); }); }
     }
     // Where the cart stops on the screen: above the card on a phone, beside it on a desktop.
     const want = wide ? h - 58 : f.panel ? clamp(f.panel.y - (home ? 12 : 22), 88, h * 0.72) : h * 0.6;
@@ -87,18 +102,15 @@ export function descentScene(): (c: Ctx, f: Frame) => void {
       if (i === 6) { const wk = (r as Room & { wake: Sprite[] }).wake; if (f.pos < 700) arrived = 0; else arrived += f.dt; const n = f.pos < 700 ? Math.floor(clamp((f.pos - 610) / 90) * 3) : f.calm ? WAKE - 1 : Math.min(WAKE - 1, 3 + Math.floor(arrived * 2.6)); img = wk[n]; }
       strip(img, y, shift(i));
     }
-    const by = g + 7 * SEG; if (by < h) { strip((rock ??= bedrock()), by, shift(6)); if (by + 170 < h) rect(c, 0, by + 170, w, h, P.B0); }
+    const by = g + 7 * SEG; if (by < h) { strip(ground(), by, shift(6)); if (by + 170 < h) rect(c, 0, by + 170, w, h, P.B0); }
     if (g + 5 < h && g > -20 && up) { for (let x = 0; x < w; x++) { rect(c, x, g, 1, 5 + (hash(x >> 2, 9) > 0.5 ? 1 : 0) + (hash(x >> 3, 4) > 0.7 ? 2 : 0), P.S4); } rect(c, 0, g + 5, w, 1, P.S2); }
     for (let i = 0; i < 7; i++) {
       const y = g + i * SEG; if (y > h || y + SEG < 0) continue;
-      const r = room(i), hole = (shafts[i] ??= shaft(r.top + (i ? 10 : 2), i + 2)); c.save(); c.beginPath(); c.rect(0, y - (i ? 10 : 0), w, r.top + (i ? 10 : 0)); c.clip(); c.drawImage(hole.img, sx - 32, y - (i ? 10 : 0)); c.restore();
+      const r = room(i); c.save(); c.beginPath(); c.rect(0, y - (i ? 10 : 0), w, r.top + (i ? 10 : 0)); c.clip(); c.drawImage(hole(i, r).img, sx - 32, y - (i ? 10 : 0)); c.restore();
       c.save(); c.translate(mid + shift(i), y); r.live?.(c, f, party);
       for (const a of r.actors) { const hop = party ? Math.abs(Math.round(Math.sin(t * 5 + a.k) * 4)) : 0; body(c, party && a.up ? a.up : a.idle, a.x, (a.y ?? SEG - 2) - hop, a.flip, !party && Math.floor(t * 1.1 + a.k * 0.37) % 2 === 1); }
       c.restore();
     }
-    // Bake one more floor per frame, so the trip down never stutters.
-    for (let i = 0; i < 7; i++) if (!rooms[i]) { if (t > 0.3) room(i); break; }
-
     // The sign. On a wide screen it is nailed to the shoring, on a phone it stands in the snow.
     if (g > -24 && g < h + 24 && (wide || sx > 60)) { const X = wide ? sx - 16 : 2, Y = wide ? g + 9 : g - 22; if (!wide) { rect(c, X + 14, Y + 11, 2, 11, P.E1); rect(c, X + 1, Y - 2, 29, 2, P.S4); } block(c, X, Y, 32, 11, P.L4, P.L3, P.L1, P.K0); text(c, X + 2, Y + 3, "TO 1942", P.M1); }
 
@@ -131,6 +143,7 @@ export function descentScene(): (c: Ctx, f: Frame) => void {
       // Monk parakeets. They really do live here.
       for (let i = 0; i < 3; i++) { const k = ((t * 0.045 + i * 0.05) % 1.25) * (w + 60) - 30, yy = g - (wide ? 128 : 158) + i * 7 + Math.sin(t * 2 + i) * 3; if (k < w + 20) c.drawImage(birds[Math.floor(t * 7 + i) % 2].img, Math.round(k), Math.round(yy)); }
     }
+    if (t > 0.3) ahead(Math.min(6, Math.floor(f.pos / 100)), going ? 8 : 4);
   };
 
   function body(c: Ctx, s: Sprite, x: number, y: number, flip = false, breathe = false) {

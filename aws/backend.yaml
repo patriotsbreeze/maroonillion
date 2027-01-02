@@ -11,8 +11,11 @@ Resources:
     Properties:
       TableName: maroonillion
       BillingMode: PAY_PER_REQUEST
-      # A ceiling on spending. Past it the board goes quiet for a moment and the game keeps going.
-      OnDemandThroughput: { MaxReadRequestUnits: 500, MaxWriteRequestUnits: 150 }
+      # A ceiling on spending, sized for 3000 players with half of them starting in the first 10 seconds. A run costs 25 writes.
+      # Past it AWS refuses calls. The game keeps going, but answers and scores reach the board late, and only because the
+      # site and the page both try again. A normal launch night costs cents. Both ceilings held all day would be very roughly
+      # $90 (check today's prices), so set an AWS Budgets alert.
+      OnDemandThroughput: { MaxReadRequestUnits: 3000, MaxWriteRequestUnits: 1000 }
       DeletionProtectionEnabled: true
       PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
       AttributeDefinitions:

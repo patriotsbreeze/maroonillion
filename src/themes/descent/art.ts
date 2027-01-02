@@ -1,4 +1,4 @@
-import { baked, clamp, dither, hash, rect, type Ctx, type Sprite } from "@/pixel/kit";
+import { bakeNow, type Bake, baked, clamp, dither, hash, rect, type Ctx, type Sprite } from "@/pixel/kit";
 
 /** One palette for the whole trip. Every ramp leans to plum in the shade and to cream or gold in the light. */
 export const P = {
@@ -28,24 +28,31 @@ const DOWN = new Map<number, number>();
 for (const ch of CHAINS) for (let i = 0; i + 1 < ch.length; i++) if (!DOWN.has(pack(ch[i]))) DOWN.set(pack(ch[i]), pack(ch[i + 1]));
 
 /** Walks each pixel down its own ramp by dark(x, y) steps. This is how rooms get light pools without leaving the palette. */
-export function relight(s: Sprite, dark: (x: number, y: number) => number) {
-  const c = s.img.getContext("2d")!, d = c.getImageData(0, 0, s.w, s.h), p = new Uint32Array(d.data.buffer);
-  for (let y = 0; y < s.h; y++) for (let x = 0; x < s.w; x++) {
-    let v = p[y * s.w + x]; if (v >>> 24 === 0) continue;
-    const a = dark(x, y); if (a <= 0) continue;
-    let n = Math.floor(a); if (dither(x, y, clamp((a - n - 0.4) / 0.2))) n++;
-    while (n-- > 0) { const q = DOWN.get(v); if (q === undefined) break; v = q; }
-    p[y * s.w + x] = v;
+export function* shadePixels(p: Uint32Array, w: number, x0: number, y0: number, x1: number, y1: number, dark: (x: number, y: number) => number): Bake<void> {
+  for (let y = y0; y < y1; y++) {
+    for (let x = x0; x < x1; x++) {
+      const i = y * w + x; let v = p[i]; if (v >>> 24 === 0) continue;
+      const a = dark(x, y); if (a <= 0) continue;
+      let n = Math.floor(a); if (dither(x, y, clamp((a - n - 0.4) / 0.2))) n++;
+      while (n-- > 0) { const q = DOWN.get(v); if (q === undefined) break; v = q; }
+      p[i] = v;
+    }
+    if ((y & 7) === 7) yield;
   }
-  c.putImageData(d, 0, 0);
 }
-/** Swaps colours pixel by pixel. */
-export function remap(s: Sprite, f: (hex: number, x: number, y: number) => number) {
-  const c = s.img.getContext("2d")!, d = c.getImageData(0, 0, s.w, s.h), p = new Uint32Array(d.data.buffer);
-  for (let y = 0; y < s.h; y++) for (let x = 0; x < s.w; x++) { const i = y * s.w + x; if (p[i] >>> 24) p[i] = f(p[i], x, y); }
-  c.putImageData(d, 0, 0);
+export function relight(s: Sprite, dark: (x: number, y: number) => number) {
+  const c = s.img.getContext("2d")!, d = c.getImageData(0, 0, s.w, s.h);
+  bakeNow(shadePixels(new Uint32Array(d.data.buffer), s.w, 0, 0, s.w, s.h, dark)); c.putImageData(d, 0, 0);
 }
 export { pack };
+let pad: HTMLCanvasElement | undefined;
+const packed = new Map<Col, number>([["", 0]]);
+/** One colour for each pixel, or "" for none. Goes through one image: thousands of single pixels cost far more than one picture. */
+export function field(c: Ctx, x: number, y: number, w: number, h: number, col: (x: number, y: number) => Col) {
+  pad ??= document.createElement("canvas"); pad.width = w; pad.height = h; const q = pad.getContext("2d")!, d = q.createImageData(w, h), p = new Uint32Array(d.data.buffer);
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const k = col(i, j); let v = packed.get(k); if (v === undefined) packed.set(k, (v = pack(k))); p[j * w + i] = v; }
+  q.putImageData(d, 0, 0); c.drawImage(pad, x, y);
+}
 export type Lamp = { x: number; y: number; r: number; p: number; sy?: number; down?: boolean };
 /** Darkness everywhere, minus what the lamps give back. */
 export const lamps = (ambient: number, list: Lamp[], max = 7) => (x: number, y: number) => {
@@ -92,33 +99,33 @@ export const wave = (x: number, s: number) => Math.round(2.2 * Math.sin(x / 31 +
 
 export type Layer = { h: number; ramp: [Col, Col, Col]; kind: "clay" | "sand" | "rubble" | "rock" | "snow" | "slab" };
 /** Soil in layers. Marks come in clusters so it reads as ground, not as noise. */
-export function strata(c: Ctx, x0: number, x1: number, y0: number, layers: Layer[], seed: number, depth = 0) {
+export function* strata(c: Ctx, x0: number, x1: number, y0: number, layers: Layer[], seed: number, depth = 0): Bake<void> {
   const deep = layers.reduce((q, l) => q + l.h, 0); if (depth > deep) layers = layers.map((l, i) => (i === layers.length - 1 ? { ...l, h: l.h + depth - deep } : l));
   let y = y0;
-  layers.forEach((l, n) => {
+  for (const [n, l] of layers.entries()) {
     const [lo, mid, hi] = l.ramp, wavy = n > 0 && l.kind !== "slab";
-    for (let x = x0; x < x1; x++) { const o = wavy ? wave(x, seed + n) : 0; rect(c, x, y + o, 1, l.h - o + 4, mid); if (wavy) { rect(c, x, y + o, 1, 1, hi); if (hash(x >> 2, seed + n) > 0.45) rect(c, x, y + o - 1, 1, 1, lo); } }
-    const area = ((x1 - x0) * l.h) / 1000;
-    if (l.kind === "clay") for (let i = 0; i < area * 9; i++) {
+    for (let x = x0; x < x1; x++) { if (x % 240 === 0) yield; const o = wavy ? wave(x, seed + n) : 0; rect(c, x, y + o, 1, l.h - o + 4, mid); if (wavy) { rect(c, x, y + o, 1, 1, hi); if (hash(x >> 2, seed + n) > 0.45) rect(c, x, y + o - 1, 1, 1, lo); } }
+    yield; const area = ((x1 - x0) * l.h) / 1000;
+    if (l.kind === "clay") for (let i = 0; i < area * 9; i++) { if (i % 24 === 23) yield;
       const x = x0 + hash(i, seed * 7 + n) * (x1 - x0), yy = y + 4 + hash(i, seed * 9 + n) * (l.h - 6), w = 4 + hash(i, 3) * 11, k = hash(i, 5);
       rect(c, x, yy, w, 1, k > 0.62 ? hi : lo); rect(c, x + 2, yy + 1, w - 3, k > 0.62 ? 1 : 2, k > 0.62 ? mid : lo);
       if (k > 0.93) pebble(c, x + 5, yy + 4, 3 + (i % 3), P.L0, P.L1, P.L2, P.E0);
     }
-    if (l.kind === "sand") for (let yy = 4; yy < l.h; yy += 4) for (let x = x0; x < x1; x++) {
+    if (l.kind === "sand") for (let yy = 4; yy < l.h; yy += 4) { yield; for (let x = x0; x < x1; x++) {
       const o = Math.round(1.6 * Math.sin(x / 13 + yy) + Math.sin(x / 41 + yy * 2)), g = hash((x + yy * 5) >> 4, yy + seed);
       if (g > 0.3) rect(c, x, y + yy + o, 1, 1, g > 0.72 ? lo : hi); if (g > 0.86) rect(c, x, y + yy + o + 1, 1, 1, lo);
-    }
-    if (l.kind === "rubble") for (let yy = 1; yy < l.h - 2; yy += 9) for (let x = x0 - (yy % 2) * 9; x < x1;) {
+    } }
+    if (l.kind === "rubble") for (let yy = 1; yy < l.h - 2; yy += 9) { yield; for (let x = x0 - (yy % 2) * 9; x < x1;) {
       const w = 11 + Math.floor(hash(x, yy + seed) * 13), v = hash(x + 3, yy);
       if (v > 0.05) { block(c, x + 1, y + yy + 1, w - 2, 7, v > 0.7 ? P.L2 : P.L1, v > 0.7 ? P.L1 : P.L0, P.K2, lo); if (v > 0.8) rect(c, x + 4, y + yy + 4, 4, 1, P.L0); }
       x += w;
-    }
-    if (l.kind === "rock") for (let i = 0; i < area * 6; i++) {
+    } }
+    if (l.kind === "rock") for (let i = 0; i < area * 6; i++) { if (i % 24 === 23) yield;
       const x = x0 + hash(i, seed + 11) * (x1 - x0), yy = y + 3 + hash(i, seed + 12) * (l.h - 8), w = 14 + hash(i, 4) * 34;
       rect(c, x, yy, w, 1, lo); rect(c, x + 3, yy + 1, w - 8, 1, hi); if (i % 3 === 0) line(c, x + w, yy, x + w + 4, yy + 7, lo);
     }
-    y += l.h;
-  });
+    y += l.h; yield;
+  }
 }
 export function pebble(c: Ctx, x: number, y: number, r: number, lo: Col, mid: Col, hi: Col, out: Col) {
   oval(c, x, y, r + 1, Math.ceil(r * 0.7) + 1, out); oval(c, x, y, r, Math.ceil(r * 0.7), lo); oval(c, x - 1, y - 1, r - 1, Math.max(1, Math.ceil(r * 0.7) - 1), mid); rect(c, x - r + 1, y - 1, Math.max(1, r - 1), 1, hi);

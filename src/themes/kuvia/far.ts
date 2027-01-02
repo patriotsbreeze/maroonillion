@@ -22,8 +22,8 @@ export function downtown(): Art {
   block(76, 5, 10, "fa0"); block(84, 6, 6, "fa1"); a.r(90, -2, 14, 2, "fa1");
   return a;
 }
-/** The rest of campus behind the near buildings. y = 0 is its foot. */
-export function roofs(): Art {
+/** The rest of campus behind the near buildings. y = 0 is its foot. The longest job before the first picture, so it stops for breath. */
+export function* roofs(): Generator<void, Art> {
   const a = new Art(MID_W, 130, 0, 116);
   for (let x = -10, i = 0; x < 1500; i++) {
     const w = 38 + ((hash(i, 1) * 40) | 0), h = 32 + ((hash(i, 2) * 22) | 0), kind = hash(i, 3);
@@ -32,9 +32,9 @@ export function roofs(): Art {
     else if (kind < 0.85) { for (let c = x; c < x + w - 2; c += 6) a.r(c, -h - 3, 4, 3, "mi1"); a.r(x + 4, -h - 24, 15, 24, "mi1"); a.r(x + 18, -h - 24, 1, 24, "mi2"); for (let c = x + 4; c < x + 18; c += 5) a.r(c, -h - 28, 3, 4, "mi1"); a.r(x + 9, -h - 18, 4, 11, "mi0"); }
     else { a.r(x + 5, -h - 9, 5, 9, "mi0"); a.r(x + w - 12, -h - 7, 5, 7, "mi0"); a.r(x, -h - 1, w, 1, "mi2"); }
     for (let j = 6; j < h - 6; j += 9) for (let c = 5; c < w - 5; c += 7) a.r(x + c, -h + j, 3, 5, hash(x + c, j) > 0.84 ? "lit0" : "mi0");
-    x += w + ((hash(i, 6) * 16) | 0);
+    x += w + ((hash(i, 6) * 16) | 0); if (i % 8 === 7) yield;
   }
-  for (let i = 0; i < 52; i++) tree(a, 14 + i * 32 + hash(i, 7) * 14, 0, 44 + hash(i, 8) * 28, i + 300, false, 0.5);
+  for (let i = 0; i < 52; i++) { tree(a, 14 + i * 32 + hash(i, 7) * 14, 0, 44 + hash(i, 8) * 28, i + 300, false, 0.5); if (i % 8 === 7) yield; }
   for (let x = 0; x < MID_W; x++) { const h = 3 + ((hash(x >> 2, 3) * 5) | 0); a.r(x, -h, 1, h + 14, "mi0"); }
   return a;
 }

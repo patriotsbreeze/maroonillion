@@ -48,6 +48,11 @@ export function sprite(rows: string[], palette: Record<string, string>): Sprite 
   rows.forEach((r, y) => [...r].forEach((ch, x) => { const col = palette[ch]; if (col) px(c, x, y, col); }));
   return { img, w, h };
 }
+/** Work that can stop between two steps and go on in a later frame. */
+export type Bake<T> = Generator<void, T, void>;
+export function bakeNow<T>(g: Bake<T>): T { for (;;) { const r = g.next(); if (r.done) return r.value; } }
+/** An empty sprite to paint into. */
+export function blank(w: number, h: number): Sprite { const img = document.createElement("canvas"); img.width = w; img.height = h; img.getContext("2d")!.imageSmoothingEnabled = false; return { img, w, h }; }
 /** Pre-renders something expensive once (a building, a tree) so each frame only blits it. */
 export function baked(w: number, h: number, draw: (c: Ctx) => void): Sprite {
   const img = document.createElement("canvas"); img.width = w; img.height = h;

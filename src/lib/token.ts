@@ -18,6 +18,8 @@ function secret() {
   return "local-development-only";
 }
 const mac = (body: string) => createHmac("sha256", secret()).update(body).digest("base64url");
+/** The same id each time a player starts a day, so that a start whose reply or write was lost cannot leave two runs. */
+export const dailyId = (day: number, player: string) => mac(`run#${day}#${player}`);
 
 export function seal(run: Run): string {
   const body = Buffer.from(JSON.stringify(run)).toString("base64url");

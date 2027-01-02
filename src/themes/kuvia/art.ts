@@ -14,10 +14,12 @@ export class Art {
   constructor(public w: number, public h: number, public ox = 0, public oy = 0) { this.d = new Uint8Array(w * h); }
   r(x: number, y: number, w: number, h: number, c: Ink) {
     x = Math.round(x) + this.ox; y = Math.round(y) + this.oy; w = Math.round(w); h = Math.round(h);
-    const v = id(c), x0 = Math.max(0, x), x1 = Math.min(this.w, x + w);
-    for (let j = Math.max(0, y); j < Math.min(this.h, y + h); j++) if (x1 > x0) this.d.fill(v, j * this.w + x0, j * this.w + x1);
+    const v = id(c), W = this.w, d = this.d, x0 = Math.max(0, x), x1 = Math.min(W, x + w), y1 = Math.min(this.h, y + h);
+    // A plain loop: fill() costs more to call than it saves on the short runs these drawings are made of.
+    if (x1 - x0 > 24) for (let j = Math.max(0, y); j < y1; j++) d.fill(v, j * W + x0, j * W + x1);
+    else for (let j = Math.max(0, y); j < y1; j++) for (let i = j * W + x0, e = j * W + x1; i < e; i++) d[i] = v;
   }
-  p(x: number, y: number, c: Ink) { this.r(x, y, 1, 1, c); }
+  p(x: number, y: number, c: Ink) { x = Math.round(x) + this.ox; y = Math.round(y) + this.oy; const v = id(c); if (x >= 0 && y >= 0 && x < this.w && y < this.h) this.d[y * this.w + x] = v; }
   /** Raw index at a point, 0 for empty. */
   g(x: number, y: number) { x += this.ox; y += this.oy; return x < 0 || y < 0 || x >= this.w || y >= this.h ? 0 : this.d[y * this.w + x]; }
   is(x: number, y: number, c: Ink) { return this.g(x, y) === id(c); }

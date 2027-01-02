@@ -4,7 +4,6 @@
   --dim: #6d5550; --line: #2b0a12; --edge: 3px; --lift: 4px;
   --t0: #8d8580; --t10: #9aa3a8; --t30: #d9a62e; --t60: #e2762d; --t85: #c42f3b; --t100: #ff5a1f;
   --display: var(--f-black), serif; --ui: var(--f-jersey), system-ui, sans-serif; --body: var(--f-jersey), system-ui, sans-serif;
-  --vvh: 100dvh;
 }
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; overflow: hidden; overscroll-behavior: none; background: #15163a; }
@@ -18,9 +17,9 @@ ul, ol { list-style: none; padding: 0; }
 .stage { position: fixed; inset: 0; image-rendering: pixelated; }
 .prime { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; font-size: 16px; pointer-events: none; }
 
-.game { position: fixed; inset: 0; height: var(--vvh); display: grid; }
+.game { position: fixed; inset: 0; height: var(--vvh, 100dvh); display: grid; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-[tabindex="-1"]:focus { outline: 0; }
+main [tabindex="-1"]:focus { outline: 0; }
 .game > section { grid-area: 1 / 1; position: relative; min-height: 0; }
 .bar { position: absolute; inset: 0 0 auto; z-index: 5; display: flex; gap: 8px; align-items: center; padding: max(12px, env(safe-area-inset-top)) 14px 0; }
 .bar .gap { flex: 1; }
@@ -28,6 +27,10 @@ ul, ol { list-style: none; padding: 0; }
 .icon { flex: none; width: 40px; font-size: 22px; line-height: 1; }
 .chip { padding: 0 12px; font-size: 19px; }
 .icon:active, .chip:active, .go:active { translate: 2px 2px; box-shadow: none; }
+/* A tap that is waiting for the server: pressed at once, and it starts to pulse if the reply is slow. */
+.go[aria-busy="true"]:not(:disabled) { translate: 0 3px; } .link[aria-busy="true"]:not(:disabled) { opacity: 0.5; }
+.go[aria-busy="true"] { animation: waiting 1s 0.4s infinite; }
+@keyframes waiting { 50% { opacity: 0.6; } }
 .link { text-decoration: underline; text-underline-offset: 3px; min-height: 40px; padding: 0 4px; }
 .go { font-family: var(--ui); background: var(--accent); color: var(--on-accent); border: var(--edge) solid var(--line); box-shadow: var(--lift) var(--lift) 0 var(--line); min-height: 52px; padding: 4px 20px; font-size: 25px; }
 .go:hover { filter: brightness(1.1); }
@@ -37,6 +40,7 @@ ul, ol { list-style: none; padding: 0; }
 .home { display: flex; flex-direction: column; align-items: center; padding: 74px 16px max(14px, env(safe-area-inset-bottom)); text-align: center; }
 .logo { font: 400 clamp(60px, 13vw, 148px)/0.85 var(--display); color: var(--paper); text-shadow: 0 4px 0 var(--ink), 4px 0 0 var(--ink), -4px 0 0 var(--ink), 0 -4px 0 var(--ink), 5px 8px 0 var(--ink); }
 .tag { margin-top: 14px; font-size: 24px; color: var(--paper); text-shadow: 0 2px 0 var(--ink), 2px 0 0 var(--ink), -2px 0 0 var(--ink), 0 -2px 0 var(--ink); max-width: 34ch; text-wrap: balance; }
+.home :disabled, .bar :disabled { opacity: 1; } /* only until the save is loaded, so they do not blink */
 .start { margin-top: auto; width: min(440px, 100%); display: grid; gap: 14px; }
 .start .go { width: 100%; }
 .opens { font-size: 24px; }
@@ -64,7 +68,7 @@ ul, ol { list-style: none; padding: 0; }
 .prompt { font: 400 clamp(26px, 4.4vw, 34px)/1.08 var(--ui); text-wrap: balance; }
 .hint { color: var(--dim); font-size: 18px; margin-top: -6px; }
 .guess { width: 100%; height: 54px; font-size: 24px; padding: 0 14px; background: #fff; border: var(--edge) solid var(--line); border-radius: 0; }
-.guess:read-only { position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px; padding: 0; }
+main .guess:read-only { position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px; padding: 0; }
 .nope { color: #a31621; font-size: 19px; } .close { font-size: 20px; } .close button { display: inline; text-align: left; text-decoration: underline; color: var(--accent); }
 html[data-keys] .ask:has(.nope, .close) .hint { display: none; }
 [data-shake="0"] { animation: shake-a 0.25s steps(5); } [data-shake="1"] { animation: shake-b 0.25s steps(5); }
@@ -90,6 +94,10 @@ html[data-keys] .ask:has(.nope, .close) .hint { display: none; }
 .picks { display: grid; border-top: 2px solid var(--line); }
 .picks li { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 25%, transparent); line-height: 1.1; }
 .picks small, .picks em { display: block; font-size: 16px; color: var(--dim); font-style: normal; } .picks b { font-weight: 400; font-size: 24px; }
+
+.feedback { display: grid; gap: 8px; padding-bottom: 10px; border-bottom: 2px solid var(--line); } .feedback .chip { justify-self: end; }
+.feels { display: flex; gap: 6px; } .feels button { flex: 1; min-height: 42px; border: 2px solid var(--line); font-size: 18px; } .feels [aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.feedback input { width: 100%; height: 44px; padding: 0 10px; background: #fff; border: 2px solid var(--line); border-radius: 0; font-size: 18px; }
 
 .rail { position: absolute; right: 26px; top: 90px; bottom: 60px; width: 4px; background: var(--ink); z-index: 1; }
 .rail li { position: absolute; top: calc(var(--at) * 100%); right: -5px; width: 14px; height: 14px; translate: 0 -50%; background: var(--paper); border: 3px solid var(--ink); }
@@ -126,7 +134,10 @@ html[data-keys] .ask:has(.nope, .close) .hint { display: none; }
 /* A phone on its side, or a zoomed laptop window: let the page scroll and give the card the room. */
 @media (max-height: 480px) {
   .home, .play { overflow: hidden auto; }
-  .game .home { padding-top: 60px; justify-content: flex-start; } .game .home .logo { font-size: clamp(36px, 8vw, 56px); } .game .home .tag { display: none; } .game .home .start { margin-top: 10px; }
+  main.game .home { padding-top: 60px; justify-content: flex-start; } main.game .home .logo { font-size: clamp(36px, 8vw, 56px); } main.game .home .tag { display: none; } main.game .home .start { margin-top: 10px; } main.game .start:has(.who) .opens { font-size: clamp(13px, 2.1vw, 18px); }
   .play { justify-content: safe flex-end; }
 }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  .go[aria-busy="true"] { animation: none; opacity: 0.7; }
+}

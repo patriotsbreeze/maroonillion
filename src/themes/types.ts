@@ -29,6 +29,11 @@ export type Frame = {
   panel: { x: number; y: number; w: number; h: number } | null;
 };
 
+/** Draws one frame. */
+export type Draw = (c: Ctx, f: Frame) => void;
+/** A scene that is still being made. It yields between slices of work and returns the draw function. */
+export type Baking = Generator<void, Draw>;
+
 export type Station = { at: number; name: string; line: string };
 
 export type Theme = {
@@ -43,8 +48,8 @@ export type Theme = {
   how: string[];                     // four or five short lines
   /** Preferred art height in logical pixels on a desktop screen. */
   artHeight: number;
-  /** Called once per page load, in the browser. Bake sprites here. Return the draw function. */
-  scene: () => (c: Ctx, f: Frame) => void;
+  /** Called once per page load, in the browser, after the first paint. Bake sprites here, in slices if it takes long, or load the code first. */
+  scene: () => Draw | Baking | Promise<Draw | Baking>;
   /** Optional decoration inside the prompt card. */
   extra?: (p: { phase: Phase; index: number; total: number; category: string | null; points: number[]; /** Place on the journey, 0 to 700, also in a warm-up. */ score: number; dayLabel: string }) => ReactNode;
 };

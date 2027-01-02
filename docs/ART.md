@@ -7,17 +7,17 @@ student with real pixel-art skill made it for friends.
 
 ## How it fits together
 - `src/themes/<id>.tsx` exports one `Theme` (see `src/themes/types.ts`). `scene()` is called once: bake
-  sprites there. It returns `draw(ctx, frame)`, called 60 times a second. Read the comments in types.ts.
+  sprites there. It gives back `draw(ctx, frame)`, called 60 times a second. Load the art with `import()` and
+  bake in slices (a generator that yields), so that the page never freezes. Read the comments in types.ts.
 - `src/themes/<id>.css` restyles the interface. Scope every rule under `[data-theme="<id>"]`.
   `src/app/base.css` holds the structure and the CSS variables to override. Markup is in
   `src/components/Game.tsx`, mirrored in `src/components/Studio.tsx`.
 - `src/pixel/kit.ts` has drawing helpers. `src/pixel/ash.ts` draws Ash, the mascot, about 20x24.
-- You may add files under `src/themes/<id>/`. Do not edit any other file. If you need a shared change,
-  describe it in your report.
+- Keep what belongs to one version in `src/themes/<id>/`. What all four share is in `base.css`, `Game.tsx` and `Stage.tsx`, and
+  changing those changes every version. See [CODE.md](CODE.md) first.
 - Look at your work: `node scripts/shoot.mjs <id> desktop 0,350,700 --phase ask --out shots/<id>` then
-  open the PNGs with Read. Also phases home, reveal (`--tier 0|10|30|60|85|100`), done; sizes phone, small, wide.
-  The dev server is already running on port 3177. Do not start or stop one.
-- Check types with `npx tsc --noEmit` and only fix errors in your own files.
+  open the PNGs with Read. Also phases home, reveal (`--tier 0|10|30|60|85|100`), done; sizes phone, small, side (a phone on its side), wide, ultra.
+  It needs `npm run dev`, or a build made and started with `ALLOW_LOCAL=1`.
 
 ## Pixel rules
 - One pixel size. Whole coordinates only. No anti-aliasing, no `arc`, no `stroke`, no canvas blur, no
