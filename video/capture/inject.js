@@ -22,6 +22,8 @@
     try { const r = await real.fetch(...a), body = await r.arrayBuffer(); return new Response(r.status === 204 || r.status === 304 ? null : body, { status: r.status, headers: r.headers }); }
     finally { real.set(() => inflight--, 4); }
   };
+  // The scene is made in background turns. The film waits for those too.
+  if (window.scheduler?.postTask) window.scheduler.postTask = async (f) => { inflight++; try { await new Promise((ok) => real.set(ok, 0)); return f(); } finally { real.set(() => inflight--, 0); } };
   const tick = () => new Promise((ok) => real.set(ok, 0));
   const settle = async () => { await tick(); await tick(); while (inflight) await tick(); await tick(); };
   // Sounds

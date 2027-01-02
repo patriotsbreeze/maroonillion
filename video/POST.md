@@ -1,4 +1,16 @@
-# Post text, three options
+# Post text
+
+For the "Krillion, but for UChicago" film (`K`), before January 5. Pick one:
+
+1. we made Krillion for UChicago. seven questions a day, and the obvious answer is worth the least. maroonillion.vercel.app
+2. Krillion, but for UChicago. name something banned from the dorms. candles is 10 points. radioactive material is 100. maroonillion.vercel.app
+3. a daily trivia game about UChicago where the obvious answer is the worst one. practice questions are up now, daily ones start January 5. maroonillion.vercel.app
+
+First reply: Maroonillion is an unofficial student project. It is not affiliated with the University of Chicago or with Krillion.
+
+Alt text: A phone running Maroonillion, a pixel-art trivia game set on campus in winter. Asked for something banned from UChicago dorm rooms, "candles" scores 10 points and "radioactive material" scores 100. Seven questions a day. A small bird then walks past campus to a sunrise over the lake.
+
+# Older films, three options
 
 Day 0. Post only once maroonillion.vercel.app shows "Day 0 is open".
 

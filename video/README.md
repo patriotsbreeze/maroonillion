@@ -13,6 +13,10 @@ Five more day 0 films try other styles, each in its own three files named `style
 `A` one joke with huge numbers (16 s), `B` the viewer plays (28 s), `C` the walk to the sunrise (34 s), `D` an old cartridge game (30 s) and
 `E` a phone and a group chat (30 s, vertical). Across all six, only four of the seven day 0 questions are on screen. In `C` Ash walks slower than in the game.
 
+`K` is the current direction, "Krillion, but for UChicago" (17 s): plain modern type (Figtree, SIL Open Font License), one phone, the winter walk and nothing else.
+It has a `wide` and a `tall` size. What it changes from the real game: the small print on the result card is hidden, the question stays on that card, Ash walks slowly in the
+full-screen scenes, the near elm is left out of the tall ones, and the walk skips ahead between 100, 400 and 700 points. The phone and its keyboard are drawn.
+
 ## How it works
 1. `capture/` films the real game. `inject.js` stops the page's clock (timers, `requestAnimationFrame`, `Date`, CSS animations) and moves it on by
    exactly 1/60 s for each screenshot, so no frame is dropped or repeated. The page is 960x540 at 2x, so one art pixel is exactly 4 film pixels.
@@ -31,5 +35,5 @@ Needs ffmpeg, Python with numpy, and Playwright with Chromium. Use a scratch cop
     edit/encode.sh out/day0-wide.mkv out/day0.wav out/day0-wide.mp4
     capture/stop.sh /tmp/app
 
-For a style: `node capture/styles/A.mjs`, `node edit/render.mjs --style A --fmt wide --out out/A.mkv` (E uses `--fmt tall`), then `sound/styles/A.py` and `encode.sh`.
+For a style: `node capture/styles/A.mjs`, `node edit/render.mjs --style A --fmt wide --out out/A.mkv` (E uses `--fmt tall`, K has both), then `sound/styles/A.py` and `encode.sh`.
 The sound follows the wide clips, so film those first. The scores on the House Cup shot are made up (`capture/board-data.mjs`) and labelled "Sample scores." on screen.
